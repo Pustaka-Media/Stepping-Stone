@@ -2,6579 +2,1348 @@
 
 <h2>Daftar Bab Buku 66</h2>
 
-<p><strong>Batas Cakupan:</strong> Antropometri dan desain tempat kerja: data antropometri populasi Indonesia dan persentil (P5/P50/P95) [PERLU VERIFIKASI]; jangkauan, tinggi kerja, ruang kaki; workstation duduk/berdiri; pencahayaan dan tata letak; desain alat pegang; evaluasi postur pengantar (RULA/REBA). TIDAK membahas metode angkat-angkut MMH detail (milik Buku 67 (Rekayasa Terapan dan Keandalan)), tidak membahas ergonomi kognitif (milik Buku 68 (Rekayasa Terapan dan Keandalan)), dan tidak membahas desain produk untuk pasar (milik rumpun Metodologi Perancangan Produk di Konstruksi dan Perancangan Mekanikal)</p>
+<p><strong>Batas Cakupan:</strong> Antropometri dan desain tempat kerja fisik: data antropometri populasi Indonesia dan persentil (P5/P50/P95); jangkauan, tinggi kerja, dan ruang kaki; workstation duduk, berdiri, dan sit-stand; pencahayaan tugas dan tata letak panel; desain alat pegang; serta evaluasi postur kerja pengantar (ISO 11226, RULA, dan REBA). <strong>TIDAK</strong> membahas metode angkat-angkut manual material handling (MMH) secara detail (milik Buku 67, Rekayasa Terapan dan Keandalan), tidak membahas ergonomi kognitif (milik Buku 68, Rekayasa Terapan dan Keandalan), dan tidak membahas desain produk untuk pasar konsumen (milik rumpun Metodologi Perancangan Produk di Konstruksi dan Perancangan Mekanikal).</p>
+
+<p><strong>Daftar Pustaka Primer:</strong></p>
+<ul>
+<li><strong>[S1]</strong> Kementerian Ketenagakerjaan RI. (2018). <em>Peraturan Menteri Ketenagakerjaan Nomor 5 Tahun 2018 tentang Keselamatan dan Kesehatan Kerja Lingkungan Kerja</em> (Pasal 23 faktor ergonomi dan standar pencahayaan). Jakarta: JDIH Kemnaker. https://jdih.kemnaker.go.id/asset/data_puu/Permen_5_2018.pdf</li>
+<li><strong>[S2]</strong> ISO. (2017). <em>ISO 7250-1:2017 — Basic human body measurements for technological design — Part 1: Body measurement definitions and landmarks</em>. Geneva: International Organization for Standardization.</li>
+<li><strong>[S3]</strong> ISO. (2000). <em>ISO 11226:2000 — Ergonomics — Evaluation of static working postures</em>. Geneva: International Organization for Standardization.</li>
+<li><strong>[S4]</strong> McAtamney, L., &amp; Corlett, E. N. (1993). RULA: A survey method for the investigation of work-related upper limb disorders. <em>Applied Ergonomics</em>, 24(2), 91–99. https://doi.org/10.1016/0003-6870(93)90080-S</li>
+<li><strong>[S5]</strong> Hignett, S., &amp; McAtamney, L. (2000). Rapid Entire Body Assessment (REBA). <em>Applied Ergonomics</em>, 31(2), 201–205. https://doi.org/10.1016/S0003-6870(99)00039-3</li>
+</ul>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: badan yang Nyaman: Antropometri dan Desain Tempat Kerja</h2></summary>
+<summary><h2>Bab 1: Landasan Antropometri dan Ergonomi Fisik Industri</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membangun landasan untuk memahami ukuran tubuh, tuntutan postur, dan penggunaan data antropometri dalam desain kerja industri. Pembahasan berfokus pada ergonomi fisik; aspek kognitif, psikososial, dan pengendalian bahaya kimia tidak diuraikan secara mendalam.</p>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Badan yang Nyaman: Antropometri dan Desain Tempat Kerja" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini; Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini; Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini; Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: badan yang Nyaman: Antropometri dan Desain Tempat Kerja sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: badan yang Nyaman: Antropometri dan Desain Tempat Kerja. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam peta dan kedudukan bahasan: badan yang Nyaman: Antropometri dan Desain Tempat Kerja</li>
-    <li>Pokok hubungan dasar peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; dimensi hitung terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — antropometri memakai persentil 5-95 populasi pekerja. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: badan yang Nyaman: Antropometri dan Desain Tempat Kerja. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: penyakit akibat kerja dari pajanan berulang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: badan yang Nyaman: Antropometri dan Desain Tempat Kerja diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem NAB kebisingan 85 dBA untuk 8 jam kerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: badan yang Nyaman: Antropometri dan Desain Tempat Kerja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: badan yang Nyaman: Antropometri dan Desain Tempat Kerja. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: badan yang Nyaman: Antropometri dan Desain Tempat Kerja dengan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: badan yang Nyaman: Antropometri dan Desain Tempat Kerja. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam peta dan kedudukan bahasan: badan yang Nyaman: Antropometri dan Desain Tempat Kerja</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung peta pada subbab ini</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; kerangka kerja terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: antropometri memakai persentil 5-95 populasi pekerja. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: badan yang Nyaman: Antropometri dan Desain Tempat Kerja, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem penyakit akibat kerja dari pajanan berulang pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: badan yang Nyaman: Antropometri dan Desain Tempat Kerja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: badan yang Nyaman: Antropometri dan Desain Tempat Kerja. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam peta dan kedudukan bahasan: badan yang Nyaman: Antropometri dan Desain Tempat Kerja</li>
-    <li>Pokok kegagalan model peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: hierarki pengendalian: eliminasi sampai APD terakhir; dimensi hitung terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: penyakit akibat kerja dari pajanan berulang. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: badan yang Nyaman: Antropometri dan Desain Tempat Kerja, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: badan yang Nyaman: Antropometri dan Desain Tempat Kerja yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem antropometri memakai persentil 5-95 populasi pekerja diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: badan yang Nyaman: Antropometri dan Desain Tempat Kerja dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: badan yang Nyaman: Antropometri dan Desain Tempat Kerja. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai peta dalam peta dan kedudukan bahasan: badan yang Nyaman: Antropometri dan Desain Tempat Kerja</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: hierarki pengendalian: eliminasi sampai APD terakhir; kerangka kerja terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: NAB kebisingan 85 dBA untuk 8 jam kerja. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: badan yang Nyaman: Antropometri dan Desain Tempat Kerja umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: antropometri memakai persentil 5-95 populasi pekerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: badan yang Nyaman: Antropometri dan Desain Tempat Kerja yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem penyakit akibat kerja dari pajanan berulang diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: badan yang Nyaman: Antropometri dan Desain Tempat Kerja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (antropometri memakai persentil 5-95 populasi pekerja); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: badan yang Nyaman: Antropometri dan Desain Tempat Kerja. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait peta dalam peta dan kedudukan bahasan: badan yang Nyaman: Antropometri dan Desain Tempat Kerja</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; dimensi hitung terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: NAB kebisingan 85 dBA untuk 8 jam kerja. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: badan yang Nyaman: Antropometri dan Desain Tempat Kerja. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: penyakit akibat kerja dari pajanan berulang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem antropometri memakai persentil 5-95 populasi pekerja pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: badan yang Nyaman: Antropometri dan Desain Tempat Kerja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: badan yang Nyaman: Antropometri dan Desain Tempat Kerja untuk dipakai pada bab berikutnya, "Pencahayaan dan tata letak". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
+<details>
+<summary><h3>A. Ruang Lingkup Antropometri Kerja dalam Permenaker Nomor 5 Tahun 2018</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan posisi data antropometri dalam penilaian faktor ergonomi dan perancangan kerja yang sesuai dengan kemampuan pekerja.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Uraikan hubungan antara antropometri, kesesuaian alat dengan ukuran tubuh, cara dan posisi kerja, serta penanganan beban dalam faktor ergonomi yang dibahas pada Pasal 23 Permenaker RI Nomor 5 Tahun 2018 [S1]. Bedakan fungsi data antropometri untuk mendukung evaluasi risiko dari fungsi peraturan sebagai kerangka persyaratan keselamatan dan kesehatan kerja.</p>
+<h4>Poin bahasan</h4><p>Jelaskan bahwa antropometri kerja mengukur dimensi tubuh yang relevan untuk menilai jangkauan, ruang bebas, tinggi permukaan kerja, serta kecocokan alat dan fasilitas dengan pekerja. Bahas bahwa kesesuaian ukuran tubuh hanyalah salah satu unsur ergonomi: cara kerja, posisi kerja, beban fisik, tata letak, pencahayaan, dan karakter tugas juga perlu dipertimbangkan.</p>
+<h4>Definisi &amp; notasi</h4><p>Antropometri adalah pengukuran dimensi tubuh manusia dengan prosedur dan titik acuan yang ditetapkan; ukuran yang dipilih harus terkait langsung dengan kebutuhan desain. Nyatakan ukuran panjang dalam mm, massa dalam kg, persentil sebagai P<sub>k</sub>, dan populasi sasaran sebagai kelompok pekerja yang akan menggunakan rancangan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Rumuskan persoalan sebagai hubungan antara kebutuhan tugas, dimensi pekerja, dan ruang atau alat yang tersedia; catat kondisi pengukuran, pakaian kerja, alas kaki, sisi tubuh, serta posisi tubuh. Untuk setiap risiko, dokumentasikan tugas, pekerja terpapar, ukuran atau postur yang relevan, cara kerja, beban, pencahayaan dalam lux bila terkait, dan tindakan pengendalian; jangan menganggap satu ukuran tubuh mewakili seluruh faktor ergonomi.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Sebuah meja setinggi 900 mm digunakan oleh pekerja dengan tinggi siku berdiri 1.060 mm; selisih meja terhadap siku adalah 1.060 - 900 = 160 mm, sehingga tugas presisi yang menuntut tangan dekat tinggi siku perlu ditinjau untuk mengurangi elevasi bahu atau fleksi batang tubuh. <strong>Latihan:</strong> Tinggi siku pekerja 1.010 mm dan meja 870 mm; hitung selisihnya. <strong>Kunci:</strong> 1.010 - 870 = 140 mm.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan ambang paparan atau nilai pencahayaan universal dan tidak menggantikan pemeriksaan naskah resmi peraturan beserta ketentuan teknis yang berlaku. Perhitungan antropometri tidak dengan sendirinya membuktikan bahwa suatu pekerjaan aman atau memenuhi seluruh persyaratan peraturan.</p>
+<h4>Keterkaitan</h4><p>Landasan peraturan dan pencatatan faktor kerja pada subbab ini menjadi titik awal untuk memilih dimensi tubuh statis atau fungsional pada subbab B. Hubungan cara kerja, posisi, dan beban diterapkan lebih lanjut melalui prinsip kesesuaian pekerja dengan tugas pada subbab C.</p>
 </details>
 
 <details>
-<summary><h2>Bab 2: Pencahayaan dan tata letak</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Badan yang Nyaman: Antropometri dan Desain Tempat Kerja" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui pengertian pencahayaan dan tata letak dan kedudukannya dalam bab ini; Mekanisme pencahayaan dan tata letak langkah demi langkah; Batas keabsahan dan kegagalan model pencahayaan dan tata letak; Teknik pengukuran yang terkait dengan pencahayaan dan tata letak. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pencahayaan dan tata letak sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian pencahayaan dan tata letak dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan tata letak secara tepat dalam rangkaian pencahayaan dan tata letak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pencahayaan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian pencahayaan dalam pencahayaan dan tata letak</li>
-    <li>Pokok tata letak pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; kerangka kerja terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pencahayaan dan tata letak, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Istilah penyusunnya — pencahayaan; tata letak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pencahayaan dan tata letak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: hierarki pengendalian: eliminasi sampai APD terakhir. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pencahayaan dan tata letak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pencahayaan dan tata letak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pencahayaan dan tata letak yang memuat pencahayaan: diketahui dan ditanyakan ditulis lebih dulu, pakem NAB kebisingan 85 dBA untuk 8 jam kerja diterapkan pada pencahayaan dan tata letak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pencahayaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pencahayaan dan tata letak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pencahayaan dan tata letak. Ruang subbab berikutnya ("Mekanisme pencahayaan dan tata letak langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pencahayaan dan tata letak meletakkan bekal bagi seluruh rangkaian pencahayaan dan tata letak. Ke depan, hasilnya diteruskan ke "Mekanisme pencahayaan dan tata letak langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem penyakit akibat kerja dari pajanan berulang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme pencahayaan dan tata letak langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan tata letak secara tepat dalam rangkaian pencahayaan dan tata letak. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pencahayaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme pencahayaan dalam pencahayaan dan tata letak</li>
-    <li>Pokok tata letak langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; kerangka kerja terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pencahayaan dan tata letak sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: NAB kebisingan 85 dBA untuk 8 jam kerja. Istilah penyusunnya — pencahayaan; tata letak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pencahayaan dan tata letak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pencahayaan dan tata letak diringkas oleh pakem kelompok berikut: hierarki pengendalian: eliminasi sampai APD terakhir. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pencahayaan dan tata letak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pencahayaan dari awal sampai akhir: rumusan soal, penerapan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian pada pencahayaan dan tata letak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pencahayaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pencahayaan dan tata letak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pencahayaan dan tata letak. Ruang subbab sebelumnya ("Pengertian pencahayaan dan tata letak dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model pencahayaan dan tata letak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian pencahayaan dan tata letak dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, pencahayaan dan tata letak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model pencahayaan dan tata letak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem penyakit akibat kerja dari pajanan berulang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pencahayaan dan tata letak sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pencahayaan dan tata letak rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pencahayaan dan tata letak. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem hierarki pengendalian: eliminasi sampai APD terakhir, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model pencahayaan dan tata letak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan tata letak secara tepat dalam rangkaian pencahayaan dan tata letak. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pencahayaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pencahayaan dan tata letak</li>
-    <li>Pokok kegagalan model pencahayaan pada subbab ini</li>
-    <li>Pokok tata letak pada subbab ini</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; kerangka kerja terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pencahayaan dan tata letak, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Istilah penyusunnya — pencahayaan; tata letak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pencahayaan dan tata letak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pencahayaan dan tata letak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pencahayaan dan tata letak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pencahayaan dan tata letak yang memuat pencahayaan: diketahui dan ditanyakan ditulis lebih dulu, pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko diterapkan pada pencahayaan dan tata letak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pencahayaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pencahayaan dan tata letak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pencahayaan dan tata letak. Ruang subbab sebelumnya ("Mekanisme pencahayaan dan tata letak langkah demi langkah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan pencahayaan dan tata letak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pencahayaan dan tata letak langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pencahayaan dan tata letak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan pencahayaan dan tata letak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem NAB kebisingan 85 dBA untuk 8 jam kerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan pencahayaan dan tata letak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan tata letak secara tepat dalam rangkaian pencahayaan dan tata letak. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pencahayaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan pencahayaan dalam pencahayaan dan tata letak</li>
-    <li>Pokok tata letak pada subbab ini</li>
-    <li>Kerangka: SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dimensi hitung terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pencahayaan dan tata letak, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Unsur istilah yang menyusunnya (pencahayaan; tata letak) diurai lebih dulu, sebab kekeliruan pada pencahayaan dan tata letak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pencahayaan dan tata letak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pencahayaan dan tata letak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pencahayaan dan tata letak yang memuat pencahayaan: diketahui dan ditanyakan ditulis lebih dulu, pakem penyakit akibat kerja dari pajanan berulang diterapkan pada pencahayaan dan tata letak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pencahayaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pencahayaan dan tata letak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pencahayaan dan tata letak. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model pencahayaan dan tata letak") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam pencahayaan dan tata letak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model pencahayaan dan tata letak" sebagai bekal masuk; tanpa bekal itu, pencahayaan dan tata letak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam pencahayaan dan tata letak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pencahayaan dan tata letak ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (NAB kebisingan 85 dBA untuk 8 jam kerja); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam pencahayaan dan tata letak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan tata letak secara tepat dalam rangkaian pencahayaan dan tata letak. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pencahayaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam pencahayaan dalam pencahayaan dan tata letak</li>
-    <li>Pokok tata letak pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; kerangka kerja terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pencahayaan dan tata letak sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Unsur istilah yang menyusunnya (pencahayaan; tata letak) diurai lebih dulu, sebab kekeliruan pada pencahayaan dan tata letak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pencahayaan dan tata letak diringkas oleh pakem kelompok berikut: penyakit akibat kerja dari pajanan berulang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pencahayaan dan tata letak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pencahayaan dari awal sampai akhir: rumusan soal, penerapan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian pada pencahayaan dan tata letak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pencahayaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pencahayaan dan tata letak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pencahayaan dan tata letak. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan pencahayaan dan tata letak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan pencahayaan dan tata letak" sebagai bekal masuk; tanpa bekal itu, pencahayaan dan tata letak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pencahayaan dan tata letak untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada pencahayaan dan tata letak". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem antropometri memakai persentil 5-95 populasi pekerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pencahayaan dan tata letak sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h3>B. Dimensi Tubuh Statis versus Dimensi Fungsional dalam Desain Stasiun Kerja</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membandingkan ukuran tubuh saat posisi baku dengan ukuran yang muncul selama gerakan dan pelaksanaan tugas.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan dimensi statis dari dimensi fungsional dan memilih ukuran yang sesuai untuk keputusan desain stasiun kerja. Gunakan definisi serta landmark pengukuran tubuh yang relevan dengan ISO 7250-1:2017 sebagai acuan untuk mendefinisikan dan mencatat ukuran tubuh manusia bagi desain teknologi [S2].</p>
+<h4>Poin bahasan</h4><p>Dimensi statis diperoleh ketika tubuh berada dalam postur pengukuran yang ditentukan, sedangkan dimensi fungsional menggambarkan jangkauan atau ruang yang diperlukan ketika tubuh bergerak untuk melakukan tugas. Contoh dimensi statis mencakup tinggi badan dan tinggi siku; contoh fungsional mencakup jangkauan tangan ke area kerja, ruang lutut ketika duduk, dan ruang gerak saat mengoperasikan alat.</p>
+<h4>Definisi &amp; notasi</h4><p>Landmark adalah titik anatomi yang digunakan sebagai acuan agar pengukuran dapat diulang dan dibandingkan; setiap dimensi perlu memiliki definisi operasional, satuan, dan postur ukur. Notasikan nilai individu sebagai x, nilai persentil sebagai P<sub>k</sub>, dan jangkauan fungsional sebagai R; jangan menyamakan panjang segmen tubuh dengan jangkauan kerja tanpa mempertimbangkan bahu, sendi, arah gerak, dan batas tugas.</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun prosedur dengan menetapkan populasi, landmark, postur, alat ukur, satuan, sisi tubuh, dan pengulangan; ukur dimensi statis dalam postur yang distandardisasi, lalu evaluasi dimensi fungsional pada gerakan tugas yang representatif. Untuk desain jangkauan, bandingkan jarak sasaran dengan jangkauan fungsional pengguna yang ditetapkan, sedangkan untuk ruang bebas bandingkan ruang tersedia dengan kebutuhan tubuh termasuk pakaian dan gerak; dokumentasikan margin desain secara terpisah.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Jarak dari tepi meja ke tombol adalah 520 mm dan jangkauan fungsional pekerja pada postur tugas yang diukur adalah 560 mm; sisa jangkauan 560 - 520 = 40 mm, sehingga tombol dapat dicapai pada kondisi ukur tersebut, tetapi kelayakan berulang tetap perlu dinilai. <strong>Latihan:</strong> Jangkauan fungsional 610 mm dan jarak tombol 575 mm; hitung sisa jangkauan. <strong>Kunci:</strong> 610 - 575 = 35 mm.</p>
+<h4>Batas Cakupan</h4><p>Contoh landmark dan dimensi harus mengikuti definisi pengukuran yang dipilih, bukan istilah sehari-hari yang dapat ditafsirkan berbeda. Nilai jangkauan satu postur tidak otomatis berlaku untuk postur lain, pekerja lain, penggunaan alat pelindung, atau tugas dengan kebutuhan gaya dan ketelitian berbeda.</p>
+<h4>Keterkaitan</h4><p>Pemilihan dimensi dan landmark yang konsisten menyediakan data yang dapat dipakai untuk menetapkan rentang desain pada subbab C. Pertimbangan jangkauan, ruang gerak, dan postur tugas juga menjadi masukan langsung bagi analisis biomekanik pada subbab D.</p>
 </details>
 
 <details>
-<summary><h2>Bab 3: Besaran dan hubungan kunci pada pencahayaan dan tata letak</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Badan yang Nyaman: Antropometri dan Desain Tempat Kerja" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui pengertian pencahayaan dan tata letak dan kedudukannya dalam bab ini; Penerapan pencahayaan dan tata letak pada kasus nyata; Batas keabsahan dan kegagalan model pencahayaan dan tata letak; Pertanyaan terbuka terkait pencahayaan dan tata letak. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada pencahayaan dan tata letak sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian pencahayaan dan tata letak dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan tata letak secara tepat dalam rangkaian besaran dan hubungan kunci pada pencahayaan dan tata letak. Pada akhir subbab, pembaca sanggup membedakan pencahayaan dari tata letak dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada pencahayaan dan tata letak.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian pencahayaan dalam besaran dan hubungan kunci pada pencahayaan dan tata letak</li>
-    <li>Pokok tata letak pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; dimensi hitung terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pencahayaan dan tata letak dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — identifikasi bahaya dan penilaian risiko mendahului pengendalian. Unsur istilah yang menyusunnya (pencahayaan; tata letak) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada pencahayaan dan tata letak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pencahayaan dan tata letak bertumpu pada pakem kelompok ini: antropometri memakai persentil 5-95 populasi pekerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pencahayaan dan tata letak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada pencahayaan dan tata letak diambil kasus yang memuat pencahayaan, lalu pencahayaan dan tata letak dikerjakan mengikuti pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pencahayaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pencahayaan dan tata letak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada pencahayaan dan tata letak. Ruang subbab berikutnya ("Penerapan pencahayaan dan tata letak pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pencahayaan dan tata letak meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada pencahayaan dan tata letak. Ke depan, hasilnya diteruskan ke "Penerapan pencahayaan dan tata letak pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada pencahayaan dan tata letak dengan pakem NAB kebisingan 85 dBA untuk 8 jam kerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan pencahayaan dan tata letak pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan tata letak secara tepat dalam rangkaian besaran dan hubungan kunci pada pencahayaan dan tata letak. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pencahayaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan pencahayaan dalam besaran dan hubungan kunci pada pencahayaan dan tata letak</li>
-    <li>Pokok tata letak pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; dimensi hitung terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pencahayaan dan tata letak, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: antropometri memakai persentil 5-95 populasi pekerja. Pembaca dikenalkan pada kosakata pokoknya — pencahayaan; tata letak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada pencahayaan dan tata letak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyakit akibat kerja dari pajanan berulang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pencahayaan dan tata letak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pencahayaan dan tata letak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada pencahayaan dan tata letak yang memuat pencahayaan: diketahui dan ditanyakan ditulis lebih dulu, pakem hierarki pengendalian: eliminasi sampai APD terakhir diterapkan pada pencahayaan dan tata letak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pencahayaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pencahayaan dan tata letak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada pencahayaan dan tata letak dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian pencahayaan dan tata letak dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model pencahayaan dan tata letak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian pencahayaan dan tata letak dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, pencahayaan dan tata letak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model pencahayaan dan tata letak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pencahayaan dan tata letak ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (penyakit akibat kerja dari pajanan berulang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model pencahayaan dan tata letak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan tata letak secara tepat dalam rangkaian besaran dan hubungan kunci pada pencahayaan dan tata letak. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pencahayaan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada pencahayaan dan tata letak</li>
-    <li>Pokok kegagalan model pencahayaan pada subbab ini</li>
-    <li>Pokok tata letak pada subbab ini</li>
-    <li>Kerangka: hierarki pengendalian: eliminasi sampai APD terakhir; kerangka kerja terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pencahayaan dan tata letak dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Unsur istilah yang menyusunnya (pencahayaan; tata letak) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada pencahayaan dan tata letak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pencahayaan dan tata letak bertumpu pada pakem kelompok ini: hierarki pengendalian: eliminasi sampai APD terakhir. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pencahayaan dan tata letak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada pencahayaan dan tata letak diambil kasus yang memuat pencahayaan, lalu pencahayaan dan tata letak dikerjakan mengikuti pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pencahayaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pencahayaan dan tata letak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada pencahayaan dan tata letak dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan pencahayaan dan tata letak pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait pencahayaan dan tata letak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan pencahayaan dan tata letak pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, pencahayaan dan tata letak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait pencahayaan dan tata letak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada pencahayaan dan tata letak dengan pakem penyakit akibat kerja dari pajanan berulang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait pencahayaan dan tata letak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan tata letak secara tepat dalam rangkaian besaran dan hubungan kunci pada pencahayaan dan tata letak. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pencahayaan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait pencahayaan dalam besaran dan hubungan kunci pada pencahayaan dan tata letak</li>
-    <li>Pokok tata letak pada subbab ini</li>
-    <li>Kerangka: hierarki pengendalian: eliminasi sampai APD terakhir; kerangka kerja terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pencahayaan dan tata letak sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Istilah penyusunnya — pencahayaan; tata letak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada pencahayaan dan tata letak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pencahayaan dan tata letak diringkas oleh pakem kelompok berikut: hierarki pengendalian: eliminasi sampai APD terakhir. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pencahayaan dan tata letak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pencahayaan dari awal sampai akhir: rumusan soal, penerapan pakem NAB kebisingan 85 dBA untuk 8 jam kerja pada pencahayaan dan tata letak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pencahayaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pencahayaan dan tata letak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada pencahayaan dan tata letak. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model pencahayaan dan tata letak") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan pencahayaan dan tata letak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model pencahayaan dan tata letak" sebagai bekal masuk; tanpa bekal itu, pencahayaan dan tata letak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan pencahayaan dan tata letak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pencahayaan dan tata letak sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan pencahayaan dan tata letak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan tata letak secara tepat dalam rangkaian besaran dan hubungan kunci pada pencahayaan dan tata letak. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pencahayaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan pencahayaan dalam besaran dan hubungan kunci pada pencahayaan dan tata letak</li>
-    <li>Pokok tata letak pada subbab ini</li>
-    <li>Kerangka: hierarki pengendalian: eliminasi sampai APD terakhir; kerangka kerja terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pencahayaan dan tata letak sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: NAB kebisingan 85 dBA untuk 8 jam kerja. Unsur istilah yang menyusunnya (pencahayaan; tata letak) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada pencahayaan dan tata letak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pencahayaan dan tata letak diringkas oleh pakem kelompok berikut: hierarki pengendalian: eliminasi sampai APD terakhir. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pencahayaan dan tata letak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pencahayaan dari awal sampai akhir: rumusan soal, penerapan pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko pada pencahayaan dan tata letak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pencahayaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pencahayaan dan tata letak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada pencahayaan dan tata letak. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait pencahayaan dan tata letak") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam pencahayaan dan tata letak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait pencahayaan dan tata letak" sebagai bekal masuk; tanpa bekal itu, pencahayaan dan tata letak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam pencahayaan dan tata letak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem antropometri memakai persentil 5-95 populasi pekerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pencahayaan dan tata letak sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pencahayaan dan tata letak rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada pencahayaan dan tata letak. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem hierarki pengendalian: eliminasi sampai APD terakhir, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam pencahayaan dan tata letak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan tata letak secara tepat dalam rangkaian besaran dan hubungan kunci pada pencahayaan dan tata letak. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pencahayaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam pencahayaan dalam besaran dan hubungan kunci pada pencahayaan dan tata letak</li>
-    <li>Pokok tata letak pada subbab ini</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; dimensi hitung terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pencahayaan dan tata letak sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Pembaca dikenalkan pada kosakata pokoknya — pencahayaan; tata letak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada pencahayaan dan tata letak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pencahayaan dan tata letak diringkas oleh pakem kelompok berikut: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pencahayaan dan tata letak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pencahayaan dari awal sampai akhir: rumusan soal, penerapan pakem antropometri memakai persentil 5-95 populasi pekerja pada pencahayaan dan tata letak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pencahayaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pencahayaan dan tata letak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada pencahayaan dan tata letak. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan pencahayaan dan tata letak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan pencahayaan dan tata letak" sebagai bekal masuk; tanpa bekal itu, pencahayaan dan tata letak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada pencahayaan dan tata letak untuk dipakai pada bab berikutnya, "Keterkaitan desain alat pegang dengan bahasan lain di buku ini". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem hierarki pengendalian: eliminasi sampai APD terakhir; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pencahayaan dan tata letak sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h3>C. Prinsip Fit the Task to the Worker dan Variabilitas Populasi Pekerja</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menerapkan prinsip menyesuaikan tugas terhadap pekerja dan menghindari rancangan yang hanya cocok untuk satu ukuran tubuh.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Jelaskan cara menggunakan data antropometri populasi sasaran untuk mengatur rentang dimensi kerja, mengakomodasi variasi tubuh, dan mengurangi tuntutan postur atau jangkauan yang tidak perlu. Hubungkan penyesuaian alat terhadap ukuran tubuh dengan faktor ergonomi yang dicakup Permenaker RI Nomor 5 Tahun 2018 [S1].</p>
+<h4>Poin bahasan</h4><p>Variabilitas muncul antarindividu dan dapat berkaitan dengan jenis kelamin, usia, kelompok pekerja, pakaian, alas kaki, serta kondisi tugas; karena itu, nilai rata-rata saja tidak menjamin kecocokan bagi sebagian besar pengguna. Bahas pilihan desain untuk pengguna kecil, besar, atau beragam, termasuk pengaturan ketinggian, rentang gerak alat, komponen yang dapat dipindahkan, dan pembagian tugas yang tetap aman.</p>
+<h4>Definisi &amp; notasi</h4><p>Persentil P<sub>k</sub> menyatakan posisi relatif suatu nilai dalam distribusi data; P<sub>5</sub>, misalnya, bukan ukuran universal bagi semua populasi. Untuk ruang bebas, gunakan nilai tubuh bagian atas yang relevan beserta kelonggaran; untuk jangkauan, gunakan batas bawah yang sesuai bagi populasi sasaran, dan tetapkan aturan inklusi sebelum memilih persentil desain.</p>
+<h4>Rumus &amp; prosedur</h4><p>Identifikasi pengguna dan tugas, pilih dimensi yang mengendalikan kecocokan, kumpulkan sampel yang representatif, lalu tentukan apakah kebutuhan desain terkait ruang bebas, jangkauan, tinggi kerja, atau penyesuaian. Bila data berdistribusi sesuai asumsi normal, pendekatan P<sub>k</sub> = x̄ + z<sub>k</sub>s dapat digunakan dengan x̄ sebagai rata-rata, s sebagai simpangan baku, dan z<sub>k</sub> sebagai nilai baku persentil; verifikasi asumsi, mutu sampel, dan konsekuensi penggunaan sebelum menetapkan ukuran akhir.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Tinggi siku berdiri pekerja memiliki x̄ = 1.020 mm dan s = 40 mm; dengan pendekatan normal dan z<sub>5</sub> = -1,645, P<sub>5</sub> = 1.020 + (-1,645 x 40) = 954,2 mm. Nilai itu adalah estimasi statistik untuk populasi dan metode tersebut, bukan rekomendasi tinggi meja tunggal. <strong>Latihan:</strong> Jika x̄ = 1.000 mm, s = 30 mm, dan z<sub>5</sub> = -1,645, hitung P<sub>5</sub>. <strong>Kunci:</strong> 1.000 - 49,35 = 950,65 mm.</p>
+<h4>Batas Cakupan</h4><p>Persentil tidak menggantikan pengujian kecocokan, evaluasi tugas, ataupun penilaian terhadap pekerja dengan kebutuhan khusus dan alat pelindung. Jangan menggabungkan persentil dari populasi berbeda atau menganggap satu persentil selalu tepat untuk semua dimensi dan semua jenis rancangan.</p>
+<h4>Keterkaitan</h4><p>Prinsip penyesuaian terhadap variasi pengguna menentukan rentang pengaturan dan strategi desain yang kemudian dinilai terhadap postur netral serta tuntutan biomekanik pada subbab D. Keputusan tersebut menjadi kriteria penerimaan dalam alur perancangan ulang berbasis data pada subbab E.</p>
 </details>
 
 <details>
-<summary><h2>Bab 4: Keterkaitan desain alat pegang dengan bahasan lain di buku ini</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Badan yang Nyaman: Antropometri dan Desain Tempat Kerja" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui pengertian desain alat pegang dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar desain alat pegang; Penerapan desain alat pegang pada kasus nyata; Sejarah singkat pemahaman tentang desain alat pegang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan desain alat pegang dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian desain alat pegang dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan desain alat pegang secara tepat dalam rangkaian keterkaitan desain alat pegang dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan desain alat pegang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan desain alat pegang dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian desain alat pegang dalam keterkaitan desain alat pegang dengan bahasan lain di buku ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: hierarki pengendalian: eliminasi sampai APD terakhir; kerangka kerja terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah desain alat pegang, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: antropometri memakai persentil 5-95 populasi pekerja. Istilah penyusunnya — desain alat pegang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan desain alat pegang dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks desain alat pegang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada desain alat pegang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan desain alat pegang dengan bahasan lain di buku ini yang memuat desain alat pegang: diketahui dan ditanyakan ditulis lebih dulu, pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian diterapkan pada desain alat pegang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada desain alat pegang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada desain alat pegang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan desain alat pegang dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar desain alat pegang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, desain alat pegang meletakkan bekal bagi seluruh rangkaian keterkaitan desain alat pegang dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar desain alat pegang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem NAB kebisingan 85 dBA untuk 8 jam kerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar desain alat pegang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan desain alat pegang secara tepat dalam rangkaian keterkaitan desain alat pegang dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil desain alat pegang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam keterkaitan desain alat pegang dengan bahasan lain di buku ini</li>
-    <li>Pokok hubungan dasar desain alat pegang pada subbab ini</li>
-    <li>Kerangka: hierarki pengendalian: eliminasi sampai APD terakhir; kerangka kerja terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti desain alat pegang sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: antropometri memakai persentil 5-95 populasi pekerja. Istilah penyusunnya — desain alat pegang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan desain alat pegang dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur desain alat pegang diringkas oleh pakem kelompok berikut: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi desain alat pegang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus desain alat pegang dari awal sampai akhir: rumusan soal, penerapan pakem NAB kebisingan 85 dBA untuk 8 jam kerja pada desain alat pegang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data desain alat pegang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang desain alat pegang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan desain alat pegang dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian desain alat pegang dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan desain alat pegang pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian desain alat pegang dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, desain alat pegang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan desain alat pegang pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem penyakit akibat kerja dari pajanan berulang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil desain alat pegang sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada desain alat pegang rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan desain alat pegang dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan desain alat pegang pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan desain alat pegang secara tepat dalam rangkaian keterkaitan desain alat pegang dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan desain alat pegang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan desain alat pegang dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan desain alat pegang pada kasus nyata dalam keterkaitan desain alat pegang dengan bahasan lain di buku ini</li>
-    <li>Kerangka: SMK3 menurut PP 50/2012 untuk perusahaan berisiko; kerangka kerja terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: desain alat pegang dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — NAB kebisingan 85 dBA untuk 8 jam kerja. Unsur istilah yang menyusunnya (desain alat pegang) diurai lebih dulu, sebab kekeliruan pada keterkaitan desain alat pegang dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada desain alat pegang bertumpu pada pakem kelompok ini: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal desain alat pegang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan desain alat pegang dengan bahasan lain di buku ini diambil kasus yang memuat desain alat pegang, lalu desain alat pegang dikerjakan mengikuti pakem antropometri memakai persentil 5-95 populasi pekerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data desain alat pegang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga desain alat pegang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan desain alat pegang dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar desain alat pegang") dan subbab berikutnya ("Sejarah singkat pemahaman tentang desain alat pegang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar desain alat pegang" sebagai bekal masuk; tanpa bekal itu, desain alat pegang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang desain alat pegang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan keterkaitan desain alat pegang dengan bahasan lain di buku ini dengan pakem hierarki pengendalian: eliminasi sampai APD terakhir; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada desain alat pegang, kekeliruan khas pembaca adalah tertukar antara desain alat pegang dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang desain alat pegang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan desain alat pegang secara tepat dalam rangkaian keterkaitan desain alat pegang dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai desain alat pegang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang desain alat pegang dalam keterkaitan desain alat pegang dengan bahasan lain di buku ini</li>
-    <li>Kerangka: SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dimensi hitung terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah desain alat pegang, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: penyakit akibat kerja dari pajanan berulang. Unsur istilah yang menyusunnya (desain alat pegang) diurai lebih dulu, sebab kekeliruan pada keterkaitan desain alat pegang dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: hierarki pengendalian: eliminasi sampai APD terakhir. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks desain alat pegang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada desain alat pegang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan desain alat pegang dengan bahasan lain di buku ini yang memuat desain alat pegang: diketahui dan ditanyakan ditulis lebih dulu, pakem NAB kebisingan 85 dBA untuk 8 jam kerja diterapkan pada desain alat pegang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada desain alat pegang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada desain alat pegang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan desain alat pegang dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Penerapan desain alat pegang pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam desain alat pegang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan desain alat pegang pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, desain alat pegang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam desain alat pegang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem antropometri memakai persentil 5-95 populasi pekerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam desain alat pegang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan desain alat pegang secara tepat dalam rangkaian keterkaitan desain alat pegang dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan desain alat pegang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan desain alat pegang dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam desain alat pegang dalam keterkaitan desain alat pegang dengan bahasan lain di buku ini</li>
-    <li>Kerangka: SMK3 menurut PP 50/2012 untuk perusahaan berisiko; kerangka kerja terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah desain alat pegang, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Pembaca dikenalkan pada kosakata pokoknya — desain alat pegang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan desain alat pegang dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: hierarki pengendalian: eliminasi sampai APD terakhir. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks desain alat pegang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada desain alat pegang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan desain alat pegang dengan bahasan lain di buku ini yang memuat desain alat pegang: diketahui dan ditanyakan ditulis lebih dulu, pakem penyakit akibat kerja dari pajanan berulang diterapkan pada desain alat pegang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada desain alat pegang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada desain alat pegang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan desain alat pegang dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang desain alat pegang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang desain alat pegang" sebagai bekal masuk; tanpa bekal itu, desain alat pegang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan desain alat pegang dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan pencahayaan dan tata letak". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<summary><h3>D. Hubungan Postur Netral, Kenyamanan Biomekanik, dan Produktivitas</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini mengaitkan kesesuaian postur dengan tuntutan fisik kerja dan indikator hasil tanpa menyamakan kenyamanan dengan ketiadaan risiko.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Jelaskan bagaimana postur tubuh, durasi, frekuensi gerak, gaya, dan waktu pemulihan berinteraksi dalam membentuk tuntutan biomekanik. Kenalkan ISO 11226:2000 untuk evaluasi postur statis yang ditahan lebih dari 4 detik dan pertimbangan sudut tubuh, kepala, lengan, serta maximum holding time; gunakan RULA dan REBA sebagai metode penapisan dengan batas interpretasi yang jelas [S3][S4][S5].</p>
+<h4>Poin bahasan</h4><p>Postur netral mengacu pada posisi sendi yang mengurangi tuntutan berlebihan, tetapi penerapannya bergantung pada tugas, beban, jangkauan, dan variasi individu; postur statis berkepanjangan tetap perlu dinilai. RULA menghasilkan skor akhir 1-7 dengan action level 1-4, sedangkan REBA menilai seluruh tubuh dengan skor akhir 1-15; keduanya membantu menentukan prioritas peninjauan dan tidak mengukur produktivitas secara langsung.</p>
+<h4>Definisi &amp; notasi</h4><p>Sudut postur dinyatakan dalam derajat sesuai titik acuan dan bidang gerak yang didefinisikan, sementara durasi postur dinyatakan dalam detik atau menit. Maximum holding time adalah perkiraan batas waktu mempertahankan postur berdasarkan ketentuan metode evaluasi yang digunakan; nyatakan skor RULA sebagai S<sub>R</sub> dan skor REBA sebagai S<sub>E</sub>, serta laporkan tugas dan segmen tubuh yang dinilai.</p>
+<h4>Rumus &amp; prosedur</h4><p>Amati tugas representatif, pecah menjadi fase, rekam postur dan lama penahanan, lalu nilai sudut serta faktor gaya, aktivitas otot, dan pengulangan sesuai prosedur metode yang dipilih. Untuk postur statis lebih dari 4 detik, gunakan kriteria ISO 11226:2000 yang sesuai; hitung skor RULA atau REBA memakai lembar penilaian resminya, lalu gabungkan hasil dengan keluhan, paparan, dan kebutuhan produksi sebelum menentukan perubahan.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pekerja menahan leher fleksi selama 6 detik pada setiap siklus dan melakukan 30 siklus per menit; total waktu penahanan teramati adalah 6 x 30 = 180 detik per menit, yang menunjukkan kebutuhan evaluasi paparan statis dan bukan bukti tunggal tingkat risiko. <strong>Latihan:</strong> Postur ditahan 5 detik sebanyak 24 kali per menit; berapa total waktu penahanan per menit? <strong>Kunci:</strong> 5 x 24 = 120 detik per menit.</p>
+<h4>Batas Cakupan</h4><p>Skor RULA dan REBA bukan diagnosis klinis, ukuran pasti peluang cedera, atau pengganti evaluasi rinci seluruh faktor kerja; metode harus diterapkan sesuai protokolnya. Produktivitas perlu diukur terpisah melalui indikator yang ditetapkan, seperti waktu siklus dan keluaran bermutu, agar perubahan ergonomi tidak dinilai hanya dari satu skor postur.</p>
+<h4>Keterkaitan</h4><p>Temuan postur dan tuntutan tugas menunjukkan dimensi kerja, jangkauan, atau ruang gerak yang perlu disesuaikan berdasarkan data populasi pada subbab C. Hasil evaluasi menjadi dasar prioritas dan verifikasi dalam siklus perancangan ulang pada subbab E.</p>
 </details>
 
 <details>
-<summary><h2>Bab 5: Contoh penerapan gagasan pencahayaan dan tata letak</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Badan yang Nyaman: Antropometri dan Desain Tempat Kerja" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui pengertian pencahayaan dan tata letak dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar pencahayaan dan tata letak; Mekanisme pencahayaan dan tata letak langkah demi langkah; Bukti, data, dan contoh pendukung pencahayaan dan tata letak. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan pencahayaan dan tata letak sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian pencahayaan dan tata letak dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan tata letak secara tepat dalam rangkaian contoh penerapan gagasan pencahayaan dan tata letak. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pencahayaan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian pencahayaan dalam contoh penerapan gagasan pencahayaan dan tata letak</li>
-    <li>Pokok tata letak pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; kerangka kerja terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pencahayaan dan tata letak sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: penyakit akibat kerja dari pajanan berulang. Istilah penyusunnya — pencahayaan; tata letak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan pencahayaan dan tata letak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pencahayaan dan tata letak diringkas oleh pakem kelompok berikut: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pencahayaan dan tata letak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pencahayaan dari awal sampai akhir: rumusan soal, penerapan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian pada pencahayaan dan tata letak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pencahayaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pencahayaan dan tata letak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan pencahayaan dan tata letak. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar pencahayaan dan tata letak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pencahayaan dan tata letak meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan pencahayaan dan tata letak. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar pencahayaan dan tata letak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem antropometri memakai persentil 5-95 populasi pekerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pencahayaan dan tata letak sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar pencahayaan dan tata letak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan tata letak secara tepat dalam rangkaian contoh penerapan gagasan pencahayaan dan tata letak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pencahayaan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan pencahayaan dan tata letak</li>
-    <li>Pokok hubungan dasar pencahayaan pada subbab ini</li>
-    <li>Pokok tata letak pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; dimensi hitung terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pencahayaan dan tata letak sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Pembaca dikenalkan pada kosakata pokoknya — pencahayaan; tata letak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan pencahayaan dan tata letak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pencahayaan dan tata letak diringkas oleh pakem kelompok berikut: antropometri memakai persentil 5-95 populasi pekerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pencahayaan dan tata letak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pencahayaan dari awal sampai akhir: rumusan soal, penerapan pakem NAB kebisingan 85 dBA untuk 8 jam kerja pada pencahayaan dan tata letak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pencahayaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pencahayaan dan tata letak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan pencahayaan dan tata letak dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian pencahayaan dan tata letak dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme pencahayaan dan tata letak langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian pencahayaan dan tata letak dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, pencahayaan dan tata letak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme pencahayaan dan tata letak langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pencahayaan dan tata letak sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pencahayaan dan tata letak rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan pencahayaan dan tata letak. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem antropometri memakai persentil 5-95 populasi pekerja, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mekanisme pencahayaan dan tata letak langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan tata letak secara tepat dalam rangkaian contoh penerapan gagasan pencahayaan dan tata letak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pencahayaan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme pencahayaan dalam contoh penerapan gagasan pencahayaan dan tata letak</li>
-    <li>Pokok tata letak langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; dimensi hitung terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pencahayaan dan tata letak sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Istilah penyusunnya — pencahayaan; tata letak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan pencahayaan dan tata letak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pencahayaan dan tata letak diringkas oleh pakem kelompok berikut: hierarki pengendalian: eliminasi sampai APD terakhir. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pencahayaan dan tata letak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pencahayaan dari awal sampai akhir: rumusan soal, penerapan pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko pada pencahayaan dan tata letak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pencahayaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pencahayaan dan tata letak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan pencahayaan dan tata letak. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar pencahayaan dan tata letak") dan subbab berikutnya ("Bukti, data, dan contoh pendukung pencahayaan dan tata letak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar pencahayaan dan tata letak" sebagai bekal masuk; tanpa bekal itu, pencahayaan dan tata letak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung pencahayaan dan tata letak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pencahayaan dan tata letak sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pencahayaan dan tata letak rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan pencahayaan dan tata letak. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem hierarki pengendalian: eliminasi sampai APD terakhir, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung pencahayaan dan tata letak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan tata letak secara tepat dalam rangkaian contoh penerapan gagasan pencahayaan dan tata letak. Pada akhir subbab, pembaca sanggup membedakan pencahayaan dari tata letak dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan pencahayaan dan tata letak.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan pencahayaan dan tata letak</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung pencahayaan pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; kerangka kerja terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pencahayaan dan tata letak dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — NAB kebisingan 85 dBA untuk 8 jam kerja. Pembaca dikenalkan pada kosakata pokoknya — pencahayaan; tata letak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan pencahayaan dan tata letak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pencahayaan dan tata letak bertumpu pada pakem kelompok ini: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pencahayaan dan tata letak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan pencahayaan dan tata letak diambil kasus yang memuat pencahayaan, lalu pencahayaan dan tata letak dikerjakan mengikuti pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pencahayaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pencahayaan dan tata letak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan pencahayaan dan tata letak dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme pencahayaan dan tata letak langkah demi langkah") dan subbab berikutnya ("Penerapan pencahayaan dan tata letak pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pencahayaan dan tata letak langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pencahayaan dan tata letak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan pencahayaan dan tata letak pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan pencahayaan dan tata letak dengan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Penerapan pencahayaan dan tata letak pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan tata letak secara tepat dalam rangkaian contoh penerapan gagasan pencahayaan dan tata letak. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pencahayaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan pencahayaan dalam contoh penerapan gagasan pencahayaan dan tata letak</li>
-    <li>Pokok tata letak pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; kerangka kerja terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pencahayaan dan tata letak dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Pembaca dikenalkan pada kosakata pokoknya — pencahayaan; tata letak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan pencahayaan dan tata letak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pencahayaan dan tata letak bertumpu pada pakem kelompok ini: NAB kebisingan 85 dBA untuk 8 jam kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pencahayaan dan tata letak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan pencahayaan dan tata letak diambil kasus yang memuat pencahayaan, lalu pencahayaan dan tata letak dikerjakan mengikuti pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pencahayaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pencahayaan dan tata letak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan pencahayaan dan tata letak dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung pencahayaan dan tata letak") dan subbab berikutnya ("Pertanyaan terbuka terkait pencahayaan dan tata letak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung pencahayaan dan tata letak" sebagai bekal masuk; tanpa bekal itu, pencahayaan dan tata letak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait pencahayaan dan tata letak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan pencahayaan dan tata letak dengan pakem penyakit akibat kerja dari pajanan berulang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pencahayaan dan tata letak, kekeliruan khas pembaca adalah tertukar antara pencahayaan dan tata letak, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Pertanyaan terbuka terkait pencahayaan dan tata letak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan tata letak secara tepat dalam rangkaian contoh penerapan gagasan pencahayaan dan tata letak. Pada akhir subbab, pembaca sanggup membedakan pencahayaan dari tata letak dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan pencahayaan dan tata letak.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait pencahayaan dalam contoh penerapan gagasan pencahayaan dan tata letak</li>
-    <li>Pokok tata letak pada subbab ini</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; kerangka kerja terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pencahayaan dan tata letak, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: antropometri memakai persentil 5-95 populasi pekerja. Pembaca dikenalkan pada kosakata pokoknya — pencahayaan; tata letak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan pencahayaan dan tata letak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: hierarki pengendalian: eliminasi sampai APD terakhir. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pencahayaan dan tata letak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pencahayaan dan tata letak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan pencahayaan dan tata letak yang memuat pencahayaan: diketahui dan ditanyakan ditulis lebih dulu, pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko diterapkan pada pencahayaan dan tata letak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pencahayaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pencahayaan dan tata letak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan pencahayaan dan tata letak dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan pencahayaan dan tata letak pada kasus nyata") dan subbab berikutnya ("Sintesis sementara mengenai pencahayaan dan tata letak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan pencahayaan dan tata letak pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, pencahayaan dan tata letak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai pencahayaan dan tata letak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai pencahayaan dan tata letak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan tata letak secara tepat dalam rangkaian contoh penerapan gagasan pencahayaan dan tata letak. Pada akhir subbab, pembaca sanggup membedakan pencahayaan dari tata letak dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan pencahayaan dan tata letak.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai pencahayaan dalam contoh penerapan gagasan pencahayaan dan tata letak</li>
-    <li>Pokok tata letak pada subbab ini</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; kerangka kerja terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pencahayaan dan tata letak sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: penyakit akibat kerja dari pajanan berulang. Istilah penyusunnya — pencahayaan; tata letak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan pencahayaan dan tata letak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pencahayaan dan tata letak diringkas oleh pakem kelompok berikut: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pencahayaan dan tata letak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pencahayaan dari awal sampai akhir: rumusan soal, penerapan pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko pada pencahayaan dan tata letak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pencahayaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pencahayaan dan tata letak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan pencahayaan dan tata letak dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait pencahayaan dan tata letak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait pencahayaan dan tata letak" sebagai bekal masuk; tanpa bekal itu, pencahayaan dan tata letak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan pencahayaan dan tata letak untuk dipakai pada bab berikutnya, "Bukti dan data mengenai pencahayaan dan tata letak". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pencahayaan dan tata letak sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h3>E. Alur Kerja Perancangan Ulang Stasiun Kerja Berbasis Data Antropometri</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menyusun proses berulang dari identifikasi masalah hingga verifikasi rancangan pada kondisi kerja nyata.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyusun alur perancangan ulang yang menghubungkan kebutuhan tugas, data antropometri, evaluasi postur, uji coba, dan pemantauan hasil. Alur harus memperhitungkan cara dan posisi kerja, kesesuaian alat dengan ukuran tubuh, penanganan beban, dan faktor ergonomi lain yang relevan dalam kerangka Permenaker RI Nomor 5 Tahun 2018 [S1].</p>
+<h4>Poin bahasan</h4><p>Uraikan tahapan: menetapkan lingkup dan populasi pengguna, mengamati tugas, mengidentifikasi bahaya dan kebutuhan ukuran, memilih data serta strategi desain, membuat prototipe, menguji pada pengguna, memperbaiki rancangan, dan memantau hasil. Catat asumsi, keterbatasan data, konfigurasi alat, ukuran sebelum dan sesudah, skor penapisan bila digunakan, masukan pekerja, serta indikator keselamatan dan mutu kerja.</p>
+<h4>Definisi &amp; notasi</h4><p>Rancangan awal disebut kondisi dasar, sedangkan rancangan setelah perubahan disebut kondisi hasil; keduanya dibandingkan pada tugas dan kondisi pengamatan yang sebanding. Tetapkan indikator sebelum pengujian, misalnya waktu siklus t dalam detik per unit, keluaran q dalam unit per jam, atau jumlah kejadian postur tertentu n per periode; nyatakan satuan, periode, dan aturan pencatatan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Mulai dengan mengumpulkan kebutuhan tugas dan data yang mewakili populasi, lalu pilih dimensi pengendali dan tetapkan rentang pengaturan dengan mempertimbangkan ruang bebas, jangkauan, postur, serta kelonggaran pakaian dan alat pelindung. Buat prototipe dan uji tugas representatif, evaluasi postur serta masukan pengguna, bandingkan indikator sebelum dan sesudah, kemudian dokumentasikan keputusan, tindakan koreksi, penanggung jawab, dan jadwal peninjauan ulang.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Waktu siklus awal 48 detik per unit dan sesudah perubahan 42 detik per unit; pengurangan relatif = (48 - 42) / 48 x 100% = 12,5%. Hasil ini menunjukkan perubahan waktu pada uji tersebut, tetapi keselamatan, mutu, variasi kerja, dan beban fisik tetap harus diperiksa sebelum menyimpulkan keberhasilan. <strong>Latihan:</strong> Waktu siklus berubah dari 50 menjadi 45 detik; hitung pengurangan relatif. <strong>Kunci:</strong> (50 - 45) / 50 x 100% = 10%.</p>
+<h4>Batas Cakupan</h4><p>Alur ini tidak menetapkan satu desain atau nilai dimensi yang berlaku untuk semua industri dan populasi; keputusan akhir membutuhkan data lokal, pengujian, dan telaah persyaratan yang berlaku. Perubahan waktu siklus tidak boleh dijadikan satu-satunya kriteria apabila terdapat penurunan mutu, peningkatan beban fisik, atau risiko keselamatan.</p>
+<h4>Keterkaitan</h4><p>Alur ini menggabungkan pemilihan dimensi tubuh pada subbab B, strategi populasi pada subbab C, dan evaluasi postur serta tuntutan fisik pada subbab D. Hasil pemantauan dapat mengawali siklus penilaian ulang faktor ergonomi dan kepatuhan pada subbab A.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 6: Bukti dan data mengenai pencahayaan dan tata letak</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Badan yang Nyaman: Antropometri dan Desain Tempat Kerja" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui bukti, data, dan contoh pendukung pencahayaan dan tata letak; Penerapan pencahayaan dan tata letak pada kasus nyata; Batas keabsahan dan kegagalan model pencahayaan dan tata letak; Pertanyaan terbuka terkait pencahayaan dan tata letak. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai pencahayaan dan tata letak sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 2: Statistika Antropometri dan Penggunaan Persentil Populasi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pengolahan data ukuran tubuh dan penerapan persentil untuk menetapkan dimensi rancangan. Nilai persentil tidak menggantikan pengujian kesesuaian pada populasi pengguna dan kondisi kerja yang dituju.</p>
 
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung pencahayaan dan tata letak</h3></summary>
-
+  <summary><h3>A. Distribusi Normal, Rata-Rata, dan Simpangan Baku Ukuran Tubuh</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mengenalkan ringkasan statistik dan asumsi distribusi normal untuk menafsirkan variasi dimensi tubuh.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan tata letak secara tepat dalam rangkaian bukti dan data mengenai pencahayaan dan tata letak. Pada akhir subbab, pembaca sanggup membedakan pencahayaan dari tata letak dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai pencahayaan dan tata letak.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam bukti dan data mengenai pencahayaan dan tata letak</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung pencahayaan pada subbab ini</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; kerangka kerja terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pencahayaan dan tata letak, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: penyakit akibat kerja dari pajanan berulang. Pembaca dikenalkan pada kosakata pokoknya — pencahayaan; tata letak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai pencahayaan dan tata letak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pencahayaan dan tata letak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pencahayaan dan tata letak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai pencahayaan dan tata letak yang memuat pencahayaan: diketahui dan ditanyakan ditulis lebih dulu, pakem antropometri memakai persentil 5-95 populasi pekerja diterapkan pada pencahayaan dan tata letak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pencahayaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pencahayaan dan tata letak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai pencahayaan dan tata letak dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan pencahayaan dan tata letak pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pencahayaan dan tata letak meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai pencahayaan dan tata letak. Ke depan, hasilnya diteruskan ke "Penerapan pencahayaan dan tata letak pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Peserta mampu menjelaskan rata-rata, simpangan baku, dan bentuk distribusi ukuran tubuh serta menilai kapan pendekatan normal layak digunakan. Pengukuran harus mengikuti definisi dimensi dan landmark yang konsisten dengan ISO 7250-1:2017 [S2].</p>
+  <h4>Poin bahasan</h4><p>Uraikan variasi antarindividu, satuan ukur, prosedur pengukuran, ukuran sampel, pencilan, dan pengaruh komposisi kelompok terhadap ringkasan data. Jelaskan bahwa distribusi normal merupakan model yang perlu diperiksa, bukan sifat yang otomatis berlaku untuk setiap dimensi atau populasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rata-rata sampel ditulis x̄, simpangan baku sampel ditulis s, dan jumlah pengamatan ditulis n; dimensi individu dinyatakan sebagai x dalam satuan yang dicatat. Simpangan baku menggambarkan sebaran data di sekitar rata-rata dan berbeda dari galat baku rata-rata, yaitu s dibagi akar n.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung x̄ = jumlah seluruh x dibagi n, lalu hitung s = akar dari jumlah (x − x̄) kuadrat dibagi (n − 1). Periksa satuan, konsistensi landmark, data hilang, pencilan yang dapat dijelaskan secara fisik, dan bentuk sebaran melalui grafik sebelum memakai model normal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Data tinggi duduk 80, 82, 84, 86, dan 88 cm memiliki x̄ = 84 cm; jumlah kuadrat selisihnya 40 cm kuadrat, sehingga s = akar (40/4) = 3,16 cm. Latihan: untuk data 70, 72, 74 cm, tentukan x̄ dan s; kunci: x̄ = 72 cm dan s = 2 cm.</p>
+  <h4>Batas Cakupan</h4><p>Ringkasan ini tidak menetapkan kesesuaian desain tanpa mempertimbangkan fungsi, karakteristik pengguna, dan sumber ketidakpastian pengukuran. Subbab ini tidak membahas penilaian postur statis; evaluasi tersebut memerlukan kriteria tersendiri, termasuk ISO 11226:2000 [S3].</p>
+  <h4>Keterkaitan</h4><p>Rata-rata dan simpangan baku menjadi masukan untuk estimasi persentil pada Subbab B, tetapi hanya jika asumsi model dan mutu data dapat dipertanggungjawabkan. Untuk konteks kerja, pemilihan alat sesuai ukuran tubuh merupakan salah satu faktor ergonomi dalam Permenaker RI No. 5/2018 [S1].</p>
   </details>
 
   <details>
-  <summary><h3>B. Penerapan pencahayaan dan tata letak pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Perhitungan Nilai Persentil P5, P50, dan P95 untuk Dimensi Desain</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas estimasi persentil dan pemilihan nilai rujukan yang sesuai dengan fungsi dimensi rancangan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan tata letak secara tepat dalam rangkaian bukti dan data mengenai pencahayaan dan tata letak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pencahayaan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan pencahayaan dalam bukti dan data mengenai pencahayaan dan tata letak</li>
-    <li>Pokok tata letak pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; dimensi hitung terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pencahayaan dan tata letak dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — antropometri memakai persentil 5-95 populasi pekerja. Pembaca dikenalkan pada kosakata pokoknya — pencahayaan; tata letak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai pencahayaan dan tata letak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pencahayaan dan tata letak bertumpu pada pakem kelompok ini: penyakit akibat kerja dari pajanan berulang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pencahayaan dan tata letak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai pencahayaan dan tata letak diambil kasus yang memuat pencahayaan, lalu pencahayaan dan tata letak dikerjakan mengikuti pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pencahayaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pencahayaan dan tata letak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai pencahayaan dan tata letak. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung pencahayaan dan tata letak") dan subbab berikutnya ("Batas keabsahan dan kegagalan model pencahayaan dan tata letak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung pencahayaan dan tata letak" sebagai bekal masuk; tanpa bekal itu, pencahayaan dan tata letak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model pencahayaan dan tata letak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai pencahayaan dan tata letak dengan pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pencahayaan dan tata letak, kekeliruan khas pembaca adalah tertukar antara pencahayaan dan tata letak, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Peserta mampu menghitung persentil berdasarkan data atau model normal dan menjelaskan arti P5, P50, serta P95 dalam populasi rujukan. Pemilihan dimensi tubuh untuk rancangan harus menggunakan definisi pengukuran yang seragam sesuai ISO 7250-1:2017 [S2].</p>
+  <h4>Poin bahasan</h4><p>Bahas persentil empiris, estimasi parametrik, kuantil normal, populasi rujukan, dan perbedaan antara nilai persentil dengan persentase pengguna yang pasti terakomodasi. Tekankan bahwa P50 adalah median pada distribusi simetris, sedangkan satu dimensi P5 tidak mewakili orang yang berada pada P5 untuk seluruh dimensi tubuh.</p>
+  <h4>Definisi &amp; notasi</h4><p>P5, P50, dan P95 masing-masing menandai nilai yang sekitar 5%, 50%, dan 95% pengamatan berada pada atau di bawahnya. Untuk model normal, persentil ke-k ditaksir dengan Pk = x̄ + z<sub>k</sub>s, dengan z<sub>5</sub> sekitar −1,645, z<sub>50</sub> = 0, dan z<sub>95</sub> sekitar 1,645.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan dahulu apakah dimensi digunakan untuk jangkauan, ruang bebas, atau kecocokan; lalu pilih persentil dan arah perlindungan yang relevan. Untuk data normal, hitung Pk menggunakan rata-rata dan simpangan baku; untuk data empiris, urutkan pengamatan dan terapkan metode kuantil yang dinyatakan secara eksplisit.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika panjang lengan bawah memiliki x̄ = 74 cm dan s = 4 cm, maka P5 = 74 − 1,645(4) = 67,42 cm, P50 = 74 cm, dan P95 = 80,58 cm. Latihan: untuk x̄ = 50 cm dan s = 3 cm, hitung P5; kunci: 45,07 cm.</p>
+  <h4>Batas Cakupan</h4><p>Estimasi parametrik tidak tepat bila bentuk sebaran sangat tidak normal, sampel tidak mewakili pengguna, atau data memiliki pencilan yang belum ditelaah. Angka persentil bukan ukuran risiko cedera maupun bukti bahwa desain telah aman.</p>
+  <h4>Keterkaitan</h4><p>Hasil persentil menjadi dasar keputusan desain pada Subbab C dan perlu disesuaikan dengan pakaian atau perlengkapan pada Subbab E. Periksa pula apakah tugas menimbulkan postur statis berkepanjangan; penilaiannya berada di luar fungsi persentil dan dapat merujuk ISO 11226:2000 [S3].</p>
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model pencahayaan dan tata letak</h3></summary>
-
+  <summary><h3>C. Prinsip Desain untuk Ekstrem, Rentang Dapat Disesuaikan, dan Rata-Rata</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menghubungkan tujuan fungsi dengan pilihan pengguna ekstrem, rentang penyetelan, atau pengguna sekitar nilai tengah.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan tata letak secara tepat dalam rangkaian bukti dan data mengenai pencahayaan dan tata letak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pencahayaan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam bukti dan data mengenai pencahayaan dan tata letak</li>
-    <li>Pokok kegagalan model pencahayaan pada subbab ini</li>
-    <li>Pokok tata letak pada subbab ini</li>
-    <li>Kerangka: hierarki pengendalian: eliminasi sampai APD terakhir; kerangka kerja terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pencahayaan dan tata letak, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Istilah penyusunnya — pencahayaan; tata letak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai pencahayaan dan tata letak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pencahayaan dan tata letak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pencahayaan dan tata letak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai pencahayaan dan tata letak yang memuat pencahayaan: diketahui dan ditanyakan ditulis lebih dulu, pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian diterapkan pada pencahayaan dan tata letak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pencahayaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pencahayaan dan tata letak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai pencahayaan dan tata letak. Ruang subbab sebelumnya ("Penerapan pencahayaan dan tata letak pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait pencahayaan dan tata letak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan pencahayaan dan tata letak pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, pencahayaan dan tata letak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait pencahayaan dan tata letak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem penyakit akibat kerja dari pajanan berulang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Peserta mampu memilih strategi persentil berdasarkan konsekuensi dimensi terlalu kecil atau terlalu besar dan menilai cakupan rentang penyetelan. Pemilihan alat yang sesuai ukuran tubuh merupakan faktor ergonomi yang dicantumkan dalam Permenaker RI No. 5/2018 [S1].</p>
+  <h4>Poin bahasan</h4><p>Untuk jangkauan, pertimbangkan pengguna dengan jangkauan lebih pendek; untuk ruang bebas, pertimbangkan pengguna berdimensi tubuh lebih besar; untuk penyetelan, rancang rentang yang mencakup sebanyak mungkin pengguna sasaran. Rancangan berdasarkan rata-rata saja dapat mengecualikan pengguna di kedua sisi sebaran, sehingga perlu diperiksa terhadap fungsi dan aksesibilitas tugas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Desain ekstrem memilih nilai batas yang melindungi pengguna pada salah satu ujung distribusi, sedangkan rentang dapat disesuaikan menyediakan beberapa posisi untuk mengakomodasi variasi individu. Desain berdasarkan rata-rata menggunakan ukuran pusat sebagai acuan, tetapi tidak berarti seluruh pengguna memiliki ukuran yang dekat dengan nilai tersebut.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tetapkan dimensi yang membatasi fungsi, tentukan arah risiko ketidakcocokan, lalu pilih persentil sasaran atau batas rentang dengan menyatakan populasi rujukan. Verifikasi rentang penyetelan, ruang gerak, kemudahan pengoperasian, dan keterbatasan mekanis melalui evaluasi pengguna serta tugas aktual.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika tinggi siku duduk sasaran berkisar P5 = 38 cm hingga P95 = 51 cm, rentang penyetelan 38–51 cm mencakup 13 cm dan secara model mencakup bagian tengah 90% populasi untuk dimensi itu. Latihan: berapa lebar rentang 40–49 cm; kunci: 9 cm.</p>
+  <h4>Batas Cakupan</h4><p>Cakupan persentil pada satu dimensi tidak menjamin kecocokan seluruh dimensi atau kemudahan kerja bagi setiap pengguna. Mekanisme penyetelan tidak menghilangkan kebutuhan untuk menilai postur, beban, dan lama paparan secara terpisah.</p>
+  <h4>Keterkaitan</h4><p>Strategi ini menggunakan nilai pada Subbab B dan perlu diuji bersama kelonggaran pakaian serta perlengkapan pada Subbab E. Postur statis yang berlangsung lebih dari 4 detik dan sudut tubuh tetap memerlukan pertimbangan evaluasi ISO 11226:2000 [S3].</p>
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait pencahayaan dan tata letak</h3></summary>
-
+  <summary><h3>D. Karakteristik Data Antropometri Populasi Indonesia dan Faktor Koreksi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas representativitas data lokal, protokol pengukuran, dan penggunaan koreksi secara terbatas serta transparan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan tata letak secara tepat dalam rangkaian bukti dan data mengenai pencahayaan dan tata letak. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pencahayaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait pencahayaan dalam bukti dan data mengenai pencahayaan dan tata letak</li>
-    <li>Pokok tata letak pada subbab ini</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; dimensi hitung terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pencahayaan dan tata letak, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: antropometri memakai persentil 5-95 populasi pekerja. Pembaca dikenalkan pada kosakata pokoknya — pencahayaan; tata letak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai pencahayaan dan tata letak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyakit akibat kerja dari pajanan berulang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pencahayaan dan tata letak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pencahayaan dan tata letak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai pencahayaan dan tata letak yang memuat pencahayaan: diketahui dan ditanyakan ditulis lebih dulu, pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi diterapkan pada pencahayaan dan tata letak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pencahayaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pencahayaan dan tata letak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai pencahayaan dan tata letak dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model pencahayaan dan tata letak") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam pencahayaan dan tata letak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model pencahayaan dan tata letak" sebagai bekal masuk; tanpa bekal itu, pencahayaan dan tata letak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam pencahayaan dan tata letak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem NAB kebisingan 85 dBA untuk 8 jam kerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Peserta mampu menilai apakah sampel antropometri sesuai dengan kelompok pengguna Indonesia yang dituju dan menjelaskan sumber koreksi pengukuran. Pengukuran dimensi tubuh harus menggunakan definisi dan landmark yang dapat dibandingkan, seperti yang dijelaskan dalam ISO 7250-1:2017 [S2].</p>
+  <h4>Poin bahasan</h4><p>Uraikan variasi menurut usia, jenis kelamin, wilayah, pekerjaan, generasi, dan karakteristik sampel; jangan memperlakukan populasi Indonesia sebagai kelompok yang seragam. Dokumentasikan tanggal, alat, postur ukur, pakaian, alas kaki, pelatihan pengukur, serta kondisi pencahayaan kerja yang relevan menurut Permenaker RI No. 5/2018 [S1].</p>
+  <h4>Definisi &amp; notasi</h4><p>Faktor koreksi adalah penyesuaian yang dinyatakan untuk menjembatani perbedaan protokol, kondisi pemakaian, atau populasi, bukan konstanta universal untuk semua dimensi. Nilai terkoreksi hanya bermakna jika nilai awal, besaran koreksi, arah koreksi, satuan, dan alasan penerapannya dicatat.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun profil pengguna dan kriteria inklusi, gunakan landmark baku, lalu ukur sampel yang mencerminkan populasi sasaran dengan prosedur terdokumentasi. Terapkan penyesuaian sebagai nilai tambah atau kurang yang tervalidasi untuk konteks tertentu; jangan mencampur data populasi atau protokol berbeda tanpa analisis kesetaraan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tinggi terukur dengan sepatu adalah 168,0 cm dan ketebalan sol yang terukur 2,5 cm; perkiraan tinggi tanpa alas kaki ialah 168,0 − 2,5 = 165,5 cm, hanya jika posisi kepala dan postur ukur tetap sebanding. Latihan: jika sol 1,8 cm dan tinggi bersepatu 172,3 cm, berapa estimasi tanpa sepatu; kunci: 170,5 cm.</p>
+  <h4>Batas Cakupan</h4><p>Contoh pengurangan sol bukan faktor koreksi baku dan tidak dapat menggantikan pengukuran langsung tanpa alas kaki. Bab ini tidak menyajikan angka normatif antropometri seluruh penduduk Indonesia atau mengklaim satu sampel mewakili semua kelompok.</p>
+  <h4>Keterkaitan</h4><p>Kualitas data lokal menentukan kelayakan persentil dan cakupan desain yang dibahas pada Subbab B dan C. Ketentuan ergonomi kerja juga mencakup cara serta posisi kerja dan kesesuaian alat dengan ukuran tubuh menurut Permenaker RI No. 5/2018 [S1].</p>
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam pencahayaan dan tata letak</h3></summary>
-
+  <summary><h3>E. Pengaruh Dimensi Pakaian Kerja, Sepatu Safety, dan Helm pada Kelonggaran</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan dampak perlengkapan yang dikenakan terhadap ruang bebas, jangkauan, dan kesesuaian dimensi rancangan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan tata letak secara tepat dalam rangkaian bukti dan data mengenai pencahayaan dan tata letak. Pada akhir subbab, pembaca sanggup membedakan pencahayaan dari tata letak dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai pencahayaan dan tata letak.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam pencahayaan dalam bukti dan data mengenai pencahayaan dan tata letak</li>
-    <li>Pokok tata letak pada subbab ini</li>
-    <li>Kerangka: SMK3 menurut PP 50/2012 untuk perusahaan berisiko; kerangka kerja terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pencahayaan dan tata letak, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: antropometri memakai persentil 5-95 populasi pekerja. Pembaca dikenalkan pada kosakata pokoknya — pencahayaan; tata letak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai pencahayaan dan tata letak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pencahayaan dan tata letak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pencahayaan dan tata letak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai pencahayaan dan tata letak yang memuat pencahayaan: diketahui dan ditanyakan ditulis lebih dulu, pakem hierarki pengendalian: eliminasi sampai APD terakhir diterapkan pada pencahayaan dan tata letak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pencahayaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pencahayaan dan tata letak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai pencahayaan dan tata letak. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait pencahayaan dan tata letak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait pencahayaan dan tata letak" sebagai bekal masuk; tanpa bekal itu, pencahayaan dan tata letak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai pencahayaan dan tata letak untuk dipakai pada bab berikutnya, "Mekanisme di balik desain alat pegang". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem penyakit akibat kerja dari pajanan berulang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Peserta mampu membedakan ukuran tubuh tanpa perlengkapan dari kebutuhan ruang saat bekerja dengan pakaian, sepatu safety, atau helm. Penetapan ukuran alat dan kondisi kerja perlu mengacu pada prinsip faktor ergonomi dalam Permenaker RI No. 5/2018 [S1].</p>
+  <h4>Poin bahasan</h4><p>Bahas ketebalan pakaian, lapisan pelindung, sol sepatu, bentuk helm, dan ruang gerak yang diperlukan ketika pekerja membungkuk, berjongkok, atau melewati bukaan. Periksa pengaruhnya pada tinggi kepala, lebar tubuh, ruang kaki, jangkauan, pandangan, dan kemungkinan benturan, bukan hanya menambahkan satu kelonggaran untuk semua arah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kelonggaran adalah ruang tambahan yang dirancang di luar dimensi tubuh atau perlengkapan untuk memberi ruang bagi pemakaian dan gerakan yang diperlukan. Tambahan pakaian, sepatu, atau helm harus dinyatakan menurut arah dimensi dan kondisi penggunaan, serta tidak disamakan dengan simpangan baku populasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk ruang bebas, gunakan dimensi pengguna pada persentil besar yang sesuai, tambahkan kebutuhan perlengkapan dan gerakan pada arah yang sama, lalu uji terhadap batas fisik ruang. Untuk jangkauan, hitung dari kondisi kerja aktual dengan perlengkapan; validasi melalui uji pemakaian karena perlengkapan dapat mengubah postur dan lintasan gerak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ruang lebar paha untuk pengguna sasaran 56,0 cm memerlukan tambahan pakaian 2,0 cm dan gerak 1,5 cm, sehingga lebar rencana = 56,0 + 2,0 + 1,5 = 59,5 cm. Latihan: jika ruang kepala dasar 42 cm dan helm menambah kebutuhan 3,2 cm, berapa ruang minimum sebelum tambahan gerak; kunci: 45,2 cm.</p>
+  <h4>Batas Cakupan</h4><p>Tambahan contoh bersifat ilustratif dan bukan nilai wajib bagi semua pakaian, sepatu, helm, atau aktivitas kerja. Kelonggaran tidak menggantikan pemilihan perlengkapan pelindung yang sesuai maupun penilaian postur dan risiko kerja.</p>
+  <h4>Keterkaitan</h4><p>Kebutuhan kelonggaran harus dipadukan dengan strategi persentil serta pilihan ekstrem atau penyetelan pada Subbab B dan C. Jika perlengkapan mengubah postur statis atau posisi anggota tubuh, evaluasi postur dapat mempertimbangkan ISO 11226:2000 [S3], RULA dengan skor akhir 1–7 dan action level 1–4 [S4], atau REBA seluruh tubuh dengan skor akhir 1–15 [S5].</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 7: Mekanisme di balik desain alat pegang</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Badan yang Nyaman: Antropometri dan Desain Tempat Kerja" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui pengertian desain alat pegang dan kedudukannya dalam bab ini; Mekanisme desain alat pegang langkah demi langkah; Penerapan desain alat pegang pada kasus nyata; Pertanyaan terbuka terkait desain alat pegang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik desain alat pegang sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian desain alat pegang dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan desain alat pegang secara tepat dalam rangkaian mekanisme di balik desain alat pegang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok desain alat pegang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian desain alat pegang dalam mekanisme di balik desain alat pegang</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; dimensi hitung terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah desain alat pegang, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: hierarki pengendalian: eliminasi sampai APD terakhir. Istilah penyusunnya — desain alat pegang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik desain alat pegang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks desain alat pegang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada desain alat pegang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik desain alat pegang yang memuat desain alat pegang: diketahui dan ditanyakan ditulis lebih dulu, pakem NAB kebisingan 85 dBA untuk 8 jam kerja diterapkan pada desain alat pegang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada desain alat pegang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada desain alat pegang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik desain alat pegang dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme desain alat pegang langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, desain alat pegang meletakkan bekal bagi seluruh rangkaian mekanisme di balik desain alat pegang. Ke depan, hasilnya diteruskan ke "Mekanisme desain alat pegang langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme desain alat pegang langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan desain alat pegang secara tepat dalam rangkaian mekanisme di balik desain alat pegang. Pada akhir subbab, pembaca sanggup membedakan desain alat pegang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik desain alat pegang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme desain alat pegang langkah demi langkah dalam mekanisme di balik desain alat pegang</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; kerangka kerja terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah desain alat pegang, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: NAB kebisingan 85 dBA untuk 8 jam kerja. Unsur istilah yang menyusunnya (desain alat pegang) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik desain alat pegang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: hierarki pengendalian: eliminasi sampai APD terakhir. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks desain alat pegang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada desain alat pegang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik desain alat pegang yang memuat desain alat pegang: diketahui dan ditanyakan ditulis lebih dulu, pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi diterapkan pada desain alat pegang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada desain alat pegang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada desain alat pegang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik desain alat pegang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian desain alat pegang dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan desain alat pegang pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian desain alat pegang dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, desain alat pegang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan desain alat pegang pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem penyakit akibat kerja dari pajanan berulang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada desain alat pegang ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hierarki pengendalian: eliminasi sampai APD terakhir); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan desain alat pegang pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan desain alat pegang secara tepat dalam rangkaian mekanisme di balik desain alat pegang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai desain alat pegang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan desain alat pegang pada kasus nyata dalam mekanisme di balik desain alat pegang</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; dimensi hitung terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti desain alat pegang sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: antropometri memakai persentil 5-95 populasi pekerja. Istilah penyusunnya — desain alat pegang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik desain alat pegang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur desain alat pegang diringkas oleh pakem kelompok berikut: hierarki pengendalian: eliminasi sampai APD terakhir. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi desain alat pegang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus desain alat pegang dari awal sampai akhir: rumusan soal, penerapan pakem NAB kebisingan 85 dBA untuk 8 jam kerja pada desain alat pegang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data desain alat pegang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang desain alat pegang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik desain alat pegang. Ruang subbab sebelumnya ("Mekanisme desain alat pegang langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait desain alat pegang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme desain alat pegang langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, desain alat pegang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait desain alat pegang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil desain alat pegang sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada desain alat pegang rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik desain alat pegang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem hierarki pengendalian: eliminasi sampai APD terakhir, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait desain alat pegang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan desain alat pegang secara tepat dalam rangkaian mekanisme di balik desain alat pegang. Pada akhir subbab, pembaca sanggup membedakan desain alat pegang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik desain alat pegang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait desain alat pegang dalam mekanisme di balik desain alat pegang</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; dimensi hitung terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti desain alat pegang sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Pembaca dikenalkan pada kosakata pokoknya — desain alat pegang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik desain alat pegang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur desain alat pegang diringkas oleh pakem kelompok berikut: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi desain alat pegang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus desain alat pegang dari awal sampai akhir: rumusan soal, penerapan pakem hierarki pengendalian: eliminasi sampai APD terakhir pada desain alat pegang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data desain alat pegang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang desain alat pegang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik desain alat pegang. Ruang subbab sebelumnya ("Penerapan desain alat pegang pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang desain alat pegang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan desain alat pegang pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, desain alat pegang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang desain alat pegang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil desain alat pegang sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang desain alat pegang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan desain alat pegang secara tepat dalam rangkaian mekanisme di balik desain alat pegang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok desain alat pegang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang desain alat pegang dalam mekanisme di balik desain alat pegang</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; kerangka kerja terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah desain alat pegang, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Unsur istilah yang menyusunnya (desain alat pegang) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik desain alat pegang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks desain alat pegang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada desain alat pegang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik desain alat pegang yang memuat desain alat pegang: diketahui dan ditanyakan ditulis lebih dulu, pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi diterapkan pada desain alat pegang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada desain alat pegang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada desain alat pegang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik desain alat pegang. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait desain alat pegang") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan desain alat pegang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait desain alat pegang" sebagai bekal masuk; tanpa bekal itu, desain alat pegang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan desain alat pegang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem hierarki pengendalian: eliminasi sampai APD terakhir dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan desain alat pegang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan desain alat pegang secara tepat dalam rangkaian mekanisme di balik desain alat pegang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai desain alat pegang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan desain alat pegang dalam mekanisme di balik desain alat pegang</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; kerangka kerja terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah desain alat pegang, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Unsur istilah yang menyusunnya (desain alat pegang) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik desain alat pegang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: antropometri memakai persentil 5-95 populasi pekerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks desain alat pegang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada desain alat pegang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik desain alat pegang yang memuat desain alat pegang: diketahui dan ditanyakan ditulis lebih dulu, pakem penyakit akibat kerja dari pajanan berulang diterapkan pada desain alat pegang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada desain alat pegang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada desain alat pegang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik desain alat pegang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang desain alat pegang") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam desain alat pegang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang desain alat pegang" sebagai bekal masuk; tanpa bekal itu, desain alat pegang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam desain alat pegang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada desain alat pegang ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (antropometri memakai persentil 5-95 populasi pekerja); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam desain alat pegang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan desain alat pegang secara tepat dalam rangkaian mekanisme di balik desain alat pegang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok desain alat pegang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam desain alat pegang dalam mekanisme di balik desain alat pegang</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; dimensi hitung terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti desain alat pegang sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: hierarki pengendalian: eliminasi sampai APD terakhir. Unsur istilah yang menyusunnya (desain alat pegang) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik desain alat pegang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur desain alat pegang diringkas oleh pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi desain alat pegang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus desain alat pegang dari awal sampai akhir: rumusan soal, penerapan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi pada desain alat pegang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data desain alat pegang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang desain alat pegang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik desain alat pegang. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan desain alat pegang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan desain alat pegang" sebagai bekal masuk; tanpa bekal itu, desain alat pegang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik desain alat pegang untuk dipakai pada bab berikutnya, "Teknik analisis terkait workstation duduk/berdiri". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem antropometri memakai persentil 5-95 populasi pekerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil desain alat pegang sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h2>Bab 3: Prosedur Pengukuran Dimensi Tubuh sesuai ISO 7250-1</h2></summary>
+<p><strong>Catatan:</strong> Bab ini merangkum prosedur pengukuran dimensi tubuh yang relevan untuk perancangan teknologi dan evaluasi ergonomi fisik. Pengukuran lapangan perlu mengikuti protokol studi yang ditetapkan serta ketentuan keselamatan dan privasi peserta.</p>
+
+<details>
+<summary><h3>A. Landmark Anatomis dan Titik Acuan Pengukuran sesuai ISO 7250-1:2017</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menetapkan titik acuan anatomis dan orientasi tubuh sebelum pengukuran.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan penggunaan landmark yang konsisten agar pengukur dan pencatat menerapkan definisi dimensi tubuh yang sama. ISO 7250-1:2017 menjadi acuan definisi dan landmark antropometri untuk desain teknologi [S2].</p>
+<h4>Poin bahasan</h4><p>Landmark adalah titik atau bidang anatomis yang dapat dikenali dan digunakan untuk menentukan batas dimensi, misalnya puncak kepala, dasar kaki, titik bahu, siku, serta lipatan popliteal. Sebelum mengukur, jelaskan prosedur kepada peserta, minta persetujuan, dan tandai landmark secara ringan bila diperlukan tanpa menekan jaringan lunak.</p>
+<h4>Definisi &amp; notasi</h4><p>Dimensi tubuh adalah jarak linear, tinggi, lebar, atau kedalaman antara acuan anatomis tertentu dengan orientasi dan postur yang ditetapkan; satuan baku pencatatan adalah milimeter atau sentimeter. Gunakan notasi <em>H</em> untuk tinggi, <em>W</em> untuk lebar, <em>L</em> untuk panjang, dan indeks yang menerangkan dimensi, seperti <em>H</em><sub>mata</sub>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tetapkan bidang acuan, sisi tubuh yang diukur, postur, instrumen, dan definisi titik akhir sebelum pengumpulan data; jangan mengganti definisi di tengah survei. Posisikan peserta sesuai protokol, temukan landmark dengan palpasi yang wajar dan persetujuan, letakkan alat pada titik acuan tanpa menekan berlebihan, lalu baca skala pada sudut pandang tegak lurus.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: bila jarak vertikal dari bidang pijakan ke puncak kepala terbaca 1.684 mm, catat tinggi badan sebagai 168,4 cm dan nyatakan postur berdiri serta satuannya. Latihan: hasil baca tinggi 1.712 mm, berapa sentimeter? Kunci: 171,2 cm.</p>
+<h4>Batas Cakupan</h4><p>Bagian ini tidak menggantikan naskah standar ISO, pelatihan palpasi, atau penilaian klinis struktur tubuh. Variasi definisi pada protokol lokal harus didokumentasikan dan tidak boleh dilaporkan seolah-olah identik dengan definisi standar.</p>
+<h4>Keterkaitan</h4><p>Landmark yang konsisten menjadi prasyarat pemilihan dan penempatan instrumen pada subbab B serta pengukuran berdiri dan duduk pada subbab C dan D. Penyimpangan titik acuan dapat menghasilkan bias sistematis yang tidak hilang hanya dengan mengulang pembacaan.</p>
 </details>
 
 <details>
-<summary><h2>Bab 8: Teknik analisis terkait workstation duduk/berdiri</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Badan yang Nyaman: Antropometri dan Desain Tempat Kerja" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui mekanisme workstation duduk/berdiri langkah demi langkah; Batas keabsahan dan kegagalan model workstation duduk/berdiri; Pertanyaan terbuka terkait workstation duduk/berdiri; Sejarah singkat pemahaman tentang workstation duduk/berdiri. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait workstation duduk/berdiri sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mekanisme workstation duduk/berdiri langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan workstation duduk/berdiri secara tepat dalam rangkaian teknik analisis terkait workstation duduk/berdiri. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai workstation duduk/berdiri — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme workstation duduk/berdiri langkah demi langkah dalam teknik analisis terkait workstation duduk/berdiri</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; dimensi hitung terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: workstation duduk/berdiri dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Unsur istilah yang menyusunnya (workstation duduk/berdiri) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait workstation duduk/berdiri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada workstation duduk/berdiri bertumpu pada pakem kelompok ini: antropometri memakai persentil 5-95 populasi pekerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal workstation duduk/berdiri dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait workstation duduk/berdiri diambil kasus yang memuat workstation duduk/berdiri, lalu workstation duduk/berdiri dikerjakan mengikuti pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data workstation duduk/berdiri dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga workstation duduk/berdiri harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait workstation duduk/berdiri dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model workstation duduk/berdiri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, workstation duduk/berdiri meletakkan bekal bagi seluruh rangkaian teknik analisis terkait workstation duduk/berdiri. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model workstation duduk/berdiri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan teknik analisis terkait workstation duduk/berdiri dengan pakem hierarki pengendalian: eliminasi sampai APD terakhir; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada workstation duduk/berdiri, kekeliruan khas pembaca adalah tertukar antara workstation duduk/berdiri dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model workstation duduk/berdiri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan workstation duduk/berdiri secara tepat dalam rangkaian teknik analisis terkait workstation duduk/berdiri. Pada akhir subbab, pembaca sanggup membedakan workstation duduk/berdiri dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait workstation duduk/berdiri.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam teknik analisis terkait workstation duduk/berdiri</li>
-    <li>Pokok kegagalan model workstation duduk/berdiri pada subbab ini</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; kerangka kerja terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti workstation duduk/berdiri sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Istilah penyusunnya — workstation duduk/berdiri — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait workstation duduk/berdiri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur workstation duduk/berdiri diringkas oleh pakem kelompok berikut: antropometri memakai persentil 5-95 populasi pekerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi workstation duduk/berdiri pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus workstation duduk/berdiri dari awal sampai akhir: rumusan soal, penerapan pakem NAB kebisingan 85 dBA untuk 8 jam kerja pada workstation duduk/berdiri, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data workstation duduk/berdiri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang workstation duduk/berdiri dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait workstation duduk/berdiri. Ruang subbab sebelumnya ("Mekanisme workstation duduk/berdiri langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait workstation duduk/berdiri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme workstation duduk/berdiri langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, workstation duduk/berdiri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait workstation duduk/berdiri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem hierarki pengendalian: eliminasi sampai APD terakhir; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil workstation duduk/berdiri sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pertanyaan terbuka terkait workstation duduk/berdiri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan workstation duduk/berdiri secara tepat dalam rangkaian teknik analisis terkait workstation duduk/berdiri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok workstation duduk/berdiri tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait workstation duduk/berdiri dalam teknik analisis terkait workstation duduk/berdiri</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; dimensi hitung terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: workstation duduk/berdiri dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — hierarki pengendalian: eliminasi sampai APD terakhir. Unsur istilah yang menyusunnya (workstation duduk/berdiri) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait workstation duduk/berdiri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada workstation duduk/berdiri bertumpu pada pakem kelompok ini: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal workstation duduk/berdiri dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait workstation duduk/berdiri diambil kasus yang memuat workstation duduk/berdiri, lalu workstation duduk/berdiri dikerjakan mengikuti pakem penyakit akibat kerja dari pajanan berulang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data workstation duduk/berdiri dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga workstation duduk/berdiri harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait workstation duduk/berdiri. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model workstation duduk/berdiri") dan subbab berikutnya ("Sejarah singkat pemahaman tentang workstation duduk/berdiri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model workstation duduk/berdiri" sebagai bekal masuk; tanpa bekal itu, workstation duduk/berdiri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang workstation duduk/berdiri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan teknik analisis terkait workstation duduk/berdiri dengan pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang workstation duduk/berdiri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan workstation duduk/berdiri secara tepat dalam rangkaian teknik analisis terkait workstation duduk/berdiri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok workstation duduk/berdiri tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang workstation duduk/berdiri dalam teknik analisis terkait workstation duduk/berdiri</li>
-    <li>Kerangka: hierarki pengendalian: eliminasi sampai APD terakhir; kerangka kerja terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: workstation duduk/berdiri dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — identifikasi bahaya dan penilaian risiko mendahului pengendalian. Pembaca dikenalkan pada kosakata pokoknya — workstation duduk/berdiri — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait workstation duduk/berdiri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada workstation duduk/berdiri bertumpu pada pakem kelompok ini: hierarki pengendalian: eliminasi sampai APD terakhir. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal workstation duduk/berdiri dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait workstation duduk/berdiri diambil kasus yang memuat workstation duduk/berdiri, lalu workstation duduk/berdiri dikerjakan mengikuti pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data workstation duduk/berdiri dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga workstation duduk/berdiri harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait workstation duduk/berdiri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait workstation duduk/berdiri") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan workstation duduk/berdiri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait workstation duduk/berdiri" sebagai bekal masuk; tanpa bekal itu, workstation duduk/berdiri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan workstation duduk/berdiri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan teknik analisis terkait workstation duduk/berdiri dengan pakem penyakit akibat kerja dari pajanan berulang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan workstation duduk/berdiri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan workstation duduk/berdiri secara tepat dalam rangkaian teknik analisis terkait workstation duduk/berdiri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok workstation duduk/berdiri tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan workstation duduk/berdiri dalam teknik analisis terkait workstation duduk/berdiri</li>
-    <li>Kerangka: hierarki pengendalian: eliminasi sampai APD terakhir; kerangka kerja terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti workstation duduk/berdiri sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: antropometri memakai persentil 5-95 populasi pekerja. Unsur istilah yang menyusunnya (workstation duduk/berdiri) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait workstation duduk/berdiri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur workstation duduk/berdiri diringkas oleh pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi workstation duduk/berdiri pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus workstation duduk/berdiri dari awal sampai akhir: rumusan soal, penerapan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian pada workstation duduk/berdiri, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data workstation duduk/berdiri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang workstation duduk/berdiri dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait workstation duduk/berdiri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang workstation duduk/berdiri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang workstation duduk/berdiri" sebagai bekal masuk; tanpa bekal itu, workstation duduk/berdiri kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait workstation duduk/berdiri untuk dipakai pada bab berikutnya, "Keterkaitan evaluasi postur pengantar (RULA/REBA) dengan bahasan lain di buku ini". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil workstation duduk/berdiri sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada workstation duduk/berdiri rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait workstation duduk/berdiri. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem NAB kebisingan 85 dBA untuk 8 jam kerja, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<summary><h3>B. Instrumen Pengukuran: Antropometer, Kaliper, dan Pita Ukur Non-Elastis</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan pemilihan, pemeriksaan, dan penggunaan instrumen antropometri dasar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan instrumen sesuai dengan jenis dimensi, rentang ukur, dan ketelitian yang diperlukan agar pembacaan dapat diulang. Kesesuaian alat dengan ukuran tubuh merupakan salah satu pertimbangan ergonomi dalam lingkungan kerja [S1].</p>
+<h4>Poin bahasan</h4><p>Antropometer digunakan untuk tinggi dan jarak linear tubuh dengan batang atau segmen yang dapat diatur; kaliper digunakan untuk lebar atau kedalaman antara dua bidang acuan. Pita ukur non-elastis sesuai untuk keliling atau lintasan permukaan, tetapi bukan pengganti alat ukur tinggi linear bila definisi dimensinya memerlukan garis lurus.</p>
+<h4>Definisi &amp; notasi</h4><p>Resolusi adalah perubahan terkecil yang dapat ditampilkan atau dibaca, sedangkan kesalahan ukur adalah selisih hasil ukur terhadap nilai acuan yang relevan. Catat kode alat, satuan, resolusi, tanggal pemeriksaan, dan identitas pengukur bersama data dimensi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa kelurusan, kondisi ujung kontak, gerak geser, nol skala, dan keterbacaan sebelum sesi; verifikasi alat menggunakan batang atau ukuran acuan yang diketahui pada beberapa titik rentang. Posisikan alat sejajar dengan arah dimensi, pastikan kontak ringan dan stabil, baca tanpa paralaks, lalu bersihkan dan simpan sesuai petunjuk produsen.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: batang acuan 500 mm terbaca 501 mm, sehingga selisih pemeriksaan adalah +1 mm dan alat perlu dibandingkan dengan toleransi protokol sebelum dipakai. Latihan: batang 300 mm terbaca 299 mm, berapa selisihnya? Kunci: -1 mm.</p>
+<h4>Batas Cakupan</h4><p>Pemeriksaan lapangan yang dijelaskan bukan sertifikasi kalibrasi laboratorium dan tidak menetapkan toleransi universal untuk semua instrumen. Gunakan spesifikasi pabrikan, prosedur mutu survei, dan persyaratan institusi untuk menentukan batas penerimaan.</p>
+<h4>Keterkaitan</h4><p>Instrumen yang tepat membantu menerapkan landmark pada subbab A serta mengurangi variasi pembacaan pada dimensi berdiri dan duduk. Rekaman alat dan pemeriksaan berkala mendukung penelusuran hasil ketika data diverifikasi pada subbab E.</p>
 </details>
 
 <details>
-<summary><h2>Bab 9: Keterkaitan evaluasi postur pengantar (RULA/REBA) dengan bahasan lain di buku ini</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Badan yang Nyaman: Antropometri dan Desain Tempat Kerja" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui pengertian evaluasi postur pengantar (RULA/REBA) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar evaluasi postur pengantar (RULA/REBA); Mekanisme evaluasi postur pengantar (RULA/REBA) langkah demi langkah; Bukti, data, dan contoh pendukung evaluasi postur pengantar (RULA/REBA). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan evaluasi postur pengantar (RULA/REBA) dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian evaluasi postur pengantar (RULA/REBA) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan evaluasi postur pengantar (RULA/REBA) secara tepat dalam rangkaian keterkaitan evaluasi postur pengantar (RULA/REBA) dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan evaluasi postur pengantar (RULA/REBA) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan evaluasi postur pengantar (RULA/REBA) dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian evaluasi postur pengantar (RULA/REBA) dalam keterkaitan evaluasi postur pengantar (RULA/REBA) dengan bahasan lain di buku ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; kerangka kerja terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: evaluasi postur pengantar (RULA/REBA) dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — identifikasi bahaya dan penilaian risiko mendahului pengendalian. Pembaca dikenalkan pada kosakata pokoknya — evaluasi postur pengantar (RULA/REBA) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan evaluasi postur pengantar (RULA/REBA) dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada evaluasi postur pengantar (RULA/REBA) bertumpu pada pakem kelompok ini: hierarki pengendalian: eliminasi sampai APD terakhir. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal evaluasi postur pengantar (RULA/REBA) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan evaluasi postur pengantar (RULA/REBA) dengan bahasan lain di buku ini diambil kasus yang memuat evaluasi postur pengantar (RULA/REBA), lalu evaluasi postur pengantar (RULA/REBA) dikerjakan mengikuti pakem penyakit akibat kerja dari pajanan berulang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data evaluasi postur pengantar (RULA/REBA) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga evaluasi postur pengantar (RULA/REBA) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan evaluasi postur pengantar (RULA/REBA) dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar evaluasi postur pengantar (RULA/REBA)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, evaluasi postur pengantar (RULA/REBA) meletakkan bekal bagi seluruh rangkaian keterkaitan evaluasi postur pengantar (RULA/REBA) dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar evaluasi postur pengantar (RULA/REBA)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan keterkaitan evaluasi postur pengantar (RULA/REBA) dengan bahasan lain di buku ini dengan pakem NAB kebisingan 85 dBA untuk 8 jam kerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar evaluasi postur pengantar (RULA/REBA)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan evaluasi postur pengantar (RULA/REBA) secara tepat dalam rangkaian keterkaitan evaluasi postur pengantar (RULA/REBA) dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok evaluasi postur pengantar (RULA/REBA) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam keterkaitan evaluasi postur pengantar (RULA/REBA) dengan bahasan lain di buku ini</li>
-    <li>Pokok hubungan dasar evaluasi postur pengantar (RULA/REBA) pada subbab ini</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; kerangka kerja terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah evaluasi postur pengantar (RULA/REBA), dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: penyakit akibat kerja dari pajanan berulang. Istilah penyusunnya — evaluasi postur pengantar (RULA/REBA) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan evaluasi postur pengantar (RULA/REBA) dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: antropometri memakai persentil 5-95 populasi pekerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks evaluasi postur pengantar (RULA/REBA).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada evaluasi postur pengantar (RULA/REBA), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan evaluasi postur pengantar (RULA/REBA) dengan bahasan lain di buku ini yang memuat evaluasi postur pengantar (RULA/REBA): diketahui dan ditanyakan ditulis lebih dulu, pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian diterapkan pada evaluasi postur pengantar (RULA/REBA) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada evaluasi postur pengantar (RULA/REBA) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada evaluasi postur pengantar (RULA/REBA), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan evaluasi postur pengantar (RULA/REBA) dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian evaluasi postur pengantar (RULA/REBA) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme evaluasi postur pengantar (RULA/REBA) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian evaluasi postur pengantar (RULA/REBA) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, evaluasi postur pengantar (RULA/REBA) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme evaluasi postur pengantar (RULA/REBA) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada evaluasi postur pengantar (RULA/REBA) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (antropometri memakai persentil 5-95 populasi pekerja); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mekanisme evaluasi postur pengantar (RULA/REBA) langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan evaluasi postur pengantar (RULA/REBA) secara tepat dalam rangkaian keterkaitan evaluasi postur pengantar (RULA/REBA) dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil evaluasi postur pengantar (RULA/REBA) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme evaluasi postur pengantar (RULA/REBA) langkah demi langkah dalam keterkaitan evaluasi postur pengantar (RULA/REBA) dengan bahasan lain di buku ini</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; dimensi hitung terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah evaluasi postur pengantar (RULA/REBA), dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: hierarki pengendalian: eliminasi sampai APD terakhir. Unsur istilah yang menyusunnya (evaluasi postur pengantar (RULA/REBA)) diurai lebih dulu, sebab kekeliruan pada keterkaitan evaluasi postur pengantar (RULA/REBA) dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: antropometri memakai persentil 5-95 populasi pekerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks evaluasi postur pengantar (RULA/REBA).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada evaluasi postur pengantar (RULA/REBA), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan evaluasi postur pengantar (RULA/REBA) dengan bahasan lain di buku ini yang memuat evaluasi postur pengantar (RULA/REBA): diketahui dan ditanyakan ditulis lebih dulu, pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian diterapkan pada evaluasi postur pengantar (RULA/REBA) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada evaluasi postur pengantar (RULA/REBA) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada evaluasi postur pengantar (RULA/REBA), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan evaluasi postur pengantar (RULA/REBA) dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar evaluasi postur pengantar (RULA/REBA)") dan subbab berikutnya ("Bukti, data, dan contoh pendukung evaluasi postur pengantar (RULA/REBA)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar evaluasi postur pengantar (RULA/REBA)" sebagai bekal masuk; tanpa bekal itu, evaluasi postur pengantar (RULA/REBA) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung evaluasi postur pengantar (RULA/REBA)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada evaluasi postur pengantar (RULA/REBA) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (antropometri memakai persentil 5-95 populasi pekerja); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung evaluasi postur pengantar (RULA/REBA)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan evaluasi postur pengantar (RULA/REBA) secara tepat dalam rangkaian keterkaitan evaluasi postur pengantar (RULA/REBA) dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil evaluasi postur pengantar (RULA/REBA) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam keterkaitan evaluasi postur pengantar (RULA/REBA) dengan bahasan lain di buku ini</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung evaluasi postur pengantar (RULA/REBA) pada subbab ini</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; dimensi hitung terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah evaluasi postur pengantar (RULA/REBA), dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: hierarki pengendalian: eliminasi sampai APD terakhir. Unsur istilah yang menyusunnya (evaluasi postur pengantar (RULA/REBA)) diurai lebih dulu, sebab kekeliruan pada keterkaitan evaluasi postur pengantar (RULA/REBA) dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: antropometri memakai persentil 5-95 populasi pekerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks evaluasi postur pengantar (RULA/REBA).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada evaluasi postur pengantar (RULA/REBA), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan evaluasi postur pengantar (RULA/REBA) dengan bahasan lain di buku ini yang memuat evaluasi postur pengantar (RULA/REBA): diketahui dan ditanyakan ditulis lebih dulu, pakem NAB kebisingan 85 dBA untuk 8 jam kerja diterapkan pada evaluasi postur pengantar (RULA/REBA) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada evaluasi postur pengantar (RULA/REBA) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada evaluasi postur pengantar (RULA/REBA), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan evaluasi postur pengantar (RULA/REBA) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Mekanisme evaluasi postur pengantar (RULA/REBA) langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai evaluasi postur pengantar (RULA/REBA)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme evaluasi postur pengantar (RULA/REBA) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, evaluasi postur pengantar (RULA/REBA) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai evaluasi postur pengantar (RULA/REBA)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai evaluasi postur pengantar (RULA/REBA)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan evaluasi postur pengantar (RULA/REBA) secara tepat dalam rangkaian keterkaitan evaluasi postur pengantar (RULA/REBA) dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan evaluasi postur pengantar (RULA/REBA) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan evaluasi postur pengantar (RULA/REBA) dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai evaluasi postur pengantar (RULA/REBA) dalam keterkaitan evaluasi postur pengantar (RULA/REBA) dengan bahasan lain di buku ini</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; dimensi hitung terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: evaluasi postur pengantar (RULA/REBA) dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — NAB kebisingan 85 dBA untuk 8 jam kerja. Unsur istilah yang menyusunnya (evaluasi postur pengantar (RULA/REBA)) diurai lebih dulu, sebab kekeliruan pada keterkaitan evaluasi postur pengantar (RULA/REBA) dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada evaluasi postur pengantar (RULA/REBA) bertumpu pada pakem kelompok ini: penyakit akibat kerja dari pajanan berulang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal evaluasi postur pengantar (RULA/REBA) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan evaluasi postur pengantar (RULA/REBA) dengan bahasan lain di buku ini diambil kasus yang memuat evaluasi postur pengantar (RULA/REBA), lalu evaluasi postur pengantar (RULA/REBA) dikerjakan mengikuti pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data evaluasi postur pengantar (RULA/REBA) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga evaluasi postur pengantar (RULA/REBA) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan evaluasi postur pengantar (RULA/REBA) dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung evaluasi postur pengantar (RULA/REBA)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang evaluasi postur pengantar (RULA/REBA)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung evaluasi postur pengantar (RULA/REBA)" sebagai bekal masuk; tanpa bekal itu, evaluasi postur pengantar (RULA/REBA) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang evaluasi postur pengantar (RULA/REBA)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan keterkaitan evaluasi postur pengantar (RULA/REBA) dengan bahasan lain di buku ini dengan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada evaluasi postur pengantar (RULA/REBA), kekeliruan khas pembaca adalah tertukar antara evaluasi postur pengantar (RULA/REBA) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang evaluasi postur pengantar (RULA/REBA)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan evaluasi postur pengantar (RULA/REBA) secara tepat dalam rangkaian keterkaitan evaluasi postur pengantar (RULA/REBA) dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok evaluasi postur pengantar (RULA/REBA) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang evaluasi postur pengantar (RULA/REBA) dalam keterkaitan evaluasi postur pengantar (RULA/REBA) dengan bahasan lain di buku ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; dimensi hitung terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti evaluasi postur pengantar (RULA/REBA) sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Pembaca dikenalkan pada kosakata pokoknya — evaluasi postur pengantar (RULA/REBA) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan evaluasi postur pengantar (RULA/REBA) dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur evaluasi postur pengantar (RULA/REBA) diringkas oleh pakem kelompok berikut: hierarki pengendalian: eliminasi sampai APD terakhir. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi evaluasi postur pengantar (RULA/REBA) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus evaluasi postur pengantar (RULA/REBA) dari awal sampai akhir: rumusan soal, penerapan pakem antropometri memakai persentil 5-95 populasi pekerja pada evaluasi postur pengantar (RULA/REBA), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data evaluasi postur pengantar (RULA/REBA) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang evaluasi postur pengantar (RULA/REBA) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan evaluasi postur pengantar (RULA/REBA) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai evaluasi postur pengantar (RULA/REBA)") dan subbab berikutnya ("Sintesis sementara mengenai evaluasi postur pengantar (RULA/REBA)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai evaluasi postur pengantar (RULA/REBA)" sebagai bekal masuk; tanpa bekal itu, evaluasi postur pengantar (RULA/REBA) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai evaluasi postur pengantar (RULA/REBA)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil evaluasi postur pengantar (RULA/REBA) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai evaluasi postur pengantar (RULA/REBA)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan evaluasi postur pengantar (RULA/REBA) secara tepat dalam rangkaian keterkaitan evaluasi postur pengantar (RULA/REBA) dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok evaluasi postur pengantar (RULA/REBA) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai evaluasi postur pengantar (RULA/REBA) dalam keterkaitan evaluasi postur pengantar (RULA/REBA) dengan bahasan lain di buku ini</li>
-    <li>Kerangka: SMK3 menurut PP 50/2012 untuk perusahaan berisiko; kerangka kerja terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti evaluasi postur pengantar (RULA/REBA) sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Istilah penyusunnya — evaluasi postur pengantar (RULA/REBA) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan evaluasi postur pengantar (RULA/REBA) dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur evaluasi postur pengantar (RULA/REBA) diringkas oleh pakem kelompok berikut: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi evaluasi postur pengantar (RULA/REBA) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus evaluasi postur pengantar (RULA/REBA) dari awal sampai akhir: rumusan soal, penerapan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi pada evaluasi postur pengantar (RULA/REBA), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data evaluasi postur pengantar (RULA/REBA) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang evaluasi postur pengantar (RULA/REBA) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan evaluasi postur pengantar (RULA/REBA) dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang evaluasi postur pengantar (RULA/REBA)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang evaluasi postur pengantar (RULA/REBA)" sebagai bekal masuk; tanpa bekal itu, evaluasi postur pengantar (RULA/REBA) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan evaluasi postur pengantar (RULA/REBA) dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang pencahayaan dan tata letak". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem antropometri memakai persentil 5-95 populasi pekerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil evaluasi postur pengantar (RULA/REBA) sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h3>C. Pengukuran Dimensi Posisi Berdiri: Tinggi Badan, Mata, Bahu, dan Siku</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini merangkum pengukuran empat tinggi tubuh dalam postur berdiri yang distandardisasi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengarahkan pengukuran tinggi badan, mata, bahu, dan siku dengan postur serta titik acuan yang tercatat konsisten. Data dimensi tubuh membantu menilai kesesuaian alat dan cara kerja terhadap ukuran tubuh pekerja sebagaimana perhatian faktor ergonomi dalam peraturan [S1], dengan definisi dimensi merujuk ISO 7250-1:2017 [S2].</p>
+<h4>Poin bahasan</h4><p>Peserta berdiri tegak dengan berat terbagi wajar pada kedua kaki, bahu rileks, dan kepala pada orientasi yang ditentukan protokol; tumit berada pada bidang pijakan. Ukur tinggi badan dari bidang pijakan ke puncak kepala, tinggi mata ke titik mata yang ditetapkan, tinggi bahu ke landmark bahu, dan tinggi siku ke titik siku, sambil membedakan tinggi anatomis dari tinggi permukaan kerja.</p>
+<h4>Definisi &amp; notasi</h4><p>Gunakan <em>H</em><sub>tubuh</sub>, <em>H</em><sub>mata</sub>, <em>H</em><sub>bahu</sub>, dan <em>H</em><sub>siku</sub> untuk tinggi vertikal masing-masing dari bidang pijakan ke landmark yang didefinisikan protokol. Catat alas kaki, posisi kepala, sisi tubuh, waktu pengukuran, serta apakah hasil diambil tanpa alas kaki; jangan mencampur kondisi dalam satu variabel.</p>
+<h4>Rumus &amp; prosedur</h4><p>Atur antropometer vertikal dan stabil, minta peserta mengambil postur yang telah dijelaskan, lalu turunkan batang atau kepala geser hingga menyentuh landmark secara ringan. Baca setiap dimensi dalam satuan yang sama, ulangi bila posisi berubah atau pembacaan meragukan, dan jangan menghitung tinggi bahu atau siku dari tinggi badan tanpa pengukuran langsung.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pembacaan tinggi mata 1.568 mm dan tinggi bahu 1.412 mm menghasilkan selisih vertikal 156 mm; selisih ini hanya berlaku untuk peserta dan kondisi ukur tersebut. Latihan: tinggi siku 1.035 mm dan tinggi mata 1.575 mm, berapa selisihnya? Kunci: 540 mm.</p>
+<h4>Batas Cakupan</h4><p>Dimensi berdiri tidak dengan sendirinya menentukan jangkauan fungsional, sudut sendi, atau tinggi meja yang sesuai. Analisis postur statis dan lama mempertahankan postur memerlukan evaluasi tersendiri, termasuk prinsip evaluasi postur ISO 11226:2000 [S3].</p>
+<h4>Keterkaitan</h4><p>Hasil berdiri dapat digunakan bersama data posisi duduk untuk membandingkan kebutuhan desain bagi beragam postur kerja. Penilaian risiko postur dengan RULA atau REBA merupakan metode observasi terpisah dan tidak dapat digantikan oleh data antropometri saja [S4][S5].</p>
 </details>
 
 <details>
-<summary><h2>Bab 10: Sejarah perkembangan pemahaman tentang pencahayaan dan tata letak</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Badan yang Nyaman: Antropometri dan Desain Tempat Kerja" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui pengertian pencahayaan dan tata letak dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar pencahayaan dan tata letak; Bukti, data, dan contoh pendukung pencahayaan dan tata letak; Penerapan pencahayaan dan tata letak pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang pencahayaan dan tata letak sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian pencahayaan dan tata letak dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan tata letak secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang pencahayaan dan tata letak. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pencahayaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian pencahayaan dalam sejarah perkembangan pemahaman tentang pencahayaan dan tata letak</li>
-    <li>Pokok tata letak pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; kerangka kerja terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pencahayaan dan tata letak, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Istilah penyusunnya — pencahayaan; tata letak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang pencahayaan dan tata letak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: antropometri memakai persentil 5-95 populasi pekerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pencahayaan dan tata letak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pencahayaan dan tata letak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang pencahayaan dan tata letak yang memuat pencahayaan: diketahui dan ditanyakan ditulis lebih dulu, pakem hierarki pengendalian: eliminasi sampai APD terakhir diterapkan pada pencahayaan dan tata letak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pencahayaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pencahayaan dan tata letak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang pencahayaan dan tata letak. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar pencahayaan dan tata letak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pencahayaan dan tata letak meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang pencahayaan dan tata letak. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar pencahayaan dan tata letak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem NAB kebisingan 85 dBA untuk 8 jam kerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar pencahayaan dan tata letak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan tata letak secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang pencahayaan dan tata letak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pencahayaan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang pencahayaan dan tata letak</li>
-    <li>Pokok hubungan dasar pencahayaan pada subbab ini</li>
-    <li>Pokok tata letak pada subbab ini</li>
-    <li>Kerangka: SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dimensi hitung terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pencahayaan dan tata letak sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: hierarki pengendalian: eliminasi sampai APD terakhir. Istilah penyusunnya — pencahayaan; tata letak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang pencahayaan dan tata letak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pencahayaan dan tata letak diringkas oleh pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pencahayaan dan tata letak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pencahayaan dari awal sampai akhir: rumusan soal, penerapan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi pada pencahayaan dan tata letak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pencahayaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pencahayaan dan tata letak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang pencahayaan dan tata letak dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian pencahayaan dan tata letak dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung pencahayaan dan tata letak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian pencahayaan dan tata letak dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, pencahayaan dan tata letak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung pencahayaan dan tata letak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem penyakit akibat kerja dari pajanan berulang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pencahayaan dan tata letak sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pencahayaan dan tata letak rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang pencahayaan dan tata letak. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem NAB kebisingan 85 dBA untuk 8 jam kerja, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung pencahayaan dan tata letak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan tata letak secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang pencahayaan dan tata letak. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pencahayaan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang pencahayaan dan tata letak</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung pencahayaan pada subbab ini</li>
-    <li>Kerangka: hierarki pengendalian: eliminasi sampai APD terakhir; dimensi hitung terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pencahayaan dan tata letak sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: antropometri memakai persentil 5-95 populasi pekerja. Unsur istilah yang menyusunnya (pencahayaan; tata letak) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang pencahayaan dan tata letak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pencahayaan dan tata letak diringkas oleh pakem kelompok berikut: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pencahayaan dan tata letak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pencahayaan dari awal sampai akhir: rumusan soal, penerapan pakem hierarki pengendalian: eliminasi sampai APD terakhir pada pencahayaan dan tata letak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pencahayaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pencahayaan dan tata letak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang pencahayaan dan tata letak. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar pencahayaan dan tata letak") dan subbab berikutnya ("Penerapan pencahayaan dan tata letak pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar pencahayaan dan tata letak" sebagai bekal masuk; tanpa bekal itu, pencahayaan dan tata letak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan pencahayaan dan tata letak pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pencahayaan dan tata letak sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan pencahayaan dan tata letak pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan tata letak secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang pencahayaan dan tata letak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pencahayaan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan pencahayaan dalam sejarah perkembangan pemahaman tentang pencahayaan dan tata letak</li>
-    <li>Pokok tata letak pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; kerangka kerja terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pencahayaan dan tata letak, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: NAB kebisingan 85 dBA untuk 8 jam kerja. Pembaca dikenalkan pada kosakata pokoknya — pencahayaan; tata letak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang pencahayaan dan tata letak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pencahayaan dan tata letak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pencahayaan dan tata letak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang pencahayaan dan tata letak yang memuat pencahayaan: diketahui dan ditanyakan ditulis lebih dulu, pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi diterapkan pada pencahayaan dan tata letak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pencahayaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pencahayaan dan tata letak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang pencahayaan dan tata letak. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung pencahayaan dan tata letak") dan subbab berikutnya ("Batas keabsahan dan kegagalan model pencahayaan dan tata letak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung pencahayaan dan tata letak" sebagai bekal masuk; tanpa bekal itu, pencahayaan dan tata letak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model pencahayaan dan tata letak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pencahayaan dan tata letak ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (SMK3 menurut PP 50/2012 untuk perusahaan berisiko); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model pencahayaan dan tata letak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan tata letak secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang pencahayaan dan tata letak. Pada akhir subbab, pembaca sanggup membedakan pencahayaan dari tata letak dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang pencahayaan dan tata letak.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sejarah perkembangan pemahaman tentang pencahayaan dan tata letak</li>
-    <li>Pokok kegagalan model pencahayaan pada subbab ini</li>
-    <li>Pokok tata letak pada subbab ini</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; dimensi hitung terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pencahayaan dan tata letak dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — NAB kebisingan 85 dBA untuk 8 jam kerja. Pembaca dikenalkan pada kosakata pokoknya — pencahayaan; tata letak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang pencahayaan dan tata letak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pencahayaan dan tata letak bertumpu pada pakem kelompok ini: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pencahayaan dan tata letak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang pencahayaan dan tata letak diambil kasus yang memuat pencahayaan, lalu pencahayaan dan tata letak dikerjakan mengikuti pakem antropometri memakai persentil 5-95 populasi pekerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pencahayaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pencahayaan dan tata letak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang pencahayaan dan tata letak. Ruang subbab sebelumnya ("Penerapan pencahayaan dan tata letak pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pencahayaan dan tata letak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan pencahayaan dan tata letak pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, pencahayaan dan tata letak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pencahayaan dan tata letak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang pencahayaan dan tata letak dengan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang pencahayaan dan tata letak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan tata letak secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang pencahayaan dan tata letak. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pencahayaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang pencahayaan dalam sejarah perkembangan pemahaman tentang pencahayaan dan tata letak</li>
-    <li>Pokok tata letak pada subbab ini</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; dimensi hitung terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pencahayaan dan tata letak, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: hierarki pengendalian: eliminasi sampai APD terakhir. Unsur istilah yang menyusunnya (pencahayaan; tata letak) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang pencahayaan dan tata letak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pencahayaan dan tata letak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pencahayaan dan tata letak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang pencahayaan dan tata letak yang memuat pencahayaan: diketahui dan ditanyakan ditulis lebih dulu, pakem NAB kebisingan 85 dBA untuk 8 jam kerja diterapkan pada pencahayaan dan tata letak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pencahayaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pencahayaan dan tata letak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang pencahayaan dan tata letak. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model pencahayaan dan tata letak") dan subbab berikutnya ("Sintesis sementara mengenai pencahayaan dan tata letak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model pencahayaan dan tata letak" sebagai bekal masuk; tanpa bekal itu, pencahayaan dan tata letak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai pencahayaan dan tata letak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem antropometri memakai persentil 5-95 populasi pekerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai pencahayaan dan tata letak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan tata letak secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang pencahayaan dan tata letak. Pada akhir subbab, pembaca sanggup membedakan pencahayaan dari tata letak dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang pencahayaan dan tata letak.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai pencahayaan dalam sejarah perkembangan pemahaman tentang pencahayaan dan tata letak</li>
-    <li>Pokok tata letak pada subbab ini</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; kerangka kerja terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pencahayaan dan tata letak sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: penyakit akibat kerja dari pajanan berulang. Istilah penyusunnya — pencahayaan; tata letak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang pencahayaan dan tata letak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pencahayaan dan tata letak diringkas oleh pakem kelompok berikut: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pencahayaan dan tata letak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pencahayaan dari awal sampai akhir: rumusan soal, penerapan pakem antropometri memakai persentil 5-95 populasi pekerja pada pencahayaan dan tata letak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pencahayaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pencahayaan dan tata letak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang pencahayaan dan tata letak. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang pencahayaan dan tata letak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang pencahayaan dan tata letak" sebagai bekal masuk; tanpa bekal itu, pencahayaan dan tata letak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang pencahayaan dan tata letak untuk dipakai pada bab berikutnya, "Workstation duduk/berdiri". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pencahayaan dan tata letak sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h3>D. Pengukuran Dimensi Posisi Duduk: Tinggi Popliteal, Panjang Pantat-Popliteal, dan Lebar Pinggul</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan pengukuran dimensi duduk yang berkaitan dengan tinggi dudukan dan ruang tempat duduk.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghasilkan data tinggi popliteal, panjang pantat-popliteal, dan lebar pinggul dengan postur duduk yang dapat diulang. Landmark dan definisi dimensi untuk penggunaan dalam desain teknologi mengacu pada ISO 7250-1:2017 [S2].</p>
+<h4>Poin bahasan</h4><p>Peserta duduk tegak pada permukaan ukur yang datar dan stabil, paha tidak tertekan, kaki berada pada posisi yang ditentukan protokol, dan lutut tidak dipaksa ke sudut tertentu. Tinggi popliteal berkaitan dengan jarak vertikal bidang pijakan ke bagian bawah paha pada lipatan popliteal, panjang pantat-popliteal dengan jarak mendatar dari pantat ke lipatan popliteal, dan lebar pinggul dengan lebar maksimum pinggul dalam postur yang ditetapkan.</p>
+<h4>Definisi &amp; notasi</h4><p>Gunakan <em>H</em><sub>pop</sub> untuk tinggi popliteal, <em>L</em><sub>PP</sub> untuk panjang pantat-popliteal, dan <em>W</em><sub>pinggul</sub> untuk lebar pinggul; nyatakan satuan dan kondisi alas kaki. Hindari tekanan dudukan atau kaliper yang memampatkan jaringan lunak karena hal itu mengubah dimensi yang diamati.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk <em>H</em><sub>pop</sub>, ukur vertikal dari bidang pijakan ke landmark bawah paha; untuk <em>L</em><sub>PP</sub>, ukur horizontal dari batas pantat yang ditetapkan ke lipatan popliteal. Untuk <em>W</em><sub>pinggul</sub>, tempatkan kaliper pada titik terluar pinggul tanpa menekan, jaga orientasi mendatar, dan catat postur serta kondisi permukaan tempat duduk.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: tinggi popliteal terukur 432 mm dan tinggi dudukan rancangan 450 mm, sehingga dudukan berada 18 mm lebih tinggi daripada nilai ukur peserta tersebut; ini bukan bukti otomatis bahwa desain sesuai bagi seluruh populasi. Latihan: panjang pantat-popliteal 470 mm dan panjang bidang duduk 440 mm, berapa selisihnya? Kunci: bidang duduk 30 mm lebih pendek.</p>
+<h4>Batas Cakupan</h4><p>Pengukuran ini tidak menetapkan sudut lutut, tekanan antarmuka, kenyamanan, atau kesesuaian kursi secara keseluruhan. Penilaian desain perlu mempertimbangkan rentang populasi sasaran, kelonggaran pakaian, alas kaki, dan tugas yang dilakukan.</p>
+<h4>Keterkaitan</h4><p>Data posisi duduk melengkapi tinggi berdiri pada subbab C dan dapat membantu evaluasi ruang serta dimensi tempat duduk. Jika postur dipertahankan statis, evaluasi sudut tubuh dan durasinya tetap diperlukan sesuai prinsip ISO 11226:2000 [S3].</p>
 </details>
 
 <details>
-<summary><h2>Bab 11: Workstation duduk/berdiri</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Badan yang Nyaman: Antropometri dan Desain Tempat Kerja" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui mekanisme workstation duduk/berdiri langkah demi langkah; Bukti, data, dan contoh pendukung workstation duduk/berdiri; Batas keabsahan dan kegagalan model workstation duduk/berdiri; Salah tafsir yang lazim mengenai workstation duduk/berdiri. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan workstation duduk/berdiri sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mekanisme workstation duduk/berdiri langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan workstation duduk/berdiri secara tepat dalam rangkaian workstation duduk/berdiri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil workstation duduk/berdiri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme workstation duduk/berdiri langkah demi langkah dalam workstation duduk/berdiri</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; dimensi hitung terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti workstation duduk/berdiri sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Istilah penyusunnya — workstation duduk/berdiri — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam workstation duduk/berdiri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur workstation duduk/berdiri diringkas oleh pakem kelompok berikut: hierarki pengendalian: eliminasi sampai APD terakhir. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi workstation duduk/berdiri pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus workstation duduk/berdiri dari awal sampai akhir: rumusan soal, penerapan pakem NAB kebisingan 85 dBA untuk 8 jam kerja pada workstation duduk/berdiri, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data workstation duduk/berdiri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang workstation duduk/berdiri dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam workstation duduk/berdiri. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung workstation duduk/berdiri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, workstation duduk/berdiri meletakkan bekal bagi seluruh rangkaian workstation duduk/berdiri. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung workstation duduk/berdiri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem penyakit akibat kerja dari pajanan berulang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil workstation duduk/berdiri sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada workstation duduk/berdiri rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam workstation duduk/berdiri. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem hierarki pengendalian: eliminasi sampai APD terakhir, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung workstation duduk/berdiri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan workstation duduk/berdiri secara tepat dalam rangkaian workstation duduk/berdiri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil workstation duduk/berdiri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam workstation duduk/berdiri</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung workstation duduk/berdiri pada subbab ini</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; kerangka kerja terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah workstation duduk/berdiri, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: NAB kebisingan 85 dBA untuk 8 jam kerja. Istilah penyusunnya — workstation duduk/berdiri — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam workstation duduk/berdiri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks workstation duduk/berdiri.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada workstation duduk/berdiri, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang workstation duduk/berdiri yang memuat workstation duduk/berdiri: diketahui dan ditanyakan ditulis lebih dulu, pakem penyakit akibat kerja dari pajanan berulang diterapkan pada workstation duduk/berdiri baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada workstation duduk/berdiri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada workstation duduk/berdiri, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini workstation duduk/berdiri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme workstation duduk/berdiri langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model workstation duduk/berdiri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme workstation duduk/berdiri langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, workstation duduk/berdiri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model workstation duduk/berdiri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem antropometri memakai persentil 5-95 populasi pekerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model workstation duduk/berdiri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan workstation duduk/berdiri secara tepat dalam rangkaian workstation duduk/berdiri. Pada akhir subbab, pembaca sanggup membedakan workstation duduk/berdiri dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam workstation duduk/berdiri.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam workstation duduk/berdiri</li>
-    <li>Pokok kegagalan model workstation duduk/berdiri pada subbab ini</li>
-    <li>Kerangka: hierarki pengendalian: eliminasi sampai APD terakhir; dimensi hitung terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: workstation duduk/berdiri dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Pembaca dikenalkan pada kosakata pokoknya — workstation duduk/berdiri — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di workstation duduk/berdiri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada workstation duduk/berdiri bertumpu pada pakem kelompok ini: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal workstation duduk/berdiri dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi workstation duduk/berdiri diambil kasus yang memuat workstation duduk/berdiri, lalu workstation duduk/berdiri dikerjakan mengikuti pakem penyakit akibat kerja dari pajanan berulang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data workstation duduk/berdiri dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga workstation duduk/berdiri harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini workstation duduk/berdiri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung workstation duduk/berdiri") dan subbab berikutnya ("Salah tafsir yang lazim mengenai workstation duduk/berdiri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung workstation duduk/berdiri" sebagai bekal masuk; tanpa bekal itu, workstation duduk/berdiri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai workstation duduk/berdiri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan workstation duduk/berdiri dengan pakem hierarki pengendalian: eliminasi sampai APD terakhir; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai workstation duduk/berdiri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan workstation duduk/berdiri secara tepat dalam rangkaian workstation duduk/berdiri. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai workstation duduk/berdiri — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai workstation duduk/berdiri dalam workstation duduk/berdiri</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; kerangka kerja terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: workstation duduk/berdiri dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Unsur istilah yang menyusunnya (workstation duduk/berdiri) diurai lebih dulu, sebab kekeliruan pada workstation duduk/berdiri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada workstation duduk/berdiri bertumpu pada pakem kelompok ini: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal workstation duduk/berdiri dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi workstation duduk/berdiri diambil kasus yang memuat workstation duduk/berdiri, lalu workstation duduk/berdiri dikerjakan mengikuti pakem hierarki pengendalian: eliminasi sampai APD terakhir sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data workstation duduk/berdiri dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga workstation duduk/berdiri harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam workstation duduk/berdiri. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model workstation duduk/berdiri") dan subbab berikutnya ("Sejarah singkat pemahaman tentang workstation duduk/berdiri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model workstation duduk/berdiri" sebagai bekal masuk; tanpa bekal itu, workstation duduk/berdiri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang workstation duduk/berdiri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan workstation duduk/berdiri dengan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada workstation duduk/berdiri, kekeliruan khas pembaca adalah tertukar antara workstation duduk/berdiri dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang workstation duduk/berdiri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan workstation duduk/berdiri secara tepat dalam rangkaian workstation duduk/berdiri. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai workstation duduk/berdiri — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang workstation duduk/berdiri dalam workstation duduk/berdiri</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; dimensi hitung terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: workstation duduk/berdiri dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — penyakit akibat kerja dari pajanan berulang. Pembaca dikenalkan pada kosakata pokoknya — workstation duduk/berdiri — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di workstation duduk/berdiri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada workstation duduk/berdiri bertumpu pada pakem kelompok ini: hierarki pengendalian: eliminasi sampai APD terakhir. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal workstation duduk/berdiri dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi workstation duduk/berdiri diambil kasus yang memuat workstation duduk/berdiri, lalu workstation duduk/berdiri dikerjakan mengikuti pakem NAB kebisingan 85 dBA untuk 8 jam kerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data workstation duduk/berdiri dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga workstation duduk/berdiri harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam workstation duduk/berdiri. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai workstation duduk/berdiri") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan workstation duduk/berdiri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai workstation duduk/berdiri" sebagai bekal masuk; tanpa bekal itu, workstation duduk/berdiri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan workstation duduk/berdiri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan workstation duduk/berdiri dengan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan workstation duduk/berdiri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan workstation duduk/berdiri secara tepat dalam rangkaian workstation duduk/berdiri. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai workstation duduk/berdiri — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan workstation duduk/berdiri dalam workstation duduk/berdiri</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; dimensi hitung terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti workstation duduk/berdiri sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: hierarki pengendalian: eliminasi sampai APD terakhir. Pembaca dikenalkan pada kosakata pokoknya — workstation duduk/berdiri — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di workstation duduk/berdiri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur workstation duduk/berdiri diringkas oleh pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi workstation duduk/berdiri pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus workstation duduk/berdiri dari awal sampai akhir: rumusan soal, penerapan pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko pada workstation duduk/berdiri, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data workstation duduk/berdiri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang workstation duduk/berdiri dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam workstation duduk/berdiri. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang workstation duduk/berdiri") dan subbab berikutnya ("Sintesis sementara mengenai workstation duduk/berdiri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang workstation duduk/berdiri" sebagai bekal masuk; tanpa bekal itu, workstation duduk/berdiri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai workstation duduk/berdiri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem antropometri memakai persentil 5-95 populasi pekerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil workstation duduk/berdiri sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada workstation duduk/berdiri rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam workstation duduk/berdiri. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem NAB kebisingan 85 dBA untuk 8 jam kerja, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai workstation duduk/berdiri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan workstation duduk/berdiri secara tepat dalam rangkaian workstation duduk/berdiri. Pada akhir subbab, pembaca sanggup membedakan workstation duduk/berdiri dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam workstation duduk/berdiri.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai workstation duduk/berdiri dalam workstation duduk/berdiri</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; kerangka kerja terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah workstation duduk/berdiri, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Unsur istilah yang menyusunnya (workstation duduk/berdiri) diurai lebih dulu, sebab kekeliruan pada workstation duduk/berdiri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: hierarki pengendalian: eliminasi sampai APD terakhir. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks workstation duduk/berdiri.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada workstation duduk/berdiri, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang workstation duduk/berdiri yang memuat workstation duduk/berdiri: diketahui dan ditanyakan ditulis lebih dulu, pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian diterapkan pada workstation duduk/berdiri baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada workstation duduk/berdiri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada workstation duduk/berdiri, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini workstation duduk/berdiri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan workstation duduk/berdiri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan workstation duduk/berdiri" sebagai bekal masuk; tanpa bekal itu, workstation duduk/berdiri kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal workstation duduk/berdiri untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan evaluasi postur pengantar (RULA/REBA)". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<summary><h3>E. Pengendalian Mutu, Repeatability, dan Verifikasi Data Survei Lapangan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan kendali prosedur, pengulangan, dan pemeriksaan data sebelum analisis.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengurangi kesalahan acak dan sistematis melalui pelatihan, pencatatan yang lengkap, serta verifikasi pengukuran. Pengendalian faktor ergonomi dan kecocokan alat dengan ukuran tubuh perlu ditempatkan dalam konteks pekerjaan yang diteliti [S1].</p>
+<h4>Poin bahasan</h4><p>Susun protokol tertulis berisi definisi landmark, urutan ukur, postur, instrumen, satuan, aturan pengulangan, dan kode data; latih pengukur dengan demonstrasi serta uji kesepakatan. Bedakan kesalahan pembacaan, kesalahan pencatatan, perubahan postur, dan variasi biologis, lalu periksa nilai hilang, duplikasi, satuan keliru, serta nilai yang tidak masuk akal secara kontekstual.</p>
+<h4>Definisi &amp; notasi</h4><p><em>Repeatability</em> adalah kedekatan hasil pengukuran berulang pada kondisi yang sama, oleh prosedur dan pengukur yang sama dalam rentang waktu pendek; ini tidak menjamin ketepatan terhadap nilai acuan. Untuk dua pengulangan, tulis <em>x</em><sub>1</sub> dan <em>x</em><sub>2</sub>, selisih absolut <em>d</em> = |<em>x</em><sub>1</sub> - <em>x</em><sub>2</sub>|, dan rerata <em>x̄</em> = (<em>x</em><sub>1</sub> + <em>x</em><sub>2</sub>)/2.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ambil pengukuran ulang menurut aturan protokol, bandingkan selisihnya dengan batas internal yang telah ditetapkan, dan lakukan pengukuran ketiga bila hasil melewati batas atau ada alasan teknis yang tercatat. Simpan pembacaan asli tanpa menimpanya, dokumentasikan koreksi dengan jejak audit, dan verifikasi sampel formulir terhadap catatan lapangan sebelum data dibersihkan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: dua hasil tinggi siku 1.018 mm dan 1.022 mm memiliki selisih absolut 4 mm dan rerata 1.020 mm; penerimaan hasil tetap bergantung pada batas pengulangan protokol. Latihan: hasil lebar pinggul 382 mm dan 386 mm, hitung selisih serta reratanya. Kunci: selisih 4 mm dan rerata 384 mm.</p>
+<h4>Batas Cakupan</h4><p>Pengulangan tidak menghapus bias akibat landmark keliru, alat tidak sejajar, atau definisi yang berubah. Ambang penerimaan, ukuran sampel pemeriksaan, dan metode statistik kendali mutu harus ditetapkan sesuai tujuan survei, kemampuan alat, dan rencana analisis.</p>
+<h4>Keterkaitan</h4><p>Mutu data bergantung pada landmark di subbab A, kesiapan instrumen di subbab B, dan konsistensi postur pada subbab C dan D. Hasil antropometri mendeskripsikan ukuran tubuh, sedangkan penilaian postur kerja seperti RULA dan REBA mengukur risiko observasional dengan skala dan tujuan berbeda [S4][S5].</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 12: Contoh penerapan gagasan evaluasi postur pengantar (RULA/REBA)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Badan yang Nyaman: Antropometri dan Desain Tempat Kerja" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui pengertian evaluasi postur pengantar (RULA/REBA) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar evaluasi postur pengantar (RULA/REBA); Mekanisme evaluasi postur pengantar (RULA/REBA) langkah demi langkah; Bukti, data, dan contoh pendukung evaluasi postur pengantar (RULA/REBA). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan evaluasi postur pengantar (RULA/REBA) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian evaluasi postur pengantar (RULA/REBA) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan evaluasi postur pengantar (RULA/REBA) secara tepat dalam rangkaian contoh penerapan gagasan evaluasi postur pengantar (RULA/REBA). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok evaluasi postur pengantar (RULA/REBA) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian evaluasi postur pengantar (RULA/REBA) dalam contoh penerapan gagasan evaluasi postur pengantar (RULA/REBA)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; dimensi hitung terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah evaluasi postur pengantar (RULA/REBA), dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Unsur istilah yang menyusunnya (evaluasi postur pengantar (RULA/REBA)) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan evaluasi postur pengantar (RULA/REBA) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks evaluasi postur pengantar (RULA/REBA).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada evaluasi postur pengantar (RULA/REBA), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan evaluasi postur pengantar (RULA/REBA) yang memuat evaluasi postur pengantar (RULA/REBA): diketahui dan ditanyakan ditulis lebih dulu, pakem hierarki pengendalian: eliminasi sampai APD terakhir diterapkan pada evaluasi postur pengantar (RULA/REBA) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada evaluasi postur pengantar (RULA/REBA) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada evaluasi postur pengantar (RULA/REBA), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan evaluasi postur pengantar (RULA/REBA). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar evaluasi postur pengantar (RULA/REBA)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, evaluasi postur pengantar (RULA/REBA) meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan evaluasi postur pengantar (RULA/REBA). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar evaluasi postur pengantar (RULA/REBA)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar evaluasi postur pengantar (RULA/REBA)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan evaluasi postur pengantar (RULA/REBA) secara tepat dalam rangkaian contoh penerapan gagasan evaluasi postur pengantar (RULA/REBA). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok evaluasi postur pengantar (RULA/REBA) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan evaluasi postur pengantar (RULA/REBA)</li>
-    <li>Pokok hubungan dasar evaluasi postur pengantar (RULA/REBA) pada subbab ini</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; dimensi hitung terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah evaluasi postur pengantar (RULA/REBA), dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: hierarki pengendalian: eliminasi sampai APD terakhir. Istilah penyusunnya — evaluasi postur pengantar (RULA/REBA) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan evaluasi postur pengantar (RULA/REBA). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks evaluasi postur pengantar (RULA/REBA).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada evaluasi postur pengantar (RULA/REBA), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan evaluasi postur pengantar (RULA/REBA) yang memuat evaluasi postur pengantar (RULA/REBA): diketahui dan ditanyakan ditulis lebih dulu, pakem NAB kebisingan 85 dBA untuk 8 jam kerja diterapkan pada evaluasi postur pengantar (RULA/REBA) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada evaluasi postur pengantar (RULA/REBA) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada evaluasi postur pengantar (RULA/REBA), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan evaluasi postur pengantar (RULA/REBA). Ruang subbab sebelumnya ("Pengertian evaluasi postur pengantar (RULA/REBA) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme evaluasi postur pengantar (RULA/REBA) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian evaluasi postur pengantar (RULA/REBA) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, evaluasi postur pengantar (RULA/REBA) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme evaluasi postur pengantar (RULA/REBA) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada evaluasi postur pengantar (RULA/REBA) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (identifikasi bahaya dan penilaian risiko mendahului pengendalian); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mekanisme evaluasi postur pengantar (RULA/REBA) langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan evaluasi postur pengantar (RULA/REBA) secara tepat dalam rangkaian contoh penerapan gagasan evaluasi postur pengantar (RULA/REBA). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai evaluasi postur pengantar (RULA/REBA) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme evaluasi postur pengantar (RULA/REBA) langkah demi langkah dalam contoh penerapan gagasan evaluasi postur pengantar (RULA/REBA)</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; kerangka kerja terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: evaluasi postur pengantar (RULA/REBA) dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — identifikasi bahaya dan penilaian risiko mendahului pengendalian. Istilah penyusunnya — evaluasi postur pengantar (RULA/REBA) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan evaluasi postur pengantar (RULA/REBA). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada evaluasi postur pengantar (RULA/REBA) bertumpu pada pakem kelompok ini: antropometri memakai persentil 5-95 populasi pekerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal evaluasi postur pengantar (RULA/REBA) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan evaluasi postur pengantar (RULA/REBA) diambil kasus yang memuat evaluasi postur pengantar (RULA/REBA), lalu evaluasi postur pengantar (RULA/REBA) dikerjakan mengikuti pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data evaluasi postur pengantar (RULA/REBA) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga evaluasi postur pengantar (RULA/REBA) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan evaluasi postur pengantar (RULA/REBA). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar evaluasi postur pengantar (RULA/REBA)") dan subbab berikutnya ("Bukti, data, dan contoh pendukung evaluasi postur pengantar (RULA/REBA)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar evaluasi postur pengantar (RULA/REBA)" sebagai bekal masuk; tanpa bekal itu, evaluasi postur pengantar (RULA/REBA) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung evaluasi postur pengantar (RULA/REBA)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan evaluasi postur pengantar (RULA/REBA) dengan pakem hierarki pengendalian: eliminasi sampai APD terakhir; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada evaluasi postur pengantar (RULA/REBA), kekeliruan khas pembaca adalah tertukar antara evaluasi postur pengantar (RULA/REBA) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung evaluasi postur pengantar (RULA/REBA)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan evaluasi postur pengantar (RULA/REBA) secara tepat dalam rangkaian contoh penerapan gagasan evaluasi postur pengantar (RULA/REBA). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok evaluasi postur pengantar (RULA/REBA) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan evaluasi postur pengantar (RULA/REBA)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung evaluasi postur pengantar (RULA/REBA) pada subbab ini</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; dimensi hitung terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah evaluasi postur pengantar (RULA/REBA), dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: penyakit akibat kerja dari pajanan berulang. Unsur istilah yang menyusunnya (evaluasi postur pengantar (RULA/REBA)) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan evaluasi postur pengantar (RULA/REBA) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks evaluasi postur pengantar (RULA/REBA).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada evaluasi postur pengantar (RULA/REBA), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan evaluasi postur pengantar (RULA/REBA) yang memuat evaluasi postur pengantar (RULA/REBA): diketahui dan ditanyakan ditulis lebih dulu, pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian diterapkan pada evaluasi postur pengantar (RULA/REBA) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada evaluasi postur pengantar (RULA/REBA) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada evaluasi postur pengantar (RULA/REBA), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan evaluasi postur pengantar (RULA/REBA). Ruang subbab sebelumnya ("Mekanisme evaluasi postur pengantar (RULA/REBA) langkah demi langkah") dan subbab berikutnya ("Penerapan evaluasi postur pengantar (RULA/REBA) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme evaluasi postur pengantar (RULA/REBA) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, evaluasi postur pengantar (RULA/REBA) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan evaluasi postur pengantar (RULA/REBA) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem NAB kebisingan 85 dBA untuk 8 jam kerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Penerapan evaluasi postur pengantar (RULA/REBA) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan evaluasi postur pengantar (RULA/REBA) secara tepat dalam rangkaian contoh penerapan gagasan evaluasi postur pengantar (RULA/REBA). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai evaluasi postur pengantar (RULA/REBA) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan evaluasi postur pengantar (RULA/REBA) pada kasus nyata dalam contoh penerapan gagasan evaluasi postur pengantar (RULA/REBA)</li>
-    <li>Kerangka: hierarki pengendalian: eliminasi sampai APD terakhir; dimensi hitung terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah evaluasi postur pengantar (RULA/REBA), dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Unsur istilah yang menyusunnya (evaluasi postur pengantar (RULA/REBA)) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan evaluasi postur pengantar (RULA/REBA) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks evaluasi postur pengantar (RULA/REBA).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada evaluasi postur pengantar (RULA/REBA), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan evaluasi postur pengantar (RULA/REBA) yang memuat evaluasi postur pengantar (RULA/REBA): diketahui dan ditanyakan ditulis lebih dulu, pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko diterapkan pada evaluasi postur pengantar (RULA/REBA) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada evaluasi postur pengantar (RULA/REBA) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada evaluasi postur pengantar (RULA/REBA), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan evaluasi postur pengantar (RULA/REBA). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung evaluasi postur pengantar (RULA/REBA)") dan subbab berikutnya ("Pertanyaan terbuka terkait evaluasi postur pengantar (RULA/REBA)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung evaluasi postur pengantar (RULA/REBA)" sebagai bekal masuk; tanpa bekal itu, evaluasi postur pengantar (RULA/REBA) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait evaluasi postur pengantar (RULA/REBA)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem penyakit akibat kerja dari pajanan berulang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada evaluasi postur pengantar (RULA/REBA) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (NAB kebisingan 85 dBA untuk 8 jam kerja); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Pertanyaan terbuka terkait evaluasi postur pengantar (RULA/REBA)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan evaluasi postur pengantar (RULA/REBA) secara tepat dalam rangkaian contoh penerapan gagasan evaluasi postur pengantar (RULA/REBA). Pada akhir subbab, pembaca sanggup membedakan evaluasi postur pengantar (RULA/REBA) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan evaluasi postur pengantar (RULA/REBA).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait evaluasi postur pengantar (RULA/REBA) dalam contoh penerapan gagasan evaluasi postur pengantar (RULA/REBA)</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; kerangka kerja terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah evaluasi postur pengantar (RULA/REBA), dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: hierarki pengendalian: eliminasi sampai APD terakhir. Istilah penyusunnya — evaluasi postur pengantar (RULA/REBA) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan evaluasi postur pengantar (RULA/REBA). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks evaluasi postur pengantar (RULA/REBA).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada evaluasi postur pengantar (RULA/REBA), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan evaluasi postur pengantar (RULA/REBA) yang memuat evaluasi postur pengantar (RULA/REBA): diketahui dan ditanyakan ditulis lebih dulu, pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian diterapkan pada evaluasi postur pengantar (RULA/REBA) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada evaluasi postur pengantar (RULA/REBA) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada evaluasi postur pengantar (RULA/REBA), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan evaluasi postur pengantar (RULA/REBA) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan evaluasi postur pengantar (RULA/REBA) pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang evaluasi postur pengantar (RULA/REBA)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan evaluasi postur pengantar (RULA/REBA) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, evaluasi postur pengantar (RULA/REBA) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang evaluasi postur pengantar (RULA/REBA)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem antropometri memakai persentil 5-95 populasi pekerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sejarah singkat pemahaman tentang evaluasi postur pengantar (RULA/REBA)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan evaluasi postur pengantar (RULA/REBA) secara tepat dalam rangkaian contoh penerapan gagasan evaluasi postur pengantar (RULA/REBA). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok evaluasi postur pengantar (RULA/REBA) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang evaluasi postur pengantar (RULA/REBA) dalam contoh penerapan gagasan evaluasi postur pengantar (RULA/REBA)</li>
-    <li>Kerangka: hierarki pengendalian: eliminasi sampai APD terakhir; kerangka kerja terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti evaluasi postur pengantar (RULA/REBA) sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: antropometri memakai persentil 5-95 populasi pekerja. Istilah penyusunnya — evaluasi postur pengantar (RULA/REBA) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan evaluasi postur pengantar (RULA/REBA). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur evaluasi postur pengantar (RULA/REBA) diringkas oleh pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi evaluasi postur pengantar (RULA/REBA) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus evaluasi postur pengantar (RULA/REBA) dari awal sampai akhir: rumusan soal, penerapan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian pada evaluasi postur pengantar (RULA/REBA), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data evaluasi postur pengantar (RULA/REBA) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang evaluasi postur pengantar (RULA/REBA) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan evaluasi postur pengantar (RULA/REBA). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait evaluasi postur pengantar (RULA/REBA)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait evaluasi postur pengantar (RULA/REBA)" sebagai bekal masuk; tanpa bekal itu, evaluasi postur pengantar (RULA/REBA) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan evaluasi postur pengantar (RULA/REBA) untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang jangkauan, tinggi kerja, ruang kaki". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem penyakit akibat kerja dari pajanan berulang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil evaluasi postur pengantar (RULA/REBA) sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h2>Bab 4: Desain Jangkauan Kerja dan Zona Operasi Horizontal-Vertikal</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas perancangan zona kerja berdasarkan ukuran tubuh, frekuensi pemakaian, dan susunan fasilitas. Pembahasan berfokus pada jangkauan dalam tugas kerja, bukan pada penetapan ukuran universal untuk semua operator.</p>
+
+<details>
+<summary><h3>A. Area Jangkauan Normal dan Maksimum di Bidang Horizontal Meja Kerja</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan penentuan zona jangkau pada permukaan meja dengan mempertimbangkan postur, dimensi tubuh, dan pola tugas.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menetapkan cara membedakan area jangkauan normal dari area jangkauan maksimum untuk menempatkan benda kerja dan kontrol tanpa mendorong operator menjangkau berlebihan [S1] [S2]. Hasil rancangan perlu diuji pada postur kerja yang benar-benar digunakan, bukan hanya berdasarkan garis geometris di atas meja.</p>
+<h4>Poin bahasan</h4><p>Jangkauan normal adalah ruang yang dapat dicapai dengan gerak lengan yang nyaman, sementara jangkauan maksimum melibatkan ekstensi lengan lebih besar dan dapat disertai gerak bahu atau batang tubuh. Batas tiap zona dipengaruhi oleh posisi duduk atau berdiri, tinggi permukaan kerja, arah tugas, hambatan, pakaian, variasi antropometri, dan kebutuhan melihat objek.</p>
+<h4>Definisi &amp; notasi</h4><p>Gunakan titik acuan bahu sebagai pusat pengukuran dan proyeksikan batas jangkauan pada bidang meja; r<sub>n</sub> menyatakan radius jangkauan normal, sedangkan r<sub>m</sub> menyatakan radius jangkauan maksimum dalam arah yang diuji. Jarak horizontal sasaran dari proyeksi bahu disebut d, dan harus diukur pada postur kerja yang konsisten.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk pemetaan awal yang radial, r = √(x<sup>2</sup> + y<sup>2</sup>), dengan x dan y sebagai jarak sasaran pada dua sumbu bidang meja; klasifikasikan sasaran sebagai normal bila d ≤ r<sub>n</sub>, dan maksimum bila r<sub>n</sub> &lt; d ≤ r<sub>m</sub>. Ukur jangkauan beberapa arah pada persentil tubuh yang relevan, tandai area pada meja, lalu verifikasi dengan tugas berulang dan pastikan kebutuhan gerak batang tubuh, bahu, serta pergelangan tidak meningkat secara tidak perlu [S3] [S4].</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: hasil pemetaan memberi r<sub>n</sub> = 32 cm dan r<sub>m</sub> = 58 cm; sasaran pada x = 24 cm dan y = 18 cm memiliki d = √(24<sup>2</sup> + 18<sup>2</sup>) = 30 cm, sehingga berada di zona normal. Latihan: sasaran lain berada pada x = 36 cm dan y = 27 cm; kunci: d = 45 cm, sehingga berada di zona maksimum, bukan normal.</p>
+<h4>Batas Cakupan</h4><p>Radius radial merupakan penyederhanaan untuk pemetaan awal dan tidak menggambarkan batas jangkauan yang tidak simetris akibat arah bahu, orientasi badan, atau bentuk meja. Penetapan akhir harus mempertimbangkan pengamatan tugas, kemampuan operator, hambatan, serta paparan postur dan durasi kerja.</p>
+<h4>Keterkaitan</h4><p>Zona horizontal menjadi masukan bagi penempatan komponen dan kontrol pada subbab C serta evaluasi rak dan lini berjajar pada subbab D. Perbedaan jangkauan menurut ukuran tubuh dibahas lebih lanjut pada subbab E, sedangkan bidang vertikal diuraikan pada subbab B.</p>
 </details>
 
 <details>
-<summary><h2>Bab 13: Sejarah perkembangan pemahaman tentang jangkauan, tinggi kerja, ruang kaki</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Badan yang Nyaman: Antropometri dan Desain Tempat Kerja" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui pengertian jangkauan, tinggi kerja, ruang kaki dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar jangkauan, tinggi kerja, ruang kaki; Mekanisme jangkauan, tinggi kerja, ruang kaki langkah demi langkah; Bukti, data, dan contoh pendukung jangkauan, tinggi kerja, ruang kaki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang jangkauan, tinggi kerja, ruang kaki sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian jangkauan, tinggi kerja, ruang kaki dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jangkauan, tinggi kerja, ruang kaki secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang jangkauan, tinggi kerja, ruang kaki. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil jangkauan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian jangkauan dalam sejarah perkembangan pemahaman tentang jangkauan, tinggi kerja, ruang kaki</li>
-    <li>Pokok tinggi kerja pada subbab ini</li>
-    <li>Pokok ruang kaki pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; dimensi hitung terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: jangkauan, tinggi kerja, ruang kaki dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — NAB kebisingan 85 dBA untuk 8 jam kerja. Pembaca dikenalkan pada kosakata pokoknya — jangkauan; tinggi kerja; ruang kaki — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang jangkauan, tinggi kerja, ruang kaki, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada jangkauan, tinggi kerja, ruang kaki bertumpu pada pakem kelompok ini: penyakit akibat kerja dari pajanan berulang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal jangkauan, tinggi kerja, ruang kaki dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang jangkauan, tinggi kerja, ruang kaki diambil kasus yang memuat jangkauan, lalu jangkauan, tinggi kerja, ruang kaki dikerjakan mengikuti pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data jangkauan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga jangkauan, tinggi kerja, ruang kaki harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang jangkauan, tinggi kerja, ruang kaki. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar jangkauan, tinggi kerja, ruang kaki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, jangkauan, tinggi kerja, ruang kaki meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang jangkauan, tinggi kerja, ruang kaki. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar jangkauan, tinggi kerja, ruang kaki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang jangkauan, tinggi kerja, ruang kaki dengan pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar jangkauan, tinggi kerja, ruang kaki</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jangkauan, tinggi kerja, ruang kaki secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang jangkauan, tinggi kerja, ruang kaki. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok jangkauan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang jangkauan, tinggi kerja, ruang kaki</li>
-    <li>Pokok hubungan dasar jangkauan pada subbab ini</li>
-    <li>Pokok tinggi kerja pada subbab ini</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; kerangka kerja terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah jangkauan, tinggi kerja, ruang kaki, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: NAB kebisingan 85 dBA untuk 8 jam kerja. Unsur istilah yang menyusunnya (jangkauan; tinggi kerja; ruang kaki) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang jangkauan, tinggi kerja, ruang kaki umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyakit akibat kerja dari pajanan berulang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks jangkauan, tinggi kerja, ruang kaki.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada jangkauan, tinggi kerja, ruang kaki, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang jangkauan, tinggi kerja, ruang kaki yang memuat jangkauan: diketahui dan ditanyakan ditulis lebih dulu, pakem antropometri memakai persentil 5-95 populasi pekerja diterapkan pada jangkauan, tinggi kerja, ruang kaki baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada jangkauan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada jangkauan, tinggi kerja, ruang kaki, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang jangkauan, tinggi kerja, ruang kaki dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian jangkauan, tinggi kerja, ruang kaki dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme jangkauan, tinggi kerja, ruang kaki langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian jangkauan, tinggi kerja, ruang kaki dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, jangkauan, tinggi kerja, ruang kaki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme jangkauan, tinggi kerja, ruang kaki langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada jangkauan, tinggi kerja, ruang kaki ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (penyakit akibat kerja dari pajanan berulang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mekanisme jangkauan, tinggi kerja, ruang kaki langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jangkauan, tinggi kerja, ruang kaki secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang jangkauan, tinggi kerja, ruang kaki. Pada akhir subbab, pembaca sanggup membedakan jangkauan dari tinggi kerja dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang jangkauan, tinggi kerja, ruang kaki.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme jangkauan dalam sejarah perkembangan pemahaman tentang jangkauan, tinggi kerja, ruang kaki</li>
-    <li>Pokok tinggi kerja pada subbab ini</li>
-    <li>Pokok ruang kaki langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; kerangka kerja terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti jangkauan, tinggi kerja, ruang kaki sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: NAB kebisingan 85 dBA untuk 8 jam kerja. Unsur istilah yang menyusunnya (jangkauan; tinggi kerja; ruang kaki) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang jangkauan, tinggi kerja, ruang kaki umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur jangkauan, tinggi kerja, ruang kaki diringkas oleh pakem kelompok berikut: penyakit akibat kerja dari pajanan berulang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi jangkauan, tinggi kerja, ruang kaki pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus jangkauan dari awal sampai akhir: rumusan soal, penerapan pakem hierarki pengendalian: eliminasi sampai APD terakhir pada jangkauan, tinggi kerja, ruang kaki, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data jangkauan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang jangkauan, tinggi kerja, ruang kaki dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang jangkauan, tinggi kerja, ruang kaki. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar jangkauan, tinggi kerja, ruang kaki") dan subbab berikutnya ("Bukti, data, dan contoh pendukung jangkauan, tinggi kerja, ruang kaki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar jangkauan, tinggi kerja, ruang kaki" sebagai bekal masuk; tanpa bekal itu, jangkauan, tinggi kerja, ruang kaki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung jangkauan, tinggi kerja, ruang kaki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil jangkauan, tinggi kerja, ruang kaki sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada jangkauan, tinggi kerja, ruang kaki rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang jangkauan, tinggi kerja, ruang kaki. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem penyakit akibat kerja dari pajanan berulang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung jangkauan, tinggi kerja, ruang kaki</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jangkauan, tinggi kerja, ruang kaki secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang jangkauan, tinggi kerja, ruang kaki. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok jangkauan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang jangkauan, tinggi kerja, ruang kaki</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung jangkauan pada subbab ini</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; dimensi hitung terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: jangkauan, tinggi kerja, ruang kaki dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — NAB kebisingan 85 dBA untuk 8 jam kerja. Istilah penyusunnya — jangkauan; tinggi kerja; ruang kaki — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang jangkauan, tinggi kerja, ruang kaki. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada jangkauan, tinggi kerja, ruang kaki bertumpu pada pakem kelompok ini: penyakit akibat kerja dari pajanan berulang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal jangkauan, tinggi kerja, ruang kaki dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang jangkauan, tinggi kerja, ruang kaki diambil kasus yang memuat jangkauan, lalu jangkauan, tinggi kerja, ruang kaki dikerjakan mengikuti pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data jangkauan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga jangkauan, tinggi kerja, ruang kaki harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang jangkauan, tinggi kerja, ruang kaki. Ruang subbab sebelumnya ("Mekanisme jangkauan, tinggi kerja, ruang kaki langkah demi langkah") dan subbab berikutnya ("Penerapan jangkauan, tinggi kerja, ruang kaki pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme jangkauan, tinggi kerja, ruang kaki langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, jangkauan, tinggi kerja, ruang kaki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan jangkauan, tinggi kerja, ruang kaki pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang jangkauan, tinggi kerja, ruang kaki dengan pakem hierarki pengendalian: eliminasi sampai APD terakhir; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Penerapan jangkauan, tinggi kerja, ruang kaki pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jangkauan, tinggi kerja, ruang kaki secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang jangkauan, tinggi kerja, ruang kaki. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil jangkauan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan jangkauan dalam sejarah perkembangan pemahaman tentang jangkauan, tinggi kerja, ruang kaki</li>
-    <li>Pokok tinggi kerja pada subbab ini</li>
-    <li>Pokok ruang kaki pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dimensi hitung terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah jangkauan, tinggi kerja, ruang kaki, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: penyakit akibat kerja dari pajanan berulang. Istilah penyusunnya — jangkauan; tinggi kerja; ruang kaki — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang jangkauan, tinggi kerja, ruang kaki. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks jangkauan, tinggi kerja, ruang kaki.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada jangkauan, tinggi kerja, ruang kaki, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang jangkauan, tinggi kerja, ruang kaki yang memuat jangkauan: diketahui dan ditanyakan ditulis lebih dulu, pakem antropometri memakai persentil 5-95 populasi pekerja diterapkan pada jangkauan, tinggi kerja, ruang kaki baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada jangkauan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada jangkauan, tinggi kerja, ruang kaki, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang jangkauan, tinggi kerja, ruang kaki. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung jangkauan, tinggi kerja, ruang kaki") dan subbab berikutnya ("Salah tafsir yang lazim mengenai jangkauan, tinggi kerja, ruang kaki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung jangkauan, tinggi kerja, ruang kaki" sebagai bekal masuk; tanpa bekal itu, jangkauan, tinggi kerja, ruang kaki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai jangkauan, tinggi kerja, ruang kaki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada jangkauan, tinggi kerja, ruang kaki ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (NAB kebisingan 85 dBA untuk 8 jam kerja); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Salah tafsir yang lazim mengenai jangkauan, tinggi kerja, ruang kaki</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jangkauan, tinggi kerja, ruang kaki secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang jangkauan, tinggi kerja, ruang kaki. Pada akhir subbab, pembaca sanggup membedakan jangkauan dari tinggi kerja dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang jangkauan, tinggi kerja, ruang kaki.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai jangkauan dalam sejarah perkembangan pemahaman tentang jangkauan, tinggi kerja, ruang kaki</li>
-    <li>Pokok tinggi kerja pada subbab ini</li>
-    <li>Pokok ruang kaki pada subbab ini</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; dimensi hitung terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: jangkauan, tinggi kerja, ruang kaki dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — penyakit akibat kerja dari pajanan berulang. Unsur istilah yang menyusunnya (jangkauan; tinggi kerja; ruang kaki) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang jangkauan, tinggi kerja, ruang kaki umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada jangkauan, tinggi kerja, ruang kaki bertumpu pada pakem kelompok ini: NAB kebisingan 85 dBA untuk 8 jam kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal jangkauan, tinggi kerja, ruang kaki dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang jangkauan, tinggi kerja, ruang kaki diambil kasus yang memuat jangkauan, lalu jangkauan, tinggi kerja, ruang kaki dikerjakan mengikuti pakem antropometri memakai persentil 5-95 populasi pekerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data jangkauan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga jangkauan, tinggi kerja, ruang kaki harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang jangkauan, tinggi kerja, ruang kaki. Ruang subbab sebelumnya ("Penerapan jangkauan, tinggi kerja, ruang kaki pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam jangkauan, tinggi kerja, ruang kaki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan jangkauan, tinggi kerja, ruang kaki pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, jangkauan, tinggi kerja, ruang kaki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam jangkauan, tinggi kerja, ruang kaki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang jangkauan, tinggi kerja, ruang kaki dengan pakem hierarki pengendalian: eliminasi sampai APD terakhir; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada jangkauan, tinggi kerja, ruang kaki, kekeliruan khas pembaca adalah tertukar antara jangkauan dan tinggi kerja, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam jangkauan, tinggi kerja, ruang kaki</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jangkauan, tinggi kerja, ruang kaki secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang jangkauan, tinggi kerja, ruang kaki. Pada akhir subbab, pembaca sanggup membedakan jangkauan dari tinggi kerja dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang jangkauan, tinggi kerja, ruang kaki.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam jangkauan dalam sejarah perkembangan pemahaman tentang jangkauan, tinggi kerja, ruang kaki</li>
-    <li>Pokok tinggi kerja pada subbab ini</li>
-    <li>Pokok ruang kaki pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; dimensi hitung terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti jangkauan, tinggi kerja, ruang kaki sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: NAB kebisingan 85 dBA untuk 8 jam kerja. Istilah penyusunnya — jangkauan; tinggi kerja; ruang kaki — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang jangkauan, tinggi kerja, ruang kaki. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur jangkauan, tinggi kerja, ruang kaki diringkas oleh pakem kelompok berikut: penyakit akibat kerja dari pajanan berulang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi jangkauan, tinggi kerja, ruang kaki pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus jangkauan dari awal sampai akhir: rumusan soal, penerapan pakem antropometri memakai persentil 5-95 populasi pekerja pada jangkauan, tinggi kerja, ruang kaki, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data jangkauan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang jangkauan, tinggi kerja, ruang kaki dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang jangkauan, tinggi kerja, ruang kaki. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai jangkauan, tinggi kerja, ruang kaki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai jangkauan, tinggi kerja, ruang kaki" sebagai bekal masuk; tanpa bekal itu, jangkauan, tinggi kerja, ruang kaki kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang jangkauan, tinggi kerja, ruang kaki untuk dipakai pada bab berikutnya, "Keterkaitan workstation duduk/berdiri dengan bahasan lain di buku ini". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil jangkauan, tinggi kerja, ruang kaki sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h3>B. Zona Jangkauan Vertikal Berdasarkan Tinggi Bahu dan Panjang Lengan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas penentuan zona vertikal dengan menghubungkan tinggi bahu, panjang lengan, dan postur kerja.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengembangkan metode untuk menilai posisi sasaran di atas atau di bawah tinggi bahu agar jangkauan vertikal tidak menghasilkan postur yang membebani lengan dan batang tubuh [S1] [S2]. Pengukuran dan uji tugas harus membedakan kondisi duduk dan berdiri serta memperhatikan lama mempertahankan posisi [S3].</p>
+<h4>Poin bahasan</h4><p>Tinggi bahu adalah landmark antropometri yang perlu didefinisikan dan diukur secara konsisten; panjang lengan memberi gambaran kapasitas geometris, tetapi bukan jaminan bahwa sasaran dapat dicapai dengan nyaman. Sasaran terlalu tinggi dapat mendorong elevasi lengan, sedangkan sasaran terlalu rendah dapat memicu fleksi batang tubuh atau leher, terutama bila pandangan terhalang.</p>
+<h4>Definisi &amp; notasi</h4><p>H<sub>b</sub> menyatakan tinggi bahu dari bidang lantai atau bidang duduk sesuai kondisi pengukuran, L<sub>l</sub> menyatakan panjang lengan menurut landmark yang ditetapkan, dan H<sub>s</sub> adalah tinggi sasaran dari bidang acuan yang sama. Selisih vertikal ΔH = H<sub>s</sub> − H<sub>b</sub> menunjukkan posisi sasaran relatif terhadap bahu, bukan ukuran kenyamanan secara tunggal.</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat H<sub>b</sub>, L<sub>l</sub>, posisi kaki dan badan, lalu ukur sudut lengan serta batang tubuh saat operator meraih sasaran; gunakan ΔH untuk membandingkan posisi, bukan untuk menganggap seluruh panjang lengan sebagai zona kerja yang aman. Uji tugas berulang dan postur statis yang berlangsung lebih dari 4 detik dengan mempertimbangkan sudut tubuh, kepala, dan lengan serta maximum holding time menurut pendekatan ISO 11226 [S3]; untuk postur gabungan, RULA dan REBA dapat membantu skrining [S4] [S5].</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: tinggi bahu operator berdiri H<sub>b</sub> = 142 cm dan tinggi kontrol H<sub>s</sub> = 167 cm, sehingga ΔH = 25 cm; bila panjang lengan terukur 70 cm, rasio ΔH terhadap L<sub>l</sub> adalah 25/70 = 0,36, yang tetap perlu diverifikasi melalui sudut lengan dan uji tugas. Latihan: H<sub>b</sub> = 128 cm dan H<sub>s</sub> = 110 cm; kunci: ΔH = −18 cm, artinya sasaran berada 18 cm di bawah tinggi bahu.</p>
+<h4>Batas Cakupan</h4><p>Rasio terhadap panjang lengan hanya alat bantu perbandingan dan bukan ambang keselamatan atau batas ergonomis universal. Evaluasi harus memakai postur aktual, frekuensi, durasi, beban, garis pandang, dan karakteristik tugas.</p>
+<h4>Keterkaitan</h4><p>Hasil pemetaan vertikal digunakan untuk mengatur tingkat rak dan posisi kontrol pada subbab C dan D. Subbab E menerapkan prinsip ukuran tubuh yang berbeda untuk menguji kecocokan rancangan pada rentang operator.</p>
 </details>
 
 <details>
-<summary><h2>Bab 14: Keterkaitan workstation duduk/berdiri dengan bahasan lain di buku ini</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Badan yang Nyaman: Antropometri dan Desain Tempat Kerja" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui besaran penentu dan hubungan dasar workstation duduk/berdiri; Mekanisme workstation duduk/berdiri langkah demi langkah; Bukti, data, dan contoh pendukung workstation duduk/berdiri; Salah tafsir yang lazim mengenai workstation duduk/berdiri. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan workstation duduk/berdiri dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar workstation duduk/berdiri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan workstation duduk/berdiri secara tepat dalam rangkaian keterkaitan workstation duduk/berdiri dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok workstation duduk/berdiri tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam keterkaitan workstation duduk/berdiri dengan bahasan lain di buku ini</li>
-    <li>Pokok hubungan dasar workstation duduk/berdiri pada subbab ini</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; kerangka kerja terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: workstation duduk/berdiri dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — penyakit akibat kerja dari pajanan berulang. Pembaca dikenalkan pada kosakata pokoknya — workstation duduk/berdiri — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan workstation duduk/berdiri dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada workstation duduk/berdiri bertumpu pada pakem kelompok ini: hierarki pengendalian: eliminasi sampai APD terakhir. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal workstation duduk/berdiri dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan workstation duduk/berdiri dengan bahasan lain di buku ini diambil kasus yang memuat workstation duduk/berdiri, lalu workstation duduk/berdiri dikerjakan mengikuti pakem antropometri memakai persentil 5-95 populasi pekerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data workstation duduk/berdiri dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga workstation duduk/berdiri harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan workstation duduk/berdiri dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme workstation duduk/berdiri langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, workstation duduk/berdiri meletakkan bekal bagi seluruh rangkaian keterkaitan workstation duduk/berdiri dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Mekanisme workstation duduk/berdiri langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan keterkaitan workstation duduk/berdiri dengan bahasan lain di buku ini dengan pakem NAB kebisingan 85 dBA untuk 8 jam kerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada workstation duduk/berdiri, kekeliruan khas pembaca adalah tertukar antara workstation duduk/berdiri dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme workstation duduk/berdiri langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan workstation duduk/berdiri secara tepat dalam rangkaian keterkaitan workstation duduk/berdiri dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil workstation duduk/berdiri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme workstation duduk/berdiri langkah demi langkah dalam keterkaitan workstation duduk/berdiri dengan bahasan lain di buku ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; dimensi hitung terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah workstation duduk/berdiri, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: NAB kebisingan 85 dBA untuk 8 jam kerja. Pembaca dikenalkan pada kosakata pokoknya — workstation duduk/berdiri — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan workstation duduk/berdiri dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks workstation duduk/berdiri.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada workstation duduk/berdiri, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan workstation duduk/berdiri dengan bahasan lain di buku ini yang memuat workstation duduk/berdiri: diketahui dan ditanyakan ditulis lebih dulu, pakem hierarki pengendalian: eliminasi sampai APD terakhir diterapkan pada workstation duduk/berdiri baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada workstation duduk/berdiri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada workstation duduk/berdiri, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan workstation duduk/berdiri dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar workstation duduk/berdiri") dan subbab berikutnya ("Bukti, data, dan contoh pendukung workstation duduk/berdiri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar workstation duduk/berdiri" sebagai bekal masuk; tanpa bekal itu, workstation duduk/berdiri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung workstation duduk/berdiri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada workstation duduk/berdiri ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (identifikasi bahaya dan penilaian risiko mendahului pengendalian); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung workstation duduk/berdiri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan workstation duduk/berdiri secara tepat dalam rangkaian keterkaitan workstation duduk/berdiri dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok workstation duduk/berdiri tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam keterkaitan workstation duduk/berdiri dengan bahasan lain di buku ini</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung workstation duduk/berdiri pada subbab ini</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; kerangka kerja terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti workstation duduk/berdiri sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: penyakit akibat kerja dari pajanan berulang. Istilah penyusunnya — workstation duduk/berdiri — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan workstation duduk/berdiri dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur workstation duduk/berdiri diringkas oleh pakem kelompok berikut: hierarki pengendalian: eliminasi sampai APD terakhir. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi workstation duduk/berdiri pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus workstation duduk/berdiri dari awal sampai akhir: rumusan soal, penerapan pakem NAB kebisingan 85 dBA untuk 8 jam kerja pada workstation duduk/berdiri, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data workstation duduk/berdiri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang workstation duduk/berdiri dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan workstation duduk/berdiri dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Mekanisme workstation duduk/berdiri langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai workstation duduk/berdiri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme workstation duduk/berdiri langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, workstation duduk/berdiri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai workstation duduk/berdiri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil workstation duduk/berdiri sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai workstation duduk/berdiri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan workstation duduk/berdiri secara tepat dalam rangkaian keterkaitan workstation duduk/berdiri dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai workstation duduk/berdiri — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai workstation duduk/berdiri dalam keterkaitan workstation duduk/berdiri dengan bahasan lain di buku ini</li>
-    <li>Kerangka: SMK3 menurut PP 50/2012 untuk perusahaan berisiko; kerangka kerja terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: workstation duduk/berdiri dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — identifikasi bahaya dan penilaian risiko mendahului pengendalian. Unsur istilah yang menyusunnya (workstation duduk/berdiri) diurai lebih dulu, sebab kekeliruan pada keterkaitan workstation duduk/berdiri dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada workstation duduk/berdiri bertumpu pada pakem kelompok ini: hierarki pengendalian: eliminasi sampai APD terakhir. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal workstation duduk/berdiri dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan workstation duduk/berdiri dengan bahasan lain di buku ini diambil kasus yang memuat workstation duduk/berdiri, lalu workstation duduk/berdiri dikerjakan mengikuti pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data workstation duduk/berdiri dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga workstation duduk/berdiri harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan workstation duduk/berdiri dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung workstation duduk/berdiri") dan subbab berikutnya ("Pertanyaan terbuka terkait workstation duduk/berdiri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung workstation duduk/berdiri" sebagai bekal masuk; tanpa bekal itu, workstation duduk/berdiri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait workstation duduk/berdiri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan keterkaitan workstation duduk/berdiri dengan bahasan lain di buku ini dengan pakem penyakit akibat kerja dari pajanan berulang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada workstation duduk/berdiri, kekeliruan khas pembaca adalah tertukar antara workstation duduk/berdiri dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait workstation duduk/berdiri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan workstation duduk/berdiri secara tepat dalam rangkaian keterkaitan workstation duduk/berdiri dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan workstation duduk/berdiri dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan workstation duduk/berdiri dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait workstation duduk/berdiri dalam keterkaitan workstation duduk/berdiri dengan bahasan lain di buku ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; kerangka kerja terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti workstation duduk/berdiri sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Pembaca dikenalkan pada kosakata pokoknya — workstation duduk/berdiri — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan workstation duduk/berdiri dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur workstation duduk/berdiri diringkas oleh pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi workstation duduk/berdiri pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus workstation duduk/berdiri dari awal sampai akhir: rumusan soal, penerapan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian pada workstation duduk/berdiri, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data workstation duduk/berdiri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang workstation duduk/berdiri dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan workstation duduk/berdiri dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai workstation duduk/berdiri") dan subbab berikutnya ("Sejarah singkat pemahaman tentang workstation duduk/berdiri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai workstation duduk/berdiri" sebagai bekal masuk; tanpa bekal itu, workstation duduk/berdiri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang workstation duduk/berdiri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil workstation duduk/berdiri sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang workstation duduk/berdiri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan workstation duduk/berdiri secara tepat dalam rangkaian keterkaitan workstation duduk/berdiri dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil workstation duduk/berdiri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang workstation duduk/berdiri dalam keterkaitan workstation duduk/berdiri dengan bahasan lain di buku ini</li>
-    <li>Kerangka: SMK3 menurut PP 50/2012 untuk perusahaan berisiko; kerangka kerja terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti workstation duduk/berdiri sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Unsur istilah yang menyusunnya (workstation duduk/berdiri) diurai lebih dulu, sebab kekeliruan pada keterkaitan workstation duduk/berdiri dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur workstation duduk/berdiri diringkas oleh pakem kelompok berikut: hierarki pengendalian: eliminasi sampai APD terakhir. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi workstation duduk/berdiri pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus workstation duduk/berdiri dari awal sampai akhir: rumusan soal, penerapan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi pada workstation duduk/berdiri, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data workstation duduk/berdiri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang workstation duduk/berdiri dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan workstation duduk/berdiri dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait workstation duduk/berdiri") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam workstation duduk/berdiri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait workstation duduk/berdiri" sebagai bekal masuk; tanpa bekal itu, workstation duduk/berdiri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam workstation duduk/berdiri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem antropometri memakai persentil 5-95 populasi pekerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil workstation duduk/berdiri sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam workstation duduk/berdiri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan workstation duduk/berdiri secara tepat dalam rangkaian keterkaitan workstation duduk/berdiri dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan workstation duduk/berdiri dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan workstation duduk/berdiri dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam workstation duduk/berdiri dalam keterkaitan workstation duduk/berdiri dengan bahasan lain di buku ini</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; kerangka kerja terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti workstation duduk/berdiri sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Unsur istilah yang menyusunnya (workstation duduk/berdiri) diurai lebih dulu, sebab kekeliruan pada keterkaitan workstation duduk/berdiri dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur workstation duduk/berdiri diringkas oleh pakem kelompok berikut: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi workstation duduk/berdiri pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus workstation duduk/berdiri dari awal sampai akhir: rumusan soal, penerapan pakem hierarki pengendalian: eliminasi sampai APD terakhir pada workstation duduk/berdiri, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data workstation duduk/berdiri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang workstation duduk/berdiri dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan workstation duduk/berdiri dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang workstation duduk/berdiri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang workstation duduk/berdiri" sebagai bekal masuk; tanpa bekal itu, workstation duduk/berdiri kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan workstation duduk/berdiri dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang jangkauan, tinggi kerja, ruang kaki". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem penyakit akibat kerja dari pajanan berulang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil workstation duduk/berdiri sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h3>C. Penempatan Komponen, Perkakas, dan Kontrol Berdasarkan Frekuensi Pemakaian</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menghubungkan frekuensi penggunaan dengan lokasi komponen, perkakas, dan kontrol pada zona kerja.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyusun aturan prioritas penempatan agar benda yang sering digunakan mudah dicapai, terlihat, dan dioperasikan tanpa gerakan tambahan yang tidak perlu [S1]. Penilaian menggabungkan frekuensi, arah gerak, beban, presisi, dan paparan postur dalam tugas yang diamati [S3] [S4].</p>
+<h4>Poin bahasan</h4><p>Tempatkan komponen dan kontrol yang paling sering digunakan pada zona normal yang sesuai dengan arah kerja, sedangkan benda yang jarang dipakai dapat ditempatkan lebih jauh selama tetap dapat diakses dengan aman. Benda berat, rapuh, panas, atau yang memerlukan kendali presisi perlu dinilai tersendiri, karena frekuensi saja tidak cukup untuk menetapkan lokasi.</p>
+<h4>Definisi &amp; notasi</h4><p>Frekuensi f adalah jumlah penggunaan dalam satu satuan waktu atau satu siklus kerja, dan t<sub>i</sub> adalah waktu akses untuk benda ke-i. Kategori tinggi, sedang, dan rendah merupakan kelas operasional yang ditentukan dari data proses; kategori tersebut bukan ambang antropometri baku.</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun daftar benda dan kontrol, catat f, t<sub>i</sub>, jarak jangkau, beban, serta jenis gerak; urutkan terlebih dahulu menurut frekuensi dan risiko, lalu uji penempatan pada zona normal. Sebagai indeks penyaringan internal, I<sub>a</sub> = f × t<sub>i</sub> dapat membantu membandingkan waktu akses total per periode, tetapi keputusan akhir tetap perlu memeriksa postur, urutan kerja, pandangan, dan risiko operasi [S1] [S3] [S5].</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: tombol dipakai 30 kali per jam dengan waktu akses 1,2 detik, sehingga I<sub>a</sub> = 30 × 1,2 = 36 detik per jam; tombol kedua dipakai 12 kali dengan akses 2 detik, menghasilkan 24 detik per jam, maka tombol pertama lebih layak diprioritaskan untuk pemindahan ke zona normal setelah uji postur. Latihan: perkakas dipakai 15 kali per jam dengan akses 1,6 detik; kunci: I<sub>a</sub> = 24 detik per jam.</p>
+<h4>Batas Cakupan</h4><p>Indeks akses tidak mengukur risiko cedera, beban mental, kesalahan operasi, atau kecukupan ruang secara langsung. Penempatan kontrol juga wajib mempertahankan fungsi keselamatan, urutan proses, identifikasi yang jelas, dan akses untuk perawatan.</p>
+<h4>Keterkaitan</h4><p>Zona horizontal subbab A dan zona vertikal subbab B menjadi batas awal penentuan posisi; akses pada rak dan lini berjajar diperiksa pada subbab D. Kecocokan penempatan harus diuji untuk operator dengan ukuran tubuh berbeda sebagaimana dibahas pada subbab E.</p>
 </details>
 
 <details>
-<summary><h2>Bab 15: Batas keabsahan uraian tentang jangkauan, tinggi kerja, ruang kaki</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Badan yang Nyaman: Antropometri dan Desain Tempat Kerja" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui pengertian jangkauan, tinggi kerja, ruang kaki dan kedudukannya dalam bab ini; Penerapan jangkauan, tinggi kerja, ruang kaki pada kasus nyata; Batas keabsahan dan kegagalan model jangkauan, tinggi kerja, ruang kaki; Teknik pengukuran yang terkait dengan jangkauan, tinggi kerja, ruang kaki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang jangkauan, tinggi kerja, ruang kaki sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian jangkauan, tinggi kerja, ruang kaki dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jangkauan, tinggi kerja, ruang kaki secara tepat dalam rangkaian batas keabsahan uraian tentang jangkauan, tinggi kerja, ruang kaki. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai jangkauan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian jangkauan dalam batas keabsahan uraian tentang jangkauan, tinggi kerja, ruang kaki</li>
-    <li>Pokok tinggi kerja pada subbab ini</li>
-    <li>Pokok ruang kaki pada subbab ini</li>
-    <li>Kerangka: SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dimensi hitung terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah jangkauan, tinggi kerja, ruang kaki, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: NAB kebisingan 85 dBA untuk 8 jam kerja. Istilah penyusunnya — jangkauan; tinggi kerja; ruang kaki — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang jangkauan, tinggi kerja, ruang kaki. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyakit akibat kerja dari pajanan berulang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks jangkauan, tinggi kerja, ruang kaki.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada jangkauan, tinggi kerja, ruang kaki, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang jangkauan, tinggi kerja, ruang kaki yang memuat jangkauan: diketahui dan ditanyakan ditulis lebih dulu, pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko diterapkan pada jangkauan, tinggi kerja, ruang kaki baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada jangkauan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada jangkauan, tinggi kerja, ruang kaki, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang jangkauan, tinggi kerja, ruang kaki. Ruang subbab berikutnya ("Penerapan jangkauan, tinggi kerja, ruang kaki pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, jangkauan, tinggi kerja, ruang kaki meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang jangkauan, tinggi kerja, ruang kaki. Ke depan, hasilnya diteruskan ke "Penerapan jangkauan, tinggi kerja, ruang kaki pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem hierarki pengendalian: eliminasi sampai APD terakhir dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan jangkauan, tinggi kerja, ruang kaki pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jangkauan, tinggi kerja, ruang kaki secara tepat dalam rangkaian batas keabsahan uraian tentang jangkauan, tinggi kerja, ruang kaki. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok jangkauan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan jangkauan dalam batas keabsahan uraian tentang jangkauan, tinggi kerja, ruang kaki</li>
-    <li>Pokok tinggi kerja pada subbab ini</li>
-    <li>Pokok ruang kaki pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; kerangka kerja terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: jangkauan, tinggi kerja, ruang kaki dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — penyakit akibat kerja dari pajanan berulang. Istilah penyusunnya — jangkauan; tinggi kerja; ruang kaki — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang jangkauan, tinggi kerja, ruang kaki. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada jangkauan, tinggi kerja, ruang kaki bertumpu pada pakem kelompok ini: NAB kebisingan 85 dBA untuk 8 jam kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal jangkauan, tinggi kerja, ruang kaki dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang jangkauan, tinggi kerja, ruang kaki diambil kasus yang memuat jangkauan, lalu jangkauan, tinggi kerja, ruang kaki dikerjakan mengikuti pakem hierarki pengendalian: eliminasi sampai APD terakhir sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data jangkauan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga jangkauan, tinggi kerja, ruang kaki harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang jangkauan, tinggi kerja, ruang kaki dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian jangkauan, tinggi kerja, ruang kaki dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model jangkauan, tinggi kerja, ruang kaki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian jangkauan, tinggi kerja, ruang kaki dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, jangkauan, tinggi kerja, ruang kaki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model jangkauan, tinggi kerja, ruang kaki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang jangkauan, tinggi kerja, ruang kaki dengan pakem antropometri memakai persentil 5-95 populasi pekerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada jangkauan, tinggi kerja, ruang kaki, kekeliruan khas pembaca adalah tertukar antara jangkauan dan tinggi kerja, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model jangkauan, tinggi kerja, ruang kaki</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jangkauan, tinggi kerja, ruang kaki secara tepat dalam rangkaian batas keabsahan uraian tentang jangkauan, tinggi kerja, ruang kaki. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil jangkauan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam batas keabsahan uraian tentang jangkauan, tinggi kerja, ruang kaki</li>
-    <li>Pokok kegagalan model jangkauan pada subbab ini</li>
-    <li>Pokok tinggi kerja pada subbab ini</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; dimensi hitung terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti jangkauan, tinggi kerja, ruang kaki sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: penyakit akibat kerja dari pajanan berulang. Pembaca dikenalkan pada kosakata pokoknya — jangkauan; tinggi kerja; ruang kaki — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang jangkauan, tinggi kerja, ruang kaki, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur jangkauan, tinggi kerja, ruang kaki diringkas oleh pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi jangkauan, tinggi kerja, ruang kaki pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus jangkauan dari awal sampai akhir: rumusan soal, penerapan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi pada jangkauan, tinggi kerja, ruang kaki, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data jangkauan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang jangkauan, tinggi kerja, ruang kaki dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang jangkauan, tinggi kerja, ruang kaki dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan jangkauan, tinggi kerja, ruang kaki pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan jangkauan, tinggi kerja, ruang kaki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan jangkauan, tinggi kerja, ruang kaki pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, jangkauan, tinggi kerja, ruang kaki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan jangkauan, tinggi kerja, ruang kaki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem hierarki pengendalian: eliminasi sampai APD terakhir; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil jangkauan, tinggi kerja, ruang kaki sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan jangkauan, tinggi kerja, ruang kaki</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jangkauan, tinggi kerja, ruang kaki secara tepat dalam rangkaian batas keabsahan uraian tentang jangkauan, tinggi kerja, ruang kaki. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai jangkauan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan jangkauan dalam batas keabsahan uraian tentang jangkauan, tinggi kerja, ruang kaki</li>
-    <li>Pokok tinggi kerja pada subbab ini</li>
-    <li>Pokok ruang kaki pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; dimensi hitung terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah jangkauan, tinggi kerja, ruang kaki, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: penyakit akibat kerja dari pajanan berulang. Istilah penyusunnya — jangkauan; tinggi kerja; ruang kaki — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang jangkauan, tinggi kerja, ruang kaki. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks jangkauan, tinggi kerja, ruang kaki.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada jangkauan, tinggi kerja, ruang kaki, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang jangkauan, tinggi kerja, ruang kaki yang memuat jangkauan: diketahui dan ditanyakan ditulis lebih dulu, pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko diterapkan pada jangkauan, tinggi kerja, ruang kaki baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada jangkauan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada jangkauan, tinggi kerja, ruang kaki, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang jangkauan, tinggi kerja, ruang kaki. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model jangkauan, tinggi kerja, ruang kaki") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam jangkauan, tinggi kerja, ruang kaki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model jangkauan, tinggi kerja, ruang kaki" sebagai bekal masuk; tanpa bekal itu, jangkauan, tinggi kerja, ruang kaki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam jangkauan, tinggi kerja, ruang kaki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem hierarki pengendalian: eliminasi sampai APD terakhir dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada jangkauan, tinggi kerja, ruang kaki ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (NAB kebisingan 85 dBA untuk 8 jam kerja); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam jangkauan, tinggi kerja, ruang kaki</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jangkauan, tinggi kerja, ruang kaki secara tepat dalam rangkaian batas keabsahan uraian tentang jangkauan, tinggi kerja, ruang kaki. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai jangkauan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam jangkauan dalam batas keabsahan uraian tentang jangkauan, tinggi kerja, ruang kaki</li>
-    <li>Pokok tinggi kerja pada subbab ini</li>
-    <li>Pokok ruang kaki pada subbab ini</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; dimensi hitung terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah jangkauan, tinggi kerja, ruang kaki, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: NAB kebisingan 85 dBA untuk 8 jam kerja. Unsur istilah yang menyusunnya (jangkauan; tinggi kerja; ruang kaki) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang jangkauan, tinggi kerja, ruang kaki umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyakit akibat kerja dari pajanan berulang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks jangkauan, tinggi kerja, ruang kaki.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada jangkauan, tinggi kerja, ruang kaki, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang jangkauan, tinggi kerja, ruang kaki yang memuat jangkauan: diketahui dan ditanyakan ditulis lebih dulu, pakem hierarki pengendalian: eliminasi sampai APD terakhir diterapkan pada jangkauan, tinggi kerja, ruang kaki baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada jangkauan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada jangkauan, tinggi kerja, ruang kaki, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang jangkauan, tinggi kerja, ruang kaki. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan jangkauan, tinggi kerja, ruang kaki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan jangkauan, tinggi kerja, ruang kaki" sebagai bekal masuk; tanpa bekal itu, jangkauan, tinggi kerja, ruang kaki kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang jangkauan, tinggi kerja, ruang kaki untuk dipakai pada bab berikutnya, "Studi kasus: pencahayaan dan tata letak pada sistem nyata". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem antropometri memakai persentil 5-95 populasi pekerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<summary><h3>D. Analisis Aksesibilitas pada Rak Penyimpanan dan Lini Perakitan Berjajar</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini memandu penilaian akses pada rak dan stasiun yang disusun berjajar, termasuk hambatan dan pola perpindahan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menilai apakah barang pada rak dan komponen pada lini dapat dicapai, dikenali, dan dipindahkan tanpa jangkauan berlebihan atau postur statis yang tidak sesuai [S1] [S3]. Analisis mencakup arah pendekatan, jarak antarstasiun, ruang bebas, kebutuhan pandangan, dan akses pemeliharaan.</p>
+<h4>Poin bahasan</h4><p>Pada rak, evaluasi tinggi ambil, kedalaman, jarak dari tepi, dan kemungkinan menghalangi benda lain; pada lini berjajar, evaluasi jangkauan melintang, urutan operasi, dan ruang gerak antaroperator. Aksesibilitas bukan sekadar kemampuan menyentuh barang, sebab benda dapat terjangkau tetapi tetap memerlukan putaran badan, deviasi pergelangan, atau gaya yang tidak sesuai.</p>
+<h4>Definisi &amp; notasi</h4><p>Jarak akses d<sub>a</sub> adalah jarak dari titik acuan operator ke sasaran pada arah tugas, H<sub>a</sub> adalah tinggi sasaran, dan c adalah ruang bebas yang tersisa setelah benda serta penghalang diperhitungkan. Catat pula frekuensi pengambilan, massa benda, arah gerak, dan durasi postur; gunakan satuan serta titik acuan yang konsisten.</p>
+<h4>Rumus &amp; prosedur</h4><p>Petakan titik pengambilan dan penempatan, ukur d<sub>a</sub> dan H<sub>a</sub> pada setiap posisi rak atau stasiun, lalu bandingkan dengan zona jangkauan hasil pengukuran operator; catat kebutuhan melangkah, memutar badan, atau memindahkan penghalang. Amati siklus berulang, nilai postur statis yang berlangsung lebih dari 4 detik menurut ISO 11226, dan gunakan RULA untuk skrining anggota gerak atas atau REBA untuk postur seluruh tubuh bila sesuai tujuan evaluasi [S3] [S4] [S5].</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pada rak, barang berada 42 cm ke depan dan 16 cm ke samping dari proyeksi bahu; d<sub>a</sub> = √(42<sup>2</sup> + 16<sup>2</sup>) = √2020 = 44,9 cm, sehingga bila batas normal hasil pengukuran tugas adalah 38 cm, barang berada 6,9 cm di luar zona normal dan perlu uji pemindahan. Latihan: sasaran berjarak 30 cm ke depan dan 40 cm ke samping; kunci: d<sub>a</sub> = 50 cm.</p>
+<h4>Batas Cakupan</h4><p>Pengukuran jarak tidak menggantikan evaluasi gaya, kestabilan rak, risiko tertimpa, visibilitas, atau kesesuaian prosedur penyimpanan. RULA dan REBA adalah metode skrining postur, bukan pengganti penilaian risiko menyeluruh atau pengukuran antropometri.</p>
+<h4>Keterkaitan</h4><p>Penempatan benda mengikuti prinsip frekuensi pemakaian pada subbab C dan zona horizontal serta vertikal pada subbab A dan B. Perbedaan jangkauan antaroperator perlu diperiksa dengan prosedur verifikasi subbab E sebelum rancangan ditetapkan.</p>
 </details>
 
 <details>
-<summary><h2>Bab 16: Studi kasus: pencahayaan dan tata letak pada sistem nyata</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Badan yang Nyaman: Antropometri dan Desain Tempat Kerja" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui bukti, data, dan contoh pendukung pencahayaan dan tata letak; Salah tafsir yang lazim mengenai pencahayaan dan tata letak; Pertanyaan terbuka terkait pencahayaan dan tata letak; Teknik pengukuran yang terkait dengan pencahayaan dan tata letak. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: pencahayaan dan tata letak pada sistem nyata sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung pencahayaan dan tata letak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan tata letak secara tepat dalam rangkaian studi kasus: pencahayaan dan tata letak pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pencahayaan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam studi kasus: pencahayaan dan tata letak pada sistem nyata</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung pencahayaan pada subbab ini</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; dimensi hitung terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pencahayaan dan tata letak, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Pembaca dikenalkan pada kosakata pokoknya — pencahayaan; tata letak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: pencahayaan dan tata letak pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pencahayaan dan tata letak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pencahayaan dan tata letak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: pencahayaan dan tata letak pada sistem nyata yang memuat pencahayaan: diketahui dan ditanyakan ditulis lebih dulu, pakem NAB kebisingan 85 dBA untuk 8 jam kerja diterapkan pada pencahayaan dan tata letak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pencahayaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pencahayaan dan tata letak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: pencahayaan dan tata letak pada sistem nyata. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai pencahayaan dan tata letak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pencahayaan dan tata letak meletakkan bekal bagi seluruh rangkaian studi kasus: pencahayaan dan tata letak pada sistem nyata. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai pencahayaan dan tata letak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem antropometri memakai persentil 5-95 populasi pekerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai pencahayaan dan tata letak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan tata letak secara tepat dalam rangkaian studi kasus: pencahayaan dan tata letak pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan pencahayaan dari tata letak dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: pencahayaan dan tata letak pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai pencahayaan dalam studi kasus: pencahayaan dan tata letak pada sistem nyata</li>
-    <li>Pokok tata letak pada subbab ini</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; kerangka kerja terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pencahayaan dan tata letak dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — NAB kebisingan 85 dBA untuk 8 jam kerja. Pembaca dikenalkan pada kosakata pokoknya — pencahayaan; tata letak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: pencahayaan dan tata letak pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pencahayaan dan tata letak bertumpu pada pakem kelompok ini: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pencahayaan dan tata letak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: pencahayaan dan tata letak pada sistem nyata diambil kasus yang memuat pencahayaan, lalu pencahayaan dan tata letak dikerjakan mengikuti pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pencahayaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pencahayaan dan tata letak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: pencahayaan dan tata letak pada sistem nyata. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung pencahayaan dan tata letak") dan subbab berikutnya ("Pertanyaan terbuka terkait pencahayaan dan tata letak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung pencahayaan dan tata letak" sebagai bekal masuk; tanpa bekal itu, pencahayaan dan tata letak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait pencahayaan dan tata letak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan studi kasus: pencahayaan dan tata letak pada sistem nyata dengan pakem antropometri memakai persentil 5-95 populasi pekerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pencahayaan dan tata letak, kekeliruan khas pembaca adalah tertukar antara pencahayaan dan tata letak, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pertanyaan terbuka terkait pencahayaan dan tata letak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan tata letak secara tepat dalam rangkaian studi kasus: pencahayaan dan tata letak pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan pencahayaan dari tata letak dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: pencahayaan dan tata letak pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait pencahayaan dalam studi kasus: pencahayaan dan tata letak pada sistem nyata</li>
-    <li>Pokok tata letak pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; dimensi hitung terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pencahayaan dan tata letak, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: hierarki pengendalian: eliminasi sampai APD terakhir. Unsur istilah yang menyusunnya (pencahayaan; tata letak) diurai lebih dulu, sebab kekeliruan pada studi kasus: pencahayaan dan tata letak pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyakit akibat kerja dari pajanan berulang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pencahayaan dan tata letak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pencahayaan dan tata letak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: pencahayaan dan tata letak pada sistem nyata yang memuat pencahayaan: diketahui dan ditanyakan ditulis lebih dulu, pakem antropometri memakai persentil 5-95 populasi pekerja diterapkan pada pencahayaan dan tata letak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pencahayaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pencahayaan dan tata letak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: pencahayaan dan tata letak pada sistem nyata. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai pencahayaan dan tata letak") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan pencahayaan dan tata letak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai pencahayaan dan tata letak" sebagai bekal masuk; tanpa bekal itu, pencahayaan dan tata letak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan pencahayaan dan tata letak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan pencahayaan dan tata letak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan tata letak secara tepat dalam rangkaian studi kasus: pencahayaan dan tata letak pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pencahayaan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan pencahayaan dalam studi kasus: pencahayaan dan tata letak pada sistem nyata</li>
-    <li>Pokok tata letak pada subbab ini</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; kerangka kerja terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pencahayaan dan tata letak, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Pembaca dikenalkan pada kosakata pokoknya — pencahayaan; tata letak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: pencahayaan dan tata letak pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: hierarki pengendalian: eliminasi sampai APD terakhir. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pencahayaan dan tata letak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pencahayaan dan tata letak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: pencahayaan dan tata letak pada sistem nyata yang memuat pencahayaan: diketahui dan ditanyakan ditulis lebih dulu, pakem NAB kebisingan 85 dBA untuk 8 jam kerja diterapkan pada pencahayaan dan tata letak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pencahayaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pencahayaan dan tata letak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: pencahayaan dan tata letak pada sistem nyata. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait pencahayaan dan tata letak") dan subbab berikutnya ("Sintesis sementara mengenai pencahayaan dan tata letak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait pencahayaan dan tata letak" sebagai bekal masuk; tanpa bekal itu, pencahayaan dan tata letak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai pencahayaan dan tata letak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pencahayaan dan tata letak ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hierarki pengendalian: eliminasi sampai APD terakhir); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai pencahayaan dan tata letak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan tata letak secara tepat dalam rangkaian studi kasus: pencahayaan dan tata letak pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pencahayaan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai pencahayaan dalam studi kasus: pencahayaan dan tata letak pada sistem nyata</li>
-    <li>Pokok tata letak pada subbab ini</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; kerangka kerja terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pencahayaan dan tata letak, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Unsur istilah yang menyusunnya (pencahayaan; tata letak) diurai lebih dulu, sebab kekeliruan pada studi kasus: pencahayaan dan tata letak pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pencahayaan dan tata letak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pencahayaan dan tata letak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: pencahayaan dan tata letak pada sistem nyata yang memuat pencahayaan: diketahui dan ditanyakan ditulis lebih dulu, pakem hierarki pengendalian: eliminasi sampai APD terakhir diterapkan pada pencahayaan dan tata letak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pencahayaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pencahayaan dan tata letak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: pencahayaan dan tata letak pada sistem nyata. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan pencahayaan dan tata letak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan pencahayaan dan tata letak" sebagai bekal masuk; tanpa bekal itu, pencahayaan dan tata letak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: pencahayaan dan tata letak pada sistem nyata untuk dipakai pada bab berikutnya, "Studi kasus: evaluasi postur pengantar (RULA/REBA) pada sistem nyata". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem penyakit akibat kerja dari pajanan berulang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<summary><h3>E. Verifikasi Jangkauan untuk Operator Pria P95 dan Wanita P5</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan pemeriksaan rancangan dengan kelompok antropometri ekstrem yang relevan terhadap dimensi jangkauan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memverifikasi bahwa tata letak tidak hanya sesuai bagi operator berukuran rata-rata, tetapi juga mengakomodasi variasi tubuh yang relevan, termasuk operator pria P95 dan wanita P5 [S2]. Pemeriksaan mendukung pemenuhan pertimbangan alat yang sesuai dengan ukuran tubuh pekerja dalam prinsip ergonomi kerja [S1].</p>
+<h4>Poin bahasan</h4><p>Persentil adalah posisi suatu nilai dalam distribusi ukuran populasi, bukan ukuran tubuh gabungan yang mewakili satu orang untuk semua dimensi. Untuk jangkauan, operator dengan ukuran kecil dapat menjadi kasus kritis; untuk ruang bebas atau ukuran bukaan, operator dengan ukuran besar dapat menjadi kasus kritis, sehingga pemilihan persentil harus mengikuti dimensi dan tugas.</p>
+<h4>Definisi &amp; notasi</h4><p>P5 dan P95 menyatakan persentil ke-5 dan ke-95 dari dimensi antropometri tertentu pada populasi rujukan, sedangkan R<sub>5</sub> dan R<sub>95</sub> dapat menyatakan jangkauan yang diukur pada kelompok tersebut. Pengukuran perlu mengikuti definisi landmark, posisi tubuh, dan prosedur yang konsisten dengan ISO 7250-1:2017; jangan menganggap pria P95 dan wanita P5 sebagai persentil yang otomatis berlaku untuk setiap ukuran [S2].</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan dimensi kritis, populasi sasaran, dan kondisi kerja; ukur jangkauan horizontal serta vertikal pada peserta atau data yang sesuai, kemudian bandingkan jarak sasaran d dengan jangkauan terukur R untuk tiap kelompok. Catat hasil gagal bila d &gt; R pada tugas yang harus dapat dilakukan, ubah tata letak atau sediakan penyetelan, lalu uji kembali postur dan durasi; evaluasi postur statis serta gunakan RULA atau REBA sebagai skrining bila diperlukan [S3] [S4] [S5].</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: jarak kontrol dari titik acuan adalah 52 cm, sedangkan jangkauan horizontal terukur operator wanita P5 adalah 48 cm dan operator pria P95 adalah 61 cm; selisih pada P5 adalah 52 − 48 = 4 cm di luar jangkauan, sementara P95 memiliki sisa jangkauan 9 cm, sehingga kontrol perlu didekatkan atau tata letak disetel. Latihan: sasaran 45 cm dan jangkauan terukur kelompok P5 47 cm; kunci: tersedia margin jangkauan 2 cm, tetapi kenyamanan tetap harus diverifikasi melalui uji tugas.</p>
+<h4>Batas Cakupan</h4><p>P5 dan P95 tidak menjamin semua pekerja terakomodasi, dan penerapan satu persentil untuk seluruh dimensi dapat menghasilkan rancangan yang tidak sesuai. Pilih populasi rujukan, dimensi, kelonggaran, dan opsi penyetelan berdasarkan tugas serta kebutuhan nyata tempat kerja.</p>
+<h4>Keterkaitan</h4><p>Verifikasi ini menguji zona horizontal subbab A, zona vertikal subbab B, prioritas penempatan subbab C, dan akses rak atau lini pada subbab D. Temuan harus diterjemahkan menjadi perubahan tata letak yang dapat diuji ulang dan didokumentasikan.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 17: Studi kasus: evaluasi postur pengantar (RULA/REBA) pada sistem nyata</h2></summary>
+<summary><h2>Bab 5: Penentuan Tinggi Permukaan Kerja Berdasarkan Jenis Tugas</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas penentuan tinggi permukaan kerja dengan mempertimbangkan ukuran tubuh, postur, jenis tugas, serta konfigurasi stasiun kerja. Nilai penyesuaian yang diberikan merupakan panduan desain yang perlu diverifikasi melalui pengamatan kerja dan pengukuran di lokasi.</p>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Badan yang Nyaman: Antropometri dan Desain Tempat Kerja" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui bukti, data, dan contoh pendukung evaluasi postur pengantar (RULA/REBA); Pertanyaan terbuka terkait evaluasi postur pengantar (RULA/REBA); Teknik pengukuran yang terkait dengan evaluasi postur pengantar (RULA/REBA); Perbandingan dengan pendekatan lain dalam evaluasi postur pengantar (RULA/REBA). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: evaluasi postur pengantar (RULA/REBA) pada sistem nyata sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung evaluasi postur pengantar (RULA/REBA)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan evaluasi postur pengantar (RULA/REBA) secara tepat dalam rangkaian studi kasus: evaluasi postur pengantar (RULA/REBA) pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil evaluasi postur pengantar (RULA/REBA) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam studi kasus: evaluasi postur pengantar (RULA/REBA) pada sistem nyata</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung evaluasi postur pengantar (RULA/REBA) pada subbab ini</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; kerangka kerja terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: evaluasi postur pengantar (RULA/REBA) dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — penyakit akibat kerja dari pajanan berulang. Istilah penyusunnya — evaluasi postur pengantar (RULA/REBA) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: evaluasi postur pengantar (RULA/REBA) pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada evaluasi postur pengantar (RULA/REBA) bertumpu pada pakem kelompok ini: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal evaluasi postur pengantar (RULA/REBA) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: evaluasi postur pengantar (RULA/REBA) pada sistem nyata diambil kasus yang memuat evaluasi postur pengantar (RULA/REBA), lalu evaluasi postur pengantar (RULA/REBA) dikerjakan mengikuti pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data evaluasi postur pengantar (RULA/REBA) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga evaluasi postur pengantar (RULA/REBA) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: evaluasi postur pengantar (RULA/REBA) pada sistem nyata. Ruang subbab berikutnya ("Pertanyaan terbuka terkait evaluasi postur pengantar (RULA/REBA)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, evaluasi postur pengantar (RULA/REBA) meletakkan bekal bagi seluruh rangkaian studi kasus: evaluasi postur pengantar (RULA/REBA) pada sistem nyata. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait evaluasi postur pengantar (RULA/REBA)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan studi kasus: evaluasi postur pengantar (RULA/REBA) pada sistem nyata dengan pakem hierarki pengendalian: eliminasi sampai APD terakhir; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Pertanyaan terbuka terkait evaluasi postur pengantar (RULA/REBA)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan evaluasi postur pengantar (RULA/REBA) secara tepat dalam rangkaian studi kasus: evaluasi postur pengantar (RULA/REBA) pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan evaluasi postur pengantar (RULA/REBA) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: evaluasi postur pengantar (RULA/REBA) pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait evaluasi postur pengantar (RULA/REBA) dalam studi kasus: evaluasi postur pengantar (RULA/REBA) pada sistem nyata</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; dimensi hitung terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah evaluasi postur pengantar (RULA/REBA), dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: NAB kebisingan 85 dBA untuk 8 jam kerja. Istilah penyusunnya — evaluasi postur pengantar (RULA/REBA) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: evaluasi postur pengantar (RULA/REBA) pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: hierarki pengendalian: eliminasi sampai APD terakhir. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks evaluasi postur pengantar (RULA/REBA).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada evaluasi postur pengantar (RULA/REBA), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: evaluasi postur pengantar (RULA/REBA) pada sistem nyata yang memuat evaluasi postur pengantar (RULA/REBA): diketahui dan ditanyakan ditulis lebih dulu, pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko diterapkan pada evaluasi postur pengantar (RULA/REBA) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada evaluasi postur pengantar (RULA/REBA) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada evaluasi postur pengantar (RULA/REBA), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: evaluasi postur pengantar (RULA/REBA) pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung evaluasi postur pengantar (RULA/REBA)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan evaluasi postur pengantar (RULA/REBA)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung evaluasi postur pengantar (RULA/REBA)" sebagai bekal masuk; tanpa bekal itu, evaluasi postur pengantar (RULA/REBA) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan evaluasi postur pengantar (RULA/REBA)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem penyakit akibat kerja dari pajanan berulang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Teknik pengukuran yang terkait dengan evaluasi postur pengantar (RULA/REBA)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan evaluasi postur pengantar (RULA/REBA) secara tepat dalam rangkaian studi kasus: evaluasi postur pengantar (RULA/REBA) pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan evaluasi postur pengantar (RULA/REBA) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: evaluasi postur pengantar (RULA/REBA) pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan evaluasi postur pengantar (RULA/REBA) dalam studi kasus: evaluasi postur pengantar (RULA/REBA) pada sistem nyata</li>
-    <li>Kerangka: hierarki pengendalian: eliminasi sampai APD terakhir; kerangka kerja terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah evaluasi postur pengantar (RULA/REBA), dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Pembaca dikenalkan pada kosakata pokoknya — evaluasi postur pengantar (RULA/REBA) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: evaluasi postur pengantar (RULA/REBA) pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks evaluasi postur pengantar (RULA/REBA).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada evaluasi postur pengantar (RULA/REBA), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: evaluasi postur pengantar (RULA/REBA) pada sistem nyata yang memuat evaluasi postur pengantar (RULA/REBA): diketahui dan ditanyakan ditulis lebih dulu, pakem hierarki pengendalian: eliminasi sampai APD terakhir diterapkan pada evaluasi postur pengantar (RULA/REBA) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada evaluasi postur pengantar (RULA/REBA) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada evaluasi postur pengantar (RULA/REBA), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: evaluasi postur pengantar (RULA/REBA) pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait evaluasi postur pengantar (RULA/REBA)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam evaluasi postur pengantar (RULA/REBA)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait evaluasi postur pengantar (RULA/REBA)" sebagai bekal masuk; tanpa bekal itu, evaluasi postur pengantar (RULA/REBA) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam evaluasi postur pengantar (RULA/REBA)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem penyakit akibat kerja dari pajanan berulang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada evaluasi postur pengantar (RULA/REBA) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam evaluasi postur pengantar (RULA/REBA)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan evaluasi postur pengantar (RULA/REBA) secara tepat dalam rangkaian studi kasus: evaluasi postur pengantar (RULA/REBA) pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan evaluasi postur pengantar (RULA/REBA) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: evaluasi postur pengantar (RULA/REBA) pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam evaluasi postur pengantar (RULA/REBA) dalam studi kasus: evaluasi postur pengantar (RULA/REBA) pada sistem nyata</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; kerangka kerja terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah evaluasi postur pengantar (RULA/REBA), dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Istilah penyusunnya — evaluasi postur pengantar (RULA/REBA) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: evaluasi postur pengantar (RULA/REBA) pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks evaluasi postur pengantar (RULA/REBA).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada evaluasi postur pengantar (RULA/REBA), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: evaluasi postur pengantar (RULA/REBA) pada sistem nyata yang memuat evaluasi postur pengantar (RULA/REBA): diketahui dan ditanyakan ditulis lebih dulu, pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko diterapkan pada evaluasi postur pengantar (RULA/REBA) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada evaluasi postur pengantar (RULA/REBA) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada evaluasi postur pengantar (RULA/REBA), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: evaluasi postur pengantar (RULA/REBA) pada sistem nyata. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan evaluasi postur pengantar (RULA/REBA)") dan subbab berikutnya ("Sintesis sementara mengenai evaluasi postur pengantar (RULA/REBA)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan evaluasi postur pengantar (RULA/REBA)" sebagai bekal masuk; tanpa bekal itu, evaluasi postur pengantar (RULA/REBA) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai evaluasi postur pengantar (RULA/REBA)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem hierarki pengendalian: eliminasi sampai APD terakhir dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai evaluasi postur pengantar (RULA/REBA)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan evaluasi postur pengantar (RULA/REBA) secara tepat dalam rangkaian studi kasus: evaluasi postur pengantar (RULA/REBA) pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai evaluasi postur pengantar (RULA/REBA) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai evaluasi postur pengantar (RULA/REBA) dalam studi kasus: evaluasi postur pengantar (RULA/REBA) pada sistem nyata</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; kerangka kerja terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti evaluasi postur pengantar (RULA/REBA) sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: NAB kebisingan 85 dBA untuk 8 jam kerja. Unsur istilah yang menyusunnya (evaluasi postur pengantar (RULA/REBA)) diurai lebih dulu, sebab kekeliruan pada studi kasus: evaluasi postur pengantar (RULA/REBA) pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur evaluasi postur pengantar (RULA/REBA) diringkas oleh pakem kelompok berikut: penyakit akibat kerja dari pajanan berulang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi evaluasi postur pengantar (RULA/REBA) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus evaluasi postur pengantar (RULA/REBA) dari awal sampai akhir: rumusan soal, penerapan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian pada evaluasi postur pengantar (RULA/REBA), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data evaluasi postur pengantar (RULA/REBA) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang evaluasi postur pengantar (RULA/REBA) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: evaluasi postur pengantar (RULA/REBA) pada sistem nyata. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam evaluasi postur pengantar (RULA/REBA)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam evaluasi postur pengantar (RULA/REBA)" sebagai bekal masuk; tanpa bekal itu, evaluasi postur pengantar (RULA/REBA) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: evaluasi postur pengantar (RULA/REBA) pada sistem nyata untuk dipakai pada bab berikutnya, "Studi kasus: antropometri dan desain tempat kerja: data antropometri pada sistem nyata". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil evaluasi postur pengantar (RULA/REBA) sebagai bahan mentahnya.</p>
-
-  </details>
-
+<details>
+<summary><h3>A. Tinggi Siku Berdiri sebagai Titik Acuan Desain Meja Kerja</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan pengukuran tinggi siku berdiri dan penggunaannya sebagai titik awal penetapan tinggi permukaan kerja.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menetapkan tinggi siku berdiri sebagai acuan antropometri yang konsisten sebelum menentukan tinggi meja menurut kebutuhan tugas. Pengukuran mengikuti definisi dan landmark tubuh yang relevan dalam ISO 7250-1:2017 [S2], sedangkan pemilihan alat dan posisi kerja perlu memperhatikan faktor ergonomi dalam Permenaker RI No. 5/2018 [S1].</p>
+<h4>Poin bahasan</h4><p>Ukur dari lantai ke titik siku pada posisi berdiri tegak, bahu rileks, lengan atas mendekati vertikal, dan lengan bawah mendatar; siku tidak diangkat atau ditekan ke badan. Catat jenis alas kaki, permukaan lantai, sisi tubuh, waktu pengukuran, serta sebaran tinggi siku pekerja, sebab satu nilai rata-rata belum tentu mengakomodasi seluruh operator.</p>
+<h4>Definisi &amp; notasi</h4><p><em>H<sub>s</sub></em> adalah tinggi siku berdiri dari lantai ke landmark siku; <em>H<sub>p</sub></em> adalah tinggi permukaan kerja dari lantai. Selisih vertikal <em>ΔH = H<sub>p</sub> − H<sub>s</sub></em>; nilai positif berarti permukaan lebih tinggi daripada siku, sedangkan nilai negatif berarti lebih rendah.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ukur <em>H<sub>s</sub></em> pada postur netral dengan alat ukur tegak lurus terhadap lantai, lalu ulangi setidaknya dua kali dan periksa selisih pembacaan. Untuk sekelompok pekerja, susun data menurut rentang persentil yang relevan dan tentukan apakah desain akan dapat diatur atau melayani rentang tertentu; jangan memilih nilai populasi tanpa mempertimbangkan pengguna aktual.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: tiga pengukuran tinggi siku seorang operator adalah 101, 102, dan 101 cm; reratanya (101 + 102 + 101) / 3 = 101,3 cm, sehingga acuan awalnya sekitar 101 cm. Latihan: jika hasil 98, 100, dan 102 cm, berapa reratanya? Kunci: 100 cm.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan tinggi meja universal atau menggantikan pengukuran pada posisi kerja sebenarnya. Tinggi siku juga tidak secara langsung menentukan ruang bebas lutut, jangkauan, atau ketinggian benda kerja di atas meja.</p>
+<h4>Keterkaitan</h4><p>Nilai acuan ini menjadi masukan untuk penyesuaian tugas pada Subbab B dan untuk membandingkan konfigurasi stasiun duduk pada Subbab C. Evaluasi postur setelah meja digunakan dibahas melalui sudut siku dan bahu pada Subbab E.</p>
 </details>
 
 <details>
-<summary><h2>Bab 18: Studi kasus: antropometri dan desain tempat kerja: data antropometri pada sistem nyata</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Badan yang Nyaman: Antropometri dan Desain Tempat Kerja" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui bukti, data, dan contoh pendukung antropometri dan desain tempat kerja: data antropometri; Penerapan antropometri dan desain tempat kerja: data antropometri pada kasus nyata; Salah tafsir yang lazim mengenai antropometri dan desain tempat kerja: data antropometri; Pertanyaan terbuka terkait antropometri dan desain tempat kerja: data antropometri. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: antropometri dan desain tempat kerja: data antropometri pada sistem nyata sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung antropometri dan desain tempat kerja: data antropometri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan antropometri dan desain tempat kerja: data antropometri secara tepat dalam rangkaian studi kasus: antropometri dan desain tempat kerja: data antropometri pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai antropometri — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam studi kasus: antropometri dan desain tempat kerja: data antropometri pada sistem nyata</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung antropometri pada subbab ini</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; kerangka kerja terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti antropometri dan desain tempat kerja: data antropometri sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: penyakit akibat kerja dari pajanan berulang. Pembaca dikenalkan pada kosakata pokoknya — antropometri; desain tempat kerja: data antropometri — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: antropometri dan desain tempat kerja: data antropometri pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur antropometri dan desain tempat kerja: data antropometri diringkas oleh pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi antropometri dan desain tempat kerja: data antropometri pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus antropometri dari awal sampai akhir: rumusan soal, penerapan pakem antropometri memakai persentil 5-95 populasi pekerja pada antropometri dan desain tempat kerja: data antropometri, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data antropometri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang antropometri dan desain tempat kerja: data antropometri dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: antropometri dan desain tempat kerja: data antropometri pada sistem nyata. Ruang subbab berikutnya ("Penerapan antropometri dan desain tempat kerja: data antropometri pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, antropometri dan desain tempat kerja: data antropometri meletakkan bekal bagi seluruh rangkaian studi kasus: antropometri dan desain tempat kerja: data antropometri pada sistem nyata. Ke depan, hasilnya diteruskan ke "Penerapan antropometri dan desain tempat kerja: data antropometri pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil antropometri dan desain tempat kerja: data antropometri sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan antropometri dan desain tempat kerja: data antropometri pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan antropometri dan desain tempat kerja: data antropometri secara tepat dalam rangkaian studi kasus: antropometri dan desain tempat kerja: data antropometri pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan antropometri dari desain tempat kerja: data antropometri dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: antropometri dan desain tempat kerja: data antropometri pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan antropometri dalam studi kasus: antropometri dan desain tempat kerja: data antropometri pada sistem nyata</li>
-    <li>Pokok desain tempat kerja: data antropometri pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; kerangka kerja terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah antropometri dan desain tempat kerja: data antropometri, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: penyakit akibat kerja dari pajanan berulang. Istilah penyusunnya — antropometri; desain tempat kerja: data antropometri — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: antropometri dan desain tempat kerja: data antropometri pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks antropometri dan desain tempat kerja: data antropometri.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada antropometri dan desain tempat kerja: data antropometri, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: antropometri dan desain tempat kerja: data antropometri pada sistem nyata yang memuat antropometri: diketahui dan ditanyakan ditulis lebih dulu, pakem antropometri memakai persentil 5-95 populasi pekerja diterapkan pada antropometri dan desain tempat kerja: data antropometri baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada antropometri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada antropometri dan desain tempat kerja: data antropometri, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: antropometri dan desain tempat kerja: data antropometri pada sistem nyata. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung antropometri dan desain tempat kerja: data antropometri") dan subbab berikutnya ("Salah tafsir yang lazim mengenai antropometri dan desain tempat kerja: data antropometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung antropometri dan desain tempat kerja: data antropometri" sebagai bekal masuk; tanpa bekal itu, antropometri dan desain tempat kerja: data antropometri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai antropometri dan desain tempat kerja: data antropometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada antropometri dan desain tempat kerja: data antropometri ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (NAB kebisingan 85 dBA untuk 8 jam kerja); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai antropometri dan desain tempat kerja: data antropometri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan antropometri dan desain tempat kerja: data antropometri secara tepat dalam rangkaian studi kasus: antropometri dan desain tempat kerja: data antropometri pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil antropometri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai antropometri dalam studi kasus: antropometri dan desain tempat kerja: data antropometri pada sistem nyata</li>
-    <li>Pokok desain tempat kerja: data antropometri pada subbab ini</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; dimensi hitung terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: antropometri dan desain tempat kerja: data antropometri dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — penyakit akibat kerja dari pajanan berulang. Unsur istilah yang menyusunnya (antropometri; desain tempat kerja: data antropometri) diurai lebih dulu, sebab kekeliruan pada studi kasus: antropometri dan desain tempat kerja: data antropometri pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada antropometri dan desain tempat kerja: data antropometri bertumpu pada pakem kelompok ini: antropometri memakai persentil 5-95 populasi pekerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal antropometri dan desain tempat kerja: data antropometri dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: antropometri dan desain tempat kerja: data antropometri pada sistem nyata diambil kasus yang memuat antropometri, lalu antropometri dan desain tempat kerja: data antropometri dikerjakan mengikuti pakem NAB kebisingan 85 dBA untuk 8 jam kerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data antropometri dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga antropometri dan desain tempat kerja: data antropometri harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: antropometri dan desain tempat kerja: data antropometri pada sistem nyata. Ruang subbab sebelumnya ("Penerapan antropometri dan desain tempat kerja: data antropometri pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait antropometri dan desain tempat kerja: data antropometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan antropometri dan desain tempat kerja: data antropometri pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, antropometri dan desain tempat kerja: data antropometri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait antropometri dan desain tempat kerja: data antropometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan studi kasus: antropometri dan desain tempat kerja: data antropometri pada sistem nyata dengan pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada antropometri dan desain tempat kerja: data antropometri, kekeliruan khas pembaca adalah tertukar antara antropometri dan desain tempat kerja: data antropometri, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait antropometri dan desain tempat kerja: data antropometri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan antropometri dan desain tempat kerja: data antropometri secara tepat dalam rangkaian studi kasus: antropometri dan desain tempat kerja: data antropometri pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai antropometri — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait antropometri dalam studi kasus: antropometri dan desain tempat kerja: data antropometri pada sistem nyata</li>
-    <li>Pokok desain tempat kerja: data antropometri pada subbab ini</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; dimensi hitung terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: antropometri dan desain tempat kerja: data antropometri dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — NAB kebisingan 85 dBA untuk 8 jam kerja. Unsur istilah yang menyusunnya (antropometri; desain tempat kerja: data antropometri) diurai lebih dulu, sebab kekeliruan pada studi kasus: antropometri dan desain tempat kerja: data antropometri pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada antropometri dan desain tempat kerja: data antropometri bertumpu pada pakem kelompok ini: antropometri memakai persentil 5-95 populasi pekerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal antropometri dan desain tempat kerja: data antropometri dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: antropometri dan desain tempat kerja: data antropometri pada sistem nyata diambil kasus yang memuat antropometri, lalu antropometri dan desain tempat kerja: data antropometri dikerjakan mengikuti pakem penyakit akibat kerja dari pajanan berulang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data antropometri dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga antropometri dan desain tempat kerja: data antropometri harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: antropometri dan desain tempat kerja: data antropometri pada sistem nyata. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai antropometri dan desain tempat kerja: data antropometri") dan subbab berikutnya ("Sejarah singkat pemahaman tentang antropometri dan desain tempat kerja: data antropometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai antropometri dan desain tempat kerja: data antropometri" sebagai bekal masuk; tanpa bekal itu, antropometri dan desain tempat kerja: data antropometri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang antropometri dan desain tempat kerja: data antropometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan studi kasus: antropometri dan desain tempat kerja: data antropometri pada sistem nyata dengan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang antropometri dan desain tempat kerja: data antropometri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan antropometri dan desain tempat kerja: data antropometri secara tepat dalam rangkaian studi kasus: antropometri dan desain tempat kerja: data antropometri pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil antropometri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang antropometri dalam studi kasus: antropometri dan desain tempat kerja: data antropometri pada sistem nyata</li>
-    <li>Pokok desain tempat kerja: data antropometri pada subbab ini</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; kerangka kerja terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: antropometri dan desain tempat kerja: data antropometri dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — penyakit akibat kerja dari pajanan berulang. Istilah penyusunnya — antropometri; desain tempat kerja: data antropometri — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: antropometri dan desain tempat kerja: data antropometri pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada antropometri dan desain tempat kerja: data antropometri bertumpu pada pakem kelompok ini: antropometri memakai persentil 5-95 populasi pekerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal antropometri dan desain tempat kerja: data antropometri dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: antropometri dan desain tempat kerja: data antropometri pada sistem nyata diambil kasus yang memuat antropometri, lalu antropometri dan desain tempat kerja: data antropometri dikerjakan mengikuti pakem NAB kebisingan 85 dBA untuk 8 jam kerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data antropometri dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga antropometri dan desain tempat kerja: data antropometri harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: antropometri dan desain tempat kerja: data antropometri pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait antropometri dan desain tempat kerja: data antropometri") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan antropometri dan desain tempat kerja: data antropometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait antropometri dan desain tempat kerja: data antropometri" sebagai bekal masuk; tanpa bekal itu, antropometri dan desain tempat kerja: data antropometri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan antropometri dan desain tempat kerja: data antropometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan studi kasus: antropometri dan desain tempat kerja: data antropometri pada sistem nyata dengan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan antropometri dan desain tempat kerja: data antropometri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan antropometri dan desain tempat kerja: data antropometri secara tepat dalam rangkaian studi kasus: antropometri dan desain tempat kerja: data antropometri pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil antropometri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan antropometri dalam studi kasus: antropometri dan desain tempat kerja: data antropometri pada sistem nyata</li>
-    <li>Pokok desain tempat kerja: data antropometri pada subbab ini</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; kerangka kerja terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah antropometri dan desain tempat kerja: data antropometri, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: penyakit akibat kerja dari pajanan berulang. Istilah penyusunnya — antropometri; desain tempat kerja: data antropometri — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: antropometri dan desain tempat kerja: data antropometri pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks antropometri dan desain tempat kerja: data antropometri.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada antropometri dan desain tempat kerja: data antropometri, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: antropometri dan desain tempat kerja: data antropometri pada sistem nyata yang memuat antropometri: diketahui dan ditanyakan ditulis lebih dulu, pakem antropometri memakai persentil 5-95 populasi pekerja diterapkan pada antropometri dan desain tempat kerja: data antropometri baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada antropometri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada antropometri dan desain tempat kerja: data antropometri, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: antropometri dan desain tempat kerja: data antropometri pada sistem nyata. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang antropometri dan desain tempat kerja: data antropometri") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam antropometri dan desain tempat kerja: data antropometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang antropometri dan desain tempat kerja: data antropometri" sebagai bekal masuk; tanpa bekal itu, antropometri dan desain tempat kerja: data antropometri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam antropometri dan desain tempat kerja: data antropometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada antropometri dan desain tempat kerja: data antropometri ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (NAB kebisingan 85 dBA untuk 8 jam kerja); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam antropometri dan desain tempat kerja: data antropometri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan antropometri dan desain tempat kerja: data antropometri secara tepat dalam rangkaian studi kasus: antropometri dan desain tempat kerja: data antropometri pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan antropometri dari desain tempat kerja: data antropometri dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: antropometri dan desain tempat kerja: data antropometri pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam antropometri dalam studi kasus: antropometri dan desain tempat kerja: data antropometri pada sistem nyata</li>
-    <li>Pokok desain tempat kerja: data antropometri pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; kerangka kerja terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: antropometri dan desain tempat kerja: data antropometri dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — penyakit akibat kerja dari pajanan berulang. Pembaca dikenalkan pada kosakata pokoknya — antropometri; desain tempat kerja: data antropometri — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: antropometri dan desain tempat kerja: data antropometri pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada antropometri dan desain tempat kerja: data antropometri bertumpu pada pakem kelompok ini: NAB kebisingan 85 dBA untuk 8 jam kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal antropometri dan desain tempat kerja: data antropometri dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: antropometri dan desain tempat kerja: data antropometri pada sistem nyata diambil kasus yang memuat antropometri, lalu antropometri dan desain tempat kerja: data antropometri dikerjakan mengikuti pakem antropometri memakai persentil 5-95 populasi pekerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data antropometri dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga antropometri dan desain tempat kerja: data antropometri harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: antropometri dan desain tempat kerja: data antropometri pada sistem nyata. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan antropometri dan desain tempat kerja: data antropometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan antropometri dan desain tempat kerja: data antropometri" sebagai bekal masuk; tanpa bekal itu, antropometri dan desain tempat kerja: data antropometri kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: antropometri dan desain tempat kerja: data antropometri pada sistem nyata untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami evaluasi postur pengantar (RULA/REBA)". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan studi kasus: antropometri dan desain tempat kerja: data antropometri pada sistem nyata dengan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h3>B. Penyesuaian Tinggi Meja untuk Tugas Presisi, Tugas Ringan, dan Tugas Berat</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan cara menyesuaikan permukaan kerja relatif terhadap siku menurut tuntutan visual, gaya, dan ketelitian tugas.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengarahkan penetapan tinggi meja agar tuntutan tugas tidak mendorong operator mengangkat bahu, membungkuk, atau menjangkau berlebihan. Evaluasi posisi kerja dan kesesuaian alat dengan ukuran tubuh sejalan dengan Permenaker RI No. 5/2018 [S1]; postur statis perlu ditinjau dengan prinsip ISO 11226:2000 [S3].</p>
+<h4>Poin bahasan</h4><p>Tugas presisi dapat memerlukan bidang kerja sedikit di atas siku agar objek terlihat dekat, tetapi perlu dukungan lengan dan pemeriksaan bahu agar elevasi meja tidak memicu bahu terangkat. Tugas ringan umumnya dimulai dekat tinggi siku; tugas berat dapat memerlukan bidang lebih rendah agar gaya dapat diterapkan dengan postur terkendali, disertai penilaian beban, jangkauan, dan teknik kerja.</p>
+<h4>Definisi &amp; notasi</h4><p>Gunakan <em>H<sub>s</sub></em> untuk tinggi siku berdiri, <em>H<sub>p</sub></em> untuk tinggi permukaan, dan <em>ΔH</em> untuk selisihnya. Rentang penyesuaian relatif terhadap siku adalah heuristik desain, bukan batas baku: titik awal dapat diuji sekitar 5–10 cm di atas siku untuk presisi, sekitar sejajar untuk tugas ringan, dan sekitar 10–20 cm di bawah siku untuk tugas berat.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan tinggi awal dengan <em>H<sub>p</sub> = H<sub>s</sub> + ΔH</em>, lalu lakukan uji tugas pada kecepatan dan beban representatif. Amati bahu, siku, pergelangan, batang tubuh, penglihatan, dan kebutuhan gaya; bila postur menyimpang, ubah tinggi atau tata letak dan evaluasi kembali, termasuk durasi postur statis lebih dari 4 detik sesuai konteks penilaian ISO 11226:2000 [S3].</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: tinggi siku 104 cm dan tugas presisi diuji dengan bidang 7 cm di atas siku, sehingga tinggi awal meja 104 + 7 = 111 cm; uji postur tetap diperlukan. Latihan: tinggi siku 99 cm dan tugas berat diuji 12 cm di bawah siku; tentukan tinggi awal. Kunci: 99 − 12 = 87 cm.</p>
+<h4>Batas Cakupan</h4><p>Angka selisih di atas adalah titik awal uji, bukan rekomendasi tunggal untuk semua pekerja atau proses. Berat benda, alat bantu, kebutuhan penglihatan, permukaan tumpu lengan, dan variasi antropometri dapat mengubah hasil desain.</p>
+<h4>Keterkaitan</h4><p>Gunakan pengukuran siku Subbab A sebagai acuan, lalu sesuaikan kembali bila tugas dilakukan sambil duduk sebagaimana Subbab C. Jika meja tidak dapat diubah, evaluasi postur dan pilihan perbaikan dibahas pada Subbab E.</p>
 </details>
 
 <details>
-<summary><h2>Bab 19: Perbandingan pendekatan dalam memahami evaluasi postur pengantar (RULA/REBA)</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Badan yang Nyaman: Antropometri dan Desain Tempat Kerja" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui bukti, data, dan contoh pendukung evaluasi postur pengantar (RULA/REBA); Penerapan evaluasi postur pengantar (RULA/REBA) pada kasus nyata; Salah tafsir yang lazim mengenai evaluasi postur pengantar (RULA/REBA); Perbandingan dengan pendekatan lain dalam evaluasi postur pengantar (RULA/REBA). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami evaluasi postur pengantar (RULA/REBA) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung evaluasi postur pengantar (RULA/REBA)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan evaluasi postur pengantar (RULA/REBA) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami evaluasi postur pengantar (RULA/REBA). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil evaluasi postur pengantar (RULA/REBA) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami evaluasi postur pengantar (RULA/REBA)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung evaluasi postur pengantar (RULA/REBA) pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; kerangka kerja terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah evaluasi postur pengantar (RULA/REBA), dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Istilah penyusunnya — evaluasi postur pengantar (RULA/REBA) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami evaluasi postur pengantar (RULA/REBA). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: antropometri memakai persentil 5-95 populasi pekerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks evaluasi postur pengantar (RULA/REBA).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada evaluasi postur pengantar (RULA/REBA), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami evaluasi postur pengantar (RULA/REBA) yang memuat evaluasi postur pengantar (RULA/REBA): diketahui dan ditanyakan ditulis lebih dulu, pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi diterapkan pada evaluasi postur pengantar (RULA/REBA) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada evaluasi postur pengantar (RULA/REBA) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada evaluasi postur pengantar (RULA/REBA), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami evaluasi postur pengantar (RULA/REBA). Ruang subbab berikutnya ("Penerapan evaluasi postur pengantar (RULA/REBA) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, evaluasi postur pengantar (RULA/REBA) meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami evaluasi postur pengantar (RULA/REBA). Ke depan, hasilnya diteruskan ke "Penerapan evaluasi postur pengantar (RULA/REBA) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem hierarki pengendalian: eliminasi sampai APD terakhir dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan evaluasi postur pengantar (RULA/REBA) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan evaluasi postur pengantar (RULA/REBA) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami evaluasi postur pengantar (RULA/REBA). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai evaluasi postur pengantar (RULA/REBA) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan evaluasi postur pengantar (RULA/REBA) pada kasus nyata dalam perbandingan pendekatan dalam memahami evaluasi postur pengantar (RULA/REBA)</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; kerangka kerja terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti evaluasi postur pengantar (RULA/REBA) sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: antropometri memakai persentil 5-95 populasi pekerja. Istilah penyusunnya — evaluasi postur pengantar (RULA/REBA) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami evaluasi postur pengantar (RULA/REBA). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur evaluasi postur pengantar (RULA/REBA) diringkas oleh pakem kelompok berikut: penyakit akibat kerja dari pajanan berulang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi evaluasi postur pengantar (RULA/REBA) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus evaluasi postur pengantar (RULA/REBA) dari awal sampai akhir: rumusan soal, penerapan pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko pada evaluasi postur pengantar (RULA/REBA), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data evaluasi postur pengantar (RULA/REBA) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang evaluasi postur pengantar (RULA/REBA) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami evaluasi postur pengantar (RULA/REBA). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung evaluasi postur pengantar (RULA/REBA)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai evaluasi postur pengantar (RULA/REBA)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung evaluasi postur pengantar (RULA/REBA)" sebagai bekal masuk; tanpa bekal itu, evaluasi postur pengantar (RULA/REBA) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai evaluasi postur pengantar (RULA/REBA)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil evaluasi postur pengantar (RULA/REBA) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada evaluasi postur pengantar (RULA/REBA) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami evaluasi postur pengantar (RULA/REBA). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem penyakit akibat kerja dari pajanan berulang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai evaluasi postur pengantar (RULA/REBA)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan evaluasi postur pengantar (RULA/REBA) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami evaluasi postur pengantar (RULA/REBA). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil evaluasi postur pengantar (RULA/REBA) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai evaluasi postur pengantar (RULA/REBA) dalam perbandingan pendekatan dalam memahami evaluasi postur pengantar (RULA/REBA)</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; dimensi hitung terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti evaluasi postur pengantar (RULA/REBA) sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Istilah penyusunnya — evaluasi postur pengantar (RULA/REBA) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami evaluasi postur pengantar (RULA/REBA). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur evaluasi postur pengantar (RULA/REBA) diringkas oleh pakem kelompok berikut: hierarki pengendalian: eliminasi sampai APD terakhir. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi evaluasi postur pengantar (RULA/REBA) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus evaluasi postur pengantar (RULA/REBA) dari awal sampai akhir: rumusan soal, penerapan pakem antropometri memakai persentil 5-95 populasi pekerja pada evaluasi postur pengantar (RULA/REBA), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data evaluasi postur pengantar (RULA/REBA) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang evaluasi postur pengantar (RULA/REBA) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami evaluasi postur pengantar (RULA/REBA) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan evaluasi postur pengantar (RULA/REBA) pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam evaluasi postur pengantar (RULA/REBA)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan evaluasi postur pengantar (RULA/REBA) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, evaluasi postur pengantar (RULA/REBA) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam evaluasi postur pengantar (RULA/REBA)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil evaluasi postur pengantar (RULA/REBA) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada evaluasi postur pengantar (RULA/REBA) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami evaluasi postur pengantar (RULA/REBA). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem hierarki pengendalian: eliminasi sampai APD terakhir, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam evaluasi postur pengantar (RULA/REBA)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan evaluasi postur pengantar (RULA/REBA) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami evaluasi postur pengantar (RULA/REBA). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok evaluasi postur pengantar (RULA/REBA) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam evaluasi postur pengantar (RULA/REBA) dalam perbandingan pendekatan dalam memahami evaluasi postur pengantar (RULA/REBA)</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; kerangka kerja terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah evaluasi postur pengantar (RULA/REBA), dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Pembaca dikenalkan pada kosakata pokoknya — evaluasi postur pengantar (RULA/REBA) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami evaluasi postur pengantar (RULA/REBA), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyakit akibat kerja dari pajanan berulang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks evaluasi postur pengantar (RULA/REBA).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada evaluasi postur pengantar (RULA/REBA), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami evaluasi postur pengantar (RULA/REBA) yang memuat evaluasi postur pengantar (RULA/REBA): diketahui dan ditanyakan ditulis lebih dulu, pakem hierarki pengendalian: eliminasi sampai APD terakhir diterapkan pada evaluasi postur pengantar (RULA/REBA) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada evaluasi postur pengantar (RULA/REBA) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada evaluasi postur pengantar (RULA/REBA), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami evaluasi postur pengantar (RULA/REBA). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai evaluasi postur pengantar (RULA/REBA)") dan subbab berikutnya ("Sintesis sementara mengenai evaluasi postur pengantar (RULA/REBA)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai evaluasi postur pengantar (RULA/REBA)" sebagai bekal masuk; tanpa bekal itu, evaluasi postur pengantar (RULA/REBA) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai evaluasi postur pengantar (RULA/REBA)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai evaluasi postur pengantar (RULA/REBA)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan evaluasi postur pengantar (RULA/REBA) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami evaluasi postur pengantar (RULA/REBA). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil evaluasi postur pengantar (RULA/REBA) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai evaluasi postur pengantar (RULA/REBA) dalam perbandingan pendekatan dalam memahami evaluasi postur pengantar (RULA/REBA)</li>
-    <li>Kerangka: SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dimensi hitung terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah evaluasi postur pengantar (RULA/REBA), dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: hierarki pengendalian: eliminasi sampai APD terakhir. Unsur istilah yang menyusunnya (evaluasi postur pengantar (RULA/REBA)) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami evaluasi postur pengantar (RULA/REBA) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks evaluasi postur pengantar (RULA/REBA).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada evaluasi postur pengantar (RULA/REBA), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami evaluasi postur pengantar (RULA/REBA) yang memuat evaluasi postur pengantar (RULA/REBA): diketahui dan ditanyakan ditulis lebih dulu, pakem penyakit akibat kerja dari pajanan berulang diterapkan pada evaluasi postur pengantar (RULA/REBA) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada evaluasi postur pengantar (RULA/REBA) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada evaluasi postur pengantar (RULA/REBA), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami evaluasi postur pengantar (RULA/REBA) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam evaluasi postur pengantar (RULA/REBA)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam evaluasi postur pengantar (RULA/REBA)" sebagai bekal masuk; tanpa bekal itu, evaluasi postur pengantar (RULA/REBA) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami evaluasi postur pengantar (RULA/REBA) untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami desain alat pegang". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<summary><h3>C. Tinggi Permukaan Kerja pada Stasiun Duduk dengan Alas Kaki</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menelaah hubungan tinggi meja, tinggi dudukan, alas kaki, dan postur tubuh saat bekerja sambil duduk.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menentukan tinggi bidang kerja duduk dengan mempertimbangkan tinggi siku dalam posisi duduk serta kontak kaki yang stabil. Pengukuran landmark tubuh merujuk ISO 7250-1:2017 [S2], sementara kesesuaian alat, posisi kerja, dan faktor lingkungan kerja perlu diperiksa menurut Permenaker RI No. 5/2018 [S1].</p>
+<h4>Poin bahasan</h4><p>Ukur tinggi siku duduk dari lantai ketika operator duduk dengan bahu rileks, punggung tertopang sesuai kebutuhan tugas, dan lengan bawah mendekati mendatar. Periksa apakah telapak kaki bertumpu penuh pada lantai atau pijakan, apakah tepi dudukan menekan paha, serta apakah permukaan kerja memaksa bahu terangkat atau badan membungkuk.</p>
+<h4>Definisi &amp; notasi</h4><p><em>H<sub>sd</sub></em> adalah tinggi siku dalam posisi duduk dari lantai, <em>H<sub>pd</sub></em> adalah tinggi permukaan kerja dari lantai, dan <em>ΔH<sub>d</sub> = H<sub>pd</sub> − H<sub>sd</sub></em>. Alas kaki atau pijakan mengubah posisi kaki dan dapat membantu kestabilan, tetapi tidak mengubah definisi tinggi meja yang diukur dari lantai.</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat tinggi dudukan, tinggi siku duduk, alas kaki, dan tinggi bidang kerja dalam konfigurasi yang benar-benar digunakan. Pilih selisih meja-siku berdasarkan tuntutan tugas, kemudian sesuaikan kursi atau pijakan agar kaki tersangga tanpa mengorbankan ruang paha dan lutut; ulangi pengamatan setelah perubahan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: tinggi siku duduk operator 72 cm dan meja 76 cm, sehingga <em>ΔH<sub>d</sub> = 76 − 72 = 4 cm</em>; jika bahu terangkat, meja atau konfigurasi dudukan perlu diuji ulang. Latihan: tinggi siku duduk 69 cm dan meja 71 cm; hitung selisihnya. Kunci: 2 cm di atas siku.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan ukuran kursi atau pijakan yang berlaku untuk seluruh populasi. Tinggi meja tidak boleh dinilai terpisah dari ruang kaki, jangkauan, stabilitas duduk, serta durasi paparan.</p>
+<h4>Keterkaitan</h4><p>Pengukuran siku berdiri pada Subbab A tidak menggantikan pengukuran siku duduk; keduanya memakai posisi acuan yang berbeda. Bila operator tidak dapat mencapai bidang kerja dengan nyaman karena perbedaan tinggi tubuh, pertimbangkan solusi stasiun pada Subbab D dan verifikasi posturnya melalui Subbab E.</p>
 </details>
 
 <details>
-<summary><h2>Bab 20: Perbandingan pendekatan dalam memahami desain alat pegang</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Badan yang Nyaman: Antropometri dan Desain Tempat Kerja" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui bukti, data, dan contoh pendukung desain alat pegang; Batas keabsahan dan kegagalan model desain alat pegang; Salah tafsir yang lazim mengenai desain alat pegang; Sejarah singkat pemahaman tentang desain alat pegang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami desain alat pegang sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung desain alat pegang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan desain alat pegang secara tepat dalam rangkaian perbandingan pendekatan dalam memahami desain alat pegang. Pada akhir subbab, pembaca sanggup membedakan desain alat pegang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami desain alat pegang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami desain alat pegang</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung desain alat pegang pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; kerangka kerja terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah desain alat pegang, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: hierarki pengendalian: eliminasi sampai APD terakhir. Istilah penyusunnya — desain alat pegang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami desain alat pegang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks desain alat pegang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada desain alat pegang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami desain alat pegang yang memuat desain alat pegang: diketahui dan ditanyakan ditulis lebih dulu, pakem antropometri memakai persentil 5-95 populasi pekerja diterapkan pada desain alat pegang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada desain alat pegang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada desain alat pegang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami desain alat pegang. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model desain alat pegang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, desain alat pegang meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami desain alat pegang. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model desain alat pegang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model desain alat pegang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan desain alat pegang secara tepat dalam rangkaian perbandingan pendekatan dalam memahami desain alat pegang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok desain alat pegang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam perbandingan pendekatan dalam memahami desain alat pegang</li>
-    <li>Pokok kegagalan model desain alat pegang pada subbab ini</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; kerangka kerja terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti desain alat pegang sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Istilah penyusunnya — desain alat pegang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami desain alat pegang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur desain alat pegang diringkas oleh pakem kelompok berikut: hierarki pengendalian: eliminasi sampai APD terakhir. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi desain alat pegang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus desain alat pegang dari awal sampai akhir: rumusan soal, penerapan pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko pada desain alat pegang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data desain alat pegang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang desain alat pegang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami desain alat pegang. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung desain alat pegang") dan subbab berikutnya ("Salah tafsir yang lazim mengenai desain alat pegang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung desain alat pegang" sebagai bekal masuk; tanpa bekal itu, desain alat pegang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai desain alat pegang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem penyakit akibat kerja dari pajanan berulang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil desain alat pegang sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai desain alat pegang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan desain alat pegang secara tepat dalam rangkaian perbandingan pendekatan dalam memahami desain alat pegang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok desain alat pegang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai desain alat pegang dalam perbandingan pendekatan dalam memahami desain alat pegang</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; kerangka kerja terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah desain alat pegang, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: penyakit akibat kerja dari pajanan berulang. Unsur istilah yang menyusunnya (desain alat pegang) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami desain alat pegang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: antropometri memakai persentil 5-95 populasi pekerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks desain alat pegang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada desain alat pegang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami desain alat pegang yang memuat desain alat pegang: diketahui dan ditanyakan ditulis lebih dulu, pakem NAB kebisingan 85 dBA untuk 8 jam kerja diterapkan pada desain alat pegang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada desain alat pegang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada desain alat pegang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami desain alat pegang. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model desain alat pegang") dan subbab berikutnya ("Sejarah singkat pemahaman tentang desain alat pegang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model desain alat pegang" sebagai bekal masuk; tanpa bekal itu, desain alat pegang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang desain alat pegang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada desain alat pegang ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (antropometri memakai persentil 5-95 populasi pekerja); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang desain alat pegang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan desain alat pegang secara tepat dalam rangkaian perbandingan pendekatan dalam memahami desain alat pegang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil desain alat pegang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang desain alat pegang dalam perbandingan pendekatan dalam memahami desain alat pegang</li>
-    <li>Kerangka: hierarki pengendalian: eliminasi sampai APD terakhir; kerangka kerja terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti desain alat pegang sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: hierarki pengendalian: eliminasi sampai APD terakhir. Istilah penyusunnya — desain alat pegang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami desain alat pegang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur desain alat pegang diringkas oleh pakem kelompok berikut: penyakit akibat kerja dari pajanan berulang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi desain alat pegang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus desain alat pegang dari awal sampai akhir: rumusan soal, penerapan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi pada desain alat pegang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data desain alat pegang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang desain alat pegang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami desain alat pegang. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai desain alat pegang") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan desain alat pegang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai desain alat pegang" sebagai bekal masuk; tanpa bekal itu, desain alat pegang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan desain alat pegang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem antropometri memakai persentil 5-95 populasi pekerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil desain alat pegang sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan desain alat pegang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan desain alat pegang secara tepat dalam rangkaian perbandingan pendekatan dalam memahami desain alat pegang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok desain alat pegang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan desain alat pegang dalam perbandingan pendekatan dalam memahami desain alat pegang</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; dimensi hitung terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti desain alat pegang sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: penyakit akibat kerja dari pajanan berulang. Istilah penyusunnya — desain alat pegang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami desain alat pegang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur desain alat pegang diringkas oleh pakem kelompok berikut: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi desain alat pegang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus desain alat pegang dari awal sampai akhir: rumusan soal, penerapan pakem NAB kebisingan 85 dBA untuk 8 jam kerja pada desain alat pegang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data desain alat pegang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang desain alat pegang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami desain alat pegang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang desain alat pegang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang desain alat pegang" sebagai bekal masuk; tanpa bekal itu, desain alat pegang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami desain alat pegang untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar antropometri dan desain tempat kerja: data antropometri". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil desain alat pegang sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada desain alat pegang rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami desain alat pegang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<summary><h3>D. Integrasi Panggung Pijakan untuk Operator Lebih Pendek pada Lini Tetap</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas pijakan sebagai opsi penyesuaian jangkauan pada lini tetap ketika tinggi permukaan kerja tidak dapat diubah.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menilai apakah pijakan dapat membantu operator yang lebih pendek mencapai area kerja tanpa menimbulkan ketidakstabilan atau hambatan evakuasi. Pertimbangan kesesuaian alat dengan ukuran tubuh dan posisi kerja mengacu pada Permenaker RI No. 5/2018 [S1], sedangkan pengukuran tubuh dapat menggunakan landmark ISO 7250-1:2017 [S2].</p>
+<h4>Poin bahasan</h4><p>Bandingkan tinggi siku operator dengan tinggi bidang tetap dan tentukan tinggi pijakan percobaan yang membawa hubungan meja-siku ke rentang sesuai tugas. Periksa dimensi dan kekakuan pijakan, permukaan antiselip, tepi yang terlihat, ruang gerak, akses masuk-keluar, kestabilan saat memindahkan beban, dan kesesuaian dengan alas kaki.</p>
+<h4>Definisi &amp; notasi</h4><p><em>H<sub>m</sub></em> adalah tinggi meja tetap dari lantai, <em>H<sub>s</sub></em> tinggi siku operator dari lantai, dan <em>H<sub>pij</sub></em> tinggi pijakan. Dengan pijakan, tinggi siku relatif meja menjadi <em>H<sub>s</sub> + H<sub>pij</sub></em>, sehingga selisih efektifnya <em>ΔH<sub>ef</sub> = H<sub>m</sub> − (H<sub>s</sub> + H<sub>pij</sub>)</em>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan tinggi awal pijakan dengan <em>H<sub>pij</sub> = H<sub>m</sub> − H<sub>s</sub> − ΔH<sub>target</sub></em>, lalu uji terhadap kebutuhan tugas dan kestabilan operator. Sebelum digunakan rutin, pastikan pijakan tidak mengurangi ruang bebas, mengganggu kabel atau aliran kerja, menambah risiko tersandung, atau memaksa operator mempertahankan postur statis yang tidak nyaman.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: meja tetap 100 cm, tinggi siku operator 92 cm, dan target awal bidang 2 cm di atas siku; pijakan awal = 100 − 92 − 2 = 6 cm. Latihan: meja 98 cm, siku 90 cm, target bidang sejajar siku; hitung pijakan awal. Kunci: 98 − 90 − 0 = 8 cm.</p>
+<h4>Batas Cakupan</h4><p>Pijakan bukan pengganti desain meja yang dapat diatur jika banyak operator memiliki ukuran tubuh berbeda atau berganti tugas. Nilai hitung hanya perkiraan awal; keputusan akhir mensyaratkan pemeriksaan risiko tersandung, keseimbangan, akses, dan kondisi kerja nyata.</p>
+<h4>Keterkaitan</h4><p>Pijakan menggunakan tinggi siku sebagai titik acuan sebagaimana Subbab A, dan tinggi sasaran harus ditentukan sesuai jenis tugas pada Subbab B. Setelah pemasangan, gunakan penilaian postur pada Subbab E untuk memeriksa apakah perubahan benar-benar memperbaiki posisi kerja.</p>
 </details>
 
 <details>
-<summary><h2>Bab 21: Pertanyaan terbuka seputar antropometri dan desain tempat kerja: data antropometri</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Badan yang Nyaman: Antropometri dan Desain Tempat Kerja" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui pengertian antropometri dan desain tempat kerja: data antropometri dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung antropometri dan desain tempat kerja: data antropometri; Batas keabsahan dan kegagalan model antropometri dan desain tempat kerja: data antropometri; Sejarah singkat pemahaman tentang antropometri dan desain tempat kerja: data antropometri. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar antropometri dan desain tempat kerja: data antropometri sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian antropometri dan desain tempat kerja: data antropometri dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan antropometri dan desain tempat kerja: data antropometri secara tepat dalam rangkaian pertanyaan terbuka seputar antropometri dan desain tempat kerja: data antropometri. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai antropometri — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian antropometri dalam pertanyaan terbuka seputar antropometri dan desain tempat kerja: data antropometri</li>
-    <li>Pokok desain tempat kerja: data antropometri pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; dimensi hitung terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: antropometri dan desain tempat kerja: data antropometri dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — NAB kebisingan 85 dBA untuk 8 jam kerja. Istilah penyusunnya — antropometri; desain tempat kerja: data antropometri — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar antropometri dan desain tempat kerja: data antropometri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada antropometri dan desain tempat kerja: data antropometri bertumpu pada pakem kelompok ini: antropometri memakai persentil 5-95 populasi pekerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal antropometri dan desain tempat kerja: data antropometri dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar antropometri dan desain tempat kerja: data antropometri diambil kasus yang memuat antropometri, lalu antropometri dan desain tempat kerja: data antropometri dikerjakan mengikuti pakem penyakit akibat kerja dari pajanan berulang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data antropometri dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga antropometri dan desain tempat kerja: data antropometri harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar antropometri dan desain tempat kerja: data antropometri. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung antropometri dan desain tempat kerja: data antropometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, antropometri dan desain tempat kerja: data antropometri meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar antropometri dan desain tempat kerja: data antropometri. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung antropometri dan desain tempat kerja: data antropometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar antropometri dan desain tempat kerja: data antropometri dengan pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung antropometri dan desain tempat kerja: data antropometri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan antropometri dan desain tempat kerja: data antropometri secara tepat dalam rangkaian pertanyaan terbuka seputar antropometri dan desain tempat kerja: data antropometri. Pada akhir subbab, pembaca sanggup membedakan antropometri dari desain tempat kerja: data antropometri dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar antropometri dan desain tempat kerja: data antropometri.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pertanyaan terbuka seputar antropometri dan desain tempat kerja: data antropometri</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung antropometri pada subbab ini</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; kerangka kerja terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti antropometri dan desain tempat kerja: data antropometri sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: penyakit akibat kerja dari pajanan berulang. Unsur istilah yang menyusunnya (antropometri; desain tempat kerja: data antropometri) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar antropometri dan desain tempat kerja: data antropometri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur antropometri dan desain tempat kerja: data antropometri diringkas oleh pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi antropometri dan desain tempat kerja: data antropometri pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus antropometri dari awal sampai akhir: rumusan soal, penerapan pakem antropometri memakai persentil 5-95 populasi pekerja pada antropometri dan desain tempat kerja: data antropometri, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data antropometri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang antropometri dan desain tempat kerja: data antropometri dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar antropometri dan desain tempat kerja: data antropometri. Ruang subbab sebelumnya ("Pengertian antropometri dan desain tempat kerja: data antropometri dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model antropometri dan desain tempat kerja: data antropometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian antropometri dan desain tempat kerja: data antropometri dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, antropometri dan desain tempat kerja: data antropometri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model antropometri dan desain tempat kerja: data antropometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil antropometri dan desain tempat kerja: data antropometri sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model antropometri dan desain tempat kerja: data antropometri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan antropometri dan desain tempat kerja: data antropometri secara tepat dalam rangkaian pertanyaan terbuka seputar antropometri dan desain tempat kerja: data antropometri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok antropometri tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pertanyaan terbuka seputar antropometri dan desain tempat kerja: data antropometri</li>
-    <li>Pokok kegagalan model antropometri pada subbab ini</li>
-    <li>Pokok desain tempat kerja: data antropometri pada subbab ini</li>
-    <li>Kerangka: hierarki pengendalian: eliminasi sampai APD terakhir; dimensi hitung terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti antropometri dan desain tempat kerja: data antropometri sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: NAB kebisingan 85 dBA untuk 8 jam kerja. Unsur istilah yang menyusunnya (antropometri; desain tempat kerja: data antropometri) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar antropometri dan desain tempat kerja: data antropometri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur antropometri dan desain tempat kerja: data antropometri diringkas oleh pakem kelompok berikut: penyakit akibat kerja dari pajanan berulang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi antropometri dan desain tempat kerja: data antropometri pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus antropometri dari awal sampai akhir: rumusan soal, penerapan pakem antropometri memakai persentil 5-95 populasi pekerja pada antropometri dan desain tempat kerja: data antropometri, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data antropometri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang antropometri dan desain tempat kerja: data antropometri dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar antropometri dan desain tempat kerja: data antropometri. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung antropometri dan desain tempat kerja: data antropometri") dan subbab berikutnya ("Sejarah singkat pemahaman tentang antropometri dan desain tempat kerja: data antropometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung antropometri dan desain tempat kerja: data antropometri" sebagai bekal masuk; tanpa bekal itu, antropometri dan desain tempat kerja: data antropometri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang antropometri dan desain tempat kerja: data antropometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil antropometri dan desain tempat kerja: data antropometri sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang antropometri dan desain tempat kerja: data antropometri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan antropometri dan desain tempat kerja: data antropometri secara tepat dalam rangkaian pertanyaan terbuka seputar antropometri dan desain tempat kerja: data antropometri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok antropometri tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang antropometri dalam pertanyaan terbuka seputar antropometri dan desain tempat kerja: data antropometri</li>
-    <li>Pokok desain tempat kerja: data antropometri pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; dimensi hitung terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah antropometri dan desain tempat kerja: data antropometri, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: antropometri memakai persentil 5-95 populasi pekerja. Pembaca dikenalkan pada kosakata pokoknya — antropometri; desain tempat kerja: data antropometri — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar antropometri dan desain tempat kerja: data antropometri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyakit akibat kerja dari pajanan berulang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks antropometri dan desain tempat kerja: data antropometri.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada antropometri dan desain tempat kerja: data antropometri, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar antropometri dan desain tempat kerja: data antropometri yang memuat antropometri: diketahui dan ditanyakan ditulis lebih dulu, pakem NAB kebisingan 85 dBA untuk 8 jam kerja diterapkan pada antropometri dan desain tempat kerja: data antropometri baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada antropometri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada antropometri dan desain tempat kerja: data antropometri, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar antropometri dan desain tempat kerja: data antropometri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model antropometri dan desain tempat kerja: data antropometri") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam antropometri dan desain tempat kerja: data antropometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model antropometri dan desain tempat kerja: data antropometri" sebagai bekal masuk; tanpa bekal itu, antropometri dan desain tempat kerja: data antropometri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam antropometri dan desain tempat kerja: data antropometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam antropometri dan desain tempat kerja: data antropometri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan antropometri dan desain tempat kerja: data antropometri secara tepat dalam rangkaian pertanyaan terbuka seputar antropometri dan desain tempat kerja: data antropometri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil antropometri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam antropometri dalam pertanyaan terbuka seputar antropometri dan desain tempat kerja: data antropometri</li>
-    <li>Pokok desain tempat kerja: data antropometri pada subbab ini</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; dimensi hitung terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti antropometri dan desain tempat kerja: data antropometri sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: NAB kebisingan 85 dBA untuk 8 jam kerja. Istilah penyusunnya — antropometri; desain tempat kerja: data antropometri — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar antropometri dan desain tempat kerja: data antropometri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur antropometri dan desain tempat kerja: data antropometri diringkas oleh pakem kelompok berikut: penyakit akibat kerja dari pajanan berulang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi antropometri dan desain tempat kerja: data antropometri pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus antropometri dari awal sampai akhir: rumusan soal, penerapan pakem antropometri memakai persentil 5-95 populasi pekerja pada antropometri dan desain tempat kerja: data antropometri, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data antropometri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang antropometri dan desain tempat kerja: data antropometri dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar antropometri dan desain tempat kerja: data antropometri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang antropometri dan desain tempat kerja: data antropometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang antropometri dan desain tempat kerja: data antropometri" sebagai bekal masuk; tanpa bekal itu, antropometri dan desain tempat kerja: data antropometri kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar antropometri dan desain tempat kerja: data antropometri untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar desain alat pegang". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil antropometri dan desain tempat kerja: data antropometri sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h3>E. Evaluasi Sudut Siku dan Flexi Bahu pada Meja Non-Adjustable</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini memberi prosedur evaluasi postur ketika tinggi meja tidak dapat diubah dan operator harus bekerja pada konfigurasi tetap.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengidentifikasi dampak meja tetap terhadap sudut siku, elevasi atau fleksi bahu, serta postur terkait selama tugas yang representatif. Gunakan ISO 11226:2000 untuk mempertimbangkan postur statis, sudut tubuh dan lengan, serta maximum holding time [S3]; RULA [S4] dan REBA [S5] dapat menjadi alat penyaringan risiko postur.</p>
+<h4>Poin bahasan</h4><p>Rekam tampak samping dan depan saat operator menjalankan siklus normal, dengan perhatian pada lengan atas, lengan bawah, pergelangan, bahu, batang tubuh, leher, dan lama mempertahankan posisi. RULA menghasilkan skor akhir 1–7 dengan action level 1–4, sedangkan REBA menghasilkan skor akhir 1–15 untuk penilaian seluruh tubuh; skor adalah hasil metode penilaian, bukan ukuran tinggi meja.</p>
+<h4>Definisi &amp; notasi</h4><p><em>θ<sub>siku</sub></em> adalah sudut antara lengan atas dan lengan bawah; <em>θ<sub>bahu</sub></em> menggambarkan fleksi lengan atas relatif terhadap batang tubuh. Catat sisi tubuh, fase tugas, durasi postur, penggunaan gaya, dan apakah pengukuran berasal dari pengamatan, foto, atau alat ukur agar hasil dapat ditelusuri.</p>
+<h4>Rumus &amp; prosedur</h4><p>Amati beberapa siklus dan pilih fase yang mewakili paparan, bukan hanya satu momen nyaman; ukur sudut dengan bidang acuan yang konsisten dan catat lamanya posisi dipertahankan. Terapkan prosedur penskoran resmi RULA atau REBA secara lengkap, termasuk faktor beban dan aktivitas yang disyaratkan, lalu prioritaskan peninjauan bila skor atau temuan menunjukkan kebutuhan tindakan; jangan menyimpulkan risiko dari satu sudut saja.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: observasi meja tetap mencatat sudut siku 108 derajat dan fleksi bahu 24 derajat selama 6 detik pada fase kerja berulang; angka ini dicatat sebagai temuan untuk pemeriksaan postur statis, bukan sebagai skor RULA atau REBA. Latihan: tiga fase berlangsung 4, 7, dan 9 detik; berapa lama totalnya? Kunci: 4 + 7 + 9 = 20 detik.</p>
+<h4>Batas Cakupan</h4><p>Contoh sudut dan durasi tidak menetapkan diagnosis, ambang aman universal, atau action level tanpa prosedur penilaian lengkap. Penilaian formal harus mempertimbangkan seluruh faktor metode, konteks tugas, variasi operator, serta ketidakpastian pengamatan.</p>
+<h4>Keterkaitan</h4><p>Jika hasil menunjukkan postur yang perlu diperbaiki, tinjau kembali tinggi dan jenis tugas pada Subbab B atau konfigurasi duduk pada Subbab C. Untuk lini tetap, pertimbangkan pijakan pada Subbab D hanya setelah risiko stabilitas dan keselamatan dinilai.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 22: Pertanyaan terbuka seputar desain alat pegang</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Badan yang Nyaman: Antropometri dan Desain Tempat Kerja" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui pengertian desain alat pegang dan kedudukannya dalam bab ini; Penerapan desain alat pegang pada kasus nyata; Batas keabsahan dan kegagalan model desain alat pegang; Salah tafsir yang lazim mengenai desain alat pegang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar desain alat pegang sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian desain alat pegang dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan desain alat pegang secara tepat dalam rangkaian pertanyaan terbuka seputar desain alat pegang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok desain alat pegang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian desain alat pegang dalam pertanyaan terbuka seputar desain alat pegang</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: hierarki pengendalian: eliminasi sampai APD terakhir; dimensi hitung terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: desain alat pegang dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Istilah penyusunnya — desain alat pegang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar desain alat pegang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada desain alat pegang bertumpu pada pakem kelompok ini: NAB kebisingan 85 dBA untuk 8 jam kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal desain alat pegang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar desain alat pegang diambil kasus yang memuat desain alat pegang, lalu desain alat pegang dikerjakan mengikuti pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data desain alat pegang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga desain alat pegang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar desain alat pegang dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan desain alat pegang pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, desain alat pegang meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar desain alat pegang. Ke depan, hasilnya diteruskan ke "Penerapan desain alat pegang pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar desain alat pegang dengan pakem penyakit akibat kerja dari pajanan berulang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan desain alat pegang pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan desain alat pegang secara tepat dalam rangkaian pertanyaan terbuka seputar desain alat pegang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok desain alat pegang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan desain alat pegang pada kasus nyata dalam pertanyaan terbuka seputar desain alat pegang</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; dimensi hitung terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti desain alat pegang sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Unsur istilah yang menyusunnya (desain alat pegang) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar desain alat pegang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur desain alat pegang diringkas oleh pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi desain alat pegang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus desain alat pegang dari awal sampai akhir: rumusan soal, penerapan pakem antropometri memakai persentil 5-95 populasi pekerja pada desain alat pegang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data desain alat pegang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang desain alat pegang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar desain alat pegang. Ruang subbab sebelumnya ("Pengertian desain alat pegang dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model desain alat pegang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian desain alat pegang dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, desain alat pegang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model desain alat pegang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem penyakit akibat kerja dari pajanan berulang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil desain alat pegang sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada desain alat pegang rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar desain alat pegang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem NAB kebisingan 85 dBA untuk 8 jam kerja, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model desain alat pegang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan desain alat pegang secara tepat dalam rangkaian pertanyaan terbuka seputar desain alat pegang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok desain alat pegang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pertanyaan terbuka seputar desain alat pegang</li>
-    <li>Pokok kegagalan model desain alat pegang pada subbab ini</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; kerangka kerja terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah desain alat pegang, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Unsur istilah yang menyusunnya (desain alat pegang) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar desain alat pegang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks desain alat pegang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada desain alat pegang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar desain alat pegang yang memuat desain alat pegang: diketahui dan ditanyakan ditulis lebih dulu, pakem antropometri memakai persentil 5-95 populasi pekerja diterapkan pada desain alat pegang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada desain alat pegang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada desain alat pegang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar desain alat pegang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan desain alat pegang pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai desain alat pegang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan desain alat pegang pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, desain alat pegang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai desain alat pegang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai desain alat pegang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan desain alat pegang secara tepat dalam rangkaian pertanyaan terbuka seputar desain alat pegang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai desain alat pegang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai desain alat pegang dalam pertanyaan terbuka seputar desain alat pegang</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; dimensi hitung terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti desain alat pegang sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Istilah penyusunnya — desain alat pegang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar desain alat pegang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur desain alat pegang diringkas oleh pakem kelompok berikut: antropometri memakai persentil 5-95 populasi pekerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi desain alat pegang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus desain alat pegang dari awal sampai akhir: rumusan soal, penerapan pakem NAB kebisingan 85 dBA untuk 8 jam kerja pada desain alat pegang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data desain alat pegang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang desain alat pegang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar desain alat pegang. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model desain alat pegang") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan desain alat pegang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model desain alat pegang" sebagai bekal masuk; tanpa bekal itu, desain alat pegang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan desain alat pegang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil desain alat pegang sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada desain alat pegang rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar desain alat pegang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem antropometri memakai persentil 5-95 populasi pekerja, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan desain alat pegang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan desain alat pegang secara tepat dalam rangkaian pertanyaan terbuka seputar desain alat pegang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok desain alat pegang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan desain alat pegang dalam pertanyaan terbuka seputar desain alat pegang</li>
-    <li>Kerangka: hierarki pengendalian: eliminasi sampai APD terakhir; dimensi hitung terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: desain alat pegang dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Unsur istilah yang menyusunnya (desain alat pegang) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar desain alat pegang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada desain alat pegang bertumpu pada pakem kelompok ini: antropometri memakai persentil 5-95 populasi pekerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal desain alat pegang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar desain alat pegang diambil kasus yang memuat desain alat pegang, lalu desain alat pegang dikerjakan mengikuti pakem hierarki pengendalian: eliminasi sampai APD terakhir sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data desain alat pegang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga desain alat pegang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar desain alat pegang. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai desain alat pegang") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam desain alat pegang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai desain alat pegang" sebagai bekal masuk; tanpa bekal itu, desain alat pegang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam desain alat pegang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar desain alat pegang dengan pakem penyakit akibat kerja dari pajanan berulang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada desain alat pegang, kekeliruan khas pembaca adalah tertukar antara desain alat pegang dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam desain alat pegang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan desain alat pegang secara tepat dalam rangkaian pertanyaan terbuka seputar desain alat pegang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok desain alat pegang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam desain alat pegang dalam pertanyaan terbuka seputar desain alat pegang</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; dimensi hitung terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: desain alat pegang dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — hierarki pengendalian: eliminasi sampai APD terakhir. Pembaca dikenalkan pada kosakata pokoknya — desain alat pegang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar desain alat pegang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada desain alat pegang bertumpu pada pakem kelompok ini: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal desain alat pegang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar desain alat pegang diambil kasus yang memuat desain alat pegang, lalu desain alat pegang dikerjakan mengikuti pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data desain alat pegang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga desain alat pegang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar desain alat pegang. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan desain alat pegang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan desain alat pegang" sebagai bekal masuk; tanpa bekal itu, desain alat pegang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar desain alat pegang untuk dipakai pada bab berikutnya, "Teknik analisis terkait pencahayaan dan tata letak". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar desain alat pegang dengan pakem antropometri memakai persentil 5-95 populasi pekerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h2>Bab 6: Perancangan Ruang Bebas Kaki, Lutut, dan Kaki Bawah</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas perancangan dan pemeriksaan ruang bebas bagi paha, lutut, jari kaki, serta tungkai bawah pada stasiun kerja. Nilai antropometri dan contoh hitung digunakan sebagai panduan analisis, bukan sebagai pengganti pengukuran pengguna, ketentuan keselamatan yang berlaku, atau validasi rancangan.</p>
+
+<details>
+<summary><h3>A. Dimensi Clearance Paha di Bawah Meja untuk Posisi Duduk</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini adalah memastikan tinggi dan kedalaman ruang di bawah meja memadai bagi paha dalam posisi duduk kerja.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyusun cara menentukan clearance vertikal dan horizontal paha dengan mempertimbangkan variasi ukuran tubuh, pakaian kerja, gerakan, serta komponen meja. Gunakan landmark dan definisi pengukuran tubuh yang konsisten dengan ISO 7250-1:2017 [S2], serta pertimbangkan faktor cara dan posisi kerja serta kesesuaian alat terhadap ukuran tubuh menurut Permenaker RI No. 5/2018 [S1].</p>
+<h4>Poin bahasan</h4><p>Ukur tinggi paha saat duduk dari bidang alas duduk sampai titik tertinggi paha, lalu tambahkan kelonggaran untuk pakaian, perubahan postur, dan gerakan yang diperlukan. Periksa pula kedalaman dari tepi meja menuju rangka atau laci, sebab tinggi yang cukup tidak menjamin paha bebas dari benturan saat pengguna mendekat.</p>
+<h4>Definisi &amp; notasi</h4><p><em>H<sub>p</sub></em> adalah tinggi paha saat duduk, <em>C<sub>v</sub></em> clearance vertikal, <em>T</em> tebal bidang meja, dan <em>H<sub>b</sub></em> tinggi bidang meja dari lantai. <em>D<sub>p</sub></em> menyatakan kedalaman ruang paha yang tersedia; semua dimensi dicatat dalam milimeter dan diukur pada postur kerja yang ditetapkan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa syarat vertikal dengan <em>C<sub>v</sub> = H<sub>b</sub> - T - H<sub>d</sub></em>, dengan <em>H<sub>d</sub></em> tinggi alas duduk dari lantai; bandingkan nilai ini terhadap tinggi paha terukur ditambah kelonggaran rancangan. Untuk kedalaman, ukur jarak bebas aktual dari tepi meja sampai hambatan terdekat, lalu uji gerakan maju-mundur dan perubahan sudut batang tubuh tanpa menekan paha.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: tinggi meja 740 mm, tebal meja 30 mm, tinggi alas duduk 430 mm, dan tinggi paha 150 mm menghasilkan ruang vertikal 740 - 30 - 430 = 280 mm, sehingga sisa terhadap tinggi paha adalah 130 mm sebelum kelonggaran gerak ditetapkan. Latihan: bila tinggi paha 165 mm dan ruang vertikal terukur 275 mm, berapa selisihnya; kunci: 110 mm.</p>
+<h4>Batas Cakupan</h4><p>Contoh tidak menetapkan nilai kelonggaran universal karena kebutuhan berubah menurut pakaian, alas duduk, tugas, serta populasi pekerja. Subbab ini tidak menentukan tinggi meja atau kursi secara menyeluruh dan tidak menggantikan uji kenyamanan dengan pengguna.</p>
+<h4>Keterkaitan</h4><p>Clearance paha berhubungan dengan tinggi alas duduk, ketebalan meja, mekanisme kursi, dan posisi laci; perubahan salah satunya dapat mengurangi ruang efektif. Evaluasi postur statis dan waktu mempertahankan postur dapat dirujuk pada ISO 11226:2000 [S3], sedangkan penilaian risiko postur kerja dapat dilengkapi dengan RULA [S4] atau REBA [S5].</p>
 </details>
 
 <details>
-<summary><h2>Bab 23: Teknik analisis terkait pencahayaan dan tata letak</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Badan yang Nyaman: Antropometri dan Desain Tempat Kerja" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui pengertian pencahayaan dan tata letak dan kedudukannya dalam bab ini; Mekanisme pencahayaan dan tata letak langkah demi langkah; Penerapan pencahayaan dan tata letak pada kasus nyata; Pertanyaan terbuka terkait pencahayaan dan tata letak. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait pencahayaan dan tata letak sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian pencahayaan dan tata letak dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan tata letak secara tepat dalam rangkaian teknik analisis terkait pencahayaan dan tata letak. Pada akhir subbab, pembaca sanggup membedakan pencahayaan dari tata letak dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait pencahayaan dan tata letak.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian pencahayaan dalam teknik analisis terkait pencahayaan dan tata letak</li>
-    <li>Pokok tata letak pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; kerangka kerja terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pencahayaan dan tata letak sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: NAB kebisingan 85 dBA untuk 8 jam kerja. Istilah penyusunnya — pencahayaan; tata letak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait pencahayaan dan tata letak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pencahayaan dan tata letak diringkas oleh pakem kelompok berikut: antropometri memakai persentil 5-95 populasi pekerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pencahayaan dan tata letak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pencahayaan dari awal sampai akhir: rumusan soal, penerapan pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko pada pencahayaan dan tata letak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pencahayaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pencahayaan dan tata letak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait pencahayaan dan tata letak. Ruang subbab berikutnya ("Mekanisme pencahayaan dan tata letak langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pencahayaan dan tata letak meletakkan bekal bagi seluruh rangkaian teknik analisis terkait pencahayaan dan tata letak. Ke depan, hasilnya diteruskan ke "Mekanisme pencahayaan dan tata letak langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pencahayaan dan tata letak sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme pencahayaan dan tata letak langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan tata letak secara tepat dalam rangkaian teknik analisis terkait pencahayaan dan tata letak. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pencahayaan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme pencahayaan dalam teknik analisis terkait pencahayaan dan tata letak</li>
-    <li>Pokok tata letak langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; kerangka kerja terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pencahayaan dan tata letak dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Pembaca dikenalkan pada kosakata pokoknya — pencahayaan; tata letak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait pencahayaan dan tata letak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pencahayaan dan tata letak bertumpu pada pakem kelompok ini: NAB kebisingan 85 dBA untuk 8 jam kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pencahayaan dan tata letak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait pencahayaan dan tata letak diambil kasus yang memuat pencahayaan, lalu pencahayaan dan tata letak dikerjakan mengikuti pakem penyakit akibat kerja dari pajanan berulang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pencahayaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pencahayaan dan tata letak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait pencahayaan dan tata letak. Ruang subbab sebelumnya ("Pengertian pencahayaan dan tata letak dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan pencahayaan dan tata letak pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian pencahayaan dan tata letak dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, pencahayaan dan tata letak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan pencahayaan dan tata letak pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan teknik analisis terkait pencahayaan dan tata letak dengan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pencahayaan dan tata letak, kekeliruan khas pembaca adalah tertukar antara pencahayaan dan tata letak, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan pencahayaan dan tata letak pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan tata letak secara tepat dalam rangkaian teknik analisis terkait pencahayaan dan tata letak. Pada akhir subbab, pembaca sanggup membedakan pencahayaan dari tata letak dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait pencahayaan dan tata letak.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan pencahayaan dalam teknik analisis terkait pencahayaan dan tata letak</li>
-    <li>Pokok tata letak pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; dimensi hitung terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pencahayaan dan tata letak, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: penyakit akibat kerja dari pajanan berulang. Unsur istilah yang menyusunnya (pencahayaan; tata letak) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait pencahayaan dan tata letak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: hierarki pengendalian: eliminasi sampai APD terakhir. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pencahayaan dan tata letak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pencahayaan dan tata letak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait pencahayaan dan tata letak yang memuat pencahayaan: diketahui dan ditanyakan ditulis lebih dulu, pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi diterapkan pada pencahayaan dan tata letak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pencahayaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pencahayaan dan tata letak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait pencahayaan dan tata letak. Ruang subbab sebelumnya ("Mekanisme pencahayaan dan tata letak langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait pencahayaan dan tata letak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pencahayaan dan tata letak langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pencahayaan dan tata letak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait pencahayaan dan tata letak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pencahayaan dan tata letak ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hierarki pengendalian: eliminasi sampai APD terakhir); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait pencahayaan dan tata letak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan tata letak secara tepat dalam rangkaian teknik analisis terkait pencahayaan dan tata letak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pencahayaan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait pencahayaan dalam teknik analisis terkait pencahayaan dan tata letak</li>
-    <li>Pokok tata letak pada subbab ini</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; dimensi hitung terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pencahayaan dan tata letak sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: penyakit akibat kerja dari pajanan berulang. Pembaca dikenalkan pada kosakata pokoknya — pencahayaan; tata letak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait pencahayaan dan tata letak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pencahayaan dan tata letak diringkas oleh pakem kelompok berikut: antropometri memakai persentil 5-95 populasi pekerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pencahayaan dan tata letak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pencahayaan dari awal sampai akhir: rumusan soal, penerapan pakem hierarki pengendalian: eliminasi sampai APD terakhir pada pencahayaan dan tata letak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pencahayaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pencahayaan dan tata letak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait pencahayaan dan tata letak. Ruang subbab sebelumnya ("Penerapan pencahayaan dan tata letak pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pencahayaan dan tata letak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan pencahayaan dan tata letak pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, pencahayaan dan tata letak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pencahayaan dan tata letak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem NAB kebisingan 85 dBA untuk 8 jam kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pencahayaan dan tata letak sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang pencahayaan dan tata letak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan tata letak secara tepat dalam rangkaian teknik analisis terkait pencahayaan dan tata letak. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pencahayaan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang pencahayaan dalam teknik analisis terkait pencahayaan dan tata letak</li>
-    <li>Pokok tata letak pada subbab ini</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; kerangka kerja terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pencahayaan dan tata letak, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Pembaca dikenalkan pada kosakata pokoknya — pencahayaan; tata letak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait pencahayaan dan tata letak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: hierarki pengendalian: eliminasi sampai APD terakhir. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pencahayaan dan tata letak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pencahayaan dan tata letak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait pencahayaan dan tata letak yang memuat pencahayaan: diketahui dan ditanyakan ditulis lebih dulu, pakem NAB kebisingan 85 dBA untuk 8 jam kerja diterapkan pada pencahayaan dan tata letak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pencahayaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pencahayaan dan tata letak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait pencahayaan dan tata letak. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait pencahayaan dan tata letak") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan pencahayaan dan tata letak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait pencahayaan dan tata letak" sebagai bekal masuk; tanpa bekal itu, pencahayaan dan tata letak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan pencahayaan dan tata letak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem penyakit akibat kerja dari pajanan berulang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan pencahayaan dan tata letak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan tata letak secara tepat dalam rangkaian teknik analisis terkait pencahayaan dan tata letak. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pencahayaan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan pencahayaan dalam teknik analisis terkait pencahayaan dan tata letak</li>
-    <li>Pokok tata letak pada subbab ini</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; kerangka kerja terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pencahayaan dan tata letak dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — antropometri memakai persentil 5-95 populasi pekerja. Unsur istilah yang menyusunnya (pencahayaan; tata letak) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait pencahayaan dan tata letak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pencahayaan dan tata letak bertumpu pada pakem kelompok ini: NAB kebisingan 85 dBA untuk 8 jam kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pencahayaan dan tata letak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait pencahayaan dan tata letak diambil kasus yang memuat pencahayaan, lalu pencahayaan dan tata letak dikerjakan mengikuti pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pencahayaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pencahayaan dan tata letak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait pencahayaan dan tata letak dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang pencahayaan dan tata letak") dan subbab berikutnya ("Sintesis sementara mengenai pencahayaan dan tata letak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang pencahayaan dan tata letak" sebagai bekal masuk; tanpa bekal itu, pencahayaan dan tata letak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai pencahayaan dan tata letak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan teknik analisis terkait pencahayaan dan tata letak dengan pakem penyakit akibat kerja dari pajanan berulang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pencahayaan dan tata letak, kekeliruan khas pembaca adalah tertukar antara pencahayaan dan tata letak, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai pencahayaan dan tata letak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan tata letak secara tepat dalam rangkaian teknik analisis terkait pencahayaan dan tata letak. Pada akhir subbab, pembaca sanggup membedakan pencahayaan dari tata letak dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait pencahayaan dan tata letak.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai pencahayaan dalam teknik analisis terkait pencahayaan dan tata letak</li>
-    <li>Pokok tata letak pada subbab ini</li>
-    <li>Kerangka: SMK3 menurut PP 50/2012 untuk perusahaan berisiko; kerangka kerja terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pencahayaan dan tata letak dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — hierarki pengendalian: eliminasi sampai APD terakhir. Unsur istilah yang menyusunnya (pencahayaan; tata letak) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait pencahayaan dan tata letak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pencahayaan dan tata letak bertumpu pada pakem kelompok ini: antropometri memakai persentil 5-95 populasi pekerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pencahayaan dan tata letak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait pencahayaan dan tata letak diambil kasus yang memuat pencahayaan, lalu pencahayaan dan tata letak dikerjakan mengikuti pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pencahayaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pencahayaan dan tata letak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait pencahayaan dan tata letak. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan pencahayaan dan tata letak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan pencahayaan dan tata letak" sebagai bekal masuk; tanpa bekal itu, pencahayaan dan tata letak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait pencahayaan dan tata letak untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: badan yang Nyaman: Antropometri dan Desain Tempat Kerja". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan teknik analisis terkait pencahayaan dan tata letak dengan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h3>B. Ruang Bebas Lutut dan Jari Kaki pada Meja Kerja dan Panel Mesin</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini adalah pemeriksaan ruang untuk pendekatan lutut dan jari kaki pada meja maupun panel mesin.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Merancang ruang pendekatan yang memungkinkan operator duduk dekat permukaan kerja tanpa lutut atau jari kaki membentur rangka, penutup, maupun komponen panel. Gunakan definisi dimensi tubuh yang terukur menurut ISO 7250-1:2017 [S2] dan kaitkan keputusan dengan kesesuaian alat terhadap ukuran tubuh serta posisi kerja dalam Permenaker RI No. 5/2018 [S1].</p>
+<h4>Poin bahasan</h4><p>Periksa tinggi bebas lutut pada beberapa titik kedalaman karena panel miring, palang pengaku, dan rumah kabel dapat membentuk hambatan yang tidak seragam. Periksa ruang jari kaki dari lantai sampai permukaan penghalang dan dari tepi depan menuju belakang, termasuk saat kaki bergerak untuk mengoperasikan pedal.</p>
+<h4>Definisi &amp; notasi</h4><p><em>H<sub>l</sub></em> adalah tinggi lutut dalam posisi duduk, <em>D<sub>l</sub></em> kedalaman pendekatan lutut, dan <em>H<sub>j</sub></em> tinggi ruang bebas jari kaki. <em>D<sub>j</sub></em> menyatakan kedalaman ruang jari kaki; dimensi aktual diukur pada konfigurasi kerja, termasuk kabel, pelindung, dan komponen yang menonjol.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk setiap lokasi hambatan, hitung ruang vertikal aktual sebagai jarak dari permukaan lantai atau alas duduk acuan sampai sisi bawah komponen, lalu bandingkan dengan dimensi tubuh terukur ditambah kelonggaran gerak. Catat juga kedalaman bebas dari tepi pendekatan sampai hambatan; lakukan uji duduk dan uji jangkauan kontrol tanpa mengharuskan lutut menyentuh panel.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: ruang di bawah panel setinggi 620 mm, tinggi alas duduk 430 mm, dan tinggi lutut operator 170 mm memberi tinggi bebas terhadap alas duduk sebesar 190 mm, dengan selisih 20 mm terhadap tinggi lutut. Latihan: tinggi ruang bebas 600 mm, alas duduk 420 mm, dan tinggi lutut 165 mm; hitung selisihnya, dengan kunci 15 mm.</p>
+<h4>Batas Cakupan</h4><p>Selisih positif saja belum membuktikan kecukupan karena belum mencakup kelonggaran, variasi gerak, atau kebutuhan perlindungan dari permukaan panas dan bergerak. Analisis tidak menggantikan pemeriksaan risiko mekanis, kelistrikan, maupun keselamatan panel mesin.</p>
+<h4>Keterkaitan</h4><p>Ruang pendekatan harus dinilai bersama posisi kontrol, pedal, jalur kabel, serta kemungkinan operator mengubah posisi duduk atau berdiri. Apabila postur statis dipertahankan lebih dari 4 detik, evaluasi postur merujuk ISO 11226:2000 [S3]; RULA [S4] dan REBA [S5] dapat membantu skrining postur, tetapi tidak mengukur clearance secara langsung.</p>
 </details>
 
 <details>
-<summary><h2>Bab 24: Sintesis dan pertanyaan terbuka: badan yang Nyaman: Antropometri dan Desain Tempat Kerja</h2></summary>
+<summary><h3>C. Desain Footrest yang Dapat Disesuaikan untuk Operator Pendek</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini adalah menentukan kebutuhan dan rentang penyetelan pijakan kaki tanpa mengurangi ruang bebas tungkai.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan rancangan footrest yang menopang kaki ketika tinggi alas duduk harus disesuaikan terhadap meja, sehingga telapak tidak menggantung dan posisi tungkai tetap nyaman. Pertimbangkan kesesuaian alat dengan ukuran tubuh dan cara kerja sebagaimana faktor ergonomi dalam Permenaker RI No. 5/2018 [S1], serta gunakan definisi pengukuran antropometri yang konsisten dengan ISO 7250-1:2017 [S2].</p>
+<h4>Poin bahasan</h4><p>Rentang penyetelan ditentukan dari tinggi alas duduk, tinggi popliteal, ketebalan alas kaki, dan kebutuhan perubahan posisi, bukan dari satu ukuran pengguna saja. Permukaan pijakan perlu stabil, tidak licin, dapat menahan beban yang direncanakan, dan tidak menghalangi gerak lutut, jari kaki, ataupun akses pedal.</p>
+<h4>Definisi &amp; notasi</h4><p><em>H<sub>s</sub></em> adalah tinggi alas duduk dari lantai, <em>H<sub>p</sub></em> tinggi popliteal termasuk alas kaki, dan <em>H<sub>f</sub></em> tinggi pijakan dari lantai. <em>G</em> adalah selisih vertikal antara alas duduk dan pijakan, dengan hubungan <em>G = H<sub>s</sub> - H<sub>f</sub></em>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ukur postur duduk dan tinggi alas duduk yang diperlukan agar hubungan terhadap meja dapat dipertahankan, lalu tentukan pijakan yang memungkinkan telapak bertumpu tanpa tekanan tepi berlebih. Tetapkan rentang penyetelan dari data pengguna sasaran dan uji posisi kaki, sudut tungkai, kestabilan pijakan, serta ruang bebas lutut pada seluruh posisi setelan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: alas duduk berada 440 mm dari lantai dan pijakan disetel 90 mm dari lantai, sehingga selisih alas duduk-pijakan adalah 440 - 90 = 350 mm; nilai ini kemudian diperiksa terhadap postur dan panjang tungkai pengguna. Latihan: bila alas duduk 425 mm dan pijakan 75 mm, hitung selisihnya; kunci: 350 mm.</p>
+<h4>Batas Cakupan</h4><p>Contoh selisih tidak menetapkan sudut sendi ideal atau rentang setelan yang berlaku bagi semua pekerja. Footrest bukan pengganti pengaturan kursi dan meja yang sesuai, dan desainnya tetap memerlukan uji kestabilan serta risiko tersandung.</p>
+<h4>Keterkaitan</h4><p>Footrest dapat memengaruhi posisi lutut, jangkauan kontrol, dan kebebasan kaki saat berpindah dari posisi duduk ke berdiri. Bila penggunaan menuntut postur statis, evaluasi sudut tubuh dan durasi dapat mengacu pada ISO 11226:2000 [S3]; RULA [S4] dan REBA [S5] berguna sebagai pelengkap penilaian postur kerja.</p>
+</details>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Badan yang Nyaman: Antropometri dan Desain Tempat Kerja" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini; Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata; Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini; Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: badan yang Nyaman: Antropometri dan Desain Tempat Kerja sebagai benang merah bahasannya.</p>
+<details>
+<summary><h3>D. Ruang Pergerakan Kaki Belakang pada Aktivitas Duduk-Berdiri Dinamis</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini adalah menjaga ruang gerak kaki belakang ketika operator berpindah antara duduk, berdiri, dan melangkah.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengidentifikasi hambatan di belakang atau di bawah stasiun kerja yang dapat membatasi langkah, perpindahan beban tubuh, dan transisi duduk-berdiri. Penilaian mengacu pada cara dan posisi kerja dalam Permenaker RI No. 5/2018 [S1], serta memperhatikan evaluasi postur statis dan sudut tubuh menurut ISO 11226:2000 [S3] ketika postur dipertahankan lebih dari 4 detik.</p>
+<h4>Poin bahasan</h4><p>Petakan lintasan kaki belakang, termasuk tumit, saat operator menggeser kursi, berdiri, mundur, atau berputar dari stasiun kerja. Catat gangguan dari kaki meja, roda kursi, kabel, alas lantai, penyimpanan, dan jalur lalu lintas; pastikan uji mencakup tugas aktual serta variasi posisi kerja.</p>
+<h4>Definisi &amp; notasi</h4><p><em>D<sub>m</sub></em> adalah kedalaman lintasan gerak kaki yang tersedia di belakang titik kerja, sedangkan <em>D<sub>r</sub></em> adalah jarak gerak yang terukur pada simulasi tugas. <em>C<sub>r</sub> = D<sub>m</sub> - D<sub>r</sub></em> menyatakan sisa ruang, bukan ukuran baku yang berlaku untuk semua aktivitas.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tandai posisi awal dan akhir kaki pada lantai, rekam kedalaman gerak terbesar sepanjang beberapa pengulangan, lalu ukur ruang bebas sampai hambatan terdekat. Bandingkan lintasan aktual dengan ruang yang tersedia dan uji transisi secara terkendali; apabila sisa ruang bernilai negatif atau terjadi kontak, ubah tata letak dan ulangi pengujian.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: lintasan mundur tumit saat berdiri terukur 460 mm, sedangkan ruang bebas di belakang kursi 520 mm, sehingga sisa ruang adalah 520 - 460 = 60 mm sebelum toleransi gerak ditetapkan. Latihan: lintasan 390 mm dan ruang tersedia 470 mm; hitung sisa ruang, dengan kunci 80 mm.</p>
+<h4>Batas Cakupan</h4><p>Pengukuran lintasan kaki tidak menetapkan lebar jalur evakuasi atau jarak aman dari mesin bergerak. Ruang yang memadai dalam satu simulasi belum menjamin keselamatan bila tugas, alas lantai, beban yang dibawa, atau posisi kursi berubah.</p>
+<h4>Keterkaitan</h4><p>Transisi duduk-berdiri juga dipengaruhi tinggi meja, posisi kursi, pijakan kaki, dan tata letak area kerja, sehingga audit harus menilai seluruh konfigurasi yang digunakan. REBA [S5] menilai postur seluruh tubuh dengan skor akhir 1-15, sementara RULA [S4] memiliki skor akhir 1-7 dan action level 1-4; keduanya merupakan alat skrining, bukan pengukuran ruang.</p>
+</details>
+
+<details>
+<summary><h3>E. Audit Kendala Struktural Rangka Meja dan Laci Terhadap Ruang Kaki</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini adalah menemukan dan mengukur hambatan struktural yang mengurangi ruang kaki pada furnitur kerja.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyusun audit terukur atas rangka, palang, kaki meja, laci, pegangan, kabel, dan komponen lain yang menonjol ke ruang paha atau tungkai. Audit mengaitkan rancangan alat dengan ukuran tubuh dan posisi kerja sesuai Permenaker RI No. 5/2018 [S1], serta memakai definisi landmark antropometri yang konsisten menurut ISO 7250-1:2017 [S2].</p>
+<h4>Poin bahasan</h4><p>Inventarisasi setiap komponen yang mengurangi tinggi, lebar, atau kedalaman ruang, kemudian catat lokasi, ukuran, fungsi, dan kemungkinan geraknya. Periksa laci pada posisi tertutup dan terbuka, juga benturan saat pengguna mendekat, menggeser kaki, atau mengubah postur selama tugas.</p>
+<h4>Definisi &amp; notasi</h4><p><em>R<sub>u</sub></em> adalah ruang bebas ukur pada kondisi aktual, <em>R<sub>min</sub></em> kebutuhan ruang hasil pengukuran pengguna dan tugas, serta <em>G<sub>r</sub> = R<sub>u</sub> - R<sub>min</sub></em> margin ruang. Nilai <em>G<sub>r</sub></em> negatif menunjukkan kekurangan terhadap kebutuhan yang ditetapkan, sedangkan nilai positif tetap perlu diuji terhadap gerakan dan variasi penggunaan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ukur ruang bebas pada beberapa bidang dan kedalaman, identifikasi komponen pembatas terdekat, kemudian bandingkan dengan kebutuhan tubuh pada postur kerja yang disimulasikan. Prioritaskan perbaikan berdasarkan kontak, pembatasan gerak, dan gangguan tugas; setelah perubahan rangka atau laci, ulangi pengukuran dan uji seluruh keadaan operasional.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: ruang kedalaman yang dibutuhkan operator 500 mm, tetapi palang rangka menyisakan 455 mm, sehingga margin ruang 455 - 500 = -45 mm dan diperlukan perubahan konfigurasi atau validasi kebutuhan. Latihan: kebutuhan 480 mm dan ruang aktual 525 mm; hitung marginnya, dengan kunci +45 mm.</p>
+<h4>Batas Cakupan</h4><p>Audit ini menilai pengaruh geometri komponen terhadap ruang, bukan kekuatan rangka, kestabilan meja, mutu material, atau kepatuhan keselamatan mesin. Setiap modifikasi struktural harus diperiksa oleh pihak yang berwenang agar tidak mengurangi fungsi penyangga maupun keselamatan penggunaan.</p>
+<h4>Keterkaitan</h4><p>Temuan audit dapat mengarahkan perubahan lokasi laci, palang, kaki meja, atau jalur kabel, lalu ditinjau bersama hasil pengukuran paha, lutut, jari kaki, dan lintasan gerak. RULA [S4] dan REBA [S5] dapat membantu skrining risiko postur setelah perubahan, sedangkan ISO 11226:2000 [S3] relevan untuk evaluasi postur statis, sudut tubuh, dan maximum holding time.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 7: Desain Workstation Duduk yang Ergonomis</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas rancangan dan penyesuaian kursi kerja untuk mendukung postur duduk, jangkauan kerja, serta kestabilan operator. Pembahasan berfokus pada dimensi dan penggunaan kursi, bukan diagnosis atau terapi gangguan muskuloskeletal.</p>
+
+<details>
+<summary><h3>A. Kriteria Dimensi Kursi Kerja: Tinggi, Kedalaman, dan Lebar Dudukan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan cara mencocokkan ukuran dudukan dengan ukuran tubuh dan kebutuhan tugas.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menentukan tinggi, kedalaman, dan lebar dudukan yang memungkinkan telapak kaki tertopang, paha tidak tertekan, serta tubuh memiliki ruang gerak. Gunakan [S1] untuk prinsip alat sesuai ukuran tubuh dan [S2] untuk definisi serta landmark pengukuran antropometri.</p>
+<h4>Poin bahasan</h4><p>Tinggi dudukan perlu disesuaikan terhadap tinggi popliteal ketika pengguna memakai alas kaki kerja; jika tinggi kerja tetap, periksa pula hubungan siku, meja, dan bahu. Kedalaman dudukan harus menopang sebagian besar paha tanpa menekan lipatan belakang lutut, sedangkan lebarnya harus memberi ruang bagi pinggul dan pakaian kerja tanpa menghambat akses kontrol.</p>
+<h4>Definisi &amp; notasi</h4><p>Tinggi popliteal, H<sub>p</sub>, ialah jarak vertikal dari lantai ke bagian bawah paha pada lipatan lutut dalam posisi duduk; kedalaman bokong-popliteal, D<sub>bp</sub>, ialah jarak mendatar dari bokong ke lipatan belakang lutut. Lebar pinggul duduk, W<sub>h</sub>, ialah lebar maksimum pinggul saat duduk, dan seluruh ukuran harus dicatat dengan postur ukur serta alas kaki yang relevan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ukur H<sub>p</sub>, D<sub>bp</sub>, dan W<sub>h</sub> pada populasi sasaran dengan prosedur konsisten, lalu tetapkan rentang penyesuaian yang mencakup persentil pengguna yang dituju; jangan menganggap satu nilai persentil mewakili semua dimensi tubuh. Sebagai pemeriksaan awal, tinggi dudukan disetel mendekati H<sub>p</sub> setelah memperhitungkan alas kaki dan kebutuhan pijakan, sedangkan celah belakang lutut ditargetkan sekitar 2-5 cm dan lebar efektif harus melampaui W<sub>h</sub> dengan kelonggaran pakaian serta gerak.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: H<sub>p</sub> operator 44 cm dengan alas kaki yang menambah tinggi efektif 2 cm menghasilkan sasaran awal tinggi dudukan 46 cm; bila D<sub>bp</sub> 49 cm dan celah yang dipilih 4 cm, kedalaman dudukan awal ialah 45 cm. Latihan: Jika W<sub>h</sub> 39 cm dan kelonggaran total yang direncanakan 6 cm, berapa lebar efektif minimum; kunci: 45 cm.</p>
+<h4>Batas Cakupan</h4><p>Angka celah dan hasil hitung merupakan titik awal desain, bukan batas universal yang menjamin kenyamanan atau keselamatan. Penilaian harus memperhitungkan variasi antropometri, alas kaki, pakaian, kemampuan gerak, serta lama dan jenis tugas.</p>
+<h4>Keterkaitan</h4><p>Tinggi dan kedalaman dudukan memengaruhi kemiringan panggul, posisi lumbal, serta hubungan lengan dengan bidang kerja yang dibahas pada subbab B dan C. Untuk operator mesin, tinggi dudukan juga perlu diperiksa bersama pedal, pandangan, dan ruang kendali sebagaimana dibahas pada subbab E.</p>
+</details>
+
+<details>
+<summary><h3>B. Kontur Sandaran Punggung, Penyangga Lumbal, dan Sudut Sandaran</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan dukungan punggung yang mengikuti postur kerja tanpa memaksa satu bentuk tubuh.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan fungsi kontur sandaran, penyangga lumbal, dan pengaturan sudut untuk mempertahankan dukungan punggung selama tugas duduk. Gunakan [S3] untuk menilai postur statis dan [S4] atau [S5] sebagai metode skrining postur, bukan sebagai pengganti pengukuran kursi.</p>
+<h4>Poin bahasan</h4><p>Sandaran sebaiknya memberi dukungan pada punggung tanpa menekan tulang belikat atau menghambat gerak yang diperlukan; penyangga lumbal harus dapat diposisikan agar kontaknya sesuai dengan lekuk punggung pengguna. Sudut sandaran ditentukan menurut tugas, pandangan, akses kendali, dan kebutuhan perubahan postur, dengan menyediakan pengaturan yang mudah diubah serta tidak menyebabkan pengguna meluncur.</p>
+<h4>Definisi &amp; notasi</h4><p>Sudut sandaran, θ, adalah sudut antara bidang dudukan dan bidang sandaran; nyatakan cara ukur dan titik acuannya agar hasil antarkursi dapat dibandingkan. Penyangga lumbal ialah bagian sandaran yang memberi kontak terarah pada daerah pinggang, sedangkan kontur adalah bentuk permukaan yang mendukung kontak punggung.</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat sudut θ, tinggi dan tonjolan penyangga lumbal, serta posisi pengguna saat menjalankan tugas; sesuaikan satu variabel setiap kali dan verifikasi bahwa kaki, panggul, pandangan, serta akses kendali tetap stabil. Jika postur statis berlangsung lebih dari 4 detik, [S3] mengarahkan evaluasi sudut tubuh, kepala, dan lengan terhadap kriteria postur serta maximum holding time yang berlaku; jangan menyimpulkan risiko hanya dari sudut sandaran.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Kursi dengan sudut dudukan-sandaran 100 derajat diubah menjadi 110 derajat; perubahan sudutnya 10 derajat, lalu operator memeriksa apakah pandangan ke layar dan kontak lumbal tetap terjaga. Latihan: Jika sudut awal 102 derajat dan perubahan yang dikehendaki 8 derajat, berapa sudut akhir; kunci: 110 derajat.</p>
+<h4>Batas Cakupan</h4><p>Sudut tertentu tidak dapat dinyatakan ideal untuk semua pengguna, tugas, dan durasi; kriteria penerimaan harus mempertimbangkan kenyamanan, kestabilan, serta hasil pengamatan tugas. Skrining RULA dan REBA menunjukkan prioritas evaluasi postur, bukan diagnosis klinis atau bukti tunggal bahwa kursi telah sesuai.</p>
+<h4>Keterkaitan</h4><p>Sandaran bekerja bersama kedalaman dudukan dan penempatan penyangga lumbal, sehingga perubahan pada subbab A perlu diperiksa kembali. Sudut sandaran juga memengaruhi jangkauan lengan dan beban bahu, yang dibahas pada subbab C.</p>
+</details>
+
+<details>
+<summary><h3>C. Desain Sandaran Lengan untuk Mengurangi Beban Bahu dan Leher</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas penempatan sandaran lengan agar menopang lengan tanpa menghambat pekerjaan atau memaksa bahu terangkat.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Merumuskan kriteria tinggi, lebar, dan bentuk sandaran lengan yang mendukung lengan bawah saat jeda atau tugas yang sesuai. Rujuk [S1] untuk kesesuaian alat dan posisi kerja serta [S3] untuk evaluasi postur statis lengan dan leher.</p>
+<h4>Poin bahasan</h4><p>Sandaran yang terlalu tinggi dapat mendorong bahu terangkat, sedangkan yang terlalu rendah dapat mengurangi dukungan; jarak antarsandaran yang sempit dapat menekan pinggul atau membatasi gerak. Ujung sandaran tidak boleh menghalangi pendekatan kursi ke meja, dan dukungan lengan tidak boleh memaksa pergelangan tangan menyimpang saat mengoperasikan kendali.</p>
+<h4>Definisi &amp; notasi</h4><p>Tinggi sandaran lengan, H<sub>a</sub>, diukur dari permukaan dudukan ke bidang atas penopang; lebar bukaan, W<sub>a</sub>, ialah jarak bebas di antara sisi dalam kedua sandaran. Tinggi siku duduk, H<sub>e</sub>, diukur dari permukaan dudukan ke bagian bawah siku dalam postur kerja yang rileks.</p>
+<h4>Rumus &amp; prosedur</h4><p>Setel H<sub>a</sub> mendekati H<sub>e</sub> ketika lengan bawah dapat bertumpu tanpa bahu naik, lalu periksa apakah siku tetap dekat badan dan bahu rileks selama tugas. Pastikan W<sub>a</sub> mengakomodasi lebar pinggul beserta pakaian dan gerak, kemudian uji masuk-keluar kursi, jangkauan meja, serta kebutuhan menggeser kursi; nilai postur statis lebih dari 4 detik dengan memperhatikan sudut lengan dan leher sesuai [S3].</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: H<sub>e</sub> operator 24 cm dari dudukan dan H<sub>a</sub> awal 28 cm; penurunan 4 cm menghasilkan setelan awal 24 cm, yang tetap harus diuji dengan bahu rileks. Latihan: Jika W<sub>a</sub> 46 cm dan pinggul duduk 42 cm, berapa sisa ruang total; kunci: 4 cm, yang perlu diperiksa kecukupannya saat operator bergerak.</p>
+<h4>Batas Cakupan</h4><p>Sandaran lengan tidak selalu diperlukan, khususnya bila mengganggu gerak cepat, akses kontrol, atau pendekatan ke meja. Kesesuaian harus dinilai dalam tugas nyata dan tidak dapat disimpulkan dari tinggi sandaran saja.</p>
+<h4>Keterkaitan</h4><p>Posisi sandaran lengan dipengaruhi tinggi dudukan, tinggi meja, dan lokasi kendali, sehingga perlu diverifikasi setelah penyetelan subbab A. Untuk tugas dengan gerak tangan berulang, hasil pengamatan postur dapat ditinjau bersama RULA [S4] dan REBA [S5].</p>
+</details>
+
+<details>
+<summary><h3>D. Material Pelapis Dudukan, Kemiringan Tepi Depan, dan Stabilitas Roda</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menilai karakter permukaan dudukan, bentuk tepi depan, dan perilaku kursi beroda dalam lingkungan kerja.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menentukan kriteria fungsional pelapis, tepi depan, dan roda agar dukungan tubuh tidak terganggu oleh tekanan lokal, panas, atau gerak kursi yang tidak terkendali. Kaitkan pemilihan alat dengan [S1] dan gunakan [S2] untuk mencatat ukuran tubuh yang berpengaruh terhadap kontak dudukan.</p>
+<h4>Poin bahasan</h4><p>Pelapis perlu cukup kuat, mudah dibersihkan sesuai paparan kerja, tidak licin secara berlebihan, dan tidak cepat membentuk cekungan yang mengubah distribusi tekanan; sifat bahan harus dinilai dalam kondisi penggunaan sebenarnya. Tepi depan yang membulat atau menurun ringan dapat mengurangi tekanan pada belakang paha, sementara roda, alas, dan pengunci harus sesuai dengan jenis lantai serta risiko pergerakan tak diinginkan.</p>
+<h4>Definisi &amp; notasi</h4><p>Kemiringan tepi depan, α, dinyatakan sebagai sudut permukaan tepi terhadap bidang dudukan dengan konvensi arah yang dicatat; bentuk membulat dapat dinilai pula dengan radius, r. Stabilitas roda adalah kemampuan kursi tetap terkendali ketika pengguna duduk, berpindah posisi, atau menggunakan kendali, tanpa selip maupun gulir yang tidak dikehendaki.</p>
+<h4>Rumus &amp; prosedur</h4><p>Dokumentasikan jenis pelapis, ketebalan, kondisi permukaan, metode pembersihan, sudut α atau radius tepi, jenis roda, dan kondisi lantai; lakukan pemeriksaan fungsi pada beban serta skenario kerja yang ditetapkan. Uji bahwa tepi tidak menekan lipatan lutut, roda bergerak terkendali tanpa menghambat reposisi, dan rem atau fitur penahan bekerja bila tersedia; jangan menganggap satu sudut tepi atau satu jenis roda cocok untuk semua lantai.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Sudut tepi depan berubah dari 0 derajat menjadi 8 derajat ke arah menurun; perubahan kemiringan ialah 8 derajat, kemudian operator memeriksa kontak paha dan kestabilan duduk. Latihan: Kursi berpindah 18 cm saat gaya dorong uji menyebabkan gerak 6 cm; berapa rasio perpindahan aktual terhadap hasil uji; kunci: 3, sehingga kondisi uji atau kursi perlu ditinjau dan bukan dianggap stabil.</p>
+<h4>Batas Cakupan</h4><p>Contoh uji perpindahan bukan ambang standar keselamatan dan tidak menggantikan prosedur pengujian produsen atau ketentuan tempat kerja. Pemilihan bahan juga harus mengikuti kebersihan, suhu, bahan kimia, dan beban kerja yang relevan.</p>
+<h4>Keterkaitan</h4><p>Pelapis dan tepi dudukan memengaruhi distribusi kontak serta efektivitas kedalaman dudukan pada subbab A. Stabilitas roda penting bagi operator mesin dan ruang kontrol, terutama saat kursi berada dekat pedal atau panel kendali.</p>
+</details>
+
+<details>
+<summary><h3>E. Penyesuaian Kursi Kerja Khusus untuk Operator Mesin dan Ruang Kontrol</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini mengintegrasikan pengaturan kursi dengan akses mesin, pedal, panel, dan tuntutan pemantauan ruang kontrol.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyusun urutan penyesuaian kursi berdasarkan tugas, ukuran tubuh, jangkauan kendali, dan kondisi lingkungan kerja. Gunakan [S1] untuk faktor ergonomi serta pencahayaan, [S3] untuk postur statis, dan [S4] serta [S5] untuk skrining risiko postur.</p>
+<h4>Poin bahasan</h4><p>Operator mesin memerlukan posisi yang memungkinkan pandangan ke area proses, jangkauan kendali tanpa membungkuk berlebihan, dan penggunaan pedal tanpa kehilangan tumpuan; kursi tidak boleh memasuki zona bahaya atau menghalangi jalan evakuasi. Di ruang kontrol, periksa hubungan tinggi kursi dengan meja dan layar, jarak pandang, akses antarkendali, kebutuhan perubahan posisi, serta pencahayaan sesuai ketentuan yang berlaku.</p>
+<h4>Definisi &amp; notasi</h4><p>Jangkauan fungsional ialah area kendali yang dapat dicapai pengguna dalam postur kerja yang ditetapkan tanpa kehilangan kestabilan atau menambah penyimpangan postur yang tidak perlu. Zona bebas adalah ruang yang harus tetap terbuka untuk gerak, akses keselamatan, atau evakuasi; batasnya ditetapkan menurut tata letak dan prosedur lokasi kerja.</p>
+<h4>Rumus &amp; prosedur</h4><p>Petakan tugas dan kendali, ukur antropometri operator sasaran, setel tinggi serta kedalaman dudukan, sandaran, dan lengan, lalu uji pedal, pandangan, jangkauan, pijakan, dan jalur keluar pada simulasi kerja. Amati postur statis yang bertahan lebih dari 4 detik dan evaluasi sudut tubuh sesuai [S3]; gunakan RULA dengan skor akhir 1-7 dan action level 1-4 [S4] atau REBA dengan skor akhir 1-15 untuk seluruh tubuh [S5], kemudian prioritaskan perbaikan tanpa memperlakukan skor sebagai diagnosis.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Operator memiliki tinggi popliteal efektif 45 cm, dudukan disetel 45 cm, dan bidang pedal berada 7 cm di bawahnya; beda tinggi 38 cm harus diuji terhadap jangkauan kaki, tumpuan, dan kestabilan sebelum disetujui. Latihan: Catatan skrining RULA menunjukkan skor akhir 6; sebutkan action level dan tindak lanjut; kunci: action level 3, investigasi dan perubahan diperlukan segera sesuai konteks tugas.</p>
+<h4>Batas Cakupan</h4><p>Skor skrining tidak menggantikan analisis bahaya mesin, penilaian keselamatan proses, atau pengukuran pencahayaan yang diwajibkan. Tata letak akhir harus disahkan melalui prosedur keselamatan setempat dan diuji oleh pengguna dengan variasi ukuran tubuh yang relevan.</p>
+<h4>Keterkaitan</h4><p>Penyesuaian khusus merangkum dimensi dudukan, dukungan punggung, sandaran lengan, pelapis, dan roda dari subbab A sampai D. Perubahan pada salah satu komponen mengharuskan pemeriksaan ulang jangkauan, postur, kestabilan, dan akses kendali.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 8: Desain Workstation Berdiri dan Sit-Stand</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pemilihan, pengukuran, dan pengaturan workstation untuk pekerjaan duduk, berdiri, serta pergantian keduanya. Rekomendasi ukuran harus disesuaikan dengan tugas, variasi tubuh pengguna, dan hasil evaluasi risiko; angka contoh bukan ukuran universal.</p>
+
+<details>
+<summary><h3>A. Kapan Memilih Workstation Berdiri, Duduk, atau Sit-Stand</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menghubungkan tuntutan tugas, kebutuhan gerak, dan kemampuan pengguna dengan pilihan postur kerja.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menentukan pilihan workstation berdasarkan karakteristik tugas, lama paparan, kebutuhan ketelitian, jangkauan, dan kondisi pengguna, bukan berdasarkan anggapan bahwa satu postur selalu lebih baik daripada postur lain. [S1] Pasal 23 Permenaker RI No. 5/2018 menjadi acuan untuk menilai cara dan posisi kerja serta kesesuaian alat dengan ukuran tubuh.</p>
+<h4>Poin bahasan</h4><p>Workstation duduk dapat dipilih saat tugas membutuhkan dukungan tubuh stabil, kendali halus, atau pengamatan dekat, sepanjang tersedia ruang kaki, dukungan punggung yang sesuai, dan jangkauan kerja yang wajar. Workstation berdiri dapat dipertimbangkan untuk tugas yang memerlukan perpindahan, jangkauan lebih luas, atau akses bebas ke area kerja, tetapi bukan alasan untuk mempertahankan berdiri statis berkepanjangan.</p>
+<p>Sit-stand layak dipilih bila variasi postur memang dapat dilakukan tanpa menghambat mutu dan keselamatan tugas, serta meja, kursi, perangkat, dan kabel mendukung perubahan posisi. Pertimbangkan juga durasi tugas, beban yang ditangani, kebutuhan menginjak pedal, ruang gerak, permukaan lantai, pencahayaan sesuai ketentuan, dan kemungkinan penggunaan alas kaki atau alat bantu.</p>
+<h4>Definisi &amp; notasi</h4><p>Workstation duduk adalah susunan kerja yang dirancang terutama untuk posisi duduk; workstation berdiri dirancang terutama untuk posisi berdiri; sit-stand memungkinkan pengguna berganti di antara keduanya. Postur netral merujuk pada susunan tubuh yang tidak memaksa sendi menuju rentang ekstrem, tetapi harus dinilai bersama tuntutan tugas dan lama pemertahanan.</p>
+<p>Gunakan H<sub>d</sub> untuk tinggi bidang kerja, H<sub>siku</sub> untuk tinggi siku pengguna pada postur yang sedang dievaluasi, D<sub>jangkau</sub> untuk jarak jangkau, dan T untuk durasi paparan. Ukuran antropometri harus memiliki definisi landmark, postur ukur, dan kondisi pengukuran yang konsisten; ISO 7250-1:2017 menyediakan istilah dan landmark pengukuran tubuh manusia yang relevan untuk desain teknologi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Mulai dengan menguraikan tugas menjadi aktivitas, misalnya mengetik, inspeksi, mengambil komponen, dan memindahkan beban; catat frekuensi, durasi, kebutuhan presisi, gaya, dan jangkauan tiap aktivitas. Amati pekerja pada kondisi nyata, ukur tinggi kerja serta jarak jangkau, dan bandingkan kebutuhan tugas dengan kemampuan penyesuaian workstation.</p>
+<p>Pilih duduk, berdiri, atau sit-stand dengan menilai apakah postur dapat divariasikan, apakah komponen penting tetap terjangkau, dan apakah perubahan posisi aman dilakukan. Catat alasan pilihan dan risiko yang tersisa, lalu verifikasi melalui uji coba; bila diperlukan, gunakan RULA untuk fokus anggota tubuh atas atau REBA untuk penilaian seluruh tubuh, bukan sebagai pengganti pengamatan dan penilaian tugas.</p>
+<h4>Contoh &amp; latihan</h4><p>Kasus: operator memeriksa label selama 40 menit per siklus dan mengambil baki dari rak rendah tiap 5 menit; uji coba menunjukkan inspeksi lebih stabil saat duduk dan pengambilan lebih mudah saat berdiri, sehingga rancangan sit-stand memberi dua konfigurasi tugas yang berbeda. Latihan: bila pekerja berdiri 30 menit dan duduk 10 menit dalam satu siklus 40 menit, berapa proporsi waktu berdiri; kunci: 30/40 × 100 = 75%.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menetapkan dasar pemilihan konfigurasi, bukan menetapkan satu tinggi meja, durasi postur, atau desain kursi yang cocok bagi semua orang. Kondisi klinis, kebutuhan akomodasi, paparan getaran, pengangkatan beban, dan bahaya khusus memerlukan penilaian tersendiri oleh pihak yang kompeten.</p>
+<h4>Keterkaitan</h4><p>Keputusan memilih konfigurasi menjadi masukan bagi pengaturan tumpuan kaki dan alas anti-fatigue pada subbab B, serta rentang tinggi meja pada subbab C. Untuk pekerjaan transisi, rancangan kursi tinggi dibahas pada subbab D dan pergantian postur pada subbab E.</p>
+</details>
+
+<details>
+<summary><h3>B. Tinggi Rel Tumpuan Kaki dan Penggunaan Anti-Fatigue Mat</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas cara menyesuaikan tumpuan kaki dan alas berdiri tanpa mengganggu stabilitas atau keselamatan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menguraikan cara menentukan rel tumpuan kaki dan alas berdiri berdasarkan postur, ukuran pengguna, jenis alas kaki, dan kondisi permukaan kerja. [S1] Penilaian harus mempertimbangkan cara serta posisi kerja, kesesuaian alat dengan ukuran tubuh, dan risiko akibat berdiri atau mengangkat beban.</p>
+<h4>Poin bahasan</h4><p>Tumpuan kaki dapat membantu mengubah posisi kaki dan mengurangi kebutuhan mempertahankan satu sikap berdiri, terutama saat meja atau tugas tidak memungkinkan kedua kaki berpijak nyaman pada lantai. Rel harus mudah dijangkau, cukup kokoh, tidak memiliki tepi tajam, dan tidak menghambat langkah, akses pedal, atau evakuasi.</p>
+<p>Alas anti-fatigue dapat memberi permukaan yang lebih lentur daripada lantai keras, tetapi tidak menghilangkan kebutuhan untuk bergerak, mengganti tumpuan, atau mengatur durasi berdiri. Pilih alas yang stabil, tidak mudah bergeser atau menggulung, mudah dibersihkan, sesuai lingkungan kerja, dan tidak menimbulkan risiko tersandung; evaluasi pula ketebalan, kemiringan tepi, kondisi aus, dan kompatibilitas dengan kursi beroda.</p>
+<h4>Definisi &amp; notasi</h4><p>H<sub>rel</sub> adalah jarak vertikal dari lantai ke permukaan pijak rel; H<sub>lantai</sub> adalah elevasi lantai pada lokasi kerja; dan C<sub>bebas</sub> adalah ruang yang diperlukan bagi kaki serta langkah. Anti-fatigue mat adalah alas kerja yang dirancang untuk memberi permukaan pijak berbeda dari lantai keras, bukan alat medis atau jaminan pencegahan kelelahan.</p>
+<p>Catat tinggi alas kaki, ketebalan mat, tinggi sepatu, dan titik ukur agar H<sub>rel</sub> tidak dinilai terpisah dari tinggi meja dan postur. ISO 7250-1:2017 membantu menyamakan definisi landmark tubuh, tetapi dimensi produk tetap perlu diverifikasi pada pengguna dan tugas yang sebenarnya.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ukur tinggi meja dari lantai dan tinggi siku pengguna ketika berdiri dengan alas kaki kerja; amati sudut siku, posisi bahu, ruang lutut, serta kemampuan kedua kaki berpijak. Sesuaikan rel sebagai tumpuan bergantian, bukan sebagai tempat menahan seluruh berat tubuh secara terus-menerus, dan pastikan kaki dapat berpindah tanpa terjepit.</p>
+<p>Pasang mat pada zona berdiri yang benar-benar digunakan, pastikan tepinya tidak menghalangi akses, lalu periksa pergeseran, kerusakan, dan kemudahan pembersihan. Uji tugas dengan alas kaki kerja serta kondisi lantai yang sebenarnya; catat keluhan, kestabilan, dan perubahan postur, lalu perbaiki rancangan bila muncul tekanan lokal atau risiko tersandung.</p>
+<h4>Contoh &amp; latihan</h4><p>Kasus: mat memiliki ketebalan 1,5 cm dan rel dipasang 8,0 cm di atas permukaan mat, sehingga tinggi pijak rel dari lantai adalah 1,5 + 8,0 = 9,5 cm. Latihan: bila rel berada 7,0 cm di atas mat setebal 2,0 cm, berapa tinggi pijak dari lantai; kunci: 7,0 + 2,0 = 9,0 cm.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan tinggi rel baku atau mengklaim bahwa mat tertentu mencegah gangguan muskuloskeletal. Penilaian tidak menggantikan pemeriksaan lantai, pengendalian bahaya terpeleset, atau pengaturan kerja yang mengurangi paparan berdiri statis.</p>
+<h4>Keterkaitan</h4><p>Ketebalan mat dan elevasi rel harus diperhitungkan saat menentukan tinggi meja pada subbab C, agar bidang kerja tetap sesuai terhadap tubuh. Pilihan alas dan tumpuan juga memengaruhi kestabilan saat menggunakan stool pada subbab D dan pilihan waktu berpindah postur pada subbab E.</p>
+</details>
+
+<details>
+<summary><h3>C. Rentang Ketinggian Meja Sit-Stand Otomatis maupun Manual</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan cara menetapkan rentang meja yang melayani variasi tubuh dan kebutuhan tugas.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menentukan prosedur verifikasi rentang ketinggian meja sit-stand untuk pengguna dan aktivitas yang telah diidentifikasi, tanpa menganggap satu rentang produk sesuai bagi seluruh populasi. [S2] ISO 7250-1:2017 menyediakan definisi dan landmark pengukuran tubuh untuk mendukung pengukuran yang dapat dibandingkan.</p>
+<h4>Poin bahasan</h4><p>Meja otomatis dan manual perlu dinilai berdasarkan rentang gerak aktual, kestabilan pada berbagai tinggi, kapasitas beban, kemudahan kendali, kecepatan perubahan, kebisingan, kebutuhan daya, dan prosedur aman ketika dinaikkan atau diturunkan. Rentang katalog harus dibedakan dari rentang yang benar-benar dapat digunakan setelah memperhitungkan ketebalan permukaan, mat, kaki meja, akses kursi, monitor, lengan penyangga, dan ruang kabel.</p>
+<p>Untuk tiap tugas, amati kesesuaian bidang kerja terhadap siku, bahu, leher, pandangan, dan jarak jangkau ketika duduk maupun berdiri. Tugas presisi dan tugas dengan gaya tinggi dapat membutuhkan hubungan bidang kerja yang berbeda terhadap siku; karena itu, verifikasi kondisi tugas secara terpisah, bukan sekadar mengatur meja ke posisi tengah.</p>
+<h4>Definisi &amp; notasi</h4><p>H<sub>min</sub> dan H<sub>maks</sub> adalah tinggi minimum dan maksimum bidang kerja yang dapat dipakai; R<sub>meja</sub> = H<sub>maks</sub> − H<sub>min</sub> adalah rentang gerak vertikal. H<sub>meja</sub> menyatakan tinggi permukaan kerja dari lantai, sedangkan H<sub>siku,duduk</sub> dan H<sub>siku,berdiri</sub> adalah tinggi siku pengguna pada konfigurasi masing-masing.</p>
+<p>Pengukuran antropometri harus menyatakan apakah alas kaki, mat, dan pakaian kerja digunakan, serta titik tubuh yang diukur. Jangan mencampur pengukuran tinggi siku dengan tinggi permukaan meja tanpa mempertimbangkan kebutuhan tugas, ketebalan perangkat, dan ruang bebas di bawah meja.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ukur kebutuhan tinggi meja untuk pengguna yang mewakili rentang ukuran tubuh sasaran, baik saat duduk maupun berdiri; untuk setiap orang, rekam tinggi siku, posisi bahu, sudut lengan, ruang paha, serta jangkauan perangkat. Susun kebutuhan tiap tugas dan pengguna menjadi batas bawah serta batas atas, lalu periksa apakah rentang produk mencakup seluruh kebutuhan yang diprioritaskan.</p>
+<p>Hitung R<sub>meja</sub> dari tinggi maksimum dikurangi tinggi minimum, tetapi jangan memakai nilai rentang itu sebagai satu-satunya ukuran mutu. Uji kestabilan dan pengoperasian pada batas rentang serta posisi yang sering dipakai; untuk meja manual, tinjau gaya dan langkah penyesuaian, sedangkan untuk meja otomatis, uji kendali, penghentian, kabel, dan prosedur penggunaan yang aman.</p>
+<h4>Contoh &amp; latihan</h4><p>Kasus: meja memiliki H<sub>min</sub> 62 cm dan H<sub>maks</sub> 124 cm, sehingga R<sub>meja</sub> = 124 − 62 = 62 cm; bila kebutuhan terukur pengguna berada pada 68–118 cm, rentang tersebut tercakup dengan sisa 6 cm di setiap batas. Latihan: bila meja bergerak dari 70 cm hingga 120 cm, berapa rentangnya; kunci: 120 − 70 = 50 cm.</p>
+<h4>Batas Cakupan</h4><p>Angka contoh hanya menunjukkan cara menghitung rentang dan tidak menjadi spesifikasi pembelian atau rekomendasi antropometri universal. Perancangan perlu mempertimbangkan aksesibilitas, pengguna ekstrem dalam populasi sasaran, beban peralatan, standar keselamatan produk, dan kebutuhan akomodasi individual.</p>
+<h4>Keterkaitan</h4><p>Rentang meja yang sesuai harus tetap memungkinkan pemakaian rel serta mat pada subbab B dan mendukung transisi menuju stool pada subbab D. Kemampuan meja bergerak tidak dengan sendirinya menetapkan frekuensi atau durasi pergantian postur yang dibahas pada subbab E.</p>
+</details>
+
+<details>
+<summary><h3>D. Desain Kursi Tinggi (Stool) untuk Pekerjaan Transisi Sit-Stand</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas stool sebagai dukungan sementara untuk tugas transisi, bukan sebagai pengganti seluruh variasi postur.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menguraikan kriteria penyesuaian stool agar pengguna dapat beralih antara duduk tinggi, bertumpu, dan berdiri dengan stabil serta tetap menjangkau area kerja. [S1] Kesesuaian kursi dan alat dengan ukuran tubuh harus dinilai bersama cara dan posisi kerja sebagaimana faktor ergonomi dalam Permenaker RI No. 5/2018.</p>
+<h4>Poin bahasan</h4><p>Stool dapat digunakan untuk memberi dukungan saat tugas dilakukan dekat bidang kerja tinggi atau ketika pengguna memerlukan jeda dari berdiri, sepanjang bentuk dan tinggi dudukan sesuai serta kaki memperoleh pijakan yang aman. Periksa kestabilan, alas duduk, tepi dudukan, penyangga kaki, mekanisme pengaturan, dan kompatibilitas dengan ruang kerja serta alat pelindung diri.</p>
+<p>Perhatikan tinggi dudukan terhadap meja, ruang paha, sudut batang tubuh, posisi bahu, dan kemampuan pengguna turun serta bangkit tanpa kehilangan keseimbangan. Sandaran atau bentuk dudukan tertentu bukan pengganti penyesuaian workstation; stool juga harus diletakkan agar tidak menghalangi jalan, menimbulkan bahaya tersandung, atau menyulitkan evakuasi.</p>
+<h4>Definisi &amp; notasi</h4><p>H<sub>dudukan</sub> adalah tinggi permukaan duduk dari lantai; H<sub>pijakan</sub> adalah tinggi permukaan tumpuan kaki; dan H<sub>meja</sub> adalah tinggi bidang kerja. Stool untuk transisi adalah kursi tinggi yang mendukung postur antara duduk biasa dan berdiri, dengan penggunaan ditentukan oleh tugas serta kemampuan pengguna.</p>
+<p>Nilai tinggi dudukan tidak dapat dipilih hanya dari tinggi meja, karena ukuran tungkai, alas kaki, bentuk dudukan, ketebalan mat, dan ruang bebas turut memengaruhi postur. Gunakan pengukuran tubuh dan landmark yang didefinisikan konsisten menurut prinsip ISO 7250-1:2017, kemudian verifikasi pada pengguna yang akan memakai stool.</p>
+<h4>Rumus &amp; prosedur</h4><p>Amati pengguna saat duduk pada stool dan saat berdiri di meja; periksa apakah kaki mendapat dukungan, paha tidak tertekan, bahu tidak terangkat, dan lengan dapat bekerja tanpa jangkauan paksa. Sesuaikan tinggi dudukan dan pijakan secara bertahap, lalu uji tugas nyata serta perpindahan naik-turun dalam kondisi ruang dan alas kaki kerja yang sebenarnya.</p>
+<p>Periksa kapasitas dan kestabilan stool sesuai petunjuk produsen, mekanisme pengunci, kondisi permukaan, serta ruang untuk kaki dan lutut. Catat tinggi setelan yang berhasil, tugas yang sesuai, tanda ketidaknyamanan, dan batas penggunaan; bila postur masih memaksa sendi atau tidak stabil, ubah tinggi meja atau tata letak sebelum meminta pengguna beradaptasi.</p>
+<h4>Contoh &amp; latihan</h4><p>Kasus: permukaan meja berada pada 100 cm dan dudukan stool pada 70 cm, sehingga selisih vertikal meja terhadap dudukan adalah 100 − 70 = 30 cm; selisih ini hanya data awal dan tetap harus diuji terhadap tinggi siku serta postur pengguna. Latihan: meja 96 cm dan dudukan 68 cm menghasilkan selisih berapa; kunci: 96 − 68 = 28 cm.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan tinggi dudukan atau selisih meja-dudukan yang berlaku untuk semua pengguna, dan tidak menganggap stool sebagai alat pengendalian tunggal kelelahan. Kondisi keseimbangan, mobilitas, kebutuhan aksesibilitas, serta risiko jatuh memerlukan evaluasi khusus bila relevan.</p>
+<h4>Keterkaitan</h4><p>Penyesuaian stool bergantung pada rentang meja sit-stand di subbab C dan perlu mempertimbangkan elevasi mat atau rel pada subbab B. Stool dapat memperluas pilihan transisi dalam jadwal pergantian postur pada subbab E, tetapi tidak menggantikan pengendalian paparan statis.</p>
+</details>
+
+<details>
+<summary><h3>E. Pengaturan Jadwal Pergantian Postur untuk Mencegah Kelelahan Statis</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menyajikan cara merancang dan meninjau pergantian postur berdasarkan paparan nyata, bukan menetapkan jadwal universal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Merancang jadwal yang memberi kesempatan variasi postur dan gerak, sambil tetap memenuhi kebutuhan mutu, keselamatan, dan kelancaran produksi. [S3] ISO 11226:2000 mengevaluasi postur statis yang dipertahankan lebih dari 4 detik dengan mempertimbangkan sudut tubuh dan kepala, posisi lengan, serta maximum holding time; batas tersebut bukan jadwal pergantian yang otomatis berlaku untuk semua pekerjaan.</p>
+<h4>Poin bahasan</h4><p>Postur duduk maupun berdiri yang dipertahankan tanpa perubahan dapat menimbulkan beban statis; mengganti posisi saja tidak memadai bila posisi baru tetap memaksa atau tugas terus membatasi gerak. Rancang variasi kegiatan, perpindahan beban kerja yang aman, jeda yang sesuai, dan peluang untuk mengubah tumpuan atau berjalan singkat bila proses memungkinkan.</p>
+<p>Tinjau durasi berturut-turut, frekuensi gerakan, kebutuhan gaya, sudut sendi, ketelitian, dan waktu pemulihan, serta masukan pekerja tentang ketidaknyamanan dan keterlaksanaan jadwal. Gunakan evaluasi postur yang sesuai: RULA memberi skor akhir 1–7 dengan action level 1–4 untuk fokus pada postur kerja dan anggota tubuh atas; REBA memberi skor akhir 1–15 untuk evaluasi seluruh tubuh, termasuk postur dan tuntutan tugas.</p>
+<h4>Definisi &amp; notasi</h4><p>T<sub>siklus</sub> adalah durasi satu siklus kerja; T<sub>duduk</sub>, T<sub>berdiri</sub>, dan T<sub>gerak</sub> adalah durasi tiap kategori dalam siklus; sedangkan f adalah frekuensi pergantian. Kelelahan statis merujuk pada beban yang berkaitan dengan pemertahanan postur atau kontraksi otot berkepanjangan, dan perlu dibedakan dari kelelahan akibat faktor lain.</p>
+<p>Maximum holding time adalah waktu maksimum pemertahanan postur yang dinilai dalam kerangka evaluasi ISO 11226, bukan target yang harus dicapai pekerja. Skor RULA dan REBA adalah alat penyaringan atau evaluasi postur; hasilnya perlu ditafsirkan bersama tugas, durasi paparan, variasi individu, dan pengamatan ergonomi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Petakan urutan tugas selama satu siklus atau giliran kerja, lalu catat waktu duduk, berdiri, bergerak, jeda, dan postur yang dipertahankan lebih dari 4 detik; identifikasi pula sudut dan bagian tubuh yang mengalami beban. Susun alternatif rotasi yang memungkinkan postur dan tuntutan otot berubah, bukan sekadar mengganti nama pekerjaan sementara pola beban tetap sama.</p>
+<p>Hitung proporsi tiap kategori sebagai durasinya dibagi durasi total lalu dikalikan 100 persen, dan hitung frekuensi pergantian dari jumlah transisi pada periode pengamatan. Uji jadwal bersama pekerja, bandingkan keluhan dan mutu kerja sebelum serta sesudah penerapan, gunakan RULA atau REBA bila sesuai, dan revisi jadwal jika muncul kendala keselamatan, gangguan proses, atau ketidaknyamanan.</p>
+<h4>Contoh &amp; latihan</h4><p>Kasus: dalam siklus 60 menit, pekerja duduk 25 menit, berdiri 20 menit, dan bergerak 15 menit; proporsi duduk adalah 25/60 × 100 = 41,7 persen, berdiri 20/60 × 100 = 33,3 persen, dan bergerak 15/60 × 100 = 25 persen. Latihan: bila ada 4 transisi dalam 60 menit, berapa rata-rata jarak waktu antartransisi jika siklus dibagi merata; kunci: 60/4 = 15 menit.</p>
+<h4>Batas Cakupan</h4><p>Contoh proporsi dan interval tidak menjadi rekomendasi jadwal tetap atau ambang klinis; kebutuhan tiap tugas dan pekerja harus dinilai di tempat kerja. Skor RULA dan REBA bukan diagnosis medis, dan penilaian postur tidak menggantikan pengendalian bahaya, pengaturan beban kerja, atau konsultasi tenaga profesional.</p>
+<h4>Keterkaitan</h4><p>Jadwal hanya dapat dilaksanakan bila pilihan konfigurasi pada subbab A, tumpuan dan mat pada subbab B, rentang meja pada subbab C, serta stool pada subbab D mendukung perpindahan yang aman. Hasil pengamatan jadwal dapat digunakan kembali untuk meninjau desain workstation dan mengevaluasi apakah variasi postur benar-benar terlaksana.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 9: Ergonomi Visual, Tata Letak Layar, dan Kontrol Panel</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas rancangan ergonomis untuk melihat informasi dan mengoperasikan kontrol panel di tempat kerja. Rekomendasi tata letak perlu diuji pada pengguna, tugas, dan kondisi lingkungan yang sebenarnya.</p>
+
+<details>
+<summary><h3>A. Sudut Pandang Normal, Jarak Baca, dan Tinggi Pusat Monitor</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini memandu pengaturan monitor berdasarkan jangkauan visual, jarak baca, dan postur kepala serta leher.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Jelaskan cara menentukan jarak baca dan tinggi monitor yang mendukung pandangan nyaman tanpa memaksa pengguna menundukkan, mendongakkan, atau memutar kepala secara menetap. Gunakan ukuran tubuh dan variasi pengguna sebagai dasar rancangan, bukan satu ukuran tubuh rata-rata saja [S1] [S2] [S3].</p>
+<h4>Poin bahasan</h4><p>Uraikan sudut pandang normal sebagai arah pandang alami saat kepala tegak dan tubuh berada dalam postur kerja netral; tempatkan informasi yang sering dibaca di dalam wilayah pandang yang mudah dicapai mata. Bahas tinggi pusat monitor, kemiringan layar, ukuran karakter, jarak baca, penggunaan kacamata, serta penyesuaian untuk pengguna dengan tinggi duduk berbeda.</p>
+<h4>Definisi &amp; notasi</h4><p>Tinggi mata duduk, H<sub>m</sub>, adalah jarak vertikal dari bidang duduk ke pusat pupil ketika pengguna duduk dengan postur acuan; tinggi pusat monitor, H<sub>c</sub>, diukur dari bidang duduk ke pusat bidang layar. Jarak baca, D, adalah jarak garis pandang dari mata ke titik baca di layar, sedangkan sudut pandang vertikal, θ, menyatakan arah titik baca relatif terhadap garis pandang horizontal.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ukur tinggi mata dan jarak mata-layar pada pengguna persentil rendah, tengah, dan tinggi yang mewakili populasi sasaran, lalu atur dudukan atau lengan monitor agar pusat informasi utama mudah dilihat. Untuk memperkirakan sudut vertikal, gunakan θ = arctan(Δh/D), dengan Δh sebagai selisih tinggi antara mata dan titik sasaran; nilai sudut menjadi petunjuk evaluasi, bukan batas universal kenyamanan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: mata berada 118 cm dari lantai dan pusat informasi 10 cm di bawah mata pada jarak baca 70 cm, sehingga θ = arctan(10/70) = 8,1 derajat ke bawah; uji apakah pengguna dapat mempertahankan leher netral. Latihan: jika Δh = 7 cm dan D = 60 cm, hitung θ; kunci: arctan(7/60) = 6,7 derajat ke bawah.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan satu jarak baca atau sudut pandang yang cocok bagi seluruh ukuran layar, tugas, atau kemampuan penglihatan. Nilai rancangan harus divalidasi dengan uji penggunaan, pemeriksaan postur, dan kebutuhan koreksi penglihatan.</p>
+<h4>Keterkaitan</h4><p>Pengaturan tinggi dan jarak monitor menjadi dasar penempatan display utama dan sekunder pada Subbab B. Postur kepala dan tubuh yang menetap perlu dinilai dengan prosedur evaluasi postur statis, termasuk prinsip ISO 11226, serta dapat disaring menggunakan RULA atau REBA.</p>
+</details>
+
+<details>
+<summary><h3>B. Penempatan Display Utama dan Sekunder Berdasarkan Prioritas Visual</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini merancang susunan beberapa display agar informasi penting cepat ditemukan tanpa menambah gerakan kepala yang tidak perlu.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Susun display berdasarkan frekuensi pemantauan, urgensi, dan konsekuensi keterlambatan membaca, dengan mempertimbangkan arah pandang serta posisi tubuh pengguna. Gunakan data ukuran tubuh dan landmark pengukuran untuk menguji keterjangkauan visual pada berbagai pengguna [S1] [S2] [S3].</p>
+<h4>Poin bahasan</h4><p>Kelompokkan informasi menjadi informasi kritis dan sering dilihat, informasi pendukung, serta informasi diagnostik yang jarang dibuka; tempatkan kelompok pertama paling dekat dengan arah pandang utama. Bahas jarak antarlayar, perbedaan tinggi, orientasi, pengelompokan berdasarkan alur tugas, dan risiko gerakan leher berulang saat perhatian berpindah.</p>
+<h4>Definisi &amp; notasi</h4><p>Display utama adalah layar yang memuat informasi yang harus dipantau paling sering atau paling cepat, sedangkan display sekunder memuat informasi pendukung atau rinci. Frekuensi lihat, f, dinyatakan sebagai jumlah perpindahan pandangan per satuan waktu; waktu alih pandang, t<sub>a</sub>, mencakup waktu mengarahkan pandangan dan menemukan informasi sasaran.</p>
+<h4>Rumus &amp; prosedur</h4><p>Inventarisasi tugas, catat frekuensi lihat dan tingkat konsekuensi, lalu urutkan layar dari prioritas tertinggi ke terendah sebelum membuat tata letak skala penuh. Uji tata letak dengan menghitung perpindahan pandangan per siklus dan mencatat t<sub>a</sub>, gerakan kepala, salah baca, serta postur; pertahankan layar dalam wilayah pandang yang dapat dicapai tanpa memutar batang tubuh.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: operator memeriksa layar proses 18 kali per menit dan layar riwayat 6 kali per menit; bila pemindahan layar proses ke sumbu pandang utama menurunkan waktu alih pandang dari 1,2 detik menjadi 0,7 detik, penghematan per menit ialah 18 x 0,5 = 9 detik. Latihan: layar alarm dilihat 12 kali per menit dan layar tren 4 kali per menit; tentukan urutannya dan kunci: alarm menjadi utama karena lebih sering dilihat dan berpotensi lebih mendesak, sedangkan tren menjadi sekunder.</p>
+<h4>Batas Cakupan</h4><p>Prioritas visual tidak boleh ditetapkan hanya dari ukuran angka atau jumlah layar; konsekuensi keputusan dan alur kerja juga harus diperiksa. Subbab ini tidak merancang kode warna, antarmuka perangkat lunak, atau strategi pengelolaan alarm secara lengkap.</p>
+<h4>Keterkaitan</h4><p>Penempatan yang tepat bergantung pada jarak baca dan tinggi pusat monitor yang dibahas pada Subbab A. Kebutuhan melihat layar dalam kondisi pencahayaan berbeda dibahas pada Subbab C, sedangkan hubungan layar dengan kontrol fisik dibahas pada Subbab D dan E.</p>
+</details>
+
+<details>
+<summary><h3>C. Integrasi Pencahayaan Tugas Lokal dan Pencegahan Pantulan Layar</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini mengintegrasikan pencahayaan untuk tugas visual dengan kendali pantulan dan silau pada layar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Rancang pencahayaan tugas lokal yang cukup untuk pekerjaan visual tanpa menimbulkan pantulan mengganggu, kontras berlebihan, atau bayangan yang menutupi benda kerja. Pengukuran dan pengendalian pencahayaan perlu mempertimbangkan persyaratan tempat kerja, jenis tugas, dan posisi pengguna sesuai ketentuan yang berlaku [S1].</p>
+<h4>Poin bahasan</h4><p>Bahas iluminansi pada bidang tugas, arah datang cahaya, distribusi terang, pantulan langsung dan pantulan pada layar, serta perbedaan kebutuhan antara membaca dokumen dan melihat display. Tinjau posisi lampu, jendela, layar, permukaan meja, tudung lampu, dan kemampuan pengguna mengatur lampu tanpa mengubah postur kerja.</p>
+<h4>Definisi &amp; notasi</h4><p>Iluminansi, E, adalah fluks cahaya yang jatuh pada suatu bidang dan dinyatakan dalam lux; iluminansi bidang tugas diukur pada bidang tempat pekerjaan visual berlangsung. Pantulan layar adalah citra sumber terang yang terlihat pada layar, sementara silau merupakan ketidaknyamanan atau penurunan kemampuan melihat akibat distribusi terang yang tidak sesuai.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan lux meter pada bidang tugas dan posisi ukur yang mewakili pekerjaan, catat kondisi lampu serta cahaya siang, lalu bandingkan hasil dengan nilai yang berlaku untuk jenis pekerjaan menurut peraturan dan standar terkait. Cari pantulan dari posisi mata operator, ubah arah atau posisi sumber cahaya dan layar, lalu ukur ulang; jangan mengandalkan angka iluminansi saja untuk menyimpulkan bahwa layar bebas silau.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: hasil ukur bidang tugas pada tiga titik ialah 420 lux, 460 lux, dan 440 lux, sehingga rata-rata E = (420 + 460 + 440)/3 = 440 lux; teknisi tetap memeriksa ketentuan yang berlaku dan pantulan layar sebelum menyetujui kondisi. Latihan: hasil ukur dua titik ialah 380 lux dan 420 lux; hitung rata-rata dan kunci: (380 + 420)/2 = 400 lux.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menggantikan penentuan nilai pencahayaan wajib untuk klasifikasi pekerjaan tertentu atau pengukuran oleh personel kompeten. Perubahan tata letak harus mempertimbangkan keselamatan listrik, panas lampu, kondisi cahaya siang, dan kebutuhan visual individu.</p>
+<h4>Keterkaitan</h4><p>Pengendalian pantulan perlu dilakukan setelah posisi display utama dan sekunder ditetapkan pada Subbab B. Posisi lampu juga tidak boleh mendorong pengguna membungkuk atau memutar kepala untuk menghindari silau, sehingga evaluasi postur pada Subbab A tetap diperlukan.</p>
+</details>
+
+<details>
+<summary><h3>D. Tata Letak Tombol Tekan, Tuas, dan Emergency Stop yang Intuitif</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas susunan kontrol yang mudah dikenali, dijangkau, dan dioperasikan sesuai urutan kerja serta kebutuhan keselamatan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Rancang tata letak tombol tekan, tuas, dan emergency stop yang mengurangi salah operasi serta memungkinkan pengguna mencapai kontrol penting tanpa postur janggal. Penilaian perlu mencakup kesesuaian alat dengan ukuran tubuh, cara kerja, posisi kerja, dan risiko pekerjaan sebagaimana faktor ergonomi yang dirujuk dalam ketentuan nasional [S1] [S2] [S3].</p>
+<h4>Poin bahasan</h4><p>Bahas pengelompokan kontrol menurut fungsi dan urutan operasi, jarak antarkontrol, kebutuhan gaya, arah gerak, pengenalan bentuk, pelabelan, dan perlindungan dari aktivasi tidak sengaja. Perlakukan emergency stop sebagai kontrol keselamatan khusus yang harus terlihat, dapat dijangkau segera, dan tidak tertukar dengan tombol operasi rutin; validasi desain terhadap standar keselamatan mesin yang berlaku.</p>
+<h4>Definisi &amp; notasi</h4><p>Jangkauan nyaman adalah wilayah yang dapat dicapai tangan tanpa membungkuk, meregang berlebihan, atau memutar batang tubuh; batasnya harus ditentukan dari populasi pengguna dan kondisi tugas. Aktivasi tidak sengaja adalah pengoperasian kontrol yang tidak dimaksudkan, sedangkan gaya operasi, F, adalah gaya yang diperlukan pengguna untuk mengaktifkan kontrol.</p>
+<h4>Rumus &amp; prosedur</h4><p>Petakan urutan kerja, tandai kontrol yang sering dan kritis, ukur jangkauan tangan pengguna yang mewakili ukuran tubuh sasaran, lalu buat purwarupa untuk menguji keterlihatan, pembedaan, gaya, dan kesalahan operasi. Catat aktivasi keliru dan waktu pencapaian kontrol; letakkan kontrol yang sering dipakai dalam jangkauan nyaman dan pastikan penempatan emergency stop memenuhi analisis risiko serta persyaratan keselamatan yang berlaku.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pada purwarupa, tombol proses memerlukan jangkauan 42 cm, sedangkan batas jangkauan nyaman hasil pengukuran pengguna sasaran adalah 38 cm; selisih 42 - 38 = 4 cm menunjukkan tombol perlu dipindahkan atau tata letak dievaluasi ulang. Latihan: sebuah tuas berada 35 cm dari titik acuan dan batas nyaman 40 cm; hitung sisa jangkauan dan kunci: 40 - 35 = 5 cm.</p>
+<h4>Batas Cakupan</h4><p>Jarak jangkauan saja tidak membuktikan bahwa kontrol aman atau mudah digunakan; gaya, arah gerak, sarung tangan, gangguan visual, dan kondisi darurat harus diuji. Subbab ini tidak memberikan spesifikasi desain atau sertifikasi emergency stop dan tidak menggantikan analisis risiko mesin.</p>
+<h4>Keterkaitan</h4><p>Kontrol harus disusun agar pengguna dapat mempertahankan postur tubuh yang layak ketika membaca display pada Subbab A dan B. Hubungan antara arah kontrol dan gerakan mesin dibahas pada Subbab E, sedangkan pencahayaan yang memadai membantu keterlihatan label dan kontrol pada Subbab C.</p>
+</details>
+
+<details>
+<summary><h3>E. Penerapan Prinsip Kompatibilitas Spasial antara Kontrol dan Gerakan Mesin</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguji apakah posisi dan arah kontrol secara konsisten sesuai dengan arah atau lokasi gerakan mesin yang dikendalikan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Terapkan kompatibilitas spasial agar susunan kontrol memberi petunjuk yang masuk akal tentang arah gerakan mesin dan mengurangi kemungkinan kesalahan arah. Tinjau gerakan tubuh saat mengoperasikan kontrol serta postur statis yang mungkin timbul selama pemantauan [S1] [S3] [S4] [S5].</p>
+<h4>Poin bahasan</h4><p>Bahas kesesuaian posisi kontrol dengan objek yang dikendalikan, arah gerak tuas, urutan kontrol, pemetaan kontrol untuk gerakan berlawanan, dan pengujian terhadap perspektif pengguna. Pertimbangkan kondisi ketika gerakan mesin tidak terlihat, arah acuan berubah, atau beberapa kontrol berbagi satu sumbu; sediakan penanda dan umpan balik yang dapat dipahami.</p>
+<h4>Definisi &amp; notasi</h4><p>Kompatibilitas spasial adalah kesesuaian antara tata letak kontrol dan susunan objek atau arah gerakan yang diharapkan pengguna. Tingkat kesalahan arah, e, dapat dinyatakan sebagai jumlah aktivasi ke arah yang keliru dibagi jumlah seluruh percobaan, kemudian dikalikan 100 persen.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gambar peta posisi kontrol dan gerakan mesin dari sudut pandang operator, lalu minta pengguna melakukan tugas representatif pada purwarupa yang aman. Catat kesalahan arah, waktu respons, kebutuhan koreksi, dan postur; hitung e = (jumlah kesalahan arah / jumlah percobaan) x 100 persen, lalu ubah pemetaan dan uji ulang bila hasil atau konsekuensinya tidak dapat diterima.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: dalam 40 percobaan, tuas menghasilkan 3 kesalahan arah, sehingga e = (3/40) x 100 = 7,5 persen; tim perlu menilai penyebab dan konsekuensinya sebelum menetapkan desain. Latihan: dari 25 percobaan terjadi 2 kesalahan arah; hitung e dan kunci: (2/25) x 100 = 8 persen.</p>
+<h4>Batas Cakupan</h4><p>Kompatibilitas tidak menjamin operasi aman apabila umpan balik, pelatihan, atau kendali keselamatan tidak memadai. RULA menilai paparan postur dengan skor akhir 1-7 dan action level 1-4, sedangkan REBA menilai seluruh tubuh dengan skor akhir 1-15; keduanya merupakan alat penilaian ergonomi, bukan pengganti analisis risiko mesin [S4] [S5].</p>
+<h4>Keterkaitan</h4><p>Pemetaan kontrol yang intuitif melengkapi pemilihan kontrol dan pengaturan jangkauan pada Subbab D. Hasil uji perlu ditinjau bersama posisi display, pencahayaan, dan postur; untuk postur statis lebih dari 4 detik, pertimbangkan evaluasi sesuai ISO 11226 serta penilaian tambahan yang sesuai dengan tugas.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 10: Prinsip Desain Alat Pegang dan Perkakas Tangan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas prinsip ergonomi fisik untuk merancang pegangan perkakas tangan berdasarkan fungsi, ukuran tubuh, postur, gaya, dan kondisi pemakaian. Rekomendasi desain perlu diuji pada pengguna dan tugas sasaran; angka contoh bukan standar universal.</p>
+
+<details>
+<summary><h3>A. Jenis Genggaman: Power Grip versus Precision Grip</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membedakan genggaman untuk menghasilkan gaya besar dari genggaman untuk kendali gerak halus.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Uraikan pemilihan power grip atau precision grip berdasarkan kebutuhan gaya, ketelitian, durasi, dan kestabilan alat, serta kaitkan ukuran alat dengan data antropometri [S1] [S2].</p>
+<h4>Poin bahasan</h4><p>Power grip melibatkan telapak dan beberapa jari untuk menggenggam atau menekan alat; precision grip lebih mengandalkan ujung jari untuk mengarahkan gerak secara terkendali. Jelaskan bahwa kebutuhan gaya, ketepatan sasaran, frekuensi siklus, durasi genggam, permukaan kontak, dan postur pergelangan menentukan jenis genggaman yang layak, bukan nama alat semata. Bandingkan konsekuensi desain: gagang yang menyediakan kontak telapak dapat membantu penerapan gaya, sedangkan alat kendali halus perlu mendukung posisi jari dan pandangan ke bidang kerja. Hindari memaksakan gaya besar dengan ujung jari atau ketelitian tinggi dengan pegangan yang menghalangi kendali jari.</p>
+<h4>Definisi &amp; notasi</h4><p>F adalah gaya tangan, dalam newton; t adalah durasi tugas, dalam detik; f adalah frekuensi tindakan per menit; dan e adalah galat posisi ujung alat, dalam milimeter. Power grip dan precision grip merupakan kategori fungsional, bukan ukuran tunggal yang menjamin kapasitas aman. Catat tangan yang bekerja, letak kontak, arah gaya, ukuran alat, postur pergelangan, serta variasi antar pengguna; gunakan landmark dan istilah pengukuran antropometri secara konsisten sesuai ISO 7250-1:2017.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan rasio tuntutan gaya, R = F tugas / F rujukan pengguna, hanya jika F rujukan diperoleh dengan metode uji yang relevan dan aman; rasio ini alat pembanding, bukan ambang keselamatan universal. Amati siklus kerja, tentukan apakah sasaran utama gaya atau ketelitian, ukur galat serta waktu, lalu uji purwarupa dalam postur kerja sebenarnya. Jika postur statis ditahan lebih dari 4 detik, evaluasi sudut tubuh dan lengan serta waktu tahan maksimum dengan kerangka ISO 11226:2000 [S3]; RULA atau REBA dapat membantu menyaring paparan postur [S4] [S5].</p>
+<h4>Contoh &amp; latihan</h4><p>Pada uji pemutar dengan kebutuhan gaya 18 N, pengukuran kapasitas rujukan pekerja untuk tugas sebanding ialah 60 N, sehingga R = 18 / 60 = 0,30; pada tugas mengarahkan ujung pena, galat rata-rata 1,8 mm dengan gagang ramping menunjukkan tuntutan kendali presisi, bukan alasan untuk menerapkan nilai R sebagai batas aman. Latihan: bila gaya tugas 24 N dan kapasitas rujukan 80 N, berapa R; kunci jawaban: 24 / 80 = 0,30.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan batas gaya genggam aman untuk semua populasi atau semua lama kerja, dan tidak menggantikan pengukuran kapasitas individual. Pengaruh penyakit, kelelahan, getaran, paparan bahan kimia, serta tuntutan keselamatan proses memerlukan penilaian tersendiri.</p>
+<h4>Keterkaitan</h4><p>Pemilihan jenis genggaman berhubungan langsung dengan diameter dan bentuk pegangan pada subbab B, serta distribusi massa alat pada subbab C. Material permukaan pada subbab D dan variasi tangan maupun sarung tangan pada subbab E dapat mengubah gaya yang dibutuhkan dan kendali alat.</p>
+</details>
+
+<details>
+<summary><h3>B. Diameter, Panjang, dan Bentuk Pegangan yang Menjaga Pergelangan Netral</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas kesesuaian dimensi dan bentuk pegangan dengan tangan serta arah kerja.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Rancang pendekatan pengukuran diameter, panjang, dan kontur pegangan yang mendukung kontak tangan serta pergelangan mendekati netral selama tugas [S1] [S2].</p>
+<h4>Poin bahasan</h4><p>Diameter yang terlalu kecil dapat meningkatkan kebutuhan gaya jepit, sedangkan pegangan yang terlalu besar dapat menghambat penutupan jari; keduanya perlu diuji pada ukuran tangan pengguna sasaran. Panjang efektif mesti menampung bidang kontak tangan tanpa menekan tepi telapak atau mengganggu kontrol, sementara bentuk penampang perlu mempertimbangkan arah gaya, putaran alat, dan kestabilan. Jelaskan bahwa pegangan lurus, berkontur, atau bersudut bukan pilihan yang berdiri sendiri: sudut pergelangan, orientasi bidang kerja, dan arah gaya menentukan hasil. Pilih ukuran berdasarkan rentang antropometri yang relevan dan lakukan uji kenyamanan serta performa pada beragam pengguna.</p>
+<h4>Definisi &amp; notasi</h4><p>D adalah diameter ekuivalen pegangan silindris, dalam milimeter; L adalah panjang efektif bidang genggam, dalam milimeter; θ adalah sudut deviasi pergelangan dari posisi netral, dalam derajat; dan P5 hingga P95 menandai persentil dalam distribusi sampel yang ditetapkan. Untuk penampang bukan lingkaran, catat lebar, tebal, keliling atau bentuk penampang beserta orientasinya, bukan memaksakan satu nilai diameter. Definisikan titik ukur tangan dan landmark secara konsisten dengan ISO 7250-1:2017; persentil hanya berlaku bagi populasi dan metode ukur yang dinyatakan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk pegangan lingkaran, keliling C = πD; untuk elips, keliling sebaiknya diukur langsung atau dihitung dengan pendekatan yang dinyatakan, bukan dianggap sama dengan lingkaran. Ukur rentang dimensi tangan pengguna, buat beberapa ukuran purwarupa, lalu rekam θ, gaya, waktu, galat, titik tekanan, serta keluhan dalam tugas representatif. Evaluasi postur statis yang ditahan lebih dari 4 detik menurut ISO 11226:2000, termasuk sudut lengan dan waktu tahan maksimum yang relevan [S3]; gunakan RULA sebagai penyaringan anggota tubuh atas atau REBA untuk postur seluruh tubuh bila sesuai [S4] [S5].</p>
+<h4>Contoh &amp; latihan</h4><p>Purwarupa berdiameter 32 mm memiliki keliling C = 3,14 × 32 = 100,48 mm; pada uji, sudut pergelangan rata-rata 12 derajat ke arah ekstensi, sedangkan purwarupa 36 mm menghasilkan 6 derajat, sehingga prototipe kedua layak diuji lebih lanjut tetapi belum otomatis optimal. Latihan: hitung keliling pegangan 40 mm dengan π = 3,14; kunci jawaban: 3,14 × 40 = 125,6 mm.</p>
+<h4>Batas Cakupan</h4><p>Contoh tidak menetapkan diameter atau sudut ideal yang berlaku umum, karena fungsi, ukuran tangan, bahan, gaya, dan alat ukur memengaruhi hasil. Penilaian tidak menggantikan evaluasi risiko tugas, uji pengguna, atau telaah keselamatan perkakas.</p>
+<h4>Keterkaitan</h4><p>Sudut pegangan dapat mengubah genggaman yang dipilih pada subbab A dan momen alat yang dibahas pada subbab C. Lapisan material, sarung tangan, serta perbedaan tangan kanan dan kiri pada subbab D dan E perlu dimasukkan sejak pemilihan ukuran purwarupa.</p>
+</details>
+
+<details>
+<summary><h3>C. Distribusi Berat, Titik Pusat Massa, dan Pengurangan Beban Momen</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan cara posisi massa alat memengaruhi momen pada tangan dan lengan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Ajarkan pengukuran massa dan titik pusat massa alat serta penalaran untuk mengurangi momen eksternal pada tangan, pergelangan, dan lengan [S1] [S3].</p>
+<h4>Poin bahasan</h4><p>Berat alat bekerja melalui pusat massa; jarak tegak lurus antara garis kerja gaya dan titik acuan sendi menentukan momen yang harus dilawan. Alat lebih berat tidak selalu menghasilkan momen lebih besar daripada alat yang lebih ringan, sebab distribusi massa dan jarak pusat massanya juga menentukan tuntutan. Bahas pilihan menempatkan komponen berat dekat tangan, mengurangi massa yang jauh dari pegangan, menyeimbangkan alat, atau menggunakan penyangga bila sesuai dengan tugas dan kendali. Periksa pula konsekuensi perubahan: keseimbangan dapat berubah saat alat membawa benda kerja, aksesori, baterai, atau bahan yang bergerak.</p>
+<h4>Definisi &amp; notasi</h4><p>m adalah massa, dalam kilogram; g adalah percepatan gravitasi, dalam meter per detik kuadrat; W = mg adalah berat, dalam newton; r tegak lurus adalah jarak garis kerja gaya ke titik acuan, dalam meter; dan M adalah momen, dalam newton meter. Untuk beberapa komponen, posisi pusat massa sepanjang satu sumbu dihitung dengan x pusat = jumlah (mᵢxᵢ) / jumlah mᵢ, dengan xᵢ diukur dari acuan yang sama. Sebutkan titik acuan dan orientasi alat, karena pusat massa yang sama dapat memberi momen berbeda ketika arah alat berubah.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk kasus sederhana, M = F × r tegak lurus; bila gaya adalah berat, M = mg × r tegak lurus, dan nilai ini tidak memasukkan momen otot atau percepatan gerak. Timbang alat dan komponennya, tentukan pusat massa dengan metode penyeimbangan atau pengukuran gaya reaksi, ukur jaraknya dari titik genggam, lalu hitung momen pada orientasi kerja yang mewakili. Bandingkan beberapa konfigurasi dengan postur teramati, waktu tahan, dan kendali alat; jika postur statis bertahan lebih dari 4 detik, telaah sudut serta waktu tahan menurut ISO 11226:2000 [S3] dan gunakan penilaian RULA atau REBA sesuai cakupan [S4] [S5].</p>
+<h4>Contoh &amp; latihan</h4><p>Sebuah alat bermassa 1,2 kg memiliki jarak pusat massa tegak lurus 0,15 m dari pergelangan; dengan g = 9,81 m/s², momennya 1,2 × 9,81 × 0,15 = 1,7658 N·m, atau sekitar 1,77 N·m. Latihan: alat 0,8 kg berjarak 0,10 m, gunakan g = 10 m/s²; kunci jawaban: M = 0,8 × 10 × 0,10 = 0,8 N·m.</p>
+<h4>Batas Cakupan</h4><p>Perhitungan momen statis sederhana tidak menggambarkan seluruh efek percepatan, getaran, gaya reaksi, genggaman, atau gerak berulang. Hasil bukan diagnosis cedera dan perlu dilengkapi penilaian tugas serta pengujian ergonomi di tempat penggunaan.</p>
+<h4>Keterkaitan</h4><p>Posisi pusat massa dan titik genggam saling memengaruhi kestabilan genggaman pada subbab A dan bentuk pegangan pada subbab B. Sarung tangan dan permukaan pegangan pada subbab D dan E dapat mengubah titik kontak serta kendali, sehingga konfigurasi akhir harus diuji lengkap.</p>
+</details>
+
+<details>
+<summary><h3>D. Pemilihan Material Permukaan Pegangan, Gesekan, dan Insulasi Termal</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menimbang gesekan, kenyamanan kontak, dan perpindahan panas pada permukaan pegangan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Susun kriteria untuk memilih material permukaan yang mendukung kendali tanpa mengabaikan panas, kebersihan, ketahanan, dan keselamatan kerja [S1].</p>
+<h4>Poin bahasan</h4><p>Koefisien gesek dan tekstur memengaruhi kecenderungan tangan bergeser, tetapi nilai gesek aktual berubah menurut tekanan, kelembapan, minyak, debu, suhu, material, serta sarung tangan. Permukaan terlalu licin dapat memerlukan gaya genggam lebih besar; permukaan terlalu kasar atau bertepi dapat menimbulkan tekanan lokal dan mengganggu gerak. Insulasi termal mengurangi laju perpindahan panas dalam kondisi tertentu, namun tidak menjamin perlindungan terhadap suhu ekstrem atau kontak berkepanjangan. Tinjau kompatibilitas bahan terhadap bahan kimia, pembersihan, keausan, kelembapan, dan kebutuhan inspeksi alat.</p>
+<h4>Definisi &amp; notasi</h4><p>μ adalah koefisien gesek tanpa satuan dalam pasangan kontak dan kondisi uji yang ditentukan; N adalah gaya normal dalam newton; dan F gesek adalah gaya tangensial, dalam model Coulomb sederhana F gesek maks = μN. k adalah konduktivitas termal material, dalam watt per meter kelvin; nilai k saja tidak menentukan suhu permukaan saat kontak, sebab ketebalan, geometri, waktu, suhu awal, dan aliran panas ikut berpengaruh. Catat bahan permukaan, kondisi kontaminasi, suhu, tekanan, sarung tangan, serta prosedur uji agar perbandingan dapat ditafsirkan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan material dengan uji geser terkontrol pada kondisi kerja yang realistis dan ukur gaya yang diperlukan untuk mencegah selip; jangan menyamakan koefisien laboratorium dengan performa seluruh tugas. Untuk lapisan datar sederhana, tahanan termal per satuan luas dapat diperkirakan sebagai R termal = tebal / k, tetapi kontak nyata memerlukan pertimbangan hambatan kontak dan perpindahan panas lainnya. Uji prototipe pada variasi kelembapan, kontaminasi, suhu, dan sarung tangan, lalu periksa gaya genggam, kendali, serta kondisi kulit; evaluasi paparan kerja dan pencahayaan sesuai ketentuan yang relevan dalam Permenaker RI No. 5/2018 [S1].</p>
+<h4>Contoh &amp; latihan</h4><p>Dalam uji tarik, gaya normal 40 N dan gaya tangensial saat mulai selip 12 N memberi perkiraan μ = 12 / 40 = 0,30 untuk pasangan bahan dan kondisi uji tersebut. Latihan: jika gaya mulai selip 15 N pada gaya normal 50 N, berapa μ; kunci jawaban: 15 / 50 = 0,30.</p>
+<h4>Batas Cakupan</h4><p>Model gesek sederhana dan estimasi tahanan termal tidak menetapkan batas paparan kulit atau membuktikan kepatuhan terhadap persyaratan keselamatan. Bahan harus dievaluasi terhadap bahaya spesifik, termasuk tegangan listrik, bahan kimia, suhu ekstrem, kontaminasi, dan degradasi.</p>
+<h4>Keterkaitan</h4><p>Gesekan dapat mengubah gaya yang diperlukan pada power grip maupun precision grip dalam subbab A, sedangkan tebal lapisan dapat mengubah diameter efektif pada subbab B. Pengaruh material terhadap sarung tangan dan kontrol tangan kiri atau kanan harus dimasukkan dalam uji pada subbab E.</p>
+</details>
+
+<details>
+<summary><h3>E. Desain Pegangan untuk Pengguna Tangan Kanan, Kiri, dan Pemakai Sarung Tangan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas akses yang setara bagi variasi dominansi tangan dan kondisi penggunaan sarung tangan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Rancang pegangan yang dapat digunakan oleh tangan kanan dan kiri serta tetap berfungsi saat pengguna memakai sarung tangan yang sesuai bahaya kerja [S1] [S2].</p>
+<h4>Poin bahasan</h4><p>Gagang simetris dapat memudahkan pemakaian oleh kedua tangan, tetapi kendali, tombol, pelindung, dan arah reaksi alat tetap dapat membuat desain berpihak pada satu tangan. Desain ambidextrous perlu diuji untuk akses kontrol, keterlihatan, gaya, jangkauan, dan posisi pergelangan dengan kedua tangan, bukan dinilai hanya dari bentuk luar. Sarung tangan menambah ketebalan efektif tangan, mengubah gesekan dan sensasi, serta dapat membatasi kelenturan jari; ukuran dan jenisnya harus sesuai perlindungan yang diperlukan. Sediakan ruang tanpa menjadikan gagang terlalu besar, dan pastikan sarung tangan tidak tersangkut pada bagian bergerak atau menghambat kendali keselamatan.</p>
+<h4>Definisi &amp; notasi</h4><p>D<sub>b</sub> adalah diameter dasar pegangan tanpa lapisan atau sarung tangan, dalam milimeter; t<sub>s</sub> adalah tebal efektif lapisan sarung tangan pada sisi kontak, dalam milimeter; dan D<sub>ef</sub> adalah diameter perkiraan saat dipakai. Dalam pendekatan simetris sederhana, D<sub>ef</sub> = D<sub>b</sub> + 2t<sub>s</sub>; ini hanya estimasi geometri dan tidak mewakili kompresi bahan atau perubahan genggaman. Catat tangan kanan atau kiri, dominansi, ukuran tangan, sarung tangan, akses kontrol, dan tugas; pilih rentang antropometri serta landmark ukur yang jelas sesuai ISO 7250-1:2017.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ukur diameter dasar dan ketebalan lapisan aktual, hitung D<sub>ef</sub> sebagai perkiraan awal, lalu uji kemampuan menggenggam dan mengoperasikan kontrol dengan sarung tangan yang benar-benar digunakan. Libatkan pengguna tangan kanan dan kiri, variasikan ukuran tangan, rekam gaya, galat, waktu, postur, dan kejadian selip atau tersangkut; revisi bentuk serta lokasi kontrol berdasarkan temuan. Bila postur statis ditahan lebih dari 4 detik, evaluasi sudut tubuh dan waktu tahan maksimum sesuai ISO 11226:2000 [S3]; RULA dapat menilai anggota tubuh atas dan REBA dapat menilai postur seluruh tubuh [S4] [S5].</p>
+<h4>Contoh &amp; latihan</h4><p>Pegangan dasar 30 mm dipakai dengan lapisan sarung tangan efektif 2 mm pada setiap sisi; perkiraan D<sub>ef</sub> = 30 + 2 × 2 = 34 mm, yang kemudian harus diuji pada kedua tangan karena bahan dapat terkompresi. Latihan: diameter dasar 28 mm dan tebal efektif sarung tangan 3 mm per sisi, berapa D<sub>ef</sub>; kunci jawaban: 28 + 2 × 3 = 34 mm.</p>
+<h4>Batas Cakupan</h4><p>Persamaan diameter efektif tidak menentukan ukuran pegangan optimal dan tidak menggantikan uji dengan jenis sarung tangan yang diwajibkan. Pilihan sarung tangan serta tata letak kontrol harus mengikuti penilaian bahaya dan ketentuan keselamatan tugas.</p>
+<h4>Keterkaitan</h4><p>Penambahan lapisan mengubah dimensi dan kontak pegangan pada subbab B serta gesekan dan insulasi pada subbab D. Dominansi tangan juga berpengaruh pada jenis genggaman dalam subbab A dan titik kendali yang mengubah distribusi momen pada subbab C.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 11: Tata Letak Stasiun Kerja Perakitan dan Sel Manufaktur</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas perancangan tata letak perakitan dan sel manufaktur dari sisi ergonomi fisik, akses, aliran material, dan evaluasi awal. Ukuran serta batas jangkauan wajib disesuaikan dengan populasi pekerja, karakter tugas, dan kondisi fasilitas yang sebenarnya.</p>
+
+<details>
+<summary><h3>A. Aliran Material Berbentuk U, L, dan Garis Lurus Ditinjau dari Ergonomi</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini adalah membandingkan bentuk aliran material dengan gerak, jangkauan, dan perpindahan operator.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Perancang mampu menilai bentuk U, L, dan garis lurus berdasarkan jarak perpindahan, frekuensi mengambil atau meletakkan benda, kebutuhan ruang, serta postur operator. Penilaian juga harus mempertimbangkan cara dan posisi kerja, kesesuaian alat dengan ukuran tubuh, serta penanganan beban sesuai faktor ergonomi Permenaker RI No. 5/2018 [S1].</p>
+<h4>Poin bahasan</h4><p>Aliran U dapat mendekatkan awal dan akhir proses, memudahkan komunikasi, serta memungkinkan seorang operator menangani beberapa proses, tetapi perlu pengendalian lalu lintas silang dan jangkauan ke sisi dalam. Bentuk L dapat menyesuaikan ruang sudut dan memisahkan proses, sedangkan garis lurus mudah dipahami namun dapat memperpanjang perpindahan dan menambah jarak antaroperasi; bandingkan ketiganya dengan peta aliran, pengamatan postur, dan ukuran tubuh pekerja yang relevan.</p>
+<h4>Definisi &amp; notasi</h4><p>Jarak perpindahan <em>d</em> adalah panjang lintasan operator atau material antartitik kerja, sedangkan frekuensi <em>f</em> adalah jumlah perjalanan untuk satu unit produk. Waktu perpindahan per unit dapat dinyatakan sebagai <em>t</em><sub>p</sub> = jumlah hasil kali setiap jarak lintasan dan waktu tempuh per satuan jarak, dengan satuan detik per unit.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gambar ketiga alternatif pada skala yang sama, tandai titik ambil, titik proses, titik letak, area operator, dan lintasan material, lalu ukur jarak serta hitung perjalanan per unit. Untuk estimasi waktu, gunakan <em>t</em><sub>p</sub> = jumlah <em>d</em><sub>i</sub><em>v</em><sub>i</sub>, dengan <em>v</em><sub>i</sub> sebagai waktu tempuh per satuan jarak pada segmen ke-<em>i</em>; verifikasi asumsi kecepatan melalui pengamatan, lalu telaah risiko jangkauan jauh, membungkuk, dan memutar.</p>
+<h4>Contoh &amp; latihan</h4><p>Alternatif U memiliki lintasan 2,4 m dengan waktu tempuh 1,2 detik per meter dan tiga perjalanan per unit, sehingga waktu jalannya 2,4 m × 1,2 detik per meter × 3 = 8,64 detik per unit; waktu ini belum mencakup mengambil atau meletakkan benda. Latihan: alternatif L memiliki lintasan 3,0 m, dua perjalanan, dan waktu tempuh 1,1 detik per meter; hitung waktu jalannya. Kunci jawaban: 3,0 × 2 × 1,1 = 6,6 detik per unit.</p>
+<h4>Batas Cakupan</h4><p>Perbandingan bentuk aliran merupakan penyaringan ergonomi dan tidak menggantikan kajian kapasitas, keselamatan mesin, kebakaran, atau analisis rekayasa material. Hindari menyatakan satu bentuk selalu paling baik tanpa menguji variasi produk, volume, ukuran benda, dan kemampuan pekerja.</p>
+<h4>Keterkaitan</h4><p>Hasil pemilihan aliran menjadi masukan bagi penempatan wadah pada zona nyaman dan penetapan lintasan bebas pada subbab B dan C. Risiko putaran tubuh akibat arah masuk-keluar produk perlu dikoordinasikan dengan pembagian tugas multi-operator pada subbab D.</p>
+</details>
+
+<details>
+<summary><h3>B. Penempatan Wadah Part, Bin Miring, dan Gravity Feeder di Zona Nyaman</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini adalah penempatan komponen agar mudah dijangkau, terlihat, dan diambil tanpa postur berisiko.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Perancang mampu menentukan posisi wadah, bin miring, dan gravity feeder dengan mengutamakan jangkauan fungsional, orientasi komponen, serta pengisian ulang yang aman. Ukuran dan landmark tubuh untuk menentukan dimensi desain merujuk pada ISO 7250-1:2017, sedangkan cara kerja, posisi kerja, dan kesesuaian alat terhadap tubuh ditinjau dengan Permenaker RI No. 5/2018 [S2] [S1].</p>
+<h4>Poin bahasan</h4><p>Tempatkan komponen yang paling sering diambil pada area dekat dan mudah dijangkau, dengan tinggi serta jarak yang sesuai tugas dan rentang ukuran pekerja; jangan menganggap satu ukuran tubuh mewakili seluruh populasi. Pertimbangkan berat dan bentuk part, arah ambil, tinggi bibir wadah, kemiringan bin, bidang pandang, kapasitas, kestabilan, serta ruang untuk pengisian ulang dan pembersihan.</p>
+<h4>Definisi &amp; notasi</h4><p>Jangkauan nyaman adalah daerah kerja yang memungkinkan tugas dilakukan dengan gerak lengan dan bahu terkendali, bukan klaim batas universal yang berlaku untuk semua pekerja. Nyatakan posisi wadah memakai koordinat <em>x</em> untuk jarak mendatar dari acuan tubuh, <em>y</em> untuk arah samping, dan <em>z</em> untuk tinggi dari lantai; catat pula titik acuan antropometri secara konsisten.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ukur data tubuh dan landmark yang relevan menurut ISO 7250-1:2017, lalu petakan posisi tangan ketika pekerja mengambil, mengarahkan, dan melepaskan part pada siklus kerja. Uji beberapa posisi wadah dengan pekerja yang mewakili variasi ukuran tubuh, rekam frekuensi jangkauan jauh, elevasi bahu, kemiringan batang tubuh, dan waktu siklus, kemudian tetapkan konfigurasi yang memenuhi kebutuhan kerja tanpa menghalangi akses.</p>
+<h4>Contoh &amp; latihan</h4><p>Dalam uji selama 40 siklus, wadah yang jauh menimbulkan 12 jangkauan melampaui batas nyaman yang ditetapkan tim, sedangkan posisi bin miring menimbulkan 3; penurunannya adalah (12 - 3) / 12 × 100 = 75 persen, tetapi postur dan mutu pengambilan tetap harus diperiksa. Latihan: dari 20 siklus dengan 5 jangkauan jauh, berapa persentasenya? Kunci jawaban: 5 / 20 × 100 = 25 persen.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan ukuran jangkauan atau tinggi kerja universal, karena dimensi harus ditentukan dari tugas, populasi pekerja, benda, dan alat yang digunakan. Gravity feeder juga memerlukan verifikasi tersendiri atas kelancaran aliran, risiko benda jatuh, titik jepit, dan cara pengisian ulang.</p>
+<h4>Keterkaitan</h4><p>Posisi wadah harus mengikuti arah aliran material yang dipilih pada subbab A dan tidak boleh mengurangi lebar lintasan operator atau akses perawatan pada subbab C. Untuk stasiun bersama, koordinasikan orientasi bin dan feeder agar operator berbeda tidak saling menghalangi atau memutar badan.</p>
+</details>
+
+<details>
+<summary><h3>C. Desain Clearance Lintasan Operator dan Ruang Perawatan Mesin</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini adalah memastikan kelonggaran ruang bagi operator, benda yang dibawa, serta aktivitas inspeksi dan perawatan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Perancang mampu memetakan kebutuhan ruang gerak dan akses perawatan, mengenali titik sempit, serta mendokumentasikan dasar penetapan clearance. Evaluasi postur statis yang dipertahankan lebih dari 4 detik, sudut tubuh, kepala, dan lengan, serta maximum holding time merujuk pada ISO 11226:2000 [S3].</p>
+<h4>Poin bahasan</h4><p>Bedakan lintasan berjalan, ruang kerja di depan mesin, area untuk membuka pelindung atau panel, dan ruang untuk melepas komponen saat perawatan; jangan menyamakan semuanya dengan jarak kosong nominal. Periksa posisi pintu, pegangan, kabel, selang, wadah, tonjolan mesin, benda yang dibawa, jangkauan alat perawatan, serta potensi operator harus menunduk, menjangkau, atau bertahan pada postur statis.</p>
+<h4>Definisi &amp; notasi</h4><p><em>C</em> adalah clearance efektif terkecil antara batas objek tetap dan batas gerak yang dibutuhkan, sedangkan <em>C</em><sub>req</sub> adalah kebutuhan minimum yang ditetapkan dari ukuran tubuh, aktivitas, perlengkapan, dan ketentuan keselamatan yang berlaku. Catat dimensi pada gambar, termasuk keadaan pintu atau panel terbuka dan ruang yang diperlukan untuk mengeluarkan komponen.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ukur <em>C</em> pada setiap titik kritis dan hitung margin <em>M</em> = <em>C</em> - <em>C</em><sub>req</sub>; margin negatif menandakan kebutuhan belum terpenuhi. Amati tugas normal dan perawatan dengan peralatan yang digunakan, identifikasi postur yang ditahan lebih dari 4 detik, lalu evaluasi sudut tubuh sesuai ISO 11226:2000 serta tindak lanjuti temuan sebelum tata letak disahkan.</p>
+<h4>Contoh &amp; latihan</h4><p>Suatu sisi mesin memiliki clearance terukur 0,92 m dan kebutuhan yang ditetapkan untuk tugas serta perawatan 1,05 m, sehingga marginnya 0,92 - 1,05 = -0,13 m; rancangan kurang 0,13 m dan perlu diubah atau kebutuhan dinilai ulang secara sah. Latihan: jika clearance 1,18 m dan kebutuhan 1,05 m, hitung margin. Kunci jawaban: 1,18 - 1,05 = 0,13 m.</p>
+<h4>Batas Cakupan</h4><p>Nilai kebutuhan clearance harus diverifikasi terhadap ketentuan keselamatan, spesifikasi pabrikan, prosedur isolasi energi, serta kebutuhan akses aktual; subbab ini tidak menggantikan standar tersebut. Pemeriksaan ergonomi postur tidak dengan sendirinya membuktikan bahwa mesin aman untuk dioperasikan atau dirawat.</p>
+<h4>Keterkaitan</h4><p>Clearance harus diuji bersama posisi wadah dan feeder pada subbab B agar aliran kerja tidak menutup lintasan maupun akses servis. Perubahan ruang mesin dapat mengubah bentuk sel dan jarak antartugas, sehingga perlu ditinjau bersama koordinasi operator pada subbab D.</p>
+</details>
+
+<details>
+<summary><h3>D. Koordinasi Tata Letak Multi-Operator agar Bebas dari Postur Memutar</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini adalah menyelaraskan pembagian tugas, orientasi kerja, dan aliran benda di antara beberapa operator.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Tim mampu merancang posisi kerja dan urutan serah terima agar operator tidak perlu memutar batang tubuh atau kepala secara berulang untuk mengambil, memproses, dan menyerahkan benda. Gunakan evaluasi postur tubuh secara terstruktur: RULA menghasilkan skor akhir 1-7 dengan action level 1-4 [S4], sedangkan REBA menghasilkan skor akhir 1-15 untuk penilaian seluruh tubuh [S5].</p>
+<h4>Poin bahasan</h4><p>Petakan urutan operasi, arah datang dan pergi benda, posisi alat, bidang pandang, serta titik serah terima untuk setiap operator; amati juga kejadian menunggu, saling silang, dan jangkauan melewati zona kerja orang lain. Kurangi kebutuhan memutar dengan mengatur orientasi meja, wadah, dan jalur transfer, sambil menjaga akses mesin, komunikasi, serta kemungkinan variasi tinggi dan dominansi tangan pekerja.</p>
+<h4>Definisi &amp; notasi</h4><p>Sudut putaran adalah perubahan orientasi batang tubuh atau kepala dari posisi hadap netral selama tugas; catat besar sudut, arah, durasi, dan frekuensinya sebagai hasil pengamatan. Skor RULA dan REBA merupakan keluaran metode penilaian postur, bukan ukuran sudut atau bukti tunggal bahwa rancangan aman.</p>
+<h4>Rumus &amp; prosedur</h4><p>Rekam satu siklus lengkap untuk setiap peran, tandai postur dan kejadian serah terima, kemudian nilai postur representatif dengan prosedur RULA atau REBA yang sesuai. Bandingkan skor dan pola gerak sebelum serta setelah perubahan, periksa kembali tugas terburuk dan variasi pekerja, lalu lakukan tindak lanjut berdasarkan action level RULA atau tingkat risiko REBA beserta pertimbangan lapangan.</p>
+<h4>Contoh &amp; latihan</h4><p>Dalam pengamatan, Operator 2 memutar batang tubuh 30 derajat sebanyak 18 kali per jam sebelum titik serah terima dipindahkan; pada uji ulang selama satu jam, kejadian turun menjadi 6, yaitu pengurangan (18 - 6) / 18 × 100 = 66,7 persen setelah pembulatan. Latihan: skor RULA suatu postur berubah dari 6 menjadi 4; berapa penurunan numeriknya? Kunci jawaban: 2 poin, dengan interpretasi action level tetap mengacu pada prosedur RULA.</p>
+<h4>Batas Cakupan</h4><p>Contoh pengurangan sudut atau kejadian tidak menetapkan ambang aman dan tidak menggantikan penilaian postur sesuai metode lengkap. Pemilihan RULA atau REBA harus sesuai tugas yang dinilai, dan hasilnya perlu dibaca bersama frekuensi, durasi, gaya, serta kondisi kerja.</p>
+<h4>Keterkaitan</h4><p>Koordinasi peran bergantung pada bentuk aliran di subbab A, letak wadah pada subbab B, dan clearance lintasan pada subbab C. Pengaturan yang disepakati perlu dibuat nyata dan diuji melalui mock-up skala 1:1 pada subbab E sebelum penerapan.</p>
+</details>
+
+<details>
+<summary><h3>E. Evaluasi Tata Letak Awal Menggunakan Mock-Up Skala 1:1</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini adalah menguji rancangan awal secara fisik sebelum pengadaan atau perubahan tata letak permanen.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Tim mampu membuat mock-up pada ukuran sebenarnya, menjalankan simulasi tugas, dan mencatat perubahan desain berdasarkan bukti pengamatan. Evaluasi perlu memeriksa ukuran tubuh dan landmark yang relevan menurut ISO 7250-1:2017, cara serta posisi kerja menurut Permenaker RI No. 5/2018, dan postur statis sesuai ISO 11226:2000 [S2] [S1] [S3].</p>
+<h4>Poin bahasan</h4><p>Gunakan bahan sederhana untuk menandai batas mesin, meja, wadah, feeder, lintasan, dan ruang perawatan; beri label posisi serta tinggi agar konfigurasi dapat diulang. Jalankan tugas nyata atau simulasi yang mewakili siklus, pergantian produk, pengisian ulang, dan akses perawatan, sambil melibatkan pekerja dengan variasi ukuran tubuh serta mencatat kendala dan usulan perubahan.</p>
+<h4>Definisi &amp; notasi</h4><p>Mock-up skala 1:1 adalah representasi fisik dengan dimensi rancangan yang sama dengan dimensi objek yang akan diuji. Untuk setiap uji, catat konfigurasi <em>k</em>, peserta, urutan tugas, waktu, jumlah kejadian postur atau hambatan, dan perubahan yang diusulkan agar hasil sebelum-sesudah dapat dibandingkan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tandai konfigurasi awal, siapkan alat dan benda yang mewakili kondisi kerja, jelaskan prosedur uji, lalu minta peserta menjalankan tugas tanpa mengubah posisi mock-up di tengah pengamatan. Rekam waktu siklus, jangkauan jauh, putaran tubuh, postur statis lebih dari 4 detik, gangguan lintasan, dan akses servis; ubah satu atau beberapa fitur secara terdokumentasi, kemudian ulangi uji dengan kondisi pembanding yang setara.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada 10 siklus mock-up awal tercatat 26 jangkauan jauh, sedangkan konfigurasi revisi mencatat 14; penurunannya adalah (26 - 14) / 26 × 100 = 46,15 persen setelah pembulatan dua desimal, dan kelayakan revisi tetap harus diperiksa melalui indikator lain. Latihan: mock-up menghasilkan 18 kejadian hambatan lintasan pada uji awal dan 9 setelah revisi; hitung penurunannya. Kunci jawaban: (18 - 9) / 18 × 100 = 50 persen.</p>
+<h4>Batas Cakupan</h4><p>Mock-up awal tidak memvalidasi kekuatan struktur, keselamatan mesin, mutu produksi jangka panjang, atau kelayakan fasilitas tanpa pengujian terkait. Hasil simulasi dipengaruhi kemiripan bahan, tugas, peserta, dan kondisi uji, sehingga asumsi dan keterbatasannya harus dicatat.</p>
+<h4>Keterkaitan</h4><p>Mock-up menggabungkan aliran material subbab A, lokasi wadah subbab B, clearance subbab C, dan koordinasi operator subbab D ke dalam satu pengujian yang dapat diamati. Hasilnya menjadi dasar revisi gambar tata letak dan daftar verifikasi sebelum desain terperinci serta implementasi.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 12: Evaluasi Postur Statis Berdasarkan ISO 11226</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas evaluasi postur kerja statis dengan kerangka ISO 11226:2000 dan penerapan sudut serta durasi tahan. Bab ini bukan pengganti penilaian risiko kerja menyeluruh, pengukuran klinis, atau pemeriksaan edisi standar yang berlaku.</p>
 
   <details>
-  <summary><h3>A. Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Definisi Postur Statis Lebih dari 4 Detik dalam ISO 11226:2000</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menetapkan kapan suatu postur diperlakukan sebagai postur statis untuk evaluasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: badan yang Nyaman: Antropometri dan Desain Tempat Kerja. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian sintesis dalam sintesis dan pertanyaan terbuka: badan yang Nyaman: Antropometri dan Desain Tempat Kerja</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: hierarki pengendalian: eliminasi sampai APD terakhir; dimensi hitung terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: NAB kebisingan 85 dBA untuk 8 jam kerja. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: badan yang Nyaman: Antropometri dan Desain Tempat Kerja. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: antropometri memakai persentil 5-95 populasi pekerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: badan yang Nyaman: Antropometri dan Desain Tempat Kerja yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem penyakit akibat kerja dari pajanan berulang diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: badan yang Nyaman: Antropometri dan Desain Tempat Kerja. Ruang subbab berikutnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: badan yang Nyaman: Antropometri dan Desain Tempat Kerja. Ke depan, hasilnya diteruskan ke "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan batas operasional postur statis dan cara mengenali periode tahan yang relevan dalam observasi kerja, dengan acuan ISO 11226:2000 [S3] serta faktor ergonomi dalam Permenaker RI No. 5/2018 [S1].</p>
+  <h4>Poin bahasan</h4><p>Postur statis adalah konfigurasi segmen tubuh yang dipertahankan tanpa perubahan bermakna selama suatu periode; dalam konteks evaluasi ISO 11226, postur yang dipertahankan lebih dari 4 detik menjadi perhatian penilaian. Pengamatan perlu membedakan tahan kontinu dari gerakan berulang, jeda singkat, dan perubahan posisi, serta mencatat apakah ada penopang, gaya luar, atau gerak kompensasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Gunakan t untuk durasi postur, dalam detik, dan t<sub>obs</sub> untuk durasi teramati pada suatu konfigurasi. Ambang lebih dari 4 detik adalah pemicu evaluasi, bukan batas aman universal, bukan pula kesimpulan bahwa paparan tepat 4 detik selalu bebas risiko.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Catat waktu mulai saat pekerja memasuki konfigurasi yang relatif tetap dan waktu akhir saat konfigurasi berubah secara bermakna; hitung t = waktu akhir dikurangi waktu mulai. Bila postur yang sama muncul dalam beberapa episode, catat durasi tiap episode, frekuensi, jeda pemulihan, dan total paparan sepanjang siklus agar episode tidak disamakan dengan durasi kumulatif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dalam satu siklus, pekerja menahan badan membungkuk selama 7 detik, bergerak tegak selama 3 detik, lalu membungkuk lagi selama 6 detik; kedua episode melewati ambang lebih dari 4 detik dan total paparan membungkuk adalah 13 detik. Latihan: bila satu postur dipertahankan 4,5 detik, apakah perlu masuk evaluasi statis; kunci: ya, karena durasinya lebih dari 4 detik.</p>
+  <h4>Batas Cakupan</h4><p>Ambang ini tidak menggantikan pengukuran sudut, penilaian beban, pengulangan, durasi kerja total, atau penelaahan faktor individu. Penilaian observasional perlu menyatakan ketidakpastian akibat sudut pandang kamera, pakaian, gerak, dan definisi awal perubahan postur.</p>
+  <h4>Keterkaitan</h4><p>Postur statis yang teridentifikasi menjadi masukan bagi penilaian batang tubuh, kepala, leher, bahu, dan lengan pada subbab berikutnya. Ketentuan nasional tentang cara dan posisi kerja, kesesuaian alat dengan ukuran tubuh, pengangkatan beban, serta pencahayaan perlu dipertimbangkan sebagai konteks kerja [S1].</p>
   </details>
 
   <details>
-  <summary><h3>B. Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Penilaian Sudut Kemiringan Batang Tubuh dan Waktu Tahan Maksimum</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan pengukuran kemiringan batang tubuh dan kaitannya dengan lama postur dapat dipertahankan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: badan yang Nyaman: Antropometri dan Desain Tempat Kerja. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: badan yang Nyaman: Antropometri dan Desain Tempat Kerja.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan sintesis dalam sintesis dan pertanyaan terbuka: badan yang Nyaman: Antropometri dan Desain Tempat Kerja</li>
-    <li>Pokok pertanyaan terbuka buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; dimensi hitung terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: antropometri memakai persentil 5-95 populasi pekerja. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: badan yang Nyaman: Antropometri dan Desain Tempat Kerja umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem penyakit akibat kerja dari pajanan berulang pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: badan yang Nyaman: Antropometri dan Desain Tempat Kerja dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem hierarki pengendalian: eliminasi sampai APD terakhir; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: badan yang Nyaman: Antropometri dan Desain Tempat Kerja. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem NAB kebisingan 85 dBA untuk 8 jam kerja, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menyusun prosedur yang konsisten untuk mengukur kemiringan batang tubuh, memeriksa simetri, dan menafsirkan waktu tahan maksimum tanpa mengarang ambang yang tidak dinyatakan dalam acuan. Rujukan utama ialah ISO 11226:2000 [S3], dengan landmark antropometri ISO 7250-1:2017 sebagai panduan definisi titik tubuh [S2].</p>
+  <h4>Poin bahasan</h4><p>Sudut batang tubuh dinilai terhadap garis vertikal acuan pada bidang sagital, dengan arah fleksi atau ekstensi dicatat secara jelas; rotasi dan tekukan samping harus dicatat terpisah karena dapat mengubah interpretasi. Catat posisi panggul, tumpuan kaki, kontak punggung, beban yang dipegang, serta apakah gerak terjadi pada pinggul, tulang belakang, atau gabungan keduanya.</p>
+  <h4>Definisi &amp; notasi</h4><p>Gunakan θ<sub>T</sub> untuk sudut kemiringan batang tubuh terhadap vertikal dan t untuk waktu tahan dalam detik atau menit. Waktu tahan maksimum, MHT, adalah batas durasi yang digunakan untuk membandingkan waktu postur aktual dengan kemampuan atau kriteria yang sesuai; nilainya bergantung pada kondisi penilaian dan tidak boleh disimpulkan hanya dari satu sudut.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ambil tampak samping yang mendekati tegak lurus terhadap bidang gerak, identifikasi garis batang tubuh dan vertikal, lalu ukur sudut dengan alat yang dikalibrasi; dokumentasikan sisi tubuh, skala, serta ketidakpastian pembacaan. Bandingkan sudut dan durasi terhadap prosedur serta tabel atau kriteria ISO yang relevan pada edisi yang digunakan; jangan membuat rumus MHT generik dari θ<sub>T</sub> saja, dan nyatakan hasil sebagai memenuhi kriteria, perlu penelaahan, atau tidak memenuhi menurut acuan yang diverifikasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Video menunjukkan kemiringan batang tubuh 32 derajat selama 48 detik, sedangkan catatan evaluasi yang digunakan menetapkan batas tahan 60 detik untuk kondisi kerja tersebut; rasio durasi aktual terhadap batas adalah 48 dibagi 60, yaitu 0,80, sehingga durasi masih di bawah batas itu tetapi sudut dan faktor lain tetap harus dinilai. Latihan: bila θ<sub>T</sub> 18 derajat dipertahankan 75 detik dan MHT yang telah ditetapkan untuk kondisi itu 90 detik, berapa rasionya; kunci: 75 dibagi 90 = 0,83 atau 83 persen.</p>
+  <h4>Batas Cakupan</h4><p>Contoh batas MHT hanya berlaku sebagai data kasus dan tidak boleh dipindahkan ke pekerjaan lain tanpa dasar standar atau pengukuran yang sah. Evaluasi ini tidak menghitung gaya kompresi tulang belakang, kapasitas fisik individual, atau risiko dari pengangkatan dinamis.</p>
+  <h4>Keterkaitan</h4><p>ISO 7250-1:2017 membantu menyamakan istilah dan landmark antropometri, tetapi bukan standar klasifikasi risiko postur [S2]. Jika tugas memuat pengangkatan atau faktor ergonomi lain, hasil sudut perlu ditautkan dengan penilaian cara kerja dan beban menurut konteks Permenaker RI No. 5/2018 [S1].</p>
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
+  <summary><h3>C. Penilaian Sudut Kepala, Leher, dan Bidang Pandang Frankfurt</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memisahkan pengukuran posisi kepala dari kemiringan leher dan menjelaskan pemakaian bidang Frankfurt.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: badan yang Nyaman: Antropometri dan Desain Tempat Kerja. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sintesis dan pertanyaan terbuka: badan yang Nyaman: Antropometri dan Desain Tempat Kerja</li>
-    <li>Pokok kegagalan model sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; dimensi hitung terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: antropometri memakai persentil 5-95 populasi pekerja. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: badan yang Nyaman: Antropometri dan Desain Tempat Kerja umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyakit akibat kerja dari pajanan berulang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: badan yang Nyaman: Antropometri dan Desain Tempat Kerja yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem NAB kebisingan 85 dBA untuk 8 jam kerja diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: badan yang Nyaman: Antropometri dan Desain Tempat Kerja dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengarahkan pengukuran sudut kepala dan leher secara terpisah serta konsisten, termasuk saat bidang Frankfurt dipakai untuk menyamakan orientasi kepala. Acuan evaluasi postur adalah ISO 11226:2000 [S3], sedangkan istilah landmark tubuh dirujuk ke ISO 7250-1:2017 [S2].</p>
+  <h4>Poin bahasan</h4><p>Amati fleksi, ekstensi, rotasi, dan tekukan lateral kepala serta leher; jangan menyimpulkan posisi leher hanya dari arah pandangan mata. Bidang Frankfurt adalah bidang antropometri yang ditentukan oleh landmark anatomi kepala, dan dapat membantu orientasi pengukuran, tetapi bukan pengganti garis vertikal tubuh ataupun garis pandang terhadap objek.</p>
+  <h4>Definisi &amp; notasi</h4><p>Gunakan θ<sub>K</sub> untuk sudut orientasi kepala dan θ<sub>L</sub> untuk sudut leher, dengan acuan, bidang, serta arah positif dinyatakan dalam protokol. Bidang Frankfurt menghubungkan titik porion dan orbitale pada definisi antropometri yang relevan; identifikasi landmark harus mengikuti protokol pengukuran dan tidak boleh diperkirakan dari bentuk wajah pada gambar yang tidak memadai.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tempatkan kamera sejajar bidang sagital untuk fleksi-ekstensi, lalu gunakan tampak depan atau alat ukur tambahan untuk memeriksa asimetri dan rotasi; tandai landmark yang diperlukan dan nyatakan orientasi bidang Frankfurt. Ukur sudut kepala dan leher secara terpisah terhadap acuan yang ditentukan, catat durasi lebih dari 4 detik, dan bandingkan dengan kriteria ISO 11226 pada edisi yang digunakan, bukan dengan sudut pandang visual semata.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada satu pengamatan, garis kepala menyimpang 14 derajat dari posisi netral dan garis leher 21 derajat dari acuan tubuh; keduanya ditahan 9 detik, sehingga durasi masing-masing melewati ambang evaluasi statis, tetapi besar sudut harus tetap dibandingkan dengan kriteria yang tepat. Latihan: jika bidang Frankfurt tampak miring 6 derajat ke bawah dan leher 17 derajat fleksi, sudut mana yang mewakili orientasi bidang kepala; kunci: 6 derajat, sedangkan 17 derajat adalah ukuran leher sesuai acuan yang dipakai.</p>
+  <h4>Batas Cakupan</h4><p>Bidang Frankfurt membantu standardisasi orientasi antropometri, tetapi tidak menentukan sendiri apakah postur kerja dapat diterima. Pengukuran dari foto dua dimensi dapat keliru akibat perspektif, penutupan landmark, gerak kepala, atau perbedaan definisi titik anatomi.</p>
+  <h4>Keterkaitan</h4><p>Hasil sudut kepala dan leher perlu ditafsirkan bersama tuntutan visual, posisi objek, pencahayaan, dan durasi kerja; ketentuan pencahayaan di tempat kerja termasuk konteks yang relevan menurut Permenaker RI No. 5/2018 [S1]. ISO 7250-1:2017 mendukung konsistensi landmark, sementara batas postur statis berasal dari kerangka evaluasi ISO 11226 [S2][S3].</p>
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
+  <summary><h3>D. Evaluasi Elevasi Bahu, Lengan Atas, dan Lengan Bawah</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menilai posisi segmen lengan secara terpisah dan mengaitkannya dengan penopang serta tuntutan tugas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: badan yang Nyaman: Antropometri dan Desain Tempat Kerja. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait sintesis dalam sintesis dan pertanyaan terbuka: badan yang Nyaman: Antropometri dan Desain Tempat Kerja</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; dimensi hitung terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — NAB kebisingan 85 dBA untuk 8 jam kerja. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: badan yang Nyaman: Antropometri dan Desain Tempat Kerja. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: penyakit akibat kerja dari pajanan berulang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: badan yang Nyaman: Antropometri dan Desain Tempat Kerja diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem antropometri memakai persentil 5-95 populasi pekerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: badan yang Nyaman: Antropometri dan Desain Tempat Kerja dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: badan yang Nyaman: Antropometri dan Desain Tempat Kerja dengan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menetapkan unsur observasi untuk elevasi bahu, sudut lengan atas, dan posisi lengan bawah dalam postur yang dipertahankan. Penilaian mengikuti prinsip ISO 11226:2000 [S3], dengan landmark pengukuran tubuh yang konsisten menurut ISO 7250-1:2017 [S2].</p>
+  <h4>Poin bahasan</h4><p>Catat elevasi lengan atas terhadap batang tubuh, posisi bahu, sudut siku, deviasi pergelangan tangan, serta ada atau tidaknya penopang lengan. Bedakan lengan yang terangkat karena jangkauan, beban, atau tuntutan visual; catat sisi kanan dan kiri karena postur asimetris dapat menghasilkan paparan berbeda.</p>
+  <h4>Definisi &amp; notasi</h4><p>Gunakan θ<sub>A</sub> untuk elevasi lengan atas terhadap batang tubuh dan θ<sub>S</sub> untuk sudut siku, dengan definisi sudut yang dipakai dicantumkan dalam lembar observasi. Elevasi bahu adalah perubahan posisi gelang bahu terhadap posisi netral, sedangkan lengan bawah merupakan segmen dari siku menuju pergelangan tangan dan tidak boleh disamakan dengan sudut siku.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Amati dari bidang yang sesuai, identifikasi bahu, siku, dan pergelangan tangan, kemudian ukur sudut dengan goniometer, inclinometer, atau analisis video yang tervalidasi; catat toleransi alat. Nilai tiap segmen dan durasinya menurut kriteria ISO 11226 yang berlaku, termasuk pengaruh tumpuan dan gaya; jangan menjumlahkan sudut bahu, lengan atas, dan siku menjadi satu skor ISO.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pekerja menahan lengan atas pada elevasi 46 derajat selama 35 detik dan siku pada sudut 92 derajat; nilai kedua sudut dicatat terpisah, sementara durasi 35 detik menunjukkan postur statis yang perlu dievaluasi lebih lanjut. Latihan: bila elevasi lengan atas 28 derajat dan siku 104 derajat, berapa selisih numerik kedua pembacaan; kunci: 76 derajat, tetapi selisih ini bukan skor risiko.</p>
+  <h4>Batas Cakupan</h4><p>Pengamatan sudut tidak menghitung secara langsung momen sendi, gaya otot, tekanan kontak, atau pengaruh alat genggam. Penopang yang tersedia tidak otomatis menghapus paparan jika bahu tetap terangkat atau otot tetap bekerja untuk menahan beban.</p>
+  <h4>Keterkaitan</h4><p>Kesesuaian tinggi meja, jangkauan, ukuran alat, dan cara kerja dengan ukuran tubuh pekerja perlu diperiksa sebagai faktor ergonomi [S1][S2]. RULA dan REBA dapat dipakai sebagai metode penyaringan tambahan, tetapi skor keduanya bukan pengganti evaluasi sudut dan durasi ISO 11226 [S4][S5].</p>
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
+  <summary><h3>E. Interpretasi Kriteria Acceptable, Recommended, dan Not Recommended</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menafsirkan kategori hasil secara hati-hati dan membedakan keluaran ISO dari skor metode penyaringan lain.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: badan yang Nyaman: Antropometri dan Desain Tempat Kerja. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai sintesis dalam sintesis dan pertanyaan terbuka: badan yang Nyaman: Antropometri dan Desain Tempat Kerja</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dimensi hitung terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: antropometri memakai persentil 5-95 populasi pekerja. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: badan yang Nyaman: Antropometri dan Desain Tempat Kerja, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyakit akibat kerja dari pajanan berulang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: badan yang Nyaman: Antropometri dan Desain Tempat Kerja yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem NAB kebisingan 85 dBA untuk 8 jam kerja diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: badan yang Nyaman: Antropometri dan Desain Tempat Kerja dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok K3 dan Ergonomi Industri. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Membantu pembaca menyimpulkan hasil dengan kategori yang konsisten, menyebut kondisi yang dinilai, dan menghindari klaim aman yang tidak didukung data. Dasar kategori postur adalah ISO 11226:2000 [S3], sedangkan RULA [S4] dan REBA [S5] digunakan hanya sebagai pembanding penyaringan.</p>
+  <h4>Poin bahasan</h4><p>Acceptable menandai kondisi yang memenuhi kriteria penerimaan untuk variabel dan kondisi yang benar-benar dinilai; recommended menunjukkan kondisi yang disarankan menurut kriteria terkait, bukan jaminan bebas risiko. Not recommended menunjukkan postur yang tidak disarankan menurut penilaian tersebut dan memerlukan peninjauan desain kerja, pengurangan paparan, atau pemeriksaan lebih lanjut.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dalam pelaporan, tulis kategori, sudut, durasi, sisi tubuh, kondisi tumpuan, dan sumber kriteria; gunakan istilah Acceptable, Recommended, dan Not Recommended secara konsisten serta jelaskan pemetaan yang dipakai bila prosedur setempat berbeda. Skor akhir RULA berada pada rentang 1 sampai 7 dengan action level 1 sampai 4, sedangkan skor akhir REBA berada pada rentang 1 sampai 15 untuk evaluasi seluruh tubuh; keduanya bukan kategori ISO 11226.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk setiap segmen, cocokkan sudut dan durasi dengan kriteria standar pada edisi yang dinyatakan, lalu dokumentasikan keputusan dan ketidakpastiannya; jika variabel berbeda memberi hasil berbeda, laporkan tiap hasil tanpa merata-ratakan kategori. Bila memakai RULA atau REBA sebagai pelengkap, hitung dengan lembar metode masing-masing, jelaskan tujuan penyaringan, dan jangan mengonversi skor secara langsung menjadi kategori ISO.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dalam kasus kerja, evaluasi ISO pada batang tubuh memenuhi kriteria yang digunakan, sedangkan sudut lengan atas tidak memenuhi kriteria tersebut; kesimpulan gabungan tidak boleh disebut seluruh postur Acceptable dan bagian lengan perlu ditindaklanjuti. Latihan: RULA menghasilkan skor 5 dan hasil ISO leher dicatat Acceptable; apakah skor 5 otomatis mengubah kategori ISO; kunci: tidak, keduanya harus dilaporkan sebagai hasil metode terpisah.</p>
+  <h4>Batas Cakupan</h4><p>Kategori berlaku hanya untuk variabel, tugas, durasi, dan kondisi yang diamati; perubahan beban, kecepatan, jeda, atau tata letak memerlukan evaluasi ulang. Kategori tunggal tidak menetapkan diagnosis, probabilitas cedera, atau kepatuhan hukum secara menyeluruh.</p>
+  <h4>Keterkaitan</h4><p>Rekomendasi perbaikan dapat mencakup perubahan tinggi dan jangkauan kerja, penopang, alat yang sesuai ukuran tubuh, pengaturan cara kerja, dan peninjauan pengangkatan beban sebagaimana faktor ergonomi dalam Permenaker RI No. 5/2018 [S1]. RULA menekankan penyaringan postur tubuh bagian atas dan REBA menilai seluruh tubuh, sehingga keduanya dapat melengkapi namun tidak menggantikan prosedur ISO 11226 [S3][S4][S5].</p>
   </details>
+</details>
 
+<details>
+<summary><h2>Bab 13: Metode Rapid Upper Limb Assessment (RULA)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini merancang pembahasan metode RULA untuk menyaring risiko postur kerja, khususnya pada anggota tubuh atas, lalu menentukan kebutuhan tindak lanjut. RULA adalah alat penilaian ergonomi, bukan diagnosis medis atau pengganti evaluasi pekerjaan secara menyeluruh.</p>
+
+<details>
+<summary><h3>A. Ruang Lingkup dan Struktur Skor Grup A dan Grup B pada RULA</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan unit analisis, pembagian anggota tubuh, serta hubungan skor postur dengan skor akhir RULA.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menetapkan batas penggunaan RULA dan menjelaskan bagaimana postur tubuh dipetakan ke Grup A dan Grup B sebelum skor akhir ditentukan [S4]. Pembaca dapat membedakan skor postur awal dari skor yang telah disesuaikan dengan penggunaan otot dan beban.</p>
+<h4>Poin bahasan</h4><p>RULA digunakan sebagai metode penyaringan paparan postur anggota tubuh atas pada tugas kerja yang dipilih, dengan perhatian pada sisi tubuh dan fase kerja yang diamati. Grup A mencakup lengan atas, lengan bawah, pergelangan tangan, serta putaran pergelangan; Grup B mencakup leher, batang tubuh, dan kaki.</p>
+<h4>Definisi &amp; notasi</h4><p>Skor postur adalah nilai dari kombinasi posisi segmen tubuh berdasarkan tabel RULA, sedangkan skor otot dan beban merupakan penyesuaian atas pola penggunaan otot dan gaya eksternal. Notasi skor A dan skor B dipakai untuk hasil kedua grup setelah penyesuaian, sementara skor akhir RULA bernilai 1 sampai 7.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pilih tugas dan postur representatif atau postur paling membebani; amati segmen tubuh, tentukan skor postur masing-masing grup, lalu tambahkan penyesuaian otot dan beban sesuai lembar kerja RULA. Masukkan skor A dan B yang telah disesuaikan ke Tabel C untuk memperoleh skor akhir, tanpa menjumlahkan skor grup secara langsung.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: operator memegang alat pada postur yang dipilih selama 70 detik; hasil penilaian lembar kerja adalah skor A 5 dan skor B 4 setelah penyesuaian, sehingga pasangan masukan Tabel C adalah (5, 4), bukan skor akhir 9. Latihan: jika skor A 3 dan skor B 6, berapa skor akhir? Kunci: baca sel perpotongan skor 3 dan 6 pada Tabel C RULA yang digunakan; jangan menjumlahkan menjadi 9.</p>
+<h4>Batas Cakupan</h4><p>RULA tidak mengukur seluruh faktor risiko secara lengkap, seperti organisasi kerja, variasi tugas sepanjang giliran, atau paparan psikososial. Penilaian ini tidak menggantikan pengukuran gaya, durasi, frekuensi, antropometri, maupun pemeriksaan kesehatan bila diperlukan.</p>
+<h4>Keterkaitan</h4><p>Kerangka Grup A dan B menjadi dasar pengukuran sudut pada subbab B dan C, kemudian dipadukan melalui tabel pada subbab D. Hasil penyaringan harus dibaca bersama kondisi kerja dan kewajiban pengendalian faktor ergonomi di tempat kerja [S1].</p>
+</details>
+
+<details>
+<summary><h3>B. Pengukuran Sudut Lengan Atas, Lengan Bawah, dan Pergelangan Tangan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini merancang pengukuran postur Grup A secara konsisten dari bidang pandang, acuan tubuh, dan posisi kerja yang diamati.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan cara mengamati dan mencatat sudut lengan atas, lengan bawah, serta pergelangan tangan agar pemetaan skor Grup A dapat ditelusuri ulang. Landmark dan definisi segmen tubuh perlu digunakan secara konsisten saat pengamatan maupun dokumentasi [S2][S4].</p>
+<h4>Poin bahasan</h4><p>Lengan atas dinilai terhadap posisi netral batang tubuh, lengan bawah berdasarkan rentang fleksi atau ekstensi siku, dan pergelangan berdasarkan fleksi, ekstensi, atau deviasi dari posisi netral. Catat sisi tubuh, bidang gerak, tumpuan, bahu terangkat, lengan menjauh dari tubuh, serta putaran pergelangan bila kondisi tersebut hadir.</p>
+<h4>Definisi &amp; notasi</h4><p>Sudut segmen adalah sudut antara sumbu segmen tubuh dan acuan yang ditetapkan dalam metode, bukan semata-mata sudut yang tampak terhadap tepi meja atau kamera. Landmark anatomi mengacu pada titik tubuh yang dapat dikenali dan dipakai untuk mendefinisikan segmen atau dimensi, dengan pemilihan yang sesuai tujuan pengukuran [S2].</p>
+<h4>Rumus &amp; prosedur</h4><p>Rekam postur dari tampak samping dan depan bila diperlukan, gunakan rekaman pada fase tugas yang sama, lalu ukur sudut terhadap acuan tubuh dan cocokkan dengan kategori pada lembar skor RULA. Jangan menganggap satu foto dua dimensi cukup untuk mengukur rotasi atau deviasi yang terjadi pada bidang lain; gunakan pengamatan tambahan dan nyatakan ketidakpastian.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: sumbu lengan atas terukur 35 derajat dari posisi netral pada fase kerja yang dipilih; pencatatan yang benar adalah sudut teramati 35 derajat, sisi kanan, bidang sagital, lalu kategori skornya ditentukan dari lembar RULA, bukan dengan mengubah derajat menjadi skor melalui rumus buatan. Latihan: sudut lengan atas kiri tercatat 20 derajat dan kanan 35 derajat; berapa sisi yang dipakai bila kanan tampak lebih membebani? Kunci: nilai sisi kanan secara terpisah dan dokumentasikan sisi kiri untuk pembandingan.</p>
+<h4>Batas Cakupan</h4><p>Rentang kategori sudut dan penambahan skor harus mengikuti lembar RULA resmi yang dipakai, bukan ambang yang direka untuk bab ini. Penilaian visual memiliki ketidakpastian akibat perspektif, pakaian, gerak, serta kesulitan melihat landmark.</p>
+<h4>Keterkaitan</h4><p>Pengukuran Grup A menghasilkan masukan bagi skor postur awal pada Tabel A, yang dibahas pada subbab D. Untuk membandingkan ukuran tubuh atau merancang alat, data antropometri memerlukan definisi landmark dan prosedur pengukuran tersendiri [S2].</p>
+</details>
+
+<details>
+<summary><h3>C. Penilaian Postur Leher, Batang Tubuh, dan Kaki serta Skor Otot/Beban</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas Grup B dan penyesuaian yang mempertimbangkan pemakaian otot serta gaya atau beban eksternal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menguraikan penilaian leher, batang tubuh, dan kaki serta faktor otot dan beban yang memengaruhi hasil kedua grup. Postur statis dan sudut tubuh perlu ditafsirkan berdasarkan metode dan konteks tugas, bukan hanya satu cuplikan tanpa informasi durasi [S3][S4].</p>
+<h4>Poin bahasan</h4><p>Catat fleksi, ekstensi, atau kemiringan leher dan batang tubuh, serta apakah kaki tertopang dan distribusi beban tubuh stabil. RULA memberi penyesuaian penggunaan otot untuk postur statis atau gerakan berulang dan penyesuaian gaya atau beban berdasarkan besar, sifat, serta pola paparannya.</p>
+<h4>Definisi &amp; notasi</h4><p>Postur statis adalah posisi yang dipertahankan tanpa perubahan bermakna selama suatu interval; ISO 11226 membahas evaluasi postur statis, sudut tubuh dan waktu tahan maksimum dalam konteksnya sendiri [S3]. Dalam RULA, penyesuaian otot atau beban ditambahkan pada skor postur grup menurut kriteria RULA, sehingga definisi ambang ISO tidak boleh dipindahkan begitu saja menjadi aturan skor RULA.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan postur leher, batang tubuh, dan kaki menurut kategori lembar RULA, lalu hitung skor postur Grup B melalui tabelnya. Berikan penyesuaian penggunaan otot apabila kondisi tugas memenuhi kriteria RULA, dan penyesuaian beban atau gaya sesuai kategori RULA; catat beban aktual, durasi, frekuensi, serta kejutan gaya sebagai bukti penilaian.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: operator mempertahankan postur yang sama selama 75 detik dan mengangkat beban 3 kg sesekali; durasi tersebut perlu dicatat sebagai paparan statis, tetapi keputusan penambahan skor otot dan beban tetap mengikuti kriteria RULA dan karakter tugas, bukan penjumlahan otomatis dari angka detik dan kilogram. Latihan: beban 3 kg diangkat berulang 5 kali per menit; informasi apa yang wajib dicatat sebelum menentukan penyesuaian? Kunci: massa beban, frekuensi, durasi, gaya atau kejutan, postur, dan kriteria lembar RULA.</p>
+<h4>Batas Cakupan</h4><p>Skor RULA tidak menggantikan analisis risiko pengangkatan manual, evaluasi biomekanika rinci, atau pemeriksaan kepatuhan terhadap ketentuan keselamatan kerja. Nilai sudut dan waktu tahan dari ISO 11226 bukan skor RULA dan tidak boleh disamakan [S3].</p>
+<h4>Keterkaitan</h4><p>Skor Grup B dan penyesuaiannya dipakai sebagai masukan Tabel B dan Tabel C pada subbab D. Pengendalian perlu mempertimbangkan cara dan posisi kerja, kesesuaian alat dengan ukuran tubuh, serta pekerjaan mengangkat beban sebagaimana dicakup faktor ergonomi dalam Permenaker RI No. 5/2018 [S1].</p>
+</details>
+
+<details>
+<summary><h3>D. Pembacaan Tabel A, Tabel B, Tabel C, dan Skor Akhir RULA 1–7</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini merancang urutan pembacaan tabel agar skor akhir dapat ditelusuri dari hasil pengamatan sampai keputusan penilaian.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan alur penggunaan Tabel A, Tabel B, dan Tabel C serta membedakan skor akhir RULA dari skor postur tiap grup. Skala skor akhir RULA adalah 1 sampai 7 dan menjadi dasar pengelompokan tindakan [S4].</p>
+<h4>Poin bahasan</h4><p>Tabel A menggabungkan postur lengan atas, lengan bawah, pergelangan, dan putaran pergelangan; Tabel B menggabungkan postur leher, batang tubuh, dan kaki. Skor otot dan beban dipakai untuk memperoleh skor grup yang disesuaikan sebelum kedua skor tersebut dirujuk pada Tabel C.</p>
+<h4>Definisi &amp; notasi</h4><p>Tabel A dan B menghasilkan skor postur grup berdasarkan kombinasi kategori segmen, sedangkan Tabel C menggabungkan skor A dan B yang telah disesuaikan menjadi skor akhir. Skor akhir 1 menunjukkan tingkat tindakan terendah dalam skala RULA, sedangkan skor 7 merupakan nilai tertinggi dalam skala tersebut, bukan persentase risiko cedera.</p>
+<h4>Rumus &amp; prosedur</h4><p>Urutannya adalah memberi skor tiap segmen, membaca skor awal dari Tabel A dan Tabel B, menambahkan penyesuaian otot dan beban sesuai panduan, lalu menemukan sel perpotongan skor A dan B pada Tabel C. Salin skor akhir dan seluruh masukan yang mendasarinya ke lembar kerja; jangan menjumlahkan nilai tabel A dan B atau membulatkan kategori sudut secara bebas.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: penilaian menghasilkan skor A awal 4 dan skor B awal 3; setelah penyesuaian yang didukung catatan tugas, skor A menjadi 5 dan skor B menjadi 4. Pembacaan yang benar adalah mencari sel (5, 4) pada Tabel C versi RULA yang dipakai dan mencatat nilai sel tersebut; angka 9 dari 5 tambah 4 bukan skor akhir RULA. Latihan: skor tersesuaikan A 2 dan B 5; bagaimana memperoleh skor akhir? Kunci: baca sel (2, 5) pada Tabel C, lalu catat nilai 1 sampai 7 yang tercetak di sana.</p>
+<h4>Batas Cakupan</h4><p>Sel dan nilai tabel harus disalin dari formulir atau panduan RULA yang tervalidasi; bab ini tidak mengganti tabel resmi dengan daftar angka sekunder. Nilai hasil tidak dengan sendirinya membuktikan hubungan sebab-akibat antara postur dan gangguan kesehatan.</p>
+<h4>Keterkaitan</h4><p>Skor akhir yang telah diperiksa menjadi masukan interpretasi Action Level pada subbab E. RULA berfokus pada anggota tubuh atas, sedangkan REBA menilai seluruh tubuh dengan skor akhir 1 sampai 15 dan kerangka tindakan yang berbeda [S5].</p>
+</details>
+
+<details>
+<summary><h3>E. Interpretasi Action Level 1 hingga 4 untuk Prioritas Perbaikan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menghubungkan skor akhir RULA dengan tingkat urgensi penyelidikan dan perbaikan tanpa menafsirkan skor sebagai diagnosis.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan makna Action Level 1 sampai 4 dan mengarahkan pembaca menetapkan prioritas berdasarkan skor akhir serta kondisi kerja yang diamati. Kategori tindakan mengikuti interpretasi metode RULA yang diterbitkan McAtamney dan Corlett [S4].</p>
+<h4>Poin bahasan</h4><p>Action Level 1 berkaitan dengan skor 1–2 dan umumnya menunjukkan postur dapat diterima bila tidak dipertahankan atau diulang lama; Action Level 2 berkaitan dengan skor 3–4 dan mengisyaratkan perlunya penyelidikan lebih lanjut serta kemungkinan perubahan. Action Level 3 berkaitan dengan skor 5–6 dan menunjukkan perlunya penyelidikan serta perubahan dalam waktu dekat; Action Level 4 berkaitan dengan skor 7 dan menunjukkan perlunya penyelidikan serta perubahan segera.</p>
+<h4>Definisi &amp; notasi</h4><p>Action Level adalah kategori respons yang ditautkan pada rentang skor RULA, bukan ukuran probabilitas cedera atau tingkat diagnosis klinis. Prioritas perbaikan mempertimbangkan skor, durasi dan frekuensi paparan, jumlah pekerja, variasi tugas, serta kelayakan pengendalian.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tetapkan Action Level dari skor akhir: 1–2 untuk tingkat 1, 3–4 untuk tingkat 2, 5–6 untuk tingkat 3, dan 7 untuk tingkat 4. Verifikasi kondisi paparan, pilih pengendalian teknis atau perubahan cara kerja, tetapkan penanggung jawab dan waktu tindak lanjut, lalu ukur kembali postur setelah perubahan diterapkan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: skor akhir 6 masuk Action Level 3; hasil ini mengarahkan penyelidikan dan perubahan dalam waktu dekat, disertai pemeriksaan apakah alat, tata letak, atau cara kerja dapat mengurangi paparan. Latihan: skor akhir 4 masuk Action Level berapa dan apa tindak lanjut awalnya? Kunci: Action Level 2; lakukan penyelidikan lebih lanjut dan pertimbangkan perubahan.</p>
+<h4>Batas Cakupan</h4><p>Rentang Action Level tidak menentukan tenggat hukum universal dan tidak menjamin bahwa risiko telah hilang setelah perubahan. Bila tugas melibatkan paparan seluruh tubuh atau faktor yang tidak tercakup RULA, gunakan metode tambahan yang sesuai, termasuk REBA untuk penilaian seluruh tubuh bila tepat [S5].</p>
+<h4>Keterkaitan</h4><p>Interpretasi akhir menutup alur dari pengamatan postur, penghitungan skor, hingga prioritas pengendalian pada seluruh bab. Prioritas perlu diterjemahkan menjadi perbaikan cara dan posisi kerja, alat yang sesuai ukuran tubuh, penanganan beban, serta pemeriksaan kondisi lingkungan kerja yang relevan [S1].</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 14: Metode Rapid Entire Body Assessment (REBA)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas skrining risiko postur kerja seluruh tubuh menggunakan REBA, mulai dari pengamatan hingga penentuan prioritas intervensi. REBA adalah alat penilaian ergonomi, bukan diagnosis kesehatan atau pengganti evaluasi menyeluruh terhadap tugas kerja.</p>
+
+<details>
+<summary><h3>A. Perbedaan Karakteristik REBA dibandingkan RULA untuk Seluruh Tubuh</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan ruang lingkup REBA dan perbedaannya dari RULA agar pemilihan alat sesuai dengan karakteristik tugas.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mahasiswa mampu membedakan sasaran pengamatan, komponen tubuh, dan keluaran REBA dari RULA serta memilih metode skrining yang sesuai dengan pekerjaan yang diamati [S4][S5].</p>
+<h4>Poin bahasan</h4><p>REBA dirancang untuk menilai postur seluruh tubuh dalam tugas yang dapat melibatkan perubahan postur, beban, gaya, dan cara memegang benda; RULA berfokus pada postur anggota tubuh atas dengan perhatian pada leher, batang tubuh, dan tungkai sebagai penunjang penilaian. REBA menghasilkan skor akhir 1–15, sedangkan RULA menghasilkan skor 1–7 dan action level 1–4; kedua metode merupakan alat skrining yang tidak boleh dipertukarkan begitu saja [S4][S5].</p>
+<h4>Definisi &amp; notasi</h4><p><em>REBA</em> adalah <em>Rapid Entire Body Assessment</em>, yaitu metode penilaian postur yang menggabungkan Grup A, Grup B, beban atau gaya, coupling, dan aktivitas. <em>RULA</em> adalah <em>Rapid Upper Limb Assessment</em>; istilah Grup A dan Grup B pada REBA merujuk pada kelompok bagian tubuh dalam lembar kerja, bukan tingkat risiko [S4][S5].</p>
+<h4>Rumus &amp; prosedur</h4><p>Pilih satu tugas dan satu postur yang mewakili paparan penting, amati dari sudut yang memungkinkan penentuan sudut tubuh, lalu catat sisi tubuh yang relevan dan keadaan beban. REBA menggabungkan skor postur Grup A dengan skor beban atau gaya, skor postur Grup B dengan skor coupling, lalu menggunakan Tabel C dan skor aktivitas untuk memperoleh skor akhir; gunakan lembar kerja REBA dan aturan tabel yang sama sepanjang penilaian [S5].</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: operator memindahkan benda 8 kg sambil membungkuk dan memutar badan, dengan kedua lengan menjangkau benda; keterlibatan batang tubuh, leher, kaki, serta lengan membuat REBA lebih sesuai sebagai skrining seluruh tubuh daripada RULA yang menitikberatkan anggota tubuh atas. Latihan: untuk tugas mengetik meja dengan keluhan dominan pada pergelangan dan lengan, pilih metode awal yang lebih berfokus pada anggota tubuh atas; kunci: RULA dapat dipilih sebagai skrining awal, tanpa menyatakan REBA tidak dapat digunakan.</p>
+<h4>Batas Cakupan</h4><p>Skor REBA tidak mengukur secara langsung paparan kumulatif, variasi antarpekerja, kondisi lingkungan, atau kemungkinan cedera individual. Penilaian satu postur tidak mewakili seluruh siklus kerja, sehingga pengamatan perlu mencakup variasi tugas dan periode paparan yang bermakna.</p>
+<h4>Keterkaitan</h4><p>Pemilihan metode mendahului penilaian Grup A dan Grup B pada subbab berikutnya. Definisi dan landmark antropometri dapat membantu menyusun pengamatan yang konsisten, tetapi ISO 7250-1 bukan tabel skor REBA [S2][S5].</p>
+</details>
+
+<details>
+<summary><h3>B. Penilaian Grup A (Batang Tubuh, Leher, Kaki) dan Skor Beban/Gaya</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan pencatatan postur batang tubuh, leher, dan kaki serta penyesuaian skor akibat beban atau gaya.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mahasiswa mampu mengidentifikasi postur Grup A, menentukan skor postur melalui tabel REBA, dan menerapkan tambahan skor beban atau gaya sesuai lembar kerja [S5].</p>
+<h4>Poin bahasan</h4><p>Grup A mencakup batang tubuh, leher, dan kaki; penilai memperhatikan fleksi atau ekstensi, kemiringan atau puntiran yang disyaratkan lembar kerja, serta tumpuan dan tekukan kaki. Skor beban atau gaya mempertimbangkan besar beban yang ditangani dan adanya gaya kejut, sehingga penilaian tidak hanya mengandalkan berat benda secara terpisah dari cara penanganannya [S5].</p>
+<h4>Definisi &amp; notasi</h4><p><em>A</em> adalah skor postur Grup A hasil pembacaan Tabel A, sedangkan <em>L</em> adalah skor beban atau gaya yang ditambahkan menurut aturan REBA. Landmark tubuh ialah titik anatomi acuan untuk mendeskripsikan atau mengukur tubuh; ISO 7250-1:2017 membakukan definisi dan landmark pengukuran untuk desain teknologi, bukan ambang skor REBA [S2][S5].</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan skor batang tubuh, leher, dan kaki dari kategori serta penyesuaian pada lembar kerja, kemudian cari skor kombinasi pada Tabel A; tambahkan skor beban atau gaya untuk mendapatkan skor A tersesuaikan. Gunakan kategori beban dan ketentuan gaya kejut sesuai lembar REBA yang dipakai, tanpa mengubah batas kategori atau menambahkan skor yang sama dua kali [S5].</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: lembar REBA untuk satu postur menghasilkan skor Tabel A sebesar 5; benda 8 kg memperoleh tambahan beban 1 dan tidak ada gaya kejut, sehingga skor A tersesuaikan adalah 5 + 1 = 6. Latihan: skor Tabel A adalah 4, benda 3 kg, dan tidak ada gaya kejut; kunci: tambahan beban 0 dan skor A tersesuaikan 4.</p>
+<h4>Batas Cakupan</h4><p>Contoh angka skor Tabel A merupakan hasil pembacaan lembar kerja untuk postur yang telah dinilai, bukan rumus yang menggantikan tabel kombinasi. Penentuan sudut secara visual dapat mengandung ketidakpastian; dokumentasikan sudut pandang, sisi yang dinilai, beban aktual, serta kondisi tumpuan.</p>
+<h4>Keterkaitan</h4><p>Skor A tersesuaikan menjadi masukan penggabungan pada Tabel C setelah Grup B dinilai. Untuk tugas angkat beban, kaitkan temuan postur dengan faktor cara dan posisi kerja serta pengangkatan beban yang dicakup Permenaker RI No. 5/2018 Pasal 23 [S1][S5].</p>
+</details>
+
+<details>
+<summary><h3>C. Penilaian Grup B (Lengan Atas, Lengan Bawah, Pergelangan) dan Coupling</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas pengamatan postur lengan dan mutu hubungan genggaman antara pekerja dengan benda kerja.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mahasiswa mampu memberi skor postur lengan atas, lengan bawah, dan pergelangan, menilai coupling secara terpisah, serta menggabungkannya menjadi skor B tersesuaikan [S5].</p>
+<h4>Poin bahasan</h4><p>Grup B terdiri atas lengan atas, lengan bawah, dan pergelangan; penilai mencatat posisi, sudut, serta penyesuaian yang ditentukan lembar REBA, termasuk faktor postur relevan. <em>Coupling</em> menggambarkan mutu pegangan atau kontak tangan dengan benda, yang dipengaruhi bentuk pegangan, kestabilan, dan kemudahan mengendalikan benda; coupling bukan ukuran berat benda [S5].</p>
+<h4>Definisi &amp; notasi</h4><p><em>B</em> adalah skor postur Grup B yang diperoleh dari Tabel B, sedangkan <em>C</em> adalah skor coupling yang ditambahkan menurut kategori REBA untuk memperoleh skor B tersesuaikan. Kategori coupling harus ditentukan dari keadaan pegangan yang diamati, bukan dari anggapan bahwa semua benda memiliki pegangan yang sama baiknya [S5].</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan kategori sudut dan penyesuaian tiap bagian tubuh Grup B, lalu baca skor kombinasi pada Tabel B; tambahkan skor coupling sesuai kategori pegangan untuk mendapatkan skor B tersesuaikan. Catat bila kedua lengan menunjukkan postur berbeda, gunakan sisi yang relevan terhadap tugas dan paparan, serta jelaskan dasar pemilihan sisi agar hasil dapat ditinjau ulang [S5].</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: postur lengan menghasilkan skor Tabel B sebesar 4; pegangan benda dinilai kurang baik dengan tambahan coupling 2, sehingga skor B tersesuaikan adalah 4 + 2 = 6. Latihan: skor Tabel B adalah 3 dan pegangan dinilai baik dengan tambahan coupling 0; kunci: skor B tersesuaikan 3.</p>
+<h4>Batas Cakupan</h4><p>Skor coupling tidak menggantikan penilaian gaya, gesekan, sarung tangan, atau kestabilan benda secara terperinci; faktor tersebut perlu dicatat sebagai konteks bila relevan. Sudut lengan yang tampak dapat berubah selama siklus, sehingga postur yang dinilai harus dipilih dan didokumentasikan secara konsisten.</p>
+<h4>Keterkaitan</h4><p>Skor B tersesuaikan dipasangkan dengan skor A tersesuaikan melalui Tabel C. Kesesuaian alat dan pegangan terhadap ukuran tubuh pekerja juga dapat menjadi bahan evaluasi desain kerja berdasarkan faktor ergonomi dalam Permenaker RI No. 5/2018 Pasal 23 [S1][S5].</p>
+</details>
+
+<details>
+<summary><h3>D. Penggabungan Skor Aktivitas, Tabel A–C, dan Skor Akhir REBA 1–15</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini merangkai skor komponen menjadi skor akhir dengan mengikuti urutan pembacaan tabel dan penambahan skor aktivitas.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mahasiswa mampu menggabungkan skor tersesuaikan Grup A dan Grup B melalui Tabel C, menambahkan skor aktivitas yang memenuhi kriteria, serta melaporkan skor akhir REBA pada rentang 1–15 [S5].</p>
+<h4>Poin bahasan</h4><p>Tabel A menggabungkan batang tubuh, leher, dan kaki; Tabel B menggabungkan lengan atas, lengan bawah, dan pergelangan; Tabel C menggabungkan skor A dan B tersesuaikan. Skor aktivitas dapat ditambahkan apabila kondisi yang ditetapkan lembar kerja terpenuhi, misalnya bagian tubuh bertahan statis, gerakan berulang dalam rentang kecil, atau perubahan postur besar dan tidak stabil; tiap kondisi harus diperiksa menurut aturan REBA dan tidak diasumsikan otomatis [S5].</p>
+<h4>Definisi &amp; notasi</h4><p><em>T</em> adalah skor hasil pembacaan Tabel C berdasarkan skor A dan B tersesuaikan; <em>Ac</em> adalah tambahan skor aktivitas menurut kriteria lembar kerja, dan <em>R</em> adalah skor akhir REBA. Rentang skor akhir REBA adalah 1–15, sedangkan tabel kombinasi bersifat kategoris sehingga tidak dapat diganti dengan penjumlahan sederhana skor sudut [S5].</p>
+<h4>Rumus &amp; prosedur</h4><p>Urutannya ialah hitung A tersesuaikan dan B tersesuaikan, baca Tabel C untuk memperoleh T, tentukan Ac dari kondisi aktivitas yang benar-benar diamati, lalu hitung R = T + Ac dan laporkan menurut lembar kerja REBA yang digunakan. Periksa bahwa nilai akhir berada dalam rentang 1–15 dan simpan skor komponen, bukti pengamatan, serta versi lembar kerja agar perhitungan dapat diaudit [S5].</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: skor A tersesuaikan 6 dan B tersesuaikan 5 menghasilkan skor Tabel C sebesar 8 pada lembar kerja; satu kriteria aktivitas terpenuhi dengan tambahan 1, sehingga skor akhir adalah 8 + 1 = 9. Latihan: skor Tabel C adalah 7 dan tidak ada kriteria aktivitas yang terpenuhi; kunci: Ac = 0 dan skor akhir REBA 7.</p>
+<h4>Batas Cakupan</h4><p>Nilai Tabel C harus dibaca dari lembar kerja REBA, bukan ditaksir dengan menjumlahkan skor A dan B. Penggunaan skor akhir tanpa skor komponen dan catatan postur menyulitkan verifikasi serta dapat menyamarkan sumber utama paparan.</p>
+<h4>Keterkaitan</h4><p>Skor akhir menjadi masukan untuk menentukan tingkat risiko dan urgensi tindak lanjut pada subbab E. REBA berbeda dari RULA yang memiliki skor 1–7 dan action level 1–4, sehingga rentang atau interpretasi RULA tidak boleh ditempelkan pada skor REBA [S4][S5].</p>
+</details>
+
+<details>
+<summary><h3>E. Penentuan Tingkat Risiko dan Urgensi Intervensi Rekayasa</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menafsirkan skor REBA sebagai dasar prioritas pemeriksaan dan perbaikan, bukan sebagai diagnosis atau keputusan otomatis.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mahasiswa mampu menggunakan skor akhir REBA untuk menetapkan prioritas tindak lanjut secara konsisten, mengusulkan intervensi rekayasa yang terkait dengan sumber paparan, dan memeriksa ulang hasil setelah perbaikan [S1][S5].</p>
+<h4>Poin bahasan</h4><p>Interpretasi tingkat tindakan mengikuti panduan REBA yang digunakan: skor lebih tinggi menunjukkan kebutuhan tindak lanjut yang lebih mendesak, tetapi kategori tindakan harus dirujuk pada tabel interpretasi resmi, bukan dibuat dari rentang yang diingat. Prioritas intervensi mempertimbangkan postur, beban, gaya, frekuensi, durasi, variasi pekerja, serta kelayakan perubahan alat, tata letak, tinggi kerja, atau metode penanganan [S5].</p>
+<h4>Definisi &amp; notasi</h4><p><em>Urgensi intervensi</em> adalah urutan prioritas pemeriksaan dan perbaikan berdasarkan tingkat risiko serta konteks paparan; istilah ini bukan diagnosis klinis. <em>Intervensi rekayasa</em> mengubah desain alat, benda, stasiun kerja, atau proses agar tuntutan fisik berkurang, berbeda dari hanya mengandalkan instruksi perilaku pekerja [S1][S5].</p>
+<h4>Rumus &amp; prosedur</h4><p>Cocokkan skor akhir dengan kategori tindakan pada panduan REBA yang digunakan, tinjau skor komponen untuk menemukan penyumbang utama, lalu susun opsi rekayasa dan kriteria keberhasilannya. Terapkan perubahan secara terkendali, amati ulang tugas dengan kondisi yang sebanding, dan hitung kembali REBA; pertimbangkan pula faktor ergonomi, pencahayaan, cara serta posisi kerja, dan pengangkatan beban sesuai lingkup Permenaker RI No. 5/2018 Pasal 23 [S1][S5].</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: skor akhir 9 dicatat dari T = 8 ditambah Ac = 1; hasil dicocokkan dengan kategori tindakan pada lembar REBA yang dipakai, lalu pengamatan menunjukkan jangkauan jauh sebagai penyumbang postur, sehingga opsi rekayasa ialah mendekatkan wadah dan mengulang penilaian pada kondisi baru. Latihan: skor akhir pascaperbaikan turun dari 9 menjadi 5; kunci: catat penurunan 4 poin, bandingkan kategori tindakan menurut panduan yang sama, dan verifikasi bahwa penurunan tidak disertai peningkatan paparan lain.</p>
+<h4>Batas Cakupan</h4><p>Penurunan skor tidak membuktikan bahwa risiko telah hilang, dan satu skor tidak dapat digunakan sebagai estimasi pasti kemungkinan cedera. Kategori tindakan dan batas prioritas harus merujuk pada panduan REBA yang digunakan serta dilengkapi konsultasi pekerja dan evaluasi kondisi kerja aktual.</p>
+<h4>Keterkaitan</h4><p>Keputusan intervensi menutup siklus dari pengamatan, pencatatan skor, dan pengujian ulang; temuan dapat memandu evaluasi desain alat dan tata letak dengan mempertimbangkan ukuran serta landmark antropometri yang relevan [S2]. Untuk postur statis, evaluasi sudut dan waktu tahan dapat dilengkapi dengan ISO 11226:2000, termasuk pertimbangan postur yang dipertahankan lebih dari 4 detik dan <em>maximum holding time</em>; ketentuan tersebut bukan pengganti skor REBA [S3][S5].</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 15: Integrasi Evaluasi Postur dengan Alat Dokumentasi Lapangan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini merangkum dokumentasi visual, pengukuran sudut, pemilihan momen kerja, dan penyusunan laporan evaluasi postur. Hasilnya merupakan bahan identifikasi risiko ergonomi, bukan diagnosis medis atau pengganti penilaian kondisi kerja secara menyeluruh.</p>
+
+<details>
+<summary><h3>A. Protokol Pengambilan Foto dan Video Sudut Pandang Sagital-Frontal</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas cara merekam postur kerja dengan sudut pandang dan kondisi pengambilan yang dapat diulang.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menetapkan protokol foto dan video untuk mendokumentasikan hubungan segmen tubuh, tugas, serta lingkungan kerja secara konsisten; praktik ini mendukung pencatatan cara dan posisi kerja sebagaimana faktor ergonomi yang disebut dalam Permenaker RI No. 5/2018 [S1].</p>
+<h4>Poin bahasan</h4><p>Gunakan pandangan sagital untuk menilai fleksi atau ekstensi batang tubuh, leher, dan anggota gerak pada bidang samping, serta pandangan frontal untuk menilai kemiringan lateral, deviasi, dan simetri kanan-kiri; tentukan sisi tubuh yang terlihat paling jelas berdasarkan tugas dan catat sisi tersebut. Letakkan kamera pada penyangga, arahkan sumbu lensa tegak lurus terhadap bidang pengamatan, tempatkan lensa kira-kira setinggi area tubuh yang dinilai, dan hindari sudut kamera dari atas atau bawah yang dapat mengubah tampilan sudut. Pertahankan jarak, tinggi kamera, orientasi, pembesaran, pencahayaan, serta posisi subjek yang serupa untuk setiap pengulangan. Rekam pekerja ketika menjalankan tugas normal dengan izin yang sesuai, tanpa meminta pekerja menahan postur yang tidak nyaman demi memperoleh gambar. Sertakan penanda skala pada bidang yang sama dengan segmen tubuh yang diukur jika dimensi jarak diperlukan; jangan menganggap skala pada bidang berbeda sebagai ukuran yang sebanding. Catat identitas rekaman dengan kode, tanggal, stasiun, tugas, fase siklus, pandangan, dan nomor pengulangan, serta lindungi identitas pribadi sesuai kebijakan organisasi.</p>
+<h4>Definisi &amp; notasi</h4><p>Pandangan sagital adalah tampilan samping yang digunakan untuk melihat postur pada bidang sagital, sedangkan pandangan frontal adalah tampilan dari depan atau belakang yang digunakan untuk melihat postur pada bidang frontal. <em>t</em> menyatakan waktu rekaman, <em>f</em> menyatakan nomor bingkai, dan <em>R</em> atau <em>L</em> menyatakan sisi kanan atau kiri yang diamati; satu bingkai terpilih hanya mewakili kondisi pada saat itu, bukan seluruh variasi tugas.</p>
+<h4>Rumus &amp; prosedur</h4><p>Sebelum merekam, uraikan siklus kerja menjadi tahap yang dapat dikenali, tentukan segmen dan sisi tubuh yang dinilai, lalu pilih pandangan yang menampilkan landmark tanpa terhalang; gunakan dua kamera tersinkron bila diperlukan untuk merekam tampilan sagital dan frontal secara bersamaan. Rekam satu siklus penuh atau rentang yang mencakup fase kerja dan pemulihan, catat laju bingkai dan durasi aktual, lalu periksa apakah landmark tetap terlihat pada fase penting. Untuk pengamatan berulang, gunakan susunan kamera dan skala yang sama, dan tandai setiap perubahan kondisi; nyatakan data yang hilang atau terhalang, bukan mengisi sudut berdasarkan perkiraan tanpa penanda.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: video tugas pemindahan kotak berdurasi 24 detik direkam pada 30 bingkai per detik, sehingga tersedia 24 x 30 = 720 bingkai; jika satu siklus pemindahan berlangsung 8 detik, rekaman memuat 24 / 8 = 3 siklus. Penilai menandai fase pengambilan kotak pada siklus kedua, memeriksa keterlihatan punggung dari sagital dan kesimetrisan bahu dari frontal, lalu mencatat bahwa lengan sempat tertutup kotak pada 12 bingkai sehingga sudut bahu untuk bagian itu tidak dapat dinilai. Latihan: video 18 detik direkam pada 25 bingkai per detik dan siklus tugas berlangsung 6 detik; berapa jumlah bingkai dan siklus yang terekam? Kunci: 18 x 25 = 450 bingkai dan 18 / 6 = 3 siklus.</p>
+<h4>Batas Cakupan</h4><p>Foto dan video adalah bukti pengamatan dua dimensi yang dapat mengalami penutupan landmark, distorsi perspektif, dan kehilangan informasi gerak di luar bidang kamera; keduanya tidak memastikan besarnya gaya, beban internal, atau risiko cedera. Protokol ini tidak menetapkan laju bingkai yang wajib untuk semua tugas, karena kebutuhan ditentukan oleh kecepatan gerak, tujuan pengukuran, alat, dan keterlihatan fase kerja.</p>
+<h4>Keterkaitan</h4><p>Rekaman yang tertata menjadi masukan bagi pengukuran sudut pada subbab B, pemilihan momen representatif pada subbab C, dan penelaahan antar-penilai pada subbab D. Catatan tugas dan kondisi pencahayaan dapat dikaitkan dengan pemeriksaan faktor ergonomi di tempat kerja, termasuk ketentuan pencahayaan dalam Permenaker RI No. 5/2018 [S1].</p>
+</details>
+
+<details>
+<summary><h3>B. Pengukuran Sudut Sendi Menggunakan Goniometer Manual dan Aplikasi 2D</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan pencatatan sudut secara langsung dan dari citra dua dimensi dengan acuan segmen serta landmark yang konsisten.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyusun prosedur pengukuran sudut yang dapat ditelusuri, membedakan hasil pengukuran langsung dan estimasi dari citra, serta menautkan penentuan landmark tubuh dengan definisi pengukuran antropometri yang relevan dalam ISO 7250-1:2017 [S2].</p>
+<h4>Poin bahasan</h4><p>Untuk goniometer manual, tentukan sumbu sendi, lengan tetap, dan lengan bergerak sesuai segmen yang diukur; sejajarkan alat dengan acuan anatomi yang dipilih dan catat sisi serta jenis geraknya. Untuk aplikasi 2D, pilih bingkai ketika landmark dapat dikenali, tandai titik sumbu dan dua titik pada arah segmen, lalu pastikan sudut yang dihitung mengikuti definisi operasional yang sama dengan pengukuran manual. Catat apakah sudut menunjukkan fleksi, ekstensi, abduksi, atau deviasi, serta tetapkan konvensi tanda dan rentang sudut sebelum pengukuran. Pengukuran goniometer pada tubuh dan pengukuran berbasis gambar tidak selalu menghasilkan nilai yang sama, sebab gerak di luar bidang kamera, penempatan alat, perspektif, pakaian, dan ketidakpastian penandaan memengaruhi hasil.</p>
+<h4>Definisi &amp; notasi</h4><p>Sudut sendi adalah sudut antara dua segmen tubuh yang ditentukan oleh acuan operasional; <em>θ</em> menyatakan besar sudut dalam derajat, sedangkan <em>θ</em><sub>0</sub> dapat menyatakan posisi acuan bila prosedur memakainya. Landmark adalah titik anatomi atau titik operasional yang dipakai untuk menentukan arah segmen; pemilihannya harus dicatat dan konsisten, dengan merujuk definisi pengukuran tubuh yang sesuai dalam ISO 7250-1:2017 [S2].</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk penandaan citra dengan tiga titik A, B, dan C, tempatkan B pada titik sudut yang ditetapkan dan gunakan ruas BA serta BC sebagai arah segmen; secara geometris, sudut dapat dihitung sebagai θ = arccos(((A-B)·(C-B))/(|A-B||C-B|)) dan dinyatakan dalam derajat. Dalam praktik, tetapkan terlebih dahulu apakah sudut yang dilaporkan merupakan sudut dalam atau sudut suplementer, kemudian terapkan definisi yang sama pada semua rekaman. Goniometer manual digunakan pada kondisi yang aman dan sesuai prosedur organisasi; jangan memaksa sendi ke posisi ekstrem, dan bedakan sudut postur kerja yang diamati dari rentang gerak klinis. Lakukan pengukuran berulang bila memungkinkan, catat tiap hasil mentah, metode, penilai, sisi, waktu, dan keterbatasan citra, lalu laporkan nilai serta variasinya, bukan hanya satu angka tanpa konteks.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pada citra, vektor dari titik sudut ke bahu adalah (-3, 4) dan vektor dari titik sudut ke siku adalah (4, 3); hasil kali titiknya adalah 0, panjang masing-masing vektor adalah 5, sehingga cos θ = 0/(5 x 5) = 0 dan θ = 90 derajat. Sudut tersebut adalah sudut antara dua arah segmen pada citra, bukan bukti bahwa sendi memiliki sudut klinis 90 derajat; penilai tetap mencatat bidang kamera dan konvensi sudut. Latihan: vektor segmen pertama (1, 0) dan segmen kedua (0, 1); hitung sudut di antara keduanya. Kunci: hasil kali titik 0, kedua panjang 1, sehingga θ = arccos(0) = 90 derajat.</p>
+<h4>Batas Cakupan</h4><p>Sudut 2D tidak mewakili gerak tiga dimensi dan tidak mengukur gaya, tekanan jaringan, atau besarnya beban yang ditangani. Goniometer manual memerlukan prosedur penempatan yang terlatih; subbab ini tidak menetapkan rentang normal klinis atau menggantikan penilaian profesional kesehatan.</p>
+<h4>Keterkaitan</h4><p>Nilai sudut yang dapat ditelusuri membantu identifikasi postur pada subbab C dan menyediakan data bagi penilai untuk dibandingkan pada subbab D. Acuan landmark dan dimensi tubuh perlu dicatat dengan definisi yang sesuai, sedangkan pemilihan alat kerja yang selaras dengan ukuran tubuh terkait dengan faktor ergonomi dalam Permenaker RI No. 5/2018 [S1].</p>
+</details>
+
+<details>
+<summary><h3>C. Penentuan Momen Postur Terburuk dan Postur Berdurasi Terlama</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini memisahkan pemilihan postur dengan tingkat tuntutan tertinggi dari pemilihan postur yang paling lama dipertahankan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menetapkan cara memilih momen yang relevan untuk evaluasi postur tanpa menyamakan puncak sudut dengan paparan berdurasi panjang; prinsip ini mendukung evaluasi postur statis, ambang pengamatan lebih dari 4 detik, sudut tubuh, kepala, dan lengan, serta maximum holding time dalam ISO 11226:2000 [S3].</p>
+<h4>Poin bahasan</h4><p>Tentukan tugas, fase siklus, segmen tubuh, dan ukuran paparan sebelum menelaah rekaman; bedakan momen postur terburuk menurut kriteria yang ditetapkan dari postur yang durasinya paling panjang. Momen terburuk dapat dipilih berdasarkan sudut, kombinasi segmen, kebutuhan mengangkat, kestabilan, atau kriteria metode penilaian yang dinyatakan sebelumnya, tetapi jangan memilih bingkai dramatis yang tidak mewakili tugas biasa tanpa memberi label sebagai kejadian khusus. Durasi postur harus dihitung dari interval ketika konfigurasi yang ditetapkan tetap berada dalam batas toleransi pengamatan; catat jeda, perubahan segmen, dan pengulangan tugas. Untuk pemeriksaan postur statis, pertimbangkan acuan lebih dari 4 detik pada ISO 11226:2000 [S3], namun jangan menyimpulkan aman hanya karena postur berlangsung lebih singkat.</p>
+<h4>Definisi &amp; notasi</h4><p>Momen postur terburuk adalah waktu atau bingkai yang paling tinggi tuntutannya menurut kriteria penilaian yang sudah ditetapkan; postur berdurasi terlama adalah konfigurasi yang dipertahankan paling lama dalam rentang pengamatan. <em>t</em><sub>i</sub> dan <em>t</em><sub>f</sub> adalah waktu mulai dan selesai, <em>D</em> = <em>t</em><sub>f</sub> - <em>t</em><sub>i</sub> adalah durasi, sedangkan <em>D</em><sub>max</sub> menyatakan durasi terbesar yang teramati untuk konfigurasi yang didefinisikan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun daftar fase kerja, tandai awal dan akhir tiap konfigurasi, lalu hitung durasi tiap interval dengan D = waktu akhir - waktu awal; jika fase yang sama muncul berulang, laporkan durasi setiap kemunculan dan total paparan kumulatif secara terpisah. Untuk menentukan momen terburuk, tetapkan kriteria sebelum melihat hasil akhir, pilih waktu yang memenuhi kriteria tersebut, lalu catat sudut, segmen, beban atau gaya yang diketahui, dan ketidakpastian. Untuk postur yang berubah cepat, gunakan urutan bingkai dan konteks siklus, bukan satu citra terisolasi; untuk postur statis, catat apakah konfigurasi melampaui 4 detik dan bandingkan dengan kriteria evaluasi yang berlaku, termasuk pertimbangan maximum holding time bila metode dan data mendukungnya [S3].</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: dalam satu siklus 60 detik, konfigurasi membungkuk P tercatat pada interval 5-11 detik dan 34-42 detik, sedangkan konfigurasi Q tercatat pada 20-28 detik; durasi P adalah 6 + 8 = 14 detik secara kumulatif, durasi tunggal terlama P adalah 8 detik, dan Q berlangsung 8 detik. Jika kriteria momen terburuk adalah sudut fleksi batang tubuh terbesar, pengukuran menunjukkan P mencapai 48 derajat dan Q mencapai 32 derajat, sehingga P menjadi momen terburuk, sementara durasi terlama tunggal adalah 8 detik untuk P dan Q. Latihan: konfigurasi A berlangsung 3 detik dan 4 detik pada dua kemunculan, konfigurasi B berlangsung 6 detik sekali; hitung total kumulatif dan durasi kemunculan terlama. Kunci: A kumulatif 7 detik dan terlama 4 detik; B kumulatif serta terlama 6 detik.</p>
+<h4>Batas Cakupan</h4><p>Pemilihan bingkai tidak dengan sendirinya menentukan tingkat risiko keseluruhan karena frekuensi, gaya, pemulihan, variasi tugas, dan kondisi pekerja turut berpengaruh. Acuan durasi lebih dari 4 detik dan maximum holding time harus ditafsirkan dalam lingkup ISO 11226:2000 [S3], bukan sebagai ambang tunggal yang menjamin keselamatan.</p>
+<h4>Keterkaitan</h4><p>Video dari subbab A dan nilai sudut dari subbab B menyediakan dasar untuk menetapkan waktu serta konfigurasi yang dinilai. Kriteria yang ditetapkan secara eksplisit memudahkan validasi antar-penilai pada subbab D dan pemetaan hasil ke matriks risiko pada subbab E.</p>
+</details>
+
+<details>
+<summary><h3>D. Validasi Antar-Penilai untuk Mengurangi Bias Observasi Subjektif</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membangun prosedur pembandingan hasil penilai dan penanganan ketidaksepakatan secara terdokumentasi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Meningkatkan konsistensi pemilihan bingkai, landmark, sudut, dan kategori postur dengan mengurangi pengaruh perbedaan penafsiran individu; hasil validasi mendukung pencatatan faktor cara dan posisi kerja dalam evaluasi ergonomi sesuai Permenaker RI No. 5/2018 [S1].</p>
+<h4>Poin bahasan</h4><p>Susun panduan operasional yang memuat definisi segmen, sisi tubuh, landmark, batas kategori, tahap siklus, dan aturan untuk gambar yang terhalang; latih penilai menggunakan contoh yang sama sebelum penilaian utama. Bila memungkinkan, penilai mengode rekaman secara mandiri dan tidak melihat nilai penilai lain sebelum menyelesaikan pencatatan awal; rekaman diberi kode agar penilai tidak mengetahui identitas yang tidak relevan. Bandingkan nilai mentah, selisih sudut, persetujuan kategori, dan alasan pemilihan bingkai; tentukan lebih dahulu batas selisih yang dapat diterima berdasarkan tujuan, alat, dan kemampuan ukur, bukan sesudah hasil diketahui. Simpan hasil awal dan hasil adjudikasi terpisah agar perubahan akibat pembahasan tidak menghapus bukti variasi awal.</p>
+<h4>Definisi &amp; notasi</h4><p>Antar-penilai berarti perbandingan hasil dari dua atau lebih penilai yang mengevaluasi unit pengamatan yang sama; <em>x</em><sub>1</sub> dan <em>x</em><sub>2</sub> adalah hasil numerik dua penilai, sedangkan selisih absolutnya adalah |<em>x</em><sub>1</sub> - <em>x</em><sub>2</sub>|. Persetujuan mentah adalah proporsi unit yang diberi kategori sama, tetapi tidak dengan sendirinya mengukur kesepakatan yang dikoreksi terhadap peluang atau membuktikan ketepatan pengukuran.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ambil sampel rekaman yang mencakup variasi tugas dan kesulitan pengamatan, lakukan pengodean mandiri, lalu hitung selisih absolut sudut untuk pasangan nilai numerik; untuk kategori, hitung persentase persetujuan sebagai jumlah unit dengan kategori sama dibagi jumlah unit yang dibandingkan, kemudian kalikan 100 persen. Tinjau pola ketidaksepakatan menurut segmen, pandangan kamera, fase, dan keterlihatan landmark, lalu sepakati definisi yang perlu diperjelas dan nilai ulang sampel bila prosedur berubah. Laporkan jumlah unit, jumlah penilai, metode pembandingan, nilai awal, ambang selisih yang ditetapkan, data yang dikecualikan, serta langkah penyelesaian perbedaan; bila memerlukan statistik kesepakatan yang lebih khusus, pilih ukuran yang sesuai dengan jenis data dan rancangan penilaian.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: dua penilai mengode 20 unit rekaman dan sepakat pada 17 unit; persetujuan mentah adalah (17 / 20) x 100 = 85 persen. Untuk sudut siku pada satu unit, penilai pertama mencatat 72 derajat dan penilai kedua 78 derajat, sehingga selisih absolutnya |72 - 78| = 6 derajat; hasil ini harus ditinjau terhadap batas selisih yang sudah ditetapkan, bukan langsung dirata-ratakan tanpa pemeriksaan. Latihan: dari 16 unit, dua penilai sepakat pada 12 unit; hitung persetujuan mentah. Kunci: (12 / 16) x 100 = 75 persen.</p>
+<h4>Batas Cakupan</h4><p>Persetujuan antar-penilai tidak membuktikan bahwa hasil benar terhadap nilai acuan, dan persentase persetujuan sederhana tidak memperhitungkan kesepakatan karena peluang. Validasi tidak menghapus ketidakpastian kamera, bias pemilihan sampel, atau perubahan perilaku pekerja saat direkam.</p>
+<h4>Keterkaitan</h4><p>Definisi sudut dan landmark pada subbab B serta aturan pemilihan momen pada subbab C menjadi dasar perbandingan yang dapat diulang. Hasil validasi perlu disertakan dalam laporan matriks risiko pada subbab E agar pembaca mengetahui tingkat keandalan observasi dan kebutuhan tindak lanjut.</p>
+</details>
+
+<details>
+<summary><h3>E. Pelaporan Skor Postur dalam Matriks Risiko Ergonomi Pabrik</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini mengubah temuan postur menjadi catatan risiko yang dapat ditelusuri ke tugas, metode, dan tindakan pengendalian.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyajikan hasil penilaian postur secara konsisten dalam matriks risiko pabrik tanpa mengaburkan metode, asumsi, dan keterbatasannya; pelaporan mengaitkan temuan dengan faktor ergonomi yang tercantum dalam Permenaker RI No. 5/2018 [S1] serta metode RULA [S4] atau REBA [S5] bila digunakan.</p>
+<h4>Poin bahasan</h4><p>Setiap baris matriks sekurang-kurangnya memuat kode tugas dan stasiun, tanggal, fase siklus, sisi tubuh, sudut atau ciri postur yang diamati, durasi dan frekuensi yang tersedia, keberadaan beban atau gaya, metode penilaian, skor, identitas penilai berkode, serta keterbatasan bukti. Pisahkan skor metode dari tingkat prioritas internal pabrik; RULA menghasilkan skor akhir 1-7 dan action level 1-4 [S4], sedangkan REBA menghasilkan skor akhir 1-15 untuk evaluasi seluruh tubuh [S5], sehingga keduanya tidak boleh disamakan atau dirata-ratakan sebagai satu skala. Cantumkan versi lembar kerja atau aturan skoring yang dipakai, tanggal evaluasi, sumber bukti foto atau video, dan dasar pemilihan momen. Matriks dapat memetakan kategori internal kemungkinan dan konsekuensi, tetapi batas kategori, pemilik tindakan, serta tenggat harus ditetapkan organisasi dan dinyatakan sebagai kebijakan setempat, bukan diklaim sebagai ketentuan skor RULA atau REBA.</p>
+<h4>Definisi &amp; notasi</h4><p>Skor postur adalah keluaran metode penilaian yang diperoleh dari kombinasi faktor sesuai aturan metode; action level adalah tingkat tindakan yang terkait dengan interpretasi skor RULA, bukan nilai probabilitas cedera. Matriks risiko adalah alat organisasi untuk menghubungkan tingkat paparan dan prioritas pengendalian; tuliskan kode <em>M</em> untuk metode, <em>S</em> untuk skor, dan <em>Q</em> untuk kualitas atau keterbatasan data bila sistem internal menggunakannya.</p>
+<h4>Rumus &amp; prosedur</h4><p>Verifikasi kelengkapan identitas tugas dan bukti, pilih metode yang sesuai cakupan, lakukan skoring menggunakan lembar dan aturan metode yang ditetapkan, lalu lakukan pemeriksaan kedua atas masukan serta hasil hitung. Catat skor mentah dan hasil interpretasi secara terpisah; untuk RULA laporkan skor 1-7 beserta action level 1-4 [S4], dan untuk REBA laporkan skor 1-15 serta jelaskan bahwa penilaian mencakup seluruh tubuh [S5]. Selanjutnya, tempatkan hasil ke matriks internal hanya jika aturan pemetaan terdokumentasi, tambahkan tindakan yang ditujukan pada sumber paparan seperti perubahan tinggi atau jangkauan alat, metode kerja, tata letak, dan pengaturan beban, serta tetapkan penanggung jawab dan tanggal tinjau ulang. Jangan mengubah skor metode menjadi persentase risiko cedera tanpa model tervalidasi dan dasar data yang sesuai.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: stasiun perakitan dinilai dengan RULA dan memperoleh skor akhir 6 pada lembar yang telah diperiksa; laporan mencatat RULA 6/7, action level 3/4 sesuai skala metode, tugas perakitan, fase jangkauan, sisi kanan, bukti video, serta usulan menata ulang wadah agar jangkauan berkurang. Angka 6/7 dan 3/4 adalah penulisan posisi skor pada rentang, bukan pecahan risiko; tingkat prioritas matriks pabrik baru ditetapkan menurut aturan internal yang terdokumentasi. Latihan: skor REBA untuk tugas pemindahan adalah 9 dari rentang 1-15; bagaimana mencatatnya tanpa menyamakan dengan RULA? Kunci: catat REBA 9/15, sebutkan evaluasi seluruh tubuh, dan gunakan pemetaan prioritas internal yang terpisah.</p>
+<h4>Batas Cakupan</h4><p>Skor RULA dan REBA adalah keluaran metode penyaringan postur, bukan prediksi individual tentang cedera, diagnosis, atau ukuran risiko absolut; skor berbeda metode tidak dapat dibandingkan langsung. Matriks internal perlu mempertimbangkan konteks paparan, informasi tugas, gaya, frekuensi, durasi, dan kondisi kerja, serta tidak menggantikan pengukuran atau kajian ergonomi yang lebih lengkap bila diperlukan.</p>
+<h4>Keterkaitan</h4><p>Pelaporan yang dapat ditelusuri menggunakan rekaman pada subbab A, pengukuran pada subbab B, pemilihan momen pada subbab C, dan hasil validasi pada subbab D. Tindakan pengendalian perlu menilai cara dan posisi kerja, kesesuaian alat dengan ukuran tubuh, penanganan beban, serta pencahayaan sebagai faktor yang relevan dalam Permenaker RI No. 5/2018 [S1].</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 16: Desain Inklusif dan Akomodasi Keragaman Pekerja</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memberi kerangka untuk merancang dan menguji pekerjaan, stasiun kerja, serta lingkungan yang mengakomodasi keragaman pekerja. Rekomendasi harus diverifikasi di tempat kerja dan tidak menggantikan penilaian risiko, ketentuan hukum, atau konsultasi dengan pekerja.</p>
+<details>
+<summary><h3>A. Adaptasi Stasiun Kerja untuk Perbedaan Dimensi Pria dan Wanita</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah menyusun stasiun kerja berdasarkan rentang ukuran tubuh pekerja, bukan berdasarkan anggapan bahwa satu ukuran mewakili semua pria atau wanita.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Uraikan cara memakai data antropometri untuk mengatur tinggi permukaan kerja, jangkauan, ruang bebas, dan alat agar sesuai dengan variasi pekerja; jelaskan bahwa ukuran tubuh tidak dapat ditentukan hanya dari jenis kelamin dan setiap rancangan perlu diuji pada populasi sasaran [S1] [S2]. Tekankan bahwa pengukuran dilakukan dengan definisi titik tubuh dan postur yang konsisten, lalu diterjemahkan menjadi dimensi yang dapat disetel atau rentang ukuran desain.</p>
+<h4>Poin bahasan</h4><p>Bahas tinggi siku berdiri atau duduk, tinggi popliteal, lebar pinggul, jangkauan tangan, ruang lutut, dan jarak pandang sebagai ukuran yang relevan menurut tugas, serta bedakan dimensi untuk jangkauan dari dimensi untuk ruang bebas; untuk jangkauan, desain mempertimbangkan pengguna dengan jangkauan lebih kecil, sedangkan ruang bebas mempertimbangkan pengguna bertubuh lebih besar. Jelaskan pengaruh alas kaki, pakaian kerja, alat pelindung diri, jenis kelamin, umur, dan variasi individu, serta gunakan kursi, meja, pijakan, dan posisi kendali yang dapat disetel bila satu dimensi tetap tidak mengakomodasi rentang pekerja.</p>
+<h4>Definisi &amp; notasi</h4><p>Antropometri adalah pengukuran dimensi tubuh yang ditentukan oleh postur, landmark, dan prosedur ukur; ISO 7250-1:2017 menetapkan definisi dan landmark pengukuran tubuh manusia untuk penerapan desain teknologi [S2]. Nyatakan dimensi dalam milimeter, tinggi permukaan kerja sebagai H, tinggi siku sebagai E, jangkauan fungsional sebagai R, dan persentil sebagai P, dengan menjelaskan populasi serta cara memperoleh persentil dari data yang digunakan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat tugas dan postur, pilih ukuran tubuh yang terkait, ukur sampel pekerja dengan prosedur seragam, lalu tetapkan batas desain berdasarkan kebutuhan tugas dan data populasi; untuk tinggi meja kerja berdiri yang disetel, gunakan rentang tinggi siku terukur sebagai titik awal, kemudian periksa posisi bahu, siku, pergelangan, dan pandangan saat tugas nyata dilakukan. Jangan menganggap selisih sederhana antara tinggi siku dan tinggi meja berlaku untuk semua pekerjaan, karena tuntutan gaya, ukuran benda, ketelitian, dan penggunaan alat dapat mengubah tinggi kerja yang sesuai.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: data tinggi siku berdiri dua pekerja adalah 1.020 mm dan 1.110 mm, sehingga rentang awal setelan meja yang mencakup keduanya perlu meliputi sekurang-kurangnya 90 mm; bila meja hanya dapat diatur dari 1.030 mm sampai 1.100 mm, pekerja pertama berada 10 mm di bawah batas dan pekerja kedua 10 mm di atas batas. Latihan: jika tinggi siku dua pekerja adalah 980 mm dan 1.060 mm, berapa rentang minimum setelan untuk mencakup keduanya; kunci: 80 mm, dari 980 mm sampai 1.060 mm.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan satu nilai tinggi meja, ukuran kursi, atau persentil universal, sebab keputusan bergantung pada data pekerja, tugas, dan alat yang digunakan. Data antropometri kelompok tidak boleh dipakai untuk menetapkan kelayakan individu, mengabaikan variasi dalam kelompok, atau menyimpulkan kemampuan kerja seseorang.</p>
+<h4>Keterkaitan</h4><p>Gunakan hasil pengukuran dan penyetelan bersama pembahasan pekerja senior pada subbab B dan tata letak aksesibel pada subbab D, terutama saat ruang gerak serta jangkauan kendali saling memengaruhi. Uji prototipe bersama pekerja sebagaimana dijelaskan pada subbab E, lalu tinjau postur dan risiko dengan prosedur yang sesuai sebelum rancangan ditetapkan.</p>
+</details>
+<details>
+<summary><h3>B. Pertimbangan Akomodasi Ergonomi bagi Pekerja Senior</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah mengenali variasi kapasitas dan kebutuhan pekerja senior, kemudian mengurangi tuntutan fisik pekerjaan tanpa menganggap umur sebagai ukuran tunggal kemampuan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Jelaskan cara menilai tugas, postur, gaya, ritme, pencahayaan, dan pemulihan untuk mengidentifikasi akomodasi yang membantu pekerja senior tetap bekerja dengan aman dan nyaman. Hubungkan pengendalian dengan cara dan posisi kerja, kesesuaian alat terhadap ukuran tubuh, pengangkatan beban, serta pencahayaan sebagaimana faktor ergonomi dalam Permenaker RI No. 5/2018 [S1].</p>
+<h4>Poin bahasan</h4><p>Bahas kemungkinan variasi kekuatan, mobilitas sendi, keseimbangan, ketahanan, penglihatan dekat, dan waktu pemulihan antarindividu tanpa menjadikannya stereotip; prioritaskan desain yang mengurangi gaya, jangkauan ekstrem, gerak berulang, dan postur statis bagi semua pekerja. Uraikan pilihan seperti alat bantu angkat, pegangan yang mudah digenggam, kendali yang jelas, permukaan kerja yang sesuai, penerangan yang cukup tanpa silau, jeda pemulihan, variasi tugas, serta kesempatan pekerja meminta penyesuaian secara rahasia.</p>
+<h4>Definisi &amp; notasi</h4><p>Postur statis ialah postur yang dipertahankan dalam tugas, sedangkan waktu pemegangan maksimum atau maximum holding time adalah batas waktu seseorang dapat mempertahankan postur sebelum kebutuhan pemulihan menjadi penting; ISO 11226:2000 membahas evaluasi postur statis lebih dari 4 detik dan mempertimbangkan sudut tubuh, kepala, serta lengan [S3]. Gunakan t untuk durasi postur, theta untuk sudut segmen tubuh, dan F untuk gaya eksternal; nilai tersebut menggambarkan kondisi tugas yang dinilai, bukan diagnosis atau kapasitas permanen pekerja.</p>
+<h4>Rumus &amp; prosedur</h4><p>Petakan tugas menurut durasi, frekuensi, gaya, jangkauan, dan pemulihan, kemudian amati postur yang berlangsung lebih dari 4 detik dan ukur sudut tubuh secara konsisten; bandingkan hasil dengan prosedur ISO 11226 dan tentukan tindakan melalui hierarki pengendalian, bukan hanya melalui anjuran kepada pekerja. Untuk postur berisiko, ubah tata letak, alat, beban, tinggi kerja, atau pola kerja, lalu nilai kembali tugas dan uji apakah perubahan menurunkan tuntutan tanpa menambah risiko lain.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pengamatan menunjukkan pekerja mempertahankan lengan terangkat selama 18 detik pada setiap siklus, sebanyak 20 siklus; total waktu teramati dengan lengan terangkat adalah 18 x 20 = 360 detik atau 6 menit, sehingga tugas perlu dikaji sebagai paparan berulang dan bukan dianggap aman hanya karena tiap siklus singkat. Latihan: postur statis 7 detik terjadi 30 kali, berapa total durasinya; kunci: 210 detik atau 3,5 menit, dengan kebutuhan evaluasi sesuai konteks postur.</p>
+<h4>Batas Cakupan</h4><p>Umur tidak cukup untuk menyimpulkan batas kemampuan, kebutuhan akomodasi, atau risiko individu, dan subbab ini tidak memberi saran diagnosis maupun penentuan kebugaran medis. Penilaian tetap perlu mempertimbangkan beban kerja, riwayat tugas, pilihan pekerja, persyaratan keselamatan, serta informasi kesehatan hanya melalui tata cara yang sah dan menjaga kerahasiaan.</p>
+<h4>Keterkaitan</h4><p>Periksa tinggi kerja dan ruang jangkau berdasarkan prinsip subbab A, serta akses ke tempat kerja dan fasilitas berdasarkan subbab D; bila pekerja menggunakan kacamata bifokal, pertimbangkan pula jarak dan sudut pandang pada subbab C. Umpan balik pekerja dan pengujian perubahan merupakan bagian dari subbab E, khususnya untuk memastikan akomodasi tidak memindahkan beban ke bagian tubuh atau pekerja lain.</p>
+</details>
+<details>
+<summary><h3>C. Penyesuaian Lingkungan Kerja bagi Pekerja Pengguna Kacamata Bifokal</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah menilai hubungan antara jarak pandang, sudut kepala, letak sasaran visual, dan pencahayaan pada pekerjaan yang dilakukan oleh pengguna kacamata bifokal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Uraikan cara mengamati apakah posisi layar, dokumen, benda kerja, dan kendali mendorong pekerja menengadahkan atau menundukkan kepala untuk memperoleh fokus yang jelas. Jelaskan bahwa pengaturan perlu disesuaikan dengan tugas dan kenyamanan pekerja, serta pencahayaan dan posisi kerja perlu dinilai sebagai faktor ergonomi menurut Permenaker RI No. 5/2018 [S1].</p>
+<h4>Poin bahasan</h4><p>Bahas pembagian daerah lensa untuk melihat jauh dan dekat, variasi desain kacamata, jarak kerja, tinggi sasaran, ukuran karakter, pantulan, kontras, kedipan, dan perubahan fokus; jangan menyimpulkan kebutuhan optik dari jenis lensa saja. Tinjau kemungkinan memindahkan layar atau benda kerja, mengubah tinggi atau kemiringan penyangga dokumen, memperbesar teks, menata tugas pada jarak yang nyaman, serta mengatur lampu agar permukaan terbaca tanpa silau atau bayangan tajam.</p>
+<h4>Definisi &amp; notasi</h4><p>Kacamata bifokal memiliki daerah lensa dengan daya optik berbeda untuk kebutuhan melihat pada jarak berbeda; posisi pandang ialah arah mata dan kepala relatif terhadap sasaran, bukan ukuran resep kacamata. Catat jarak mata ke sasaran sebagai D, tinggi sasaran relatif terhadap mata sebagai H, sudut fleksi atau ekstensi kepala sebagai theta, dan tingkat pencahayaan bidang kerja dalam lux sesuai alat ukur serta kondisi pengukuran.</p>
+<h4>Rumus &amp; prosedur</h4><p>Amati pekerja saat melakukan tugas sebenarnya, catat jarak dan tinggi sasaran, sudut kepala, tingkat keterbacaan, serta adanya refleksi; sesuaikan satu unsur pada satu waktu dan minta pekerja menilai kejelasan serta kenyamanan pada durasi tugas yang relevan. Periksa perubahan dengan pengukuran pencahayaan dan penilaian postur, serta hindari menetapkan satu sudut atau satu lux sebagai nilai universal karena kebutuhan dipengaruhi tugas, permukaan, kontras, dan karakteristik individu.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: dokumen berada 500 mm dari mata dan 120 mm di bawah tinggi mata, sehingga sudut garis pandang ke dokumen adalah arctan(120/500), sekitar 13,5 derajat ke bawah; bila dokumen dinaikkan hingga 70 mm di bawah mata pada jarak yang sama, sudutnya menjadi arctan(70/500), sekitar 8,0 derajat ke bawah. Latihan: pada jarak 400 mm dan beda tinggi 80 mm, hitung sudut garis pandang kira-kira; kunci: arctan(0,20), sekitar 11,3 derajat ke bawah.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak mendiagnosis gangguan penglihatan, menetapkan resep kacamata, atau menjamin bahwa satu posisi layar sesuai bagi seluruh pengguna bifokal. Keluhan kabur, sakit kepala, atau penglihatan ganda memerlukan penanganan tenaga kesehatan yang sesuai, sementara rancangan tempat kerja tetap perlu ditinjau bersama pekerja.</p>
+<h4>Keterkaitan</h4><p>Koordinasikan penempatan sasaran dengan tinggi permukaan kerja dan jangkauan pada subbab A, serta pastikan penyesuaian tidak mempersempit jalur akses pada subbab D. Gunakan uji coba dan catatan umpan balik pada subbab E untuk membandingkan keterbacaan, sudut kepala, pantulan, dan kenyamanan sebelum perubahan diterapkan lebih luas.</p>
+</details>
+<details>
+<summary><h3>D. Desain Aksesibilitas Dasar bagi Pekerja dengan Keterbatasan Mobilitas</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah menghilangkan hambatan fisik pada jalur, ruang kerja, fasilitas, dan kendali dengan melibatkan pekerja yang akan menggunakannya.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Jelaskan cara memetakan perjalanan pekerja dari pintu masuk hingga stasiun kerja, termasuk jalur evakuasi, toilet, ruang istirahat, penyimpanan, dan akses ke alat; nilai kebutuhan ruang putar, ruang bebas, jangkauan, dan ketinggian kendali pada situasi penggunaan nyata. Hubungkan aksesibilitas dengan alat yang sesuai ukuran tubuh, cara dan posisi kerja, serta pengendalian risiko ergonomi berdasarkan Permenaker RI No. 5/2018 [S1].</p>
+<h4>Poin bahasan</h4><p>Bahas permukaan jalur yang rata dan tidak licin, ambang pintu, lebar dan kesinambungan rute, ruang bebas untuk kursi roda atau alat bantu, posisi pegangan, letak sakelar, serta akses ke meja dan peralatan; evaluasi pula kebutuhan pekerja yang menggunakan tongkat, kruk, prostesis, atau alat bantu lain. Bedakan akses fisik dari akses terhadap tugas, dan jangan menganggap semua pekerja dengan keterbatasan mobilitas memiliki kebutuhan yang sama; akomodasi dapat mencakup perubahan tata letak, meja yang dapat diatur, pemindahan kendali, alat bantu, atau pembagian ulang tugas secara sukarela dan aman.</p>
+<h4>Definisi &amp; notasi</h4><p>Jalur akses ialah rute yang dapat dilalui untuk mencapai ruang dan fasilitas kerja, sedangkan ruang bebas ialah area yang tidak terhalang dan diperlukan untuk mendekati, menggunakan, atau berpindah dari suatu titik. Catat lebar jalur sebagai W, lebar hambatan sebagai O, jangkauan kendali sebagai R, dan ruang bebas sebagai C, semuanya dalam milimeter; nilai desain harus ditetapkan dengan mengacu pada ketentuan yang berlaku dan pengukuran alat bantu serta pengguna sasaran.</p>
+<h4>Rumus &amp; prosedur</h4><p>Telusuri rute bersama pekerja, ukur penyempitan dan ruang bebas, catat perubahan tinggi, permukaan, pintu, kemiringan, serta lokasi kendali, lalu tandai hambatan yang menghalangi perjalanan atau pelaksanaan tugas; evaluasi jalur keluar darurat secara terpisah agar akses harian tidak menjadi satu-satunya dasar keselamatan. Susun tindakan berdasarkan prioritas risiko, pasang atau pindahkan peralatan bila diperlukan, lalu uji rute dengan alat bantu yang digunakan pekerja dan periksa apakah semua fasilitas serta kendali dapat dicapai tanpa postur atau manuver yang tidak aman.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: jalur selebar 1.200 mm memiliki lemari yang menjorok 180 mm ke dalam, sehingga lebar bebas pada titik tersebut adalah 1.200 - 180 = 1.020 mm; nilai ini harus dibandingkan dengan kebutuhan pengguna dan ketentuan desain setempat sebelum dinyatakan memadai. Latihan: koridor 1.350 mm memiliki penghalang selebar 260 mm, berapa lebar bebas yang tersisa; kunci: 1.090 mm, yang masih harus diverifikasi terhadap kebutuhan akses aktual.</p>
+<h4>Batas Cakupan</h4><p>Contoh ukuran dalam subbab ini bukan standar minimum atau jaminan kepatuhan; desain harus diperiksa terhadap peraturan bangunan, keselamatan kerja, aksesibilitas, dan kondisi lokasi yang berlaku. Subbab ini juga tidak menggantikan penilaian individual, rencana evakuasi, atau konsultasi ahli bila perubahan struktur dan jalur keselamatan diperlukan.</p>
+<h4>Keterkaitan</h4><p>Koordinasikan ruang bebas dan kendali dengan pilihan dimensi stasiun kerja pada subbab A, serta jarak pandang dan tinggi sasaran pada subbab C agar akses tidak mengorbankan ergonomi tugas. Libatkan pekerja dalam penelusuran jalur dan uji perubahan sesuai subbab E, termasuk pengujian akses dalam keadaan rutin dan skenario darurat.</p>
+</details>
+<details>
+<summary><h3>E. Penglibatan Pekerja dalam Uji Coba dan Umpan Balik Desain</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini ialah membangun proses uji coba yang terencana, dapat ditelusuri, dan melibatkan keragaman pekerja sebelum perubahan desain diterapkan secara luas.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Jelaskan cara mengundang pekerja yang beragam untuk mencoba prototipe atau perubahan kerja, menyampaikan pengalaman tanpa tekanan, dan menilai dampaknya terhadap keselamatan, kenyamanan, serta penyelesaian tugas. Gunakan observasi postur, sudut tubuh, dan durasi untuk mendukung evaluasi yang sesuai, termasuk prinsip ISO 11226:2000 [S3], serta gunakan metode penilaian seperti RULA dan REBA hanya sesuai tujuan dan batasnya [S4] [S5].</p>
+<h4>Poin bahasan</h4><p>Uraikan persetujuan dan tujuan uji, pemilihan peserta yang mewakili variasi ukuran dan kebutuhan, tugas serta kondisi yang akan dicoba, kriteria berhenti, dan cara mengumpulkan masukan secara rahasia; pekerja harus diberi tahu bahwa umpan balik tidak dipakai sebagai penilaian kinerja. Bahas pencatatan waktu, postur, gaya, jangkauan, kesalahan, kebutuhan bantuan, keluhan, dan komentar bebas, lalu dokumentasikan perubahan desain, alasan keputusan, hasil uji ulang, serta isu yang belum terselesaikan.</p>
+<h4>Definisi &amp; notasi</h4><p>Uji coba desain ialah evaluasi terkendali atas solusi sebelum atau sesudah penerapan terbatas, sedangkan umpan balik ialah informasi pekerja tentang penggunaan, hambatan, dan dampak yang dialami; keduanya perlu dibedakan dari keputusan akhir pengelola. RULA menilai postur tubuh bagian atas dengan skor akhir 1-7 dan action level 1-4 [S4], sedangkan REBA menilai seluruh tubuh dengan skor akhir 1-15 [S5]; skor merupakan alat skrining risiko postur, bukan diagnosis kesehatan atau pengganti analisis tugas.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tetapkan tugas, peserta, durasi, indikator, metode observasi, dan cara memperoleh persetujuan; rekam kondisi awal, lakukan uji, catat postur dan komentar, lalu bandingkan hasil sebelum dan sesudah dengan kondisi tugas yang setara. Gunakan RULA atau REBA sesuai ruang lingkup metode masing-masing, pastikan penilai mengikuti prosedur skoring, lakukan tindakan bila hasil menunjukkan kebutuhan kajian, dan ulangi pengujian setelah perubahan; hindari membuat skor gabungan sendiri atau menyimpulkan risiko hanya dari satu pose sesaat.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: skor RULA pekerja pada kondisi awal adalah 6 dan setelah penataan alat menjadi 3, sehingga penurunan skor adalah 6 - 3 = 3 poin; hasil ini menunjukkan perubahan skor skrining, tetapi penerimaan desain tetap perlu mempertimbangkan tugas lengkap, masukan pekerja, dan penilaian lanjutan. Latihan: skor REBA berubah dari 9 menjadi 5 setelah uji ulang, berapa penurunannya; kunci: 4 poin, tanpa menganggapnya sebagai bukti tunggal bahwa seluruh risiko telah terkendali.</p>
+<h4>Batas Cakupan</h4><p>RULA dan REBA tidak mengukur seluruh faktor risiko, tidak mendiagnosis gangguan, dan tidak menggantikan pengukuran gaya, paparan kumulatif, penilaian lingkungan, atau kewajiban hukum. Uji coba tidak boleh memaksa pekerja melakukan tugas yang tidak aman, dan hasilnya perlu ditafsirkan dengan mempertimbangkan jumlah peserta, variasi tugas, serta keterbatasan pengamatan.</p>
+<h4>Keterkaitan</h4><p>Gunakan uji bersama untuk memeriksa rancangan stasiun kerja pada subbab A, akomodasi pekerja senior pada subbab B, kebutuhan visual pengguna bifokal pada subbab C, dan akses fisik pada subbab D. Tetapkan penanggung jawab, jadwal tindak lanjut, serta cara mengabarkan keputusan kepada peserta agar masukan berujung pada perbaikan yang dapat diverifikasi.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 17: Verifikasi Ergonomi melalui Simulasi Digital dan Mock-Up</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas verifikasi ergonomi fisik melalui simulasi CAD, penilaian postur, dan mock-up sebelum produksi. Hasil verifikasi mendukung keputusan desain, tetapi tidak menggantikan penilaian keselamatan, pengujian lapangan, atau pemenuhan ketentuan yang berlaku.</p>
+
+<details>
+<summary><h3>A. Penggunaan Manikin Antropometri Digital P5, P50, dan P95 pada CAD</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini memusatkan penggunaan persentil antropometri untuk memeriksa kesesuaian dimensi rancangan terhadap keragaman ukuran tubuh pengguna.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Uraikan cara memilih, menempatkan, dan menggunakan manikin digital P5, P50, serta P95 pada model CAD agar keputusan dimensi mempertimbangkan pengguna bertubuh kecil, median, dan besar; jelaskan bahwa persentil adalah posisi dalam distribusi data, bukan ukuran tubuh yang mewakili semua dimensi seseorang sekaligus [S2]. Tetapkan sumber data, kelompok pengguna, jenis kelamin, pakaian kerja, alas kaki, dan asumsi postur sebelum membangun model manikin.</p>
+<h4>Poin bahasan</h4><p>Bahas perbedaan ukuran dimensi tubuh, misalnya tinggi badan, tinggi siku, lebar bahu, panjang lengan, dan jangkauan fungsional, serta pemilihan dimensi yang sesuai dengan fungsi rancangan; satu manikin P95 tidak otomatis memiliki seluruh ukuran tubuh pada P95. Jelaskan pentingnya landmark antropometri, bidang acuan, satuan, toleransi pemodelan, pakaian pelindung, serta pencatatan versi basis data dan perangkat lunak.</p>
+<h4>Definisi &amp; notasi</h4><p>P5, P50, dan P95 masing-masing menandai persentil ke-5, ke-50, dan ke-95 untuk suatu ukuran dalam populasi yang ditetapkan; P50 adalah median, bukan nilai rata-rata semua dimensi. Gunakan simbol H untuk tinggi badan, E untuk tinggi siku, L untuk panjang anggota tubuh, dan R untuk jangkauan, dengan subskrip yang menyatakan persentil dan kondisi pengukuran, misalnya R<sub>P5</sub>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ambil definisi dan landmark yang relevan dari ISO 7250-1:2017, lalu cocokkan dengan basis data yang sesuai terhadap populasi sasaran; jangan mencampur data dari populasi atau protokol ukur yang tidak sebanding [S2]. Tempatkan manikin pada posisi kerja yang direncanakan, periksa dimensi antarmuka dan batas gerak, uji P5 serta P95 untuk kebutuhan jangkauan dan kelonggaran, kemudian catat dimensi, asumsi, hasil, dan revisi CAD.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk rancangan tinggi pegangan yang harus dapat dijangkau pengguna kecil, data proyek menunjukkan jangkauan berdiri P5 sebesar 1.820 mm dan jarak vertikal pegangan 1.760 mm; sisa jangkauan adalah 1.820 - 1.760 = 60 mm, sehingga pemeriksaan CAD menunjukkan pegangan masih berada dalam jangkauan statis berdasarkan data tersebut. Latihan: jika jarak pegangan dinaikkan menjadi 1.845 mm, berapa selisih terhadap jangkauan P5; kunci: pegangan melampaui jangkauan sebesar 25 mm.</p>
+<h4>Batas Cakupan</h4><p>Persentil hanya menjelaskan posisi dalam distribusi untuk variabel dan populasi tertentu, bukan peluang bahwa seluruh karakteristik tubuh seseorang serentak berada pada persentil yang sama. Simulasi manikin tidak mewakili sepenuhnya variasi gerak, kondisi kesehatan, pakaian aktual, perilaku pengguna, atau ketidakpastian data antropometri.</p>
+<h4>Keterkaitan</h4><p>Dimensi hasil pemodelan menjadi masukan untuk pemeriksaan jangkauan, clearance, dan garis pandang pada subbab B, serta ukuran acuan untuk membuat mock-up pada subbab C. Keputusan penerimaan akhir perlu mempertimbangkan hasil uji pakai, risiko postur, dan kriteria kelulusan yang dirumuskan pada subbab D dan E.</p>
+</details>
+
+<details>
+<summary><h3>B. Evaluasi Jangkauan, Clearance, dan Garis Pandang secara Virtual</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini mengarahkan pembaca untuk menguji keterjangkauan, ruang bebas, dan visibilitas dengan skenario kerja serta manikin yang terdokumentasi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Jelaskan cara menilai apakah pengguna dapat mencapai kendali, memiliki ruang bebas yang memadai, dan melihat area kerja tanpa hambatan atau postur yang tidak diinginkan; analisis harus mencakup variasi ukuran pengguna dan tugas yang relevan [S1][S2]. Hubungkan hasil virtual dengan cara dan posisi kerja, kesesuaian alat terhadap ukuran tubuh, serta pencahayaan kerja yang diwajibkan untuk dipertimbangkan dalam faktor ergonomi [S1].</p>
+<h4>Poin bahasan</h4><p>Bahas zona jangkauan normal dan maksimum, pendekatan jangkauan tangan, ruang bebas untuk lutut, paha, kaki, kepala, dan siku, serta kemungkinan benturan terhadap struktur; bedakan ruang gerak aktif dari ruang bebas geometris. Untuk garis pandang, catat titik sasaran, posisi mata, arah pandang, penghalang, pencahayaan, dan keadaan kerja seperti berdiri, duduk, membungkuk, atau menggunakan pelindung wajah.</p>
+<h4>Definisi &amp; notasi</h4><p>Jangkauan adalah jarak atau batas posisi yang dapat dicapai anggota tubuh dari postur acuan; clearance adalah jarak bebas antara tubuh atau lintasan gerak dengan struktur. Gunakan R untuk jarak jangkauan, C untuk clearance, theta untuk sudut pandang, dan E<sub>v</sub> untuk iluminansi dalam lux, serta nyatakan titik ukur dan postur yang digunakan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk pemeriksaan awal, hitung clearance sebagai jarak minimum antara permukaan tubuh atau selubung gerak dengan permukaan penghalang; nilai positif menunjukkan jarak bebas pada model, sedangkan nilai negatif menunjukkan penetrasi atau benturan. Simulasikan tiap tugas dengan beberapa manikin dan postur, periksa garis pandang dari titik mata ke sasaran, ukur pencahayaan sesuai kebutuhan, lalu verifikasi temuan penting melalui pengukuran fisik dan pengamatan kerja [S1][S2].</p>
+<h4>Contoh &amp; latihan</h4><p>Pada simulasi, jarak lintasan siku ke panel adalah 95 mm dan clearance minimum rancangan yang ditetapkan tim adalah 70 mm; margin clearance adalah 95 - 70 = 25 mm, sehingga pemeriksaan ini lolos terhadap kriteria internal tersebut. Latihan: jika lintasan tangan berjarak 62 mm dari penghalang dengan kriteria minimum yang sama, berapa kekurangannya; kunci: 70 - 62 = 8 mm.</p>
+<h4>Batas Cakupan</h4><p>Jarak dan garis pandang dari CAD tidak membuktikan bahwa pengguna dapat melakukan tugas dengan nyaman, aman, atau akurat dalam kondisi nyata; toleransi model, pakaian, gerak, dan variasi penglihatan dapat mengubah hasil. Nilai batas internal harus dibedakan dari persyaratan hukum atau standar, dan pencahayaan perlu diukur pada kondisi kerja, bukan hanya diperkirakan dari visualisasi.</p>
+<h4>Keterkaitan</h4><p>Masukan antropometri dari subbab A menentukan manikin, postur, dan ukuran yang perlu diperiksa, sedangkan temuan benturan atau hambatan menjadi daftar revisi untuk CAD dan mock-up. Subbab D melengkapi evaluasi teknis dengan persepsi ketidaknyamanan pengguna, sementara subbab E menggabungkan bukti tersebut dalam keputusan kelulusan.</p>
+</details>
+
+<details>
+<summary><h3>C. Pembuatan Prototipe Kardus atau Kayu Murah Sebelum Fabrikasi Baja</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas mock-up sederhana sebagai sarana menguji ukuran, urutan kerja, akses, dan kendala penggunaan sebelum fabrikasi logam.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Rancang proses pembuatan mock-up kardus atau kayu yang cukup akurat untuk mengevaluasi dimensi, posisi komponen, akses tangan, dan urutan tugas sebelum biaya fabrikasi baja dikeluarkan [S1][S2]. Tetapkan hal yang hendak diuji, tingkat kesetiaan bentuk, toleransi ukuran, kelompok pengguna, dan aturan keselamatan selama uji.</p>
+<h4>Poin bahasan</h4><p>Bahas penggunaan gambar berdimensi, skala 1:1 untuk antarmuka tubuh, penandaan permukaan sentuh, tepi, kendali, dan titik pengamatan, serta pencatatan bahan dan metode perakitan. Rencanakan uji secara bertahap: inspeksi dimensi, simulasi gerak tanpa beban, pelaksanaan tugas, pengamatan benturan atau jangkauan berlebih, lalu revisi dan pengukuran ulang.</p>
+<h4>Definisi &amp; notasi</h4><p>Mock-up adalah representasi fisik untuk memeriksa aspek tertentu dari rancangan; mock-up berdimensi penuh dapat menguji tata letak, tetapi tidak otomatis meniru kekuatan, massa, kekakuan, gesekan, suhu, atau sifat permukaan baja. Gunakan e untuk galat dimensi, D<sub>CAD</sub> untuk dimensi model, dan D<sub>M</sub> untuk dimensi mock-up, dengan satuan yang dicantumkan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung galat dimensi dengan e = D<sub>M</sub> - D<sub>CAD</sub> dan galat relatif dengan e dibagi D<sub>CAD</sub> lalu dikalikan 100 persen; tentukan toleransi penerimaan sebelum mock-up diukur. Bangun mock-up sesuai model, ukur antarmuka utama, uji tugas pada posisi yang direncanakan, catat masalah dan umpan balik, lalu perbarui model serta daftar perubahan sebelum fabrikasi.</p>
+<h4>Contoh &amp; latihan</h4><p>Dimensi bukaan pada CAD adalah 600 mm, sedangkan mock-up kayu terukur 594 mm; e = 594 - 600 = -6 mm dan galat relatif = (-6/600) x 100 = -1 persen, sehingga mock-up 6 mm lebih sempit daripada model. Latihan: bila panel CAD 800 mm dan mock-up 808 mm, berapa e dan galat relatif; kunci: +8 mm dan +1 persen.</p>
+<h4>Batas Cakupan</h4><p>Kardus dan kayu tidak membuktikan ketahanan struktur, kestabilan, keamanan terhadap tepi tajam, kinerja sambungan, atau kesesuaian proses fabrikasi baja. Uji mock-up harus dihentikan bila kondisi tidak aman, dan hasilnya hanya berlaku untuk bentuk, dimensi, serta kondisi uji yang dicatat.</p>
+<h4>Keterkaitan</h4><p>Temuan uji fisik digunakan untuk mengoreksi model dan menguji kembali jangkauan serta clearance dari subbab B; pengukuran antropometri pada subbab A membantu memilih konfigurasi uji. Setelah rancangan memenuhi kriteria uji pakai dan risiko, bukti mock-up masuk ke gerbang keputusan sebelum pengadaan massal pada subbab E.</p>
+</details>
+
+<details>
+<summary><h3>D. Pengukuran Uji Pakai dengan Kuesioner Ketidaknyamanan Tubuh</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menerangkan pengumpulan laporan ketidaknyamanan tubuh secara terstruktur dan pengaitannya dengan tugas serta postur yang diamati.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Susun uji pakai yang merekam lokasi, intensitas, waktu muncul, dan perubahan ketidaknyamanan agar rancangan dapat dibandingkan sebelum dan sesudah revisi [S1][S3]. Lengkapi kuesioner dengan pengamatan postur; postur statis yang ditahan lebih dari 4 detik perlu dinilai sesuai prinsip evaluasi postur statis ISO 11226:2000, termasuk sudut tubuh, kepala, lengan, dan waktu tahan maksimum [S3].</p>
+<h4>Poin bahasan</h4><p>Bahas persetujuan peserta, karakteristik tugas, durasi, jeda istirahat, kondisi lingkungan, pemetaan bagian tubuh, skala respons yang konsisten, dan perlindungan kerahasiaan data. Catat perbedaan antara laporan subjektif dan hasil observasi, serta gunakan RULA untuk penilaian postur anggota tubuh atas dan REBA untuk penilaian seluruh tubuh; jangan menafsirkan skor sebagai diagnosis medis [S4][S5].</p>
+<h4>Definisi &amp; notasi</h4><p>Ketidaknyamanan adalah laporan subjektif peserta tentang sensasi tidak nyaman pada lokasi dan waktu tertentu, sedangkan postur adalah konfigurasi segmen tubuh saat tugas dilakukan. Tetapkan skala lokal, misalnya 0 untuk tidak ada dan 10 untuk sangat kuat, dan simbol I untuk intensitas, t untuk waktu, serta L untuk lokasi tubuh.</p>
+<h4>Rumus &amp; prosedur</h4><p>Berikan kuesioner sebelum dan setelah tugas, catat I, t, L, serta konteks kerja, lalu bandingkan perubahan dengan metode penghitungan yang dinyatakan; nilai selisih intensitas dapat dihitung sebagai I<sub>akhir</sub> - I<sub>awal</sub>. Amati postur statis lebih dari 4 detik menurut kerangka ISO 11226:2000, lalu gunakan RULA dengan skor akhir 1-7 dan action level 1-4 atau REBA dengan skor akhir 1-15 untuk seluruh tubuh sesuai prosedur masing-masing [S3][S4][S5].</p>
+<h4>Contoh &amp; latihan</h4><p>Seorang peserta memberi nilai ketidaknyamanan bahu 3 dari 10 sebelum tugas dan 6 setelah tugas; perubahan intensitas adalah 6 - 3 = +3 poin, sehingga hasil menunjukkan kenaikan laporan ketidaknyamanan pada sesi tersebut. Latihan: bila nilai awal 5 dan nilai akhir 2, berapa perubahan; kunci: -3 poin, yaitu penurunan tiga poin.</p>
+<h4>Batas Cakupan</h4><p>Kuesioner tidak membuktikan sebab medis dan dapat dipengaruhi persepsi, urutan tugas, harapan peserta, kelelahan, serta kondisi pengujian; jangan menyimpulkan prevalensi populasi dari sampel kecil. Skor RULA atau REBA merupakan alat penyaringan risiko postur, bukan pengganti pemeriksaan klinis atau evaluasi menyeluruh terhadap semua faktor kerja [S3][S4][S5].</p>
+<h4>Keterkaitan</h4><p>Keluhan yang terpetakan menurut lokasi dan tugas dapat menunjukkan kebutuhan perubahan dimensi yang diuji pada mock-up, atau pemeriksaan ulang jangkauan dan clearance pada CAD. Hasil kuesioner, observasi postur, dan skor penyaringan menjadi salah satu bukti dalam keputusan kelulusan desain pada subbab E.</p>
+</details>
+
+<details>
+<summary><h3>E. Kriteria Kelulusan Desain Sebelum Pengadaan Peralatan Massal</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menyusun gerbang keputusan yang dapat diaudit sebelum rancangan diperbanyak atau peralatan dibeli dalam jumlah besar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Rumuskan kriteria kelulusan yang menggabungkan kesesuaian antropometri, hasil simulasi, pemeriksaan mock-up, umpan balik uji pakai, dan penutupan tindakan korektif sebelum pengadaan massal [S1][S2]. Pastikan pertimbangan cara dan posisi kerja, alat yang sesuai ukuran tubuh, pengangkatan beban, serta pencahayaan tercatat sebagai bagian evaluasi faktor ergonomi [S1].</p>
+<h4>Poin bahasan</h4><p>Bahas daftar periksa bertanggung jawab, sumber data dan revisi, kriteria lulus atau gagal, risiko tersisa, penyimpangan, bukti pengukuran, persetujuan pihak terkait, serta mekanisme pembukaan ulang keputusan saat rancangan berubah. Pisahkan persyaratan wajib, kriteria internal proyek, dan rekomendasi perbaikan; skor RULA 1-7 dengan action level 1-4 serta REBA 1-15 perlu ditafsirkan menurut prosedur dan konteks, bukan dijadikan satu-satunya ambang penerimaan [S4][S5].</p>
+<h4>Definisi &amp; notasi</h4><p>Gerbang kelulusan adalah keputusan terdokumentasi bahwa bukti yang dipersyaratkan telah diperiksa dan risiko tersisa diterima oleh pihak berwenang; status dapat berupa lulus, lulus bersyarat, atau gagal menurut aturan proyek. Gunakan n untuk jumlah kriteria, n<sub>lulus</sub> untuk jumlah kriteria yang lulus, dan P untuk persentase pemenuhan, dengan menyatakan kriteria kritis yang tidak boleh dikompensasikan oleh nilai rata-rata.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk ringkasan daftar periksa, hitung P = (n<sub>lulus</sub>/n) x 100 persen, tetapi tetapkan bahwa kriteria kritis tetap harus lulus secara individual agar nilai agregat tidak menutupi kegagalan keselamatan atau ergonomi. Verifikasi bukti dan versi rancangan, periksa hasil P5, P50, dan P95, tinjau tugas serta postur, tutup tindakan korektif, dokumentasikan risiko tersisa dan persetujuan, lalu ulangi gerbang bila perubahan mengubah antarmuka atau kondisi kerja.</p>
+<h4>Contoh &amp; latihan</h4><p>Daftar periksa proyek memiliki 12 kriteria dan 10 dinyatakan lulus; P = (10/12) x 100 = 83,33 persen, tetapi satu dari dua kriteria gagal adalah kriteria kritis, sehingga keputusan tetap gagal menurut aturan proyek. Latihan: dari 15 kriteria, 14 lulus dan tidak ada kriteria kritis yang gagal; berapa persentase pemenuhan; kunci: (14/15) x 100 = 93,33 persen.</p>
+<h4>Batas Cakupan</h4><p>Persentase daftar periksa bukan ambang hukum atau bukti bahwa seluruh bahaya telah dikendalikan; ambang penerimaan harus ditetapkan, disetujui, dan dibedakan dari ketentuan resmi yang berlaku. Kelulusan ergonomi tidak menggantikan persetujuan rekayasa, keselamatan mesin, kelayakan struktur, evaluasi risiko lain, atau pemeriksaan perubahan pemasok dan proses produksi.</p>
+<h4>Keterkaitan</h4><p>Keputusan akhir menggunakan keluaran manikin dan CAD dari subbab A, evaluasi virtual dari subbab B, mock-up dari subbab C, serta kuesioner dan penilaian postur dari subbab D. Catatan kelulusan menjadi dasar pengadaan dan acuan untuk memeriksa kembali desain saat produk nyata berbeda dari prototipe.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 18: Studi Kasus Terpadu Desain Ulang Stasiun Kerja Industri</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyajikan lima studi kasus hipotetis untuk merancang, menilai, dan membandingkan stasiun kerja industri dengan perhatian pada postur, antropometri, dan risiko ergonomi fisik. Nilai contoh merupakan data pembelajaran, bukan pengganti pengukuran lapangan atau penilaian tenaga ahli.</p>
+
+<details>
+<summary><h3>A. Studi Kasus: Meja Perakitan Elektronik Duduk-Berdiri dengan Risiko RULA Tinggi</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini adalah penyesuaian meja dan jangkauan untuk mengurangi postur tidak netral selama perakitan presisi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengidentifikasi penyebab skor RULA tinggi pada perakitan duduk-berdiri dan menyusun alternatif desain yang dapat diuji. Pengukuran dimensi tubuh serta penilaian cara dan posisi kerja merujuk pada prinsip [S1] dan [S2].</p>
+<h4>Poin bahasan</h4><p>Amati tinggi meja, tinggi kursi, penopang kaki, jarak komponen, sudut bahu, pergelangan tangan, dan kestabilan benda kerja pada kedua mode kerja. Bedakan kebutuhan operator persentil kecil dan besar, lalu tentukan rentang penyetelan berdasarkan ukuran tubuh pekerja yang relevan, bukan satu ukuran rata-rata.</p>
+<h4>Definisi &amp; notasi</h4><p>Tinggi kerja ialah jarak vertikal dari lantai ke permukaan tempat pekerjaan dilakukan; jangkauan fungsional ialah jarak yang dapat dicapai tanpa kehilangan postur netral. RULA menilai postur tubuh bagian atas dengan skor akhir 1 sampai 7 dan action level 1 sampai 4, sedangkan angka sudut bahu dan pergelangan dicatat sebagai data observasi [S4].</p>
+<h4>Rumus &amp; prosedur</h4><p>Ukur tinggi siku berdiri dan duduk, tinggi permukaan kerja, serta jarak komponen yang paling sering digunakan; catat sisi tubuh, durasi, frekuensi, dan gaya. Rekam siklus kerja, pilih postur yang paling berisiko secara representatif, beri skor RULA memakai lembar tabel resmi, kemudian uji meja, kursi, dan penempatan alat sebelum penilaian ulang.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: tinggi siku berdiri operator 104 cm dan meja tetap 96 cm, sehingga permukaan berada 8 cm di bawah siku; pengamatan menunjukkan bahu terangkat dan skor RULA 6. Meja yang disetel ke 102 cm mengurangi selisih menjadi 2 cm; uji ulang menghasilkan skor 3, yang menunjukkan kebutuhan pemeriksaan lebih lanjut tetapi bukan jaminan bebas risiko. Latihan: tinggi siku duduk 72 cm dan meja 78 cm; berapa selisih meja terhadap siku? Kunci: meja 6 cm lebih tinggi.</p>
+<h4>Batas Cakupan</h4><p>Contoh tidak menetapkan tinggi meja universal karena kebutuhan berubah menurut tugas, alas kaki, kursi, benda kerja, dan karakteristik pekerja. Penilaian RULA harus memakai prosedur dan tabel yang sesuai, bukan mengubah sudut menjadi skor dengan rumus buatan.</p>
+<h4>Keterkaitan</h4><p>Temuan jangkauan dan postur dapat dibandingkan dengan kasus inspeksi visual pada subbab B, sedangkan pengendalian skor sebelum-sesudah dibahas pada subbab E. Ketentuan faktor ergonomi, kesesuaian alat dengan ukuran tubuh, dan pencahayaan mengacu pada [S1].</p>
+</details>
+
+<details>
+<summary><h3>B. Studi Kasus: Stasiun Inspeksi Kualitas Visual dengan Leher Menunduk</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini adalah penataan objek, bidang pandang, dan pencahayaan untuk mengurangi fleksi leher saat inspeksi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menelusuri penyebab leher menunduk dan mengusulkan perubahan posisi benda, kursi, atau alat bantu visual. Penilaian postur statis dan pencahayaan mempertimbangkan [S3] serta [S1].</p>
+<h4>Poin bahasan</h4><p>Catat sudut leher, jarak mata ke objek, durasi tatapan, tinggi meja, kebutuhan akomodasi visual, dan adanya silau atau bayangan. Periksa apakah inspeksi dapat dilakukan dengan memiringkan produk atau memakai dudukan, pembesar, maupun kamera, tanpa memindahkan beban ke bahu dan pergelangan.</p>
+<h4>Definisi &amp; notasi</h4><p>Fleksi leher adalah pembengkokan kepala ke depan relatif terhadap posisi netral yang ditetapkan dalam protokol pengamatan. ISO 11226 membahas evaluasi postur statis yang dipertahankan lebih dari 4 detik, sudut tubuh, kepala, dan lengan, serta maximum holding time [S3].</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan pengukuran sudut yang konsisten terhadap acuan anatomis dan dokumentasikan durasi postur, frekuensi pemulihan, serta variasi tugas; bandingkan hasil dengan kriteria standar yang berlaku. Ukur iluminansi pada bidang tugas dengan alat terkalibrasi, catat satuan lux dan titik ukur, lalu verifikasi persyaratan tempat kerja yang relevan menurut [S1].</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: leher pekerja terfleksi 32 derajat selama 18 detik pada setiap pemeriksaan, dan pengamatan menemukan 20 pemeriksaan per jam; total waktu postur tersebut ialah 20 x 18 = 360 detik atau 6 menit per jam. Setelah produk dimiringkan, sudut terukur menjadi 15 derajat, tetapi durasi tetap perlu dievaluasi menurut [S3]. Latihan: iluminansi terukur 420 lux dan nilai acuan proyek 500 lux; berapa kekurangannya? Kunci: 80 lux.</p>
+<h4>Batas Cakupan</h4><p>Contoh sudut dan durasi bukan ambang keselamatan universal; keputusan memerlukan rujukan kriteria yang tepat, variasi populasi, dan pemeriksaan tugas secara menyeluruh. Nilai iluminansi contoh adalah sasaran proyek, bukan kutipan angka wajib dari peraturan.</p>
+<h4>Keterkaitan</h4><p>Penataan bidang kerja berhubungan dengan jangkauan perakitan pada subbab A serta orientasi layar pada subbab D. Bila perubahan postur memengaruhi lengan atau batang tubuh, dokumentasikan dampaknya dan pertimbangkan penilaian seluruh tubuh dengan REBA [S5].</p>
+</details>
+
+<details>
+<summary><h3>C. Studi Kasus: Area Pengoperasian Mesin Bubut dan Perkakas Tangan Berulang</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini adalah koordinasi area mesin dan perkakas berulang dengan memperhatikan postur, gaya, dan pemindahan benda.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memetakan urutan kerja operator bubut dan menemukan paparan postur atau gaya yang perlu dikurangi. Analisis menghubungkan cara kerja, alat sesuai ukuran tubuh, dan pengangkatan beban dengan [S1], serta penilaian seluruh tubuh dengan [S5].</p>
+<h4>Poin bahasan</h4><p>Amati pemuatan benda, pengoperasian kontrol, penggunaan kunci cekam, pengukuran produk, dan pemindahan hasil; catat frekuensi, berat, jarak, tinggi, genggaman, serta kebutuhan memutar batang tubuh. Tempatkan perkakas yang sering digunakan dalam jangkauan fungsional dan evaluasi apakah penyangga benda atau alat bantu dapat mengurangi gaya manual.</p>
+<h4>Definisi &amp; notasi</h4><p>Siklus ialah rangkaian aktivitas berulang dari satu titik awal kerja sampai titik awal berikutnya; frekuensi dapat dinyatakan dalam siklus per menit atau per jam. REBA menilai postur seluruh tubuh dan menghasilkan skor akhir 1 sampai 15 dengan tingkat tindakan menurut prosedurnya [S5].</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung jumlah pengulangan sebagai jumlah siklus dikalikan tindakan relevan per siklus, lalu konfirmasi dengan pengamatan durasi dan variasi kerja. Petakan postur batang tubuh, leher, tungkai, lengan, pergelangan, beban, genggaman, dan aktivitas; gunakan lembar REBA resmi untuk memperoleh skor, lalu uji perubahan tinggi penyangga dan lokasi alat.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: operator melakukan 7 siklus per menit dan menggunakan perkakas tangan 3 kali pada setiap siklus; jumlah penggunaan perkakas ialah 7 x 3 = 21 kali per menit. Pemetaan awal menemukan skor REBA 10 saat menjangkau kunci cekam; setelah kunci ditempatkan dekat titik operasi dan diverifikasi lewat observasi, skor contoh menjadi 6, dengan kebutuhan menilai tugas lain tetap berlaku. Latihan: 5 siklus per menit dengan 4 penggunaan alat per siklus menghasilkan berapa penggunaan per menit? Kunci: 20.</p>
+<h4>Batas Cakupan</h4><p>Frekuensi sederhana tidak menggantikan penilaian gaya, durasi, getaran, bahaya mesin, atau risiko keselamatan proses. Skor REBA adalah hasil penggunaan tabel dan prosedur, bukan angka yang dapat disimpulkan dari jumlah pengulangan saja.</p>
+<h4>Keterkaitan</h4><p>Data perubahan skor dapat disusun dengan metode perbandingan pada subbab E, sementara kebutuhan variasi postur dapat dibandingkan dengan stasiun kendali pada subbab D. Kepatuhan terhadap keselamatan mesin tetap menjadi persyaratan terpisah dari perbaikan ergonomi.</p>
+</details>
+
+<details>
+<summary><h3>D. Studi Kasus: Ruang Kontrol Operator dengan Tata Letak Multi-Monitor</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini adalah penempatan monitor dan kontrol agar kebutuhan visual tidak memicu rotasi leher atau jangkauan berulang.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyusun tata letak multi-monitor berdasarkan frekuensi pandang, sudut pandang, jarak, dan dimensi tubuh operator. Evaluasi postur kepala dan lengan yang dipertahankan merujuk pada [S3], dengan pengukuran tubuh menurut [S2].</p>
+<h4>Poin bahasan</h4><p>Kelompokkan monitor menurut prioritas informasi dan waktu pandang; tempatkan layar yang paling sering dilihat di area utama, kemudian periksa rotasi kepala, tinggi layar, jarak pandang, pantulan, serta akses ke kontrol. Sediakan rentang penyetelan kursi, meja, dan layar untuk variasi tinggi tubuh, serta dokumentasikan iluminansi pada bidang kerja sesuai kebutuhan [S1].</p>
+<h4>Definisi &amp; notasi</h4><p>Sudut pandang horizontal adalah sudut antara arah pandang utama dan arah pandang ke sasaran; jarak pandang merupakan jarak mata ke bidang layar. Landmark dan definisi pengukuran antropometri yang konsisten membantu menerjemahkan ukuran tubuh menjadi dimensi desain [S2].</p>
+<h4>Rumus &amp; prosedur</h4><p>Ukur jarak mata ke setiap layar dan sudut kepala terhadap posisi netral pada tugas yang representatif; catat waktu pandang dan lama postur statis lebih dari 4 detik menurut konteks evaluasi [S3]. Atur layar utama terlebih dahulu, susun layar sekunder menurut prioritas penggunaan, lalu uji kontrol, silau, keterbacaan, dan kebebasan gerak bersama operator.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: monitor utama berada tepat di depan operator, sedangkan layar alarm berada 35 derajat ke samping; operator memandang alarm 12 kali per jam selama 10 detik tiap kali, sehingga total waktu pandang ke samping ialah 120 detik per jam. Memindahkan alarm ke posisi 20 derajat mengurangi sudut sebesar 15 derajat; perubahan ini perlu diuji terhadap tugas nyata, bukan dianggap sebagai batas aman universal. Latihan: dua monitor dipisahkan oleh sudut 28 derajat, lalu layar kedua dipindah sehingga sudutnya 18 derajat; berapa pengurangan sudut? Kunci: 10 derajat.</p>
+<h4>Batas Cakupan</h4><p>Contoh tidak menetapkan sudut pandang yang sesuai untuk semua operator, ukuran layar, atau jenis tugas, dan tidak menggantikan evaluasi penglihatan maupun kebutuhan aksesibilitas. Rekomendasi harus divalidasi pada kondisi kerja aktual, termasuk pencahayaan, pantulan, dan pergantian operator.</p>
+<h4>Keterkaitan</h4><p>Prinsip pengaturan bidang pandang berkaitan dengan inspeksi visual pada subbab B, sedangkan rentang dimensi tubuh mengacu pada subbab A dan [S2]. Skor postur sebelum-sesudah dari berbagai stasiun dapat dirangkum dengan batas interpretasi pada subbab E.</p>
+</details>
+
+<details>
+<summary><h3>E. Analisis Perbandingan Skor Postur Sebelum dan Sesudah Redesain</h3></summary>
+<p><strong>Catatan:</strong> Fokus subbab ini adalah membaca perubahan skor secara transparan tanpa menyamakan skala RULA dan REBA atau mengklaim sebab-akibat tanpa verifikasi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung perubahan skor sebelum dan sesudah redesain, menyampaikan makna praktisnya, dan mencatat keterbatasan pengukuran. RULA menggunakan skor akhir 1 sampai 7 dan action level 1 sampai 4 [S4], sedangkan REBA memakai skor akhir 1 sampai 15 untuk seluruh tubuh [S5].</p>
+<h4>Poin bahasan</h4><p>Bandingkan tugas, pekerja, sisi tubuh, waktu pengamatan, kondisi produksi, alat penilai, dan aturan pemilihan postur; dokumentasikan apakah faktor gaya, aktivitas, atau genggaman berubah. Sajikan skor mentah dan selisih pada skala masing-masing, sertakan action level atau kategori sesuai metode, lalu rencanakan verifikasi setelah desain digunakan.</p>
+<h4>Definisi &amp; notasi</h4><p>Skor awal dilambangkan S<sub>awal</sub>, skor setelah redesain S<sub>akhir</sub>, dan perubahan skor Delta S = S<sub>awal</sub> - S<sub>akhir</sub>; nilai positif menunjukkan skor numerik menurun. Persentase perubahan = (Delta S / S<sub>awal</sub>) x 100 persen, tetapi persentase tersebut bukan ukuran langsung penurunan cedera atau besaran risiko klinis.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ambil skor dengan metode yang sama pada tugas dan kondisi sebanding, hitung Delta S serta persentase perubahan, lalu laporkan skala dan action level secara terpisah. Ulangi pengamatan pada beberapa siklus dan operator yang relevan; gunakan RULA untuk fokus tubuh bagian atas [S4] atau REBA untuk cakupan seluruh tubuh [S5], bukan membandingkan angka kedua skala secara langsung.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: skor RULA turun dari 6 menjadi 3, sehingga Delta S = 6 - 3 = 3 dan persentase perubahan = (3 / 6) x 100 = 50 persen; hasil tetap harus ditafsirkan menurut action level RULA, kondisi pengamatan, dan kebutuhan tindak lanjut. Latihan: skor REBA turun dari 9 menjadi 6; hitung Delta S dan persentase perubahan. Kunci: Delta S = 3 dan persentase perubahan = (3 / 9) x 100 = 33,3 persen.</p>
+<h4>Batas Cakupan</h4><p>Skor adalah alat skrining postur dan tidak dengan sendirinya membuktikan diagnosis, penyebab gangguan, atau keberhasilan keselamatan jangka panjang. Skor RULA dan REBA tidak boleh dirata-ratakan atau ditafsirkan seolah-olah memiliki satu skala bersama.</p>
+<h4>Keterkaitan</h4><p>Data pengukuran, observasi tugas, dan perubahan desain dari subbab A sampai D menjadi masukan analisis, sedangkan pemeriksaan standar tetap memerlukan metode yang tepat. Rekomendasi akhir perlu mencakup penyesuaian desain, pelatihan, pemantauan, dan kepatuhan pada faktor ergonomi serta pencahayaan menurut [S1].</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 19: Tata Kelola, Standar Pemeliharaan, dan Audit Ergonomi Fisik</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menutup Buku 66 dengan tata kelola audit desain tempat kerja fisik, pemeliharaan penyetelan workstation, pelatihan penyesuaian operator, dokumentasi tindak lanjut, dan spesifikasi ergonomi pengadaan mesin baru, tanpa mencakup program ergonomi kognitif (milik Buku 68) maupun manajemen beban angkat-angkut manual (milik Buku 67).</p>
+  <details>
+  <summary><h3>A. Penyusunan Daftar Periksa Audit Desain Tempat Kerja Mengacu Permenaker 5/2018</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menyusun instrumen audit berkala untuk memverifikasi kesesuaian dimensi stasiun kerja terhadap regulasi nasional.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menyusun daftar periksa audit ergonomi fisik yang operasional berdasarkan ketentuan faktor ergonomi pada [S1] serta definisi dimensi tubuh [S2].</p>
+  <h4>Poin bahasan</h4><p>Pengelompokan item audit (tinggi kerja, ruang kaki, jangkauan, kursi, pencahayaan tugas, dan postur kerja); kriteria lulus/tidak lulus yang terukur berbasis milimeter, sudut sendi, dan lux.</p>
+  <h4>Definisi &amp; notasi</h4><p><em>Audit kepatuhan</em> adalah verifikasi sistematis stasiun kerja terhadap batas standar; <em>C</em> = persentase kepatuhan = (item memenuhi / total item relevan) × 100%; <em>h<sub>k</sub></em> = tinggi permukaan kerja (cm).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan area audit; ukur tinggi meja, ruang lutut, dan iluminansi menggunakan meteran dan lux meter; beri skor 1 (memenuhi) atau 0 (tidak memenuhi) pada setiap butir; hitung <em>C</em> dan kategorikan prioritas tindak lanjut.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dari 25 butir audit pada lini pengemasan, 19 butir memenuhi standar sehingga <em>C</em> = (19/25) × 100% = 76,0%, memerlukan perbaikan segera pada 6 butir non-konformitas. Latihan: sebuah sel las memiliki 20 butir audit dengan 17 butir memenuhi; hitung nilai <em>C</em>. Kunci: (17/20) × 100% = 85,0%.</p>
+  <h4>Batas Cakupan</h4><p>Daftar periksa hanya menilai atribut fisik dan tata letak workstation; tidak menilai beban kerja mental atau prosedur angkat-angkut MMH.</p>
+  <h4>Keterkaitan</h4><p>Merangkum kriteria dimensi dari Bab 4 hingga Bab 11 dan skor postur dari Bab 12 hingga Bab 14 untuk keperluan inspeksi rutin.</p>
+  </details>
+  <details>
+  <summary><h3>B. Standar Penyetelan Ulang Kursi dan Meja pada Pergantian Shift</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah prosedur cepat penyesuaian workstation bersama agar sesuai ukuran tubuh setiap operator baru.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menetapkan prosedur baku penyetelan ulang kursi, tinggi meja sit-stand, dan sandaran kaki saat pergantian shift sesuai prinsip [S1] dan antropometri [S2].</p>
+  <h4>Poin bahasan</h4><p>Label skala ketinggian berwarna/numerik pada rangka meja dan tuas kursi; urutan penyetelan mulai dari tinggi popliteal, sandaran lumbal, hingga tinggi siku sejajar permukaan kerja.</p>
+  <h4>Definisi &amp; notasi</h4><p><em>t<sub>setup</sub></em> = waktu penyetelan ulang stasiun kerja (detik); <em>h<sub>pop</sub></em> = tinggi popliteal operator (cm); toleransi deviasi sudut lutut 90° ± 5°.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tempelkan kartu panduan visual di samping meja; operator shift berikutnya mengatur tinggi kursi hingga telapak kaki menapak datar, mengunci sudut siku sekitar 90°, lalu mencatat kesesuaian pada lembar periksa shift.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika 3 operator per hari berganti shift dan tiap penyetelan memerlukan 90 detik, total waktu setup per stasiun adalah 3 × 90 = 270 detik (4,5 menit/hari). Latihan: untuk 8 stasiun kerja dengan 2 pergantian shift dan waktu setup 75 detik per pergantian, hitung total menit per hari. Kunci: 8 × 2 × 75 = 1.200 detik = 20,0 menit/hari.</p>
+  <h4>Batas Cakupan</h4><p>Berlaku untuk workstation adjustable yang dipakai bergantian; tidak membahas redesign struktural meja tetap.</p>
+  <h4>Keterkaitan</h4><p>Mengoperasionalkan rekomendasi rentang penyesuaian Bab 2, Bab 7, dan Bab 8 ke dalam rutinitas lantai produksi.</p>
+  </details>
+  <details>
+  <summary><h3>C. Program Pelatihan Singkat Penyesuaian Workstation bagi Operator Baru</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah kurikulum mikro 15 menit agar operator mampu mengenali postur netral dan menyetel peralatannya sendiri.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Merancang modul pelatihan praktis tentang postur netral dan penyetelan kursi/meja berdasarkan ketentuan ergonomi [S1] serta kriteria postur statis [S3].</p>
+  <h4>Poin bahasan</h4><p>Pengenalan tanda dini ketidaknyamanan bahu, leher, dan punggung bawah; demonstrasi langsung penyetelan tuas kursi, posisi monitor, dan penempatan wadah part dalam zona nyaman.</p>
+  <h4>Definisi &amp; notasi</h4><p><em>Skor retensi</em> adalah persentase peserta yang lulus uji praktik penyetelan benar; target kelulusan minimal 90% peserta baru sebelum penempatan mandiri.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun modul 15 menit (5 menit teori postur, 10 menit praktik langsung di stasiun kerja); evaluasi dengan daftar cek 5 langkah penyetelan; jadwalkan penyegaran tahunan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dari 40 operator baru yang dilatih, 37 orang berhasil menyetel seluruh 5 parameter dalam waktu di bawah 2 menit, sehingga tingkat kelulusan = (37/40) × 100% = 92,5%. Latihan: jika 24 dari 30 peserta lulus evaluasi praktik, hitung persentase kelulusan. Kunci: (24/30) × 100% = 80,0% (belum mencapai target 90%).</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada pelatihan fisik penyetelan workstation; tidak mencakup pelatihan klinis penanganan gangguan muskuloskeletal.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi standar penyetelan pada Subbab B dengan peningkatan kompetensi langsung pengguna workstation.</p>
+  </details>
+  <details>
+  <summary><h3>D. Dokumentasi Hasil Audit dan Tindak Lanjut Perbaikan Berkelanjutan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah sistem pencatatan temuan audit, penetapan penanggung jawab, dan verifikasi pasca-perbaikan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Membangun alur dokumentasi temuan audit ergonomi fisik serta pelacakan penutupan tindakan korektif berdasarkan prioritas risiko [S4] dan [S5].</p>
+  <h4>Poin bahasan</h4><p>Format log tindakan korektif (temuan, foto sebelum, skor RULA/REBA awal, target tenggat, PIC, foto sesudah, skor ulang); siklus PDCA triwulanan untuk mengevaluasi efektivitas perubahan.</p>
+  <h4>Definisi &amp; notasi</h4><p><em>Tingkat penutupan tepat waktu</em> (<em>OTP</em>) = (tindakan selesai sebelum tenggat / total tindakan jatuh tempo) × 100%; <em>ΔRULA</em> = selisih skor sebelum dan sesudah perbaikan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Rekam setiap temuan dengan ID unik; prioritaskan skor RULA 7 atau REBA 11–15 untuk tenggat 14 hari; lakukan audit ulang setelah perbaikan fisik selesai sebelum mengubah status menjadi tertutup.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: suatu stasiun inspeksi menurunkan skor RULA dari 6 menjadi 3 (ΔRULA = 3) dan 14 dari 16 tindakan jatuh tempo selesai tepat waktu, sehingga <em>OTP</em> = (14/16) × 100% = 87,5%. Latihan: dari 12 tindakan jatuh tempo, 9 selesai tepat waktu; hitung <em>OTP</em>. Kunci: (9/12) × 100% = 75,0%.</p>
+  <h4>Batas Cakupan</h4><p>Mencakup dokumentasi administratif tindakan ergonomi fisik; bukan sistem pelaporan kecelakaan kerja medis lengkap.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan hasil studi kasus redesain Bab 18 dan skor metode Bab 13–14 ke siklus perbaikan berkelanjutan pabrik.</p>
+  </details>
+  <details>
+  <summary><h3>E. Integrasi Ergonomi Fisik ke dalam Spesifikasi Pembelian Mesin Baru</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah pencegahan masalah ergonomi sejak tahap tender dan pembelian peralatan baru.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menyusun klausul spesifikasi ergonomi fisik dalam dokumen pengadaan mesin baru mengacu pada rentang antropometri [S2] dan standar postur kerja [S3].</p>
+  <h4>Poin bahasan</h4><p>Persyaratan rentang tinggi kerja adjustable, ruang bebas lutut dan kaki, aksesibilitas panel kontrol, serta keharusan uji coba Factory Acceptance Test (FAT) menggunakan perwakilan operator pria P95 dan wanita P5.</p>
+  <h4>Definisi &amp; notasi</h4><p><em>Biaya koreksi retrofit</em> (<em>C<sub>ret</sub></em>) = biaya modifikasi setelah instalasi; <em>rasio efisiensi</em> = <em>C<sub>ret</sub></em> / biaya integrasi desain awal (<em>C<sub>des</sub></em>).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cantumkan dimensi batas minimum-maksimum dari data antropometri target di dokumen RFQ; minta gambar CAD vendor untuk ditinjau dengan manikin P5/P95; jadwalkan verifikasi FAT sebelum mesin dikirim ke pabrik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menambah rentang penyesuaian tinggi meja pada tahap desain awal membutuhkan biaya Rp2.500.000, sedangkan retrofit setelah instalasi memerlukan Rp12.500.000; rasio efisiensi = 12.500.000 / 2.500.000 = 5,0 kali lebih hemat jika dirancang sejak awal. Latihan: jika <em>C<sub>des</sub></em> = Rp4.000.000 dan <em>C<sub>ret</sub></em> = Rp16.000.000, hitung rasio efisiensinya. Kunci: 16.000.000 / 4.000.000 = 4,0 kali.</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada spesifikasi ergonomi fisik dan tata letak mesin; tidak membahas klausul hukum kontrak atau evaluasi keandalan mesin.</p>
+  <h4>Keterkaitan</h4><p>Menutup seluruh alur Buku 66 dengan memastikan hasil simulasi Bab 17 diterapkan secara preventif pada pengadaan aset masa depan.</p>
+  </details>
 </details>
