@@ -164,7 +164,7 @@
   <summary><h3>D. Korelasi Silang dan Kovariansi Silang Dua Proses</h3></summary>
   <p><strong>Catatan:</strong> Verifikasi konsep dan notasi untuk Korelasi Silang dan Kovariansi Silang Dua Proses.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memperluas konsep momen hasil kali dan kovariansi dari satu proses ke dua proses. Tegaskan bahwa urutan proses dan waktu perlu dicatat agar notasi silang tidak tertukar.</p>
+  <h4>Tujuan</h4><p>Memperluas konsep momen hasil kali dan kovariansi dari satu proses ke dua proses. Tegaskan bahwa urutan proses dan waktu patut diperhatikan agar notasi silang tidak tertukar.</p>
   <h4>Poin bahasan</h4><p>Bahas dua proses pada domain waktu yang sesuai, momen hasil kali silang, pemusatan dengan rata-rata masing-masing, dan hubungan pertukaran proses-waktu untuk proses real.</p>
   <h4>Definisi &amp; notasi</h4><p>Untuk proses real $X(t)$ dan $Y(t)$, definisikan $R_{XY}(t_1,t_2)=\mathbb{E}[X(t_1)Y(t_2)]$ dan $C_{XY}(t_1,t_2)=\mathbb{E}[(X(t_1)-\mu_X(t_1))(Y(t_2)-\mu_Y(t_2))]$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan $C_{XY}(t_1,t_2)=R_{XY}(t_1,t_2)-\mu_X(t_1)\mu_Y(t_2)$. Untuk proses real, $R_{XY}(t_1,t_2)=R_{YX}(t_2,t_1)$ dan $C_{XY}(t_1,t_2)=C_{YX}(t_2,t_1)$.</p>
@@ -631,7 +631,7 @@
   <h4>Tujuan</h4><p>Subbab ini menunjukkan bahwa pengacakan fase siklus dapat menghasilkan proses WSS pada tingkat orde luas, serta menjelaskan asumsi fase seragam yang diperlukan dan batas kesimpulan yang dapat ditarik.</p>
   <h4>Poin bahasan</h4><p>Ambil pergeseran acak $U$ yang seragam pada satu periode dan independen dari proses asal. Tinjau proses tergeser, lalu integralkan momen kondisional atas fase untuk memperoleh rerata konstan dan autokorelasi yang hanya bergantung pada lag.</p>
   <h4>Definisi &amp; notasi</h4><p>Misalkan $U\sim\mathrm{Unif}[0,T)$ independen dari $X$, dan definisikan $Y(t)=X(t+U)$. Jika $X$ WSCS berperiode $T$, maka pengacakan fase merata-ratakan posisi dalam siklus.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Dengan momen hingga, $E[Y(t)]=T^{-1}\int_0^T m_X(t+u)\,du$ konstan terhadap $t$. Selain itu, $R_Y(t,t+\tau)=T^{-1}\int_0^T R_X(t+u,t+u+\tau)\,du$, yang tidak bergantung pada $t$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Dengan momen hingga, $E[Y(t)]=T^{-1}\int_0^T m_X(t+u)\,du$ konstan terhadap $t$. Di samping itu, $R_Y(t,t+\tau)=T^{-1}\int_0^T R_X(t+u,t+u+\tau)\,du$, yang tidak bergantung pada $t$.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk $X(t)=\cos(\omega t)$ dan $T=2\pi/\omega$, ambil $U$ seragam pada $[0,T)$. Tunjukkan bahwa $E[Y(t)]=0$ dan $R_Y(t,t+\tau)=\tfrac12\cos(\omega\tau)$, sehingga $Y$ WSS. Ambil $\omega=1$ dan $\tau=\pi/3$; maka $E[Y(t)]=0$ dan $R_Y(t,t+\tau)=1/4$, sedangkan variansnya $1/2$, sehingga $Y$ WSS.</p>
   <h4>Batas Cakupan</h4><p>Hasilnya menyangkut stasioneritas orde luas setelah fase acak ditambahkan; tidak menyatakan bahwa proses asal telah WSS atau bahwa proses hasilnya stasioner ketat. Fase harus seragam dan independen.</p>
   <h4>Keterkaitan</h4><p>Teknik ini memanfaatkan periodisitas rerata dan autokorelasi pada subbab B. Hasil WSS yang diperoleh menjadi pembanding bagi proses berinkremen stasioner, yang tidak harus mempunyai momen absolut konstan.</p>
