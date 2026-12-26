@@ -143,7 +143,7 @@
   <h4>Poin bahasan</h4><p>Pergeseran pusat muatan positif–negatif di dalam molekul isolator; peran ketidakseragaman medan luar; perbedaan respons terhadap medan seragam vs tak seragam.</p>
   <h4>Definisi &amp; notasi</h4><p>p [C·m] momen dipol molekuler; gradien medan ∇|E| yang menyebabkan gaya neto F_net ≠ 0 pada dipol dalam medan tak seragam.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pada isolator di dekat muatan +q, muatan negatif atom bergeser sedikit lebih dekat ke +q dibanding muatan positifnya; karena gaya berbanding terbalik r², tarikan lebih kuat daripada tolakan sehingga timbul gaya neto menuju +q.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dalam medan seragam, gaya tarik pada ujung − dan gaya tolak pada ujung + dipol saling meniadakan (F_net = 0). Namun pada jarak r dari batang bermuatan, ujung lebih dekat merasakan medan lebih kuat sehingga potongan kertas tipis tertarik menempel. Latihan: jelaskan mengapa aliran air tipis melengkung ke arah sisir bermuatan baik positif maupun negatif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dalam medan seragam, gaya tarik pada ujung − dan gaya tolak pada ujung + dipol saling meniadakan (F_net = 0). Namun pada jarak r dari batang bermuatan, ujung lebih dekat merasakan medan lebih kuat sehingga potongan kertas tipis tertarik menempel. Contoh numerik: dipol terinduksi p = 1,0×10⁻¹² C·m pada jarak r = 5 cm dari muatan titik q = +10 nC mengalami gaya tarik F ≈ 2 k_e q p/r³ = 1,44×10⁻⁶ N. Latihan: jelaskan mengapa aliran air tipis melengkung ke arah sisir bermuatan baik positif maupun negatif.</p>
   <h4>Batas Cakupan</h4><p>Tidak menurunkan permitivitas relatif ε_r atau vektor polarisasi P (dibahas di rumpun Elektromagnetisme dalam Bahan Dielektrik dan Magnetik).</p>
   <h4>Keterkaitan</h4><p>Menjawab teka-teki tarik-menarik benda netral pada Bab 1A sekaligus memperkenalkan gagasan dipol sebelum Bab 10. <em>Sumber:</em> Griffiths (2024, Bab 4.1); Ling, Sanny, &amp; Moebs (2016, Bab 5.2).</p>
   <h4>Kesalahan umum</h4><p>Menggunakan F = qE pada aliran air netral seolah molekul air memiliki muatan bersih total.</p>
@@ -346,7 +346,7 @@
   <h4>Poin bahasan</h4><p>Proyeksi kosinus–sinus pada segitiga siku-siku geometri; penggunaan fungsi atan2(F_y, F_x) untuk menentukan sudut kuadran yang benar; sintesis kembali ke magnitudo.</p>
   <h4>Definisi &amp; notasi</h4><p>F_x = F cos θ_x; F_y = F sin θ_x (di 2D); sudut arah θ = atan2(F_y, F_x) untuk menjaga ketepatan kuadran.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah aman: (1) gambar vektor gaya dari titik uji, (2) tentukan tanda tiap komponen dari kuadran gambar, (3) gunakan atan2(F_y, F_x) saat kembali ke bentuk sudut.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dua muatan q = +50 nC pada (±15 cm, 0) mendorong muatan uji q₀ di (0, 20 cm). Jarak sisi miring r = 25 cm, masing-masing gaya 7,19 × 10⁻⁴ N; komponen x saling meniadakan dan komponen y = 2 × (7,19×10⁻⁴)(0,20/0,25) = 1,150 × 10⁻³ N ke arah +y. Latihan: hitung vektor hasil bila satu muatan sumber diubah menjadi −50 nC.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dua muatan q = +50 nC pada (±15 cm, 0) mendorong muatan uji q₀ = +100 nC di (0, 20 cm). Jarak sisi miring r = 25 cm, masing-masing gaya 7,19 × 10⁻⁴ N; komponen x saling meniadakan dan komponen y = 2 × (7,19×10⁻⁴)(0,20/0,25) = 1,150 × 10⁻³ N ke arah +y. Latihan: hitung vektor hasil bila satu muatan sumber diubah menjadi −50 nC.</p>
   <h4>Batas Cakupan</h4><p>Dibatasi pada muatan titik diskret hingga tiga dimensi.</p>
   <h4>Keterkaitan</h4><p>Mengembangkan notasi Bab 5A menjadi prosedur hitung rutin pada konfigurasi simetri Bab 7 dan Bab 9. <em>Sumber:</em> Ling, Sanny, &amp; Moebs (2016, Bab 5.3).</p>
   <h4>Kesalahan umum</h4><p>Menggunakan fungsi arctan(F_y/F_x) biasa untuk vektor di kuadran II atau III sehingga sudut meleset 180°.</p>
@@ -359,7 +359,7 @@
   <h4>Poin bahasan</h4><p>Definisi variabel dan elemen diferensial pada koordinat silindris serta sferis; kriteria pemilihan sistem koordinat berdasarkan bentuk objek bermuatan; sifat berubah arahnya vektor satuan lokal.</p>
   <h4>Definisi &amp; notasi</h4><p>Silindris: (s, φ, z) dengan elemen panjang ds, s dφ, dz; Sferis: (r, θ, φ) dengan elemen volume r² sin θ dr dθ dφ.</p>
   <h4>Rumus &amp; prosedur</h4><p>Panduan memilih sistem: gunakan silindris untuk kawat lurus, cincin, cakram, atau tabung; gunakan sferis untuk kulit bola, bola pejal, atau dipol di titik asal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada sumbu z sebuah cincin bermuatan berjari-jari R, komponen radial ŝ setiap pasangan elemen yang berlawanan (φ dan φ + π) langsung saling meniadakan, menyisakan hanya komponen ẑ. Latihan: tuliskan vektor posisi r dan r′ dalam koordinat silindris untuk kawat sepanjang sumbu z.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada sumbu z sebuah cincin bermuatan berjari-jari R, komponen radial ŝ setiap pasangan elemen yang berlawanan (φ dan φ + π) langsung saling meniadakan, menyisakan hanya komponen ẑ. Contoh numerik: pada sumbu z cincin jari-jari R = 5 cm bermuatan Q = 4 nC di z = 12 cm (jarak miring s = 13 cm), integral silindris langsung menghasilkan E_z = k_e Q z/s³ = 1963,60 N/C. Latihan: tuliskan vektor posisi r dan r′ dalam koordinat silindris untuk kawat sepanjang sumbu z.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas kalkulus tensor umum atau koordinat kurvilinier ortogonal arbitrer.</p>
   <h4>Keterkaitan</h4><p>Menjadi jembatan matematis langsung menuju integrasi kontinu pada Bab 12–15. <em>Sumber:</em> Griffiths (2024, Bab 1.4).</p>
   <h4>Kesalahan umum</h4><p>Memperlakukan vektor satuan r̂ atau ŝ sebagai konstan saat dikeluarkan dari tanda integral terhadap sudut φ atau θ.</p>
@@ -372,7 +372,7 @@
   <h4>Poin bahasan</h4><p>Struktur larik posisi dan muatan; pencegahan singularitas gaya diri i = j; uji kekekalan aksi-reaksi Σ F_i = 0 sebagai pemeriksaan otomatis bebas bug.</p>
   <h4>Definisi &amp; notasi</h4><p>Array posisi R_i (N×3), muatan Q_i (N), dan ambang tolok ukur ε_zero untuk mencegah pembagian dengan nol.</p>
   <h4>Rumus &amp; prosedur</h4><p>Algoritma: loop seluruh sumber i ≠ j, hitung d = r_j − r_i, norm = ||d||, akumulasi F += k_e * Q_i * Q_j * d / norm**3. Verifikasi hukum ketiga Σ_i F_i = 0.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk tiga muatan +2 nC di (0,0), −3 nC di (0,1; 0), dan +4 nC di (0; 0,1) m, pemeriksaan vektor menunjukkan jumlah seluruh gaya internal Σ F_i = (0, 0, 0) N hingga ketelitian mesin 10⁻¹⁶ N. Latihan: perluas skrip untuk empat muatan pada sudut bujur sangkar sisi a.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk tiga muatan +2 nC di (0,0), −3 nC di (0,1; 0), dan +4 nC di (0; 0,1) m, gaya interaksi pasangan pertama (+2 nC dan −3 nC pada jarak 0,10 m) bernilai F₁₂ = 5,39×10⁻⁶ N saling tarik, dan pemeriksaan vektor menunjukkan jumlah seluruh gaya internal Σ F_i = (0, 0, 0) N hingga ketelitian mesin 10⁻¹⁶ N. Latihan: perluas skrip untuk empat muatan pada sudut bujur sangkar sisi a.</p>
   <h4>Batas Cakupan</h4><p>Dibatasi pada verifikasi N kecil (N ≤ 100); simulasi N-body cepat (Barnes–Hut, FMM) berada di luar buku ini.</p>
   <h4>Keterkaitan</h4><p>Memperkenalkan kebiasaan verifikasi komputasional sebelum masuk ke bab pengujian presisi dan medan listrik. <em>Sumber:</em> Griffiths (2024, Bab 2.1); Ling, Sanny, &amp; Moebs (2016, Bab 5.3).</p>
   <h4>Kesalahan umum</h4><p>Lupa mengecualikan kasus i = j sehingga muncul galat pembagian dengan nol (gaya diri).</p>
@@ -660,7 +660,7 @@
   <h4>Poin bahasan</h4><p>Susunan kvadrupol linear netral (+q, −2q, +q); ekspansi binomial orde kedua pada jarak z ≫ a; perbandingan laju peluruhan monopol, dipol, dan kvadrupol.</p>
   <h4>Definisi &amp; notasi</h4><p>Kvadrupol linear: +q di z = +a, −2q di z = 0, +q di z = −a; momen kvadrupol Q_zz ∝ 2qa².</p>
   <h4>Rumus &amp; prosedur</h4><p>Ekspansi binomial untuk z ≫ a: (1 ∓ a/z)⁻² = 1 ± 2a/z + 3a²/z² + …; suku 1/z² dan 1/z³ keduanya saling meniadakan sehingga suku pertama yang bertahan adalah 6k_e q a² / z⁴.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk q = 1 nC dan a = 1 mm, di z = 10 cm (z/a = 100), medan kvadrupol hanya 5,39 × 10⁻³ N/C—jauh lebih lemah dibanding satu muatan titik (899 N/C) atau dipol (18,0 N/C) pada jarak sama. Latihan: bandingkan faktor peluruhan saat jarak digandakan untuk monopol (1/4), dipol (1/8), dan kvadrupol (1/16).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk q = 1 nC dan a = 1 mm, di z = 10 cm (z/a = 100), medan kvadrupol hanya 0,539 N/C—jauh lebih lemah dibanding satu muatan titik (899 N/C) atau dipol (18,0 N/C) pada jarak sama. Latihan: bandingkan faktor peluruhan saat jarak digandakan untuk monopol (1/4), dipol (1/8), dan kvadrupol (1/16).</p>
   <h4>Batas Cakupan</h4><p>Hanya membahas kasus linear sepanjang sumbu z; ekspansi tensor multipol 3D penuh dibahas di tingkat pascasarjana.</p>
   <h4>Keterkaitan</h4><p>Memperlihatkan hierarki peluruhan 1/r² (monopol), 1/r³ (dipol Bab 10), dan 1/r⁴ (kvadrupol). <em>Sumber:</em> Griffiths (2024, Bab 3.4); Jackson (1999, Bab 4.1).</p>
   <h4>Kesalahan umum</h4><p>Menyimpulkan medan di luar sistem bermuatan neto nol pasti tepat bernilai nol di semua jarak berhingga.</p>
@@ -767,7 +767,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Selesaikan persamaan garis medan dy/dx = E_y(x,y)/E_x(x,y) dalam bidang 2D; verifikasi bahwa solusi memenuhi dr/ds ∥ E dan arah panah selalu menunjuk dari potensial tinggi ke potensial rendah.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: untuk medan seragam E = E₀ x̂, dy/dx = 0 menghasilkan garis lurus sejajar sumbu-x. Latihan: turunkan persamaan keluarga garis medan untuk muatan titik 2D dengan E_y/E_x = y/x sehingga diperoleh garis radial y = mx.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas representasi permukaan ekuipotensial (diserahkan ke Buku 20). Diasumsikan medan statis di ruang hampa tanpa arus induksi.</p>
-  <h4>Keterkaitan</h4><p>Memakai definisi medan vektor E(r) dari Bab 7 dan menjadi dasar aturan gambar konfigurasi banyak muatan pada Subbab 11.B–11.E. <em>Sumber:</em> Purcell &amp; Morin (2013, ed. 3 SI); Ling, Sanny, &amp; Moebs (2016, OpenStax Vol. 2).</p>
+  <h4>Keterkaitan</h4><p>Memakai definisi medan vektor E(r) dari Bab 8B dan Bab 9A dan menjadi dasar aturan gambar konfigurasi banyak muatan pada Subbab 11.B–11.E. <em>Sumber:</em> Purcell &amp; Morin (2013, Bab 1.12); Ling, Sanny, &amp; Moebs (2016, Bab 5.6).</p>
   <h4>Kesalahan umum</h4><p>Menganggap garis medan adalah lintasan gerak nyata elektron atau proton yang dilepaskan dengan kecepatan awal bukan nol.</p>
   </details>
   <details>
@@ -780,7 +780,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Tetapkan skala proporsional (mis. 8 garis per 1 nC); gambar garis keluar secara simetris dari +q dan masuk ke −q; bandingkan jarak antar-garis di radius r₁ dan r₂ untuk menaksir |E(r₂)|/|E(r₁)| = (r₁/r₂)² dalam 3D.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: muatan +3 nC dan −1 nC; bila −1 nC menerima 8 garis, maka +3 nC memancarkan 24 garis sehingga 16 garis menuju tak hingga. Latihan: pada gambar 3D, jika jarak radial dua garis melebar 3 kali lipat, berapa kali lipat |E| melemah?</p>
   <h4>Batas Cakupan</h4><p>Skala N garis hanya berupa konvensi visualisasi; tidak mengaitkannya langsung dengan fluks listrik integral ∮E·dA (dibahas pada Bab 17 dan Buku 19).</p>
-  <h4>Keterkaitan</h4><p>Menjadi landasan visualisasi pola dipol, kuadrupol, dan dua muatan sejenis pada Subbab 11.D. <em>Sumber:</em> Purcell &amp; Morin (2013, ed. 3 SI); Griffiths (2024, ed. 5); Ling, Sanny, &amp; Moebs (2016, OpenStax Vol. 2).</p>
+  <h4>Keterkaitan</h4><p>Menjadi landasan visualisasi pola dipol, kuadrupol, dan dua muatan sejenis pada Subbab 11.D. <em>Sumber:</em> Purcell &amp; Morin (2013, Bab 1.12); Griffiths (2024, Bab 2.1.2); Ling, Sanny, &amp; Moebs (2016, Bab 5.6).</p>
   <h4>Kesalahan umum</h4><p>Menggunakan hukum peluruhan 1/r² pada diagram 2D datar secara keliru; pada bidang 2D sejati kerapatan garis radial meluruh sebagai 1/r.</p>
   </details>
   <details>
@@ -793,7 +793,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Gunakan bukti kontradiksi: andaikan dua garis berpotongan di P, maka terdapat dua vektor singgung berbeda untuk E(P), bertentangan dengan hasil superposisi vektor tunggal; untuk loop tertutup, ∮E·dl > 0 sepanjang arah garis medan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: mengaudit sketsa medan dua muatan positif yang memperlihatkan dua garis bersilangan di dekat titik tengah; perbaiki dengan menampakkan kurva divergen menuju titik pelana. Latihan: jelaskan mengapa medan listrik akibat magnet berubah (induksi) dikecualikan dari aturan ini.</p>
   <h4>Batas Cakupan</h4><p>Tidak menurunkan hukum Faraday ∂B/∂t maupun persamaan Maxwell lengkap (diserahkan ke rumpun Elektrodinamika Klasik).</p>
-  <h4>Keterkaitan</h4><p>Menguatkan konsistensi medan superposisi dari Bab 8 dan menyiapkan transisi ke sifat konservatif potensial di Buku 20. <em>Sumber:</em> Purcell &amp; Morin (2013, ed. 3 SI); Griffiths (2024, ed. 5); Ling, Sanny, &amp; Moebs (2016, OpenStax Vol. 2).</p>
+  <h4>Keterkaitan</h4><p>Menguatkan konsistensi medan superposisi dari Bab 9B dan menyiapkan transisi ke sifat konservatif potensial di Buku 20. <em>Sumber:</em> Purcell &amp; Morin (2013, Bab 1.12); Griffiths (2024, Bab 2.1.2); Ling, Sanny, &amp; Moebs (2016, Bab 5.6).</p>
   <h4>Kesalahan umum</h4><p>Mengira garis medan yang bertemu di titik nol medan (E = 0) merupakan perpotongan yang sah; titik nol medan justru tidak dilewati garis medan.</p>
   </details>
   <details>
@@ -806,7 +806,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Hitung E(x) = 0 sepanjang sumbu penghubung untuk menemukan posisi titik nol; gambar asimtot medan dekat di sekitar tiap muatan sebagai radial; sambungkan kurva secara mulus mengikuti arah dipol di daerah tengah dan medan neto di jauh.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: pada pasangan +4 nC di x = 0 dan −1 nC di x = 6 cm, E(x)=0 saat 4/x² = 1/(x−6)² → x = 12 cm (6 cm di kanan −1 nC). Latihan: tentukan posisi titik nol pasangan +9 nC dan +1 nC yang terpisah 8 cm.</p>
   <h4>Batas Cakupan</h4><p>Perhitungan lokasi titik nol difokuskan pada sumbu 1D; analisis stabilitas Earnshaw dan potensial pelana 3D dirujuk ke Buku 20.</p>
-  <h4>Keterkaitan</h4><p>Memperluas visualisasi medan dipol Bab 10 menjadi analisis topologi multi-muatan sebelum memasuki distribusi kontinu Bab 12. <em>Sumber:</em> Purcell &amp; Morin (2013, ed. 3 SI); Griffiths (2024, ed. 5); Ling, Sanny, &amp; Moebs (2016, OpenStax Vol. 2).</p>
+  <h4>Keterkaitan</h4><p>Memperluas visualisasi medan dipol Bab 10 menjadi analisis topologi multi-muatan sebelum memasuki distribusi kontinu Bab 12. <em>Sumber:</em> Purcell &amp; Morin (2013, Bab 1.12); Griffiths (2024, Bab 2.1.2); Ling, Sanny, &amp; Moebs (2016, Bab 5.6).</p>
   <h4>Kesalahan umum</h4><p>Mencari titik nol medan di antara dua muatan berlawanan tanda; di ruas penghubung, kedua komponen medan searah sehingga tidak pernah saling meniadakan.</p>
   </details>
   <details>
@@ -819,7 +819,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Lakukan ekspansi deret Taylor komponen E(x,y) di sekitar (0,0) hingga orde pertama; selesaikan dy/dx = −y/(2x) untuk memperoleh kurva hiperbola lokal y²|x| = konstan; cocokkan perilaku jauh dengan Q_neto.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: untuk dua muatan +q di x = ±a, di sepanjang sumbu-y medan selalu menjauhi titik asal sehingga sumbu-y berperan sebagai garis pemisah kiri-kanan. Latihan: sketsakan separatrix bagi sistem +4q dan −q beserta fraksi garis yang berakhir di tak hingga (3/4).</p>
   <h4>Batas Cakupan</h4><p>Ekspansi multipol umum derajat tinggi (oktupol dst.) tidak dibahas di sini; dibatasi pada intuisi monopol vs dipol.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan aturan kerapatan garis (11.B) dengan metode pendekatan medan jauh Bab 10 dan menyiapkan pembaca memahami medan kontinu Bab 12. <em>Sumber:</em> Purcell &amp; Morin (2013, ed. 3 SI); Griffiths (2024, ed. 5); Ling, Sanny, &amp; Moebs (2016, OpenStax Vol. 2).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan aturan kerapatan garis (11.B) dengan metode pendekatan medan jauh Bab 10 dan menyiapkan pembaca memahami medan kontinu Bab 12. <em>Sumber:</em> Purcell &amp; Morin (2013, Bab 1.12); Griffiths (2024, Bab 2.1.2); Ling, Sanny, &amp; Moebs (2016, Bab 5.6).</p>
   <h4>Kesalahan umum</h4><p>Menyimpulkan bahwa E = 0 di titik nol berarti medan di sekitarnya otomatis lemah seragam; arah medan berubah tajam melintasi titik pelana.</p>
   </details>
   <details>
@@ -832,7 +832,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Tetapkan titik awal melingkar pada radius r₀ = 0,05 d di sekitar muatan positif; lakukan iterasi maju dengan RK2 hingga |r − r_j| < r_cut atau |r| > R_max; lakukan verifikasi tidak ada garis yang bersilangan dan simetri kiri-kanan terjaga.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: dua muatan ±1 nC pada (±1 m, 0) dengan Δs = 0,01 m; bandingkan galat penutupan loop antara Euler dan RK2 pada sumbu simetri y = 0. Latihan: rancang kriteria adaptasi Δs agar garis tajam di sekitar titik pelana tetap halus.</p>
   <h4>Batas Cakupan</h4><p>Bukan manual pemrograman Python atau matplotlib lengkap; fokus pada logika numerik fisika dan validasi bentuk medan.</p>
-  <h4>Keterkaitan</h4><p>Menjadi jembatan langsung menuju verifikasi numerik Bab 18 serta memperkaya tafsir garis medan dari Subbab 11.A–11.E. <em>Sumber:</em> Griffiths (2024, ed. 5); Purcell &amp; Morin (2013, ed. 3 SI).</p>
+  <h4>Keterkaitan</h4><p>Menjadi jembatan langsung menuju verifikasi numerik Bab 18 serta memperkaya tafsir garis medan dari Subbab 11.A–11.E. <em>Sumber:</em> Griffiths (2024, Bab 2.1.2); Purcell &amp; Morin (2013, Bab 1.12).</p>
   <h4>Kesalahan umum</h4><p>Melangkah dengan vektor r_{n+1} = r_n + Δt·E(r_n) tanpa normalisasi sehingga langkah menjadi raksasa di dekat muatan dan melompat melewati garis benar.</p>
   </details>
 </details>
@@ -852,7 +852,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Identifikasi dimensi efektif benda (kawat tipis 1D, pelat/kulit tipis 2D, bola/silinder pejal 3D); tuliskan fungsi rapat sesuai koordinat; integralkan pada domain geometri untuk memverifikasi nilai Q.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: batang 1,2 m dengan λ(x) = (3 nC/m²)·x dari x = 0 hingga 1,2 m memiliki Q = ∫₀^{1,2} 3x dx = 2,16 nC. Latihan: hitung Q bola berjari-jari R dengan ρ(r) = ρ₀(1 − r/R).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas polarisasi dielektrik terikat (ρ_b, σ_b) yang menjadi cakupan rumpun Bahan Dielektrik dan Magnetik.</p>
-  <h4>Keterkaitan</h4><p>Memperluas diskretisasi muatan Bab 1 dan Bab 8 menjadi bentuk kontinu untuk Bab 13–15. <em>Sumber:</em> Griffiths (2024, ed. 5); Purcell &amp; Morin (2013, ed. 3 SI); NIST CODATA (2022).</p>
+  <h4>Keterkaitan</h4><p>Memperluas diskretisasi muatan Bab 1, Bab 7, dan Bab 9 menjadi bentuk kontinu untuk Bab 13–15. <em>Sumber:</em> Griffiths (2024, Bab 2.1.4); Purcell &amp; Morin (2013, Bab 1.13); NIST CODATA (2022).</p>
   <h4>Kesalahan umum</h4><p>Menganggap λ, σ, atau ρ selalu bernilai konstan sehingga langsung mengalikan rapat dengan panjang/luas/volume pada distribusi tak seragam.</p>
   </details>
   <details>
@@ -863,9 +863,9 @@
   <h4>Poin bahasan</h4><p>Prinsip superposisi dalam limit Δq → dq; vektor posisi sumber r′ dan titik pengamatan r; vektor separasi r − r′; pemisahan besar |r − r′| dan arah (r − r′)/|r − r′|.</p>
   <h4>Definisi &amp; notasi</h4><p>dE = (1/(4πε₀))·(dq/|r−r′|²)·(r−r′)/|r−r′|; E(r) = (1/(4πε₀))∫[(r−r′)/|r−r′|³] dq(r′) [N/C]; satuan k_e = 8,9875517862×10⁹ N·m²/C² (CODATA 2022).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pilih sistem koordinat sesuai geometri; tulis vektor r dan r′ dalam basis Kartesian tetap (x̂, ŷ, ẑ); substitusi dq sesuai λ/σ/ρ; bentuk tiga integral skalar terpisah untuk komponen E_x, E_y, E_z.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: susun integral vektor E(0,0,z) untuk batang sepanjang sumbu-x dari −L/2 ke L/2 dengan rapat λ₀. Latihan: tuliskan vektor r − r′ dan dq untuk busur lingkaran berjari-jari R dalam koordinat polar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: batang sepanjang sumbu-x (λ₀ = 2 nC/m) dipotong segmen Δx = 1 cm (dq = 0,02 nC) di x′ = 5 cm; pada titik (0, 0, 10 cm), sumbangan vertikalnya ΔE_z = k_e dq z/(x′²+z²)^{3/2} = 12,86 N/C. Latihan: tuliskan vektor r − r′ dan dq untuk busur lingkaran berjari-jari R dalam koordinat polar.</p>
   <h4>Batas Cakupan</h4><p>Hanya berlaku untuk muatan statis; efek retardasi waktu t_r = t − |r−r′|/c diserahkan ke rumpun Elektrodinamika Klasik.</p>
-  <h4>Keterkaitan</h4><p>Merupakan generalisasi langsung hukum Coulomb vektor Bab 7–8 ke bentuk integral yang dipakai penuh di Bab 13–15. <em>Sumber:</em> Griffiths (2024, ed. 5); Purcell &amp; Morin (2013, ed. 3 SI); NIST CODATA (2022).</p>
+  <h4>Keterkaitan</h4><p>Merupakan generalisasi langsung hukum Coulomb vektor Bab 5 ke bentuk integral yang dipakai penuh di Bab 13–15. <em>Sumber:</em> Griffiths (2024, Bab 2.1.4); Purcell &amp; Morin (2013, Bab 1.13); NIST CODATA (2022).</p>
   <h4>Kesalahan umum</h4><p>Mengintegralkan vektor satuan berubah (seperti r̂′ atau θ̂′ pada koordinat silinder/polar) seolah-olah konstan di luar tanda integral.</p>
   </details>
   <details>
@@ -876,9 +876,9 @@
   <h4>Poin bahasan</h4><p>Elemen Kartesian (dx, dy, dz); elemen silinder (dr, r dφ, dz); elemen bola (dr, r dθ, r sinθ dφ); konversi vektor satuan basis lokal ke basis Kartesian tetap sebelum integrasi.</p>
   <h4>Definisi &amp; notasi</h4><p>Kartesian: dV = dx dy dz; Silinder: dA_s = r dφ dz, dV = r dr dφ dz; Bola: dA_r = r² sinθ dθ dφ, dV = r² sinθ dr dθ dφ; sudut polar θ ∈ [0, π] dan azimut φ ∈ [0, 2π].</p>
   <h4>Rumus &amp; prosedur</h4><p>Amati simetri geometri sumber; tetapkan sumbu-z sepanjang sumbu simetri; nyatakan faktor metrik (r atau r² sinθ) sebelum menulis batas integrasi; ubah vektor sumber ke (x̂, ŷ, ẑ) tetap.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: menghitung luas kulit bola dengan ∬R² sinθ dθ dφ = 4πR² untuk memverifikasi faktor sinθ. Latihan: tuliskan dA dan vektor r′ pada cakram miring berjari-jari R di bidang xy.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk bola berjari-jari R = 5 cm, evaluasi integral ∬R² sinθ dθ dφ = 4π(0,05)² = 0,031416 m² (314,16 cm²), memverifikasi faktor Jacobian sinθ. Latihan: tuliskan dA dan vektor r′ pada cakram miring berjari-jari R di bidang xy.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada geometri euklides 3D dasar; tidak membahas metrik non-euklides atau koordinat elipsoidal umum.</p>
-  <h4>Keterkaitan</h4><p>Menyediakan perangkat teknis wajib bagi seluruh derivasi Bab 13 (garis), Bab 14 (permukaan), dan Bab 15 (volume). <em>Sumber:</em> Griffiths (2024, ed. 5); Purcell &amp; Morin (2013, ed. 3 SI); NIST CODATA (2022).</p>
+  <h4>Keterkaitan</h4><p>Menyediakan perangkat teknis wajib bagi seluruh derivasi Bab 13 (garis), Bab 14 (permukaan), dan Bab 15 (volume). <em>Sumber:</em> Griffiths (2024, Bab 2.1.4); Purcell &amp; Morin (2013, Bab 1.13); NIST CODATA (2022).</p>
   <h4>Kesalahan umum</h4><p>Lupa menyertakan faktor r pada dA = r dr dφ (cakram) atau faktor sinθ pada dV = r² sinθ dr dθ dφ (bola).</p>
   </details>
   <details>
@@ -891,7 +891,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Pasangkan setiap elemen dq pada posisi r′ dengan elemen simetrisnya; bandingkan komponen paralel dan tegak lurus sumbu simetri; pastikan distribusi rapat juga genap/simetris sebelum mencoret komponen.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: batang simetris [−L/2, L/2] bermuatan tak seragam λ(x′) = λ₀(x′/L) bersifat ganjil sehingga E_x tidak nol di titik sumbu tengah. Latihan: uji simetri cincin bermuatan λ(φ) = λ₀ cos φ di pusat cincin.</p>
   <h4>Batas Cakupan</h4><p>Analisis simetri integral di sini melengkapi, bukan menggantikan, penerapan permukaan Gaussian di Buku 19.</p>
-  <h4>Keterkaitan</h4><p>Memangkas beban aljabar pada derivasi Bab 13–15 dan mencegah kekeliruan asumsi simetri. <em>Sumber:</em> Griffiths (2024, ed. 5); Purcell &amp; Morin (2013, ed. 3 SI); NIST CODATA (2022).</p>
+  <h4>Keterkaitan</h4><p>Memangkas beban aljabar pada derivasi Bab 13–15 dan mencegah kekeliruan asumsi simetri. <em>Sumber:</em> Griffiths (2024, Bab 2.1.4); Purcell &amp; Morin (2013, Bab 1.13); NIST CODATA (2022).</p>
   <h4>Kesalahan umum</h4><p>Mencoret komponen lateral hanya berdasarkan bentuk geometri benda padahal fungsi rapat muatannya tidak simetris (mis. setengah positif, setengah negatif).</p>
   </details>
   <details>
@@ -902,9 +902,9 @@
   <h4>Poin bahasan</h4><p>Prinsip bahwa setiap distribusi muatan terbatas berjarak r ≫ L harus menyatu ke medan muatan titik E ≈ k_e Q/r²; pemeriksaan paritas saat membalik tanda z → −z; pemeriksaan perilaku di batas ekstrem (L→∞, R→0, R→∞).</p>
   <h4>Definisi &amp; notasi</h4><p>Limit jauh: lim_{r→∞} r² E(r) = k_e Q r̂; paritas z: E_z(−z) = −E_z(z) untuk distribusi datar di bidang xy; dimensi hasil wajib [E] = M L T⁻³ I⁻¹ = N/C.</p>
   <h4>Rumus &amp; prosedur</h4><p>Evaluasi satuan setiap konstanta dan variabel; substitusikan z → −z untuk mengecek pembalikan arah; ambil ekspansi Taylor orde terendah untuk R/z ≪ 1 atau z/R ≪ 1; cocokkan dengan hasil fisis yang diketahui.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: mengecek E_ring = k_e Q z/(z²+R²)^{3/2} → saat z ≫ R menjadi k_e Q/z² dan saat z = 0 menjadi 0. Latihan: lakukan uji dimensi dan limit L→∞ pada medan kawat lurus hingga.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: cincin Q = 5 nC, R = 6 cm pada z = 10R = 60 cm menghasilkan E_ring = 122,98 N/C, sedangkan pendekatan muatan titik E_pt = k_e Q/z² = 124,83 N/C (galat relatif 1,48%). Latihan: lakukan uji dimensi dan limit L→∞ pada medan kawat lurus hingga.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada verifikasi analitis rumus tertutup; perbandingan terhadap kuadratur numerik penuh dibahas di Bab 18.</p>
-  <h4>Keterkaitan</h4><p>Menjadi daftar periksa mutu yang digunakan berulang pada Bab 13, 14, dan 15. <em>Sumber:</em> Griffiths (2024, ed. 5); Purcell &amp; Morin (2013, ed. 3 SI); NIST CODATA (2022).</p>
+  <h4>Keterkaitan</h4><p>Menjadi daftar periksa mutu yang digunakan berulang pada Bab 13, 14, dan 15. <em>Sumber:</em> Griffiths (2024, Bab 2.1.4); Purcell &amp; Morin (2013, Bab 1.13); NIST CODATA (2022).</p>
   <h4>Kesalahan umum</h4><p>Langsung menerima hasil integral tanpa menguji tanda vektor untuk z < 0 sehingga arah medan salah membalik.</p>
   </details>
 </details>
@@ -922,9 +922,9 @@
   <h4>Poin bahasan</h4><p>Batang lurus tipis berpanjang L dengan rapat seragam λ = Q/L; titik pengamatan berjarak tegak lurus z dari garis batang; variabel sudut α₁ dan α₂ dari garis tegak lurus ke kedua ujung batang.</p>
   <h4>Definisi &amp; notasi</h4><p>E_⊥ = (k_e λ/z)(sin α₂ − sin α₁); E_∥ = (k_e λ/z)(cos α₂ − cos α₁) [N/C]; kasus simetris tengah (α₂ = −α₁ = α): E_⊥ = (2 k_e λ/z)·L/√(L²+4z²), E_∥ = 0; ε₀ = 8,8541878188×10⁻¹² F/m.</p>
   <h4>Rumus &amp; prosedur</h4><p>Substitusi x′ = z tan α dan dx′ = z sec²α dα; integralkan cos α dα untuk E_⊥ dan sin α dα untuk E_∥ dari α₁ hingga α₂; evaluasi limit z ≫ L untuk memverifikasi E → k_e Q/z².</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh (terhitung Python): batang L = 20 cm, λ = 2 nC/m, titik bisektor z = 10 cm → E_fin = 2·k_e·λ·(0,10)/(0,10·√(0,04+0,04)) = 254,21 N/C. Latihan: hitung komponen E_⊥ dan E_∥ pada titik sejajar salah satu ujung batang berjarak z = 10 cm.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh (terhitung Python): batang L = 20 cm, λ = 2 nC/m, titik bisektor z = 10 cm → E_fin = 2·k_e·λ·(0,20)/(0,10·√(0,04+0,04)) = 254,21 N/C. Latihan: hitung komponen E_⊥ dan E_∥ pada titik sejajar salah satu ujung batang berjarak z = 10 cm.</p>
   <h4>Batas Cakupan</h4><p>Batang diasumsikan berdiameter jauh lebih kecil daripada z sehingga tidak menimbulkan singularitas radial permukaan.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan metode integrasi Bab 12 dan menjadi limit asal bagi kawat tak hingga (13.B). <em>Sumber:</em> Griffiths (2024, ed. 5); Ling, Sanny, &amp; Moebs (2016, OpenStax Vol. 2); Purcell &amp; Morin (2013, ed. 3 SI).</p>
+  <h4>Keterkaitan</h4><p>Menerapkan metode integrasi Bab 12 dan menjadi limit asal bagi kawat tak hingga (13.B). <em>Sumber:</em> Griffiths (2024, Bab 2.1.4); Ling, Sanny, &amp; Moebs (2016, Bab 5.5); Purcell &amp; Morin (2013, Bab 1.13).</p>
   <h4>Kesalahan umum</h4><p>Menggunakan rumus simetris 2 k_e λ L/(z√(L²+4z²)) untuk titik yang tidak berada tepat di garis bisektor tengah.</p>
   </details>
   <details>
@@ -937,7 +937,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Ambil limit L → ∞ pada hasil 13.A (sin α → 1); verifikasi arah radial keluar (λ > 0) atau masuk (λ < 0); uji syarat r/L untuk batas toleransi galat (mis. galat < 1% memerlukan L > 14,1 r).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh (terhitung Python): kawat panjang λ = 2 nC/m pada r = 5 cm → E_line = 719,00 N/C. Latihan: bandingkan E kawat hingga L = 20 cm vs tak hingga pada r = 2 cm dan hitung persen galatnya.</p>
   <h4>Batas Cakupan</h4><p>Hanya menggunakan hukum Coulomb integral; penurunan cepat melalui permukaan Gaussian silinder ditempatkan pada Buku 19.</p>
-  <h4>Keterkaitan</h4><p>Memperlihatkan perilaku peluruhan 1/r berbeda dengan 1/r² muatan titik dan dipakai pada perbandingan pelat/kabel Bab 18. <em>Sumber:</em> Griffiths (2024, ed. 5); Ling, Sanny, &amp; Moebs (2016, OpenStax Vol. 2); Purcell &amp; Morin (2013, ed. 3 SI).</p>
+  <h4>Keterkaitan</h4><p>Memperlihatkan perilaku peluruhan 1/r berbeda dengan 1/r² muatan titik dan dipakai pada perbandingan pelat/kabel Bab 18. <em>Sumber:</em> Griffiths (2024, Bab 2.1.4); Ling, Sanny, &amp; Moebs (2016, Bab 5.5); Purcell &amp; Morin (2013, Bab 1.13).</p>
   <h4>Kesalahan umum</h4><p>Menerapkan rumus λ/(2πε₀r) terlalu dekat ke ujung kawat atau pada jarak r yang sebanding dengan panjang kawat L.</p>
   </details>
   <details>
@@ -950,7 +950,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Letakkan sumbu-x sepanjang bisektor busur sehingga sudut θ ∈ [−θ₀/2, θ₀/2]; tulis dq = λ R dθ; integralkan dE_x = −(k_e λ/R) cos θ dθ dan buktikan E_y = 0.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: setengah lingkaran R = 10 cm, λ = 5 nC/m → E = 2·(8,987552×10⁹)·(5×10⁻⁹)/0,10 = 898,76 N/C. Latihan: hitung besar E di pusat untuk busur sudut 90° dengan muatan total yang sama.</p>
   <h4>Batas Cakupan</h4><p>Hanya dihitung di pusat kelengkungan; titik di luar sumbu memerlukan integral eliptik yang berada di luar cakupan buku ini.</p>
-  <h4>Keterkaitan</h4><p>Menguatkan penggunaan koordinat polar dari Bab 12 dan menjadi transisi ke cincin penuh pada sumbu-z (13.D). <em>Sumber:</em> Griffiths (2024, ed. 5); Ling, Sanny, &amp; Moebs (2016, OpenStax Vol. 2); Purcell &amp; Morin (2013, ed. 3 SI).</p>
+  <h4>Keterkaitan</h4><p>Menguatkan penggunaan koordinat polar dari Bab 12 dan menjadi transisi ke cincin penuh pada sumbu-z (13.D). <em>Sumber:</em> Griffiths (2024, Bab 2.1.4); Ling, Sanny, &amp; Moebs (2016, Bab 5.5); Purcell &amp; Morin (2013, Bab 1.13).</p>
   <h4>Kesalahan umum</h4><p>Menggunakan Q/R langsung tanpa mengganti λ = Q/(R θ₀) saat membandingkan busur berbeda sudut dengan muatan total Q tetap.</p>
   </details>
   <details>
@@ -963,7 +963,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Tulis jarak konstan s = √(z²+R²) dan cos α = z/s; integralkan dE_z sepanjang keliling 2πR; turunkan terhadap z untuk menemukan titik stasioner; cek limit z ≫ R dan z ≪ R.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh (terhitung Python): cincin Q = 5 nC, R = 6 cm pada z = 8 cm → E_ring = 3595,02 N/C; titik maksimum z_max = 4,24 cm dengan E_max = 4804,60 N/C. Latihan: hitung E_z di z = 4,24 cm dan bandingkan dengan nilai di z = 8 cm.</p>
   <h4>Batas Cakupan</h4><p>Pembahasan dibatasi pada sumbu simetri; titik di luar sumbu cincin tidak memiliki solusi elementer tertutup.</p>
-  <h4>Keterkaitan</h4><p>Digunakan langsung sebagai elemen pembangun integrasi cakram bermuatan pada Subbab 14.A. <em>Sumber:</em> Griffiths (2024, ed. 5); Ling, Sanny, &amp; Moebs (2016, OpenStax Vol. 2); Purcell &amp; Morin (2013, ed. 3 SI).</p>
+  <h4>Keterkaitan</h4><p>Digunakan langsung sebagai elemen pembangun integrasi cakram bermuatan pada Subbab 14.A. <em>Sumber:</em> Griffiths (2024, Bab 2.1.4); Ling, Sanny, &amp; Moebs (2016, Bab 5.5); Purcell &amp; Morin (2013, Bab 1.13).</p>
   <h4>Kesalahan umum</h4><p>Mengira medan terkuat cincin berada di pusat cincin (z = 0); di pusat seluruh vektor elemen saling meniadakan sehingga E = 0.</p>
   </details>
   <details>
@@ -976,7 +976,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Periksa paritas λ(x) dan faktor geometris (x atau z) secara terpisah; eliminasi hanya integran ganjil murni; pakai substitusi aljabar u = x² + z² atau identitas cos²θ = ½(1 + cos 2θ).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: cincin R = 10 cm bermuatan λ(θ) = (4 nC/m) cos θ → besar E di pusat = π·k_e·(4×10⁻⁹)/0,10 = 1129,41 N/C arah −x̂. Latihan: buktikan bahwa pada batang [−L/2, L/2] dengan λ(x) = αx, E_z = 0 di sumbu-z.</p>
   <h4>Batas Cakupan</h4><p>Dibatasi pada fungsi λ yang memiliki antiturunan elementer; fungsi deret acak ditangani secara numerik di Bab 18.</p>
-  <h4>Keterkaitan</h4><p>Menguji pemahaman siswa atas aturan simetri Subbab 12.D dan memperkaya variasi kasus distribusi garis. <em>Sumber:</em> Griffiths (2024, ed. 5); Ling, Sanny, &amp; Moebs (2016, OpenStax Vol. 2); Purcell &amp; Morin (2013, ed. 3 SI).</p>
+  <h4>Keterkaitan</h4><p>Menguji pemahaman siswa atas aturan simetri Subbab 12.D dan memperkaya variasi kasus distribusi garis. <em>Sumber:</em> Griffiths (2024, Bab 2.1.4); Ling, Sanny, &amp; Moebs (2016, Bab 5.5); Purcell &amp; Morin (2013, Bab 1.13).</p>
   <h4>Kesalahan umum</h4><p>Menerapkan rumus Q total = ∫λ dx = 0 untuk menyimpulkan bahwa medan listrik juga nol; distribusi netral seperti dipol tetap menghasilkan medan.</p>
   </details>
 </details>
@@ -996,7 +996,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Substitusi dq = 2πσr′ dr′ ke rumus cincin 13.D; gunakan substitusi u = r′² + z² (du = 2r′ dr′); integralkan dari r′ = 0 hingga R; terapkan uji limit z ≪ R dan z ≫ R.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh (terhitung Python): cakram σ = 4 nC/m², R = 10 cm pada z = 5 cm → E_disk = 124,86 N/C. Latihan: cari jarak z agar kuat medan cakram turun menjadi tepat setengah dari nilai batas bidang tak hingga σ/(2ε₀).</p>
   <h4>Batas Cakupan</h4><p>Dihitung hanya pada sumbu pusat cakram; medan tepi (fringing field) di dekat pinggiran r ≈ R tidak diintegralkan di sini.</p>
-  <h4>Keterkaitan</h4><p>Menjadi jembatan langsung antara integrasi cincin (13.D) dan limit bidang tak hingga (14.B). <em>Sumber:</em> Griffiths (2024, ed. 5); Ling, Sanny, &amp; Moebs (2016, OpenStax Vol. 2); Purcell &amp; Morin (2013, ed. 3 SI).</p>
+  <h4>Keterkaitan</h4><p>Menjadi jembatan langsung antara integrasi cincin (13.D) dan limit bidang tak hingga (14.B). <em>Sumber:</em> Griffiths (2024, Bab 2.1.4); Ling, Sanny, &amp; Moebs (2016, Bab 5.5); Purcell &amp; Morin (2013, Bab 1.13).</p>
   <h4>Kesalahan umum</h4><p>Lupa mengganti 1/(4πε₀)·2π menjadi 1/(2ε₀) sehingga hasil meleset faktor 2 atau π.</p>
   </details>
   <details>
@@ -1009,7 +1009,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Ambil limit R → ∞ pada [1 − z/√(z²+R²)] → 1; buktikan bahwa galat relatif akibat ukuran terbatas berbanding lurus dengan z/R; periksa pembalikan arah vektor di bawah bidang (z < 0).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh (terhitung Python): lembaran luas σ = 4 nC/m² → E_sheet = σ/(2ε₀) = 225,88 N/C di atas (+ẑ) dan −225,88 N/C di bawah (−ẑ). Latihan: tentukan rasio R/z minimal agar galat pendekatan bidang tak hingga di bawah 5%.</p>
   <h4>Batas Cakupan</h4><p>Tidak menggunakan kotak Gaussian untuk menurunkan rumus (pendekatan Gauss dibahas lengkap di Buku 19).</p>
-  <h4>Keterkaitan</h4><p>Menjadi blok pembangun utama untuk sistem dua pelat (14.C) dan dinamika partikel seragam (Bab 16). <em>Sumber:</em> Griffiths (2024, ed. 5); Ling, Sanny, &amp; Moebs (2016, OpenStax Vol. 2); Purcell &amp; Morin (2013, ed. 3 SI).</p>
+  <h4>Keterkaitan</h4><p>Menjadi blok pembangun utama untuk sistem dua pelat (14.C) dan dinamika partikel seragam (Bab 16). <em>Sumber:</em> Griffiths (2024, Bab 2.1.4); Ling, Sanny, &amp; Moebs (2016, Bab 5.5); Purcell &amp; Morin (2013, Bab 1.13).</p>
   <h4>Kesalahan umum</h4><p>Menghilangkan faktor 2 di penyebut pada lembaran bermuatan tipis nonkonduktor; rumus σ/ε₀ hanya berlaku di luar konduktor atau di antara dua pelat berlawanan.</p>
   </details>
   <details>
@@ -1022,7 +1022,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Gambar vektor sumbangan E₁ dan E₂ secara terpisah pada tiap daerah ruang; jumlahkan secara aljabar dengan sumbu koordinat baku; cek kasus khusus σ₁ = −σ₂ maupun σ₁ ≠ −σ₂.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh (terhitung Python): dua pelat paralel σ = ±10 nC/m² → E_dalam = σ/ε₀ = 1129,41 N/C dan E_luar = 0. Latihan: tentukan vektor E di ketiga ruang bila pelat kiri σ₁ = +8 nC/m² dan pelat kanan σ₂ = −2 nC/m².</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas kapasitansi C = ε₀A/d atau penyimpanan energi U = ½CV² (seluruhnya diserahkan ke Buku 21).</p>
-  <h4>Keterkaitan</h4><p>Menyediakan medan seragam standar yang langsung dipakai dalam lintasan elektron Bab 16. <em>Sumber:</em> Griffiths (2024, ed. 5); Ling, Sanny, &amp; Moebs (2016, OpenStax Vol. 2); Purcell &amp; Morin (2013, ed. 3 SI).</p>
+  <h4>Keterkaitan</h4><p>Menyediakan medan seragam standar yang langsung dipakai dalam lintasan elektron Bab 16. <em>Sumber:</em> Griffiths (2024, Bab 2.1.4); Ling, Sanny, &amp; Moebs (2016, Bab 5.5); Purcell &amp; Morin (2013, Bab 1.13).</p>
   <h4>Kesalahan umum</h4><p>Menganggap medan di luar dua pelat selalu nol tanpa memeriksa apakah σ₁ + σ₂ = 0.</p>
   </details>
   <details>
@@ -1035,7 +1035,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Tulis E_total = E_cakram(R₂, +σ) + E_cakram(R₁, −σ); sederhanakan suku 1 − 1 yang saling meniadakan; uji limit R₁ → 0 (kembali ke cakram) dan R₂ → ∞ (bidang berlubang).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: bidang tak hingga σ = 4 nC/m² berlubang lingkaran jari-jari a = 5 cm; pada z = 5 cm di sumbu lubang, E = (225,88)/√2 = 159,72 N/C. Latihan: hitung E pada z = 5 cm untuk anulus R₁ = 5 cm dan R₂ = 10 cm.</p>
   <h4>Batas Cakupan</h4><p>Hanya berlaku untuk lubang konsentris pada sumbu simetri; lubang eksentris memerlukan dekomposisi vektor non-aksial.</p>
-  <h4>Keterkaitan</h4><p>Memperlihatkan kekuatan teknik superposisi negatif yang paralel dengan rongga bola di Bab 15. <em>Sumber:</em> Griffiths (2024, ed. 5); Ling, Sanny, &amp; Moebs (2016, OpenStax Vol. 2); Purcell &amp; Morin (2013, ed. 3 SI).</p>
+  <h4>Keterkaitan</h4><p>Memperlihatkan kekuatan teknik superposisi negatif yang paralel dengan rongga bola di Bab 15. <em>Sumber:</em> Griffiths (2024, Bab 2.1.4); Ling, Sanny, &amp; Moebs (2016, Bab 5.5); Purcell &amp; Morin (2013, Bab 1.13).</p>
   <h4>Kesalahan umum</h4><p>Mengintegralkan ulang dari nol padahal pengurangan dua rumus cakram langsung memberi hasil benar tanpa rawan salah tanda.</p>
   </details>
   <details>
@@ -1048,7 +1048,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Evaluasi rasio d/W dari dimensi instrumen; sketsa garis medan membulat keluar pada tepi sehingga kerapatan garis melemah; verifikasi posisi lintas berkas elektron atau tetes minyak terhadap tepi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: keping Millikan berdiameter 22 cm dan jarak pisah 1,6 cm memiliki d/W = 0,073 sehingga daerah tengah sangat seragam. Latihan: nilai kelayakan desain tabung defleksi dengan panjang pelat 5 cm dan jarak pisah 4 cm.</p>
   <h4>Batas Cakupan</h4><p>Tidak menghitung koreksi transformasi konformal Schwarz-Christoffel untuk bentuk fringing eksak.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan geometri Bab 14 dengan validasi instrumen laboratorium Bab 16 dan Bab 18. <em>Sumber:</em> Griffiths (2024, ed. 5); Ling, Sanny, &amp; Moebs (2016, OpenStax Vol. 2); Purcell &amp; Morin (2013, ed. 3 SI).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan geometri Bab 14 dengan validasi instrumen laboratorium Bab 16 dan Bab 18. <em>Sumber:</em> Griffiths (2024, Bab 2.1.4); Ling, Sanny, &amp; Moebs (2016, Bab 5.5); Purcell &amp; Morin (2013, Bab 1.13).</p>
   <h4>Kesalahan umum</h4><p>Mengasumsikan garis medan berhenti secara tajam membentuk persegi panjang tepat di tepi keping konduktor.</p>
   </details>
 </details>
@@ -1068,7 +1068,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Tulis komponen aksial dE_z = k_e dq cosα / s²; nyatakan cosθ dan cosα dalam (r, R, s); integralkan dari s_min = |r − R| hingga s_max = r + R; periksa tanda (r − R)/|r − R|.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: kulit bola R = 10 cm, Q = 10 nC → E(5 cm) = 0 dan E(20 cm) = 2246,89 N/C. Latihan: tunjukkan bahwa pada tepat di permukaan luar (r = R⁺) diperoleh E = σ/ε₀ dan di dalam (r = R⁻) bernilai 0.</p>
   <h4>Batas Cakupan</h4><p>Derivasi memakai integral Coulomb murni agar pembaca memahami sumber fisik teorema sebelum menggunakan Hukum Gauss di Buku 19.</p>
-  <h4>Keterkaitan</h4><p>Mengenalkan loncatan medan σ/ε₀ melintasi kulit bola yang konsisten dengan loncatan lembaran datar Subbab 14.B. <em>Sumber:</em> Purcell &amp; Morin (2013, ed. 3 SI); Griffiths (2024, ed. 5); Jackson (1999, ed. 3).</p>
+  <h4>Keterkaitan</h4><p>Mengenalkan loncatan medan σ/ε₀ melintasi kulit bola yang konsisten dengan loncatan lembaran datar Subbab 14.B. <em>Sumber:</em> Purcell &amp; Morin (2013, Bab 1.10); Griffiths (2024, Bab 2.2.3); Jackson (1999, Bab 1.1).</p>
   <h4>Kesalahan umum</h4><p>Menulis √((r−R)²) = r − R untuk seluruh r sehingga secara keliru memperoleh hasil tak nol untuk bagian dalam kulit (r < R).</p>
   </details>
   <details>
@@ -1081,7 +1081,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Hitung muatan terkurung Q_enc(r) = (4/3)πr³ρ untuk r < R; terapkan teorema kulit bola untuk membuang seluruh kulit di r′ > r; verifikasi kontinuitas di batas r = R.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: bola isolator R = 8 cm, Q = 16 nC → di r = 4 cm, E = 1,123×10⁴ N/C; di r = 8 cm, E = 2,247×10⁴ N/C; di r = 16 cm, E = 5,617×10³ N/C. Latihan: tentukan nilai r > R tempat kuat medan sama dengan nilai di r = R/2.</p>
   <h4>Batas Cakupan</h4><p>Berlaku untuk bola isolator nonkonduktor; penataan muatan di permukaan bola konduktor dibahas pada Buku 22.</p>
-  <h4>Keterkaitan</h4><p>Menggeneralisasi teorema kulit bola 15.A menjadi distribusi 3D pejal dan menjadi prasyarat kasus atom/inti Bab 19. <em>Sumber:</em> Purcell &amp; Morin (2013, ed. 3 SI); Griffiths (2024, ed. 5); Jackson (1999, ed. 3).</p>
+  <h4>Keterkaitan</h4><p>Menggeneralisasi teorema kulit bola 15.A menjadi distribusi 3D pejal dan menjadi prasyarat kasus atom/inti Bab 19. <em>Sumber:</em> Purcell &amp; Morin (2013, Bab 1.10); Griffiths (2024, Bab 2.2.3); Jackson (1999, Bab 1.1).</p>
   <h4>Kesalahan umum</h4><p>Menganggap bola bermuatan seragam selalu memiliki medan nol di dalam; aturan E = 0 di dalam hanya berlaku untuk kulit berongga atau konduktor setimbang.</p>
   </details>
   <details>
@@ -1094,7 +1094,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Verifikasi bahwa n > −3 agar muatan pusat konvergen; hitung integral 4πr′²ρ(r′)dr′ dari 0 ke r; substitusi ke hukum kulit bola; cocokkan nilai E(R⁻) dan E(R⁺).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: bola jari-jari R = 5 cm dengan ρ(r) = ρ₀(1 − r/R) dan Q_total = 10 nC → diperoleh ρ₀ = 3Q/(πR³); hitung profil di r = R/2. Latihan: untuk n = −1, tunjukkan kuat medan di dalam bola bernilai konstan terhadap r.</p>
   <h4>Batas Cakupan</h4><p>Model atom kuantum (fungsi gelombang orbital 1s eksponensial) disinggung sebagai studi kasus terpadu di Bab 19 tanpa mekanika kuantum penuh.</p>
-  <h4>Keterkaitan</h4><p>Memperluas profil seragam 15.B dan memperlihatkan keluwesan integrasi kulit bola konsentris. <em>Sumber:</em> Purcell &amp; Morin (2013, ed. 3 SI); Griffiths (2024, ed. 5); Jackson (1999, ed. 3).</p>
+  <h4>Keterkaitan</h4><p>Memperluas profil seragam 15.B dan memperlihatkan keluwesan integrasi kulit bola konsentris. <em>Sumber:</em> Purcell &amp; Morin (2013, Bab 1.10); Griffiths (2024, Bab 2.2.3); Jackson (1999, Bab 1.1).</p>
   <h4>Kesalahan umum</h4><p>Mengalikan ρ(r) langsung dengan volume (4/3)πr³ tanpa mengintegralkan terhadap kulit diferensial 4πr′²dr′.</p>
   </details>
   <details>
@@ -1107,7 +1107,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Tuliskan vektor posisi titik P relatif terhadap pusat bola besar (r) dan relatif terhadap pusat rongga (r′ = r − a); terapkan rumus 15.B pada kedua bola; jumlahkan secara vektorial.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: bola isolator ρ = 6 nC/m³ dengan rongga berpusat di a = (0,04 m) x̂ → di setiap titik dalam rongga E = (6×10⁻⁹)/(3·8,854×10⁻¹²)·0,04 x̂ = 9,04 N/C arah +x̂. Latihan: tentukan apakah medan di luar bola tetap simetris radial.</p>
   <h4>Batas Cakupan</h4><p>Pembuktian berlaku untuk rongga dalam isolator seragam; rongga dalam konduktor memiliki mekanisme shielding yang dibahas di Buku 22.</p>
-  <h4>Keterkaitan</h4><p>Memanfaatkan paralelisme teknik superposisi negatif dari keping berlubang Subbab 14.D. <em>Sumber:</em> Purcell &amp; Morin (2013, ed. 3 SI); Griffiths (2024, ed. 5); Jackson (1999, ed. 3).</p>
+  <h4>Keterkaitan</h4><p>Memanfaatkan paralelisme teknik superposisi negatif dari keping berlubang Subbab 14.D. <em>Sumber:</em> Purcell &amp; Morin (2013, Bab 1.10); Griffiths (2024, Bab 2.2.3); Jackson (1999, Bab 1.1).</p>
   <h4>Kesalahan umum</h4><p>Menganggap medan di pusat rongga selalu nol padahal hanya nol bila rongga tepat sepusat dengan bola besar (a = 0).</p>
   </details>
   <details>
@@ -1120,7 +1120,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Tinjau jumlah dimensi tak terbatas sumber (d_s): peluruhan medan jauh lokal umumnya ∝ r^{−(2−d_s)} untuk d_s = 0, 1, 2; gunakan uji ini untuk mengenali kesalahan eksponen dalam penyelesaian soal.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: perbandingan pada r dan 2r — bola luar turun 4×, kawat turun 2×, bidang tetap 1×, dipol turun 8×. Latihan: susun urutan kekuatan penurunan medan saat jarak dinaikkan 3 kali lipat untuk kelima konfigurasi tersebut.</p>
   <h4>Batas Cakupan</h4><p>Tabel ini berfokus pada elektrostatika di ruang hampa; koreksi perisai plasma (Debye) tidak dibahas.</p>
-  <h4>Keterkaitan</h4><p>Mengikat seluruh hasil Bab 10, 13, 14, dan 15 menjadi satu peta mental utuh sebelum beralih ke dinamika partikel Bab 16. <em>Sumber:</em> Purcell &amp; Morin (2013, ed. 3 SI); Griffiths (2024, ed. 5); Jackson (1999, ed. 3).</p>
+  <h4>Keterkaitan</h4><p>Mengikat seluruh hasil Bab 10, 13, 14, dan 15 menjadi satu peta mental utuh sebelum beralih ke dinamika partikel Bab 16. <em>Sumber:</em> Purcell &amp; Morin (2013, Bab 1.10); Griffiths (2024, Bab 2.2.3); Jackson (1999, Bab 1.1).</p>
   <h4>Kesalahan umum</h4><p>Menggeneralisasi hukum kuadrat terbalik 1/r² secara membabi buta ke seluruh bentuk benda makroskopik pada jarak dekat.</p>
   </details>
 </details>
@@ -1140,7 +1140,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Identifikasi tanda muatan q untuk menentukan apakah a searah atau berlawanan dengan E; hitung besar percepatan a = |qE|/m; bandingkan kelajuan akhir terhadap 0,1 c untuk menguji validitas mekanika Newton.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh (terhitung Python): elektron dalam medan seragam E = 2000 N/C mengalami percepatan a = 3,518×10¹⁴ m/s² (lebih dari 10¹³ g). Latihan: hitung percepatan proton dan waktu yang dibutuhkan dari diam untuk mencapai v = 10⁶ m/s dalam medan yang sama.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup gaya magnetik q(v×B) (diserahkan ke cabang Magnetostatika) maupun dinamika relativistik penuh.</p>
-  <h4>Keterkaitan</h4><p>Menggabungkan medan seragam pelat paralel Bab 14 dengan hukum Newton mekanika klasik. <em>Sumber:</em> Ling, Sanny, &amp; Moebs (2016, OpenStax Vol. 2); Millikan (1913, Phys. Rev. 2, 109–143); NIST CODATA (2022).</p>
+  <h4>Keterkaitan</h4><p>Menggabungkan medan seragam pelat paralel Bab 14 dengan hukum Newton mekanika klasik. <em>Sumber:</em> Ling, Sanny, &amp; Moebs (2016, Bab 5.7); Millikan (1913, Phys. Rev. 2, 109–143); NIST CODATA (2022).</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan tanda negatif muatan elektron sehingga menggambarkan elektron bergerak searah vektor E.</p>
   </details>
   <details>
@@ -1153,33 +1153,33 @@
   <h4>Rumus &amp; prosedur</h4><p>Tetapkan sumbu-x sepanjang kecepatan awal v₀ dan sumbu-y searah gaya listrik; hitung waktu tempuh L/v₀; evaluasi y dan v_y di x = L; sambungkan ke gerak lurus beraturan sejauh D menuju layar.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh (terhitung Python): elektron v₀ = 1,5×10⁷ m/s masuk pelat L = 5 cm bermedan E = 2000 N/C → a = 3,518×10¹⁴ m/s², simpangan y = 1,954 mm, sudut defleksi θ = 4,47°. Latihan: hitung simpangan total di layar yang berjarak D = 20 cm dari ujung pelat.</p>
   <h4>Batas Cakupan</h4><p>Mengabaikan efek tepi (fringing field) di pintu masuk/keluar pelat (dibahas pada Subbab 14.E) dan tolakan antar-elektron (space charge).</p>
-  <h4>Keterkaitan</h4><p>Menerapkan percepatan konstan 16.A pada geometri pelat sejajar 14.C. <em>Sumber:</em> Ling, Sanny, &amp; Moebs (2016, OpenStax Vol. 2); Millikan (1913, Phys. Rev. 2, 109–143); NIST CODATA (2022).</p>
+  <h4>Keterkaitan</h4><p>Menerapkan percepatan konstan 16.A pada geometri pelat sejajar 14.C. <em>Sumber:</em> Ling, Sanny, &amp; Moebs (2016, Bab 5.7); Millikan (1913, Phys. Rev. 2, 109–143); NIST CODATA (2022).</p>
   <h4>Kesalahan umum</h4><p>Menggunakan rumus y = ½ a (L/v₀)² untuk jarak setelah pelat D padahal di luar pelat percepatan sudah kembali nol.</p>
   </details>
   <details>
-  <summary><h3>C. Kesetimbangan Gaya Listrik–Gravitasi (Eksperimen Millikan)</h3></summary>
-  <p><strong>Catatan:</strong> Menganalisis keseimbangan tetes minyak bermuatan di antara dua pelat horizontal untuk menentukan muatan elementer e.</p>
+  <summary><h3>C. Dinamika Transien Tetes Bermuatan: Pembalikan Polaritas dan Laju Terminal</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada gerak dipercepat tetes bermuatan saat medan dibalik atau dimatikan, tanpa mengulang bukti kuantisasi Millikan di Bab 3.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca menghitung jumlah kelebihan elektron n pada tetes minyak yang melayang setimbang dan menjelaskan prinsip kuantisasi dari hasil ukur.</p>
-  <h4>Poin bahasan</h4><p>Keseimbangan gaya listrik qE dan berat mg; keterkaitan dengan eksperimen tetes minyak Millikan (1913) yang mengukur kelipatan bulat e; perbedaan kondisi melayang diam vs laju terminal dengan hambatan Stokes.</p>
-  <h4>Definisi &amp; notasi</h4><p>q E = m g [N]; q = n e dengan n bilangan bulat; m = (4/3)πr³(ρ_minyak − ρ_udara) dengan faktor apung udara; g ≈ 9,80665 m/s².</p>
-  <h4>Rumus &amp; prosedur</h4><p>Setarakan besar gaya ke atas |qE| dengan berat efektif mg; tentukan tanda muatan berdasarkan polaritas pelat atas dan bawah; bagi nilai q hasil ukur dengan e untuk memeriksa kedekatan terhadap bilangan bulat.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: tetes minyak bermassa m = 1,634×10⁻¹⁵ kg melayang dalam medan E = 2,0×10⁴ N/C → q = mg/E = 8,01×10⁻¹⁹ C ≈ 5e. Latihan: jika polaritas medan dibalik, tentukan percepatan awal tetes minyak tersebut.</p>
+  <h4>Tujuan</h4><p>Pembaca menghitung percepatan awal dan transisi menuju laju terminal ketika medan listrik penyeimbang dibalik polaritasnya.</p>
+  <h4>Poin bahasan</h4><p>Persamaan gerak m(dv/dt) = mg ± qE − 6πηrv; perbandingan gerak jatuh bebas akibat gravitasi vs gerak dipercepat saat polaritas dibalik; waktu relaksasi viskos τ = m/(6πηr).</p>
+  <h4>Definisi &amp; notasi</h4><p>η [Pa·s] viskositas udara; r [m] jari-jari tetes; τ [s] konstanta waktu menuju laju terminal v_term = (mg ± qE)/(6πηr); g ≈ 9,80665 m/s².</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan gaya neto awal sesaat setelah medan dibalik (mg + qE ke bawah); hitung a₀ = g + qE/m; evaluasi v_term ketika gaya hambatan Stokes menyeimbangkan gaya neto.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: tetes bermassa m = 1,634×10⁻¹⁵ kg bermuatan q = 5e yang semula melayang dalam E = 2,0×10⁴ N/C mengalami percepatan ke bawah a₀ = g + qE/m = 19,61 m/s² (tepat 2g) saat polaritas dibalik. Latihan: hitung laju terminal bila viskositas udara η = 1,83×10⁻⁵ Pa·s dan jari-jari tetes r = 0,80 μm.</p>
   <h4>Batas Cakupan</h4><p>Koreksi viskositas Cunningham dan efek gerak Brown pada tetes mikro tidak diturunkan lengkap di sini.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan bukti kuantisasi muatan historis Bab 1 dengan aplikasi langsung medan pelat seragam Bab 14. <em>Sumber:</em> Millikan (1913, Phys. Rev. 2, 109–143); NIST CODATA (2022).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan bukti kuantisasi muatan historis Bab 1 dengan aplikasi langsung medan pelat seragam Bab 14. <em>Sumber:</em> Millikan (1913, Phys. Rev. 2, 109–143); Ling, Sanny, &amp; Moebs (2016, Bab 5.7).</p>
   <h4>Kesalahan umum</h4><p>Melupakan gaya apung udara saat memodelkan presisi tinggi eksperimen Millikan atau menggunakan massa diam elektron sebagai massa tetes minyak.</p>
   </details>
   <details>
-  <summary><h3>D. Perbandingan Gaya Listrik vs Gravitasi pada Partikel Subatomik</h3></summary>
-  <p><strong>Catatan:</strong> Mengkuantifikasi rasio kekuatan interaksi Coulomb dan gravitasi Newton bagi elektron, proton, dan benda makroskopik.</p>
+  <summary><h3>D. Ambang Muatan-ke-Massa Kritis pada Benda Makroskopik dan Sistem Benda Langit</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan syarat kesetimbangan Coulomb–gravitasi untuk benda makroskopik tanpa mengulang nisbah atom hidrogen dari Bab 4D.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca membuktikan secara numerik alasan gravitasi diabaikan dalam dinamika elektron serta kapan gravitasi mulai mendominasi.</p>
-  <h4>Poin bahasan</h4><p>Rasio nir-dimensi F_e/F_g untuk pasangan proton-elektron maupun elektron-elektron; sifat tidak bergantung jarak (keduanya 1/r²); penyebab alam semesta makroskopik didominasi gravitasi (kenetralan muatan neto).</p>
-  <h4>Definisi &amp; notasi</h4><p>F_e/F_g = k_e e²/(G m_p m_e) ≈ 2,27×10³⁹; G ≈ 6,67430×10⁻¹¹ m³/(kg·s²); nilai ini bebas dari jarak r.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tuliskan kedua hukum kuadrat terbalik untuk dua partikel sama; coret faktor 1/r²; hitung rasio konstanta dengan satuan SI konsisten; bandingkan dengan syarat massa-ke-muatan kritis q/m = √(G/k_e).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada atom hidrogen gaya listrik 2,27×10³⁹ kali lebih kuat daripada gravitasi. Latihan: hitung muatan neto yang dibutuhkan Bumi dan Bulan agar gaya tolak listriknya mengimbangi tarikan gravitasi.</p>
+  <h4>Tujuan</h4><p>Pembaca menentukan nisbah muatan-ke-massa kritis (q/m)_kritis saat gaya tolak listrik tepat mengimbangi tarikan gravitasi Newton.</p>
+  <h4>Poin bahasan</h4><p>Penurunan ambang universal (q/m)_kritis = √(G/k_e); alasan planet dan bintang tetap didominasi gravitasi (hampir netral sempurna); ilustrasi batas muatan neto pada sistem Bumi–Bulan.</p>
+  <h4>Definisi &amp; notasi</h4><p>(q/m)_kritis = √(G/k_e) ≈ 8,62×10⁻¹¹ C/kg; G ≈ 6,67430×10⁻¹¹ m³/(kg·s²); M_Bumi = 5,972×10²⁴ kg; M_Bulan = 7,342×10²² kg.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Setarakan k_e Q²/r² = G M₁ M₂/r²; coret r² sehingga diperoleh Q_eq = √(G M₁ M₂ / k_e); evaluasi kelayakannya dibanding muatan total ion bebas di permukaan benda langit.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dua benda bermassa sama tepat seimbang bila memiliki nisbah |q|/m = 8,62×10⁻¹¹ C/kg. Untuk sistem Bumi–Bulan diperlukan muatan neto sama besar Q_eq = 5,71×10¹³ C pada masing-masing benda. Latihan: hitung Q_eq untuk dua kelereng baja identik bermassa 20 g.</p>
   <h4>Batas Cakupan</h4><p>Hanya membandingkan gaya klasik Newtonian dan Coulomb; tidak membahas mekanika kuantum ataupun gaya nuklir kuat.</p>
-  <h4>Keterkaitan</h4><p>Menutup keraguan pembaca atas pengabaian mg pada soal tabung defleksi 16.B sekaligus menegaskan ulang peran gravitasi di 16.C. <em>Sumber:</em> Purcell &amp; Morin (2013, ed. 3 SI); NIST CODATA (2022).</p>
+  <h4>Keterkaitan</h4><p>Menutup keraguan pembaca atas pengabaian mg pada soal tabung defleksi 16.B sekaligus menegaskan ulang peran gravitasi di 16.C. <em>Sumber:</em> Purcell &amp; Morin (2013, Bab 1.3); NIST CODATA (2022).</p>
   <h4>Kesalahan umum</h4><p>Menganggap gravitasi diabaikan pada elektron karena massanya kecil saja, tanpa membandingkan besaran k_e e² terhadap G m_p m_e.</p>
   </details>
   <details>
@@ -1192,7 +1192,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Hitung percepatan a dari 16.A; evaluasi daya Larmor dan energi terpancar selama waktu transit t_L; bandingkan rasio energi hilang terhadap energi kinetik awal partikel.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: pada elektron 16.B (a = 3,518×10¹⁴ m/s², t_L = 3,33 ns), daya Larmor ≈ 7,1×10⁻²⁵ W sehingga energi hilang ≈ 2,4×10⁻³³ J (jauh lebih kecil daripada K₀ ≈ 1,0×10⁻¹⁶ J). Latihan: cek kelayakan nilai E = 5×10⁶ N/C di udara bebas pada tekanan atmosfer.</p>
   <h4>Batas Cakupan</h4><p>Tidak menurunkan rumus Larmor maupun persamaan Liénard-Wiechert (bagian dari Elektrodinamika Klasik lanjut).</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan dinamika partikel Bab 16 dengan batas keabsahan elektrostatika pada Bab 18. <em>Sumber:</em> Jackson (1999, ed. 3); Griffiths (2024, ed. 5).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan dinamika partikel Bab 16 dengan batas keabsahan elektrostatika pada Bab 18. <em>Sumber:</em> Jackson (1999, Bab 14.2); Griffiths (2024, Bab 11.2.1).</p>
   <h4>Kesalahan umum</h4><p>Mengira percepatan 10¹⁴ m/s² otomatis membuat berkas elektron memancarkan sinar-X hebat; nilai daya Larmor tetap tertekan oleh faktor c³ di penyebut.</p>
   </details>
 </details>
@@ -1212,7 +1212,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Tentukan arah normal n̂ (untuk permukaan tertutup selalu keluar); ukur sudut θ antara E dan n̂; evaluasi E A cos θ; periksa satuan akhir N·m²/C.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: medan seragam E = 500 N/C menembus bidang seluas 0,04 m² dengan normal membentuk sudut 60° terhadap E → Φ_E = 500·0,04·0,5 = 10 N·m²/C. Latihan: berapa sudut bidang terhadap E agar fluks bernilai tepat setengah nilai maksimumnya?</p>
   <h4>Batas Cakupan</h4><p>Fokus pada medan seragam dan bidang datar; fluks integral permukaan lengkung umum dikembangkan penuh di Buku 19.</p>
-  <h4>Keterkaitan</h4><p>Menerjemahkan aturan kerapatan garis medan Bab 11 menjadi besaran skalar terukur Φ_E. <em>Sumber:</em> Purcell &amp; Morin (2013, ed. 3 SI); Griffiths (2024, ed. 5); Ling, Sanny, &amp; Moebs (2016, OpenStax Vol. 2).</p>
+  <h4>Keterkaitan</h4><p>Menerjemahkan aturan kerapatan garis medan Bab 11 menjadi besaran skalar terukur Φ_E. <em>Sumber:</em> Purcell &amp; Morin (2013, Bab 1.12); Griffiths (2024, Bab 2.1.2); Ling, Sanny, &amp; Moebs (2016, Bab 5.6).</p>
   <h4>Kesalahan umum</h4><p>Memasukkan sudut terhadap permukaan bidang (90° − θ) ke dalam fungsi cosinus sehingga hasil fluks terbalik antara sin dan cos.</p>
   </details>
   <details>
@@ -1225,7 +1225,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Pilih bola berjari-jari R berpusat di muatan titik q; perhatikan bahwa E selalu sejajar dA di setiap titik bola; keluarkan besar E konstan dari integral; verifikasi lenyapnya faktor R².</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: muatan titik q = 8,854 nC di pusat bola berjari-jari 1 m maupun 10 m menghasilkan fluks neto yang identik: Φ_E = 1000 N·m²/C. Latihan: jelaskan mengapa kubus yang melingkupi muatan yang sama juga memiliki fluks neto 1000 N·m²/C.</p>
   <h4>Batas Cakupan</h4><p>Tidak mempraktikkan konstruksi kotak/silinder Gaussian pada distribusi rumit (inti pembahasan Buku 19).</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan peluruhan 1/r² hukum Coulomb (Bab 3) dengan kekekalan jumlah garis medan (Bab 11). <em>Sumber:</em> Purcell &amp; Morin (2013, ed. 3 SI); Griffiths (2024, ed. 5); Ling, Sanny, &amp; Moebs (2016, OpenStax Vol. 2).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan peluruhan 1/r² hukum Coulomb (Bab 4 dan Bab 6) dengan kekekalan jumlah garis medan (Bab 11). <em>Sumber:</em> Purcell &amp; Morin (2013, Bab 1.12); Griffiths (2024, Bab 2.1.2); Ling, Sanny, &amp; Moebs (2016, Bab 5.6).</p>
   <h4>Kesalahan umum</h4><p>Menganggap memperbesar jari-jari bola akan memperkecil fluks listrik karena kuat medan E melemah sebagai 1/r².</p>
   </details>
   <details>
@@ -1238,7 +1238,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Identifikasi seluruh muatan yang berada di dalam batas tertutup S; jumlahkan secara aljabar termasuk tanda positif/negatif; bagi dengan ε₀ untuk mendapatkan fluks neto.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: permukaan tertutup melingkupi +5 nC dan −2 nC sementara +10 nC berada di luar → Q_enc = +3 nC dan Φ_E = 338,8 N·m²/C. Latihan: jelaskan apakah kuat medan E di permukaan S ikut dipengaruhi oleh muatan +10 nC di luar.</p>
   <h4>Batas Cakupan</h4><p>Pemecahan soal simetri silinder/bola/planar memakai hukum Gauss secara penuh sengaja diserahkan ke Buku 19.</p>
-  <h4>Keterkaitan</h4><p>Merupakan pernyataan ringkas puncak yang menyatukan seluruh eksperimen dan derivasi Bab 1–15. <em>Sumber:</em> Purcell &amp; Morin (2013, ed. 3 SI); Griffiths (2024, ed. 5); Ling, Sanny, &amp; Moebs (2016, OpenStax Vol. 2).</p>
+  <h4>Keterkaitan</h4><p>Merupakan pernyataan ringkas puncak yang menyatukan seluruh eksperimen dan derivasi Bab 1–15. <em>Sumber:</em> Purcell &amp; Morin (2013, Bab 1.12); Griffiths (2024, Bab 2.1.2); Ling, Sanny, &amp; Moebs (2016, Bab 5.6).</p>
   <h4>Kesalahan umum</h4><p>Menyimpulkan bahwa Q_enc = 0 otomatis mengakibatkan E = 0 di seluruh titik permukaan tertutup.</p>
   </details>
   <details>
@@ -1251,7 +1251,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Uji keberadaan simetri tinggi yang menjamin konstannya |E| pada permukaan pilihan; jika tepi benda terputus (seperti batang hingga atau cakram), gunakan integrasi Coulomb dari Bab 12–14.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: perbandingan mencari E kawat sangat panjang (Gauss 3 baris vs Coulomb 1 halaman) melawan mencari E cincin di sumbu-z (Coulomb sederhana vs Gauss tidak praktis). Latihan: klasifikasikan metode terbaik untuk bola pejal tak seragam ρ(r) dan pelat bujur sangkar hingga.</p>
   <h4>Batas Cakupan</h4><p>Tidak menurunkan bentuk diferensial ∇·E = ρ/ε₀ secara rinci (diserahkan ke Buku 19 dan Elektrodinamika Klasik).</p>
-  <h4>Keterkaitan</h4><p>Menutup perbedaan cakupan antara Buku 18 (Coulomb) dan Buku 19 (Gauss) secara tegas dan transparan. <em>Sumber:</em> Purcell &amp; Morin (2013, ed. 3 SI); Griffiths (2024, ed. 5); Ling, Sanny, &amp; Moebs (2016, OpenStax Vol. 2).</p>
+  <h4>Keterkaitan</h4><p>Menutup perbedaan cakupan antara Buku 18 (Coulomb) dan Buku 19 (Gauss) secara tegas dan transparan. <em>Sumber:</em> Purcell &amp; Morin (2013, Bab 1.12); Griffiths (2024, Bab 2.1.2); Ling, Sanny, &amp; Moebs (2016, Bab 5.6).</p>
   <h4>Kesalahan umum</h4><p>Memaksa menggunakan kotak Gaussian pada keping berdiameter terbatas sehingga gagal mengisolasi besar |E| dari integral.</p>
   </details>
   <details>
@@ -1264,7 +1264,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Gunakan daftar periksa penguasaan konsep dari Bab 1–17 untuk memastikan kesiapan berpindah ke permukaan Gaussian dan potensial skalar.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: meninjau kembali hasil Bab 15 (teorema kulit bola) yang akan dibuktikan kembali hanya dalam beberapa baris menggunakan Hukum Gauss pada Buku 19. Latihan: susun peta konsep pribadi menghubungkan q, F, E, dan Φ_E.</p>
   <h4>Batas Cakupan</h4><p>Bukan ringkasan isi Buku 19–24; hanya memetakan keterkaitan konseptual dan batas serah terima materi.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan pembaca beralih mulus dari kerangka buku ini menuju jilid berikutnya dalam rumpun Elektrostatika. <em>Sumber:</em> Purcell &amp; Morin (2013, ed. 3 SI); Griffiths (2024, ed. 5); Ling, Sanny, &amp; Moebs (2016, OpenStax Vol. 2).</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan pembaca beralih mulus dari kerangka buku ini menuju jilid berikutnya dalam rumpun Elektrostatika. <em>Sumber:</em> Purcell &amp; Morin (2013, Bab 1.12); Griffiths (2024, Bab 2.1.2); Ling, Sanny, &amp; Moebs (2016, Bab 5.6).</p>
   <h4>Kesalahan umum</h4><p>Menganggap Hukum Gauss menggantikan Hukum Coulomb seluruhnya sehingga mengabaikan teknik integrasi vektor untuk benda berujung hingga.</p>
   </details>
 </details>
@@ -1275,16 +1275,16 @@
 <summary><h2>Bab 18: Batas Keabsahan Elektrostatika, Koreksi SI 2019, dan Validasi Numerik</h2></summary>
 <p><strong>Catatan:</strong> Bab ini menguji ketangguhan hukum Coulomb terhadap eksperimen presisi tinggi, pembaruan sistem satuan SI 2019 (nilai CODATA 2022), serta metode verifikasi numerik mandiri.</p>
   <details>
-  <summary><h3>A. Uji Presisi Hukum Kuadrat Terbalik dan Batas Massa Foton</h3></summary>
-  <p><strong>Catatan:</strong> Meninjau eksperimen cangkang konsentris modern yang menguji penyimpangan eksponen 2 + δ pada hukum Coulomb.</p>
+  <summary><h3>A. Perbandingan Strategi Metrologi: Pengukuran Langsung vs Uji Nol dan Kalibrasi</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan metodologi pengukuran dan sumber galat sistematis lintas era eksperimen, merujuk rinci sejarah uji 1/r² pada Bab 6.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca menjelaskan prinsip dasar pengujian nol (null test) cangkang konduktor dan menafsirkan implikasinya bagi teori elektromagnetisme.</p>
-  <h4>Poin bahasan</h4><p>Sejarah pengujian cangkang dari Cavendish, Maxwell, hingga eksperimen Williams, Faller, & Hill (1971); model penyimpangan potensial Yukawa dan eksponen 1/r^{2+δ}; kaitan penyimpangan dengan batas atas massa diam foton.</p>
-  <h4>Definisi &amp; notasi</h4><p>Bentuk uji: F ∝ 1/r^{2+δ}; syarat teoritis E = 0 dalam rongga kulit bola hanya terpenuhi tepat saat δ = 0; eksperimen Williams, Faller, & Hill (1971) menguji sinyal tegangan antar-cangkang konsentris berfrekuensi tinggi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Rancang rangkaian bola konsentris bermuatan bolak-balik; ukur beda potensial cangkang dalam menggunakan detektor sensitif; interpretasikan ketiadaan sinyal sebagai batas atas |δ| dan massa foton m_γ.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: bandingkan kekuatan bukti uji nol cangkang terhadap pengukuran langsung neraca puntir Coulomb (1785) yang terbatas ketelitian geometris sekitar beberapa persen. Latihan: jelaskan secara kualitatif mengapa gaya 1/r^{2+δ} dengan δ ≠ 0 menyebabkan medan tidak nol di dalam kulit bola.</p>
+  <h4>Tujuan</h4><p>Pembaca menilai keunggulan statistik uji nol (null test) terhadap pengukuran gaya langsung dalam menekan ketidakpastian sistematis.</p>
+  <h4>Poin bahasan</h4><p>Pembedaan anggaran galat pada neraca torsi langsung (geometri, puntiran serat, kebocoran muatan) vs uji nol resonansi (sensitivitas fasa, derau termal); alasan rekalibrasi berkala instrumen elektrostatik laboratorium.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ketidakpastian baku relatif u_r = u(x)/x; rasio sinyal terhadap derau (SNR); toleransi penyimpangan δ pada hukum gaya yang merujuk hasil eksperimen Bab 6.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun tabel anggaran ketidakpastian (uncertainty budget) untuk tiap sumber galat dominan; gabungkan secara kuadratur u_c = √(Σ u_i²); identifikasi faktor dominan yang membatasi akurasi instrumen.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika kalibrasi tegangan memberi u_V = 0,5% dan ketidakpastian jarak pelat u_d = 2,0%, maka ketidakpastian kuat medan E = V/d didominasi oleh u_d sebesar u_c = √(0,5²+2,0²) = 2,06%. Latihan: jelaskan mengapa memperpanjang waktu rata-rata pengukuran menekan derau acak namun tidak menghilangkan galat offset nol.</p>
   <h4>Batas Cakupan</h4><p>Tidak menurunkan persamaan Proca secara tensorial untuk foton bermassa; difokuskan pada interpretasi fisis dan bukti eksperimen.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan asal sejarah neraca puntir Bab 2–3 dengan pembuktian presisi teorema kulit bola Bab 15. <em>Sumber:</em> Williams, Faller, &amp; Hill (1971, Phys. Rev. Lett. 26, 721–724); Coulomb (1785); Jackson (1999, ed. 3).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan asal sejarah neraca puntir Bab 4A dan eksperimen uji nol Bab 6 dengan prosedur kalibrasi metrologi modern. <em>Sumber:</em> Williams, Faller, &amp; Hill (1971, Phys. Rev. Lett. 26, 721–724); Coulomb (1785); Jackson (1999, Bab 1.2).</p>
   <h4>Kesalahan umum</h4><p>Menganggap hukum 1/r² terbukti absolut tanpa batas galat; dalam fisika eksperimen setiap konstanta eksponen memiliki batas ketidakpastian terukur.</p>
   </details>
   <details>
@@ -1301,16 +1301,16 @@
   <h4>Kesalahan umum</h4><p>Tetap menulis ε₀ = 8,854187817...×10⁻¹² dan μ₀ = 4π×10⁻⁷ sebagai nilai eksak tanpa menyadari perubahan definisi SI 2019.</p>
   </details>
   <details>
-  <summary><h3>C. Batas Skala Kuantum, Relativistik, dan Elektrodinamika Dinamis</h3></summary>
-  <p><strong>Catatan:</strong> Memetakan domain validitas model elektrostatika klasik pada sumbu panjang r, kecepatan v, dan waktu variasi medan.</p>
+  <summary><h3>C. Kriteria Pendekatan Kuasi-Statik pada Rangkaian dan Frekuensi Tinggi</h3></summary>
+  <p><strong>Catatan:</strong> Memfokuskan batas waktu rambat cahaya L/c terhadap periode osilasi T; batas skala kuantum QED dirujuk langsung ke Bab 6E.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mendiagnosis situasi fisis di mana hukum Coulomb murni gagal berlaku dan menentukan kerangka teori pengganti yang tepat.</p>
-  <h4>Poin bahasan</h4><p>Skala atomik/subatomik (mekanika kuantum & QED, polarisasi vakum); kecepatan mendekati c (transformasi Lorentz medan E dan B); muatan berosilasi/dipercepat (retardasi waktu dan gelombang elektromagnetik).</p>
-  <h4>Definisi &amp; notasi</h4><p>Panjang gelombang Compton tereduksi λ_C = ħ/(m_e c) ≈ 3,86×10⁻¹³ m; batas medan kritis Schwinger E_S ≈ 1,3×10¹⁸ V/m; syarat quasi-statik L/c ≪ T (periode perubahan sumber).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bandingkan skala jarak L terhadap λ_C, kuat medan terhadap E_S, serta waktu rambat cahaya L/c terhadap skala waktu perubahan muatan T; pilih teori lanjutan bila salah satu syarat dilanggar.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk rangkaian antena berdiameter 1 m pada frekuensi 50 Hz (T = 20 ms), L/c ≈ 3,3 ns ≪ T sehingga pendekatan kuasi-statik sangat baik; berbeda dengan frekuensi 300 MHz (T = 3,3 ns). Latihan: uji kelayakan model elektrostatika klasik pada jarak r = 10⁻¹⁵ m antar-proton.</p>
+  <h4>Tujuan</h4><p>Pembaca menentukan frekuensi batas ketika efek retardasi waktu membatalkan validitas model elektrostatika murni.</p>
+  <h4>Poin bahasan</h4><p>Konsep waktu tunda retardasi t_r = t − L/c; perbandingan ukuran fisik rangkaian L terhadap panjang gelombang λ = c/f; peralihan dari pendekatan elektrostatik menuju saluran transmisi dan antena.</p>
+  <h4>Definisi &amp; notasi</h4><p>Syarat kuasi-statik: L ≪ λ = c/f (umumnya L &lt; λ/10); waktu tunda τ_c = L/c [s]; frekuensi f [Hz]; periode T = 1/f [s].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung λ = c/f dan rasio L/λ; bila L/λ &lt; 0,01 maka hukum Coulomb sesaat akurat; bila L/λ ≥ 0,1 wajib gunakan elektrodinamika dinamis dan persamaan gelombang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: rangkaian laboratorium berukuran L = 1 m memiliki τ_c = 3,34 ns; pada f = 50 Hz (λ = 6000 km) rasio L/λ = 1,7×10⁻⁷ (kuasi-statik sangat sah), sedangkan pada f = 300 MHz (λ = 1,0 m) rasio L/λ = 1,0 (elektrostatika gagal). Latihan: tentukan frekuensi maksimum agar kabel sepanjang 15 cm masih memenuhi batas L ≤ λ/10.</p>
   <h4>Batas Cakupan</h4><p>Tidak menurunkan mekanika kuantum relativistik (QED) maupun persamaan potensial retardasi secara matematis.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi batas keabsahan dinamika Bab 16 dengan peta domain makroskopik–mikroskopik lengkap. <em>Sumber:</em> Jackson (1999, ed. 3); Griffiths (2024, ed. 5).</p>
+  <h4>Keterkaitan</h4><p>Melengkapi batas keabsahan dinamika Bab 16 dengan peta domain makroskopik–mikroskopik lengkap. <em>Sumber:</em> Jackson (1999, Bab 14.2); Griffiths (2024, Bab 11.2.1).</p>
   <h4>Kesalahan umum</h4><p>Menerapkan rumus Coulomb statis langsung pada muatan yang bergerak dengan kecepatan mendekati c atau pada sistem frekuensi radio tinggi.</p>
   </details>
   <details>
@@ -1323,7 +1323,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Bagi domain [−L/2, L/2] menjadi N subinterval berlebar Δx = L/N; hitung E_N untuk N = 10, 50, 200; bandingkan terhadap hasil analitis 13.A; pastikan galat menyusut konsisten dengan orde metode.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: batang L = 20 cm, λ = 2 nC/m, z = 10 cm memiliki nilai analitis 254,21 N/C; bandingkan dengan jumlahan diskret N = 10 titik. Latihan: rancang langkah pemeriksaan otomatis yang memberi peringatan bila jarak titik amat ke segmen < 0,1 Δx.</p>
   <h4>Batas Cakupan</h4><p>Berfokus pada validasi fisika dan analisis konvergensi; tidak menggantikan buku teks komputasi numerik penuh.</p>
-  <h4>Keterkaitan</h4><p>Menyediakan alat verifikasi mandiri bagi seluruh integral Bab 12–15 dan metode pelacakan garis medan Bab 11. <em>Sumber:</em> Griffiths (2024, ed. 5); Ling, Sanny, &amp; Moebs (2016, OpenStax Vol. 2).</p>
+  <h4>Keterkaitan</h4><p>Menyediakan alat verifikasi mandiri bagi seluruh integral Bab 12–15 dan metode pelacakan garis medan Bab 11. <em>Sumber:</em> Griffiths (2024, Bab 2.1.4 &amp; Bab 3.4); Ling, Sanny, &amp; Moebs (2016, Bab 5.5–5.7).</p>
   <h4>Kesalahan umum</h4><p>Meletakkan titik pengamatan tepat berhimpit dengan salah satu titik segmen muatan sehingga memicu pembagian nol (singularitas semu).</p>
   </details>
   <details>
@@ -1336,7 +1336,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Lakukan enam pemeriksaan secara berurutan setelah memperoleh jawaban akhir; perhatikan bahwa ketidakpastian jarak r memberi sumbangan ganda (faktor 2) karena kuadrat di penyebut.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: jika q₁ dan q₂ diketahui dengan ketelitian 1% sementara jarak r memiliki ketidakpastian 3%, maka δF/F = √(1² + 1² + 6²) ≈ 6,16%. Latihan: audit perhitungan lama seorang siswa yang salah satuan cm ke m dan lupa membalik tanda elektron.</p>
   <h4>Batas Cakupan</h4><p>Hanya memakai rambatan galat standar kuadratur untuk variabel saling bebas tanpa analisis kovariansi matriks.</p>
-  <h4>Keterkaitan</h4><p>Menjadi protokol baku sebelum memasuki sintesis studi kasus terpadu di Bab 19. <em>Sumber:</em> NIST CODATA (2022); Purcell &amp; Morin (2013, ed. 3 SI).</p>
+  <h4>Keterkaitan</h4><p>Menjadi protokol baku sebelum memasuki sintesis studi kasus terpadu di Bab 19. <em>Sumber:</em> NIST CODATA (2022); Purcell &amp; Morin (2013, Bab 1.3).</p>
   <h4>Kesalahan umum</h4><p>Menulis 7 angka penting pada hasil akhir padahal data jarak penggaris hanya akurat sampai 2–3 angka penting.</p>
   </details>
 </details>
@@ -1352,24 +1352,24 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca menentukan F_e dan E di posisi rata-rata elektron atom hidrogen dan menilai ketahanan medan atomik terhadap medan laboratorium.</p>
   <h4>Poin bahasan</h4><p>Jari-jari Bohr a₀ ≈ 5,29177×10⁻¹¹ m; perbandingan kuat medan inti proton (~5×10¹¹ N/C) terhadap batas tembus udara kering (~3×10⁶ N/C); keterbatasan model orbit klasik vs distribusi awan probabilitas.</p>
-  <h4>Definisi &amp; notasi</h4><p>a₀ = 5,29177×10⁻¹¹ m; E_Bohr = k_e e/a₀² ≈ 5,14×10¹¹ N/C; F_Bohr = e E_Bohr ≈ 8,24×10⁻⁸ N.</p>
+  <h4>Definisi &amp; notasi</h4><p>a₀ = 5,29177×10⁻¹¹ m; E_Bohr = k_e e/a₀² ≈ 5,14×10¹¹ N/C; batas tembus udara kering ≈ 3×10⁶ N/C; gaya tarik F_Bohr dirujuk dari Bab 4D.</p>
   <h4>Rumus &amp; prosedur</h4><p>Substitusi nilai e dan a₀ ke hukum Coulomb; bandingkan rasio E_Bohr terhadap medan laboratorium 2000 N/C; jelaskan mengapa medan luar biasa lemah hanya menggeser sedikit awan elektron (efek Stark kecil).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: medan atomik di jari-jari Bohr ~2,5×10⁸ kali lebih kuat daripada medan dalam tabung defleksi Bab 16. Latihan: hitung percepatan sentripetal klasik dan kelajuan orbit elektron pada jarak a₀ dan periksa rasio v/c.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas penyelesaian persamaan Schrödinger atau pergeseran tingkat energi Efek Stark secara kuantum.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan konstanta e CODATA 2022 (Bab 18) dan rasio gaya 16.D ke objek fisika paling mendasar. <em>Sumber:</em> NIST CODATA (2022); Purcell &amp; Morin (2013, ed. 3 SI).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan konstanta e CODATA 2022 (Bab 18) dan rasio gaya 16.D ke objek fisika paling mendasar. <em>Sumber:</em> NIST CODATA (2022); Purcell &amp; Morin (2013, Bab 1.3).</p>
   <h4>Kesalahan umum</h4><p>Menganggap model planet klasik elektron mengorbit proton stabil menurut elektrodinamika klasik (seharusnya runtuh oleh radiasi Larmor).</p>
   </details>
   <details>
-  <summary><h3>B. Studi Kasus 2: Interaksi Dipol Molekul Air dan Struktur Polaritas</h3></summary>
-  <p><strong>Catatan:</strong> Menerapkan model dipol Bab 10 untuk menaksir gaya dan medan antar-molekul air pada skala nanometer.</p>
+  <summary><h3>B. Studi Kasus 2: Gaya Interaksi Antar-Dipol Molekul HCl pada Jarak Sub-Nanometer</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan skenario dua molekul HCl sejajar (berbeda dari contoh H₂O dan angka Bab 10) untuk menghitung gaya tarik dipol–dipol 1/r⁴.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca menghitung medan aksial dan ekuatorial dari momen dipol permanen serta menilai mengapa interaksi molekuler meluruh cepat terhadap jarak.</p>
-  <h4>Poin bahasan</h4><p>Momen dipol eksperimen molekul air (p ≈ 6,17×10⁻³⁰ C·m ≈ 1,85 D); perhitungan kuat medan pada jarak r = 1 nm; penjelasan fisis pentingnya peluruhan 1/r³ dalam cairan polar.</p>
-  <h4>Definisi &amp; notasi</h4><p>E_ax = 2 k_e p/r³; E_eq = k_e p/r³ [N/C]; 1 D = 3,33564×10⁻³⁰ C·m.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Konversi momen dipol ke satuan SI (C·m); cek syarat jarak jauh r ≫ d_efektif molekul; evaluasi kuat medan aksial dan ekuatorial serta bandingkan rasionya (2:1).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh (terhitung Python, referensi skala): untuk dipol uji p = 2×10⁻¹² C·m pada r = 10 cm diperoleh E_ax = 35,95 N/C dan E_eq = 17,98 N/C; pada skala molekul air p = 6,17×10⁻³⁰ C·m pada r = 1 nm diperoleh E_ax ≈ 1,11×10⁸ N/C. Latihan: hitung gaya interaksi kasar saat dua dipol air sejajar pada jarak 1 nm.</p>
+  <h4>Tujuan</h4><p>Pembaca menghitung kuat medan lokal dan gaya tarik antara dua dipol permanen sejajar ujung-ke-ekor pada skala sub-nanometer.</p>
+  <h4>Poin bahasan</h4><p>Momen dipol permanen HCl (1,08 D = 3,60×10⁻³⁰ C·m); penurunan gaya tarik ujung-ke-ekor F = 6 k_e p²/r⁴ dari gradien medan aksial; konsekuensi peluruhan cepat pada sifat gas nyata.</p>
+  <h4>Definisi &amp; notasi</h4><p>p_HCl = 1,08 D = 3,602×10⁻³⁰ C·m; E_ax = 2 k_e p/r³ [N/C]; F_dd = 6 k_e p²/r⁴ [N].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi E_ax dari molekul pertama pada lokasi r = 0,40 nm; gunakan turunan |dE_ax/dr| = 6 k_e p/r⁴ untuk memperoleh besar gaya tarik F_dd = p |dE_ax/dr|.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh (terhitung Python): dua molekul HCl sejajar ujung-ke-ekor pada r = 0,40 nm menghasilkan E_ax = 1,01×10⁹ N/C dan gaya tarik dipol–dipol F_dd = 2,73×10⁻¹¹ N. Latihan: tentukan berapa persen gaya turun bila jarak kedua molekul melebar dari 0,40 nm ke 0,50 nm.</p>
   <h4>Batas Cakupan</h4><p>Tidak menghitung ikatan hidrogen kuantum maupun efek dielektrik kolektif air cair (dibahas di rumpun Dielektrik).</p>
-  <h4>Keterkaitan</h4><p>Menjembatani model dipol makroskopik Bab 10 dengan fenomena kimia-fisika sehari-hari. <em>Sumber:</em> Griffiths (2024, ed. 5); Ling, Sanny, &amp; Moebs (2016, OpenStax Vol. 2).</p>
+  <h4>Keterkaitan</h4><p>Menjembatani model dipol makroskopik Bab 10 dengan fenomena kimia-fisika sehari-hari. <em>Sumber:</em> Griffiths (2024, Bab 2.1.4 &amp; Bab 3.4); Ling, Sanny, &amp; Moebs (2016, Bab 5.5–5.7).</p>
   <h4>Kesalahan umum</h4><p>Menerapkan pendekatan dipol jauh pada jarak r yang lebih kecil daripada ukuran ikatan molekul itu sendiri.</p>
   </details>
   <details>
@@ -1382,7 +1382,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Tetapkan target Y dan geometri tabung (L, D, d); hitung kuat medan E yang diperlukan; periksa syarat bebas benturan y(L) < d/2 serta syarat nonrelativistik v₀ ≪ c; audit dimensi dan angka penting.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: dengan parameter Bab 16 (L = 5 cm, v₀ = 1,5×10⁷ m/s, E = 2000 N/C) diperoleh y = 1,954 mm dan θ = 4,47°; bila jarak layar D = 20 cm, Y = 1,95 + 15,64 = 17,59 mm. Latihan: rancang E baru agar Y tepat 25 mm dan periksa apakah masih aman bila d = 1,5 cm.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas rangkaian sumber tegangan tinggi, filamen pemanas katoda, maupun pelapis fosfor layar.</p>
-  <h4>Keterkaitan</h4><p>Menyatukan hasil Bab 14 (pelat sejajar & fringing) dengan Bab 16 (lintasan elektron) dan Bab 18 (daftar periksa audit). <em>Sumber:</em> NIST CODATA (2022); Millikan (1913, Phys. Rev. 2, 109–143); Griffiths (2024, ed. 5); Ling, Sanny, &amp; Moebs (2016, OpenStax Vol. 2).</p>
+  <h4>Keterkaitan</h4><p>Menyatukan hasil Bab 14 (pelat sejajar & fringing) dengan Bab 16 (lintasan elektron) dan Bab 18 (daftar periksa audit). <em>Sumber:</em> NIST CODATA (2022); Griffiths (2024, Bab 2.1 &amp; Bab 3.4); Ling, Sanny, &amp; Moebs (2016, Bab 5.5–5.7).</p>
   <h4>Kesalahan umum</h4><p>Hanya memeriksa simpangan layar akhir Y tanpa mengecek apakah berkas elektron sudah menabrak pelat defleksi sebelum keluar.</p>
   </details>
   <details>
@@ -1395,20 +1395,20 @@
   <h4>Rumus &amp; prosedur</h4><p>Tetapkan radius elektroda R dan jarak kerja nominal z₀; evaluasi f(z₀) dan turunannya; hitung perubahan relatif ΔE/E akibat getaran mekanis Δz.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: elektroda cakram R = 10 cm dengan σ = 4 nC/m² bekerja pada z₀ = 5 cm memberi E = 124,86 N/C (55,3% dari nilai bidang tak hingga 225,88 N/C). Latihan: tentukan apakah perubahan jarak ±0,5 cm pada z₀ = 5 cm menimbulkan variasi medan lebih dari 10%.</p>
   <h4>Batas Cakupan</h4><p>Pembahasan terbatas pada model muatan tetap di ruang hampa tanpa memperhitungkan sirkuit penguat sinyal atau permitivitas bahan dielektrik.</p>
-  <h4>Keterkaitan</h4><p>Mempraktikkan turunan dan fungsi distribusi kontinu Bab 13–14 pada perancangan parameter alat ukur nyata. <em>Sumber:</em> NIST CODATA (2022); Millikan (1913, Phys. Rev. 2, 109–143); Griffiths (2024, ed. 5); Ling, Sanny, &amp; Moebs (2016, OpenStax Vol. 2).</p>
+  <h4>Keterkaitan</h4><p>Mempraktikkan turunan dan fungsi distribusi kontinu Bab 13–14 pada perancangan parameter alat ukur nyata. <em>Sumber:</em> NIST CODATA (2022); Griffiths (2024, Bab 2.1 &amp; Bab 3.4); Ling, Sanny, &amp; Moebs (2016, Bab 5.5–5.7).</p>
   <h4>Kesalahan umum</h4><p>Menganggap kuat medan tepat di atas elektroda cakram berjarak z = 0,5 R sudah sama dengan kuat medan bidang tak hingga σ/(2ε₀).</p>
   </details>
   <details>
-  <summary><h3>E. Studi Kasus 5: Rekonstruksi Analisis Eksperimen Tetes Minyak Modern</h3></summary>
-  <p><strong>Catatan:</strong> Melakukan pengolahan data simulasi tetes minyak bergaya Millikan untuk mengekstrak faktor persekutuan terbesar (muatan elementer e).</p>
+  <summary><h3>E. Studi Kasus 5: Pemodelan Defleksi Tetes Tinta pada Printer Inkjet Elektrostatik</h3></summary>
+  <p><strong>Catatan:</strong> Mengaplikasikan medan seragam pelat paralel dan kinematika proyektil pada instrumen cetak komersial berkecepatan tinggi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca menerapkan algoritma pemeriksaan rasio bilangan bulat dari beberapa data q_i untuk menilai kualitas penentuan nilai e.</p>
-  <h4>Poin bahasan</h4><p>Pola distribusi muatan diskret q_i = n_i e dari sekumpulan tetes minyak berbeda ukuran; sumber ketidakpastian dominan (pengukuran radius/waktu jatuh dan viskositas udara); perbandingan terhadap definisi eksak e 2019.</p>
-  <h4>Definisi &amp; notasi</h4><p>q_i = m_i g / E; residu kuantisasi r_i = |q_i − n_i e| / e; toleransi eksperimen pengantar biasanya berada pada beberapa persen.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Urutkan nilai q_i hasil hitung dari terkecil ke terbesar; hitung selisih antar-nilai berurutan Δq; periksa apakah seluruh nilai mendekati kelipatan bulat nilai dasar yang sama; hitung galat relatif terhadap e CODATA 2022.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: lima data tetes minyak {3,20; 4,81; 6,42; 8,00; 9,61}×10⁻¹⁹ C menghasilkan selisih rata-rata ≈ 1,603×10⁻¹⁹ C (selisih < 0,1% dari nilai eksak e). Latihan: diagnosis satu titik data bernilai 5,55×10⁻¹⁹ C sebagai kemungkinan kesalahan pembacaan jarak pelat.</p>
+  <h4>Tujuan</h4><p>Pembaca menghitung simpangan akhir tetes tinta bermuatan pada kertas serta memeriksa toleransi waktu transit dan batas tembus udara.</p>
+  <h4>Poin bahasan</h4><p>Prinsip kerja printer inkjet kontinyu (pengisian tetes, pelat defleksi seragam, ruang hanyut bebas medan); perbandingan skala massa-ke-muatan tetes tinta terhadap elektron; syarat keamanan E &lt; E_tembus udara.</p>
+  <h4>Definisi &amp; notasi</h4><p>m = 1,0×10⁻¹⁰ kg; q = 1,2×10⁻¹² C; v₀ = 20 m/s; panjang pelat L = 1,5 cm; jarak hanyut ke kertas D = 1,0 cm; kuat medan E = 5,0×10⁵ N/C.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung percepatan a = qE/m dan waktu transit t_L = L/v₀; evaluasi simpangan di ujung pelat y = ½ a t_L² serta simpangan total di kertas Y = y + D(a t_L / v₀); cek bahwa E &lt; 3×10⁶ N/C.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh (terhitung Python): parameter di atas memberi a = 6000 m/s², t_L = 0,75 ms, simpangan keluar pelat y = 1,687 mm, dan posisi jatuh di kertas Y = 3,937 mm. Latihan: hitung nilai E yang diperlukan untuk menghasilkan simpangan tepat Y = 2,50 mm bagi tetes dengan muatan sama.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup koreksi slip-flow gas maupun otomasi kamera pelacak modern di laboratorium riset.</p>
-  <h4>Keterkaitan</h4><p>Menutup busur historis dari Bab 1 (kuantisasi muatan) melalui Bab 16 (kesetimbangan gaya) hingga standar metrologi Bab 18. <em>Sumber:</em> Millikan (1913, Phys. Rev. 2, 109–143); NIST CODATA (2022).</p>
+  <h4>Keterkaitan</h4><p>Menggabungkan pelat paralel Bab 14, dinamika proyektil Bab 16B, dan batas tembus udara Bab 16E pada perangkat cetak nyata. <em>Sumber:</em> Millikan (1913, Phys. Rev. 2, 109–143); Ling, Sanny, &amp; Moebs (2016, Bab 5.7).</p>
   <h4>Kesalahan umum</h4><p>Mengambil nilai q terkecil dalam himpunan data sebagai nilai e tanpa menguji apakah nilai tersebut justru kelipatan 2e atau 3e.</p>
   </details>
   <details>
@@ -1421,7 +1421,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Kerjakan lima soal sintesis lintas bab (masing-masing memadukan minimal dua bab berbeda); cocokkan tiap langkah dengan daftar periksa enam langkah pada Subbab 18.E; identifikasi bab yang masih perlu diulang.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: soal evaluasi terpadu memadukan cincin bermuatan (13.D) dan elektron yang dilepas dari sumbu (16.A) untuk menguji mengapa percepatan tidak konstan. Latihan: buat perbandingan ringkas kapan buku ini (Coulomb) cukup dan kapan Anda harus membuka Buku 19 (Gauss) atau Buku 20 (Potensial).</p>
   <h4>Batas Cakupan</h4><p>Tidak menyajikan kunci jawaban lengkap berbentuk naskah buku ajar; fokus pada peta evaluasi dan rubrik penguasaan untuk tahap penulisan naskah.</p>
-  <h4>Keterkaitan</h4><p>Mengakhiri seluruh rangkaian Blueprint Buku 18 dan menghubungkan pembaca secara terarah ke jilid berikutnya dalam rumpun Elektrostatika. <em>Sumber:</em> NIST CODATA (2022); Millikan (1913, Phys. Rev. 2, 109–143); Griffiths (2024, ed. 5); Ling, Sanny, &amp; Moebs (2016, OpenStax Vol. 2).</p>
+  <h4>Keterkaitan</h4><p>Mengakhiri seluruh rangkaian Blueprint Buku 18 dan menghubungkan pembaca secara terarah ke jilid berikutnya dalam rumpun Elektrostatika. <em>Sumber:</em> NIST CODATA (2022); Griffiths (2024, Bab 2.1 &amp; Bab 3.4); Ling, Sanny, &amp; Moebs (2016, Bab 5.5–5.7).</p>
   <h4>Kesalahan umum</h4><p>Melatih soal hitungan mekanis per bab secara terpisah tanpa pernah menguji kemampuan menggabungkan dua konsep (mis. distribusi kontinu + dinamika partikel) dalam satu kasus.</p>
   </details>
 </details>
@@ -1432,9 +1432,9 @@
 <summary><h2>Daftar Pustaka Utama</h2></summary>
 <p><strong>Catatan:</strong> Seluruh sumber di bawah ini merupakan rujukan primer, publikasi standar metrologi resmi, dan buku teks akademik terverifikasi yang mendukung definisi, konstanta, derivasi, bukti eksperimen, dan contoh terhitung pada Bab 1–19.</p>
 <ol>
-  <li>Coulomb, C.-A. (1785). <em>Premier mémoire sur l'électricité et le magnétisme</em>. <em>Histoire de l'Académie Royale des Sciences</em>, 569–577. (Sumber primer eksperimen neraca puntir dan hukum kuadrat terbalik; mendukung Bab 2–3 dan Bab 18.)</li>
-  <li>Millikan, R. A. (1913). <em>On the Elementary Electrical Charge and the Avogadro Constant</em>. <em>Physical Review</em>, 2(2), 109–143. DOI: <a href="https://doi.org/10.1103/PhysRev.2.109">https://doi.org/10.1103/PhysRev.2.109</a>. (Sumber primer kuantisasi muatan dan tetes minyak; mendukung Bab 1, Bab 16, dan Bab 19.)</li>
-  <li>Williams, E. R., Faller, J. E., &amp; Hill, H. A. (1971). <em>New Experimental Test of Coulomb's Law: A Laboratory Upper Limit on the Photon Rest Mass</em>. <em>Physical Review Letters</em>, 26(12), 721–724. (Uji nol cangkang konsentris modern terhadap eksponen 1/r<sup>2+δ</sup>; mendukung Bab 3 dan Bab 18.)</li>
+  <li>Coulomb, C.-A. (1785). <em>Premier mémoire sur l'électricité et le magnétisme</em>. <em>Histoire de l'Académie Royale des Sciences</em>, 569–577. (Sumber primer eksperimen neraca puntir dan hukum kuadrat terbalik; mendukung Bab 2C, Bab 4, dan Bab 18.)</li>
+  <li>Millikan, R. A. (1913). <em>On the Elementary Electrical Charge and the Avogadro Constant</em>. <em>Physical Review</em>, 2(2), 109–143. DOI: <a href="https://doi.org/10.1103/PhysRev.2.109">https://doi.org/10.1103/PhysRev.2.109</a>. (Sumber primer kuantisasi muatan dan tetes minyak; mendukung Bab 1, Bab 3, dan Bab 16C.)</li>
+  <li>Williams, E. R., Faller, J. E., &amp; Hill, H. A. (1971). <em>New Experimental Test of Coulomb's Law: A Laboratory Upper Limit on the Photon Rest Mass</em>. <em>Physical Review Letters</em>, 26(12), 721–724. (Uji nol cangkang konsentris modern terhadap eksponen 1/r<sup>2+δ</sup>; mendukung Bab 6 dan Bab 18A.)</li>
   <li>NIST CODATA (2022). <em>Recommended Values of the Fundamental Physical Constants</em>. National Institute of Standards and Technology. Nilai acuan SI pasca-2019: <em>e</em> = 1,602176634×10⁻¹⁹ C (eksak); <em>c</em> = 299792458 m/s (eksak); ε₀ = 8,8541878188(14)×10⁻¹² F/m; μ₀ = 1,25663706127(20)×10⁻⁶ N/A²; <em>k<sub>e</sub></em> = 8,9875517862×10⁹ N·m²/C²; <em>N<sub>A</sub></em> = 6,02214076×10²³ mol⁻¹ (eksak). (Mendukung seluruh bab kuantitatif Bab 1–19.)</li>
   <li>Griffiths, D. J. (2024). <em>Introduction to Electrodynamics</em> (5th ed.). Cambridge University Press. ISBN 978-1-009-39775-9. (Rujukan standar derivasi vektor hukum Coulomb, superposisi, distribusi kontinu, dipol, dan batas elektrostatika; mendukung Bab 7–19.)</li>
   <li>Purcell, E. M., &amp; Morin, D. J. (2013). <em>Electricity and Magnetism</em> (3rd ed., SI units). Cambridge University Press. ISBN 978-1-107-01402-2. (Rujukan intuisi garis medan, fluks, perbandingan gaya listrik vs gravitasi, dan teorema kulit bola; mendukung Bab 1–17.)</li>
