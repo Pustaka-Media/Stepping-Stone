@@ -227,7 +227,7 @@
   <h4>Poin bahasan</h4><p>Perubahan suhu cepat menciptakan tegangan tarik permukaan yang proporsional dengan E·α_th·ΔT. Ketahanan kejut termal meningkat seiring kekuatan patah (σ_f) dan konduktivitas termal (k) yang tinggi serta modulus (E) dan koefisien muai termal (α_th) yang rendah (Callister &amp; Rethwisch, 2018, §19.5).</p>
   <h4>Definisi &amp; notasi</h4><p>Parameter kejut termal TSR = σ_f·k / (E·α_th); ΔT kritis.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Hitung rasio TSR antar-kandidat keramik. 2. Kurangi laju perubahan suhu atau perhalus tepi tajam. 3. Pilih Si₃N₄ atau SiC dibandingkan Al₂O₃ bila ΔT mendadak besar.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Silika leburan (fused silica) tahan kejut termal hebat karena α_th-nya sangat kecil (~0,5×10⁻⁶ /K), jauh di bawah alumina (~8×10⁻⁶ /K). Latihan: Sebutkan dua sifat fisik yang membuat SiC jauh lebih tahan kejut termal daripada alumina.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Dengan TSR = σ_f·k/(E·α_th), Al₂O₃ (σ_f ≈ 350 MPa, k ≈ 30 W/m·K, E ≈ 380 GPa, α_th ≈ 8×10⁻⁶ /K) memberi TSR ≈ 3,45 kW/m, sedangkan SiC (σ_f ≈ 450 MPa, k ≈ 120 W/m·K, E ≈ 410 GPa, α_th ≈ 4×10⁻⁶ /K) mencapai TSR ≈ 32,9 kW/m (~9,5× lebih tahan kejut termal). Latihan: Sebutkan dua sifat fisik yang membuat SiC jauh lebih tahan kejut termal daripada alumina.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan bilangan Biot transien.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan sifat termal ke aplikasi pelindung panas Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Menempatkan komponen alumina tebal dingin langsung ke nyala gas panas bersuhu >1.000 °C.</p>
@@ -688,7 +688,7 @@
   <p><strong>Catatan:</strong> Membuang panas rapat tinggi tanpa menimbulkan tegangan retak pada silikon.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memilih material substrat dan <em>heat spreader</em> dengan kecocokan α_th terhadap cip.</p>
-  <h4>Poin bahasan</h4><p>Semikonduktor daya (Si/SiC) membutuhkan isolator listrik sekaligus penghantar panas tinggi: keramik aluminium nitrida (AlN) sangat ideal (k ~170–200 W/(m·K), α_th mendekati Si). Untuk pelat dasar pendingin dipakai Al–SiC agar meminimalisasi retak solder akibat siklus panas (Callister &amp; Rethwisch, 2018, §18.21).</p>
+  <h4>Poin bahasan</h4><p>Semikonduktor daya (Si/SiC) membutuhkan isolator listrik sekaligus penghantar panas tinggi: keramik aluminium nitrida (AlN) sangat ideal (k ~170–200 W/(m·K), α_th mendekati Si). Untuk pelat dasar pendingin dipakai Al–SiC agar meminimalisasi retak solder akibat siklus panas (Callister &amp; Rethwisch, 2018, §19.3–§19.4).</p>
   <h4>Definisi &amp; notasi</h4><p>AlN; kecocokan koefisien muai termal (CTE <em>matching</em>); siklus solder.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Hitung selisih α_th antara cip, substrat, dan pelat dasar. 2. Maksimalkan konduktivitas termal k untuk menekan suhu sambungan (<em>junction temp</em>). 3. Pastikan sifat dielektrik substrat mencegah hubungan pendek.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Modul daya EV modern memakai substrat keramik AlN/Si₃N₄ berlapis tembaga untuk menyalurkan panas inverter ratusan kilowatt dengan aman. Latihan: Mengapa tembaga murni tidak selalu cocok ditempel langsung di bawah cip silikon besar tanpa penyangga CTE?</p>
@@ -1083,8 +1083,8 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan struktur biaya antara cetak injeksi, VARI, dan autoclave CFRP.</p>
   <h4>Poin bahasan</h4><p>Pada volume produksi kecil, biaya perkakas mahal (cetakan baja injeksi atau <em>die</em> RTM) mendominasi; pada volume besar, waktu siklus proses dan biaya bahan baku menentukan harga akhir per unit (Ashby, 2016, Bab 5).</p>
-  <h4>Definisi &amp; notasi</h4><p>Biaya tetap perkakas F; biaya variabel V; titik impas volume Q*.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Susun persamaan total biaya C(Q) = F + V·Q untuk dua rute proses. 2. Hitung titik impas Q* = (F₂ − F₁)/(V₁ − V₂). 3. Pilih proses termurah pada volume produksi rencana.</p>
+  <h4>Definisi &amp; notasi</h4><p>Biaya tetap perkakas F; biaya variabel V; titik impas volume Q<sup>*</sup>.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Susun persamaan total biaya C(Q) = F + V·Q untuk dua rute proses. 2. Hitung titik impas Q<sup>*</sup> = (F₂ − F₁)/(V₁ − V₂). 3. Pilih proses termurah pada volume produksi rencana.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Bila cetak 3D polimer memiliki F₁ = USD 200 dan V₁ = USD 25/unit, sedangkan cetak injeksi memiliki F₂ = USD 15.200 dan V₂ = USD 5/unit, titik impasnya Q<sup>*</sup> = 15.000/20 = 750 unit. Latihan: Hitung Q<sup>*</sup> bila biaya cetak injeksi V₂ turun menjadi USD 2/unit.</p>
   <h4>Batas Cakupan</h4><p>Perkiraan biaya awal perlu divalidasi penawaran pemasok.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan manufaktur Bab 4E &amp; 8A dengan kelayakan bisnis.</p>
