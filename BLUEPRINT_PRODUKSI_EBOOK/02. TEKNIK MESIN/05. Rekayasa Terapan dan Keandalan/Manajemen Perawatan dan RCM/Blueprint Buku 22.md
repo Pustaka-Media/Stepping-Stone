@@ -678,7 +678,7 @@
   <h4>Poin bahasan</h4><p>Empat jenis dampak operasional: output/kapasitas hilang, kualitas produk turun/scrap, peningkatan biaya operasi (energi/bahan kimia), dan layanan pelanggan terlambat; kriteria keputusan berbasis kelayakan ekonomi ('worth doing').</p>
   <h4>Definisi &amp; notasi</h4><p>Operational Consequence: kategori kegagalan terlihat yang tidak mengancam K3/lingkungan tetapi menimbulkan kerugian ekonomi tidak langsung selain biaya perbaikan.</p>
   <h4>Rumus &amp; prosedur</h4><p>Total kerugian per kejadian: C_op_total = C_perbaikan_langsung + (T_down x Laju_margin_hilang_per_jam) + C_scrap_atau_penalti.</p>
-  <h4>Contoh &amp; latihan</h4><p>Berhentinya motor konveyor pengemas utama selama 6 jam menyebabkan hilangnya output 300 ton produk dengan margin hilang jauh lebih besar daripada biaya mengganti bantalan. Latihan: hitung C_op_total untuk pompa yang menghentikan lini produksi 4 jam.</p>
+  <h4>Contoh &amp; latihan</h4><p>Berhentinya motor konveyor pengemas utama selama 6 jam menyebabkan hilangnya output 300 ton produk: jika biaya perbaikan langsung Rp8 juta, margin hilang Rp10 juta/jam, dan biaya scrap Rp2 juta, maka C_op_total = Rp8 juta + (6 × Rp10 juta) + Rp2 juta = Rp70 juta. Latihan: hitung C_op_total untuk pompa yang menghentikan lini produksi 4 jam.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas akuntansi biaya pabrik (cost accounting) atau depresiasi aset.</p>
   <h4>Keterkaitan</h4><p>Langsung dipakai sebagai tolok ukur uji ekonomi tugas proaktif pada Bab 10. Sumber: SAE JA1011 (1999/2009), Section 5.5; Moubray, J. (1997), RCM II, Bab 5.</p>
   <h4>Kesalahan umum</h4><p>Mengklasifikasikan kerusakan motor yang memiliki unit cadangan instan sebagai operasional padahal tidak ada produksi yang hilang.</p>
@@ -903,7 +903,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Perbedaan safe-life vs economic-life: untuk S/E, tidak boleh ada kegagalan sebelum usia buang (harus lebih ketat dari umur terpendek); untuk O/N, cukup mayoritas besar bertahan hingga usia buang.</p>
   <h4>Contoh &amp; latihan</h4><p>Penggantian filter udara masuk ruang panel pendingin motor setiap 3 bulan saat lingkungan berdebu konsisten, atau penggantian selang hidrolik bertekanan tinggi sesuai batas umur pabrik sebelum getas. Latihan: nilai kelayakan scheduled discard untuk bantalan motor induksi yang dipasang dengan beban bervariasi.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas metode penetapan batas safe-life uji lelah laboratorium pesawat.</p>
-  <h4>Keterkaitan</h4><p>Berhubungan langsung dengan pengelolaan stok suku cadang baru yang sudah dibahas secara umum pada Bab 7. Sumber: SAE JA1011 (1999/2009), Section 5.7.3–5.7.4; Nowlan &amp; Heap (1978), AD-A066-579.</p>
+  <h4>Keterkaitan</h4><p>Berhubungan langsung dengan kebutuhan ketersediaan suku cadang (lead time) yang memengaruhi total downtime pada Bab 7.D. Sumber: SAE JA1011 (1999/2009), Section 5.7.3–5.7.4; Nowlan &amp; Heap (1978), AD-A066-579.</p>
   <h4>Kesalahan umum</h4><p>Menerapkan scheduled discard untuk komponen elektronik yang berpola kegagalan acak (Pola E).</p>
   </details>
   <details>
@@ -914,7 +914,7 @@
   <h4>Poin bahasan</h4><p>Risiko kualitas pekerjaan bengkel dan mortalitas dini pada restoration versus biaya beli komponen baru dan pembuangan limbah pada discard; ketersediaan fasilitas bengkel dan toleransi presisi.</p>
   <h4>Definisi &amp; notasi</h4><p>Restoration-Discard Trade-off: pemilihan antara biaya + risiko mutu perbaikan ulang dibanding biaya + kepastian mutu unit baru.</p>
   <h4>Rumus &amp; prosedur</h4><p>Kriteria banding: bandingkan (C_rework + Risiko_mortalitas_dini + Waktu_tunggu_bengkel) terhadap (C_baru + C_pasang + C_limbah) selama satu siklus umur yang setara.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk motor kecil kurang dari 15 kW, mengganti bantalan baru atau bahkan motor baru sering kali lebih cepat dan lebih andal daripada membayar biaya rewinding manual berisiko cacat isolasi. Latihan: buat perbandingan sederhana untuk motor 5 kW vs 200 kW.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk motor kecil 7,5 kW (kurang dari 15 kW), biaya rewinding manual sekitar Rp4,5 juta ditambah waktu tunggu bengkel dan risiko cacat isolasi dini sering kali kalah menguntungkan dibandingkan membeli motor baru seharga sekitar Rp6 juta dengan garansi penuh. Latihan: buat perbandingan sederhana untuk motor 5 kW vs 200 kW.</p>
   <h4>Batas Cakupan</h4><p>Batas ekonomis tepat bergantung pada tarif jasa bengkel lokal dan harga pasar motor.</p>
   <h4>Keterkaitan</h4><p>Mengarah pada keputusan akhir di Lembar Kerja Keputusan Bab 15. Sumber: SAE JA1011 (1999/2009), Section 5.7.3–5.7.4; Nowlan &amp; Heap (1978), AD-A066-579.</p>
   <h4>Kesalahan umum</h4><p>Memilih rekondisi untuk komponen berharga murah tanpa menghitung risiko kesalahan perakitan ulang.</p>
@@ -957,7 +957,7 @@
   <h4>Tujuan</h4><p>Pembaca memahami peran Pertanyaan 7 sebagai pengaman terakhir agar tidak ada risiko residu tanpa kebijakan.</p>
   <h4>Poin bahasan</h4><p>Empat jenis default actions utama: (1) failure-finding tasks (khusus kegagalan tersembunyi); (2) redesign/modifikasi satu kali (one-time change); (3) perubahan prosedur operasi; (4) run-to-failure terkendali (no scheduled maintenance).</p>
   <h4>Definisi &amp; notasi</h4><p>Default Action: tindakan yang wajib dijalankan ketika tidak ada tugas proaktif (on-condition, restoration, atau discard) yang layak secara teknis dan/atau ekonomis.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pemetaan berdasarkan konsekuensi: Hidden = Failure-Finding -lebih dari  jika tidak ada/tidak cukup = Redesign wajib; Safety/Environmental = Redesign wajib; Operational/Non-Operational = Run-to-Failure (atau Redesign jika ekonomis).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pemetaan berdasarkan konsekuensi: Hidden = Failure-Finding  →  jika tidak ada/tidak cukup = Redesign wajib; Safety/Environmental = Redesign wajib; Operational/Non-Operational = Run-to-Failure (atau Redesign jika ekonomis).</p>
   <h4>Contoh &amp; latihan</h4><p>Bila tidak ada cara memprediksi kapan papan relay proteksi motor akan gagal diam-diam, tim tidak boleh memilih run-to-failure; tim wajib membuat jadwal uji fungsi (failure-finding) atau mengganti desainnya ke sistem self-diagnostic. Latihan: petakan default action untuk empat kategori konsekuensi.</p>
   <h4>Batas Cakupan</h4><p>Keputusan run-to-failure tidak sah untuk kegagalan Safety, Environmental, maupun kegagalan tersembunyi berisiko K3.</p>
   <h4>Keterkaitan</h4><p>Diuraikan masing-masing pada Subbab B–F dan Bab 14. Sumber: SAE JA1011 (1999/2009), Section 5.7.5 dan 5.8; Moubray, J. (1997), RCM II, Bab 8.</p>
@@ -1121,9 +1121,9 @@
   <p><strong>Catatan:</strong> Alur biner H1 hingga H5 untuk setiap mode kegagalan tersembunyi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menjalankan pohon keputusan cabang Hidden secara presisi.</p>
-  <h4>Poin bahasan</h4><p>H1 (apakah tugas on-condition layak dan efektif?); H2 (scheduled restoration?); H3 (scheduled discard?); H4 (failure-finding?); H5 (apakah kegagalan ganda berdampak S/E -lebih dari  wajib redesign? Jika tidak -lebih dari  RTF).</p>
+  <h4>Poin bahasan</h4><p>H1 (apakah tugas on-condition layak dan efektif?); H2 (scheduled restoration?); H3 (scheduled discard?); H4 (failure-finding?); H5 (apakah kegagalan ganda berdampak S/E  →  wajib redesign? Jika tidak  →  RTF).</p>
   <h4>Definisi &amp; notasi</h4><p>Hidden Branch (H1–H5): jalur keputusan khusus mode kegagalan dengan kolom H = Ya.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Alur berurutan: H1 -lebih dari  jika Ya, hentikan dan catat tugas. Jika Tidak, lanjut ke H2 -lebih dari  H3 -lebih dari  H4 -lebih dari  H5. Tidak boleh melompati urutan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Alur berurutan: H1  →  jika Ya, hentikan dan catat tugas. Jika Tidak, lanjut ke H2  →  H3  →  H4  →  H5. Tidak boleh melompati urutan.</p>
   <h4>Contoh &amp; latihan</h4><p>Relai overload motor gagal trip: H=Y, H1=T (tidak ada gejala P-F praktis), H2=T (tidak bisa direkondisi keandalan seperti baru), H3=T (kegagalan acak), H4=Y (uji injeksi arus tiap 3 bulan). Latihan: telusuri jalur H1–H5 untuk sakelar level tinggi tangki.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup cabang kombinasi tugas kompleks di luar aturan JA1011.</p>
   <h4>Keterkaitan</h4><p>Memanfaatkan teori Bab 8 dan Bab 13 dalam satu alur kerja visual. Sumber: Moubray, J. (1997), RCM II, Bab 9; SAE JA1012 (2002/2011), Decision Logic.</p>
@@ -1134,9 +1134,9 @@
   <p><strong>Catatan:</strong> Alur biner S1–S4 / E1–E4 untuk risiko jiwa dan lingkungan hidup.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menerapkan gerbang keputusan paling ketat untuk kegagalan terlihat berkonsekuensi S atau E.</p>
-  <h4>Poin bahasan</h4><p>S1/E1 (on-condition?); S2/E2 (scheduled restoration?); S3/E3 (scheduled discard?); S4/E4 (apakah kombinasi tugas tersedia? Jika tidak -lebih dari  redesign wajib).</p>
+  <h4>Poin bahasan</h4><p>S1/E1 (on-condition?); S2/E2 (scheduled restoration?); S3/E3 (scheduled discard?); S4/E4 (apakah kombinasi tugas tersedia? Jika tidak  →  redesign wajib).</p>
   <h4>Definisi &amp; notasi</h4><p>Safety/Environmental Branch: jalur keputusan di mana kriteria efektivitasnya adalah menekan risiko hingga tingkat tolerable, bukan penghematan biaya.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Alur berurutan: bila S=Y atau E=Y, cek S1 -lebih dari  S2 -lebih dari  S3 -lebih dari  S4. Jika keempatnya Tidak, keputusan akhir mutlak adalah Redesign Wajib (no run-to-failure allowed).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Alur berurutan: bila S=Y atau E=Y, cek S1  →  S2  →  S3  →  S4. Jika keempatnya Tidak, keputusan akhir mutlak adalah Redesign Wajib (no run-to-failure allowed).</p>
   <h4>Contoh &amp; latihan</h4><p>Retakan pada pelindung kopling logam: S=Y, S1=Y (inspeksi visual keretakan dan kekencangan baut berkala). Bila tidak cukup menurunkan risiko ke batas aman, desain ulang pelindung menjadi lebih kuat. Latihan: telusuri jalur E1–E4 untuk kebocoran seal pompa asam.</p>
   <h4>Batas Cakupan</h4><p>Penilaian apakah risiko sudah 'tolerable' tetap mengacu pada standar K3L perusahaan.</p>
   <h4>Keterkaitan</h4><p>Berpasangan langsung dengan definisi konsekuensi keselamatan dan lingkungan pada Bab 9.B–C. Sumber: Moubray, J. (1997), RCM II, Bab 9; SAE JA1012 (2002/2011), Decision Logic.</p>
@@ -1149,7 +1149,7 @@
   <h4>Tujuan</h4><p>Pembaca mampu membedakan keputusan ekonomi kategori O dan N pada diagram keputusan.</p>
   <h4>Poin bahasan</h4><p>O1/N1 (on-condition worth doing?); O2/N2 (restoration worth doing?); O3/N3 (discard worth doing?); O4/N4 (RTF terjadwal atau usulkan desirable redesign bila ekonomis).</p>
   <h4>Definisi &amp; notasi</h4><p>Economic Branches (O/N): jalur keputusan ketika dampak keselamatan dan lingkungan bernilai Tidak (S=T, E=T).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Alur berurutan: cek O1/N1 -lebih dari  O2/N2 -lebih dari  O3/N3 dengan uji biaya (C_tugas lebih kecil dari C_gagal). Jika tidak ada yang worth doing, pilih No Scheduled Maintenance (RTF) dan periksa apakah desain ulang layak secara ekonomi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Alur berurutan: cek O1/N1  →  O2/N2  →  O3/N3 dengan uji biaya (C_tugas lebih kecil dari C_gagal). Jika tidak ada yang worth doing, pilih No Scheduled Maintenance (RTF) dan periksa apakah desain ulang layak secara ekonomi.</p>
   <h4>Contoh &amp; latihan</h4><p>Bantalan motor pompa utama tunggal (O=Y): O1=Y (analisis vibrasi bulanan biayanya jauh lebih kecil dari kerugian berhenti produksi 12 jam). Latihan: telusuri jalur N1–N3 untuk lampu indikator lokal panel.</p>
   <h4>Batas Cakupan</h4><p>Jika nilai biaya perbaikan sulit dipastikan, gunakan estimasi orde besaran konservatif dan catat asumsinya.</p>
   <h4>Keterkaitan</h4><p>Memakai uji 'worth doing' dari Bab 10.C. Sumber: Moubray, J. (1997), RCM II, Bab 9; SAE JA1012 (2002/2011), Decision Logic.</p>
@@ -1230,7 +1230,7 @@
   <p><strong>Catatan:</strong> Mengidentifikasi penyebab fisik tingkat LRU yang relevan pada konteks operasi lembap 24/7.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menyusun daftar mode kegagalan realistis untuk komponen mekanik, listrik, dan proteksi motor.</p>
-  <h4>Poin bahasan</h4><p>1-A-1 bantalan bola DE macet akibat aus/pelumasan buruk; 1-A-2 isolasi lilitan stator tembus/hubung singkat karena panas berlebih/lembap; 1-A-3 poros patah/kopling lepas karena misalignment; 1-B-1 sambungan kabel terminal longgar memicu ketidakseimbangan fasa; 2-A-1 pelindung kopling lepas/retak karena korosi atau tidak dipasang kembali; 4-A-1 kontak relai overload lengket/gagal membuka.</p>
+  <h4>Poin bahasan</h4><p>1-A-1 bantalan bola DE macet akibat aus/pelumasan buruk; 1-A-2 isolasi lilitan stator tembus/hubung singkat karena panas berlebih/lembap; 1-A-3 poros patah/kopling lepas karena misalignment; 1-B-1 sambungan kabel terminal longgar memicu ketidakseimbangan fasa; 2-A-1 pelindung kopling lepas/retak karena korosi atau tidak dipasang kembali; 3-A-1 seal kotak terminal rusak/bocor air akibat getas atau pemasangan kurang rapat; 4-A-1 kontak relai overload lengket/gagal membuka.</p>
   <h4>Definisi &amp; notasi</h4><p>LRU Scope M-101A: bantalan DE/NDE, gulungan stator, kotak terminal, kopling, pelindung kopling, relai overload, dan sirip pendingin kipas.</p>
   <h4>Rumus &amp; prosedur</h4><p>Penyaringan: hanya masukkan mode yang pernah terjadi, sudah ada dalam PM, atau memiliki risiko K3/lingkungan berat; abaikan kerusakan tak realistis.</p>
   <h4>Contoh &amp; latihan</h4><p>Tersumbatnya sirip pendingin kipas eksternal oleh debu lembap merupakan mode kegagalan pemicu pemanasan berlebih yang sangat masuk akal pada pabrik proses. Latihan: tambahkan dua mode kegagalan terkait kesalahan manusia saat perawatan motor.</p>
@@ -1274,7 +1274,7 @@
   <p><strong>Catatan:</strong> Pemilihan tugas on-condition berbasis teknologi CBM dan interval P-F.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menerapkan logika O1 (on-condition) pada mode kegagalan operasional utama motor.</p>
-  <h4>Poin bahasan</h4><p>Untuk bantalan DE/NDE (1-A-1): O1 = Ya -lebih dari  analisis vibrasi spektral 3-arah + suhu rumah bantalan setiap 1 bulan (T_PF diperkirakan 2–3 bulan); untuk terminal longgar (1-B-1): O1 = Ya -lebih dari  termografi inframerah kotak terminal setiap 3 bulan saat beban penuh.</p>
+  <h4>Poin bahasan</h4><p>Untuk bantalan DE/NDE (1-A-1): O1 = Ya  →  analisis vibrasi spektral 3-arah + suhu rumah bantalan setiap 1 bulan (T_PF diperkirakan 2–3 bulan); untuk terminal longgar (1-B-1): O1 = Ya  →  termografi inframerah kotak terminal setiap 3 bulan saat beban penuh.</p>
   <h4>Definisi &amp; notasi</h4><p>P-F Basis M-101A: vibrasi spektral memberi jendela peringatan 8–12 minggu sebelum bantalan macet total; termografi mendeteksi titik panas sambungan jauh sebelum isolasi meleleh.</p>
   <h4>Rumus &amp; prosedur</h4><p>Aturan interval: pilih I_inspeksi kurang dari atau sama dengan 0,5 x T_PF_min. Pada T_PF_min 8 minggu, interval bulanan (4 minggu) masih memenuhi syarat.</p>
   <h4>Contoh &amp; latihan</h4><p>Dengan biaya inspeksi rute CBM sangat rendah dibanding kerugian produksi berhenti 14 jam akibat bantalan macet, tugas O1 jelas layak secara ekonomi (worth doing). Latihan: hitung apakah interval 6 minggu masih aman bila T_PF minimum 8 minggu.</p>
@@ -1313,7 +1313,7 @@
   <p><strong>Catatan:</strong> Menghitung interval failure-finding (FFI) untuk fungsi tersembunyi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan seluruh jalur H1–H5 dan menghitung FFI praktis bagi relai overload motor.</p>
-  <h4>Poin bahasan</h4><p>4-A-1 adalah Hidden (H=Y). H1=T (tidak ada gejala P-F praktis sebelum gagal); H2=T (bukan keausan seragam yang bisa dipulihkan); H3=T (kegagalan kontak acak); H4=Y -lebih dari  failure-finding task (uji injeksi arus sekunder).</p>
+  <h4>Poin bahasan</h4><p>4-A-1 adalah Hidden (H=Y). H1=T (tidak ada gejala P-F praktis sebelum gagal); H2=T (bukan keausan seragam yang bisa dipulihkan); H3=T (kegagalan kontak acak); H4=Y  →  failure-finding task (uji injeksi arus sekunder).</p>
   <h4>Definisi &amp; notasi</h4><p>Target Contoh: M_tive relai overload = 15 tahun; frekuensi kejadian overload (Lambda_D) = 0,2 kali/tahun; toleransi risiko kebakaran motor (Lambda_MF_tol) = 0,002 kali/tahun.</p>
   <h4>Rumus &amp; prosedur</h4><p>U_avg_max = Lambda_MF_tol / Lambda_D = 0,002 / 0,2 = 0,01 (1%). FFI kurang dari atau sama dengan  2 x U_avg_max x M_tive = 2 x 0,01 x 15 = 0,3 tahun (~3,6 bulan, dibulatkan konservatif 3 bulan).</p>
   <h4>Contoh &amp; latihan</h4><p>Tim listrik menjadwalkan uji injeksi fungsi trip relai overload setiap 3 bulan (atau setiap 6 bulan jika dilengkapi relai elektronik dengan diagnostik mandiri berkeandalan lebih tinggi). Latihan: hitung ulang FFI jika M_tive relai ditingkatkan menjadi 25 tahun.</p>
@@ -1385,7 +1385,7 @@
   <h4>Tujuan</h4><p>Pembaca memahami kapan dan bagaimana sebuah analisis RCM harus diperbarui.</p>
   <h4>Poin bahasan</h4><p>Mengapa RCM bukan proyek satu kali; enam pemicu review: (1) perubahan konteks operasi/kapasitas; (2) munculnya mode kegagalan baru yang tak terduga; (3) hasil uji failure-finding gagal; (4) perubahan regulasi K3L; (5) modifikasi/penggantian peralatan; (6) perubahan teknologi sensor/CBM.</p>
   <h4>Definisi &amp; notasi</h4><p>Living RCM Program: sistem umpan balik berkelanjutan yang memperbarui analisis, interval tugas, dan daftar mode kegagalan berdasarkan bukti operasi nyata.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Siklus PDCA RCM: Jalankan tugas -lebih dari  Rekam temuan &amp; kegagalan dengan kode RCM -lebih dari  Tinjau bila terjadi pemicu -lebih dari  Revisi hanya baris terkait dan simpan riwayat revisi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Siklus PDCA RCM: Jalankan tugas  →  Rekam temuan &amp; kegagalan dengan kode RCM  →  Tinjau bila terjadi pemicu  →  Revisi hanya baris terkait dan simpan riwayat revisi.</p>
   <h4>Contoh &amp; latihan</h4><p>Saat pompa proses di-upgrade sehingga laju alir naik 20%, tim membuka kembali Lembar Kerja RCM pompa tersebut untuk memperbarui standar kinerja F1 dan mengecek ulang beban motor. Latihan: tentukan tiga pemicu peninjauan ulang pada pabrik Anda.</p>
   <h4>Batas Cakupan</h4><p>Review rutin biasanya menargetkan bagian yang berubah, bukan mengulang rapat dari nol untuk seluruh pabrik.</p>
   <h4>Keterkaitan</h4><p>Terkait langsung dengan syarat peninjauan ulang pada SAE JA1011. Sumber: Moubray, J. (1997), RCM II, Bab 10–11; SAE JA1012 (2002/2011), Living Program.</p>
