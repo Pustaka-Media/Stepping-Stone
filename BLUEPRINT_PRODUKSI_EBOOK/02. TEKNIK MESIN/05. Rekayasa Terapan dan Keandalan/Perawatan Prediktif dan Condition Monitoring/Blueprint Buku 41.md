@@ -2,5162 +2,2014 @@
 
 <h2>Daftar Bab Buku 41</h2>
 
-<p><strong>Batas Cakupan:</strong> Business case PDM: justifikasi ekonomi (avoided downtime, secondary damage avoided, spare optimization); pemilihan pilot; KPI program (alarm-to-accident ratio, P–F interval); staffing dan training; contoh pabrik semen/kertas/pupuk; scaling plant-wide; integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan dan Keandalan)). Biaya kegagalan ada di Buku 17 (Rekayasa Terapan dan Keandalan), LCC/TCO di Buku 43 (Rekayasa Terapan dan Keandalan), dan kelayakan proyek energi di Buku 59 (Rekayasa Terapan dan Keandalan); di sini business case program PDM. TIDAK membahas analisis keuangan mendetail (milik bidang 01 MATEMATIKA — rumpun Matematika Keuangan), tidak membahas manajemen program RCM/keandalan (milik Buku 22 (Rekayasa Terapan dan Keandalan) dan rumpun Teknik Keandalan), dan tidak membahas audit K3 (milik rumpun K3 dan Ergonomi Industri di cabang ini)</p>
+<p><strong>Identitas Buku:</strong> Bidang 02. TEKNIK MESIN | Cabang 05. Rekayasa Terapan dan Keandalan | Rumpun Perawatan Prediktif dan Condition Monitoring | Blueprint Buku 41.md</p>
+<p><strong>Batas Cakupan:</strong> Business case PDM: justifikasi ekonomi (avoided downtime, secondary damage avoided, spare optimization); pemilihan pilot; KPI program (alarm-to-accident ratio, P–F interval); staffing dan training; contoh pabrik semen/kertas/pupuk; scaling plant-wide; integrasi ke program reliability (→ Buku 09). Biaya kegagalan ada di Buku 17, LCC/TCO di Buku 43, dan kelayakan proyek energi di Buku 59; di sini business case program PDM. TIDAK membahas analisis keuangan mendetail (milik bidang 01 MATEMATIKA — rumpun Matematika Keuangan), tidak membahas manajemen program RCM/keandalan (milik Buku 22 dan rumpun Teknik Keandalan), dan tidak membahas audit K3 (milik rumpun K3 dan Ergonomi Industri).</p>
+
+<p><strong>Pustaka Acuan Utama:</strong></p>
+<ul>
+  <li><strong>[S1]</strong> ISO 17359:2018. <em>Condition monitoring and diagnostics of machines &mdash; General guidelines</em> (analisis biaya&ndash;manfaat, audit kekritisan, dan pemilihan metode monitoring).</li>
+  <li><strong>[S2]</strong> Mobley, R. K. (2002). <em>An Introduction to Predictive Maintenance</em> (2nd ed.). Butterworth-Heinemann, ISBN <code>978-0-7506-7531-4</code> (manfaat ekonomi, *secondary damage*, dan dampak program PdM).</li>
+  <li><strong>[S3]</strong> Society for Maintenance &amp; Reliability Professionals (SMRP). (2024). <em>SMRP Best Practices Metrics &amp; Body of Knowledge (BoK) &mdash; Pilar 5: Work Management</em> (<code>smrp.org</code>).</li>
+  <li><strong>[S4]</strong> ISO 13374-1:2003 &amp; ISO 20816-3:2022 (kerangka pemrosesan data dan evaluasi mesin industri sebagai pijakan teknis *business case* program CM).</li>
+</ul>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: menghitung ROI PDM: Program Monitoring dari Nol</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Menghitung ROI PDM: Program Monitoring dari Nol" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Perawatan Prediktif dan Condition Monitoring). Isi bab bergerak melalui pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini; Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini; Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: menghitung ROI PDM: Program Monitoring dari Nol sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 1: Mengapa Program PdM Membutuhkan Business Case yang Jujur</h2></summary>
+<p><strong>Catatan:</strong> Menerjemahkan manfaat teknis keandalan ke bahasa anggaran yang dipercaya direksi.</p>
   <details>
-  <summary><h3>A. Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Menjembatani Bahasa Engineer dan Bahasa Keuangan</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah istilah vibrasi dan <em>P–F</em> menjadi <em>downtime</em>, kas keluar, dan risiko.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: menghitung ROI PDM: Program Monitoring dari Nol. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menyusun 1 persamaan ROI sederhana program PdM untuk rapat manajemen [S1, S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian peta dalam peta dan kedudukan bahasan: menghitung ROI PDM: Program Monitoring dari Nol</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: analisis oli membaca partikel aus dan degradasi pelumas; kerangka kerja terkait: emisi akustik dan analisis arus motor melengkapi rute PdM</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Proposal pengadaan sensor sering ditolak bukan karena teknologinya lemah, melainkan karena proposal hanya menyebut 'fitur FFT' tanpa menghitung pengembalian dana [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Perawatan Prediktif dan Condition Monitoring: ISO 17359 memberi kerangka program pemantauan kondisi. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: menghitung ROI PDM: Program Monitoring dari Nol umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>$\text{ROI\%} = (B_{\text{bersih}} / C_{\text{investasi}}) \times 100\%$; $B_{\text{bersih}} = B_{\text{total}} - C_{\text{OPEX}}$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: emisi akustik dan analisis arus motor melengkapi rute PdM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan angka <em>downtime</em> konservatif dari log 12 bulan terakhir, bukan klaim brosur vendor [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: menghitung ROI PDM: Program Monitoring dari Nol yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem analisis getaran untuk bantalan, roda gigi, pompa, motor diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: menghitung ROI PDM: Program Monitoring dari Nol. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Investasi awal Rp 400 juta dengan manfaat bersih tahunan Rp 600 juta menghasilkan $\text{ROI} = (600/400) \times 100\% = 150\%$ [S4]. Latihan: hitung ROI bila investasi Rp 500 juta dan manfaat bersih Rp 350 juta/tahun (jawaban: $70\%$).</p>
+  <h4>Batas cakupan</h4>
+  <p>Tidak membahas akuntansi korporat atau matematika keuangan lanjutan (Bidang 01 Matematika).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: menghitung ROI PDM: Program Monitoring dari Nol. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem termografi inframerah menemukan sambungan listrik panas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: menghitung ROI PDM: Program Monitoring dari Nol. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam peta dan kedudukan bahasan: menghitung ROI PDM: Program Monitoring dari Nol</li>
-    <li>Pokok hubungan dasar peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: analisis oli membaca partikel aus dan degradasi pelumas; dimensi hitung terkait: analisis getaran untuk bantalan, roda gigi, pompa, motor</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Perawatan Prediktif dan Condition Monitoring — ISO 17359 memberi kerangka program pemantauan kondisi. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: menghitung ROI PDM: Program Monitoring dari Nol umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: ultrasonik menangkap kebocoran dan bantalan kurang pelumas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: menghitung ROI PDM: Program Monitoring dari Nol diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem interval pantau lebih pendek dari interval P-F sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: menghitung ROI PDM: Program Monitoring dari Nol dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: menghitung ROI PDM: Program Monitoring dari Nol dengan pakem emisi akustik dan analisis arus motor melengkapi rute PdM; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Terhubung dengan TCO instrumen Buku 40.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengutip angka penghematan brosur 'hingga 50%' tanpa data <em>baseline</em> pabrik sendiri.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>B. Memetakan Empat Sumber Nilai Ekonomi PdM</h3></summary>
+  <p><strong>Catatan:</strong> Mengelompokkan manfaat ke dalam pos keras (<em>hard savings</em>) dan lunak (<em>soft savings</em>).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: menghitung ROI PDM: Program Monitoring dari Nol. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: menghitung ROI PDM: Program Monitoring dari Nol.</p>
-
+  <p>Pembaca mampu memisahkan penghematan kas langsung dari efisiensi tidak langsung [S2, S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam peta dan kedudukan bahasan: menghitung ROI PDM: Program Monitoring dari Nol</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung peta pada subbab ini</li>
-    <li>Kerangka: analisis getaran untuk bantalan, roda gigi, pompa, motor; dimensi hitung terkait: ISO 17359 memberi kerangka program pemantauan kondisi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Empat sumber nilai: (1) <strong>Avoided downtime</strong> (output terjaga), (2) <strong>Secondary damage avoided</strong> (kerusakan berantai dicegah), (3) <strong>Labor &amp; PM efficiency</strong> (pangkas lembur/PM berlebih), dan (4) <strong>Spare parts optimization</strong> [S2].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Perawatan Prediktif dan Condition Monitoring — ISO 17359 memberi kerangka program pemantauan kondisi. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: menghitung ROI PDM: Program Monitoring dari Nol, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Porsi <em>hard savings</em> $= (B_{\text{keras}} / B_{\text{total}}) \times 100\%$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: analisis oli membaca partikel aus dan degradasi pelumas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Utamakan <em>hard savings</em> yang mudah diaudit keuangan agar proposal sulit dibantah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: menghitung ROI PDM: Program Monitoring dari Nol diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem ultrasonik menangkap kebocoran dan bantalan kurang pelumas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: menghitung ROI PDM: Program Monitoring dari Nol. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Total manfaat Rp 800 juta terdiri dari <em>downtime</em> dicegah Rp 500 juta, kerusakan sekunder Rp 150 juta, lembur Rp 100 juta, dan stok Rp 50 juta (seluruhnya terukur; porsi <em>downtime</em> $= 62{,}5\%$) [S4]. Latihan: hitung porsi kerusakan sekunder terhadap total Rp 800 juta (jawaban: $18{,}75\%$).</p>
+  <h4>Batas cakupan</h4>
+  <p>Tidak menghitung biaya modal (WACC) penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: menghitung ROI PDM: Program Monitoring dari Nol dengan pakem termografi inframerah menemukan sambungan listrik panas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: menghitung ROI PDM: Program Monitoring dari Nol. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan peta dalam peta dan kedudukan bahasan: menghitung ROI PDM: Program Monitoring dari Nol</li>
-    <li>Pokok kedudukan bahasan buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: analisis getaran untuk bantalan, roda gigi, pompa, motor; kerangka kerja terkait: interval pantau lebih pendek dari interval P-F</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Perawatan Prediktif dan Condition Monitoring — ISO 17359 memberi kerangka program pemantauan kondisi. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: menghitung ROI PDM: Program Monitoring dari Nol umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: analisis getaran untuk bantalan, roda gigi, pompa, motor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: menghitung ROI PDM: Program Monitoring dari Nol diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem emisi akustik dan analisis arus motor melengkapi rute PdM sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: menghitung ROI PDM: Program Monitoring dari Nol dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: menghitung ROI PDM: Program Monitoring dari Nol dengan pakem termografi inframerah menemukan sambungan listrik panas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Dasar penyusunan Bab 2–5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menggelembungkan nilai ROI dengan memasukkan klaim moral kerja tanpa angka pendukung.</p>
   </details>
-
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>C. Menyiapkan Baseline 12 Bulan Sebelum Menghitung ROI</h3></summary>
+  <p><strong>Catatan:</strong> Mengumpulkan bukti kerugian reaktif sebelum program monitoring dimulai.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: menghitung ROI PDM: Program Monitoring dari Nol. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: menghitung ROI PDM: Program Monitoring dari Nol.</p>
-
+  <p>Pembaca mampu menghitung rasio biaya darurat terhadap total biaya perawatan tahunan [S2, S3].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam peta dan kedudukan bahasan: menghitung ROI PDM: Program Monitoring dari Nol</li>
-    <li>Pokok kegagalan model peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: termografi inframerah menemukan sambungan listrik panas; kerangka kerja terkait: interval pantau lebih pendek dari interval P-F</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Sesuai ISO 17359:2018, langkah awal program CM adalah audit kekritisan dan biaya kegagalan masa lalu [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Perawatan Prediktif dan Condition Monitoring: ISO 17359 memberi kerangka program pemantauan kondisi. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: menghitung ROI PDM: Program Monitoring dari Nol, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Rasio reaktif $= C_{\text{CM-EMG}} / C_{\text{total\_maint}} \times 100\%$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: analisis oli membaca partikel aus dan degradasi pelumas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Ambil minimal 12 bulan riwayat WO darurat agar variasi musiman tertangkap penuh.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem emisi akustik dan analisis arus motor melengkapi rute PdM pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: menghitung ROI PDM: Program Monitoring dari Nol dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Dari anggaran perawatan Rp 2,0 miliar, sebanyak Rp 1,1 miliar habis untuk perbaikan darurat ($55\%$) [S3]. Latihan: bila Rp 900 juta dari Rp 1,8 miliar adalah biaya darurat, hitung rasio reaktifnya (jawaban: $50\%$).</p>
+  <h4>Batas cakupan</h4>
+  <p>Rincian analisis biaya kegagalan per mode merujuk pada Buku 17.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem analisis getaran untuk bantalan, roda gigi, pompa, motor; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: menghitung ROI PDM: Program Monitoring dari Nol. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: menghitung ROI PDM: Program Monitoring dari Nol.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan peta dalam peta dan kedudukan bahasan: menghitung ROI PDM: Program Monitoring dari Nol</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: analisis getaran untuk bantalan, roda gigi, pompa, motor; dimensi hitung terkait: ultrasonik menangkap kebocoran dan bantalan kurang pelumas</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Perawatan Prediktif dan Condition Monitoring — ISO 17359 memberi kerangka program pemantauan kondisi. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: menghitung ROI PDM: Program Monitoring dari Nol. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: analisis oli membaca partikel aus dan degradasi pelumas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: menghitung ROI PDM: Program Monitoring dari Nol diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem interval pantau lebih pendek dari interval P-F sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: menghitung ROI PDM: Program Monitoring dari Nol dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: menghitung ROI PDM: Program Monitoring dari Nol untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang scaling plant-wide". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: menghitung ROI PDM: Program Monitoring dari Nol dengan pakem termografi inframerah menemukan sambungan listrik panas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Jembatan ke Bab 2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memulai proyek tanpa pernah mengunci angka <em>baseline</em> sehingga hasil tahun depan tak bisa dibuktikan.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Kriteria Minimal Program PdM yang Layak Secara Ekonomi</h3></summary>
+  <p><strong>Catatan:</strong> Mengetahui kapan aset cukup <em>Run-to-Failure</em> ketimbang dipantau mahal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung rasio nilai aset/risiko terhadap biaya monitoring tahunan [S1].</p>
+  <h4>Poin bahasan</h4>
+  <p>Monitoring prediktif hanya masuk akal bila kerugian tahunan yang berisiko dicegah jauh melampaui biaya rutin pengumpulan dan analisis data [S1].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Uji kelayakan dasar: $\text{Risiko Dicegah} \ge 2 \times C_{\text{PdM\_tahunan}}$ [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kecualikan aset murah dengan cadangan melimpah dari daftar <em>business case</em> awal.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pompa pendingin utama berisiko Rp 300 juta/tahun dipantau dengan biaya Rp 50 juta/tahun (rasio $6{,}0\times$, sangat layak) [S1]. Latihan: apakah motor kipas kecil berisiko Rp 15 juta/tahun layak dipantau seharga Rp 20 juta/tahun? (jawaban: rasio $0{,}75\times$; tidak layak, cukup RTF/PM ringan).</p>
+  <h4>Batas cakupan</h4>
+  <p>Aset K3/lingkungan tunduk pada aturan keselamatan wajib, bukan rasio biaya murni.</p>
+  <h4>Keterkaitan</h4>
+  <p>Selaras dengan prinsip ISO 17359 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan seluruh pompa air toilet dan kipas ruang arsip ke proposal PdM.</p>
+  </details>
+  <details>
+  <summary><h3>E. Menangani Ketidakpastian Estimasi dengan Skenario Konservatif</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan 3 skenario (Pesimis, Dasar, Optimis) agar manajemen yakin terhadap batas bawah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung <em>payback period</em> pada skenario konservatif (<em>downside</em>) [S4].</p>
+  <h4>Poin bahasan</h4>
+  <p>Jika proyek tetap untung pada skenario Pesimis (hanya 50% target manfaat tercapai), persetujuan anggaran jauh lebih mudah didapat [S4].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>$\text{Payback (bulan)} = (C_{\text{CAPEX}} / B_{\text{bersih/tahun}}) \times 12$ [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan skenario <strong>Dasar</strong> atau <strong>Konservatif</strong> sebagai angka utama di halaman depan proposal.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>CAPEX Rp 360 juta; skenario Dasar (Rp 360 juta/thn $\to 12$ bulan), Konservatif (Rp 180 juta/thn $\to 24$ bulan), Optimis (Rp 540 juta/thn $\to 8$ bulan) [S4]. Latihan: hitung <em>payback</em> dalam bulan bila CAPEX Rp 300 juta dan manfaat konservatif Rp 200 juta/tahun (jawaban: $18$ bulan).</p>
+  <h4>Batas cakupan</h4>
+  <p>Bukan pemodelan Monte Carlo penuh (di luar cakupan buku).</p>
+  <h4>Keterkaitan</h4>
+  <p>Panduan presentasi direksi Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya menampilkan skenario terbaik (<em>best-case</em>) sehingga kredibilitas tim jatuh saat realisasi meleset sedikit.</p>
+  </details>
+  <details>
+  <summary><h3>F. Peta Buku 41 dan Batas Cakupan terhadap Buku Tetangga</h3></summary>
+  <p><strong>Catatan:</strong> Menempatkan Buku 41 sebagai penutup bisnis dari rumpun <em>Condition Monitoring</em>.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan fokus Buku 41 terhadap Buku 17, 22, 40, 43, dan 59.</p>
+  <h4>Poin bahasan</h4>
+  <p>Buku 41 fokus pada <strong>business case program PdM</strong> (<em>pilot</em>, ROI, KPI, <em>staffing</em>, <em>scaling</em>); biaya kegagalan rinci ada di Buku 17, LCC/TCO aset di Buku 43, efisiensi energi di Buku 59, dan instrumen di Buku 40.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Distribusi porsi: 4 pilar analisis (<em>ekonomi, pilot, organisasi, scaling</em>) masing-masing $25\%$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Rujuk Buku 39 untuk data kualitas alarm dan Buku 40 untuk angka biaya pengadaan sensor.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dari total 18 bab Buku 41, 4 bab fokus hitung ekonomi ($22{,}2\%$), 4 bab <em>pilot</em> &amp; KPI, 5 bab <em>staffing</em>/kasus industri, dan 5 bab <em>scaling</em>/templat [S1]. Latihan: jika 1 tim menyiapkan proposal dalam 12 hari dan memberi porsi $25\%$ ke hitungan ekonomi, berapa hari dialokasikan? (jawaban: $3$ hari).</p>
+  <h4>Batas cakupan</h4>
+  <p>Tidak membahas audit K3 (rumpun K3) atau RCM teoretis (Buku 22).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjaga kohesi seluruh seri Teknik Mesin.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengulang seluruh rumus vibrasi atau spesifikasi sensor di dalam dokumen <em>business case</em>.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 2: Sejarah perkembangan pemahaman tentang scaling plant-wide</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Menghitung ROI PDM: Program Monitoring dari Nol" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Perawatan Prediktif dan Condition Monitoring). Isi bab bergerak melalui mekanisme scaling plant-wide langkah demi langkah; Bukti, data, dan contoh pendukung scaling plant-wide; Penerapan scaling plant-wide pada kasus nyata; Salah tafsir yang lazim mengenai scaling plant-wide. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang scaling plant-wide sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 2: Menghitung Biaya Downtime dan Kerusakan Sekunder</h2></summary>
+<p><strong>Catatan:</strong> Menghitung angka kerugian riil per jam henti mesin dengan formula konservatif yang dapat diaudit.</p>
   <details>
-  <summary><h3>A. Mekanisme scaling plant-wide langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Menghitung Nilai Kerugian Downtime per Jam (Lost Margin)</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan kehilangan <em>revenue</em> kotor dari <em>lost contribution margin</em> bersih.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan scaling plant-wide secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang scaling plant-wide. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok scaling plant-wide tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung kerugian produksi per jam secara jujur dan konservatif [S2, S3].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme scaling plant-wide langkah demi langkah dalam sejarah perkembangan pemahaman tentang scaling plant-wide</li>
-    <li>Kerangka: ISO 17359 memberi kerangka program pemantauan kondisi; dimensi hitung terkait: emisi akustik dan analisis arus motor melengkapi rute PdM</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Jangan memakai harga jual kotor tanpa dikurangi biaya bahan baku yang tidak terpakai saat mesin berhenti. Keuangan hanya menerima <strong>lost margin</strong> (margin kontribusi hilang) [S3].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: scaling plant-wide dipahami mengikuti pakem kelompok Perawatan Prediktif dan Condition Monitoring — ISO 17359 memberi kerangka program pemantauan kondisi. Pembaca dikenalkan pada kosakata pokoknya — scaling plant-wide — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang scaling plant-wide, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$C_{\text{dt/jam}} = Q_{\text{jam}} \times (P_{\text{jual}} - C_{\text{variabel}})$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada scaling plant-wide bertumpu pada pakem kelompok ini: termografi inframerah menemukan sambungan listrik panas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal scaling plant-wide dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tanyakan langsung angka margin per ton/unit kepada tim keuangan/akuntansi biaya pabrik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang scaling plant-wide diambil kasus yang memuat scaling plant-wide, lalu scaling plant-wide dikerjakan mengikuti pakem ultrasonik menangkap kebocoran dan bantalan kurang pelumas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data scaling plant-wide dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga scaling plant-wide harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang scaling plant-wide dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung scaling plant-wide") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Lini memproduksi 10 ton/jam, harga Rp 5 juta/ton, biaya variabel Rp 3 juta/ton $\to C_{\text{dt/jam}} = 10 \times 2 = \text{Rp } 20\text{ juta/jam}$ [S3]. Latihan: hitung kerugian 4 jam henti jika produksi 5 ton/jam dengan margin Rp 3 juta/ton (jawaban: Rp 60 juta).</p>
+  <h4>Batas cakupan</h4>
+  <p>Tidak mencakup <em>penalty</em> kontrak pelanggan bila ada di klausul komersial khusus.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, scaling plant-wide meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang scaling plant-wide. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung scaling plant-wide", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang scaling plant-wide dengan pakem analisis getaran untuk bantalan, roda gigi, pompa, motor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Landasan perhitungan <em>avoided downtime</em> Bab 2.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada scaling plant-wide, kekeliruan khas pembaca adalah tertukar antara scaling plant-wide dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menghitung biaya <em>downtime</em> memakai omzet kotor sehingga angka terlalu tinggi dan ditolak CFO.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung scaling plant-wide</h3></summary>
-
+  <summary><h3>B. Memperhitungkan Peluang Terjadi dan Faktor Penangkapan PdM</h3></summary>
+  <p><strong>Catatan:</strong> Mengonversi kerugian per kejadian menjadi penghematan tahunan yang realistis.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan scaling plant-wide secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang scaling plant-wide. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai scaling plant-wide — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menghitung <em>Avoided Downtime Value</em> menggunakan peluang sukses deteksi [S1, S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang scaling plant-wide</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung scaling plant-wide pada subbab ini</li>
-    <li>Kerangka: emisi akustik dan analisis arus motor melengkapi rute PdM; dimensi hitung terkait: interval pantau lebih pendek dari interval P-F</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Tidak 100% <em>trip</em> bisa dicegah oleh PdM. Kalikan kerugian tahunan dengan <strong>faktor penangkapan (<em>capture rate</em>)</strong> yang realistis (misal $60\text{–}80\%$ untuk mode yang cocok dipantau).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: scaling plant-wide dipahami mengikuti pakem kelompok Perawatan Prediktif dan Condition Monitoring — emisi akustik dan analisis arus motor melengkapi rute PdM. Unsur istilah yang menyusunnya (scaling plant-wide) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang scaling plant-wide umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>$B_{\text{dt}} = H_{\text{dt\_tahunan}} \times C_{\text{dt/jam}} \times f_{\text{tangkap}}$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada scaling plant-wide bertumpu pada pakem kelompok ini: termografi inframerah menemukan sambungan listrik panas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal scaling plant-wide dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Catat hanya mode kegagalan yang benar-benar terpantau sensor (misal bantalan/kopling), bukan mati listrik PLN.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang scaling plant-wide diambil kasus yang memuat scaling plant-wide, lalu scaling plant-wide dikerjakan mengikuti pakem analisis oli membaca partikel aus dan degradasi pelumas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data scaling plant-wide dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga scaling plant-wide harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang scaling plant-wide. Ruang subbab sebelumnya ("Mekanisme scaling plant-wide langkah demi langkah") dan subbab berikutnya ("Penerapan scaling plant-wide pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Riwayat henti mekanis $40\text{ jam/tahun}$ @Rp 15 juta/jam dengan $f_{\text{tangkap}} = 60\%$ $\to B_{\text{dt}} = 40 \times 15 \times 0{,}60 = \text{Rp } 360\text{ juta/tahun}$ [S4]. Latihan: hitung $B_{\text{dt}}$ untuk $30\text{ jam}$ @Rp 20 juta/jam dan $f_{\text{tangkap}} = 50\%$ (jawaban: Rp 300 juta/tahun).</p>
+  <h4>Batas cakupan</h4>
+  <p>Tidak berlaku pada aset yang punya cadangan <em>standby</em> sehat penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme scaling plant-wide langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, scaling plant-wide kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan scaling plant-wide pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang scaling plant-wide dengan pakem analisis getaran untuk bantalan, roda gigi, pompa, motor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan scaling plant-wide pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan scaling plant-wide secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang scaling plant-wide. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil scaling plant-wide dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan scaling plant-wide pada kasus nyata dalam sejarah perkembangan pemahaman tentang scaling plant-wide</li>
-    <li>Kerangka: analisis getaran untuk bantalan, roda gigi, pompa, motor; dimensi hitung terkait: termografi inframerah menemukan sambungan listrik panas</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti scaling plant-wide sebagaimana dirumuskan pakem kelompok Perawatan Prediktif dan Condition Monitoring: emisi akustik dan analisis arus motor melengkapi rute PdM. Pembaca dikenalkan pada kosakata pokoknya — scaling plant-wide — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang scaling plant-wide, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur scaling plant-wide diringkas oleh pakem kelompok berikut: analisis getaran untuk bantalan, roda gigi, pompa, motor. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi scaling plant-wide pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus scaling plant-wide dari awal sampai akhir: rumusan soal, penerapan pakem ultrasonik menangkap kebocoran dan bantalan kurang pelumas pada scaling plant-wide, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data scaling plant-wide yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang scaling plant-wide dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang scaling plant-wide. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung scaling plant-wide") dan subbab berikutnya ("Salah tafsir yang lazim mengenai scaling plant-wide") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung scaling plant-wide" sebagai bekal masuk; tanpa bekal itu, scaling plant-wide kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai scaling plant-wide", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem termografi inframerah menemukan sambungan listrik panas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil scaling plant-wide sebagai bahan mentahnya.</p>
-
+  <p>Menjadi komponen utama ROI Bab 5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada scaling plant-wide rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang scaling plant-wide. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem analisis getaran untuk bantalan, roda gigi, pompa, motor, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengklaim PdM mampu menghapus $100\%$ seluruh <em>downtime</em> pabrik.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai scaling plant-wide</h3></summary>
-
+  <summary><h3>C. Secondary Damage Avoided (Mencegah Kerusakan Berantai)</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung selisih biaya perbaikan terencana dini dibanding <em>overhaul</em> parah saat macet.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan scaling plant-wide secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang scaling plant-wide. Pada akhir subbab, pembaca sanggup membedakan scaling plant-wide dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang scaling plant-wide.</p>
-
+  <p>Pembaca mampu menghitung <em>multiplier</em> penghematan perbaikan dini vs darurat [S2, S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai scaling plant-wide dalam sejarah perkembangan pemahaman tentang scaling plant-wide</li>
-    <li>Kerangka: emisi akustik dan analisis arus motor melengkapi rute PdM; kerangka kerja terkait: analisis getaran untuk bantalan, roda gigi, pompa, motor</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Bantalan pompa seharga Rp 5 juta yang terdeteksi dini cukup diganti pada stop terencana; jika dibiarkan macet, poros patah, <em>impeler</em> hancur, dan <em>casing</em> retak hingga menelan biaya Rp 60 juta [S2].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah scaling plant-wide, dibaca persis dalam pakem kelompok Perawatan Prediktif dan Condition Monitoring: ultrasonik menangkap kebocoran dan bantalan kurang pelumas. Pembaca dikenalkan pada kosakata pokoknya — scaling plant-wide — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang scaling plant-wide, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$B_{\text{sekunder}} = N_{\text{cegah}} \times (C_{\text{darurat}} - C_{\text{terencana}})$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: emisi akustik dan analisis arus motor melengkapi rute PdM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks scaling plant-wide.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada scaling plant-wide, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tarik contoh biaya 3 WO perbaikan parah tahun lalu sebagai bukti nyata di lampiran proposal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang scaling plant-wide yang memuat scaling plant-wide: diketahui dan ditanyakan ditulis lebih dulu, pakem analisis getaran untuk bantalan, roda gigi, pompa, motor diterapkan pada scaling plant-wide baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada scaling plant-wide diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada scaling plant-wide, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang scaling plant-wide. Ruang subbab sebelumnya ("Penerapan scaling plant-wide pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang scaling plant-wide") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Jika 4 kejadian bantalan dicegah per tahun dengan biaya darurat Rp 50 juta vs terencana Rp 10 juta $\to B_{\text{sekunder}} = 4 \times 40 = \text{Rp } 160\text{ juta/tahun}$ [S4]. Latihan: hitung $B_{\text{sekunder}}$ untuk 5 kejadian @darurat Rp 35 juta dan terencana Rp 15 juta (jawaban: Rp 100 juta/tahun).</p>
+  <h4>Batas cakupan</h4>
+  <p>Tidak mencakup biaya klaim asuransi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan scaling plant-wide pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, scaling plant-wide kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang scaling plant-wide", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem interval pantau lebih pendek dari interval P-F dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menambah kekuatan <em>business case</em> pada aset dengan cadangan <em>standby</em>.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada scaling plant-wide ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (emisi akustik dan analisis arus motor melengkapi rute PdM); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengabaikan penghematan kerusakan sekunder ketika aset memiliki pompa cadangan.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang scaling plant-wide</h3></summary>
-
+  <summary><h3>D. Menghitung Efisiensi Tenaga Kerja dan Pemangkasan PM Berlebih</h3></summary>
+  <p><strong>Catatan:</strong> Menilai penghematan lembur darurat serta penghapusan bongkar-pasang terjadwal yang tak perlu.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan scaling plant-wide secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang scaling plant-wide. Pada akhir subbab, pembaca sanggup membedakan scaling plant-wide dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang scaling plant-wide.</p>
-
+  <p>Pembaca mampu menghitung nilai rupiah penghematan jam lembur dan <em>wrench time</em> [S3, S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang scaling plant-wide dalam sejarah perkembangan pemahaman tentang scaling plant-wide</li>
-    <li>Kerangka: analisis getaran untuk bantalan, roda gigi, pompa, motor; kerangka kerja terkait: emisi akustik dan analisis arus motor melengkapi rute PdM</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Kerja darurat malam hari biasanya menelan tarif lembur $1{,}5\text{–}2{,}0\times$ tarif reguler dan waktu tunggu suku cadang yang panjang [S3].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: scaling plant-wide dipahami mengikuti pakem kelompok Perawatan Prediktif dan Condition Monitoring — ISO 17359 memberi kerangka program pemantauan kondisi. Pembaca dikenalkan pada kosakata pokoknya — scaling plant-wide — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang scaling plant-wide, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$B_{\text{kerja}} = (H_{\text{lembur\_lama}} - H_{\text{lembur\_baru}}) \times C_{\text{lembur/jam}}$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada scaling plant-wide bertumpu pada pakem kelompok ini: termografi inframerah menemukan sambungan listrik panas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal scaling plant-wide dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gunakan tarif aktual biaya tenaga kerja internal termasuk lembur dari bagian SDM.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang scaling plant-wide diambil kasus yang memuat scaling plant-wide, lalu scaling plant-wide dikerjakan mengikuti pakem ultrasonik menangkap kebocoran dan bantalan kurang pelumas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data scaling plant-wide dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga scaling plant-wide harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang scaling plant-wide dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai scaling plant-wide") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Lembur darurat turun dari $400$ menjadi $150\text{ jam/tahun}$ @Rp 200.000/jam $\to B_{\text{kerja}} = 250 \times 200.000 = \text{Rp } 50\text{ juta/tahun}$ [S4]. Latihan: hitung penghematan jika jam lembur turun 180 jam @Rp 150.000/jam (jawaban: Rp 27 juta/tahun).</p>
+  <h4>Batas cakupan</h4>
+  <p>Tidak membahas PHK; penghematan berfokus pada lembur &amp; produktivitas.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai scaling plant-wide" sebagai bekal masuk; tanpa bekal itu, scaling plant-wide kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang scaling plant-wide untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada di sini business case program PDM". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang scaling plant-wide dengan pakem emisi akustik dan analisis arus motor melengkapi rute PdM; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan hasil RCM Buku 31 ke Buku 41.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengklaim gaji pokok teknisi tetap sebagai 'penghematan kas' padahal orangnya tetap bekerja.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Menghitung Dampak Kualitas Produk dan Energi (Tambahan)</h3></summary>
+  <p><strong>Catatan:</strong> Memasukkan kerugian produk cacat (<em>scrap</em>) akibat getaran berlebih atau kebocoran energi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung biaya <em>scrap</em> atau energi terbuang yang dapat ditekan [S2, S4].</p>
+  <h4>Poin bahasan</h4>
+  <p>Mesin giling atau <em>blower</em> bergetar buruk dapat menurunkan mutu produk atau memboroskan daya listrik akibat gesekan bantalan dan kebocoran udara tekan [S2].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>$B_{\text{energi}} = \Delta P_{\text{kW}} \times H_{\text{thn}} \times C_{\text{kWh}}$ [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Masukkan hanya jika terukur nyata di area <em>pilot</em> agar tidak dianggap spekulasi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Menurunkan daya terbuang akibat kebocoran &amp; <em>misalignment</em> sebesar $5\text{ kW}$ selama $8.000\text{ jam}$ @Rp 1.500/kWh menghemat Rp 60 juta/tahun [S4]. Latihan: hitung penghematan jika <em>scrap</em> turun 2 ton/bulan @Rp 4 juta/ton dalam setahun (jawaban: Rp 96 juta/tahun).</p>
+  <h4>Batas cakupan</h4>
+  <p>Kelayakan proyek energi penuh berada di Buku 59.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi peta manfaat total Bab 1.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengklaim penghematan energi listrik 20% tanpa alat ukur daya <em>baseline</em>.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 3: Parameter penentu dan sensitivitasnya pada di sini business case program PDM</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Menghitung ROI PDM: Program Monitoring dari Nol" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Perawatan Prediktif dan Condition Monitoring). Isi bab bergerak melalui pengertian di sini business case program PDM dan kedudukannya dalam bab ini; Mekanisme di sini business case program PDM langkah demi langkah; Bukti, data, dan contoh pendukung di sini business case program PDM; Batas keabsahan dan kegagalan model di sini business case program PDM. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada di sini business case program PDM sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 3: Optimalisasi Suku Cadang dan Biaya Inventaris</h2></summary>
+<p><strong>Catatan:</strong> Menghubungkan peringatan dini PdM dengan penurunan pembelian ekspres (<em>expedite</em>) dan penumpukan stok mati.</p>
   <details>
-  <summary><h3>A. Pengertian di sini business case program PDM dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Menekan Biaya Pembelian Ekspres (Air Freight / Emergency)</h3></summary>
+  <p><strong>Catatan:</strong> Mengganti pengiriman kilat mahal dengan pengadaan normal terencana.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini business case program PDM secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada di sini business case program PDM. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil di sini business case program PDM dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menghitung penghematan selisih ongkos kirim dan harga beli darurat [S3, S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian di sini business case program PDM dalam parameter penentu dan sensitivitasnya pada di sini business case program PDM</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: analisis oli membaca partikel aus dan degradasi pelumas; dimensi hitung terkait: termografi inframerah menemukan sambungan listrik panas</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Ketika bantalan terdeteksi 4 minggu sebelum gagal, tim logistik cukup memesan lewat pengiriman reguler tanpa membayar biaya <em>air freight</em> atau premi pemasok darurat.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: di sini business case program PDM dipahami mengikuti pakem kelompok Perawatan Prediktif dan Condition Monitoring — ISO 17359 memberi kerangka program pemantauan kondisi. Istilah penyusunnya — di sini business case program PDM — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada di sini business case program PDM. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$B_{\text{ekspres}} = N_{\text{kasus}} \times (C_{\text{kirim\_kilat}} - C_{\text{normal}})$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada di sini business case program PDM bertumpu pada pakem kelompok ini: analisis getaran untuk bantalan, roda gigi, pompa, motor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal di sini business case program PDM dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tarik data PO darurat 12 bulan terakhir dari sistem ERP gudang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada di sini business case program PDM diambil kasus yang memuat di sini business case program PDM, lalu di sini business case program PDM dikerjakan mengikuti pakem interval pantau lebih pendek dari interval P-F sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data di sini business case program PDM dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga di sini business case program PDM harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada di sini business case program PDM. Ruang subbab berikutnya ("Mekanisme di sini business case program PDM langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Enam pesanan impor kilat/tahun @Rp 18 juta dibanding reguler Rp 3 juta menghemat $6 \times 15 = \text{Rp } 90\text{ juta/tahun}$ [S4]. Latihan: hitung penghematan untuk 4 pesanan darurat dengan selisih Rp 12 juta/pesanan (jawaban: Rp 48 juta/tahun).</p>
+  <h4>Batas cakupan</h4>
+  <p>Tidak membahas <em>supply chain</em> global penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, di sini business case program PDM meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada di sini business case program PDM. Ke depan, hasilnya diteruskan ke "Mekanisme di sini business case program PDM langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada di sini business case program PDM dengan pakem emisi akustik dan analisis arus motor melengkapi rute PdM; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme di sini business case program PDM langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini business case program PDM secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada di sini business case program PDM. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok di sini business case program PDM tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme di sini business case program PDM langkah demi langkah dalam parameter penentu dan sensitivitasnya pada di sini business case program PDM</li>
-    <li>Kerangka: termografi inframerah menemukan sambungan listrik panas; kerangka kerja terkait: ISO 17359 memberi kerangka program pemantauan kondisi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah di sini business case program PDM, dibaca persis dalam pakem kelompok Perawatan Prediktif dan Condition Monitoring: ISO 17359 memberi kerangka program pemantauan kondisi. Istilah penyusunnya — di sini business case program PDM — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada di sini business case program PDM. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: analisis getaran untuk bantalan, roda gigi, pompa, motor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks di sini business case program PDM.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada di sini business case program PDM, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada di sini business case program PDM yang memuat di sini business case program PDM: diketahui dan ditanyakan ditulis lebih dulu, pakem analisis oli membaca partikel aus dan degradasi pelumas diterapkan pada di sini business case program PDM baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada di sini business case program PDM diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada di sini business case program PDM, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada di sini business case program PDM. Ruang subbab sebelumnya ("Pengertian di sini business case program PDM dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung di sini business case program PDM") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian di sini business case program PDM dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, di sini business case program PDM kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung di sini business case program PDM", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem interval pantau lebih pendek dari interval P-F dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Melengkapi manfaat Bab 2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada di sini business case program PDM ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (analisis getaran untuk bantalan, roda gigi, pompa, motor); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengabaikan selisih harga <em>rush order</em> pada perhitungan ROI.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung di sini business case program PDM</h3></summary>
-
+  <summary><h3>B. Mengurangi Safety Stock Berlebih pada Aset Terpantau</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan tingkat modal tertahan di gudang saat <em>P–F interval</em> melebihi <em>lead time</em>.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini business case program PDM secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada di sini business case program PDM. Pada akhir subbab, pembaca sanggup membedakan di sini business case program PDM dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada di sini business case program PDM.</p>
-
+  <p>Pembaca mampu menghitung penghematan <em>carrying cost</em> persediaan gudang tahunan [S3].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam parameter penentu dan sensitivitasnya pada di sini business case program PDM</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung di sini business case program PDM pada subbab ini</li>
-    <li>Kerangka: ISO 17359 memberi kerangka program pemantauan kondisi; dimensi hitung terkait: emisi akustik dan analisis arus motor melengkapi rute PdM</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Bila <em>P–F interval</em> 8 minggu sedangkan <em>lead time</em> lokal hanya 2 minggu, gudang tidak perlu menyimpan stok ganda untuk setiap mesin kembar.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah di sini business case program PDM, dibaca persis dalam pakem kelompok Perawatan Prediktif dan Condition Monitoring: ISO 17359 memberi kerangka program pemantauan kondisi. Pembaca dikenalkan pada kosakata pokoknya — di sini business case program PDM — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada di sini business case program PDM, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$B_{\text{stok}} = \Delta\text{Nilai Stok} \times r_{\text{carrying}}$ (umumnya $r = 15\text{–}25\%$/tahun) [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: emisi akustik dan analisis arus motor melengkapi rute PdM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks di sini business case program PDM.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada di sini business case program PDM, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Turunkan stok secara bertahap setelah 6–12 bulan akurasi deteksi PdM terbukti stabil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada di sini business case program PDM yang memuat di sini business case program PDM: diketahui dan ditanyakan ditulis lebih dulu, pakem analisis getaran untuk bantalan, roda gigi, pompa, motor diterapkan pada di sini business case program PDM baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada di sini business case program PDM diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada di sini business case program PDM, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada di sini business case program PDM dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme di sini business case program PDM langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model di sini business case program PDM") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Mengurangi stok mati Rp 400 juta dengan <em>carrying cost</em> $20\%$/tahun membebaskan Rp 80 juta/tahun [S3]. Latihan: hitung penghematan tahunan jika stok turun Rp 250 juta pada <em>carrying cost</em> $18\%$ (jawaban: Rp 45 juta/tahun).</p>
+  <h4>Batas cakupan</h4>
+  <p>Aturan stok suku cadang rinci berada di Buku 24.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme di sini business case program PDM langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, di sini business case program PDM kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model di sini business case program PDM", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem analisis oli membaca partikel aus dan degradasi pelumas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjaga keseimbangan kas dan risiko <em>stock-out</em>.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung mengosongkan seluruh stok bantalan kritis di bulan pertama program PdM.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model di sini business case program PDM</h3></summary>
-
+  <summary><h3>C. Menghitung Rasio Perputaran Suku Cadang Kritis</h3></summary>
+  <p><strong>Catatan:</strong> Memantau kesehatan modal gudang setelah program PdM berjalan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini business case program PDM secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada di sini business case program PDM. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai di sini business case program PDM — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menghitung <em>inventory turnover</em> suku cadang perawatan [S3].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada di sini business case program PDM</li>
-    <li>Pokok kegagalan model di sini business case program PDM pada subbab ini</li>
-    <li>Kerangka: termografi inframerah menemukan sambungan listrik panas; dimensi hitung terkait: interval pantau lebih pendek dari interval P-F</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Pergerakan suku cadang yang terprediksi meningkatkan rasio perputaran (<em>turnover</em>) dan menekan risiko barang kedaluwarsa (misal gemuk &amp; segel karet).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: di sini business case program PDM dipahami mengikuti pakem kelompok Perawatan Prediktif dan Condition Monitoring — ISO 17359 memberi kerangka program pemantauan kondisi. Unsur istilah yang menyusunnya (di sini business case program PDM) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada di sini business case program PDM umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>$\text{Turnover} = \text{Pemakaian Tahunan} / \text{Rata-rata Nilai Stok}$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada di sini business case program PDM bertumpu pada pakem kelompok ini: interval pantau lebih pendek dari interval P-F. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal di sini business case program PDM dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Lacak terpisah antara stok asuransi (<em>insurance spares</em>) dan stok habis pakai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada di sini business case program PDM diambil kasus yang memuat di sini business case program PDM, lalu di sini business case program PDM dikerjakan mengikuti pakem termografi inframerah menemukan sambungan listrik panas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data di sini business case program PDM dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga di sini business case program PDM harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada di sini business case program PDM dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung di sini business case program PDM") dan subbab berikutnya ("Pertanyaan terbuka terkait di sini business case program PDM") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pemakaian Rp 600 juta/tahun pada stok rata-rata Rp 300 juta memberi <em>turnover</em> $2{,}0\times$/tahun [S3]. Latihan: hitung <em>turnover</em> jika pemakaian Rp 450 juta dan stok rata-rata Rp 300 juta (jawaban: $1{,}5\times$/tahun).</p>
+  <h4>Batas cakupan</h4>
+  <p>Tidak menggantikan audit akuntansi fisik gudang.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung di sini business case program PDM" sebagai bekal masuk; tanpa bekal itu, di sini business case program PDM kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait di sini business case program PDM", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada di sini business case program PDM dengan pakem analisis getaran untuk bantalan, roda gigi, pompa, motor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>KPI pendukung di Bab 7.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur <em>insurance spares</em> turbin dengan baut habis pakai dalam satu rata-rata.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait di sini business case program PDM</h3></summary>
-
+  <summary><h3>D. Menghitung Risiko Stock-Out vs Biaya Simpan</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan penghematan gudang tidak berujung henti pabrik lebih mahal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini business case program PDM secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada di sini business case program PDM. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok di sini business case program PDM tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu membandingkan ekspektasi biaya <em>stock-out</em> terhadap biaya simpan tahunan [S3].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait di sini business case program PDM dalam parameter penentu dan sensitivitasnya pada di sini business case program PDM</li>
-    <li>Kerangka: interval pantau lebih pendek dari interval P-F; kerangka kerja terkait: emisi akustik dan analisis arus motor melengkapi rute PdM</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Satu unit bantalan impor <em>lead time</em> 12 minggu dengan <em>P–F</em> 4 minggu tetap wajib disimpan minimal 1 set di gudang.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti di sini business case program PDM sebagaimana dirumuskan pakem kelompok Perawatan Prediktif dan Condition Monitoring: ISO 17359 memberi kerangka program pemantauan kondisi. Unsur istilah yang menyusunnya (di sini business case program PDM) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada di sini business case program PDM umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Uji simpan: $C_{\text{simpan}} &lt; P_{\text{gagal}} \times C_{\text{dt\_tunggu}}$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur di sini business case program PDM diringkas oleh pakem kelompok berikut: interval pantau lebih pendek dari interval P-F. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi di sini business case program PDM pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Gunakan <em>lead time</em> riil aktual (bukan janji katalog vendor) dalam perhitungan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus di sini business case program PDM dari awal sampai akhir: rumusan soal, penerapan pakem analisis getaran untuk bantalan, roda gigi, pompa, motor pada di sini business case program PDM, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data di sini business case program PDM yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang di sini business case program PDM dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada di sini business case program PDM. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model di sini business case program PDM") dan subbab berikutnya ("Sejarah singkat pemahaman tentang di sini business case program PDM") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Biaya simpan bantalan Rp 10 juta/tahun vs risiko henti menunggu impor Rp 120 juta ($P=0{,}3 \to$ risiko Rp 36 juta): tetap wajib simpan [S3]. Latihan: hitung risiko jika $P=0{,}1$ dan kerugian Rp 200 juta (jawaban: Rp 20 juta).</p>
+  <h4>Batas cakupan</h4>
+  <p>Selaras dengan prinsip <em>safety stock</em> Buku 31.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model di sini business case program PDM" sebagai bekal masuk; tanpa bekal itu, di sini business case program PDM kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang di sini business case program PDM", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem analisis oli membaca partikel aus dan degradasi pelumas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil di sini business case program PDM sebagai bahan mentahnya.</p>
-
+  <p>Pengaman agar efisiensi tidak merusak keandalan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan target potong stok 30% rata tanpa melihat <em>lead time</em> tiap item.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang di sini business case program PDM</h3></summary>
-
+  <summary><h3>E. Merekap Total Manfaat Ekonomi Sisi Gudang</h3></summary>
+  <p><strong>Catatan:</strong> Menyatukan penghematan <em>expedite</em> dan <em>carrying cost</em> ke lembar <em>business case</em>.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini business case program PDM secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada di sini business case program PDM. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai di sini business case program PDM — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menjumlahkan total manfaat inventaris tanpa <em>double counting</em> [S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang di sini business case program PDM dalam parameter penentu dan sensitivitasnya pada di sini business case program PDM</li>
-    <li>Kerangka: interval pantau lebih pendek dari interval P-F; kerangka kerja terkait: emisi akustik dan analisis arus motor melengkapi rute PdM</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Pastikan tidak menghitung dua kali antara penghematan harga beli suku cadang darurat (Bab 2.C) dan premi <em>expedite</em> (Bab 3.A).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti di sini business case program PDM sebagaimana dirumuskan pakem kelompok Perawatan Prediktif dan Condition Monitoring: ISO 17359 memberi kerangka program pemantauan kondisi. Pembaca dikenalkan pada kosakata pokoknya — di sini business case program PDM — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada di sini business case program PDM, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$B_{\text{inv}} = B_{\text{ekspres}} + B_{\text{stok}}$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur di sini business case program PDM diringkas oleh pakem kelompok berikut: analisis oli membaca partikel aus dan degradasi pelumas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi di sini business case program PDM pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tinjau ulang seluruh baris manfaat bersama staf pengadaan &amp; keuangan sebelum presentasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus di sini business case program PDM dari awal sampai akhir: rumusan soal, penerapan pakem ultrasonik menangkap kebocoran dan bantalan kurang pelumas pada di sini business case program PDM, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data di sini business case program PDM yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang di sini business case program PDM dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada di sini business case program PDM. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait di sini business case program PDM") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam di sini business case program PDM") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Dengan $B_{\text{ekspres}} =$ Rp 90 juta dan $B_{\text{stok}} =$ Rp 80 juta, total manfaat inventaris $=$ Rp 170 juta/tahun [S4]. Latihan: hitung total jika $B_{\text{ekspres}} =$ Rp 60 juta dan $B_{\text{stok}} =$ Rp 30 juta (jawaban: Rp 90 juta/tahun).</p>
+  <h4>Batas cakupan</h4>
+  <p>Tidak membahas <em>discount factor</em> masa kini (dibahas di Bab 5).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait di sini business case program PDM" sebagai bekal masuk; tanpa bekal itu, di sini business case program PDM kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam di sini business case program PDM", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem interval pantau lebih pendek dari interval P-F; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil di sini business case program PDM sebagai bahan mentahnya.</p>
-
+  <p>Input langsung model finansial Bab 5.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan penghematan <em>downtime</em> dan <em>revenue</em> sekaligus secara ganda.</p>
   </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam di sini business case program PDM</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini business case program PDM secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada di sini business case program PDM. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil di sini business case program PDM dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam di sini business case program PDM dalam parameter penentu dan sensitivitasnya pada di sini business case program PDM</li>
-    <li>Kerangka: ISO 17359 memberi kerangka program pemantauan kondisi; dimensi hitung terkait: termografi inframerah menemukan sambungan listrik panas</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: di sini business case program PDM dipahami mengikuti pakem kelompok Perawatan Prediktif dan Condition Monitoring — ISO 17359 memberi kerangka program pemantauan kondisi. Unsur istilah yang menyusunnya (di sini business case program PDM) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada di sini business case program PDM umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada di sini business case program PDM bertumpu pada pakem kelompok ini: emisi akustik dan analisis arus motor melengkapi rute PdM. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal di sini business case program PDM dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada di sini business case program PDM diambil kasus yang memuat di sini business case program PDM, lalu di sini business case program PDM dikerjakan mengikuti pakem analisis oli membaca partikel aus dan degradasi pelumas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data di sini business case program PDM dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga di sini business case program PDM harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada di sini business case program PDM. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang di sini business case program PDM") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang di sini business case program PDM" sebagai bekal masuk; tanpa bekal itu, di sini business case program PDM kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada di sini business case program PDM untuk dipakai pada bab berikutnya, "Pendalaman: business case PDM: justifikasi ekonomi (avoided downtime". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada di sini business case program PDM dengan pakem termografi inframerah menemukan sambungan listrik panas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 4: Pendalaman: business case PDM: justifikasi ekonomi (avoided downtime</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Menghitung ROI PDM: Program Monitoring dari Nol" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Perawatan Prediktif dan Condition Monitoring). Isi bab bergerak melalui besaran penentu dan hubungan dasar business case PDM: justifikasi ekonomi (avoided downtime; Mekanisme business case PDM: justifikasi ekonomi (avoided downtime langkah demi langkah; Batas keabsahan dan kegagalan model business case PDM: justifikasi ekonomi (avoided downtime; Sejarah singkat pemahaman tentang business case PDM: justifikasi ekonomi (avoided downtime. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: business case PDM: justifikasi ekonomi (avoided downtime sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 4: Menyusun Struktur Biaya Program PdM (CAPEX &amp; OPEX)</h2></summary>
+<p><strong>Catatan:</strong> Menghitung seluruh komponen biaya secara lengkap agar ROI bebas kejutan tersembunyi.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar business case PDM: justifikasi ekonomi (avoided downtime</h3></summary>
-
+  <summary><h3>A. Biaya Awal (CAPEX): Instrumen, Software, dan Instalasi</h3></summary>
+  <p><strong>Catatan:</strong> Mencatat belanja modal tahun ke-0 dengan lengkap.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan business case PDM: justifikasi ekonomi (avoided downtime secara tepat dalam rangkaian pendalaman: business case PDM: justifikasi ekonomi (avoided downtime. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok business case PDM: justifikasi ekonomi (avoided downtime tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menyusun daftar belanja modal awal beserta porsi masing-masing [S1, S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pendalaman: business case PDM: justifikasi ekonomi (avoided downtime</li>
-    <li>Pokok hubungan dasar business case PDM: justifikasi ekonomi (avoided downtime pada subbab ini</li>
-    <li>Kerangka: analisis getaran untuk bantalan, roda gigi, pompa, motor; kerangka kerja terkait: termografi inframerah menemukan sambungan listrik panas</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Komponen CAPEX meliputi: alat ukur/sensor (Buku 40), lisensi/server perangkat lunak CM, biaya <em>mounting</em>/kabel/kotak sambung, serta instalasi dan <em>commissioning</em> awal.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti business case PDM: justifikasi ekonomi (avoided downtime sebagaimana dirumuskan pakem kelompok Perawatan Prediktif dan Condition Monitoring: analisis getaran untuk bantalan, roda gigi, pompa, motor. Pembaca dikenalkan pada kosakata pokoknya — business case PDM: justifikasi ekonomi (avoided downtime — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: business case PDM: justifikasi ekonomi (avoided downtime, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$C_{\text{CAPEX}} = C_{\text{alat}} + C_{\text{software}} + C_{\text{pasang}} + C_{\text{latih\_awal}}$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur business case PDM: justifikasi ekonomi (avoided downtime diringkas oleh pakem kelompok berikut: ultrasonik menangkap kebocoran dan bantalan kurang pelumas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi business case PDM: justifikasi ekonomi (avoided downtime pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Sisipkan cadangan tak terduga (<em>contingency</em>) sebesar $10\%$ pada estimasi awal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus business case PDM: justifikasi ekonomi (avoided downtime dari awal sampai akhir: rumusan soal, penerapan pakem interval pantau lebih pendek dari interval P-F pada business case PDM: justifikasi ekonomi (avoided downtime, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data business case PDM: justifikasi ekonomi (avoided downtime yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang business case PDM: justifikasi ekonomi (avoided downtime dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: business case PDM: justifikasi ekonomi (avoided downtime. Ruang subbab berikutnya ("Mekanisme business case PDM: justifikasi ekonomi (avoided downtime langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Alat Rp 200 jt + <em>software</em> Rp 80 jt + pasang Rp 70 jt + latih Rp 50 jt = Rp 400 jt; ditambah <em>contingency</em> $10\%$ menjadi Rp 440 jt [S4]. Latihan: hitung total CAPEX dengan <em>contingency</em> $10\%$ bila jumlah awal Rp 300 jt (jawaban: Rp 330 jt).</p>
+  <h4>Batas cakupan</h4>
+  <p>Harga pasar bervariasi; gunakan penawaran tertulis terbaru vendor.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, business case PDM: justifikasi ekonomi (avoided downtime meletakkan bekal bagi seluruh rangkaian pendalaman: business case PDM: justifikasi ekonomi (avoided downtime. Ke depan, hasilnya diteruskan ke "Mekanisme business case PDM: justifikasi ekonomi (avoided downtime langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem analisis oli membaca partikel aus dan degradasi pelumas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil business case PDM: justifikasi ekonomi (avoided downtime sebagai bahan mentahnya.</p>
-
+  <p>Berkaitan langsung dengan TCO Buku 40.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada business case PDM: justifikasi ekonomi (avoided downtime rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: business case PDM: justifikasi ekonomi (avoided downtime. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ultrasonik menangkap kebocoran dan bantalan kurang pelumas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Lupa memasukkan biaya pemasangan kabel dan pelatihan awal dalam proposal anggaran.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme business case PDM: justifikasi ekonomi (avoided downtime langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Biaya Operasional Tahunan (OPEX): Staf, Kalibrasi, dan Kontrak</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung biaya berulang tahunan yang menjaga program tetap hidup.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan business case PDM: justifikasi ekonomi (avoided downtime secara tepat dalam rangkaian pendalaman: business case PDM: justifikasi ekonomi (avoided downtime. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil business case PDM: justifikasi ekonomi (avoided downtime dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menghitung total OPEX tahunan program PdM [S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme business case PDM: justifikasi ekonomi (avoided downtime langkah demi langkah dalam pendalaman: business case PDM: justifikasi ekonomi (avoided downtime</li>
-    <li>Kerangka: analisis oli membaca partikel aus dan degradasi pelumas; kerangka kerja terkait: termografi inframerah menemukan sambungan listrik panas</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>OPEX mencakup: alokasi waktu analis/teknisi rute, biaya kalibrasi berkala, pemeliharaan perangkat lunak tahunan, suku cadang kabel/baterai, serta biaya uji lab oli.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: business case PDM: justifikasi ekonomi (avoided downtime dipahami mengikuti pakem kelompok Perawatan Prediktif dan Condition Monitoring — termografi inframerah menemukan sambungan listrik panas. Pembaca dikenalkan pada kosakata pokoknya — business case PDM: justifikasi ekonomi (avoided downtime — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: business case PDM: justifikasi ekonomi (avoided downtime, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$C_{\text{OPEX}} = C_{\text{staf}} + C_{\text{kal}} + C_{\text{lisensi}} + C_{\text{lab}} + C_{\text{habis\_pakai}}$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada business case PDM: justifikasi ekonomi (avoided downtime bertumpu pada pakem kelompok ini: emisi akustik dan analisis arus motor melengkapi rute PdM. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal business case PDM: justifikasi ekonomi (avoided downtime dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Bedakan alokasi jam staf internal yang sudah digaji (<em>opportunity cost</em>) vs pengeluaran kas eksternal baru.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: business case PDM: justifikasi ekonomi (avoided downtime diambil kasus yang memuat business case PDM: justifikasi ekonomi (avoided downtime, lalu business case PDM: justifikasi ekonomi (avoided downtime dikerjakan mengikuti pakem analisis getaran untuk bantalan, roda gigi, pompa, motor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data business case PDM: justifikasi ekonomi (avoided downtime dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga business case PDM: justifikasi ekonomi (avoided downtime harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: business case PDM: justifikasi ekonomi (avoided downtime. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar business case PDM: justifikasi ekonomi (avoided downtime") dan subbab berikutnya ("Batas keabsahan dan kegagalan model business case PDM: justifikasi ekonomi (avoided downtime") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Staf (0,5 FTE) Rp 90 jt + kalibrasi Rp 20 jt + lisensi Rp 30 jt + lab oli Rp 40 jt = Rp 180 jt/tahun [S4]. Latihan: hitung total OPEX tahunan bila staf Rp 120 jt, kalibrasi Rp 15 jt, lisensi Rp 25 jt, dan lab Rp 20 jt (jawaban: Rp 180 jt/tahun).</p>
+  <h4>Batas cakupan</h4>
+  <p>Tidak membahas <em>overhead</em> umum gedung pabrik.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar business case PDM: justifikasi ekonomi (avoided downtime" sebagai bekal masuk; tanpa bekal itu, business case PDM: justifikasi ekonomi (avoided downtime kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model business case PDM: justifikasi ekonomi (avoided downtime", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pendalaman: business case PDM: justifikasi ekonomi (avoided downtime dengan pakem ultrasonik menangkap kebocoran dan bantalan kurang pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Pengurang manfaat kotor di rumus ROI Bab 5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada business case PDM: justifikasi ekonomi (avoided downtime, kekeliruan khas pembaca adalah tertukar antara business case PDM: justifikasi ekonomi (avoided downtime dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menganggap perangkat lunak CM dan kalibrasi gratis selamanya sesudah tahun pertama.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model business case PDM: justifikasi ekonomi (avoided downtime</h3></summary>
-
+  <summary><h3>C. Opsi Build In-House vs Outsource Kontrak Jasa PdM</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan biaya membentuk tim internal terhadap menyewa konsultan rute bulanan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan business case PDM: justifikasi ekonomi (avoided downtime secara tepat dalam rangkaian pendalaman: business case PDM: justifikasi ekonomi (avoided downtime. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai business case PDM: justifikasi ekonomi (avoided downtime — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menghitung titik impas jumlah aset (<em>break-even</em>) antara <em>in-house</em> vs <em>outsource</em> [S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pendalaman: business case PDM: justifikasi ekonomi (avoided downtime</li>
-    <li>Pokok kegagalan model business case PDM: justifikasi ekonomi (avoided downtime pada subbab ini</li>
-    <li>Kerangka: termografi inframerah menemukan sambungan listrik panas; dimensi hitung terkait: ultrasonik menangkap kebocoran dan bantalan kurang pelumas</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Pabrik kecil dengan sedikit mesin kritis sering lebih hemat menyewa jasa survei bulanan; pabrik besar dengan $&gt;50$ mesin kritis lebih efisien membangun tim internal sendiri.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah business case PDM: justifikasi ekonomi (avoided downtime, dibaca persis dalam pakem kelompok Perawatan Prediktif dan Condition Monitoring: emisi akustik dan analisis arus motor melengkapi rute PdM. Istilah penyusunnya — business case PDM: justifikasi ekonomi (avoided downtime — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: business case PDM: justifikasi ekonomi (avoided downtime. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$N_{\text{impas}} = C_{\text{tetap\_inhouse}} / (c_{\text{outsource/unit}} - c_{\text{var\_inhouse/unit}})$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interval pantau lebih pendek dari interval P-F. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks business case PDM: justifikasi ekonomi (avoided downtime.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada business case PDM: justifikasi ekonomi (avoided downtime, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan skema <em>hybrid</em>: <em>in-house</em> untuk rute dasar dan <em>outsource</em> untuk diagnostik spesialis tahunan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: business case PDM: justifikasi ekonomi (avoided downtime yang memuat business case PDM: justifikasi ekonomi (avoided downtime: diketahui dan ditanyakan ditulis lebih dulu, pakem analisis oli membaca partikel aus dan degradasi pelumas diterapkan pada business case PDM: justifikasi ekonomi (avoided downtime baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada business case PDM: justifikasi ekonomi (avoided downtime diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada business case PDM: justifikasi ekonomi (avoided downtime, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: business case PDM: justifikasi ekonomi (avoided downtime dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme business case PDM: justifikasi ekonomi (avoided downtime langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang business case PDM: justifikasi ekonomi (avoided downtime") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bila biaya tetap <em>in-house</em> Rp 240 jt/thn, biaya variabel Rp 1 jt/aset, dan jasa luar Rp 5 jt/aset $\to N_{\text{impas}} = 240/(5-1) = 60$ aset [S4]. Latihan: hitung $N_{\text{impas}}$ bila biaya tetap Rp 180 jt, variabel Rp 2 jt, dan jasa luar Rp 5 jt/aset (jawaban: $60$ aset).</p>
+  <h4>Batas cakupan</h4>
+  <p>Tidak membahas kontrak tenaga kerja alih daya hukum.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme business case PDM: justifikasi ekonomi (avoided downtime langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, business case PDM: justifikasi ekonomi (avoided downtime kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang business case PDM: justifikasi ekonomi (avoided downtime", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem termografi inframerah menemukan sambungan listrik panas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang business case PDM: justifikasi ekonomi (avoided downtime</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan business case PDM: justifikasi ekonomi (avoided downtime secara tepat dalam rangkaian pendalaman: business case PDM: justifikasi ekonomi (avoided downtime. Pada akhir subbab, pembaca sanggup membedakan business case PDM: justifikasi ekonomi (avoided downtime dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: business case PDM: justifikasi ekonomi (avoided downtime.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang business case PDM: justifikasi ekonomi (avoided downtime dalam pendalaman: business case PDM: justifikasi ekonomi (avoided downtime</li>
-    <li>Kerangka: emisi akustik dan analisis arus motor melengkapi rute PdM; kerangka kerja terkait: interval pantau lebih pendek dari interval P-F</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah business case PDM: justifikasi ekonomi (avoided downtime, dibaca persis dalam pakem kelompok Perawatan Prediktif dan Condition Monitoring: ISO 17359 memberi kerangka program pemantauan kondisi. Istilah penyusunnya — business case PDM: justifikasi ekonomi (avoided downtime — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: business case PDM: justifikasi ekonomi (avoided downtime. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: analisis getaran untuk bantalan, roda gigi, pompa, motor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks business case PDM: justifikasi ekonomi (avoided downtime.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada business case PDM: justifikasi ekonomi (avoided downtime, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: business case PDM: justifikasi ekonomi (avoided downtime yang memuat business case PDM: justifikasi ekonomi (avoided downtime: diketahui dan ditanyakan ditulis lebih dulu, pakem termografi inframerah menemukan sambungan listrik panas diterapkan pada business case PDM: justifikasi ekonomi (avoided downtime baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada business case PDM: justifikasi ekonomi (avoided downtime diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada business case PDM: justifikasi ekonomi (avoided downtime, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: business case PDM: justifikasi ekonomi (avoided downtime. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model business case PDM: justifikasi ekonomi (avoided downtime") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan business case PDM: justifikasi ekonomi (avoided downtime") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model business case PDM: justifikasi ekonomi (avoided downtime" sebagai bekal masuk; tanpa bekal itu, business case PDM: justifikasi ekonomi (avoided downtime kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan business case PDM: justifikasi ekonomi (avoided downtime", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem ultrasonik menangkap kebocoran dan bantalan kurang pelumas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan business case PDM: justifikasi ekonomi (avoided downtime</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan business case PDM: justifikasi ekonomi (avoided downtime secara tepat dalam rangkaian pendalaman: business case PDM: justifikasi ekonomi (avoided downtime. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai business case PDM: justifikasi ekonomi (avoided downtime — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan business case PDM: justifikasi ekonomi (avoided downtime dalam pendalaman: business case PDM: justifikasi ekonomi (avoided downtime</li>
-    <li>Kerangka: analisis getaran untuk bantalan, roda gigi, pompa, motor; dimensi hitung terkait: emisi akustik dan analisis arus motor melengkapi rute PdM</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah business case PDM: justifikasi ekonomi (avoided downtime, dibaca persis dalam pakem kelompok Perawatan Prediktif dan Condition Monitoring: analisis oli membaca partikel aus dan degradasi pelumas. Pembaca dikenalkan pada kosakata pokoknya — business case PDM: justifikasi ekonomi (avoided downtime — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: business case PDM: justifikasi ekonomi (avoided downtime, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ultrasonik menangkap kebocoran dan bantalan kurang pelumas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks business case PDM: justifikasi ekonomi (avoided downtime.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada business case PDM: justifikasi ekonomi (avoided downtime, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: business case PDM: justifikasi ekonomi (avoided downtime yang memuat business case PDM: justifikasi ekonomi (avoided downtime: diketahui dan ditanyakan ditulis lebih dulu, pakem interval pantau lebih pendek dari interval P-F diterapkan pada business case PDM: justifikasi ekonomi (avoided downtime baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada business case PDM: justifikasi ekonomi (avoided downtime diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada business case PDM: justifikasi ekonomi (avoided downtime, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: business case PDM: justifikasi ekonomi (avoided downtime dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang business case PDM: justifikasi ekonomi (avoided downtime") dan subbab berikutnya ("Sintesis sementara mengenai business case PDM: justifikasi ekonomi (avoided downtime") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang business case PDM: justifikasi ekonomi (avoided downtime" sebagai bekal masuk; tanpa bekal itu, business case PDM: justifikasi ekonomi (avoided downtime kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai business case PDM: justifikasi ekonomi (avoided downtime", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem termografi inframerah menemukan sambungan listrik panas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Pertimbangan <em>staffing</em> Bab 8.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada business case PDM: justifikasi ekonomi (avoided downtime ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ultrasonik menangkap kebocoran dan bantalan kurang pelumas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Membentuk tim 4 orang penuh untuk memantau hanya 15 pompa kecil.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sintesis sementara mengenai business case PDM: justifikasi ekonomi (avoided downtime</h3></summary>
-
+  <summary><h3>D. Biaya Pelatihan Berkelanjutan dan Sertifikasi</h3></summary>
+  <p><strong>Catatan:</strong> Menganggarkan peningkatan kompetensi agar alat tidak menganggur.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan business case PDM: justifikasi ekonomi (avoided downtime secara tepat dalam rangkaian pendalaman: business case PDM: justifikasi ekonomi (avoided downtime. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok business case PDM: justifikasi ekonomi (avoided downtime tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung persentase anggaran pelatihan terhadap total investasi awal [S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai business case PDM: justifikasi ekonomi (avoided downtime dalam pendalaman: business case PDM: justifikasi ekonomi (avoided downtime</li>
-    <li>Kerangka: termografi inframerah menemukan sambungan listrik panas; dimensi hitung terkait: interval pantau lebih pendek dari interval P-F</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Program PdM yang sukses biasanya menyisihkan <strong>10–15% dari CAPEX</strong> di tahun pertama untuk pelatihan praktik, sertifikasi analis dasar, dan pendampingan lapangan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: business case PDM: justifikasi ekonomi (avoided downtime dipahami mengikuti pakem kelompok Perawatan Prediktif dan Condition Monitoring — interval pantau lebih pendek dari interval P-F. Istilah penyusunnya — business case PDM: justifikasi ekonomi (avoided downtime — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: business case PDM: justifikasi ekonomi (avoided downtime. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Porsi latih $= C_{\text{latih}} / C_{\text{CAPEX}} \times 100\%$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada business case PDM: justifikasi ekonomi (avoided downtime bertumpu pada pakem kelompok ini: termografi inframerah menemukan sambungan listrik panas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal business case PDM: justifikasi ekonomi (avoided downtime dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Masukkan klausul pelatihan praktis langsung di atas mesin pabrik sendiri.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: business case PDM: justifikasi ekonomi (avoided downtime diambil kasus yang memuat business case PDM: justifikasi ekonomi (avoided downtime, lalu business case PDM: justifikasi ekonomi (avoided downtime dikerjakan mengikuti pakem analisis getaran untuk bantalan, roda gigi, pompa, motor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data business case PDM: justifikasi ekonomi (avoided downtime dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga business case PDM: justifikasi ekonomi (avoided downtime harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: business case PDM: justifikasi ekonomi (avoided downtime. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan business case PDM: justifikasi ekonomi (avoided downtime") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pada CAPEX Rp 500 jt, anggaran pelatihan Rp 60 jt setara $12\%$ (dalam rentang sehat 10–15%) [S4]. Latihan: berapa rupiah anggaran latih ideal ($10\%$) untuk proyek CAPEX Rp 350 jt? (jawaban: Rp 35 jt).</p>
+  <h4>Batas cakupan</h4>
+  <p>Tidak membahas sertifikasi profesi ISO 18436 secara rinci.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan business case PDM: justifikasi ekonomi (avoided downtime" sebagai bekal masuk; tanpa bekal itu, business case PDM: justifikasi ekonomi (avoided downtime kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: business case PDM: justifikasi ekonomi (avoided downtime untuk dipakai pada bab berikutnya, "Keterkaitan KPI program (alarm-to-accident ratio, P–F interval) dengan bahasan lain di buku ini". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pendalaman: business case PDM: justifikasi ekonomi (avoided downtime dengan pakem analisis oli membaca partikel aus dan degradasi pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menopang kualitas personel Bab 8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghapus pos pelatihan saat penghematan anggaran akhir tahun.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Menghindari Biaya Tersembunyi (Data Migration &amp; TI)</h3></summary>
+  <p><strong>Catatan:</strong> Memasukkan waktu tim TI internal untuk integrasi jaringan dan server.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung jam kerja integrasi TI dan biayanya pada tahap awal [S4].</p>
+  <h4>Poin bahasan</h4>
+  <p>Pengaturan <em>firewall</em>, integrasi <em>read-only</em> ke <em>historian</em>, dan <em>setup</em> CMMS membutuhkan koordinasi TI/otomasi selama puluhan jam kerja.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>$C_{\text{TI}} = H_{\text{TI}} \times c_{\text{jam\_TI}}$ [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Libatkan tim TI sejak rapat <em>kick-off</em> proyek agar jadwal tidak tertunda 2 bulan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Integrasi memerlukan $60$ jam tim TI @Rp 250.000/jam $=$ Rp 15 jt [S4]. Latihan: hitung biaya bila butuh $80$ jam @Rp 200.000/jam (jawaban: Rp 16 jt).</p>
+  <h4>Batas cakupan</h4>
+  <p>Aspek teknis keamanan siber dibahas di luar cakupan buku.</p>
+  <h4>Keterkaitan</h4>
+  <p>Pelengkap CAPEX Bab 4.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap sensor <em>wireless</em> langsung tampil di ERP tanpa konfigurasi TI.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 5: Keterkaitan KPI program (alarm-to-accident ratio, P–F interval) dengan bahasan lain di buku ini</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Menghitung ROI PDM: Program Monitoring dari Nol" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Perawatan Prediktif dan Condition Monitoring). Isi bab bergerak melalui pengertian KPI program (alarm-to-accident ratio, P–F interval) dan kedudukannya dalam bab ini; Mekanisme KPI program (alarm-to-accident ratio, P–F interval) langkah demi langkah; Bukti, data, dan contoh pendukung KPI program (alarm-to-accident ratio, P–F interval); Sejarah singkat pemahaman tentang KPI program (alarm-to-accident ratio, P–F interval). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan KPI program (alarm-to-accident ratio, P–F interval) dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 5: Kalkulasi ROI, Payback, NPV, dan IRR Sederhana</h2></summary>
+<p><strong>Catatan:</strong> Mengubah arus manfaat dan biaya menjadi metrik keputusan investasi standar manajemen.</p>
   <details>
-  <summary><h3>A. Pengertian KPI program (alarm-to-accident ratio, P–F interval) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Menghitung Arus Kas Bersih Tahunan (Net Annual Benefit)</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun tabel arus kas 5 tahun dari Tahun 0 hingga Tahun 5.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan KPI program (alarm-to-accident ratio, P–F interval) secara tepat dalam rangkaian keterkaitan KPI program (alarm-to-accident ratio, P–F interval) dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok KPI program (alarm-to-accident ratio tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung <em>Net Annual Benefit</em> dan arus kas kumulatif [S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian KPI program (alarm-to-accident ratio dalam keterkaitan KPI program (alarm-to-accident ratio, P–F interval) dengan bahasan lain di buku ini</li>
-    <li>Pokok p–F interval) pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: ultrasonik menangkap kebocoran dan bantalan kurang pelumas; dimensi hitung terkait: analisis getaran untuk bantalan, roda gigi, pompa, motor</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Pada Tahun 1, manfaat penuh jarang langsung tercapai $100\%$ (<em>ramp-up</em> biasanya $50\text{–}70\%$). Mulai Tahun 2–5 manfaat stabil $100\%$ setelah rute berjalan matang.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti KPI program (alarm-to-accident ratio, P–F interval) sebagaimana dirumuskan pakem kelompok Perawatan Prediktif dan Condition Monitoring: ISO 17359 memberi kerangka program pemantauan kondisi. Unsur istilah yang menyusunnya (KPI program (alarm-to-accident ratio; p–F interval)) diurai lebih dulu, sebab kekeliruan pada keterkaitan KPI program (alarm-to-accident ratio, P–F interval) dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>$\text{NCF}_t = B_t - C_{\text{OPEX},t}$ (dengan $\text{NCF}_0 = -C_{\text{CAPEX}}$) [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur KPI program (alarm-to-accident ratio, P–F interval) diringkas oleh pakem kelompok berikut: interval pantau lebih pendek dari interval P-F. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi KPI program (alarm-to-accident ratio, P–F interval) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tunjukkan tabel 5 tahun sederhana agar eksekutif melihat masa <em>ramp-up</em> yang realistis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus KPI program (alarm-to-accident ratio dari awal sampai akhir: rumusan soal, penerapan pakem analisis oli membaca partikel aus dan degradasi pelumas pada KPI program (alarm-to-accident ratio, P–F interval), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data KPI program (alarm-to-accident ratio yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang KPI program (alarm-to-accident ratio, P–F interval) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan KPI program (alarm-to-accident ratio, P–F interval) dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme KPI program (alarm-to-accident ratio, P–F interval) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Jika $B_{\text{stabil}} =$ Rp 500 jt dan OPEX $=$ Rp 150 jt, maka $\text{NCF}_{2\text{–}5} =$ Rp 350 jt/thn; pada Tahun 1 (<em>ramp-up</em> $60\%$), $\text{NCF}_1 = 300 - 150 =$ Rp 150 jt [S4]. Latihan: hitung $\text{NCF}_1$ bila $B_{\text{stabil}} =$ Rp 400 jt, <em>ramp-up</em> $50\%$, dan OPEX Rp 120 jt (jawaban: Rp 80 jt).</p>
+  <h4>Batas cakupan</h4>
+  <p>Mengabaikan pajak penghasilan badan untuk penyederhanaan awal rekayasa.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, KPI program (alarm-to-accident ratio, P–F interval) meletakkan bekal bagi seluruh rangkaian keterkaitan KPI program (alarm-to-accident ratio, P–F interval) dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Mekanisme KPI program (alarm-to-accident ratio, P–F interval) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem emisi akustik dan analisis arus motor melengkapi rute PdM; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil KPI program (alarm-to-accident ratio, P–F interval) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme KPI program (alarm-to-accident ratio, P–F interval) langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan KPI program (alarm-to-accident ratio, P–F interval) secara tepat dalam rangkaian keterkaitan KPI program (alarm-to-accident ratio, P–F interval) dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok KPI program (alarm-to-accident ratio tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme KPI program (alarm-to-accident ratio dalam keterkaitan KPI program (alarm-to-accident ratio, P–F interval) dengan bahasan lain di buku ini</li>
-    <li>Pokok p–F interval) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: ultrasonik menangkap kebocoran dan bantalan kurang pelumas; dimensi hitung terkait: termografi inframerah menemukan sambungan listrik panas</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: KPI program (alarm-to-accident ratio, P–F interval) dipahami mengikuti pakem kelompok Perawatan Prediktif dan Condition Monitoring — ISO 17359 memberi kerangka program pemantauan kondisi. Pembaca dikenalkan pada kosakata pokoknya — KPI program (alarm-to-accident ratio; p–F interval) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan KPI program (alarm-to-accident ratio, P–F interval) dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada KPI program (alarm-to-accident ratio, P–F interval) bertumpu pada pakem kelompok ini: interval pantau lebih pendek dari interval P-F. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal KPI program (alarm-to-accident ratio, P–F interval) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan KPI program (alarm-to-accident ratio, P–F interval) dengan bahasan lain di buku ini diambil kasus yang memuat KPI program (alarm-to-accident ratio, lalu KPI program (alarm-to-accident ratio, P–F interval) dikerjakan mengikuti pakem emisi akustik dan analisis arus motor melengkapi rute PdM sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data KPI program (alarm-to-accident ratio dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga KPI program (alarm-to-accident ratio, P–F interval) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan KPI program (alarm-to-accident ratio, P–F interval) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pengertian KPI program (alarm-to-accident ratio, P–F interval) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung KPI program (alarm-to-accident ratio, P–F interval)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian KPI program (alarm-to-accident ratio, P–F interval) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, KPI program (alarm-to-accident ratio, P–F interval) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung KPI program (alarm-to-accident ratio, P–F interval)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan keterkaitan KPI program (alarm-to-accident ratio, P–F interval) dengan bahasan lain di buku ini dengan pakem analisis getaran untuk bantalan, roda gigi, pompa, motor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Dasar perhitungan NPV/Payback Bab 5.B–D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada KPI program (alarm-to-accident ratio, P–F interval), kekeliruan khas pembaca adalah tertukar antara KPI program (alarm-to-accident ratio dan p–F interval), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengasumsikan 100% manfaat penuh langsung cair sejak hari ke-1.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung KPI program (alarm-to-accident ratio, P–F interval)</h3></summary>
-
+  <summary><h3>B. Menghitung Payback Period Kumulatif</h3></summary>
+  <p><strong>Catatan:</strong> Mengetahui di bulan atau tahun keberapa modal awal kembali sepenuhnya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan KPI program (alarm-to-accident ratio, P–F interval) secara tepat dalam rangkaian keterkaitan KPI program (alarm-to-accident ratio, P–F interval) dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai KPI program (alarm-to-accident ratio — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menghitung <em>Simple Payback</em> dan <em>Cumulative Payback</em> [S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam keterkaitan KPI program (alarm-to-accident ratio, P–F interval) dengan bahasan lain di buku ini</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung KPI program (alarm-to-accident ratio pada subbab ini</li>
-    <li>Kerangka: interval pantau lebih pendek dari interval P-F; kerangka kerja terkait: analisis getaran untuk bantalan, roda gigi, pompa, motor</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Banyak pabrik menetapkan ambang kelayakan <em>payback</em> proyek keandalan di kisaran <strong>12–24 bulan</strong> [S4].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah KPI program (alarm-to-accident ratio, P–F interval), dibaca persis dalam pakem kelompok Perawatan Prediktif dan Condition Monitoring: interval pantau lebih pendek dari interval P-F. Pembaca dikenalkan pada kosakata pokoknya — KPI program (alarm-to-accident ratio; p–F interval) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan KPI program (alarm-to-accident ratio, P–F interval) dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$\text{Payback} = \text{Tahun lengkap} + (|\text{Sisa negatif}| / \text{NCF}_{\text{berikutnya}})$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ISO 17359 memberi kerangka program pemantauan kondisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks KPI program (alarm-to-accident ratio, P–F interval).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada KPI program (alarm-to-accident ratio, P–F interval), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tampilkan <em>payback</em> kumulatif agar efek <em>ramp-up</em> Tahun 1 terhitung jujur.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan KPI program (alarm-to-accident ratio, P–F interval) dengan bahasan lain di buku ini yang memuat KPI program (alarm-to-accident ratio: diketahui dan ditanyakan ditulis lebih dulu, pakem analisis oli membaca partikel aus dan degradasi pelumas diterapkan pada KPI program (alarm-to-accident ratio, P–F interval) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada KPI program (alarm-to-accident ratio diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada KPI program (alarm-to-accident ratio, P–F interval), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan KPI program (alarm-to-accident ratio, P–F interval) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Mekanisme KPI program (alarm-to-accident ratio, P–F interval) langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang KPI program (alarm-to-accident ratio, P–F interval)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>CAPEX Rp 400 jt; NCF Tahun 1 = Rp 150 jt (sisa $-250$), Tahun 2 = Rp 350 jt $\to$ kembali di $1 + 250/350 \approx 1{,}71$ tahun ($20{,}6$ bulan) [S4]. Latihan: hitung <em>payback</em> jika CAPEX Rp 300 jt, NCF Thn 1 = Rp 100 jt, Thn 2 = Rp 250 jt (jawaban: $1 + 200/250 = 1{,}8$ tahun).</p>
+  <h4>Batas cakupan</h4>
+  <p>Tidak menggantikan NPV bila arus kas melampaui 5 tahun.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme KPI program (alarm-to-accident ratio, P–F interval) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, KPI program (alarm-to-accident ratio, P–F interval) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang KPI program (alarm-to-accident ratio, P–F interval)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem ultrasonik menangkap kebocoran dan bantalan kurang pelumas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang KPI program (alarm-to-accident ratio, P–F interval)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan KPI program (alarm-to-accident ratio, P–F interval) secara tepat dalam rangkaian keterkaitan KPI program (alarm-to-accident ratio, P–F interval) dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok KPI program (alarm-to-accident ratio tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang KPI program (alarm-to-accident ratio dalam keterkaitan KPI program (alarm-to-accident ratio, P–F interval) dengan bahasan lain di buku ini</li>
-    <li>Pokok p–F interval) pada subbab ini</li>
-    <li>Kerangka: ultrasonik menangkap kebocoran dan bantalan kurang pelumas; dimensi hitung terkait: interval pantau lebih pendek dari interval P-F</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti KPI program (alarm-to-accident ratio, P–F interval) sebagaimana dirumuskan pakem kelompok Perawatan Prediktif dan Condition Monitoring: interval pantau lebih pendek dari interval P-F. Istilah penyusunnya — KPI program (alarm-to-accident ratio; p–F interval) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan KPI program (alarm-to-accident ratio, P–F interval) dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur KPI program (alarm-to-accident ratio, P–F interval) diringkas oleh pakem kelompok berikut: ISO 17359 memberi kerangka program pemantauan kondisi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi KPI program (alarm-to-accident ratio, P–F interval) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus KPI program (alarm-to-accident ratio dari awal sampai akhir: rumusan soal, penerapan pakem termografi inframerah menemukan sambungan listrik panas pada KPI program (alarm-to-accident ratio, P–F interval), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data KPI program (alarm-to-accident ratio yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang KPI program (alarm-to-accident ratio, P–F interval) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan KPI program (alarm-to-accident ratio, P–F interval) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung KPI program (alarm-to-accident ratio, P–F interval)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan KPI program (alarm-to-accident ratio, P–F interval)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung KPI program (alarm-to-accident ratio, P–F interval)" sebagai bekal masuk; tanpa bekal itu, KPI program (alarm-to-accident ratio, P–F interval) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan KPI program (alarm-to-accident ratio, P–F interval)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem ultrasonik menangkap kebocoran dan bantalan kurang pelumas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil KPI program (alarm-to-accident ratio, P–F interval) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan KPI program (alarm-to-accident ratio, P–F interval)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan KPI program (alarm-to-accident ratio, P–F interval) secara tepat dalam rangkaian keterkaitan KPI program (alarm-to-accident ratio, P–F interval) dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan KPI program (alarm-to-accident ratio dari p–F interval) dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan KPI program (alarm-to-accident ratio, P–F interval) dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan KPI program (alarm-to-accident ratio dalam keterkaitan KPI program (alarm-to-accident ratio, P–F interval) dengan bahasan lain di buku ini</li>
-    <li>Pokok p–F interval) pada subbab ini</li>
-    <li>Kerangka: ultrasonik menangkap kebocoran dan bantalan kurang pelumas; dimensi hitung terkait: interval pantau lebih pendek dari interval P-F</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: KPI program (alarm-to-accident ratio, P–F interval) dipahami mengikuti pakem kelompok Perawatan Prediktif dan Condition Monitoring — interval pantau lebih pendek dari interval P-F. Unsur istilah yang menyusunnya (KPI program (alarm-to-accident ratio; p–F interval)) diurai lebih dulu, sebab kekeliruan pada keterkaitan KPI program (alarm-to-accident ratio, P–F interval) dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada KPI program (alarm-to-accident ratio, P–F interval) bertumpu pada pakem kelompok ini: ISO 17359 memberi kerangka program pemantauan kondisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal KPI program (alarm-to-accident ratio, P–F interval) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan KPI program (alarm-to-accident ratio, P–F interval) dengan bahasan lain di buku ini diambil kasus yang memuat KPI program (alarm-to-accident ratio, lalu KPI program (alarm-to-accident ratio, P–F interval) dikerjakan mengikuti pakem ultrasonik menangkap kebocoran dan bantalan kurang pelumas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data KPI program (alarm-to-accident ratio dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga KPI program (alarm-to-accident ratio, P–F interval) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan KPI program (alarm-to-accident ratio, P–F interval) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang KPI program (alarm-to-accident ratio, P–F interval)") dan subbab berikutnya ("Sintesis sementara mengenai KPI program (alarm-to-accident ratio, P–F interval)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang KPI program (alarm-to-accident ratio, P–F interval)" sebagai bekal masuk; tanpa bekal itu, KPI program (alarm-to-accident ratio, P–F interval) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai KPI program (alarm-to-accident ratio, P–F interval)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan keterkaitan KPI program (alarm-to-accident ratio, P–F interval) dengan bahasan lain di buku ini dengan pakem termografi inframerah menemukan sambungan listrik panas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Angka terpenting pada slide ringkasan direksi.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada KPI program (alarm-to-accident ratio, P–F interval), kekeliruan khas pembaca adalah tertukar antara KPI program (alarm-to-accident ratio dan p–F interval), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menghitung <em>payback</em> tanpa mengurangkan biaya OPEX tahunan.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sintesis sementara mengenai KPI program (alarm-to-accident ratio, P–F interval)</h3></summary>
-
+  <summary><h3>C. Menghitung Net Present Value (NPV) Sederhana</h3></summary>
+  <p><strong>Catatan:</strong> Memasukkan nilai waktu uang menggunakan tingkat diskonto (<em>discount rate</em>).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan KPI program (alarm-to-accident ratio, P–F interval) secara tepat dalam rangkaian keterkaitan KPI program (alarm-to-accident ratio, P–F interval) dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil KPI program (alarm-to-accident ratio dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menghitung NPV 3–5 tahun untuk proyek PdM [S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai KPI program (alarm-to-accident ratio dalam keterkaitan KPI program (alarm-to-accident ratio, P–F interval) dengan bahasan lain di buku ini</li>
-    <li>Pokok p–F interval) pada subbab ini</li>
-    <li>Kerangka: interval pantau lebih pendek dari interval P-F; dimensi hitung terkait: ultrasonik menangkap kebocoran dan bantalan kurang pelumas</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Uang Rp 100 juta 5 tahun lagi nilainya lebih kecil dari Rp 100 juta hari ini. Proyek layak secara ekonomi bila <strong>NPV &gt; 0</strong> [S4].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah KPI program (alarm-to-accident ratio, P–F interval), dibaca persis dalam pakem kelompok Perawatan Prediktif dan Condition Monitoring: interval pantau lebih pendek dari interval P-F. Pembaca dikenalkan pada kosakata pokoknya — KPI program (alarm-to-accident ratio; p–F interval) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan KPI program (alarm-to-accident ratio, P–F interval) dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$\text{NPV} = -C_0 + \sum_{t=1}^{n} \text{NCF}_t / (1+r)^t$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ISO 17359 memberi kerangka program pemantauan kondisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks KPI program (alarm-to-accident ratio, P–F interval).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada KPI program (alarm-to-accident ratio, P–F interval), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan tingkat diskonto acuan perusahaan (misal $r = 10\%$).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan KPI program (alarm-to-accident ratio, P–F interval) dengan bahasan lain di buku ini yang memuat KPI program (alarm-to-accident ratio: diketahui dan ditanyakan ditulis lebih dulu, pakem emisi akustik dan analisis arus motor melengkapi rute PdM diterapkan pada KPI program (alarm-to-accident ratio, P–F interval) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada KPI program (alarm-to-accident ratio diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada KPI program (alarm-to-accident ratio, P–F interval), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan KPI program (alarm-to-accident ratio, P–F interval) dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan KPI program (alarm-to-accident ratio, P–F interval)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>CAPEX Rp 300 jt, NCF Rp 150 jt/thn selama 3 tahun, $r = 10\%$: $\text{PV} = 136{,}4 + 124{,}0 + 112{,}7 = 373{,}1$ jt $\to \text{NPV} = +73{,}1$ jt ($&gt;0$, layak) [S4]. Latihan: hitung PV dari Rp 121 jt yang diterima pada akhir Tahun 2 pada $r = 10\%$ (jawaban: Rp 100 jt).</p>
+  <h4>Batas cakupan</h4>
+  <p>Pemodelan keuangan pajak/inflasi rinci merujuk Bidang 01 Matematika.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan KPI program (alarm-to-accident ratio, P–F interval)" sebagai bekal masuk; tanpa bekal itu, KPI program (alarm-to-accident ratio, P–F interval) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan KPI program (alarm-to-accident ratio, P–F interval) dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Bukti dan data mengenai contoh pabrik semen/kertas/pupuk". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem analisis getaran untuk bantalan, roda gigi, pompa, motor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menguatkan validitas proposal pada CFO.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan arus kas 5 tahun mentah tanpa mendiskontonya.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Menafsirkan IRR dan Benefit-Cost Ratio (BCR)</h3></summary>
+  <p><strong>Catatan:</strong> Menyediakan metrik pembanding saat bersaing dengan proyek divisi lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung BCR sederhana dan menafsirkan ambang kelayakan [S4].</p>
+  <h4>Poin bahasan</h4>
+  <p><strong>BCR</strong> membandingkan total nilai kini manfaat terhadap total nilai kini biaya; <strong>BCR &gt; 1,0</strong> berarti menguntungkan (semakin tinggi semakin diprioritaskan).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>$\text{BCR} = \text{PV}(\text{Manfaat}) / \text{PV}(\text{Biaya})$ [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Sandingkan NPV dan BCR saat membandingkan dua ukuran paket investasi berbeda.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika PV manfaat Rp 900 jt dan PV biaya total Rp 600 jt, maka $\text{BCR} = 900/600 = 1{,}50$ ($&gt;1{,}0$, layak) [S4]. Latihan: hitung BCR bila PV manfaat Rp 750 jt dan PV biaya Rp 500 jt (jawaban: $1{,}50$).</p>
+  <h4>Batas cakupan</h4>
+  <p>Untuk IRR eksak, gunakan fungsi spreadsheet `IRR()`.</p>
+  <h4>Keterkaitan</h4>
+  <p>Alat pembanding antar-proposal pabrik.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya menampilkan persen ROI besar pada proyek kecil tanpa menyebut nilai rupiah NPV-nya.</p>
+  </details>
+  <details>
+  <summary><h3>E. Analisis Sensitivitas Tornado (Parameter Paling Berpengaruh)</h3></summary>
+  <p><strong>Catatan:</strong> Menguji seberapa kuat ROI bertahan bila asumsi meleset $\pm 20\%$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung perubahan manfaat bersih bila <em>capture rate</em> turun $20\%$ [S4].</p>
+  <h4>Poin bahasan</h4>
+  <p>Keuangan hampir selalu bertanya: 'Bagaimana jika penghematan meleset turun 20%?' Tampilkan tabel uji sensitivitas 3 baris: biaya CAPEX, <em>downtime/jam</em>, dan <em>capture rate</em>.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>$\Delta B = B_{\text{dasar}} \times (1 - s)$ [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Fokuskan mitigasi pelaksanaan pada variabel yang paling sensitif terhadap NPV.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Manfaat Rp 500 jt turun $20\%$ menjadi Rp 400 jt; dikurangi OPEX Rp 150 jt masih tersisa Rp 250 jt/thn (tetap positif) [S4]. Latihan: jika manfaat Rp 300 jt turun $30\%$ lalu dikurangi OPEX Rp 150 jt, berapa sisa manfaat bersihnya? (jawaban: Rp 60 jt/thn).</p>
+  <h4>Batas cakupan</h4>
+  <p>Analisis stokastik kompleks di luar cakupan buku.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjawab pertanyaan skeptis direksi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis angka estimasi seakan-akan 100% pasti tanpa uji sensitivitas.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 6: Bukti dan data mengenai contoh pabrik semen/kertas/pupuk</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Menghitung ROI PDM: Program Monitoring dari Nol" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Perawatan Prediktif dan Condition Monitoring). Isi bab bergerak melalui mekanisme contoh pabrik semen/kertas/pupuk langkah demi langkah; Bukti, data, dan contoh pendukung contoh pabrik semen/kertas/pupuk; Penerapan contoh pabrik semen/kertas/pupuk pada kasus nyata; Pertanyaan terbuka terkait contoh pabrik semen/kertas/pupuk. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai contoh pabrik semen/kertas/pupuk sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 6: Pemilihan dan Eksekusi Program Pilot PdM</h2></summary>
+<p><strong>Catatan:</strong> Membuktikan ROI nyata pada satu area terbatas dalam 6 bulan sebelum belanja besar.</p>
   <details>
-  <summary><h3>A. Mekanisme contoh pabrik semen/kertas/pupuk langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Menentukan Ukuran dan Kriteria Sistem Pilot</h3></summary>
+  <p><strong>Catatan:</strong> Memilih 10–25 aset kritis agar hasil terasa namun risiko terkendali.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pabrik semen/kertas/pupuk secara tepat dalam rangkaian bukti dan data mengenai contoh pabrik semen/kertas/pupuk. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh pabrik semen/kertas/pupuk tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menilai kandidat area <em>pilot</em> memakai skor 4 kriteria [S1, S2].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme contoh pabrik semen/kertas/pupuk langkah demi langkah dalam bukti dan data mengenai contoh pabrik semen/kertas/pupuk</li>
-    <li>Kerangka: termografi inframerah menemukan sambungan listrik panas; dimensi hitung terkait: ISO 17359 memberi kerangka program pemantauan kondisi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Pilih area yang memiliki: (1) masalah <em>downtime</em> nyata, (2) akses aman, (3) dukungan penuh supervisor produksi, dan (4) batas jelas untuk pengukuran sebelum–sesudah [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pabrik semen/kertas/pupuk dipahami mengikuti pakem kelompok Perawatan Prediktif dan Condition Monitoring — termografi inframerah menemukan sambungan listrik panas. Unsur istilah yang menyusunnya (contoh pabrik semen/kertas/pupuk) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai contoh pabrik semen/kertas/pupuk umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Total skor = Dampak + Dukungan + Akses + Keterukuran (maks 20) [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pabrik semen/kertas/pupuk bertumpu pada pakem kelompok ini: ISO 17359 memberi kerangka program pemantauan kondisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pabrik semen/kertas/pupuk dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hindari memilih aset Kelas C yang jarang rusak atau mesin tunggal yang mustahil diakses.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai contoh pabrik semen/kertas/pupuk diambil kasus yang memuat contoh pabrik semen/kertas/pupuk, lalu contoh pabrik semen/kertas/pupuk dikerjakan mengikuti pakem interval pantau lebih pendek dari interval P-F sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pabrik semen/kertas/pupuk dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pabrik semen/kertas/pupuk harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai contoh pabrik semen/kertas/pupuk. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung contoh pabrik semen/kertas/pupuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Area pompa utilitas + kompresor udara ($5+5+4+4 = 18/20$) unggul atas gudang pengemasan ($2+3+4+3 = 12/20$) [S1]. Latihan: hitung skor unit penggilingan semen (5, 4, 3, 5) (jawaban: $17/20$).</p>
+  <h4>Batas cakupan</h4>
+  <p>Integrasi studi kasus RCM penuh merujuk pada Buku 31.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh pabrik semen/kertas/pupuk meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai contoh pabrik semen/kertas/pupuk. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung contoh pabrik semen/kertas/pupuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai contoh pabrik semen/kertas/pupuk dengan pakem analisis oli membaca partikel aus dan degradasi pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Tahap pembuktian sebelum <em>scaling</em> Bab 13.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh pabrik semen/kertas/pupuk, kekeliruan khas pembaca adalah tertukar antara contoh pabrik semen/kertas/pupuk dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Langsung membeli ratusan sensor untuk seluruh pabrik tanpa proyek <em>pilot</em>.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung contoh pabrik semen/kertas/pupuk</h3></summary>
-
+  <summary><h3>B. Menetapkan Target Keberhasilan Pilot (Go / No-Go)</h3></summary>
+  <p><strong>Catatan:</strong> Mengunci angka target terukur sebelum proyek dimulai agar evaluasi objektif.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pabrik semen/kertas/pupuk secara tepat dalam rangkaian bukti dan data mengenai contoh pabrik semen/kertas/pupuk. Pada akhir subbab, pembaca sanggup membedakan contoh pabrik semen/kertas/pupuk dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai contoh pabrik semen/kertas/pupuk.</p>
-
+  <p>Pembaca mampu menyusun 4 gerbang evaluasi numerik proyek <em>pilot</em> 6 bulan [S3].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam bukti dan data mengenai contoh pabrik semen/kertas/pupuk</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung contoh pabrik semen/kertas/pupuk pada subbab ini</li>
-    <li>Kerangka: ISO 17359 memberi kerangka program pemantauan kondisi; kerangka kerja terkait: interval pantau lebih pendek dari interval P-F</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Empat gerbang <em>Go/No-Go</em>: (1) kepatuhan jadwal rute $\ge 85\%$, (2) minimal 2 temuan kerusakan dini terverifikasi (<em>early win</em>), (3) <em>Precision</em> alarm $\ge 75\%$, dan (4) <em>downtime</em> tak terencana turun $\ge 20\%$.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh pabrik semen/kertas/pupuk sebagaimana dirumuskan pakem kelompok Perawatan Prediktif dan Condition Monitoring: ultrasonik menangkap kebocoran dan bantalan kurang pelumas. Pembaca dikenalkan pada kosakata pokoknya — contoh pabrik semen/kertas/pupuk — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai contoh pabrik semen/kertas/pupuk, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Skor <em>Go</em> $= N_{\text{gerbang\_lulus}} / 4 \times 100\%$ (lanjut ekspansi bila $\ge 75\%$) [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh pabrik semen/kertas/pupuk diringkas oleh pakem kelompok berikut: ISO 17359 memberi kerangka program pemantauan kondisi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pabrik semen/kertas/pupuk pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tanda tangani piagam <em>pilot</em> bersama Manajer Produksi dan Manajer Perawatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh pabrik semen/kertas/pupuk dari awal sampai akhir: rumusan soal, penerapan pakem interval pantau lebih pendek dari interval P-F pada contoh pabrik semen/kertas/pupuk, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh pabrik semen/kertas/pupuk yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh pabrik semen/kertas/pupuk dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai contoh pabrik semen/kertas/pupuk. Ruang subbab sebelumnya ("Mekanisme contoh pabrik semen/kertas/pupuk langkah demi langkah") dan subbab berikutnya ("Penerapan contoh pabrik semen/kertas/pupuk pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Di akhir bulan ke-6, 4/4 gerbang lulus ($100\%$) $\to$ keputusan <strong>GO</strong> untuk ekspansi gelombang 2 [S3]. Latihan: bila baru 2 dari 4 gerbang lulus, berapa skornya dan apa keputusannya? (jawaban: $50\%$; perbaiki eksekusi sebelum ekspansi).</p>
+  <h4>Batas cakupan</h4>
+  <p>Tidak membahas <em>project charter</em> umum korporat.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme contoh pabrik semen/kertas/pupuk langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, contoh pabrik semen/kertas/pupuk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan contoh pabrik semen/kertas/pupuk pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem analisis getaran untuk bantalan, roda gigi, pompa, motor; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh pabrik semen/kertas/pupuk sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan contoh pabrik semen/kertas/pupuk pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pabrik semen/kertas/pupuk secara tepat dalam rangkaian bukti dan data mengenai contoh pabrik semen/kertas/pupuk. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh pabrik semen/kertas/pupuk tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan contoh pabrik semen/kertas/pupuk pada kasus nyata dalam bukti dan data mengenai contoh pabrik semen/kertas/pupuk</li>
-    <li>Kerangka: analisis getaran untuk bantalan, roda gigi, pompa, motor; kerangka kerja terkait: emisi akustik dan analisis arus motor melengkapi rute PdM</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pabrik semen/kertas/pupuk dipahami mengikuti pakem kelompok Perawatan Prediktif dan Condition Monitoring — analisis oli membaca partikel aus dan degradasi pelumas. Unsur istilah yang menyusunnya (contoh pabrik semen/kertas/pupuk) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai contoh pabrik semen/kertas/pupuk umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pabrik semen/kertas/pupuk bertumpu pada pakem kelompok ini: termografi inframerah menemukan sambungan listrik panas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pabrik semen/kertas/pupuk dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai contoh pabrik semen/kertas/pupuk diambil kasus yang memuat contoh pabrik semen/kertas/pupuk, lalu contoh pabrik semen/kertas/pupuk dikerjakan mengikuti pakem ISO 17359 memberi kerangka program pemantauan kondisi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pabrik semen/kertas/pupuk dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pabrik semen/kertas/pupuk harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai contoh pabrik semen/kertas/pupuk. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung contoh pabrik semen/kertas/pupuk") dan subbab berikutnya ("Pertanyaan terbuka terkait contoh pabrik semen/kertas/pupuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung contoh pabrik semen/kertas/pupuk" sebagai bekal masuk; tanpa bekal itu, contoh pabrik semen/kertas/pupuk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait contoh pabrik semen/kertas/pupuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai contoh pabrik semen/kertas/pupuk dengan pakem emisi akustik dan analisis arus motor melengkapi rute PdM; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjaga disiplin evaluasi Bab 14.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh pabrik semen/kertas/pupuk, kekeliruan khas pembaca adalah tertukar antara contoh pabrik semen/kertas/pupuk dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menilai sukses <em>pilot</em> hanya dari jumlah presentasi bulanan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait contoh pabrik semen/kertas/pupuk</h3></summary>
-
+  <summary><h3>C. Mendokumentasikan 'Early Win' Secara Terukur (Save Sheet)</h3></summary>
+  <p><strong>Catatan:</strong> Mencatat setiap penyelamatan mesin sebagai bukti kas nyata.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pabrik semen/kertas/pupuk secara tepat dalam rangkaian bukti dan data mengenai contoh pabrik semen/kertas/pupuk. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh pabrik semen/kertas/pupuk tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung nilai rupiah satu lembar <em>Save Sheet</em> temuan dini [S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait contoh pabrik semen/kertas/pupuk dalam bukti dan data mengenai contoh pabrik semen/kertas/pupuk</li>
-    <li>Kerangka: ISO 17359 memberi kerangka program pemantauan kondisi; kerangka kerja terkait: emisi akustik dan analisis arus motor melengkapi rute PdM</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Setiap kali analisis menangkap bantalan/komponen bermasalah sebelum <em>breakdown</em>, buat 1 halaman <strong>Save Sheet</strong> berisi: foto sebelum/sesudah, tren/spektrum, biaya perbaikan aktual vs estimasi biaya darurat, dan jam <em>downtime</em> dicegah.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh pabrik semen/kertas/pupuk sebagaimana dirumuskan pakem kelompok Perawatan Prediktif dan Condition Monitoring: analisis getaran untuk bantalan, roda gigi, pompa, motor. Unsur istilah yang menyusunnya (contoh pabrik semen/kertas/pupuk) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai contoh pabrik semen/kertas/pupuk umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Nilai <em>Save</em> $= (H_{\text{cegah}} \times C_{\text{dt/jam}}) + (C_{\text{darurat}} - C_{\text{aktual}})$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh pabrik semen/kertas/pupuk diringkas oleh pakem kelompok berikut: emisi akustik dan analisis arus motor melengkapi rute PdM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pabrik semen/kertas/pupuk pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Minta tanda tangan verifikasi dari Supervisor Produksi agar angka dipercaya bagian keuangan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh pabrik semen/kertas/pupuk dari awal sampai akhir: rumusan soal, penerapan pakem ISO 17359 memberi kerangka program pemantauan kondisi pada contoh pabrik semen/kertas/pupuk, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh pabrik semen/kertas/pupuk yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh pabrik semen/kertas/pupuk dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai contoh pabrik semen/kertas/pupuk dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan contoh pabrik semen/kertas/pupuk pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang contoh pabrik semen/kertas/pupuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Penangkapan bantalan kipas menyelamatkan 12 jam (@Rp 15 jt) + selisih perbaikan Rp 25 jt $\to$ total <em>Save</em> $= 180 + 25 = \text{Rp } 205$ jt [S4]. Latihan: hitung nilai <em>Save</em> untuk 8 jam henti (@Rp 10 jt) dan selisih perbaikan Rp 15 jt (jawaban: Rp 95 jt).</p>
+  <h4>Batas cakupan</h4>
+  <p>Tidak mengklaim insiden tanpa bukti fisik komponen rusak.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan contoh pabrik semen/kertas/pupuk pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, contoh pabrik semen/kertas/pupuk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang contoh pabrik semen/kertas/pupuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem interval pantau lebih pendek dari interval P-F; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh pabrik semen/kertas/pupuk sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang contoh pabrik semen/kertas/pupuk</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pabrik semen/kertas/pupuk secara tepat dalam rangkaian bukti dan data mengenai contoh pabrik semen/kertas/pupuk. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh pabrik semen/kertas/pupuk dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang contoh pabrik semen/kertas/pupuk dalam bukti dan data mengenai contoh pabrik semen/kertas/pupuk</li>
-    <li>Kerangka: interval pantau lebih pendek dari interval P-F; dimensi hitung terkait: analisis getaran untuk bantalan, roda gigi, pompa, motor</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh pabrik semen/kertas/pupuk, dibaca persis dalam pakem kelompok Perawatan Prediktif dan Condition Monitoring: ISO 17359 memberi kerangka program pemantauan kondisi. Istilah penyusunnya — contoh pabrik semen/kertas/pupuk — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai contoh pabrik semen/kertas/pupuk. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: analisis getaran untuk bantalan, roda gigi, pompa, motor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh pabrik semen/kertas/pupuk.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh pabrik semen/kertas/pupuk, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai contoh pabrik semen/kertas/pupuk yang memuat contoh pabrik semen/kertas/pupuk: diketahui dan ditanyakan ditulis lebih dulu, pakem emisi akustik dan analisis arus motor melengkapi rute PdM diterapkan pada contoh pabrik semen/kertas/pupuk baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh pabrik semen/kertas/pupuk diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh pabrik semen/kertas/pupuk, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai contoh pabrik semen/kertas/pupuk. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait contoh pabrik semen/kertas/pupuk") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan contoh pabrik semen/kertas/pupuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait contoh pabrik semen/kertas/pupuk" sebagai bekal masuk; tanpa bekal itu, contoh pabrik semen/kertas/pupuk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan contoh pabrik semen/kertas/pupuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem termografi inframerah menemukan sambungan listrik panas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan contoh pabrik semen/kertas/pupuk</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pabrik semen/kertas/pupuk secara tepat dalam rangkaian bukti dan data mengenai contoh pabrik semen/kertas/pupuk. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh pabrik semen/kertas/pupuk — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan contoh pabrik semen/kertas/pupuk dalam bukti dan data mengenai contoh pabrik semen/kertas/pupuk</li>
-    <li>Kerangka: ISO 17359 memberi kerangka program pemantauan kondisi; dimensi hitung terkait: analisis oli membaca partikel aus dan degradasi pelumas</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pabrik semen/kertas/pupuk dipahami mengikuti pakem kelompok Perawatan Prediktif dan Condition Monitoring — analisis oli membaca partikel aus dan degradasi pelumas. Istilah penyusunnya — contoh pabrik semen/kertas/pupuk — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai contoh pabrik semen/kertas/pupuk. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pabrik semen/kertas/pupuk bertumpu pada pakem kelompok ini: ultrasonik menangkap kebocoran dan bantalan kurang pelumas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pabrik semen/kertas/pupuk dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai contoh pabrik semen/kertas/pupuk diambil kasus yang memuat contoh pabrik semen/kertas/pupuk, lalu contoh pabrik semen/kertas/pupuk dikerjakan mengikuti pakem emisi akustik dan analisis arus motor melengkapi rute PdM sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pabrik semen/kertas/pupuk dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pabrik semen/kertas/pupuk harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai contoh pabrik semen/kertas/pupuk. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang contoh pabrik semen/kertas/pupuk") dan subbab berikutnya ("Sintesis sementara mengenai contoh pabrik semen/kertas/pupuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang contoh pabrik semen/kertas/pupuk" sebagai bekal masuk; tanpa bekal itu, contoh pabrik semen/kertas/pupuk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai contoh pabrik semen/kertas/pupuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai contoh pabrik semen/kertas/pupuk dengan pakem ISO 17359 memberi kerangka program pemantauan kondisi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bahan utama laporan direksi Bab 17.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh pabrik semen/kertas/pupuk, kekeliruan khas pembaca adalah tertukar antara contoh pabrik semen/kertas/pupuk dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memperbaiki bantalan yang terdeteksi dini tanpa pernah memotret atau mencatat nilainya.</p>
   </details>
-
   <details>
-  <summary><h3>G. Sintesis sementara mengenai contoh pabrik semen/kertas/pupuk</h3></summary>
-
+  <summary><h3>D. Jadwal 6 Bulan Pelaksanaan Pilot</h3></summary>
+  <p><strong>Catatan:</strong> Membagi langkah <em>pilot</em> dari persiapan hingga tinjauan ekspansi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pabrik semen/kertas/pupuk secara tepat dalam rangkaian bukti dan data mengenai contoh pabrik semen/kertas/pupuk. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh pabrik semen/kertas/pupuk — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menghitung rasio alokasi waktu fase persiapan vs pengamatan lapangan [S1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai contoh pabrik semen/kertas/pupuk dalam bukti dan data mengenai contoh pabrik semen/kertas/pupuk</li>
-    <li>Kerangka: emisi akustik dan analisis arus motor melengkapi rute PdM; kerangka kerja terkait: interval pantau lebih pendek dari interval P-F</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Bulan 1: <em>baseline</em>, inventaris, <em>mounting pad</em>; Bulan 2: rute awal &amp; setel ambang (Buku 39); Bulan 3–5: eksekusi rutin, tindak lanjut WO &amp; <em>Save Sheet</em>; Bulan 6: audit hasil &amp; keputusan ekspansi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh pabrik semen/kertas/pupuk sebagaimana dirumuskan pakem kelompok Perawatan Prediktif dan Condition Monitoring: analisis getaran untuk bantalan, roda gigi, pompa, motor. Pembaca dikenalkan pada kosakata pokoknya — contoh pabrik semen/kertas/pupuk — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai contoh pabrik semen/kertas/pupuk, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Porsi pengamatan stabil $= 3/6 = 50\%$ total durasi <em>pilot</em> [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh pabrik semen/kertas/pupuk diringkas oleh pakem kelompok berikut: ultrasonik menangkap kebocoran dan bantalan kurang pelumas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pabrik semen/kertas/pupuk pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Jangan menilai angka MTBF terlalu dini pada minggu ke-4 sebelum tren matang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh pabrik semen/kertas/pupuk dari awal sampai akhir: rumusan soal, penerapan pakem emisi akustik dan analisis arus motor melengkapi rute PdM pada contoh pabrik semen/kertas/pupuk, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh pabrik semen/kertas/pupuk yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh pabrik semen/kertas/pupuk dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai contoh pabrik semen/kertas/pupuk. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan contoh pabrik semen/kertas/pupuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Dari 26 minggu <em>pilot</em>, 4 minggu persiapan ($15{,}4\%$), 4 minggu penalaan ($15{,}4\%$), 14 minggu operasi stabil ($53{,}8\%$), dan 4 minggu audit/laporan ($15{,}4\%$) [S1]. Latihan: pada <em>pilot</em> 20 minggu, jika 12 minggu adalah operasi stabil, berapa persen porsinya? (jawaban: $60\%$).</p>
+  <h4>Batas cakupan</h4>
+  <p>Manajemen proyek konstruksi berada di luar cakupan buku.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan contoh pabrik semen/kertas/pupuk" sebagai bekal masuk; tanpa bekal itu, contoh pabrik semen/kertas/pupuk kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai contoh pabrik semen/kertas/pupuk untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada KPI program (alarm-to-accident ratio, P–F interval)". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem analisis oli membaca partikel aus dan degradasi pelumas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh pabrik semen/kertas/pupuk sebagai bahan mentahnya.</p>
-
+  <p>Alur kerja praktis sebelum Bab 13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengharapkan pengembalian modal penuh hanya dalam 30 hari pertama.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Pelajaran Umum Kegagalan Pilot dan Cara Menghindarinya</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah proyek mati suri akibat lambatnya tindak lanjut <em>work order</em>.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung tingkat konversi temuan <em>pilot</em> menjadi tindakan nyata [S3].</p>
+  <h4>Poin bahasan</h4>
+  <p>Alasan terbesar gagalnya <em>pilot</em> bukan alat yang kurang canggih, melainkan <strong>temuan bagus yang tidak pernah dikerjakan</strong> oleh tim eksekusi karena <em>backlog</em> menumpuk [S3].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rasio eksekusi temuan $= N_{\text{temuan\_selesai}} / N_{\text{temuan\_terbit}} \times 100\%$ (target $\ge 90\%$) [S3].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kunci kesepakatan jadwal pelepasan mesin bersama operasi sebelum rute pertama dimulai.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Selama <em>pilot</em>, 12 temuan diterbitkan namun hanya 6 ditindaklanjuti ($50\%$ eksekusi) $\to$ risiko mesin tetap rusak meski sudah dipantau [S3]. Latihan: bila 14 dari 15 temuan tuntas diperbaiki, berapa persen rasio eksekusinya? (jawaban: $93{,}3\%$).</p>
+  <h4>Batas cakupan</h4>
+  <p>Pembahasan <em>change fatigue</em> umum dirujuk ke Buku 31.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjamin <em>pilot</em> berujung hasil kas nyata.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengukur keberhasilan <em>pilot</em> dari banyaknya laporan anomali tanpa memantau penyelesaiannya.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 7: Besaran dan hubungan kunci pada KPI program (alarm-to-accident ratio, P–F interval)</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Menghitung ROI PDM: Program Monitoring dari Nol" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Perawatan Prediktif dan Condition Monitoring). Isi bab bergerak melalui bukti, data, dan contoh pendukung KPI program (alarm-to-accident ratio, P–F interval); Penerapan KPI program (alarm-to-accident ratio, P–F interval) pada kasus nyata; Batas keabsahan dan kegagalan model KPI program (alarm-to-accident ratio, P–F interval); Salah tafsir yang lazim mengenai KPI program (alarm-to-accident ratio, P–F interval). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada KPI program (alarm-to-accident ratio, P–F interval) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 7: KPI Program PdM (Efektivitas, Efisiensi, dan Dampak)</h2></summary>
+<p><strong>Catatan:</strong> Menetapkan seperangkat indikator kinerja seimbang untuk mengawal kesehatan program jangka panjang.</p>
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung KPI program (alarm-to-accident ratio, P–F interval)</h3></summary>
-
+  <summary><h3>A. P–F Interval Compliance dan Catch Rate</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur seberapa baik program menangkap kerusakan sebelum terjadi henti mendadak.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan KPI program (alarm-to-accident ratio, P–F interval) secara tepat dalam rangkaian besaran dan hubungan kunci pada KPI program (alarm-to-accident ratio, P–F interval). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok KPI program (alarm-to-accident ratio tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung <em>Catch Rate</em> dan rasio kepatuhan <em>P–F</em> [S3, S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam besaran dan hubungan kunci pada KPI program (alarm-to-accident ratio, P–F interval)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung KPI program (alarm-to-accident ratio pada subbab ini</li>
-    <li>Kerangka: analisis oli membaca partikel aus dan degradasi pelumas; kerangka kerja terkait: ultrasonik menangkap kebocoran dan bantalan kurang pelumas</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Dua KPI paling jujur: <strong>Catch Rate</strong> (persen kegagalan pada aset terpantau yang tertangkap dini) dan <strong>Schedule Compliance</strong> rute PdM.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: KPI program (alarm-to-accident ratio, P–F interval) dipahami mengikuti pakem kelompok Perawatan Prediktif dan Condition Monitoring — ISO 17359 memberi kerangka program pemantauan kondisi. Istilah penyusunnya — KPI program (alarm-to-accident ratio; p–F interval) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada KPI program (alarm-to-accident ratio, P–F interval). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$\text{Catch Rate} = N_{\text{dini}} / (N_{\text{dini}} + N_{\text{breakdown}}) \times 100\%$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada KPI program (alarm-to-accident ratio, P–F interval) bertumpu pada pakem kelompok ini: interval pantau lebih pendek dari interval P-F. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal KPI program (alarm-to-accident ratio, P–F interval) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tetapkan target awal Catch Rate $\ge 75\%$ pada Tahun 1 dan $\ge 85\text{–}90\%$ pada Tahun 2+.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada KPI program (alarm-to-accident ratio, P–F interval) diambil kasus yang memuat KPI program (alarm-to-accident ratio, lalu KPI program (alarm-to-accident ratio, P–F interval) dikerjakan mengikuti pakem analisis oli membaca partikel aus dan degradasi pelumas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data KPI program (alarm-to-accident ratio dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga KPI program (alarm-to-accident ratio, P–F interval) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada KPI program (alarm-to-accident ratio, P–F interval). Ruang subbab berikutnya ("Penerapan KPI program (alarm-to-accident ratio, P–F interval) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Jika 16 kegagalan tertangkap dini dan 4 terjadi mendadak (<em>breakdown</em>), maka Catch Rate $= 16/20 = 80\%$ [S4]. Latihan: bila 18 dini dan 2 mendadak, hitung Catch Rate-nya (jawaban: $90\%$).</p>
+  <h4>Batas cakupan</h4>
+  <p>Selaras dengan metrik <em>Post-Mortem</em> Buku 39 Bab 16.C.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, KPI program (alarm-to-accident ratio, P–F interval) meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada KPI program (alarm-to-accident ratio, P–F interval). Ke depan, hasilnya diteruskan ke "Penerapan KPI program (alarm-to-accident ratio, P–F interval) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada KPI program (alarm-to-accident ratio, P–F interval) dengan pakem analisis getaran untuk bantalan, roda gigi, pompa, motor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan KPI program (alarm-to-accident ratio, P–F interval) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan KPI program (alarm-to-accident ratio, P–F interval) secara tepat dalam rangkaian besaran dan hubungan kunci pada KPI program (alarm-to-accident ratio, P–F interval). Pada akhir subbab, pembaca sanggup membedakan KPI program (alarm-to-accident ratio dari p–F interval) dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada KPI program (alarm-to-accident ratio, P–F interval).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan KPI program (alarm-to-accident ratio dalam besaran dan hubungan kunci pada KPI program (alarm-to-accident ratio, P–F interval)</li>
-    <li>Pokok p–F interval) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: termografi inframerah menemukan sambungan listrik panas; dimensi hitung terkait: emisi akustik dan analisis arus motor melengkapi rute PdM</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti KPI program (alarm-to-accident ratio, P–F interval) sebagaimana dirumuskan pakem kelompok Perawatan Prediktif dan Condition Monitoring: ISO 17359 memberi kerangka program pemantauan kondisi. Unsur istilah yang menyusunnya (KPI program (alarm-to-accident ratio; p–F interval)) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada KPI program (alarm-to-accident ratio, P–F interval) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur KPI program (alarm-to-accident ratio, P–F interval) diringkas oleh pakem kelompok berikut: interval pantau lebih pendek dari interval P-F. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi KPI program (alarm-to-accident ratio, P–F interval) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus KPI program (alarm-to-accident ratio dari awal sampai akhir: rumusan soal, penerapan pakem ultrasonik menangkap kebocoran dan bantalan kurang pelumas pada KPI program (alarm-to-accident ratio, P–F interval), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data KPI program (alarm-to-accident ratio yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang KPI program (alarm-to-accident ratio, P–F interval) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada KPI program (alarm-to-accident ratio, P–F interval). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung KPI program (alarm-to-accident ratio, P–F interval)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model KPI program (alarm-to-accident ratio, P–F interval)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung KPI program (alarm-to-accident ratio, P–F interval)" sebagai bekal masuk; tanpa bekal itu, KPI program (alarm-to-accident ratio, P–F interval) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model KPI program (alarm-to-accident ratio, P–F interval)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem analisis oli membaca partikel aus dan degradasi pelumas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil KPI program (alarm-to-accident ratio, P–F interval) sebagai bahan mentahnya.</p>
-
+  <p>Mengukur efektivitas teknis program.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada KPI program (alarm-to-accident ratio, P–F interval) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada KPI program (alarm-to-accident ratio, P–F interval). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem interval pantau lebih pendek dari interval P-F, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Hanya melaporkan jumlah 'alarm aktif' tanpa menghitung mesin yang tetap meledak mendadak.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model KPI program (alarm-to-accident ratio, P–F interval)</h3></summary>
-
+  <summary><h3>B. Rasio Alarm-to-Accident dan Rasio Temuan Valid</h3></summary>
+  <p><strong>Catatan:</strong> Menilai ketajaman peringatan agar tidak bising maupun buta.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan KPI program (alarm-to-accident ratio, P–F interval) secara tepat dalam rangkaian besaran dan hubungan kunci pada KPI program (alarm-to-accident ratio, P–F interval). Pada akhir subbab, pembaca sanggup membedakan KPI program (alarm-to-accident ratio dari p–F interval) dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada KPI program (alarm-to-accident ratio, P–F interval).</p>
-
+  <p>Pembaca mampu menghitung rasio deteksi terkonfirmasi dibanding kejadian kecelakaan/henti [S3].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada KPI program (alarm-to-accident ratio, P–F interval)</li>
-    <li>Pokok kegagalan model KPI program (alarm-to-accident ratio pada subbab ini</li>
-    <li>Pokok p–F interval) pada subbab ini</li>
-    <li>Kerangka: analisis oli membaca partikel aus dan degradasi pelumas; dimensi hitung terkait: ultrasonik menangkap kebocoran dan bantalan kurang pelumas</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Semakin tinggi rasio temuan dini terverifikasi terhadap jumlah insiden/kecelakaan mekanis (<em>alarm-to-accident ratio</em>), semakin proaktif budaya pabrik.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: KPI program (alarm-to-accident ratio, P–F interval) dipahami mengikuti pakem kelompok Perawatan Prediktif dan Condition Monitoring — interval pantau lebih pendek dari interval P-F. Unsur istilah yang menyusunnya (KPI program (alarm-to-accident ratio; p–F interval)) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada KPI program (alarm-to-accident ratio, P–F interval) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Rasio $= N_{\text{temuan\_dini\_valid}} / N_{\text{insiden\_gagal}}$ (penyebut $\ge 1$) [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada KPI program (alarm-to-accident ratio, P–F interval) bertumpu pada pakem kelompok ini: ISO 17359 memberi kerangka program pemantauan kondisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal KPI program (alarm-to-accident ratio, P–F interval) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pasangkan dengan <em>Precision</em> (Buku 39) agar rasio tidak dinaikkan secara semu lewat <em>false positive</em>.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada KPI program (alarm-to-accident ratio, P–F interval) diambil kasus yang memuat KPI program (alarm-to-accident ratio, lalu KPI program (alarm-to-accident ratio, P–F interval) dikerjakan mengikuti pakem termografi inframerah menemukan sambungan listrik panas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data KPI program (alarm-to-accident ratio dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga KPI program (alarm-to-accident ratio, P–F interval) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada KPI program (alarm-to-accident ratio, P–F interval). Ruang subbab sebelumnya ("Penerapan KPI program (alarm-to-accident ratio, P–F interval) pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai KPI program (alarm-to-accident ratio, P–F interval)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Dalam 1 tahun terdapat 24 temuan dini tervalidasi dan hanya 3 insiden gagal mendadak $\to$ rasio $= 24/3 = 8:1$ [S3]. Latihan: hitung rasio bila terdapat 30 temuan dini valid dan 5 insiden (jawaban: $6:1$).</p>
+  <h4>Batas cakupan</h4>
+  <p>Tidak menggantikan pelaporan insiden K3 resmi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan KPI program (alarm-to-accident ratio, P–F interval) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, KPI program (alarm-to-accident ratio, P–F interval) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai KPI program (alarm-to-accident ratio, P–F interval)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada KPI program (alarm-to-accident ratio, P–F interval) dengan pakem ultrasonik menangkap kebocoran dan bantalan kurang pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai KPI program (alarm-to-accident ratio, P–F interval)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan KPI program (alarm-to-accident ratio, P–F interval) secara tepat dalam rangkaian besaran dan hubungan kunci pada KPI program (alarm-to-accident ratio, P–F interval). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai KPI program (alarm-to-accident ratio — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai KPI program (alarm-to-accident ratio dalam besaran dan hubungan kunci pada KPI program (alarm-to-accident ratio, P–F interval)</li>
-    <li>Pokok p–F interval) pada subbab ini</li>
-    <li>Kerangka: termografi inframerah menemukan sambungan listrik panas; dimensi hitung terkait: ISO 17359 memberi kerangka program pemantauan kondisi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: KPI program (alarm-to-accident ratio, P–F interval) dipahami mengikuti pakem kelompok Perawatan Prediktif dan Condition Monitoring — ISO 17359 memberi kerangka program pemantauan kondisi. Pembaca dikenalkan pada kosakata pokoknya — KPI program (alarm-to-accident ratio; p–F interval) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada KPI program (alarm-to-accident ratio, P–F interval), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada KPI program (alarm-to-accident ratio, P–F interval) bertumpu pada pakem kelompok ini: interval pantau lebih pendek dari interval P-F. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal KPI program (alarm-to-accident ratio, P–F interval) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada KPI program (alarm-to-accident ratio, P–F interval) diambil kasus yang memuat KPI program (alarm-to-accident ratio, lalu KPI program (alarm-to-accident ratio, P–F interval) dikerjakan mengikuti pakem ultrasonik menangkap kebocoran dan bantalan kurang pelumas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data KPI program (alarm-to-accident ratio dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga KPI program (alarm-to-accident ratio, P–F interval) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada KPI program (alarm-to-accident ratio, P–F interval). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model KPI program (alarm-to-accident ratio, P–F interval)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang KPI program (alarm-to-accident ratio, P–F interval)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model KPI program (alarm-to-accident ratio, P–F interval)" sebagai bekal masuk; tanpa bekal itu, KPI program (alarm-to-accident ratio, P–F interval) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang KPI program (alarm-to-accident ratio, P–F interval)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada KPI program (alarm-to-accident ratio, P–F interval) dengan pakem emisi akustik dan analisis arus motor melengkapi rute PdM; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan kualitas alarm Buku 39 ke nilai bisnis.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada KPI program (alarm-to-accident ratio, P–F interval), kekeliruan khas pembaca adalah tertukar antara KPI program (alarm-to-accident ratio dan p–F interval), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Membandingkan angka alarm mentah palsu terhadap kecelakaan.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang KPI program (alarm-to-accident ratio, P–F interval)</h3></summary>
-
+  <summary><h3>C. Pergeseran Rasio Kerja: Darurat (EMG) vs Terencana (PdM)</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan transformasi pabrik dari 'pemadam kebakaran' ke 'pengendali keandalan'.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan KPI program (alarm-to-accident ratio, P–F interval) secara tepat dalam rangkaian besaran dan hubungan kunci pada KPI program (alarm-to-accident ratio, P–F interval). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil KPI program (alarm-to-accident ratio dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menghitung perubahan porsi jam kerja terencana hasil temuan PdM [S3].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang KPI program (alarm-to-accident ratio dalam besaran dan hubungan kunci pada KPI program (alarm-to-accident ratio, P–F interval)</li>
-    <li>Pokok p–F interval) pada subbab ini</li>
-    <li>Kerangka: emisi akustik dan analisis arus motor melengkapi rute PdM; dimensi hitung terkait: interval pantau lebih pendek dari interval P-F</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Indikator utama kesehatan organisasi adalah naiknya pekerjaan perbaikan dari temuan PdM terjadwal dan turunnya kerja darurat tak terencana [S3].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti KPI program (alarm-to-accident ratio, P–F interval) sebagaimana dirumuskan pakem kelompok Perawatan Prediktif dan Condition Monitoring: ISO 17359 memberi kerangka program pemantauan kondisi. Istilah penyusunnya — KPI program (alarm-to-accident ratio; p–F interval) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada KPI program (alarm-to-accident ratio, P–F interval). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Porsi Proaktif $= (H_{\text{PM}} + H_{\text{CM-PdM}}) / H_{\text{total}} \times 100\%$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur KPI program (alarm-to-accident ratio, P–F interval) diringkas oleh pakem kelompok berikut: interval pantau lebih pendek dari interval P-F. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi KPI program (alarm-to-accident ratio, P–F interval) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Laporkan tren kuartalan dalam grafik batang bertumpuk agar pergeseran terlihat jelas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus KPI program (alarm-to-accident ratio dari awal sampai akhir: rumusan soal, penerapan pakem ultrasonik menangkap kebocoran dan bantalan kurang pelumas pada KPI program (alarm-to-accident ratio, P–F interval), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data KPI program (alarm-to-accident ratio yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang KPI program (alarm-to-accident ratio, P–F interval) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada KPI program (alarm-to-accident ratio, P–F interval). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai KPI program (alarm-to-accident ratio, P–F interval)") dan subbab berikutnya ("Sintesis sementara mengenai KPI program (alarm-to-accident ratio, P–F interval)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Awal proyek: darurat $60\%$, PM $30\%$, CM-PdM $10\%$. Tahun ke-2: darurat $20\%$, PM $35\%$, CM-PdM $45\%$ (proaktif naik dari $40\%$ ke $80\%$) [S3]. Latihan: hitung porsi proaktif bila darurat $25\%$, PM $40\%$, dan CM-PdM $35\%$ (jawaban: $75\%$).</p>
+  <h4>Batas cakupan</h4>
+  <p>Definisi kode WO mengacu Buku 24.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai KPI program (alarm-to-accident ratio, P–F interval)" sebagai bekal masuk; tanpa bekal itu, KPI program (alarm-to-accident ratio, P–F interval) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai KPI program (alarm-to-accident ratio, P–F interval)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem termografi inframerah menemukan sambungan listrik panas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil KPI program (alarm-to-accident ratio, P–F interval) sebagai bahan mentahnya.</p>
-
+  <p>Selaras dengan metrik SMRP Pilar 5 [S3].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengubah label WO darurat menjadi 'terencana' agar grafik tampak rapi.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sintesis sementara mengenai KPI program (alarm-to-accident ratio, P–F interval)</h3></summary>
-
+  <summary><h3>D. Kepatuhan Jadwal Rute (Route Compliance) dan Waktu Unggah</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga disiplin pengumpulan data agar tidak ada celah pengamatan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan KPI program (alarm-to-accident ratio, P–F interval) secara tepat dalam rangkaian besaran dan hubungan kunci pada KPI program (alarm-to-accident ratio, P–F interval). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai KPI program (alarm-to-accident ratio — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menghitung persentase titik ukur selesai tepat waktu [S3].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai KPI program (alarm-to-accident ratio dalam besaran dan hubungan kunci pada KPI program (alarm-to-accident ratio, P–F interval)</li>
-    <li>Pokok p–F interval) pada subbab ini</li>
-    <li>Kerangka: ultrasonik menangkap kebocoran dan bantalan kurang pelumas; kerangka kerja terkait: ISO 17359 memberi kerangka program pemantauan kondisi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Kepatuhan rute diukur berdasarkan persentase <strong>titik ukur yang berhasil direkam</strong>, bukan sekadar apakah teknisi sempat berjalan ke area tersebut.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti KPI program (alarm-to-accident ratio, P–F interval) sebagaimana dirumuskan pakem kelompok Perawatan Prediktif dan Condition Monitoring: ISO 17359 memberi kerangka program pemantauan kondisi. Unsur istilah yang menyusunnya (KPI program (alarm-to-accident ratio; p–F interval)) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada KPI program (alarm-to-accident ratio, P–F interval) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>$\text{Route Compliance} = N_{\text{titik\_terekam}} / N_{\text{titik\_jadwal}} \times 100\%$ (target $\ge 90\%$) [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur KPI program (alarm-to-accident ratio, P–F interval) diringkas oleh pakem kelompok berikut: interval pantau lebih pendek dari interval P-F. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi KPI program (alarm-to-accident ratio, P–F interval) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pisahkan alasan 'mesin sedang mati (<em>shutdown</em>)' agar kepatuhan tidak terhukum secara tidak adil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus KPI program (alarm-to-accident ratio dari awal sampai akhir: rumusan soal, penerapan pakem emisi akustik dan analisis arus motor melengkapi rute PdM pada KPI program (alarm-to-accident ratio, P–F interval), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data KPI program (alarm-to-accident ratio yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang KPI program (alarm-to-accident ratio, P–F interval) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada KPI program (alarm-to-accident ratio, P–F interval). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang KPI program (alarm-to-accident ratio, P–F interval)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Dari 200 titik wajib bulan ini, 184 terekam, 6 dilewati karena lupa, dan 10 mesin sedang mati $\to$ kepatuhan terhadap mesin berjalan $= 184/190 = 96{,}8\%$ [S3]. Latihan: bila 170 dari 200 titik aktif terekam, hitung kepatuhannya (jawaban: $85\%$).</p>
+  <h4>Batas cakupan</h4>
+  <p>Tidak menggantikan cek kualitas data Buku 39.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang KPI program (alarm-to-accident ratio, P–F interval)" sebagai bekal masuk; tanpa bekal itu, KPI program (alarm-to-accident ratio, P–F interval) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada KPI program (alarm-to-accident ratio, P–F interval) untuk dipakai pada bab berikutnya, "Pendalaman: contoh pabrik semen/kertas/pupuk". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem analisis oli membaca partikel aus dan degradasi pelumas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil KPI program (alarm-to-accident ratio, P–F interval) sebagai bahan mentahnya.</p>
-
+  <p>Indikator operasional harian supervisor.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung rute sebagai selesai 100% walau 20% mesin tidak sempat diukur.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Realisasi Penghematan Aktual vs Target Business Case</h3></summary>
+  <p><strong>Catatan:</strong> Memverifikasi apakah nilai rupiah di <em>Save Sheet</em> benar-benar sejalan dengan proposal awal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung rasio pencapaian manfaat finansial (<em>Value Realization</em>) [S4].</p>
+  <h4>Poin bahasan</h4>
+  <p>Tinjau tiap kuartal bersama bagian keuangan: apakah penghematan aktual mendekati proyeksi tahun pertama di <em>business case</em>?</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>$\text{Realisasi\%} = B_{\text{aktual\_terverifikasi}} / B_{\text{target\_proposal}} \times 100\%$ [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Publikasikan angka terverifikasi untuk mempermudah pengajuan gelombang anggaran berikutnya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Target Tahun 1 sebesar Rp 400 jt; realisasi <em>Save Sheet</em> terverifikasi Rp 360 jt $\to$ pencapaian $360/400 = 90\%$ [S4]. Latihan: bila target Rp 500 jt dan realisasi Rp 575 jt, hitung persentase pencapaiannya (jawaban: $115\%$).</p>
+  <h4>Batas cakupan</h4>
+  <p>Audit keuangan penuh mengikuti SOP korporasi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Jembatan menuju <em>scaling</em> Bab 13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Berhenti membandingkan realisasi terhadap janji proposal setelah dana cair.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 8: Pendalaman: contoh pabrik semen/kertas/pupuk</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Menghitung ROI PDM: Program Monitoring dari Nol" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Perawatan Prediktif dan Condition Monitoring). Isi bab bergerak melalui bukti, data, dan contoh pendukung contoh pabrik semen/kertas/pupuk; Salah tafsir yang lazim mengenai contoh pabrik semen/kertas/pupuk; Pertanyaan terbuka terkait contoh pabrik semen/kertas/pupuk; Sejarah singkat pemahaman tentang contoh pabrik semen/kertas/pupuk. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: contoh pabrik semen/kertas/pupuk sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 8: Staffing, Struktur Tim, dan Pelatihan PdM</h2></summary>
+<p><strong>Catatan:</strong> Menghitung kebutuhan tenaga analis, pembagian peran, dan jalur pengembangan kompetensi.</p>
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung contoh pabrik semen/kertas/pupuk</h3></summary>
-
+  <summary><h3>A. Menghitung Rasio Aset/Titik per Analis PdM</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan tim tidak kelebihan beban sehingga analisis dangkal dan rute terlewat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pabrik semen/kertas/pupuk secara tepat dalam rangkaian pendalaman: contoh pabrik semen/kertas/pupuk. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh pabrik semen/kertas/pupuk tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu mengestimasi kebutuhan jumlah teknisi/analis untuk populasi mesin tertentu [S3, S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pendalaman: contoh pabrik semen/kertas/pupuk</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung contoh pabrik semen/kertas/pupuk pada subbab ini</li>
-    <li>Kerangka: ultrasonik menangkap kebocoran dan bantalan kurang pelumas; dimensi hitung terkait: analisis oli membaca partikel aus dan degradasi pelumas</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Sebagai acuan praktis rute bulanan portabel, 1 teknisi/analis penuh waktu mampu menangani sekitar <strong>100–200 mesin</strong> (atau $300\text{–}600$ titik ukur) termasuk analisis, laporan, dan tindak lanjut CMMS.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh pabrik semen/kertas/pupuk sebagaimana dirumuskan pakem kelompok Perawatan Prediktif dan Condition Monitoring: interval pantau lebih pendek dari interval P-F. Istilah penyusunnya — contoh pabrik semen/kertas/pupuk — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: contoh pabrik semen/kertas/pupuk. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$N_{\text{FTE}} = \lceil (N_{\text{titik}} \times t_{\text{menit/titik}}) / (H_{\text{efektif/bln}} \times 60) \rceil$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh pabrik semen/kertas/pupuk diringkas oleh pakem kelompok berikut: termografi inframerah menemukan sambungan listrik panas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pabrik semen/kertas/pupuk pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Alokasikan sekitar $60\%$ waktu untuk lapangan/data, $30\%$ analisis &amp; CMMS, dan $10\%$ rapat/peningkatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh pabrik semen/kertas/pupuk dari awal sampai akhir: rumusan soal, penerapan pakem ultrasonik menangkap kebocoran dan bantalan kurang pelumas pada contoh pabrik semen/kertas/pupuk, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh pabrik semen/kertas/pupuk yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh pabrik semen/kertas/pupuk dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: contoh pabrik semen/kertas/pupuk. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai contoh pabrik semen/kertas/pupuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Jika 600 titik membutuhkan 15 menit/titik (pengambilan + olah data) $= 150\text{ jam/bulan}$, dengan $130\text{ jam efektif/FTE}$ maka butuh $150/130 \approx 1{,}15$ FTE (2 orang atau 1 FTE + dukungan rute) [S4]. Latihan: hitung jam kerja bulanan untuk 400 titik @12 menit/titik (jawaban: $80$ jam/bulan).</p>
+  <h4>Batas cakupan</h4>
+  <p>Struktur organisasi perawatan pabrik penuh berada di Buku 30.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh pabrik semen/kertas/pupuk meletakkan bekal bagi seluruh rangkaian pendalaman: contoh pabrik semen/kertas/pupuk. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai contoh pabrik semen/kertas/pupuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem analisis getaran untuk bantalan, roda gigi, pompa, motor; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh pabrik semen/kertas/pupuk sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai contoh pabrik semen/kertas/pupuk</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pabrik semen/kertas/pupuk secara tepat dalam rangkaian pendalaman: contoh pabrik semen/kertas/pupuk. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh pabrik semen/kertas/pupuk dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai contoh pabrik semen/kertas/pupuk dalam pendalaman: contoh pabrik semen/kertas/pupuk</li>
-    <li>Kerangka: analisis getaran untuk bantalan, roda gigi, pompa, motor; dimensi hitung terkait: termografi inframerah menemukan sambungan listrik panas</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh pabrik semen/kertas/pupuk, dibaca persis dalam pakem kelompok Perawatan Prediktif dan Condition Monitoring: interval pantau lebih pendek dari interval P-F. Istilah penyusunnya — contoh pabrik semen/kertas/pupuk — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: contoh pabrik semen/kertas/pupuk. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: termografi inframerah menemukan sambungan listrik panas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh pabrik semen/kertas/pupuk.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh pabrik semen/kertas/pupuk, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: contoh pabrik semen/kertas/pupuk yang memuat contoh pabrik semen/kertas/pupuk: diketahui dan ditanyakan ditulis lebih dulu, pakem emisi akustik dan analisis arus motor melengkapi rute PdM diterapkan pada contoh pabrik semen/kertas/pupuk baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh pabrik semen/kertas/pupuk diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh pabrik semen/kertas/pupuk, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: contoh pabrik semen/kertas/pupuk. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung contoh pabrik semen/kertas/pupuk") dan subbab berikutnya ("Pertanyaan terbuka terkait contoh pabrik semen/kertas/pupuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung contoh pabrik semen/kertas/pupuk" sebagai bekal masuk; tanpa bekal itu, contoh pabrik semen/kertas/pupuk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait contoh pabrik semen/kertas/pupuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem ultrasonik menangkap kebocoran dan bantalan kurang pelumas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Terkait OPEX tenaga kerja Bab 4.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh pabrik semen/kertas/pupuk ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (termografi inframerah menemukan sambungan listrik panas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menumpuk 1.000 mesin ke 1 analis tunggal lalu mengeluh tidak ada temuan dini.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait contoh pabrik semen/kertas/pupuk</h3></summary>
-
+  <summary><h3>B. Pembagian Peran: Teknisi Rute, Analis, dan Planner</h3></summary>
+  <p><strong>Catatan:</strong> Memisahkan pengumpulan data dari analisis mendalam dan penjadwalan perbaikan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pabrik semen/kertas/pupuk secara tepat dalam rangkaian pendalaman: contoh pabrik semen/kertas/pupuk. Pada akhir subbab, pembaca sanggup membedakan contoh pabrik semen/kertas/pupuk dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: contoh pabrik semen/kertas/pupuk.</p>
-
+  <p>Pembaca mampu menghitung efisiensi biaya saat tugas rutin didelegasikan sesuai tingkat keahlian [S3].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait contoh pabrik semen/kertas/pupuk dalam pendalaman: contoh pabrik semen/kertas/pupuk</li>
-    <li>Kerangka: ISO 17359 memberi kerangka program pemantauan kondisi; kerangka kerja terkait: emisi akustik dan analisis arus motor melengkapi rute PdM</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Jangan menugaskan <em>Vibration Analyst</em> senior berkeliling mengambil 300 titik data rutin setiap hari bila teknisi rute terlatih bisa melakukannya lebih hemat biaya.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pabrik semen/kertas/pupuk dipahami mengikuti pakem kelompok Perawatan Prediktif dan Condition Monitoring — ultrasonik menangkap kebocoran dan bantalan kurang pelumas. Unsur istilah yang menyusunnya (contoh pabrik semen/kertas/pupuk) diurai lebih dulu, sebab kekeliruan pada pendalaman: contoh pabrik semen/kertas/pupuk umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Penghematan tahunan $= H_{\text{rutin}} \times (c_{\text{senior}} - c_{\text{rute}})$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pabrik semen/kertas/pupuk bertumpu pada pakem kelompok ini: analisis oli membaca partikel aus dan degradasi pelumas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pabrik semen/kertas/pupuk dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tetap lakukan rotasi pengamatan agar analis senior tidak kehilangan konteks fisik lapangan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: contoh pabrik semen/kertas/pupuk diambil kasus yang memuat contoh pabrik semen/kertas/pupuk, lalu contoh pabrik semen/kertas/pupuk dikerjakan mengikuti pakem termografi inframerah menemukan sambungan listrik panas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pabrik semen/kertas/pupuk dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pabrik semen/kertas/pupuk harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: contoh pabrik semen/kertas/pupuk. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai contoh pabrik semen/kertas/pupuk") dan subbab berikutnya ("Sejarah singkat pemahaman tentang contoh pabrik semen/kertas/pupuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Mendelegasikan $800\text{ jam/thn}$ pengumpulan data dari analis senior (Rp 200 rb/jam) ke teknisi rute (Rp 100 rb/jam) menghemat Rp 80 jt/tahun [S4]. Latihan: hitung penghematan untuk $500\text{ jam/thn}$ dengan selisih tarif Rp 80 rb/jam (jawaban: Rp 40 jt/tahun).</p>
+  <h4>Batas cakupan</h4>
+  <p>Tidak membahas <em>job grading</em> HR korporat.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai contoh pabrik semen/kertas/pupuk" sebagai bekal masuk; tanpa bekal itu, contoh pabrik semen/kertas/pupuk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang contoh pabrik semen/kertas/pupuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pendalaman: contoh pabrik semen/kertas/pupuk dengan pakem analisis getaran untuk bantalan, roda gigi, pompa, motor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang contoh pabrik semen/kertas/pupuk</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pabrik semen/kertas/pupuk secara tepat dalam rangkaian pendalaman: contoh pabrik semen/kertas/pupuk. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh pabrik semen/kertas/pupuk tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang contoh pabrik semen/kertas/pupuk dalam pendalaman: contoh pabrik semen/kertas/pupuk</li>
-    <li>Kerangka: termografi inframerah menemukan sambungan listrik panas; kerangka kerja terkait: analisis getaran untuk bantalan, roda gigi, pompa, motor</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh pabrik semen/kertas/pupuk, dibaca persis dalam pakem kelompok Perawatan Prediktif dan Condition Monitoring: termografi inframerah menemukan sambungan listrik panas. Istilah penyusunnya — contoh pabrik semen/kertas/pupuk — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: contoh pabrik semen/kertas/pupuk. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: emisi akustik dan analisis arus motor melengkapi rute PdM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh pabrik semen/kertas/pupuk.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh pabrik semen/kertas/pupuk, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: contoh pabrik semen/kertas/pupuk yang memuat contoh pabrik semen/kertas/pupuk: diketahui dan ditanyakan ditulis lebih dulu, pakem interval pantau lebih pendek dari interval P-F diterapkan pada contoh pabrik semen/kertas/pupuk baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh pabrik semen/kertas/pupuk diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh pabrik semen/kertas/pupuk, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: contoh pabrik semen/kertas/pupuk dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait contoh pabrik semen/kertas/pupuk") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan contoh pabrik semen/kertas/pupuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait contoh pabrik semen/kertas/pupuk" sebagai bekal masuk; tanpa bekal itu, contoh pabrik semen/kertas/pupuk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan contoh pabrik semen/kertas/pupuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem ISO 17359 memberi kerangka program pemantauan kondisi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan contoh pabrik semen/kertas/pupuk</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pabrik semen/kertas/pupuk secara tepat dalam rangkaian pendalaman: contoh pabrik semen/kertas/pupuk. Pada akhir subbab, pembaca sanggup membedakan contoh pabrik semen/kertas/pupuk dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: contoh pabrik semen/kertas/pupuk.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan contoh pabrik semen/kertas/pupuk dalam pendalaman: contoh pabrik semen/kertas/pupuk</li>
-    <li>Kerangka: analisis oli membaca partikel aus dan degradasi pelumas; kerangka kerja terkait: interval pantau lebih pendek dari interval P-F</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pabrik semen/kertas/pupuk dipahami mengikuti pakem kelompok Perawatan Prediktif dan Condition Monitoring — analisis oli membaca partikel aus dan degradasi pelumas. Unsur istilah yang menyusunnya (contoh pabrik semen/kertas/pupuk) diurai lebih dulu, sebab kekeliruan pada pendalaman: contoh pabrik semen/kertas/pupuk umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pabrik semen/kertas/pupuk bertumpu pada pakem kelompok ini: analisis getaran untuk bantalan, roda gigi, pompa, motor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pabrik semen/kertas/pupuk dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: contoh pabrik semen/kertas/pupuk diambil kasus yang memuat contoh pabrik semen/kertas/pupuk, lalu contoh pabrik semen/kertas/pupuk dikerjakan mengikuti pakem interval pantau lebih pendek dari interval P-F sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pabrik semen/kertas/pupuk dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pabrik semen/kertas/pupuk harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: contoh pabrik semen/kertas/pupuk dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang contoh pabrik semen/kertas/pupuk") dan subbab berikutnya ("Sintesis sementara mengenai contoh pabrik semen/kertas/pupuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang contoh pabrik semen/kertas/pupuk" sebagai bekal masuk; tanpa bekal itu, contoh pabrik semen/kertas/pupuk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai contoh pabrik semen/kertas/pupuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pendalaman: contoh pabrik semen/kertas/pupuk dengan pakem termografi inframerah menemukan sambungan listrik panas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjaga produktivitas tim Bab 7.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh pabrik semen/kertas/pupuk, kekeliruan khas pembaca adalah tertukar antara contoh pabrik semen/kertas/pupuk dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Meminta analis senior membuat <em>kitting</em> baut sendiri.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sintesis sementara mengenai contoh pabrik semen/kertas/pupuk</h3></summary>
-
+  <summary><h3>C. Matriks Kompetensi Berjenjang (Dasar hingga Mahir)</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun peta jalan kemampuan mulai dari pengambilan data hingga diagnostik multi-teknologi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pabrik semen/kertas/pupuk secara tepat dalam rangkaian pendalaman: contoh pabrik semen/kertas/pupuk. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh pabrik semen/kertas/pupuk dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menghitung skor kesiapan kompetensi tim dari matriks 4 keterampilan [S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai contoh pabrik semen/kertas/pupuk dalam pendalaman: contoh pabrik semen/kertas/pupuk</li>
-    <li>Kerangka: emisi akustik dan analisis arus motor melengkapi rute PdM; kerangka kerja terkait: ISO 17359 memberi kerangka program pemantauan kondisi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Empat keterampilan inti: (1) <em>mounting</em> &amp; rute (Buku 40), (2) analisis spektrum dasar (Buku 33), (3) kualitas data &amp; alarm (Buku 39), dan (4) komunikasi nilai bisnis &amp; CMMS (Buku 41).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh pabrik semen/kertas/pupuk sebagaimana dirumuskan pakem kelompok Perawatan Prediktif dan Condition Monitoring: interval pantau lebih pendek dari interval P-F. Pembaca dikenalkan pada kosakata pokoknya — contoh pabrik semen/kertas/pupuk — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: contoh pabrik semen/kertas/pupuk, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Skor kompetensi $= (\sum \text{Level aktual} / \sum \text{Target}) \times 100\%$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh pabrik semen/kertas/pupuk diringkas oleh pakem kelompok berikut: ultrasonik menangkap kebocoran dan bantalan kurang pelumas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pabrik semen/kertas/pupuk pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Latih minimal 1 cadangan (<em>cross-training</em>) untuk setiap peran kunci agar program tidak macet saat staf cuti.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh pabrik semen/kertas/pupuk dari awal sampai akhir: rumusan soal, penerapan pakem analisis getaran untuk bantalan, roda gigi, pompa, motor pada contoh pabrik semen/kertas/pupuk, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh pabrik semen/kertas/pupuk yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh pabrik semen/kertas/pupuk dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: contoh pabrik semen/kertas/pupuk. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan contoh pabrik semen/kertas/pupuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tim 3 orang memiliki total level aktual 24 dari target 30 $\to$ kesiapan kompetensi $24/30 = 80\%$ [S4]. Latihan: bila total level aktual 27 dari 36, hitung persen kesiapannya (jawaban: $75\%$).</p>
+  <h4>Batas cakupan</h4>
+  <p>Sertifikasi resmi merujuk pada skema ISO 18436.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan contoh pabrik semen/kertas/pupuk" sebagai bekal masuk; tanpa bekal itu, contoh pabrik semen/kertas/pupuk kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: contoh pabrik semen/kertas/pupuk untuk dipakai pada bab berikutnya, "Teknik analisis terkait contoh pabrik semen/kertas/pupuk". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem emisi akustik dan analisis arus motor melengkapi rute PdM; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh pabrik semen/kertas/pupuk sebagai bahan mentahnya.</p>
-
+  <p>Melengkapi anggaran pelatihan Bab 4.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengirim seluruh tim ke kursus vibrasi lanjut padahal belum bisa mengunggah rute dengan benar.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Risiko Ketergantungan pada Satu Orang (Bus Factor)</h3></summary>
+  <p><strong>Catatan:</strong> Melindungi kelangsungan program ketika analis andalan pindah atau pensiun.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menilai kerentanan tim berdasarkan jumlah staf tersertifikasi ganda [S3].</p>
+  <h4>Poin bahasan</h4>
+  <p>Jika hanya 1 orang di seluruh pabrik yang mengerti perangkat lunak CM dan aturan alarm, program berisiko berhenti total dalam seminggu saat ia keluar.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Indeks ketahanan $= N_{\text{peran\_memiliki\_cadangan}} / N_{\text{total\_peran\_kunci}} \times 100\%$ (target $100\%$) [S3].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Wajibkan SOP tertulis dan berbagi <em>dashboard</em> untuk seluruh tugas kritis.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dari 4 peran kunci, 3 sudah memiliki cadangan dan 1 (admin CM) belum $\to 3/4 = 75\%$ ketahanan [S3]. Latihan: bila 5 dari 5 peran kunci memiliki cadangan, berapa persen ketahanannya? (jawaban: $100\%$).</p>
+  <h4>Batas cakupan</h4>
+  <p>Selaras dengan keberlanjutan organisasi Buku 31.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mitigasi risiko operasional Bab 14.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpan <em>password</em> dan template analisis hanya di laptop pribadi seorang analis.</p>
+  </details>
+  <details>
+  <summary><h3>E. Mengukur Nilai Tambah Pelatihan terhadap Penurunan False Alarm</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan anggaran pelatihan kembali lewat naiknya ketepatan diagnosis.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung <em>ROI pelatihan</em> sederhana dari berkurangnya <em>false positive</em> [S4].</p>
+  <h4>Poin bahasan</h4>
+  <p>Setelah pelatihan terarah, analis lebih jeli membedakan sinyal <em>mounting</em> longgar dari kerusakan bantalan sehingga biaya inspeksi semu turun drastis.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>$\text{ROI latih} = (\text{Penghematan FP} - C_{\text{latih}}) / C_{\text{latih}} \times 100\%$ [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan nilai <em>Precision</em> tim 3 bulan sebelum dan 3 bulan sesudah pelatihan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pelatihan Rp 25 jt memangkas <em>false alarm</em> dari 100 ke 40/tahun (hemat 60×Rp 750 rb = Rp 45 jt) $\to$ ROI $= (45-25)/25 = 80\%$ [S4]. Latihan: hitung ROI pelatihan Rp 20 jt yang menghemat Rp 50 jt/tahun (jawaban: $150\%$).</p>
+  <h4>Batas cakupan</h4>
+  <p>Tidak mencakup evaluasi kepuasan peserta pelatihan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Bukti efisiensi OPEX Bab 4.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengadakan pelatihan tanpa menetapkan target perbaikan KPI yang jelas.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 9: Teknik analisis terkait contoh pabrik semen/kertas/pupuk</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Menghitung ROI PDM: Program Monitoring dari Nol" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Perawatan Prediktif dan Condition Monitoring). Isi bab bergerak melalui pengertian contoh pabrik semen/kertas/pupuk dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar contoh pabrik semen/kertas/pupuk; Pertanyaan terbuka terkait contoh pabrik semen/kertas/pupuk; Perbandingan dengan pendekatan lain dalam contoh pabrik semen/kertas/pupuk. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait contoh pabrik semen/kertas/pupuk sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 9: Studi Kasus Industri A — Pabrik Semen</h2></summary>
+<p><strong>Catatan:</strong> Menerapkan model <em>business case</em> pada lini produksi berbeban berat, berdebu, dan berbiaya stop sangat mahal.</p>
   <details>
-  <summary><h3>A. Pengertian contoh pabrik semen/kertas/pupuk dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Profil Aset Kritis Pabrik Semen (Kiln, Mill, ID Fan)</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan potensi kerugian <em>downtime</em> pada mesin penggerak utama pabrik semen.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pabrik semen/kertas/pupuk secara tepat dalam rangkaian teknik analisis terkait contoh pabrik semen/kertas/pupuk. Pada akhir subbab, pembaca sanggup membedakan contoh pabrik semen/kertas/pupuk dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait contoh pabrik semen/kertas/pupuk.</p>
-
+  <p>Pembaca mampu menghitung risiko kerugian tahunan 3 aset <em>bottleneck</em> semen [S2, S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian contoh pabrik semen/kertas/pupuk dalam teknik analisis terkait contoh pabrik semen/kertas/pupuk</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: termografi inframerah menemukan sambungan listrik panas; dimensi hitung terkait: analisis getaran untuk bantalan, roda gigi, pompa, motor</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Pabrik semen beroperasi 24/7; berhentinya <em>kiln</em>, <em>raw/cement mill</em>, atau <em>ID fan</em> langsung menghentikan produksi ribuan ton klinker per hari dengan biaya pemanasan ulang besar.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pabrik semen/kertas/pupuk dipahami mengikuti pakem kelompok Perawatan Prediktif dan Condition Monitoring — analisis oli membaca partikel aus dan degradasi pelumas. Istilah penyusunnya — contoh pabrik semen/kertas/pupuk — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait contoh pabrik semen/kertas/pupuk. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$C_{\text{risiko}} = H_{\text{dt}} \times C_{\text{dt/jam}}$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pabrik semen/kertas/pupuk bertumpu pada pakem kelompok ini: emisi akustik dan analisis arus motor melengkapi rute PdM. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pabrik semen/kertas/pupuk dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prioritaskan sensor <em>online</em> pada penggerak <em>kiln</em> dan <em>ID fan</em> karena lokasi panas/berdebu dan <em>downtime</em> ekstrem.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait contoh pabrik semen/kertas/pupuk diambil kasus yang memuat contoh pabrik semen/kertas/pupuk, lalu contoh pabrik semen/kertas/pupuk dikerjakan mengikuti pakem analisis getaran untuk bantalan, roda gigi, pompa, motor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pabrik semen/kertas/pupuk dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pabrik semen/kertas/pupuk harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait contoh pabrik semen/kertas/pupuk. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar contoh pabrik semen/kertas/pupuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Kapasitas 150 ton/jam, margin Rp 200 rb/ton $\to$ henti <em>kiln</em> Rp 30 jt/jam. Henti 20 jam/thn $= \text{Rp } 600\text{ jt/thn}$ [S4]. Latihan: hitung kerugian 12 jam henti bila kerugian per jam Rp 40 jt (jawaban: Rp 480 jt).</p>
+  <h4>Batas cakupan</h4>
+  <p>Studi kasus ilustratif berpola industri umum.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh pabrik semen/kertas/pupuk meletakkan bekal bagi seluruh rangkaian teknik analisis terkait contoh pabrik semen/kertas/pupuk. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar contoh pabrik semen/kertas/pupuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan teknik analisis terkait contoh pabrik semen/kertas/pupuk dengan pakem ISO 17359 memberi kerangka program pemantauan kondisi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar contoh pabrik semen/kertas/pupuk</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pabrik semen/kertas/pupuk secara tepat dalam rangkaian teknik analisis terkait contoh pabrik semen/kertas/pupuk. Pada akhir subbab, pembaca sanggup membedakan contoh pabrik semen/kertas/pupuk dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait contoh pabrik semen/kertas/pupuk.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam teknik analisis terkait contoh pabrik semen/kertas/pupuk</li>
-    <li>Pokok hubungan dasar contoh pabrik semen/kertas/pupuk pada subbab ini</li>
-    <li>Kerangka: analisis oli membaca partikel aus dan degradasi pelumas; dimensi hitung terkait: termografi inframerah menemukan sambungan listrik panas</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pabrik semen/kertas/pupuk dipahami mengikuti pakem kelompok Perawatan Prediktif dan Condition Monitoring — emisi akustik dan analisis arus motor melengkapi rute PdM. Pembaca dikenalkan pada kosakata pokoknya — contoh pabrik semen/kertas/pupuk — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait contoh pabrik semen/kertas/pupuk, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pabrik semen/kertas/pupuk bertumpu pada pakem kelompok ini: analisis getaran untuk bantalan, roda gigi, pompa, motor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pabrik semen/kertas/pupuk dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait contoh pabrik semen/kertas/pupuk diambil kasus yang memuat contoh pabrik semen/kertas/pupuk, lalu contoh pabrik semen/kertas/pupuk dikerjakan mengikuti pakem analisis oli membaca partikel aus dan degradasi pelumas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pabrik semen/kertas/pupuk dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pabrik semen/kertas/pupuk harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait contoh pabrik semen/kertas/pupuk. Ruang subbab sebelumnya ("Pengertian contoh pabrik semen/kertas/pupuk dan kedudukannya dalam bab ini") dan subbab berikutnya ("Pertanyaan terbuka terkait contoh pabrik semen/kertas/pupuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian contoh pabrik semen/kertas/pupuk dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, contoh pabrik semen/kertas/pupuk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait contoh pabrik semen/kertas/pupuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan teknik analisis terkait contoh pabrik semen/kertas/pupuk dengan pakem ISO 17359 memberi kerangka program pemantauan kondisi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Contoh penerapan Bab 1–5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh pabrik semen/kertas/pupuk, kekeliruan khas pembaca adalah tertukar antara contoh pabrik semen/kertas/pupuk dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memantau kipas kantor sebelum melindungi <em>gearbox kiln</em> utama.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait contoh pabrik semen/kertas/pupuk</h3></summary>
-
+  <summary><h3>B. Paket Teknologi dan Anggaran pada Kasus Semen</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan bauran <em>online</em> getaran, <em>oil debris</em>, termografi, dan ultrasonik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pabrik semen/kertas/pupuk secara tepat dalam rangkaian teknik analisis terkait contoh pabrik semen/kertas/pupuk. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh pabrik semen/kertas/pupuk dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menghitung total CAPEX dan OPEX skenario pabrik semen [S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait contoh pabrik semen/kertas/pupuk dalam teknik analisis terkait contoh pabrik semen/kertas/pupuk</li>
-    <li>Kerangka: ISO 17359 memberi kerangka program pemantauan kondisi; kerangka kerja terkait: interval pantau lebih pendek dari interval P-F</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Lingkungan berdebu berat menuntut sensor `IP67/IP68`, <em>mounting</em> permanen (<em>stud</em>), dan analisis oli rutin untuk <em>gearbox</em> putaran lambat.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pabrik semen/kertas/pupuk dipahami mengikuti pakem kelompok Perawatan Prediktif dan Condition Monitoring — analisis getaran untuk bantalan, roda gigi, pompa, motor. Istilah penyusunnya — contoh pabrik semen/kertas/pupuk — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait contoh pabrik semen/kertas/pupuk. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$C_{\text{total\_thn1}} = C_{\text{CAPEX}} + C_{\text{OPEX}}$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pabrik semen/kertas/pupuk bertumpu pada pakem kelompok ini: analisis oli membaca partikel aus dan degradasi pelumas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pabrik semen/kertas/pupuk dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Sisihkan cadangan kabel tahan panas dan pelindung debu pada instalasi <em>kiln</em>.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait contoh pabrik semen/kertas/pupuk diambil kasus yang memuat contoh pabrik semen/kertas/pupuk, lalu contoh pabrik semen/kertas/pupuk dikerjakan mengikuti pakem emisi akustik dan analisis arus motor melengkapi rute PdM sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pabrik semen/kertas/pupuk dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pabrik semen/kertas/pupuk harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait contoh pabrik semen/kertas/pupuk. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar contoh pabrik semen/kertas/pupuk") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam contoh pabrik semen/kertas/pupuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>CAPEX Rp 900 jt (<em>online</em> + portabel + IR) + OPEX Rp 250 jt/thn = kebutuhan Tahun 1 Rp 1,15 miliar [S4]. Latihan: hitung porsi OPEX terhadap total Tahun 1 tersebut (jawaban: $250/1.150 \approx 21{,}7\%$).</p>
+  <h4>Batas cakupan</h4>
+  <p>Tidak membahas <em>kiln shell scanner</em> termal khusus.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar contoh pabrik semen/kertas/pupuk" sebagai bekal masuk; tanpa bekal itu, contoh pabrik semen/kertas/pupuk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam contoh pabrik semen/kertas/pupuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan teknik analisis terkait contoh pabrik semen/kertas/pupuk dengan pakem termografi inframerah menemukan sambungan listrik panas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Penerapan pemilihan paket Buku 40.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan sensor magnet lepas biasa di zona debu klinker $90\,^\circ\text{C}$.</p>
   </details>
-
   <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam contoh pabrik semen/kertas/pupuk</h3></summary>
-
+  <summary><h3>C. Proyeksi ROI dan Payback Kasus Pabrik Semen</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung arus kas bersih konservatif dari pencegahan 1–2 henti besar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pabrik semen/kertas/pupuk secara tepat dalam rangkaian teknik analisis terkait contoh pabrik semen/kertas/pupuk. Pada akhir subbab, pembaca sanggup membedakan contoh pabrik semen/kertas/pupuk dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait contoh pabrik semen/kertas/pupuk.</p>
-
+  <p>Pembaca mampu menghitung <em>payback</em> dan ROI Tahun 2 kasus semen [S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam contoh pabrik semen/kertas/pupuk dalam teknik analisis terkait contoh pabrik semen/kertas/pupuk</li>
-    <li>Kerangka: ISO 17359 memberi kerangka program pemantauan kondisi; dimensi hitung terkait: emisi akustik dan analisis arus motor melengkapi rute PdM</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Dengan <em>downtime</em> dicegah ($15$ jam $\times$ Rp 30 jt = Rp 450 jt) ditambah kerusakan sekunder <em>gearbox</em> Rp 400 jt dan efisiensi Rp 100 jt, total manfaat mencapai Rp 950 jt/tahun.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh pabrik semen/kertas/pupuk sebagaimana dirumuskan pakem kelompok Perawatan Prediktif dan Condition Monitoring: analisis getaran untuk bantalan, roda gigi, pompa, motor. Unsur istilah yang menyusunnya (contoh pabrik semen/kertas/pupuk) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait contoh pabrik semen/kertas/pupuk umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Manfaat bersih $= 950 - 250 = \text{Rp } 700\text{ jt/thn}$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh pabrik semen/kertas/pupuk diringkas oleh pakem kelompok berikut: analisis oli membaca partikel aus dan degradasi pelumas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pabrik semen/kertas/pupuk pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Bandingkan dengan skenario pesimis ($50\%$ manfaat) untuk meyakinkan dewan direksi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh pabrik semen/kertas/pupuk dari awal sampai akhir: rumusan soal, penerapan pakem emisi akustik dan analisis arus motor melengkapi rute PdM pada contoh pabrik semen/kertas/pupuk, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh pabrik semen/kertas/pupuk yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh pabrik semen/kertas/pupuk dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait contoh pabrik semen/kertas/pupuk. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait contoh pabrik semen/kertas/pupuk") dan subbab berikutnya ("Sintesis sementara mengenai contoh pabrik semen/kertas/pupuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pada manfaat bersih Rp 700 jt/thn dan CAPEX Rp 900 jt, <em>payback</em> $= (900/700) \times 12 \approx 15{,}4$ bulan [S4]. Latihan: hitung <em>payback</em> dalam bulan pada skenario pesimis (manfaat Rp 475 jt $-$ OPEX Rp 250 jt = Rp 225 jt/thn) (jawaban: $48$ bulan).</p>
+  <h4>Batas cakupan</h4>
+  <p>Angka ilustrasi bukan laporan keuangan pabrik tertentu.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait contoh pabrik semen/kertas/pupuk" sebagai bekal masuk; tanpa bekal itu, contoh pabrik semen/kertas/pupuk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai contoh pabrik semen/kertas/pupuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem ISO 17359 memberi kerangka program pemantauan kondisi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh pabrik semen/kertas/pupuk sebagai bahan mentahnya.</p>
-
+  <p>Penggunaan nyata Bab 5.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengandalkan penghematan 1 kerusakan raksasa per 10 tahun sebagai satu-satunya alasan.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai contoh pabrik semen/kertas/pupuk</h3></summary>
-
+  <summary><h3>D. KPI Fokus Utama pada Kasus Semen</h3></summary>
+  <p><strong>Catatan:</strong> Memilih indikator yang paling sensitif terhadap keausan debu dan panas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pabrik semen/kertas/pupuk secara tepat dalam rangkaian teknik analisis terkait contoh pabrik semen/kertas/pupuk. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh pabrik semen/kertas/pupuk — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menghitung kepatuhan analisis oli dan <em>catch rate</em> area <em>mill</em> [S3, S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai contoh pabrik semen/kertas/pupuk dalam teknik analisis terkait contoh pabrik semen/kertas/pupuk</li>
-    <li>Kerangka: emisi akustik dan analisis arus motor melengkapi rute PdM; kerangka kerja terkait: interval pantau lebih pendek dari interval P-F</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Pada pabrik semen, <em>Catch Rate</em> pada <em>gearbox</em> dan <em>ID fan</em> serta kepatuhan jadwal ambil sampel oli bulanan adalah KPI penentu utama.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh pabrik semen/kertas/pupuk, dibaca persis dalam pakem kelompok Perawatan Prediktif dan Condition Monitoring: emisi akustik dan analisis arus motor melengkapi rute PdM. Pembaca dikenalkan pada kosakata pokoknya — contoh pabrik semen/kertas/pupuk — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait contoh pabrik semen/kertas/pupuk, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Kepatuhan oli $= N_{\text{sampel\_tepat}} / N_{\text{jadwal}} \times 100\%$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: analisis getaran untuk bantalan, roda gigi, pompa, motor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh pabrik semen/kertas/pupuk.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh pabrik semen/kertas/pupuk, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tambahkan pemeriksaan kebersihan <em>breather</em> bersamaan dengan rute ambil sampel oli.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait contoh pabrik semen/kertas/pupuk yang memuat contoh pabrik semen/kertas/pupuk: diketahui dan ditanyakan ditulis lebih dulu, pakem analisis oli membaca partikel aus dan degradasi pelumas diterapkan pada contoh pabrik semen/kertas/pupuk baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh pabrik semen/kertas/pupuk diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh pabrik semen/kertas/pupuk, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait contoh pabrik semen/kertas/pupuk. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam contoh pabrik semen/kertas/pupuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Dari 24 jadwal sampel oli <em>gearbox</em> kuartalan, 23 tepat waktu ($95{,}8\%$ kepatuhan) [S3]. Latihan: bila 18 dari 20 tepat waktu, berapa persen kepatuhannya? (jawaban: $90\%$).</p>
+  <h4>Batas cakupan</h4>
+  <p>Terhubung dengan disiplin sampel Buku 40 Bab 6.D.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam contoh pabrik semen/kertas/pupuk" sebagai bekal masuk; tanpa bekal itu, contoh pabrik semen/kertas/pupuk kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait contoh pabrik semen/kertas/pupuk untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar scaling plant-wide". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem ultrasonik menangkap kebocoran dan bantalan kurang pelumas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Aplikasi KPI Bab 7.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya memakai getaran tanpa pemantauan partikel oli pada <em>gearbox</em> lambat.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Pelajaran Ekspansi Antar-Pabrik (Multi-Plant Semen)</h3></summary>
+  <p><strong>Catatan:</strong> Menyalin cetak biru <em>business case</em> dari Plant 1 ke Plant 2 dan 3.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung penurunan biaya <em>setup</em> saat ekspansi ke pabrik kedua [S4].</p>
+  <h4>Poin bahasan</h4>
+  <p>Template <em>alarm</em>, daftar <em>BOM</em> sensor, dan format <em>Save Sheet</em> dari Plant 1 menurunkan biaya perencanaan dan waktu <em>commissioning</em> Plant 2 secara signifikan.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Hemat <em>engineering</em> $= (C_1 - C_2) / C_1 \times 100\%$ [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bawa analis terbaik dari Plant 1 sebagai mentor saat <em>kick-off</em> Plant 2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Biaya rekayasa &amp; pelatihan turun dari Rp 200 jt (Plant 1) menjadi Rp 120 jt (Plant 2) $\to$ hemat $40\%$ [S4]. Latihan: hitung total biaya rekayasa untuk 3 pabrik lanjutan @Rp 120 jt dibanding harga awal Rp 200 jt (jawaban: Rp 360 jt vs Rp 600 jt; hemat Rp 240 jt).</p>
+  <h4>Batas cakupan</h4>
+  <p>Terkait tata kelola <em>scaling</em> Bab 13.</p>
+  <h4>Keterkaitan</h4>
+  <p>Inspirasi ekspansi grup industri.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan setiap pabrik membeli merek perangkat lunak CM berbeda.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 10: Pertanyaan terbuka seputar scaling plant-wide</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Menghitung ROI PDM: Program Monitoring dari Nol" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Perawatan Prediktif dan Condition Monitoring). Isi bab bergerak melalui besaran penentu dan hubungan dasar scaling plant-wide; Salah tafsir yang lazim mengenai scaling plant-wide; Sejarah singkat pemahaman tentang scaling plant-wide; Teknik pengukuran yang terkait dengan scaling plant-wide. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar scaling plant-wide sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 10: Studi Kasus Industri B — Pabrik Kertas &amp; Pulp</h2></summary>
+<p><strong>Catatan:</strong> Menyesuaikan perhitungan ROI untuk lini kontinu berkecepatan tinggi dengan ratusan rol dan pompa.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar scaling plant-wide</h3></summary>
-
+  <summary><h3>A. Profil Tantangan Pabrik Kertas (Populasi Rol &amp; Bearing)</h3></summary>
+  <p><strong>Catatan:</strong> Menangani jumlah titik ukur sangat besar di sepanjang <em>paper machine</em>.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan scaling plant-wide secara tepat dalam rangkaian pertanyaan terbuka seputar scaling plant-wide. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok scaling plant-wide tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung beban rute tahunan untuk ratusan bantalan rol [S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pertanyaan terbuka seputar scaling plant-wide</li>
-    <li>Pokok hubungan dasar scaling plant-wide pada subbab ini</li>
-    <li>Kerangka: interval pantau lebih pendek dari interval P-F; dimensi hitung terkait: analisis getaran untuk bantalan, roda gigi, pompa, motor</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Satu mesin kertas dapat memiliki $&gt;300$ bantalan rol berkecepatan tinggi di area lembap/uap panas (<em>wet end</em> &amp; <em>dryer section</em>).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti scaling plant-wide sebagaimana dirumuskan pakem kelompok Perawatan Prediktif dan Condition Monitoring: emisi akustik dan analisis arus motor melengkapi rute PdM. Unsur istilah yang menyusunnya (scaling plant-wide) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar scaling plant-wide umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>$N_{\text{ukur/tahun}} = N_{\text{titik}} \times f_{\text{rute/thn}}$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur scaling plant-wide diringkas oleh pakem kelompok berikut: analisis getaran untuk bantalan, roda gigi, pompa, motor. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi scaling plant-wide pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Gunakan <em>switch box</em> / kabel ekstensi keluar <em>hood</em> agar pengukuran area panas aman.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus scaling plant-wide dari awal sampai akhir: rumusan soal, penerapan pakem ultrasonik menangkap kebocoran dan bantalan kurang pelumas pada scaling plant-wide, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data scaling plant-wide yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang scaling plant-wide dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar scaling plant-wide. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai scaling plant-wide") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Dengan 300 bantalan diukur bulanan (12×/tahun), terdapat $3.600$ kunjungan titik/tahun [S4]. Latihan: bila 1 titik butuh 3 menit, berapa jam lapangan per tahun? (jawaban: $180$ jam/tahun).</p>
+  <h4>Batas cakupan</h4>
+  <p>Studi kasus ilustratif.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, scaling plant-wide meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar scaling plant-wide. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai scaling plant-wide", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem interval pantau lebih pendek dari interval P-F; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil scaling plant-wide sebagai bahan mentahnya.</p>
-
+  <p>Aplikasi <em>staffing</em> Bab 8.A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada scaling plant-wide rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar scaling plant-wide. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem analisis getaran untuk bantalan, roda gigi, pompa, motor, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menyuruh teknisi masuk ke dalam <em>dryer hood</em> panas untuk menempel magnet.</p>
   </details>
-
   <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai scaling plant-wide</h3></summary>
-
+  <summary><h3>B. Nilai Downtime dan Risiko Putus Lembaran (Sheet Break)</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur kerugian stop lini kertas yang langsung kehilangan margin tinggi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan scaling plant-wide secara tepat dalam rangkaian pertanyaan terbuka seputar scaling plant-wide. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai scaling plant-wide — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menghitung penghematan mencegah 1 <em>bearing failure</em> saat produksi penuh [S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai scaling plant-wide dalam pertanyaan terbuka seputar scaling plant-wide</li>
-    <li>Kerangka: emisi akustik dan analisis arus motor melengkapi rute PdM; kerangka kerja terkait: analisis getaran untuk bantalan, roda gigi, pompa, motor</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Satu rol macet dapat memicu <em>sheet break</em>, kerusakan <em>felt/wire</em> mahal, serta waktu <em>re-threading</em> berjam-jam.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah scaling plant-wide, dibaca persis dalam pakem kelompok Perawatan Prediktif dan Condition Monitoring: ultrasonik menangkap kebocoran dan bantalan kurang pelumas. Pembaca dikenalkan pada kosakata pokoknya — scaling plant-wide — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar scaling plant-wide, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$B_{\text{cegah}} = (H_{\text{stop}} \times C_{\text{dt/jam}}) + C_{\text{felt\_rusak}}$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: analisis oli membaca partikel aus dan degradasi pelumas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks scaling plant-wide.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada scaling plant-wide, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Masukkan biaya penggantian <em>felt/wire</em> bila ada riwayat kerusakan akibat bantalan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar scaling plant-wide yang memuat scaling plant-wide: diketahui dan ditanyakan ditulis lebih dulu, pakem analisis getaran untuk bantalan, roda gigi, pompa, motor diterapkan pada scaling plant-wide baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada scaling plant-wide diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada scaling plant-wide, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar scaling plant-wide. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar scaling plant-wide") dan subbab berikutnya ("Sejarah singkat pemahaman tentang scaling plant-wide") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Henti 10 jam @Rp 25 jt/jam + ganti <em>felt</em> rusak Rp 150 jt $= \text{Rp } 400$ jt/kejadian [S4]. Latihan: hitung kerugian 6 jam henti @Rp 20 jt + <em>wire</em> Rp 100 jt (jawaban: Rp 220 jt).</p>
+  <h4>Batas cakupan</h4>
+  <p>Tidak membahas optimasi kimia bubur kertas.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar scaling plant-wide" sebagai bekal masuk; tanpa bekal itu, scaling plant-wide kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang scaling plant-wide", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem ISO 17359 memberi kerangka program pemantauan kondisi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Aplikasi Bab 2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada scaling plant-wide ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (analisis oli membaca partikel aus dan degradasi pelumas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Hanya menghitung harga bantalan Rp 8 jt tanpa mencatat kerugian <em>felt</em> dan produksi.</p>
   </details>
-
   <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang scaling plant-wide</h3></summary>
-
+  <summary><h3>C. Strategi Sensor Permanen Area Basah/Panas + Rute Pompa</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan <em>online</em> untuk <em>dryer section</em> dan rute portabel untuk pompa pendukung.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan scaling plant-wide secara tepat dalam rangkaian pertanyaan terbuka seputar scaling plant-wide. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok scaling plant-wide tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung porsi biaya <em>online</em> terhadap total investasi kasus kertas [S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang scaling plant-wide dalam pertanyaan terbuka seputar scaling plant-wide</li>
-    <li>Kerangka: analisis oli membaca partikel aus dan degradasi pelumas; dimensi hitung terkait: ultrasonik menangkap kebocoran dan bantalan kurang pelumas</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Sensor <em>online</em> dipasang permanen pada rol <em>dryer</em> yang tertutup pelindung panas, sementara puluhan pompa <em>stock</em> tetap memakai rute portabel ekonomis.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah scaling plant-wide, dibaca persis dalam pakem kelompok Perawatan Prediktif dan Condition Monitoring: analisis oli membaca partikel aus dan degradasi pelumas. Istilah penyusunnya — scaling plant-wide — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar scaling plant-wide. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Porsi <em>online</em> $= C_{\text{online}} / C_{\text{total}} \times 100\%$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: emisi akustik dan analisis arus motor melengkapi rute PdM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks scaling plant-wide.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada scaling plant-wide, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan sensor dan konektor `IP68` tahan uap panas untuk area <em>wet end</em>.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar scaling plant-wide yang memuat scaling plant-wide: diketahui dan ditanyakan ditulis lebih dulu, pakem interval pantau lebih pendek dari interval P-F diterapkan pada scaling plant-wide baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada scaling plant-wide diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada scaling plant-wide, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar scaling plant-wide dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai scaling plant-wide") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan scaling plant-wide") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Total CAPEX Rp 1,0 miliar terdiri dari Rp 700 jt sensor <em>online</em> area panas ($70\%$) dan Rp 300 jt peralatan portabel ($30\%$) [S4]. Latihan: bila CAPEX Rp 800 jt dan porsi <em>online</em> $65\%$, berapa rupiah untuk <em>online</em>? (jawaban: Rp 520 jt).</p>
+  <h4>Batas cakupan</h4>
+  <p>Spesifikasi teknis sensor mengacu Buku 40.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai scaling plant-wide" sebagai bekal masuk; tanpa bekal itu, scaling plant-wide kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan scaling plant-wide", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem termografi inframerah menemukan sambungan listrik panas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan scaling plant-wide</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan scaling plant-wide secara tepat dalam rangkaian pertanyaan terbuka seputar scaling plant-wide. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil scaling plant-wide dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan scaling plant-wide dalam pertanyaan terbuka seputar scaling plant-wide</li>
-    <li>Kerangka: analisis oli membaca partikel aus dan degradasi pelumas; kerangka kerja terkait: emisi akustik dan analisis arus motor melengkapi rute PdM</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: scaling plant-wide dipahami mengikuti pakem kelompok Perawatan Prediktif dan Condition Monitoring — termografi inframerah menemukan sambungan listrik panas. Istilah penyusunnya — scaling plant-wide — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar scaling plant-wide. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada scaling plant-wide bertumpu pada pakem kelompok ini: analisis oli membaca partikel aus dan degradasi pelumas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal scaling plant-wide dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar scaling plant-wide diambil kasus yang memuat scaling plant-wide, lalu scaling plant-wide dikerjakan mengikuti pakem interval pantau lebih pendek dari interval P-F sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data scaling plant-wide dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga scaling plant-wide harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar scaling plant-wide. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang scaling plant-wide") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam scaling plant-wide") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang scaling plant-wide" sebagai bekal masuk; tanpa bekal itu, scaling plant-wide kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam scaling plant-wide", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar scaling plant-wide dengan pakem ultrasonik menangkap kebocoran dan bantalan kurang pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Keseimbangan CAPEX optimal.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada scaling plant-wide, kekeliruan khas pembaca adalah tertukar antara scaling plant-wide dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memasang sensor <em>online</em> di semua pompa air kecil yang mudah dijangkau.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam scaling plant-wide</h3></summary>
-
+  <summary><h3>D. Perhitungan ROI Kasus Pabrik Kertas</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum arus kas tahunan dari pencegahan <em>sheet break</em> dan kerusakan rol.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan scaling plant-wide secara tepat dalam rangkaian pertanyaan terbuka seputar scaling plant-wide. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai scaling plant-wide — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menghitung <em>payback</em> dan ROI Tahun 2 kasus pabrik kertas [S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam scaling plant-wide dalam pertanyaan terbuka seputar scaling plant-wide</li>
-    <li>Kerangka: interval pantau lebih pendek dari interval P-F; kerangka kerja terkait: termografi inframerah menemukan sambungan listrik panas</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Mencegah 2 kejadian <em>sheet break/bearing</em> besar (@Rp 400 jt = Rp 800 jt) dikurangi OPEX Rp 200 jt menghasilkan manfaat bersih Rp 600 jt/tahun.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti scaling plant-wide sebagaimana dirumuskan pakem kelompok Perawatan Prediktif dan Condition Monitoring: ultrasonik menangkap kebocoran dan bantalan kurang pelumas. Pembaca dikenalkan pada kosakata pokoknya — scaling plant-wide — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar scaling plant-wide, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$\text{ROI} = (600 / 1.000) \times 100\% = 60\%$/tahun; <em>payback</em> $= 20$ bulan [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur scaling plant-wide diringkas oleh pakem kelompok berikut: analisis getaran untuk bantalan, roda gigi, pompa, motor. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi scaling plant-wide pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Verifikasi angka realisasi bersama manajer produksi tiap kuartal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus scaling plant-wide dari awal sampai akhir: rumusan soal, penerapan pakem termografi inframerah menemukan sambungan listrik panas pada scaling plant-wide, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data scaling plant-wide yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang scaling plant-wide dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar scaling plant-wide. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan scaling plant-wide") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pada CAPEX Rp 1,0 miliar dan manfaat bersih Rp 600 jt/thn, <em>payback</em> $= (1.000/600) \times 12 = 20$ bulan [S4]. Latihan: hitung <em>payback</em> bila manfaat bersih naik ke Rp 800 jt/thn (jawaban: $15$ bulan).</p>
+  <h4>Batas cakupan</h4>
+  <p>Angka ilustrasi bukan data pabrik spesifik.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan scaling plant-wide" sebagai bekal masuk; tanpa bekal itu, scaling plant-wide kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar scaling plant-wide untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang pemilihan pilot". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem emisi akustik dan analisis arus motor melengkapi rute PdM; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil scaling plant-wide sebagai bahan mentahnya.</p>
-
+  <p>Validasi metode Bab 5.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Tidak memperhitungkan biaya perawatan konektor uap panas dalam OPEX.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Pelajaran Penting: Disiplin Jendela Stop Terencana</h3></summary>
+  <p><strong>Catatan:</strong> Menyelaraskan alarm <em>dryer</em> dengan jadwal ganti <em>felt/wire</em> bulanan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung tingkat penangkapan perbaikan yang berhasil masuk jadwal stop [S3].</p>
+  <h4>Poin bahasan</h4>
+  <p>Pada pabrik kertas, keunggulan utama PdM adalah kemampuan merencanakan penggantian rol tepat pada jadwal <em>clothing change</em> sehingga tidak memerlukan stop tambahan.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rasio <em>planned-window hit</em> $= N_{\text{ganti\_di\_jadwal}} / N_{\text{total\_ganti}} \times 100\%$ [S3].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kirim daftar prioritas rol ke <em>planner</em> minimal 2 minggu sebelum <em>planned shutdown</em>.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dari 10 penggantian bantalan rol setahun, 9 berhasil masuk jendela stop bulanan ($90\%$) [S3]. Latihan: bila 7 dari 10 masuk jendela stop, berapa persen yang memicu stop mendadak? (jawaban: $30\%$).</p>
+  <h4>Batas cakupan</h4>
+  <p>Terhubung dengan perencanaan CMMS Buku 24.</p>
+  <h4>Keterkaitan</h4>
+  <p>Bukti nyata manfaat koordinasi operasi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengumumkan kerusakan bantalan 1 jam sebelum mesin dijadwalkan <em>start-up</em>.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 11: Salah tafsir yang lazim tentang pemilihan pilot</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Menghitung ROI PDM: Program Monitoring dari Nol" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Perawatan Prediktif dan Condition Monitoring). Isi bab bergerak melalui pengertian pemilihan pilot dan kedudukannya dalam bab ini; Mekanisme pemilihan pilot langkah demi langkah; Bukti, data, dan contoh pendukung pemilihan pilot; Pertanyaan terbuka terkait pemilihan pilot. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang pemilihan pilot sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 11: Studi Kasus Industri C — Pabrik Pupuk / Kimia</h2></summary>
+<p><strong>Catatan:</strong> Menyesuaikan <em>business case</em> pada mesin putar berkecepatan tinggi di zona berbahaya (Ex) dan berisiko K3.</p>
   <details>
-  <summary><h3>A. Pengertian pemilihan pilot dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Kekhususan Area Berbahaya (Ex) dan Mesin Turbomachinery</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung dampak regulasi <em>Ex-rated</em> terhadap biaya pengadaan instrumen.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan pilot secara tepat dalam rangkaian salah tafsir yang lazim tentang pemilihan pilot. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemilihan pilot — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menghitung selisih biaya sensor standar vs <em>Ex-rated</em> [S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian pemilihan pilot dalam salah tafsir yang lazim tentang pemilihan pilot</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: ultrasonik menangkap kebocoran dan bantalan kurang pelumas; dimensi hitung terkait: interval pantau lebih pendek dari interval P-F</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Pabrik pupuk/amonia memiliki kompresor sentrifugal, pompa bertekanan tinggi, dan gas mudah meledak sehingga menuntut sertifikasi `Ex ia/Ex d` yang menaikkan biaya instrumen.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemilihan pilot sebagaimana dirumuskan pakem kelompok Perawatan Prediktif dan Condition Monitoring: interval pantau lebih pendek dari interval P-F. Unsur istilah yang menyusunnya (pemilihan pilot) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang pemilihan pilot umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Premi Ex $= (C_{\text{Ex}} - C_{\text{std}}) / C_{\text{std}} \times 100\%$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemilihan pilot diringkas oleh pakem kelompok berikut: analisis oli membaca partikel aus dan degradasi pelumas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemilihan pilot pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Jangan pernah mengorbankan sertifikasi Ex demi menghemat CAPEX.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemilihan pilot dari awal sampai akhir: rumusan soal, penerapan pakem termografi inframerah menemukan sambungan listrik panas pada pemilihan pilot, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemilihan pilot yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemilihan pilot dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang pemilihan pilot. Ruang subbab berikutnya ("Mekanisme pemilihan pilot langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Jika sensor standar Rp 5 jt dan sensor <em>Ex-rated</em> Rp 8 jt, premi Ex $= (8-5)/5 = +60\%$ [S4]. Latihan: hitung total tambahan biaya Ex untuk 50 titik sensor (jawaban: Rp 150 jt).</p>
+  <h4>Batas cakupan</h4>
+  <p>Persyaratan hukum instalasi Ex berada di Bidang 04 &amp; K3.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pemilihan pilot meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang pemilihan pilot. Ke depan, hasilnya diteruskan ke "Mekanisme pemilihan pilot langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem analisis getaran untuk bantalan, roda gigi, pompa, motor; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemilihan pilot sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme pemilihan pilot langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan pilot secara tepat dalam rangkaian salah tafsir yang lazim tentang pemilihan pilot. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemilihan pilot tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme pemilihan pilot langkah demi langkah dalam salah tafsir yang lazim tentang pemilihan pilot</li>
-    <li>Kerangka: ISO 17359 memberi kerangka program pemantauan kondisi; dimensi hitung terkait: emisi akustik dan analisis arus motor melengkapi rute PdM</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemilihan pilot, dibaca persis dalam pakem kelompok Perawatan Prediktif dan Condition Monitoring: termografi inframerah menemukan sambungan listrik panas. Pembaca dikenalkan pada kosakata pokoknya — pemilihan pilot — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang pemilihan pilot, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ISO 17359 memberi kerangka program pemantauan kondisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemilihan pilot.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemilihan pilot, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang pemilihan pilot yang memuat pemilihan pilot: diketahui dan ditanyakan ditulis lebih dulu, pakem analisis getaran untuk bantalan, roda gigi, pompa, motor diterapkan pada pemilihan pilot baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemilihan pilot diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemilihan pilot, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang pemilihan pilot. Ruang subbab sebelumnya ("Pengertian pemilihan pilot dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung pemilihan pilot") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian pemilihan pilot dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, pemilihan pilot kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung pemilihan pilot", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem emisi akustik dan analisis arus motor melengkapi rute PdM dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Kepatuhan keselamatan wajib.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pemilihan pilot ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ISO 17359 memberi kerangka program pemantauan kondisi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memasukkan harga sensor non-Ex dalam proposal area produksi amonia.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung pemilihan pilot</h3></summary>
-
+  <summary><h3>B. Menghitung Nilai Pencegahan Insiden Proses &amp; K3</h3></summary>
+  <p><strong>Catatan:</strong> Menambahkan dimensi perlindungan lingkungan dan kontinuitas suplai uap/gas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan pilot secara tepat dalam rangkaian salah tafsir yang lazim tentang pemilihan pilot. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemilihan pilot dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menghitung biaya <em>turnaround</em> darurat vs terencana pada kompresor utama [S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam salah tafsir yang lazim tentang pemilihan pilot</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung pemilihan pilot pada subbab ini</li>
-    <li>Kerangka: interval pantau lebih pendek dari interval P-F; kerangka kerja terkait: ultrasonik menangkap kebocoran dan bantalan kurang pelumas</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Pada pabrik pupuk, <em>trip</em> kompresor <em>synthesis gas</em> dapat memicu penghentian seluruh rantai produksi dan pembuangan gas (<em>flaring</em>) bernilai tinggi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemilihan pilot sebagaimana dirumuskan pakem kelompok Perawatan Prediktif dan Condition Monitoring: analisis oli membaca partikel aus dan degradasi pelumas. Pembaca dikenalkan pada kosakata pokoknya — pemilihan pilot — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang pemilihan pilot, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$B_{\text{kimia}} = H_{\text{stop}} \times C_{\text{dt/jam}} + C_{\text{flare/restart}}$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemilihan pilot diringkas oleh pakem kelompok berikut: ISO 17359 memberi kerangka program pemantauan kondisi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemilihan pilot pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Sertakan pengawasan <em>proximity probe</em> dan vibrasi <em>online</em> pada aset turbomachinery utama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemilihan pilot dari awal sampai akhir: rumusan soal, penerapan pakem emisi akustik dan analisis arus motor melengkapi rute PdM pada pemilihan pilot, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemilihan pilot yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemilihan pilot dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang pemilihan pilot. Ruang subbab sebelumnya ("Mekanisme pemilihan pilot langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait pemilihan pilot") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Henti 24 jam @Rp 50 jt/jam + biaya <em>start-up/flaring</em> Rp 300 jt $= \text{Rp } 1{,}5$ miliar/kejadian [S4]. Latihan: hitung nilai kejadian untuk stop 12 jam @Rp 40 jt + <em>restart</em> Rp 200 jt (jawaban: Rp 680 jt).</p>
+  <h4>Batas cakupan</h4>
+  <p>Tidak menggantikan kajian HAZOP/SIL.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pemilihan pilot langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pemilihan pilot kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait pemilihan pilot", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem termografi inframerah menemukan sambungan listrik panas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemilihan pilot sebagai bahan mentahnya.</p>
-
+  <p>Aplikasi Bab 2 pada industri kimia.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap nilai risiko hanya sebatas biaya perbaikan bantalan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait pemilihan pilot</h3></summary>
-
+  <summary><h3>C. Peran Oil Debris &amp; Thermography pada Unit Kompresor &amp; Panel</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan perlindungan mekanis dan listrik gardu utama.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan pilot secara tepat dalam rangkaian salah tafsir yang lazim tentang pemilihan pilot. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemilihan pilot — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menghitung cakupan gabungan lintas 3 teknologi PdM [S1, S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait pemilihan pilot dalam salah tafsir yang lazim tentang pemilihan pilot</li>
-    <li>Kerangka: analisis oli membaca partikel aus dan degradasi pelumas; kerangka kerja terkait: analisis getaran untuk bantalan, roda gigi, pompa, motor</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Di pabrik kimia, gangguan listrik gardu sama bahayanya dengan <em>trip</em> kompresor; integrasikan termografi IR/ultrasonik panel bersama vibrasi dan oli.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemilihan pilot sebagaimana dirumuskan pakem kelompok Perawatan Prediktif dan Condition Monitoring: ultrasonik menangkap kebocoran dan bantalan kurang pelumas. Istilah penyusunnya — pemilihan pilot — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang pemilihan pilot. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Cakupan risiko $= N_{\text{mode\_tercakup}} / N_{\text{total\_mode\_kritis}} \times 100\%$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemilihan pilot diringkas oleh pakem kelompok berikut: analisis oli membaca partikel aus dan degradasi pelumas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemilihan pilot pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prioritaskan pemindaian panel tanpa membuka pintu menggunakan jendela IR (<em>IR window</em>).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemilihan pilot dari awal sampai akhir: rumusan soal, penerapan pakem termografi inframerah menemukan sambungan listrik panas pada pemilihan pilot, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemilihan pilot yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemilihan pilot dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang pemilihan pilot dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung pemilihan pilot") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pemilihan pilot") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Dari 30 mode kritis pabrik pupuk, vibrasi menangkap 15, oli 8, dan IR/ultrasonik 6 $\to$ total 29/30 $= 96{,}7\%$ [S4]. Latihan: bila masing-masing menangkap 12, 6, dan 6 dari 30 mode, berapa persen cakupannya? (jawaban: $80\%$).</p>
+  <h4>Batas cakupan</h4>
+  <p>Operasional alat mengacu Buku 40.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung pemilihan pilot" sebagai bekal masuk; tanpa bekal itu, pemilihan pilot kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pemilihan pilot", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem emisi akustik dan analisis arus motor melengkapi rute PdM; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemilihan pilot sebagai bahan mentahnya.</p>
-
+  <p>Integrasi lintas parameter Buku 39.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya memantau pompa dan melupakan panel listrik daya utama.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang pemilihan pilot</h3></summary>
-
+  <summary><h3>D. Perhitungan ROI Kasus Pabrik Pupuk</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan investasi sistem <em>Ex-rated</em> tinggi tetap kembali cepat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan pilot secara tepat dalam rangkaian salah tafsir yang lazim tentang pemilihan pilot. Pada akhir subbab, pembaca sanggup membedakan pemilihan pilot dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang pemilihan pilot.</p>
-
+  <p>Pembaca mampu menghitung <em>payback</em> proyek ber-CAPEX tinggi di industri pupuk [S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang pemilihan pilot dalam salah tafsir yang lazim tentang pemilihan pilot</li>
-    <li>Kerangka: ultrasonik menangkap kebocoran dan bantalan kurang pelumas; kerangka kerja terkait: ISO 17359 memberi kerangka program pemantauan kondisi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Walau CAPEX lebih tinggi (Rp 1,5 miliar akibat sertifikasi Ex &amp; <em>online</em>), besarnya nilai kerugian <em>trip</em> tunggal membuat <em>payback</em> tetap sangat cepat.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemilihan pilot, dibaca persis dalam pakem kelompok Perawatan Prediktif dan Condition Monitoring: interval pantau lebih pendek dari interval P-F. Pembaca dikenalkan pada kosakata pokoknya — pemilihan pilot — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang pemilihan pilot, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$\text{Payback} = (C_{\text{CAPEX}} / B_{\text{bersih}}) \times 12$ bulan [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ultrasonik menangkap kebocoran dan bantalan kurang pelumas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemilihan pilot.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemilihan pilot, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan probabilitas konservatif (misal mencegah 1 kejadian per tahun).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang pemilihan pilot yang memuat pemilihan pilot: diketahui dan ditanyakan ditulis lebih dulu, pakem analisis oli membaca partikel aus dan degradasi pelumas diterapkan pada pemilihan pilot baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemilihan pilot diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemilihan pilot, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang pemilihan pilot. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait pemilihan pilot") dan subbab berikutnya ("Sintesis sementara mengenai pemilihan pilot") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Manfaat konservatif Rp 1,5 miliar/thn $-$ OPEX Rp 300 jt = Rp 1,2 miliar/thn $\to$ <em>payback</em> $= (1{,}5/1{,}2) \times 12 = 15$ bulan [S4]. Latihan: hitung <em>payback</em> bila manfaat bersih turun menjadi Rp 900 jt/thn (jawaban: $20$ bulan).</p>
+  <h4>Batas cakupan</h4>
+  <p>Angka ilustrasi bukan laporan perusahaan nyata.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait pemilihan pilot" sebagai bekal masuk; tanpa bekal itu, pemilihan pilot kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai pemilihan pilot", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem termografi inframerah menemukan sambungan listrik panas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Perbandingan lintas industri Bab 9–11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan biaya sertifikasi Ex dan <em>barrier</em> intrinsik pada perhitungan CAPEX.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sintesis sementara mengenai pemilihan pilot</h3></summary>
-
+  <summary><h3>E. Perbandingan Singkat: Semen vs Kertas vs Pupuk</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bagaimana bobot manfaat berubah antar-sektor industri.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan pilot secara tepat dalam rangkaian salah tafsir yang lazim tentang pemilihan pilot. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemilihan pilot tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu mengidentifikasi penggerak ROI dominan di ketiga industri [S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai pemilihan pilot dalam salah tafsir yang lazim tentang pemilihan pilot</li>
-    <li>Kerangka: ISO 17359 memberi kerangka program pemantauan kondisi; kerangka kerja terkait: emisi akustik dan analisis arus motor melengkapi rute PdM</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p><strong>Semen:</strong> <em>gearbox</em>, debu, &amp; <em>downtime kiln</em>; <strong>Kertas:</strong> populasi rol besar &amp; <em>sheet break</em>; <strong>Pupuk/Kimia:</strong> sertifikasi Ex, <em>flaring/restart</em>, &amp; keandalan kontinu turbomachinery.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemilihan pilot dipahami mengikuti pakem kelompok Perawatan Prediktif dan Condition Monitoring — emisi akustik dan analisis arus motor melengkapi rute PdM. Istilah penyusunnya — pemilihan pilot — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang pemilihan pilot. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Rata-rata <em>payback</em> lintas 3 kasus $= (15{,}4 + 20 + 15) / 3 \approx 16{,}8$ bulan [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemilihan pilot bertumpu pada pakem kelompok ini: ultrasonik menangkap kebocoran dan bantalan kurang pelumas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemilihan pilot dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Sesuaikan <em>template</em> KPI dan pemilihan sensor menurut penggerak risiko utama sektor Anda.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang pemilihan pilot diambil kasus yang memuat pemilihan pilot, lalu pemilihan pilot dikerjakan mengikuti pakem termografi inframerah menemukan sambungan listrik panas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemilihan pilot dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemilihan pilot harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang pemilihan pilot dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang pemilihan pilot") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Di ketiga kasus, <em>payback</em> berada pada rentang sehat $15\text{–}20$ bulan (di bawah batas umum $24$ bulan) [S4]. Latihan: hitung selisih <em>payback</em> tercepat dan terlambat lintas 3 kasus (jawaban: $5$ bulan).</p>
+  <h4>Batas cakupan</h4>
+  <p>Tidak mencakup seluruh sektor manufaktur diskrit.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang pemilihan pilot" sebagai bekal masuk; tanpa bekal itu, pemilihan pilot kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang pemilihan pilot untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada staffing dan training". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang pemilihan pilot dengan pakem ISO 17359 memberi kerangka program pemantauan kondisi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sintesis praktis Bab 9–11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyalin bulat-bulat proposal pabrik semen untuk pabrik makanan tanpa penyesuaian risiko.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 12: Parameter penentu dan sensitivitasnya pada staffing dan training</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Menghitung ROI PDM: Program Monitoring dari Nol" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Perawatan Prediktif dan Condition Monitoring). Isi bab bergerak melalui pengertian staffing dan training dan kedudukannya dalam bab ini; Mekanisme staffing dan training langkah demi langkah; Penerapan staffing dan training pada kasus nyata; Batas keabsahan dan kegagalan model staffing dan training. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada staffing dan training sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 12: Menangani Kegagalan Program &amp; Turnaround ROI</h2></summary>
+<p><strong>Catatan:</strong> Mendiagnosis mengapa program PdM yang sudah berjalan gagal menghasilkan pengembalian modal.</p>
   <details>
-  <summary><h3>A. Pengertian staffing dan training dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Empat Gejala Program PdM 'Mati Suri' (Zombie Program)</h3></summary>
+  <p><strong>Catatan:</strong> Mengenali tanda awal sebelum anggaran dipotong manajemen.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan staffing dan training secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada staffing dan training. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai staffing — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menghitung skor risiko kegagalan program PdM [S3, S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian staffing dalam parameter penentu dan sensitivitasnya pada staffing dan training</li>
-    <li>Pokok training pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: emisi akustik dan analisis arus motor melengkapi rute PdM; dimensi hitung terkait: analisis getaran untuk bantalan, roda gigi, pompa, motor</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Gejala utama: (1) laporan tidak dibaca/ditindaklanjuti, (2) <em>false positive</em> tinggi (<em>alarm fatigue</em> Buku 39), (3) <em>breakdown</em> tetap tinggi, dan (4) <em>Save Sheet</em> tidak pernah ditulis.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti staffing dan training sebagaimana dirumuskan pakem kelompok Perawatan Prediktif dan Condition Monitoring: analisis oli membaca partikel aus dan degradasi pelumas. Pembaca dikenalkan pada kosakata pokoknya — staffing; training — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada staffing dan training, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Skor risiko $= N_{\text{gejala\_muncul}} / 4 \times 100\%$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur staffing dan training diringkas oleh pakem kelompok berikut: termografi inframerah menemukan sambungan listrik panas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi staffing dan training pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Lakukan audit jujur bila 2 atau lebih gejala muncul berturut-turut dalam 1 kuartal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus staffing dari awal sampai akhir: rumusan soal, penerapan pakem analisis getaran untuk bantalan, roda gigi, pompa, motor pada staffing dan training, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data staffing yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang staffing dan training dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada staffing dan training. Ruang subbab berikutnya ("Mekanisme staffing dan training langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Program dengan 3 dari 4 gejala ($75\%$ risiko) butuh <em>turnaround</em> segera sebelum penganggaran tahun depan [S4]. Latihan: bila 1 gejala muncul, berapa skor risikonya? (jawaban: $25\%$; segera koreksi dini).</p>
+  <h4>Batas cakupan</h4>
+  <p>Tidak membahas <em>audit</em> SDM umum.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, staffing dan training meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada staffing dan training. Ke depan, hasilnya diteruskan ke "Mekanisme staffing dan training langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem emisi akustik dan analisis arus motor melengkapi rute PdM; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil staffing dan training sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme staffing dan training langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan staffing dan training secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada staffing dan training. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil staffing dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme staffing dalam parameter penentu dan sensitivitasnya pada staffing dan training</li>
-    <li>Pokok training langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: analisis getaran untuk bantalan, roda gigi, pompa, motor; dimensi hitung terkait: termografi inframerah menemukan sambungan listrik panas</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti staffing dan training sebagaimana dirumuskan pakem kelompok Perawatan Prediktif dan Condition Monitoring: interval pantau lebih pendek dari interval P-F. Pembaca dikenalkan pada kosakata pokoknya — staffing; training — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada staffing dan training, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur staffing dan training diringkas oleh pakem kelompok berikut: emisi akustik dan analisis arus motor melengkapi rute PdM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi staffing dan training pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus staffing dari awal sampai akhir: rumusan soal, penerapan pakem ultrasonik menangkap kebocoran dan bantalan kurang pelumas pada staffing dan training, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data staffing yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang staffing dan training dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada staffing dan training. Ruang subbab sebelumnya ("Pengertian staffing dan training dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan staffing dan training pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian staffing dan training dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, staffing dan training kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan staffing dan training pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem termografi inframerah menemukan sambungan listrik panas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil staffing dan training sebagai bahan mentahnya.</p>
-
+  <p>Pencegahan sebelum kehilangan sponsor.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada staffing dan training rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada staffing dan training. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem emisi akustik dan analisis arus motor melengkapi rute PdM, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Terus meminta tambah sensor saat laporan sensor lama belum pernah dibaca.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan staffing dan training pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Mengaudit Kembali Celah Deteksi hingga Eksekusi</h3></summary>
+  <p><strong>Catatan:</strong> Menemukan titik putus di antara pengumpulan data, analisis, dan eksekusi <em>work order</em>.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan staffing dan training secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada staffing dan training. Pada akhir subbab, pembaca sanggup membedakan staffing dari training dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada staffing dan training.</p>
-
+  <p>Pembaca mampu menghitung tingkat kehilangan nilai (<em>value leakage</em>) di tiap tahap [S3].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan staffing dalam parameter penentu dan sensitivitasnya pada staffing dan training</li>
-    <li>Pokok training pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: emisi akustik dan analisis arus motor melengkapi rute PdM; kerangka kerja terkait: ISO 17359 memberi kerangka program pemantauan kondisi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Jika 100% data terkumpul, 80% dianalisis, namun hanya 30% temuan yang benar-benar dikerjakan di jadwal stop, terjadi kebocoran nilai sebesar $70\%$ di tahap eksekusi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: staffing dan training dipahami mengikuti pakem kelompok Perawatan Prediktif dan Condition Monitoring — emisi akustik dan analisis arus motor melengkapi rute PdM. Unsur istilah yang menyusunnya (staffing; training) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada staffing dan training umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Nilai efektif $= R_{\text{kumpul}} \times R_{\text{analisis}} \times R_{\text{eksekusi}}$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada staffing dan training bertumpu pada pakem kelompok ini: termografi inframerah menemukan sambungan listrik panas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal staffing dan training dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Perbaiki mata rantai terlemah terlebih dahulu alih-alih mengganti perangkat lunak.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada staffing dan training diambil kasus yang memuat staffing, lalu staffing dan training dikerjakan mengikuti pakem analisis oli membaca partikel aus dan degradasi pelumas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data staffing dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga staffing dan training harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada staffing dan training dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme staffing dan training langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model staffing dan training") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Dengan kumpul $90\%$, analisis $90\%$, dan eksekusi $50\%$, efektivitas ujung-ke-ujung hanya $0{,}9 \times 0{,}9 \times 0{,}5 = 40{,}5\%$ [S3]. Latihan: hitung efektivitas bila eksekusi naik menjadi $85\%$ (jawaban: $68{,}85\%$).</p>
+  <h4>Batas cakupan</h4>
+  <p>Terkait tata kelola CMMS Buku 24.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme staffing dan training langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, staffing dan training kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model staffing dan training", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada staffing dan training dengan pakem interval pantau lebih pendek dari interval P-F; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Diagnosis cepat Bab 12.A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada staffing dan training, kekeliruan khas pembaca adalah tertukar antara staffing dan training, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyalahkan keakuratan sensor padahal masalahnya di <em>kitting</em> suku cadang gudang.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model staffing dan training</h3></summary>
-
+  <summary><h3>C. Rencana Pemulihan 90 Hari (Program Reset)</h3></summary>
+  <p><strong>Catatan:</strong> Menghidupkan kembali kepercayaan produksi dengan fokus sempit 10 aset kritis.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan staffing dan training secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada staffing dan training. Pada akhir subbab, pembaca sanggup membedakan staffing dari training dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada staffing dan training.</p>
-
+  <p>Pembaca mampu menghitung pemulihan rasio eksekusi dalam 90 hari [S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada staffing dan training</li>
-    <li>Pokok kegagalan model staffing pada subbab ini</li>
-    <li>Pokok training pada subbab ini</li>
-    <li>Kerangka: ISO 17359 memberi kerangka program pemantauan kondisi; dimensi hitung terkait: emisi akustik dan analisis arus motor melengkapi rute PdM</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Alih-alih memaksa memantau 300 mesin yang terbengkalai, fokuskan 90 hari hanya pada <strong>10–15 aset paling bermasalah</strong>, rapikan alarmnya, dan cetak 2–3 <em>Save Sheet</em> nyata.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: staffing dan training dipahami mengikuti pakem kelompok Perawatan Prediktif dan Condition Monitoring — analisis oli membaca partikel aus dan degradasi pelumas. Istilah penyusunnya — staffing; training — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada staffing dan training. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kenaikan produktivitas $= (\text{Save}_{\text{baru}} - \text{Save}_{\text{lama}}) / \text{Save}_{\text{lama}} \times 100\%$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada staffing dan training bertumpu pada pakem kelompok ini: emisi akustik dan analisis arus motor melengkapi rute PdM. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal staffing dan training dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tampilkan hasil pemulihan secara terbuka pada rapat direksi hari ke-90.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada staffing dan training diambil kasus yang memuat staffing, lalu staffing dan training dikerjakan mengikuti pakem ISO 17359 memberi kerangka program pemantauan kondisi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data staffing dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga staffing dan training harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada staffing dan training. Ruang subbab sebelumnya ("Penerapan staffing dan training pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait staffing dan training") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menaikkan rasio eksekusi temuan dari $35\%$ menjadi $80\%$ ($+45$ poin persen) memulihkan kepercayaan operasi [S4]. Latihan: bila <em>Save Sheet</em> naik dari 1 ke 4 buah/kuartal, hitung kenaikan persennya (jawaban: $+300\%$).</p>
+  <h4>Batas cakupan</h4>
+  <p>Selaras dengan disiplin <em>pilot</em> Bab 6.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan staffing dan training pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, staffing dan training kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait staffing dan training", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada staffing dan training dengan pakem interval pantau lebih pendek dari interval P-F; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Penyelamatan investasi lama.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membubarkan program sepenuhnya padahal perangkat kerasnya masih bagus.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait staffing dan training</h3></summary>
-
+  <summary><h3>D. Menilai Ulang Investasi Sensor yang Salah Sasaran</h3></summary>
+  <p><strong>Catatan:</strong> Memindahkan sensor dari aset kurang kritis ke <em>bad actors</em> nyata.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan staffing dan training secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada staffing dan training. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil staffing dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menghitung potensi perbaikan nilai dengan relokasi sensor [S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait staffing dalam parameter penentu dan sensitivitasnya pada staffing dan training</li>
-    <li>Pokok training pada subbab ini</li>
-    <li>Kerangka: interval pantau lebih pendek dari interval P-F; dimensi hitung terkait: analisis getaran untuk bantalan, roda gigi, pompa, motor</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Memasang sensor mahal di pompa yang sudah punya 2 cadangan lalu membiarkan <em>fan</em> utama tanpa sensor adalah alokasi modal keliru. Relokasi mengembalikan ROI tanpa beli baru.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: staffing dan training dipahami mengikuti pakem kelompok Perawatan Prediktif dan Condition Monitoring — emisi akustik dan analisis arus motor melengkapi rute PdM. Pembaca dikenalkan pada kosakata pokoknya — staffing; training — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada staffing dan training, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Kenaikan risiko tercakup $= \text{Risiko}_{\text{tujuan}} - \text{Risiko}_{\text{asal}}$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada staffing dan training bertumpu pada pakem kelompok ini: ultrasonik menangkap kebocoran dan bantalan kurang pelumas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal staffing dan training dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Lakukan audit tahunan penempatan sensor terhadap daftar <em>Top 10 Bad Actors</em> terbaru.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada staffing dan training diambil kasus yang memuat staffing, lalu staffing dan training dikerjakan mengikuti pakem analisis getaran untuk bantalan, roda gigi, pompa, motor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data staffing dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga staffing dan training harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada staffing dan training. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model staffing dan training") dan subbab berikutnya ("Sejarah singkat pemahaman tentang staffing dan training") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Memindahkan 4 sensor dari pompa cadangan (risiko Rp 20 jt) ke kipas <em>bottleneck</em> (risiko Rp 200 jt) menambah nilai proteksi Rp 180 jt/thn [S4]. Latihan: hitung kenaikan proteksi bila pindah dari Rp 30 jt ke Rp 150 jt (jawaban: Rp 120 jt/thn).</p>
+  <h4>Batas cakupan</h4>
+  <p>Biaya bongkar-pasang tetap dicatat ke OPEX.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model staffing dan training" sebagai bekal masuk; tanpa bekal itu, staffing dan training kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang staffing dan training", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada staffing dan training dengan pakem analisis oli membaca partikel aus dan degradasi pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Optimasi portofolio tanpa CAPEX baru.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan sensor terpasang selamanya di aset yang sudah tidak kritis.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang staffing dan training</h3></summary>
-
+  <summary><h3>E. Mengembalikan Dukungan Sponsor Manajemen</h3></summary>
+  <p><strong>Catatan:</strong> Memperbarui komitmen dengan kesepakatan target realistis dan jadwal review tetap.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan staffing dan training secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada staffing dan training. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok staffing tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung persentase pemenuhan komitmen rapat tinjauan [S3].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang staffing dalam parameter penentu dan sensitivitasnya pada staffing dan training</li>
-    <li>Pokok training pada subbab ini</li>
-    <li>Kerangka: emisi akustik dan analisis arus motor melengkapi rute PdM; kerangka kerja terkait: analisis oli membaca partikel aus dan degradasi pelumas</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Sponsor eksekutif tetap mendukung bila menerima laporan 1 halaman rutin yang jujur (baik sukses maupun kendala).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti staffing dan training sebagaimana dirumuskan pakem kelompok Perawatan Prediktif dan Condition Monitoring: ISO 17359 memberi kerangka program pemantauan kondisi. Unsur istilah yang menyusunnya (staffing; training) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada staffing dan training umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Kepatuhan review $= N_{\text{review\_terlaksana}} / N_{\text{jadwal}} \times 100\%$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur staffing dan training diringkas oleh pakem kelompok berikut: analisis getaran untuk bantalan, roda gigi, pompa, motor. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi staffing dan training pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Jaga durasi rapat review singkat (15–30 menit) dengan fokus pada angka dan hambatan keputusan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus staffing dari awal sampai akhir: rumusan soal, penerapan pakem analisis oli membaca partikel aus dan degradasi pelumas pada staffing dan training, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data staffing yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang staffing dan training dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada staffing dan training dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait staffing dan training") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam staffing dan training") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Dari 12 rapat bulanan yang dijadwalkan, 11 terlaksana tepat waktu ($91{,}7\%$) [S3]. Latihan: bila 8 dari 12 terlaksana, berapa persen kepatuhannya? (jawaban: $66{,}7\%$; perlu penguatan komitmen).</p>
+  <h4>Batas cakupan</h4>
+  <p>Bukan strategi komunikasi korporasi umum.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait staffing dan training" sebagai bekal masuk; tanpa bekal itu, staffing dan training kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam staffing dan training", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem termografi inframerah menemukan sambungan listrik panas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil staffing dan training sebagai bahan mentahnya.</p>
-
+  <p>Penutup pemulihan Bab 12.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya datang menemui manajer ketika meminta uang tambahan tanpa melaporkan progres sebelumnya.</p>
   </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam staffing dan training</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan staffing dan training secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada staffing dan training. Pada akhir subbab, pembaca sanggup membedakan staffing dari training dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada staffing dan training.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam staffing dalam parameter penentu dan sensitivitasnya pada staffing dan training</li>
-    <li>Pokok training pada subbab ini</li>
-    <li>Kerangka: analisis oli membaca partikel aus dan degradasi pelumas; kerangka kerja terkait: ultrasonik menangkap kebocoran dan bantalan kurang pelumas</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: staffing dan training dipahami mengikuti pakem kelompok Perawatan Prediktif dan Condition Monitoring — analisis getaran untuk bantalan, roda gigi, pompa, motor. Unsur istilah yang menyusunnya (staffing; training) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada staffing dan training umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada staffing dan training bertumpu pada pakem kelompok ini: termografi inframerah menemukan sambungan listrik panas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal staffing dan training dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada staffing dan training diambil kasus yang memuat staffing, lalu staffing dan training dikerjakan mengikuti pakem interval pantau lebih pendek dari interval P-F sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data staffing dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga staffing dan training harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada staffing dan training. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang staffing dan training") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang staffing dan training" sebagai bekal masuk; tanpa bekal itu, staffing dan training kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada staffing dan training untuk dipakai pada bab berikutnya, "Pendalaman: integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada staffing dan training dengan pakem ISO 17359 memberi kerangka program pemantauan kondisi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 13: Pendalaman: integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Menghitung ROI PDM: Program Monitoring dari Nol" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Perawatan Prediktif dan Condition Monitoring). Isi bab bergerak melalui penerapan integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan pada kasus nyata; Batas keabsahan dan kegagalan model integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan; Sejarah singkat pemahaman tentang integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan; Teknik pengukuran yang terkait dengan integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 13: Scaling Plant-Wide dari Pilot ke Seluruh Pabrik</h2></summary>
+<p><strong>Catatan:</strong> Mengembangkan program yang terbukti sukses di satu area menjadi standar seluruh fasilitas.</p>
   <details>
-  <summary><h3>A. Penerapan integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan pada kasus nyata</h3></summary>
-
+  <summary><h3>A. Prasyarat Sebelum Memutuskan Scaling</h3></summary>
+  <p><strong>Catatan:</strong> Mastikan fondasi <em>pilot</em> kokoh agar kesalahan tidak berlipat ganda.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan secara tepat dalam rangkaian pendalaman: integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu memverifikasi 4 gerbang kesiapan <em>scaling</em> [S1, S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan pada kasus nyata dalam pendalaman: integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan</li>
-    <li>Kerangka: analisis getaran untuk bantalan, roda gigi, pompa, motor; kerangka kerja terkait: interval pantau lebih pendek dari interval P-F</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Tunggu hingga area <em>pilot</em> memenuhi: (1) <em>Catch Rate</em> $\ge 80\%$, (2) <em>Precision</em> $\ge 80\%$, (3) <em>Route Compliance</em> $\ge 90\%$, dan (4) minimal 1 laporan <em>Save Sheet</em> terverifikasi keuangan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan sebagaimana dirumuskan pakem kelompok Perawatan Prediktif dan Condition Monitoring: ISO 17359 memberi kerangka program pemantauan kondisi. Pembaca dikenalkan pada kosakata pokoknya — integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Kesiapan $= N_{\text{lulus}} / 4 \times 100\%$ (wajib $100\%$) [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan diringkas oleh pakem kelompok berikut: emisi akustik dan analisis arus motor melengkapi rute PdM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Jika salah satu belum lulus, tahan ekspansi selama 30–60 hari hingga beres.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan dari awal sampai akhir: rumusan soal, penerapan pakem analisis oli membaca partikel aus dan degradasi pelumas pada integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Area <em>pilot</em> dengan 4/4 gerbang lulus ($100\%$) siap memasuki gelombang 2 [S4]. Latihan: jika baru 3/4 lulus, berapa persen kesiapannya? (jawaban: $75\%$; tahan ekspansi sebentar).</p>
+  <h4>Batas cakupan</h4>
+  <p>Selaras dengan gerbang <em>Go/No-Go</em> Bab 6.B.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan meletakkan bekal bagi seluruh rangkaian pendalaman: integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem termografi inframerah menemukan sambungan listrik panas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan sebagai bahan mentahnya.</p>
-
+  <p>Mencegah pemborosan modal <em>scaling</em> dini.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem emisi akustik dan analisis arus motor melengkapi rute PdM, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menggulirkan proyek ke 5 pabrik sekaligus saat <em>pilot</em> saja belum stabil.</p>
   </details>
-
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan</h3></summary>
-
+  <summary><h3>B. Memprioritaskan Gelombang Ekspansi Berdasarkan Nilai/Biaya</h3></summary>
+  <p><strong>Catatan:</strong> Mengurutkan area berikutnya dari rasio pengembalian tertinggi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan secara tepat dalam rangkaian pendalaman: integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu memeringkat 3 area kandidat ekspansi berdasarkan <em>BCR</em> [S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pendalaman: integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan</li>
-    <li>Pokok kegagalan model integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan pada subbab ini</li>
-    <li>Kerangka: analisis oli membaca partikel aus dan degradasi pelumas; kerangka kerja terkait: interval pantau lebih pendek dari interval P-F</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Urutkan area berdasarkan <strong>BCR</strong> (manfaat tahunan / biaya ekspansi) sehingga arus kas penghematan gelombang 1 membantu membiayai gelombang 2 (<em>self-funding expansion</em>).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan dipahami mengikuti pakem kelompok Perawatan Prediktif dan Condition Monitoring — ISO 17359 memberi kerangka program pemantauan kondisi. Pembaca dikenalkan pada kosakata pokoknya — integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$\text{BCR}_i = B_i / C_i$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan bertumpu pada pakem kelompok ini: emisi akustik dan analisis arus motor melengkapi rute PdM. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Batasi 1–2 area baru per semester agar kapasitas tim <em>planner</em> tidak kewalahan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan diambil kasus yang memuat integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan, lalu integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan dikerjakan mengikuti pakem analisis oli membaca partikel aus dan degradasi pelumas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan. Ruang subbab sebelumnya ("Penerapan integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Area X ($B=400, C=200 \to \text{BCR}=2{,}0$), Area Y ($B=300, C=100 \to \text{BCR}=3{,}0$), Area Z ($B=250, C=250 \to \text{BCR}=1{,}0$). Urutan tepat: Y $\to$ X $\to$ Z [S4]. Latihan: hitung BCR Area W bila $B=360$ dan $C=150$ (jawaban: $2{,}4$).</p>
+  <h4>Batas cakupan</h4>
+  <p>Tidak membahas <em>capital rationing</em> keuangan lanjutan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pendalaman: integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan dengan pakem interval pantau lebih pendek dari interval P-F; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan secara tepat dalam rangkaian pendalaman: integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan dalam pendalaman: integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan</li>
-    <li>Kerangka: ultrasonik menangkap kebocoran dan bantalan kurang pelumas; dimensi hitung terkait: interval pantau lebih pendek dari interval P-F</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan dipahami mengikuti pakem kelompok Perawatan Prediktif dan Condition Monitoring — ISO 17359 memberi kerangka program pemantauan kondisi. Unsur istilah yang menyusunnya (integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan) diurai lebih dulu, sebab kekeliruan pada pendalaman: integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan bertumpu pada pakem kelompok ini: interval pantau lebih pendek dari interval P-F. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan diambil kasus yang memuat integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan, lalu integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan dikerjakan mengikuti pakem emisi akustik dan analisis arus motor melengkapi rute PdM sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan" sebagai bekal masuk; tanpa bekal itu, integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pendalaman: integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan dengan pakem analisis oli membaca partikel aus dan degradasi pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan secara tepat dalam rangkaian pendalaman: integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan dalam pendalaman: integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan</li>
-    <li>Kerangka: ISO 17359 memberi kerangka program pemantauan kondisi; kerangka kerja terkait: ultrasonik menangkap kebocoran dan bantalan kurang pelumas</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan dipahami mengikuti pakem kelompok Perawatan Prediktif dan Condition Monitoring — ISO 17359 memberi kerangka program pemantauan kondisi. Unsur istilah yang menyusunnya (integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan) diurai lebih dulu, sebab kekeliruan pada pendalaman: integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan bertumpu pada pakem kelompok ini: analisis getaran untuk bantalan, roda gigi, pompa, motor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan diambil kasus yang memuat integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan, lalu integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan dikerjakan mengikuti pakem analisis oli membaca partikel aus dan degradasi pelumas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan" sebagai bekal masuk; tanpa bekal itu, integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pendalaman: integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan dengan pakem termografi inframerah menemukan sambungan listrik panas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan ROI Bab 5 ke peta jalan.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan, kekeliruan khas pembaca adalah tertukar antara integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memilih urutan ekspansi berdasarkan area yang manajernya paling keras meminta.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan</h3></summary>
-
+  <summary><h3>C. Model Pendanaan Mandiri (Self-Funding Roadmap)</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan penghematan riil tahun lalu untuk membiayai tahap berikutnya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan secara tepat dalam rangkaian pendalaman: integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung arus kas kumulatif ekspansi 3 gelombang [S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan dalam pendalaman: integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan</li>
-    <li>Kerangka: interval pantau lebih pendek dari interval P-F; dimensi hitung terkait: termografi inframerah menemukan sambungan listrik panas</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Dengan strategi <em>self-funding</em>, manajemen tidak perlu mengeluarkan anggaran baru raksasa di Tahun 1 — cukup investasi <em>pilot</em> kecil lalu gulirkan hasil hematnya.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan sebagaimana dirumuskan pakem kelompok Perawatan Prediktif dan Condition Monitoring: ISO 17359 memberi kerangka program pemantauan kondisi. Istilah penyusunnya — integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Sisa dana ekspansi $= B_{\text{bersih\_gel1}} - C_{\text{CAPEX\_gel2}}$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan diringkas oleh pakem kelompok berikut: ultrasonik menangkap kebocoran dan bantalan kurang pelumas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Negosiasikan kesepakatan alokasi kembali (<em>reinvestment</em>) sebagian <em>hard savings</em> ke tim keandalan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan dari awal sampai akhir: rumusan soal, penerapan pakem interval pantau lebih pendek dari interval P-F pada integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Gelombang 1 menghemat Rp 450 jt bersih; dipakai membiayai Gelombang 2 (Rp 300 jt) dan masih menyisakan surplus kas Rp 150 jt [S4]. Latihan: bila hemat Rp 600 jt dan biaya Gelombang 2 Rp 420 jt, berapa surplus kasnya? (jawaban: Rp 180 jt).</p>
+  <h4>Batas cakupan</h4>
+  <p>Tergantung kebijakan anggaran perusahaan masing-masing.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan" sebagai bekal masuk; tanpa bekal itu, integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan scaling plant-wide". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem emisi akustik dan analisis arus motor melengkapi rute PdM; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil integrasi ke program reliability (→ Buku 09 (Rekayasa Terapan sebagai bahan mentahnya.</p>
-
+  <p>Memudahkan persetujuan CFO.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengajukan anggaran 3 tahun sekaligus tanpa bukti bertahap.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Standarisasi Template, SOP, dan Pustaka Antar-Area</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah munculnya pulau-pulau sistem berbeda saat ekspansi membesar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung penghematan waktu <em>onboarding</em> area baru berkat standar baku [S1, S4].</p>
+  <h4>Poin bahasan</h4>
+  <p>Seragamkan penamaan <em>tag</em> (Buku 39), spesifikasi <em>mounting</em> (Buku 40), format <em>Save Sheet</em>, dan kategori kode WO CMMS di seluruh area pabrik.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Efisiensi waktu $= (t_{\text{baru\_tanpa\_tpl}} - t_{\text{dengan\_tpl}}) / t_{\text{baru\_tanpa\_tpl}} \times 100\%$ [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Lakukan tinjauan standar tunggal setiap 12 bulan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Waktu <em>setup</em> area baru turun dari 8 minggu menjadi 3 minggu berkat <em>template</em> ($62{,}5\%$ lebih cepat) [S4]. Latihan: berapa minggu dihemat saat menggelar 4 area baru? (jawaban: $20$ minggu).</p>
+  <h4>Batas cakupan</h4>
+  <p>Mencegah duplikasi administrasi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menopang konsolidasi laporan pabrik.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan setiap area membuat definisi KPI dan format laporan berbeda.</p>
+  </details>
+  <details>
+  <summary><h3>E. Peta Jalan 24 Bulan Plant-Wide</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun jadwal realistis dari <em>pilot</em> hingga cakupan penuh aset Kelas A.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung persentase cakupan aset Kelas A per semester [S4].</p>
+  <h4>Poin bahasan</h4>
+  <p>Target bertahap 24 bulan: Bulan 1–6 (<em>Pilot</em> 20% aset A), Bulan 7–12 (Gelombang 2: 50%), Bulan 13–18 (Gelombang 3: 80%), Bulan 19–24 (Penuntasan: 100% + <em>living review</em>).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Cakupan $= N_{\text{tercakup}} / N_{\text{total\_A}} \times 100\%$ [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Sediakan jeda stabilisasi 2–4 minggu di antara gelombang besar.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dari 100 aset Kelas A, cakupan akhir Tahun 1 adalah 50 aset ($50\%$), naik menjadi 100 aset ($100\%$) di bulan ke-24 [S4]. Latihan: bila terdapat 80 aset Kelas A dan $75\%$ sudah tercakup, berapa aset yang tersisa? (jawaban: $20$ aset).</p>
+  <h4>Batas cakupan</h4>
+  <p>Selaras dengan peta jalan RCM Buku 31.</p>
+  <h4>Keterkaitan</h4>
+  <p>Penutup Bab 13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencanangkan cakupan 100% seluruh pabrik dalam waktu 3 bulan.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 14: Contoh penerapan gagasan scaling plant-wide</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Menghitung ROI PDM: Program Monitoring dari Nol" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Perawatan Prediktif dan Condition Monitoring). Isi bab bergerak melalui pengertian scaling plant-wide dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar scaling plant-wide; Mekanisme scaling plant-wide langkah demi langkah; Penerapan scaling plant-wide pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan scaling plant-wide sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 14: Integrasi Program PdM ke Program Keandalan Terpadu</h2></summary>
+<p><strong>Catatan:</strong> Menyatukan pemantauan kondisi ke dalam RCM, FMEA, perencanaan kerja, dan manajemen aset (→ Buku 09).</p>
   <details>
-  <summary><h3>A. Pengertian scaling plant-wide dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Hubungan PdM dengan RCM dan Pembaruan Strategi PM</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah jadwal <em>time-based PM</em> usang menjadi <em>condition-based</em> berbasis data.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan scaling plant-wide secara tepat dalam rangkaian contoh penerapan gagasan scaling plant-wide. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil scaling plant-wide dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menghitung jam PM tahunan yang berhasil digeser atau dihapus [S1, S3].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian scaling plant-wide dalam contoh penerapan gagasan scaling plant-wide</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: emisi akustik dan analisis arus motor melengkapi rute PdM; kerangka kerja terkait: ISO 17359 memberi kerangka program pemantauan kondisi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Program PdM tidak berdiri sendiri; hasilnya menjadi bahan utama memperbarui tugas <em>Decision Worksheet</em> RCM (Buku 22 &amp; 31) serta memangkas bongkar-pasang rutin berlebihan [S3].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti scaling plant-wide sebagaimana dirumuskan pakem kelompok Perawatan Prediktif dan Condition Monitoring: ultrasonik menangkap kebocoran dan bantalan kurang pelumas. Unsur istilah yang menyusunnya (scaling plant-wide) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan scaling plant-wide umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Penghematan PM $= H_{\text{PM\_lama}} - H_{\text{PM\_baru}}$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur scaling plant-wide diringkas oleh pakem kelompok berikut: termografi inframerah menemukan sambungan listrik panas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi scaling plant-wide pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tinjau daftar PM lama setiap kali 1 aset kritis memiliki histori PdM 12 bulan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus scaling plant-wide dari awal sampai akhir: rumusan soal, penerapan pakem interval pantau lebih pendek dari interval P-F pada scaling plant-wide, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data scaling plant-wide yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang scaling plant-wide dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan scaling plant-wide dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar scaling plant-wide") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Mengganti bongkar bantalan tahunan 12 pompa (24 jam/thn) ke inspeksi vibrasi bulanan (12 jam/thn) menghemat 12 jam/thn bersih [S3]. Latihan: bila 20 jam PM lama diubah menjadi 8 jam tugas PdM, hitung persen penghematannya (jawaban: $60\%$).</p>
+  <h4>Batas cakupan</h4>
+  <p>Metodologi RCM teoretis berada di Buku 22.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, scaling plant-wide meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan scaling plant-wide. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar scaling plant-wide", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem analisis oli membaca partikel aus dan degradasi pelumas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil scaling plant-wide sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar scaling plant-wide</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan scaling plant-wide secara tepat dalam rangkaian contoh penerapan gagasan scaling plant-wide. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok scaling plant-wide tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan scaling plant-wide</li>
-    <li>Pokok hubungan dasar scaling plant-wide pada subbab ini</li>
-    <li>Kerangka: termografi inframerah menemukan sambungan listrik panas; kerangka kerja terkait: analisis oli membaca partikel aus dan degradasi pelumas</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah scaling plant-wide, dibaca persis dalam pakem kelompok Perawatan Prediktif dan Condition Monitoring: emisi akustik dan analisis arus motor melengkapi rute PdM. Pembaca dikenalkan pada kosakata pokoknya — scaling plant-wide — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan scaling plant-wide, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interval pantau lebih pendek dari interval P-F. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks scaling plant-wide.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada scaling plant-wide, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan scaling plant-wide yang memuat scaling plant-wide: diketahui dan ditanyakan ditulis lebih dulu, pakem analisis getaran untuk bantalan, roda gigi, pompa, motor diterapkan pada scaling plant-wide baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada scaling plant-wide diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada scaling plant-wide, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan scaling plant-wide. Ruang subbab sebelumnya ("Pengertian scaling plant-wide dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme scaling plant-wide langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian scaling plant-wide dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, scaling plant-wide kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme scaling plant-wide langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem analisis oli membaca partikel aus dan degradasi pelumas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sinergi menuju keandalan menyeluruh (Buku 09).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada scaling plant-wide ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (interval pantau lebih pendek dari interval P-F); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menjalankan inspeksi PdM baru di atas jadwal PM lama tanpa pernah merasionalisasinya.</p>
   </details>
-
   <details>
-  <summary><h3>C. Mekanisme scaling plant-wide langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Memasukkan Temuan PdM ke Siklus FMEA dan RCA</h3></summary>
+  <p><strong>Catatan:</strong> Memanfaatkan bukti keausan nyata untuk memvalidasi <em>RPN</em> dan mencegah terulangnya masalah.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan scaling plant-wide secara tepat dalam rangkaian contoh penerapan gagasan scaling plant-wide. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok scaling plant-wide tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung persen kegagalan berulang yang ditutup lewat perbaikan akar [S1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme scaling plant-wide langkah demi langkah dalam contoh penerapan gagasan scaling plant-wide</li>
-    <li>Kerangka: emisi akustik dan analisis arus motor melengkapi rute PdM; dimensi hitung terkait: analisis getaran untuk bantalan, roda gigi, pompa, motor</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Jika sebuah pompa terus memicu alarm bantalan setiap 4 bulan, jangan sekadar mengganti bantalan terus-menerus — naikkan kasusnya ke <em>Root Cause Analysis</em> (RCA) untuk mengobati penyebab dasarnya.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah scaling plant-wide, dibaca persis dalam pakem kelompok Perawatan Prediktif dan Condition Monitoring: emisi akustik dan analisis arus motor melengkapi rute PdM. Unsur istilah yang menyusunnya (scaling plant-wide) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan scaling plant-wide umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Tingkat eliminasi <em>bad actor</em> $= N_{\text{selesai\_akar}} / N_{\text{total\_bad\_actor}} \times 100\%$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interval pantau lebih pendek dari interval P-F. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks scaling plant-wide.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada scaling plant-wide, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tetapkan aturan pemicu: $\ge 3$ alarm sejenis dalam 12 bulan pada aset yang sama wajib masuk RCA.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan scaling plant-wide yang memuat scaling plant-wide: diketahui dan ditanyakan ditulis lebih dulu, pakem termografi inframerah menemukan sambungan listrik panas diterapkan pada scaling plant-wide baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada scaling plant-wide diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada scaling plant-wide, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan scaling plant-wide. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar scaling plant-wide") dan subbab berikutnya ("Penerapan scaling plant-wide pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Dari 10 <em>bad actor</em> pompa, 8 tuntas diperbaiki akar penyebabnya (seperti <em>pipe strain</em>/alignment) $\to 80\%$ selesai [S1]. Latihan: bila 9 dari 12 tuntas, berapa persen tingkat penyelesaiannya? (jawaban: $75\%$).</p>
+  <h4>Batas cakupan</h4>
+  <p>Metode FMEA penuh merujuk pada rumpun FMEA (Buku 09/12).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar scaling plant-wide" sebagai bekal masuk; tanpa bekal itu, scaling plant-wide kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan scaling plant-wide pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem analisis oli membaca partikel aus dan degradasi pelumas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mencegah perbaikan berulang (<em>repeat failures</em>).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada scaling plant-wide ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (interval pantau lebih pendek dari interval P-F); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menganggap tim PdM hebat karena berhasil menangkap kerusakan yang sama 5 kali setahun.</p>
   </details>
-
   <details>
-  <summary><h3>D. Penerapan scaling plant-wide pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Menyelaraskan Anggaran PdM dengan Manajemen Aset ISO 55001</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan kontribusi PdM terhadap perpanjangan umur aset dan penundaan <em>CAPEX</em> pengganti.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan scaling plant-wide secara tepat dalam rangkaian contoh penerapan gagasan scaling plant-wide. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai scaling plant-wide — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menghitung nilai penundaan belanja pengganti aset (<em>CAPEX deferral</em>) [S1, S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan scaling plant-wide pada kasus nyata dalam contoh penerapan gagasan scaling plant-wide</li>
-    <li>Kerangka: analisis getaran untuk bantalan, roda gigi, pompa, motor; kerangka kerja terkait: ISO 17359 memberi kerangka program pemantauan kondisi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Bila mesin yang tadinya dijadwalkan ganti baru di tahun ke-10 dapat dioperasikan andal hingga tahun ke-13 berkat pemantauan kondisi ketat, perusahaan menikmati penghematan nilai waktu uang.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah scaling plant-wide, dibaca persis dalam pakem kelompok Perawatan Prediktif dan Condition Monitoring: termografi inframerah menemukan sambungan listrik panas. Pembaca dikenalkan pada kosakata pokoknya — scaling plant-wide — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan scaling plant-wide, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Nilai tunda $\approx C_{\text{ganti}} - C_{\text{ganti}} / (1+r)^{\Delta t}$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: emisi akustik dan analisis arus motor melengkapi rute PdM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks scaling plant-wide.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada scaling plant-wide, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan data kesehatan jangka panjang PdM untuk menyusun prioritas penggantian aset 5 tahunan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan scaling plant-wide yang memuat scaling plant-wide: diketahui dan ditanyakan ditulis lebih dulu, pakem interval pantau lebih pendek dari interval P-F diterapkan pada scaling plant-wide baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada scaling plant-wide diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada scaling plant-wide, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan scaling plant-wide. Ruang subbab sebelumnya ("Mekanisme scaling plant-wide langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model scaling plant-wide") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menunda ganti <em>chiller</em> Rp 1 miliar selama 3 tahun pada diskonto $10\%$ memberi nilai kini penghematan $1.000 - 1.000/1{,}331 \approx \text{Rp } 248{,}7$ jt [S4]. Latihan: hitung nilai tunda Rp 500 jt selama 2 tahun pada $r = 10\%$ (jawaban: $500 - 413{,}2 \approx \text{Rp } 86{,}8$ jt).</p>
+  <h4>Batas cakupan</h4>
+  <p>LCC/TCO aset penuh dibahas di Buku 43.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme scaling plant-wide langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, scaling plant-wide kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model scaling plant-wide", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem ISO 17359 memberi kerangka program pemantauan kondisi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mengaitkan PdM dengan strategi aset jangka panjang.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada scaling plant-wide ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (emisi akustik dan analisis arus motor melengkapi rute PdM); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Hanya mengukur hasil PdM dalam jangka 1 bulan ke depan.</p>
   </details>
-
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model scaling plant-wide</h3></summary>
-
+  <summary><h3>D. Integrasi Alur Kerja PdM ke Rapat Penjadwalan Mingguan</h3></summary>
+  <p><strong>Catatan:</strong> Menjadikan temuan prediktif sebagai input utama rencana kerja minggu depan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan scaling plant-wide secara tepat dalam rangkaian contoh penerapan gagasan scaling plant-wide. Pada akhir subbab, pembaca sanggup membedakan scaling plant-wide dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan scaling plant-wide.</p>
-
+  <p>Pembaca mampu menghitung persen temuan P2 PdM yang berhasil masuk jadwal mingguan [S3].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam contoh penerapan gagasan scaling plant-wide</li>
-    <li>Pokok kegagalan model scaling plant-wide pada subbab ini</li>
-    <li>Kerangka: analisis getaran untuk bantalan, roda gigi, pompa, motor; kerangka kerja terkait: ISO 17359 memberi kerangka program pemantauan kondisi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Pastikan analis PdM mengirim daftar rekomendasi setiap Rabu sebelum jadwal minggu depan dikunci (<em>frozen schedule</em>) pada Kamis siang [S3].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: scaling plant-wide dipahami mengikuti pakem kelompok Perawatan Prediktif dan Condition Monitoring — ultrasonik menangkap kebocoran dan bantalan kurang pelumas. Pembaca dikenalkan pada kosakata pokoknya — scaling plant-wide — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan scaling plant-wide, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Kepatuhan masuk jadwal $= N_{\text{terjadwal}} / N_{\text{rekomendasi\_P2}} \times 100\%$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada scaling plant-wide bertumpu pada pakem kelompok ini: analisis oli membaca partikel aus dan degradasi pelumas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal scaling plant-wide dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Bahas hanya item prioritas dan butuh <em>kitting</em> suku cadang selama 10 menit.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan scaling plant-wide diambil kasus yang memuat scaling plant-wide, lalu scaling plant-wide dikerjakan mengikuti pakem termografi inframerah menemukan sambungan listrik panas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data scaling plant-wide dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga scaling plant-wide harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan scaling plant-wide. Ruang subbab sebelumnya ("Penerapan scaling plant-wide pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang scaling plant-wide") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Dari 15 rekomendasi P2 bulan ini, 14 langsung masuk jadwal mingguan terkunci ($93{,}3\%$) [S3]. Latihan: bila 12 dari 16 masuk jadwal, berapa persen kepatuhannya? (jawaban: $75\%$).</p>
+  <h4>Batas cakupan</h4>
+  <p>Tata kelola <em>planning/scheduling</em> penuh merujuk pada Buku 24.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan scaling plant-wide pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, scaling plant-wide kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang scaling plant-wide", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan scaling plant-wide dengan pakem emisi akustik dan analisis arus motor melengkapi rute PdM; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Jembatan ke eksekusi lapangan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengirim laporan PdM pada hari Jumat sore setelah seluruh jadwal minggu depan terkunci.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang scaling plant-wide</h3></summary>
-
+  <summary><h3>E. Rangkuman Arsitektur Keandalan Terpadu (→ Buku 09)</h3></summary>
+  <p><strong>Catatan:</strong> Menyatukan peran Buku 33, 39, 40, dan 41 ke dalam payung besar rekayasa keandalan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan scaling plant-wide secara tepat dalam rangkaian contoh penerapan gagasan scaling plant-wide. Pada akhir subbab, pembaca sanggup membedakan scaling plant-wide dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan scaling plant-wide.</p>
-
+  <p>Pembaca mampu memetakan alur nilai lengkap dari sensor hingga strategi pabrik.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang scaling plant-wide dalam contoh penerapan gagasan scaling plant-wide</li>
-    <li>Kerangka: termografi inframerah menemukan sambungan listrik panas; dimensi hitung terkait: analisis oli membaca partikel aus dan degradasi pelumas</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Alur utuh: <strong>Instrumen (Buku 40)</strong> $\to$ <strong>Analisis Sinyal (Buku 33)</strong> $\to$ <strong>Alarm &amp; Data (Buku 39)</strong> $\to$ <strong>ROI &amp; Program (Buku 41)</strong> $\to$ <strong>Integrasi Keandalan (Buku 09)</strong>.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah scaling plant-wide, dibaca persis dalam pakem kelompok Perawatan Prediktif dan Condition Monitoring: ultrasonik menangkap kebocoran dan bantalan kurang pelumas. Istilah penyusunnya — scaling plant-wide — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan scaling plant-wide. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Lima pilar terpadu: $100\%$ keterkaitan rantai nilai teknis hingga bisnis.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: analisis getaran untuk bantalan, roda gigi, pompa, motor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks scaling plant-wide.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada scaling plant-wide, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan peta arsitektur ini untuk menyelaraskan KPI antar-departemen pemeliharaan dan produksi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan scaling plant-wide yang memuat scaling plant-wide: diketahui dan ditanyakan ditulis lebih dulu, pakem interval pantau lebih pendek dari interval P-F diterapkan pada scaling plant-wide baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada scaling plant-wide diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada scaling plant-wide, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan scaling plant-wide. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model scaling plant-wide") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Jika 4 dari 5 pilar sudah berjalan sehat, tingkat integrasi program mencapai $80\%$ [S3, S4]. Latihan: bila 3 pilar baru terpasang, berapa persen celah integrasi yang tersisa? (jawaban: $40\%$).</p>
+  <h4>Batas cakupan</h4>
+  <p>Tidak mengulang teori reliabilitas Weibull (rumpun Teknik Keandalan).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model scaling plant-wide" sebagai bekal masuk; tanpa bekal itu, scaling plant-wide kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan scaling plant-wide untuk dipakai pada bab berikutnya, "Studi kasus: di sini business case program PDM pada sistem nyata". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem analisis oli membaca partikel aus dan degradasi pelumas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Navigasi utama ke Buku 09.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memisahkan departemen PdM sebagai menara gading terisolasi dari <em>planner</em> dan RCM.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 15: Studi kasus: di sini business case program PDM pada sistem nyata</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Menghitung ROI PDM: Program Monitoring dari Nol" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Perawatan Prediktif dan Condition Monitoring). Isi bab bergerak melalui pengertian di sini business case program PDM dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar di sini business case program PDM; Bukti, data, dan contoh pendukung di sini business case program PDM; Penerapan di sini business case program PDM pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: di sini business case program PDM pada sistem nyata sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 15: Tata Kelola, Audit Keuangan, dan Transparansi Angka</h2></summary>
+<p><strong>Catatan:</strong> Menjaga kredibilitas klaim penghematan agar lolos tinjauan ketat departemen keuangan.</p>
   <details>
-  <summary><h3>A. Pengertian di sini business case program PDM dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Prinsip Audit Penghematan Bersama Tim Keuangan</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan setiap klaim <em>Save Sheet</em> memiliki verifikasi independen.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini business case program PDM secara tepat dalam rangkaian studi kasus: di sini business case program PDM pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan di sini business case program PDM dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: di sini business case program PDM pada sistem nyata.</p>
-
+  <p>Pembaca mampu menghitung rasio klaim penghematan yang disetujui keuangan [S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian di sini business case program PDM dalam studi kasus: di sini business case program PDM pada sistem nyata</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: ISO 17359 memberi kerangka program pemantauan kondisi; dimensi hitung terkait: ultrasonik menangkap kebocoran dan bantalan kurang pelumas</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Keuangan lebih mudah menyetujui ekspansi jika mereka sendiri yang menandatangani metode perhitungan <em>hard savings</em> dan memverifikasi bukti <em>PO/WO</em>.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: di sini business case program PDM dipahami mengikuti pakem kelompok Perawatan Prediktif dan Condition Monitoring — ISO 17359 memberi kerangka program pemantauan kondisi. Unsur istilah yang menyusunnya (di sini business case program PDM) diurai lebih dulu, sebab kekeliruan pada studi kasus: di sini business case program PDM pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Rasio validasi keuangan $= B_{\text{disetujui}} / B_{\text{diklaim}} \times 100\%$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada di sini business case program PDM bertumpu pada pakem kelompok ini: analisis oli membaca partikel aus dan degradasi pelumas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal di sini business case program PDM dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tetapkan aturan klasifikasi tertulis (apa yang sah dihitung sebagai <em>avoided downtime</em>).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: di sini business case program PDM pada sistem nyata diambil kasus yang memuat di sini business case program PDM, lalu di sini business case program PDM dikerjakan mengikuti pakem termografi inframerah menemukan sambungan listrik panas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data di sini business case program PDM dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga di sini business case program PDM harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: di sini business case program PDM pada sistem nyata. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar di sini business case program PDM") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Dari klaim Rp 500 jt, tim keuangan menyetujui Rp 450 jt ($90\%$ tervalidasi sah) setelah mengoreksi asumsi margin [S4]. Latihan: bila disetujui Rp 320 jt dari Rp 400 jt, hitung rasio validasinya (jawaban: $80\%$).</p>
+  <h4>Batas cakupan</h4>
+  <p>Tidak membahas standar audit akuntansi eksternal.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, di sini business case program PDM meletakkan bekal bagi seluruh rangkaian studi kasus: di sini business case program PDM pada sistem nyata. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar di sini business case program PDM", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan studi kasus: di sini business case program PDM pada sistem nyata dengan pakem interval pantau lebih pendek dari interval P-F; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar di sini business case program PDM</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini business case program PDM secara tepat dalam rangkaian studi kasus: di sini business case program PDM pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan di sini business case program PDM dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: di sini business case program PDM pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam studi kasus: di sini business case program PDM pada sistem nyata</li>
-    <li>Pokok hubungan dasar di sini business case program PDM pada subbab ini</li>
-    <li>Kerangka: analisis oli membaca partikel aus dan degradasi pelumas; dimensi hitung terkait: emisi akustik dan analisis arus motor melengkapi rute PdM</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti di sini business case program PDM sebagaimana dirumuskan pakem kelompok Perawatan Prediktif dan Condition Monitoring: ISO 17359 memberi kerangka program pemantauan kondisi. Pembaca dikenalkan pada kosakata pokoknya — di sini business case program PDM — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: di sini business case program PDM pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur di sini business case program PDM diringkas oleh pakem kelompok berikut: termografi inframerah menemukan sambungan listrik panas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi di sini business case program PDM pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus di sini business case program PDM dari awal sampai akhir: rumusan soal, penerapan pakem interval pantau lebih pendek dari interval P-F pada di sini business case program PDM, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data di sini business case program PDM yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang di sini business case program PDM dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: di sini business case program PDM pada sistem nyata. Ruang subbab sebelumnya ("Pengertian di sini business case program PDM dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung di sini business case program PDM") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian di sini business case program PDM dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, di sini business case program PDM kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung di sini business case program PDM", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem emisi akustik dan analisis arus motor melengkapi rute PdM; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil di sini business case program PDM sebagai bahan mentahnya.</p>
-
+  <p>Menjaga kredibilitas jangka panjang.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada di sini business case program PDM rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: di sini business case program PDM pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem termografi inframerah menemukan sambungan listrik panas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menerbitkan laporan ROI internal tanpa pernah mengundang perwakilan keuangan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung di sini business case program PDM</h3></summary>
-
+  <summary><h3>B. Membedakan Hard Savings, Cost Avoidance, dan Soft Benefits</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah perdebatan definisi dengan memberi label jelas di setiap baris laporan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini business case program PDM secara tepat dalam rangkaian studi kasus: di sini business case program PDM pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai di sini business case program PDM — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu mengklasifikasikan 3 kategori manfaat dalam satu tabel proposal [S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam studi kasus: di sini business case program PDM pada sistem nyata</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung di sini business case program PDM pada subbab ini</li>
-    <li>Kerangka: ultrasonik menangkap kebocoran dan bantalan kurang pelumas; kerangka kerja terkait: emisi akustik dan analisis arus motor melengkapi rute PdM</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p><strong>Hard savings:</strong> penurunan anggaran kas riil (misal lembur &amp; ekspres turun); <strong>Cost avoidance:</strong> kerugian besar yang dicegah (misal <em>downtime</em> dicegah); <strong>Soft benefits:</strong> peningkatan moral &amp; keamanan kerja.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah di sini business case program PDM, dibaca persis dalam pakem kelompok Perawatan Prediktif dan Condition Monitoring: ISO 17359 memberi kerangka program pemantauan kondisi. Unsur istilah yang menyusunnya (di sini business case program PDM) diurai lebih dulu, sebab kekeliruan pada studi kasus: di sini business case program PDM pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Porsi <em>Hard + Avoidance</em> $= (B_{\text{hard}} + B_{\text{avoid}}) / B_{\text{total}} \times 100\%$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ultrasonik menangkap kebocoran dan bantalan kurang pelumas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks di sini business case program PDM.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada di sini business case program PDM, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pastikan proyek tetap layak (<em>payback</em> $&lt;24$ bulan) hanya dari kombinasi <em>Hard + Avoidance</em>.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: di sini business case program PDM pada sistem nyata yang memuat di sini business case program PDM: diketahui dan ditanyakan ditulis lebih dulu, pakem termografi inframerah menemukan sambungan listrik panas diterapkan pada di sini business case program PDM baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada di sini business case program PDM diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada di sini business case program PDM, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: di sini business case program PDM pada sistem nyata. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar di sini business case program PDM") dan subbab berikutnya ("Penerapan di sini business case program PDM pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Proposal Rp 600 jt terdiri dari Rp 180 jt <em>hard</em> ($30\%$), Rp 360 jt <em>avoidance</em> ($60\%$), dan Rp 60 jt <em>soft</em> ($10\%$) [S4]. Latihan: hitung total rupiah untuk porsi <em>Hard + Avoidance</em> (jawaban: Rp 540 jt $= 90\%$).</p>
+  <h4>Batas cakupan</h4>
+  <p>Kebijakan pembukuan laba/rugi berada di ranah keuangan perusahaan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar di sini business case program PDM" sebagai bekal masuk; tanpa bekal itu, di sini business case program PDM kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan di sini business case program PDM pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem analisis getaran untuk bantalan, roda gigi, pompa, motor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan di sini business case program PDM pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini business case program PDM secara tepat dalam rangkaian studi kasus: di sini business case program PDM pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok di sini business case program PDM tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan di sini business case program PDM pada kasus nyata dalam studi kasus: di sini business case program PDM pada sistem nyata</li>
-    <li>Kerangka: ISO 17359 memberi kerangka program pemantauan kondisi; dimensi hitung terkait: emisi akustik dan analisis arus motor melengkapi rute PdM</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti di sini business case program PDM sebagaimana dirumuskan pakem kelompok Perawatan Prediktif dan Condition Monitoring: ISO 17359 memberi kerangka program pemantauan kondisi. Unsur istilah yang menyusunnya (di sini business case program PDM) diurai lebih dulu, sebab kekeliruan pada studi kasus: di sini business case program PDM pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur di sini business case program PDM diringkas oleh pakem kelompok berikut: ultrasonik menangkap kebocoran dan bantalan kurang pelumas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi di sini business case program PDM pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus di sini business case program PDM dari awal sampai akhir: rumusan soal, penerapan pakem analisis oli membaca partikel aus dan degradasi pelumas pada di sini business case program PDM, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data di sini business case program PDM yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang di sini business case program PDM dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: di sini business case program PDM pada sistem nyata. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung di sini business case program PDM") dan subbab berikutnya ("Salah tafsir yang lazim mengenai di sini business case program PDM") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung di sini business case program PDM" sebagai bekal masuk; tanpa bekal itu, di sini business case program PDM kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai di sini business case program PDM", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem interval pantau lebih pendek dari interval P-F; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil di sini business case program PDM sebagai bahan mentahnya.</p>
-
+  <p>Standar transparansi Bab 17.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada di sini business case program PDM rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: di sini business case program PDM pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ultrasonik menangkap kebocoran dan bantalan kurang pelumas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mencampur manfaat <em>soft</em> sebagai kas tunai dalam rumus NPV.</p>
   </details>
-
   <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai di sini business case program PDM</h3></summary>
-
+  <summary><h3>C. Menghindari Double Counting Antar-Inisiatif Pabrik</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan satu penurunan <em>downtime</em> tidak diklaim ganda oleh tim PdM, RCM, dan Produksi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini business case program PDM secara tepat dalam rangkaian studi kasus: di sini business case program PDM pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai di sini business case program PDM — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu membagi atribusi penghematan secara adil saat dua program bekerja bersama [S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai di sini business case program PDM dalam studi kasus: di sini business case program PDM pada sistem nyata</li>
-    <li>Kerangka: ultrasonik menangkap kebocoran dan bantalan kurang pelumas; dimensi hitung terkait: emisi akustik dan analisis arus motor melengkapi rute PdM</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Jika sebuah pompa diselamatkan lewat kolaborasi analisis PdM (Buku 41) dan penjadwalan <em>kitting</em> baru (Buku 31), sepakati bobot atribusi (misal 50/50) agar total laporan pabrik tetap jujur.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah di sini business case program PDM, dibaca persis dalam pakem kelompok Perawatan Prediktif dan Condition Monitoring: ISO 17359 memberi kerangka program pemantauan kondisi. Istilah penyusunnya — di sini business case program PDM — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: di sini business case program PDM pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Total atribusi $= \sum w_i = 100\%$ (tidak boleh melebihi $100\%$) [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: analisis getaran untuk bantalan, roda gigi, pompa, motor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks di sini business case program PDM.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada di sini business case program PDM, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan 1 <em>master savings register</em> bersama seluruh departemen operasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: di sini business case program PDM pada sistem nyata yang memuat di sini business case program PDM: diketahui dan ditanyakan ditulis lebih dulu, pakem ultrasonik menangkap kebocoran dan bantalan kurang pelumas diterapkan pada di sini business case program PDM baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada di sini business case program PDM diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada di sini business case program PDM, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: di sini business case program PDM pada sistem nyata. Ruang subbab sebelumnya ("Penerapan di sini business case program PDM pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang di sini business case program PDM") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pada penghematan Rp 200 jt hasil kolaborasi PdM ($60\%$) dan <em>planning</em> ($40\%$), PdM mencatat Rp 120 jt dan <em>planning</em> Rp 80 jt [S4]. Latihan: hitung jatah masing-masing jika bobotnya $50\%$ / $50\%$ pada nilai Rp 300 jt (jawaban: masing-masing Rp 150 jt).</p>
+  <h4>Batas cakupan</h4>
+  <p>Mencegah inflasi klaim di tingkat korporasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan di sini business case program PDM pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, di sini business case program PDM kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang di sini business case program PDM", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem termografi inframerah menemukan sambungan listrik panas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Kredibilitas laporan tahunan.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada di sini business case program PDM ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (analisis getaran untuk bantalan, roda gigi, pompa, motor); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menjumlahkan klaim tiga tim berbeda hingga melampaui total anggaran perawatan pabrik.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang di sini business case program PDM</h3></summary>
-
+  <summary><h3>D. Audit Tahunan Asumsi Ekonomi (Margin, Tarif Listrik, Lembur)</h3></summary>
+  <p><strong>Catatan:</strong> Memperbarui parameter rupiah tiap tahun agar model ROI tetap akurat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini business case program PDM secara tepat dalam rangkaian studi kasus: di sini business case program PDM pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan di sini business case program PDM dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: di sini business case program PDM pada sistem nyata.</p>
-
+  <p>Pembaca mampu menghitung ulang nilai <em>downtime</em> saat margin produk berubah [S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang di sini business case program PDM dalam studi kasus: di sini business case program PDM pada sistem nyata</li>
-    <li>Kerangka: analisis oli membaca partikel aus dan degradasi pelumas; dimensi hitung terkait: analisis getaran untuk bantalan, roda gigi, pompa, motor</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Saat harga komoditas atau tarif listrik berubah tajam, rumus <em>baseline</em> tahun lalu menjadi usang. Lakukan penyegaran asumsi setiap awal siklus anggaran tahunan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: di sini business case program PDM dipahami mengikuti pakem kelompok Perawatan Prediktif dan Condition Monitoring — ISO 17359 memberi kerangka program pemantauan kondisi. Pembaca dikenalkan pada kosakata pokoknya — di sini business case program PDM — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: di sini business case program PDM pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Perubahan nilai $= (C_{\text{baru}} - C_{\text{lama}}) / C_{\text{lama}} \times 100\%$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada di sini business case program PDM bertumpu pada pakem kelompok ini: interval pantau lebih pendek dari interval P-F. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal di sini business case program PDM dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Catat tanggal berlaku asumsi di pojok kanan atas <em>spreadsheet</em> ROI.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: di sini business case program PDM pada sistem nyata diambil kasus yang memuat di sini business case program PDM, lalu di sini business case program PDM dikerjakan mengikuti pakem analisis getaran untuk bantalan, roda gigi, pompa, motor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data di sini business case program PDM dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga di sini business case program PDM harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: di sini business case program PDM pada sistem nyata. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai di sini business case program PDM") dan subbab berikutnya ("Sintesis sementara mengenai di sini business case program PDM") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Margin kontribusi naik dari Rp 15 jt/jam ke Rp 18 jt/jam ($+20\%$) sehingga seluruh nilai <em>Save Sheet</em> ikut terkalibrasi [S4]. Latihan: bila tarif listrik naik dari Rp 1.400 ke Rp 1.540/kWh, hitung persen kenaikannya (jawaban: $+10\%$).</p>
+  <h4>Batas cakupan</h4>
+  <p>Tidak membahas prediksi makroekonomi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai di sini business case program PDM" sebagai bekal masuk; tanpa bekal itu, di sini business case program PDM kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai di sini business case program PDM", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan studi kasus: di sini business case program PDM pada sistem nyata dengan pakem ultrasonik menangkap kebocoran dan bantalan kurang pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjaga ketepatan laporan Bab 16.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan tarif lembur 5 tahun lalu dalam proposal hari ini.</p>
   </details>
-
   <details>
-  <summary><h3>G. Sintesis sementara mengenai di sini business case program PDM</h3></summary>
-
+  <summary><h3>E. Pelaporan Tahunan ke Dewan Direksi (Nilai Strategis)</h3></summary>
+  <p><strong>Catatan:</strong> Mengemas hasil 12 bulan ke dalam 1 ringkasan eksekutif tajam.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini business case program PDM secara tepat dalam rangkaian studi kasus: di sini business case program PDM pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok di sini business case program PDM tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu merangkum 4 angka penutup tahun bagi pimpinan puncak [S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai di sini business case program PDM dalam studi kasus: di sini business case program PDM pada sistem nyata</li>
-    <li>Kerangka: analisis getaran untuk bantalan, roda gigi, pompa, motor; dimensi hitung terkait: termografi inframerah menemukan sambungan listrik panas</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Empat angka wajib: (1) total investasi &amp; OPEX riil, (2) total penghematan terverifikasi, (3) ROI/Payback aktual, dan (4) rencana gelombang ekspansi tahun depan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah di sini business case program PDM, dibaca persis dalam pakem kelompok Perawatan Prediktif dan Condition Monitoring: ISO 17359 memberi kerangka program pemantauan kondisi. Pembaca dikenalkan pada kosakata pokoknya — di sini business case program PDM — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: di sini business case program PDM pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Rasio pengembalian aktual $= B_{\text{verifikasi}} / C_{\text{total}}$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: termografi inframerah menemukan sambungan listrik panas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks di sini business case program PDM.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada di sini business case program PDM, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Sertakan 1–2 foto <em>Save Sheet</em> paling ikonik untuk memperkuat daya ingat visual.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: di sini business case program PDM pada sistem nyata yang memuat di sini business case program PDM: diketahui dan ditanyakan ditulis lebih dulu, pakem ultrasonik menangkap kebocoran dan bantalan kurang pelumas diterapkan pada di sini business case program PDM baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada di sini business case program PDM diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada di sini business case program PDM, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: di sini business case program PDM pada sistem nyata. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang di sini business case program PDM") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Investasi + OPEX Rp 600 jt menghasilkan penghematan terverifikasi Rp 1,05 miliar $\to$ rasio $1{,}75\times$ [S4]. Latihan: hitung rasio pengembalian aktual bila biaya Rp 500 jt dan hasil terverifikasi Rp 900 jt (jawaban: $1{,}80\times$).</p>
+  <h4>Batas cakupan</h4>
+  <p>Format dokumen korporat mengikuti panduan internal.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang di sini business case program PDM" sebagai bekal masuk; tanpa bekal itu, di sini business case program PDM kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: di sini business case program PDM pada sistem nyata untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar contoh pabrik semen/kertas/pupuk". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem interval pantau lebih pendek dari interval P-F dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Puncak akuntabilitas program.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyampaikan laporan tahunan setebal 80 halaman tanpa ringkasan 1 halaman.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 16: Pertanyaan terbuka seputar contoh pabrik semen/kertas/pupuk</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Menghitung ROI PDM: Program Monitoring dari Nol" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Perawatan Prediktif dan Condition Monitoring). Isi bab bergerak melalui pengertian contoh pabrik semen/kertas/pupuk dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar contoh pabrik semen/kertas/pupuk; Bukti, data, dan contoh pendukung contoh pabrik semen/kertas/pupuk; Salah tafsir yang lazim mengenai contoh pabrik semen/kertas/pupuk. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar contoh pabrik semen/kertas/pupuk sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 16: Templat Praktis Business Case &amp; Save Sheet</h2></summary>
+<p><strong>Catatan:</strong> Menyediakan 5 templat siap pakai untuk mempercepat penyusunan proposal dan pelacakan manfaat.</p>
   <details>
-  <summary><h3>A. Pengertian contoh pabrik semen/kertas/pupuk dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Templat Kalkulator ROI 1 Halaman (Input–Output)</h3></summary>
+  <p><strong>Catatan:</strong> Memisahkan blok input asumsi dari blok output finansial otomatis.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pabrik semen/kertas/pupuk secara tepat dalam rangkaian pertanyaan terbuka seputar contoh pabrik semen/kertas/pupuk. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh pabrik semen/kertas/pupuk tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu memverifikasi kelengkapan 6 input dasar kalkulator ROI [S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian contoh pabrik semen/kertas/pupuk dalam pertanyaan terbuka seputar contoh pabrik semen/kertas/pupuk</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: ultrasonik menangkap kebocoran dan bantalan kurang pelumas; kerangka kerja terkait: termografi inframerah menemukan sambungan listrik panas</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Enam input: `CAPEX`, `OPEX/thn`, `Jam Downtime/thn`, `Margin/jam`, `Capture Rate %`, dan `Diskonto %`. Output: `Net Benefit`, `Payback`, `NPV`, `BCR`.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh pabrik semen/kertas/pupuk sebagaimana dirumuskan pakem kelompok Perawatan Prediktif dan Condition Monitoring: ISO 17359 memberi kerangka program pemantauan kondisi. Pembaca dikenalkan pada kosakata pokoknya — contoh pabrik semen/kertas/pupuk — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar contoh pabrik semen/kertas/pupuk, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Kelengkapan model $= N_{\text{input\_terisi}} / 6 \times 100\%$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh pabrik semen/kertas/pupuk diringkas oleh pakem kelompok berikut: emisi akustik dan analisis arus motor melengkapi rute PdM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pabrik semen/kertas/pupuk pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Kunci sel rumus output dan tandai sel input dengan warna berbeda agar aman diedit tim.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh pabrik semen/kertas/pupuk dari awal sampai akhir: rumusan soal, penerapan pakem analisis getaran untuk bantalan, roda gigi, pompa, motor pada contoh pabrik semen/kertas/pupuk, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh pabrik semen/kertas/pupuk yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh pabrik semen/kertas/pupuk dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar contoh pabrik semen/kertas/pupuk dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar contoh pabrik semen/kertas/pupuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Seluruh 6 input terisi pada lembar kasus pompa $\to 6/6 = 100\%$ siap dihitung [S4]. Latihan: bila 1 baris (`Capture Rate`) masih kosong, berapa persen kelengkapannya? (jawaban: $83{,}3\%$; belum valid).</p>
+  <h4>Batas cakupan</h4>
+  <p>Bukan perangkat lunak ERP akuntansi.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh pabrik semen/kertas/pupuk meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar contoh pabrik semen/kertas/pupuk. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar contoh pabrik semen/kertas/pupuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem termografi inframerah menemukan sambungan listrik panas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh pabrik semen/kertas/pupuk sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar contoh pabrik semen/kertas/pupuk</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pabrik semen/kertas/pupuk secara tepat dalam rangkaian pertanyaan terbuka seputar contoh pabrik semen/kertas/pupuk. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh pabrik semen/kertas/pupuk — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pertanyaan terbuka seputar contoh pabrik semen/kertas/pupuk</li>
-    <li>Pokok hubungan dasar contoh pabrik semen/kertas/pupuk pada subbab ini</li>
-    <li>Kerangka: termografi inframerah menemukan sambungan listrik panas; kerangka kerja terkait: analisis oli membaca partikel aus dan degradasi pelumas</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh pabrik semen/kertas/pupuk sebagaimana dirumuskan pakem kelompok Perawatan Prediktif dan Condition Monitoring: ISO 17359 memberi kerangka program pemantauan kondisi. Istilah penyusunnya — contoh pabrik semen/kertas/pupuk — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar contoh pabrik semen/kertas/pupuk. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh pabrik semen/kertas/pupuk diringkas oleh pakem kelompok berikut: interval pantau lebih pendek dari interval P-F. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pabrik semen/kertas/pupuk pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh pabrik semen/kertas/pupuk dari awal sampai akhir: rumusan soal, penerapan pakem termografi inframerah menemukan sambungan listrik panas pada contoh pabrik semen/kertas/pupuk, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh pabrik semen/kertas/pupuk yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh pabrik semen/kertas/pupuk dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar contoh pabrik semen/kertas/pupuk. Ruang subbab sebelumnya ("Pengertian contoh pabrik semen/kertas/pupuk dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung contoh pabrik semen/kertas/pupuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian contoh pabrik semen/kertas/pupuk dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, contoh pabrik semen/kertas/pupuk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung contoh pabrik semen/kertas/pupuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem analisis oli membaca partikel aus dan degradasi pelumas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh pabrik semen/kertas/pupuk sebagai bahan mentahnya.</p>
-
+  <p>Aplikasi langsung Bab 5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh pabrik semen/kertas/pupuk rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar contoh pabrik semen/kertas/pupuk. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem interval pantau lebih pendek dari interval P-F, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mencampur angka rumus dan input <em>hardcoded</em> dalam satu sel.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung contoh pabrik semen/kertas/pupuk</h3></summary>
-
+  <summary><h3>B. Templat Save Sheet Penangkapan Kerusakan Dini</h3></summary>
+  <p><strong>Catatan:</strong> Formulir 1 halaman untuk membuktikan nilai setiap temuan lapangan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pabrik semen/kertas/pupuk secara tepat dalam rangkaian pertanyaan terbuka seputar contoh pabrik semen/kertas/pupuk. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh pabrik semen/kertas/pupuk dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menghitung total <em>Save</em> dan memverifikasi tanda tangan silang [S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pertanyaan terbuka seputar contoh pabrik semen/kertas/pupuk</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung contoh pabrik semen/kertas/pupuk pada subbab ini</li>
-    <li>Kerangka: analisis oli membaca partikel aus dan degradasi pelumas; kerangka kerja terkait: emisi akustik dan analisis arus motor melengkapi rute PdM</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Blok wajib: Identitas Aset, Tanggal Temuan &amp; Bukti Spektrum/Foto, Estimasi Biaya Darurat vs Aktual Terencana, Jam Henti Dicegah, Total Rp, dan Tanda Tangan Verifikasi Produksi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh pabrik semen/kertas/pupuk sebagaimana dirumuskan pakem kelompok Perawatan Prediktif dan Condition Monitoring: emisi akustik dan analisis arus motor melengkapi rute PdM. Unsur istilah yang menyusunnya (contoh pabrik semen/kertas/pupuk) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar contoh pabrik semen/kertas/pupuk umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Tingkat verifikasi $= N_{\text{SaveSheet\_ttd}} / N_{\text{total}} \times 100\%$ (target $100\%$) [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh pabrik semen/kertas/pupuk diringkas oleh pakem kelompok berikut: analisis oli membaca partikel aus dan degradasi pelumas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pabrik semen/kertas/pupuk pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Arsipkan secara digital berdasarkan nomor WO CMMS agar mudah diaudit.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh pabrik semen/kertas/pupuk dari awal sampai akhir: rumusan soal, penerapan pakem ultrasonik menangkap kebocoran dan bantalan kurang pelumas pada contoh pabrik semen/kertas/pupuk, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh pabrik semen/kertas/pupuk yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh pabrik semen/kertas/pupuk dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar contoh pabrik semen/kertas/pupuk. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar contoh pabrik semen/kertas/pupuk") dan subbab berikutnya ("Salah tafsir yang lazim mengenai contoh pabrik semen/kertas/pupuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Dari 12 <em>Save Sheet</em> tahun ini, 11 sudah ditandatangani produksi &amp; keuangan ($91{,}7\%$) [S4]. Latihan: bila 8 dari 8 ditandatangani lengkap, berapa persen kepatuhannya? (jawaban: $100\%$).</p>
+  <h4>Batas cakupan</h4>
+  <p>Selaras dengan Bab 6.C.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar contoh pabrik semen/kertas/pupuk" sebagai bekal masuk; tanpa bekal itu, contoh pabrik semen/kertas/pupuk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai contoh pabrik semen/kertas/pupuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem termografi inframerah menemukan sambungan listrik panas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh pabrik semen/kertas/pupuk sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai contoh pabrik semen/kertas/pupuk</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pabrik semen/kertas/pupuk secara tepat dalam rangkaian pertanyaan terbuka seputar contoh pabrik semen/kertas/pupuk. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh pabrik semen/kertas/pupuk — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai contoh pabrik semen/kertas/pupuk dalam pertanyaan terbuka seputar contoh pabrik semen/kertas/pupuk</li>
-    <li>Kerangka: interval pantau lebih pendek dari interval P-F; kerangka kerja terkait: analisis getaran untuk bantalan, roda gigi, pompa, motor</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh pabrik semen/kertas/pupuk, dibaca persis dalam pakem kelompok Perawatan Prediktif dan Condition Monitoring: analisis oli membaca partikel aus dan degradasi pelumas. Pembaca dikenalkan pada kosakata pokoknya — contoh pabrik semen/kertas/pupuk — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar contoh pabrik semen/kertas/pupuk, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ultrasonik menangkap kebocoran dan bantalan kurang pelumas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh pabrik semen/kertas/pupuk.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh pabrik semen/kertas/pupuk, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar contoh pabrik semen/kertas/pupuk yang memuat contoh pabrik semen/kertas/pupuk: diketahui dan ditanyakan ditulis lebih dulu, pakem interval pantau lebih pendek dari interval P-F diterapkan pada contoh pabrik semen/kertas/pupuk baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh pabrik semen/kertas/pupuk diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh pabrik semen/kertas/pupuk, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar contoh pabrik semen/kertas/pupuk. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung contoh pabrik semen/kertas/pupuk") dan subbab berikutnya ("Sintesis sementara mengenai contoh pabrik semen/kertas/pupuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung contoh pabrik semen/kertas/pupuk" sebagai bekal masuk; tanpa bekal itu, contoh pabrik semen/kertas/pupuk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai contoh pabrik semen/kertas/pupuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem analisis getaran untuk bantalan, roda gigi, pompa, motor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bukti fisik tak terbantahkan bagi CFO.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh pabrik semen/kertas/pupuk ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ultrasonik menangkap kebocoran dan bantalan kurang pelumas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menulis <em>Save Sheet</em> tanpa foto kerusakan fisik.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai contoh pabrik semen/kertas/pupuk</h3></summary>
-
+  <summary><h3>C. Templat Piagam Program Pilot PdM (1 Halaman)</h3></summary>
+  <p><strong>Catatan:</strong> Mengunci cakupan, jadwal 6 bulan, sumber daya, dan syarat <em>Go/No-Go</em>.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pabrik semen/kertas/pupuk secara tepat dalam rangkaian pertanyaan terbuka seputar contoh pabrik semen/kertas/pupuk. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh pabrik semen/kertas/pupuk tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu memeriksa kelengkapan 5 blok wajib piagam <em>pilot</em> [S1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai contoh pabrik semen/kertas/pupuk dalam pertanyaan terbuka seputar contoh pabrik semen/kertas/pupuk</li>
-    <li>Kerangka: ultrasonik menangkap kebocoran dan bantalan kurang pelumas; dimensi hitung terkait: analisis oli membaca partikel aus dan degradasi pelumas</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Lima blok: Latar Belakang &amp; Baseline, Daftar Aset Pilot, Jadwal &amp; Tim, Target KPI <em>Go/No-Go</em>, dan Tanda Tangan Sponsor.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh pabrik semen/kertas/pupuk sebagaimana dirumuskan pakem kelompok Perawatan Prediktif dan Condition Monitoring: ultrasonik menangkap kebocoran dan bantalan kurang pelumas. Pembaca dikenalkan pada kosakata pokoknya — contoh pabrik semen/kertas/pupuk — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar contoh pabrik semen/kertas/pupuk, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Kelengkapan $= N_{\text{blok}} / 5 \times 100\%$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh pabrik semen/kertas/pupuk diringkas oleh pakem kelompok berikut: termografi inframerah menemukan sambungan listrik panas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pabrik semen/kertas/pupuk pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Bagikan piagam kepada seluruh operator area <em>pilot</em> saat <em>kick-off</em>.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh pabrik semen/kertas/pupuk dari awal sampai akhir: rumusan soal, penerapan pakem ISO 17359 memberi kerangka program pemantauan kondisi pada contoh pabrik semen/kertas/pupuk, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh pabrik semen/kertas/pupuk yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh pabrik semen/kertas/pupuk dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar contoh pabrik semen/kertas/pupuk dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai contoh pabrik semen/kertas/pupuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Piagam lengkap berisi 5/5 blok ($100\%$) dengan 15 aset target jelas [S1]. Latihan: jika baru 4 blok terisi, berapa persen kelengkapannya? (jawaban: $80\%$).</p>
+  <h4>Batas cakupan</h4>
+  <p>Tidak menggantikan kontrak vendor.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai contoh pabrik semen/kertas/pupuk" sebagai bekal masuk; tanpa bekal itu, contoh pabrik semen/kertas/pupuk kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar contoh pabrik semen/kertas/pupuk untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar KPI program (alarm-to-accident ratio, P–F interval)". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem analisis oli membaca partikel aus dan degradasi pelumas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh pabrik semen/kertas/pupuk sebagai bahan mentahnya.</p>
-
+  <p>Alat pembuka Bab 6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memulai <em>pilot</em> tanpa daftar tertulis kriteria keberhasilan.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Templat Proposal Eksekutif 5 Slide</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun alur presentasi singkat yang langsung menjawab kekhawatiran direksi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memetakan urutan 5 slide keputusan investasi [S4].</p>
+  <h4>Poin bahasan</h4>
+  <p>Slide 1: Masalah &amp; Biaya Reaktif; Slide 2: Solusi &amp; Cakupan Pilot; Slide 3: Struktur CAPEX/OPEX; Slide 4: ROI, Payback, &amp; Sensitivitas; Slide 5: Jadwal &amp; Keputusan yang Diminta.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Durasi ideal presentasi: $10\text{–}15$ menit ($2\text{–}3$ menit per slide) [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Taruh detail teknis spektrum dan spesifikasi sensor di slide lampiran (<em>appendix</em>).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Lima slide padat @2 menit $= 10$ menit paparan, menyisakan 20 menit tanya-jawab dari rapat 30 menit ($66{,}7\%$ waktu diskusi) [S4]. Latihan: berapa menit diskusi tersisa pada rapat 45 menit bila paparan 15 menit? (jawaban: $30$ menit).</p>
+  <h4>Batas cakupan</h4>
+  <p>Tidak membahas teknik desain visual slide penuh.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan presentasi Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membuka presentasi direksi dengan 20 slide sejarah teori getaran.</p>
+  </details>
+  <details>
+  <summary><h3>E. Templat Scorecard Kematangan Program PdM Kuartalan</h3></summary>
+  <p><strong>Catatan:</strong> Alat ukur 10 butir untuk mengecek apakah program terus bertumbuh.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung skor kematangan program dari 10 parameter [S3, S4].</p>
+  <h4>Poin bahasan</h4>
+  <p>Sepuluh butir: <em>Baseline</em>, <em>Route Compliance</em>, <em>DQI</em>, <em>Precision</em>, <em>Catch Rate</em>, <em>Execution Rate</em>, <em>Save Sheet</em>, <em>Staffing Backup</em>, <em>Calibration</em>, dan <em>Executive Review</em>.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Skor $= (\sum \text{Butir Lulus} / 10) \times 100\%$ [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan skor antar-kuartal untuk memastikan tren naik konsisten.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Kuartal 1 lulus 5/10 ($50\%$); Kuartal 4 lulus 9/10 ($90\%$, naik $+40$ poin persen) [S4]. Latihan: bila 8/10 lulus, berapa persen skornya? (jawaban: $80\%$).</p>
+  <h4>Batas cakupan</h4>
+  <p>Rangkuman audit Bab 7 &amp; 15.</p>
+  <h4>Keterkaitan</h4>
+  <p>Pengawal keberlanjutan jangka panjang.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menilai program sudah matang hanya karena sudah berjalan lebih dari setahun.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 17: Pertanyaan terbuka seputar KPI program (alarm-to-accident ratio, P–F interval)</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Menghitung ROI PDM: Program Monitoring dari Nol" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Perawatan Prediktif dan Condition Monitoring). Isi bab bergerak melalui pengertian KPI program (alarm-to-accident ratio, P–F interval) dan kedudukannya dalam bab ini; Batas keabsahan dan kegagalan model KPI program (alarm-to-accident ratio, P–F interval); Salah tafsir yang lazim mengenai KPI program (alarm-to-accident ratio, P–F interval); Sejarah singkat pemahaman tentang KPI program (alarm-to-accident ratio, P–F interval). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar KPI program (alarm-to-accident ratio, P–F interval) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 17: Menyiapkan Presentasi &amp; Menjawab Keberatan Direksi</h2></summary>
+<p><strong>Catatan:</strong> Panduan praktis menghadapi pertanyaan kritis CFO dan Manajer Operasi.</p>
   <details>
-  <summary><h3>A. Pengertian KPI program (alarm-to-accident ratio, P–F interval) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Menjawab: 'Mengapa Tidak Cukup Mengandalkan PM Lama?'</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bukti kegagalan acak (<em>random failures</em>) yang tidak tertangkap jadwal kalender.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan KPI program (alarm-to-accident ratio, P–F interval) secara tepat dalam rangkaian pertanyaan terbuka seputar KPI program (alarm-to-accident ratio, P–F interval). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil KPI program (alarm-to-accident ratio dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menghitung selisih biaya PM lama vs deteksi dini [S2, S3].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian KPI program (alarm-to-accident ratio dalam pertanyaan terbuka seputar KPI program (alarm-to-accident ratio, P–F interval)</li>
-    <li>Pokok p–F interval) pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: ultrasonik menangkap kebocoran dan bantalan kurang pelumas; dimensi hitung terkait: analisis oli membaca partikel aus dan degradasi pelumas</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Tunjukkan data <em>baseline</em>: berapa persen <em>breakdown</em> tahun lalu terjadi pada mesin yang sebenarnya <em>sudah</em> memiliki jadwal PM rutin.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti KPI program (alarm-to-accident ratio, P–F interval) sebagaimana dirumuskan pakem kelompok Perawatan Prediktif dan Condition Monitoring: interval pantau lebih pendek dari interval P-F. Istilah penyusunnya — KPI program (alarm-to-accident ratio; p–F interval) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar KPI program (alarm-to-accident ratio, P–F interval). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pangsa gagal meski di-PM $= N_{\text{gagal\_PM}} / N_{\text{total\_gagal}} \times 100\%$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur KPI program (alarm-to-accident ratio, P–F interval) diringkas oleh pakem kelompok berikut: ISO 17359 memberi kerangka program pemantauan kondisi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi KPI program (alarm-to-accident ratio, P–F interval) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Bawa 2 contoh kasus riil WO pabrik sendiri sebagai pembuktian.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus KPI program (alarm-to-accident ratio dari awal sampai akhir: rumusan soal, penerapan pakem analisis getaran untuk bantalan, roda gigi, pompa, motor pada KPI program (alarm-to-accident ratio, P–F interval), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data KPI program (alarm-to-accident ratio yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang KPI program (alarm-to-accident ratio, P–F interval) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar KPI program (alarm-to-accident ratio, P–F interval). Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model KPI program (alarm-to-accident ratio, P–F interval)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Dari 20 <em>breakdown</em> tahun lalu, 14 terjadi pada mesin yang patuh PM kalender ($70\%$) [S3]. Latihan: bila 9 dari 15 gagal pada mesin ber-PM, hitung persennya (jawaban: $60\%$).</p>
+  <h4>Batas cakupan</h4>
+  <p>Rincian teori pola kegagalan RCM dirujuk ke Buku 22.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, KPI program (alarm-to-accident ratio, P–F interval) meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar KPI program (alarm-to-accident ratio, P–F interval). Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model KPI program (alarm-to-accident ratio, P–F interval)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem ultrasonik menangkap kebocoran dan bantalan kurang pelumas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil KPI program (alarm-to-accident ratio, P–F interval) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model KPI program (alarm-to-accident ratio, P–F interval)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan KPI program (alarm-to-accident ratio, P–F interval) secara tepat dalam rangkaian pertanyaan terbuka seputar KPI program (alarm-to-accident ratio, P–F interval). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok KPI program (alarm-to-accident ratio tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pertanyaan terbuka seputar KPI program (alarm-to-accident ratio, P–F interval)</li>
-    <li>Pokok kegagalan model KPI program (alarm-to-accident ratio pada subbab ini</li>
-    <li>Pokok p–F interval) pada subbab ini</li>
-    <li>Kerangka: termografi inframerah menemukan sambungan listrik panas; dimensi hitung terkait: ISO 17359 memberi kerangka program pemantauan kondisi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah KPI program (alarm-to-accident ratio, P–F interval), dibaca persis dalam pakem kelompok Perawatan Prediktif dan Condition Monitoring: ISO 17359 memberi kerangka program pemantauan kondisi. Unsur istilah yang menyusunnya (KPI program (alarm-to-accident ratio; p–F interval)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar KPI program (alarm-to-accident ratio, P–F interval) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interval pantau lebih pendek dari interval P-F. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks KPI program (alarm-to-accident ratio, P–F interval).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada KPI program (alarm-to-accident ratio, P–F interval), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar KPI program (alarm-to-accident ratio, P–F interval) yang memuat KPI program (alarm-to-accident ratio: diketahui dan ditanyakan ditulis lebih dulu, pakem ultrasonik menangkap kebocoran dan bantalan kurang pelumas diterapkan pada KPI program (alarm-to-accident ratio, P–F interval) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada KPI program (alarm-to-accident ratio diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada KPI program (alarm-to-accident ratio, P–F interval), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar KPI program (alarm-to-accident ratio, P–F interval). Ruang subbab sebelumnya ("Pengertian KPI program (alarm-to-accident ratio, P–F interval) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai KPI program (alarm-to-accident ratio, P–F interval)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian KPI program (alarm-to-accident ratio, P–F interval) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, KPI program (alarm-to-accident ratio, P–F interval) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai KPI program (alarm-to-accident ratio, P–F interval)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem analisis getaran untuk bantalan, roda gigi, pompa, motor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai KPI program (alarm-to-accident ratio, P–F interval)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan KPI program (alarm-to-accident ratio, P–F interval) secara tepat dalam rangkaian pertanyaan terbuka seputar KPI program (alarm-to-accident ratio, P–F interval). Pada akhir subbab, pembaca sanggup membedakan KPI program (alarm-to-accident ratio dari p–F interval) dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar KPI program (alarm-to-accident ratio, P–F interval).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai KPI program (alarm-to-accident ratio dalam pertanyaan terbuka seputar KPI program (alarm-to-accident ratio, P–F interval)</li>
-    <li>Pokok p–F interval) pada subbab ini</li>
-    <li>Kerangka: ISO 17359 memberi kerangka program pemantauan kondisi; dimensi hitung terkait: analisis oli membaca partikel aus dan degradasi pelumas</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: KPI program (alarm-to-accident ratio, P–F interval) dipahami mengikuti pakem kelompok Perawatan Prediktif dan Condition Monitoring — ISO 17359 memberi kerangka program pemantauan kondisi. Pembaca dikenalkan pada kosakata pokoknya — KPI program (alarm-to-accident ratio; p–F interval) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar KPI program (alarm-to-accident ratio, P–F interval), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada KPI program (alarm-to-accident ratio, P–F interval) bertumpu pada pakem kelompok ini: interval pantau lebih pendek dari interval P-F. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal KPI program (alarm-to-accident ratio, P–F interval) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar KPI program (alarm-to-accident ratio, P–F interval) diambil kasus yang memuat KPI program (alarm-to-accident ratio, lalu KPI program (alarm-to-accident ratio, P–F interval) dikerjakan mengikuti pakem emisi akustik dan analisis arus motor melengkapi rute PdM sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data KPI program (alarm-to-accident ratio dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga KPI program (alarm-to-accident ratio, P–F interval) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar KPI program (alarm-to-accident ratio, P–F interval) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model KPI program (alarm-to-accident ratio, P–F interval)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang KPI program (alarm-to-accident ratio, P–F interval)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model KPI program (alarm-to-accident ratio, P–F interval)" sebagai bekal masuk; tanpa bekal itu, KPI program (alarm-to-accident ratio, P–F interval) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang KPI program (alarm-to-accident ratio, P–F interval)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar KPI program (alarm-to-accident ratio, P–F interval) dengan pakem ultrasonik menangkap kebocoran dan bantalan kurang pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjawab keberatan umum operasi.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada KPI program (alarm-to-accident ratio, P–F interval), kekeliruan khas pembaca adalah tertukar antara KPI program (alarm-to-accident ratio dan p–F interval), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Berdebat teoritis tanpa menunjukkan riwayat kegagalan aktual pabrik.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang KPI program (alarm-to-accident ratio, P–F interval)</h3></summary>
-
+  <summary><h3>B. Menjawab: 'Bagaimana Jika Penghematannya Meleset 50%?'</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan skenario konservatif untuk membuktikan margin keamanan investasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan KPI program (alarm-to-accident ratio, P–F interval) secara tepat dalam rangkaian pertanyaan terbuka seputar KPI program (alarm-to-accident ratio, P–F interval). Pada akhir subbab, pembaca sanggup membedakan KPI program (alarm-to-accident ratio dari p–F interval) dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar KPI program (alarm-to-accident ratio, P–F interval).</p>
-
+  <p>Pembaca mampu menghitung <em>payback</em> pada skenario ekstrem $50\%$ manfaat [S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang KPI program (alarm-to-accident ratio dalam pertanyaan terbuka seputar KPI program (alarm-to-accident ratio, P–F interval)</li>
-    <li>Pokok p–F interval) pada subbab ini</li>
-    <li>Kerangka: analisis getaran untuk bantalan, roda gigi, pompa, motor; dimensi hitung terkait: termografi inframerah menemukan sambungan listrik panas</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Jika proyek tetap memiliki <em>payback</em> wajar pada skenario $50\%$ (atau NPV $&gt;0$), risiko kerugian perusahaan sangat kecil.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: KPI program (alarm-to-accident ratio, P–F interval) dipahami mengikuti pakem kelompok Perawatan Prediktif dan Condition Monitoring — interval pantau lebih pendek dari interval P-F. Unsur istilah yang menyusunnya (KPI program (alarm-to-accident ratio; p–F interval)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar KPI program (alarm-to-accident ratio, P–F interval) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>$\text{Payback}_{50\%} = C_{\text{CAPEX}} / (0{,}5 B_{\text{kotor}} - C_{\text{OPEX}}) \times 12$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada KPI program (alarm-to-accident ratio, P–F interval) bertumpu pada pakem kelompok ini: ISO 17359 memberi kerangka program pemantauan kondisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal KPI program (alarm-to-accident ratio, P–F interval) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Sertakan baris uji sensitivitas $50\%$ secara proaktif di Slide 4 sebelum ditanya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar KPI program (alarm-to-accident ratio, P–F interval) diambil kasus yang memuat KPI program (alarm-to-accident ratio, lalu KPI program (alarm-to-accident ratio, P–F interval) dikerjakan mengikuti pakem termografi inframerah menemukan sambungan listrik panas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data KPI program (alarm-to-accident ratio dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga KPI program (alarm-to-accident ratio, P–F interval) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar KPI program (alarm-to-accident ratio, P–F interval). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai KPI program (alarm-to-accident ratio, P–F interval)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam KPI program (alarm-to-accident ratio, P–F interval)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>CAPEX Rp 300 jt, manfaat dasar Rp 500 jt, OPEX Rp 100 jt: pada $50\%$ manfaat (Rp 250 jt), bersih $= 150$ jt/thn $\to$ <em>payback</em> $= 24$ bulan (masih aman) [S4]. Latihan: hitung <em>payback</em> bila CAPEX Rp 240 jt, $50\%$ manfaat Rp 200 jt, OPEX Rp 80 jt (jawaban: $24$ bulan).</p>
+  <h4>Batas cakupan</h4>
+  <p>Pelengkap analisis sensitivitas Bab 5.E.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai KPI program (alarm-to-accident ratio, P–F interval)" sebagai bekal masuk; tanpa bekal itu, KPI program (alarm-to-accident ratio, P–F interval) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam KPI program (alarm-to-accident ratio, P–F interval)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar KPI program (alarm-to-accident ratio, P–F interval) dengan pakem emisi akustik dan analisis arus motor melengkapi rute PdM; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjawab keberatan utama CFO.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Bersikap defensif ketika keuangan menguji asumsi bawah.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam KPI program (alarm-to-accident ratio, P–F interval)</h3></summary>
-
+  <summary><h3>C. Menjawab: 'Kami Tidak Punya Waktu dan Orang Tambahan'</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan opsi mulai kecil atau <em>hybrid outsource</em> untuk mengurangi beban awal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan KPI program (alarm-to-accident ratio, P–F interval) secara tepat dalam rangkaian pertanyaan terbuka seputar KPI program (alarm-to-accident ratio, P–F interval). Pada akhir subbab, pembaca sanggup membedakan KPI program (alarm-to-accident ratio dari p–F interval) dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar KPI program (alarm-to-accident ratio, P–F interval).</p>
-
+  <p>Pembaca mampu menghitung jam kerja bersih yang dihemat setelah lembur darurat turun [S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam KPI program (alarm-to-accident ratio dalam pertanyaan terbuka seputar KPI program (alarm-to-accident ratio, P–F interval)</li>
-    <li>Pokok p–F interval) pada subbab ini</li>
-    <li>Kerangka: analisis getaran untuk bantalan, roda gigi, pompa, motor; kerangka kerja terkait: emisi akustik dan analisis arus motor melengkapi rute PdM</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Program PdM justru <em>membebaskan</em> jam kerja tim dalam jangka menengah dengan memangkas lembur darurat akhir pekan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti KPI program (alarm-to-accident ratio, P–F interval) sebagaimana dirumuskan pakem kelompok Perawatan Prediktif dan Condition Monitoring: ISO 17359 memberi kerangka program pemantauan kondisi. Pembaca dikenalkan pada kosakata pokoknya — KPI program (alarm-to-accident ratio; p–F interval) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar KPI program (alarm-to-accident ratio, P–F interval), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Neraca jam $= H_{\text{hemat\_lembur}} - H_{\text{rute\_baru}}$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur KPI program (alarm-to-accident ratio, P–F interval) diringkas oleh pakem kelompok berikut: interval pantau lebih pendek dari interval P-F. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi KPI program (alarm-to-accident ratio, P–F interval) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tawarkan opsi kontrak jasa 6 bulan selama masa <em>pilot</em> bila staf internal sangat penuh.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus KPI program (alarm-to-accident ratio dari awal sampai akhir: rumusan soal, penerapan pakem analisis oli membaca partikel aus dan degradasi pelumas pada KPI program (alarm-to-accident ratio, P–F interval), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data KPI program (alarm-to-accident ratio yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang KPI program (alarm-to-accident ratio, P–F interval) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar KPI program (alarm-to-accident ratio, P–F interval). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang KPI program (alarm-to-accident ratio, P–F interval)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Rute baru butuh $20\text{ jam/bln}$, namun lembur darurat turun $35\text{ jam/bln}$ $\to$ surplus bersih $+15\text{ jam/bln}$ [S4]. Latihan: hitung neraca jam bila rute butuh 16 jam/bln dan lembur turun 28 jam/bln (jawaban: $+12$ jam/bln).</p>
+  <h4>Batas cakupan</h4>
+  <p>Terhubung dengan opsi <em>in-house/outsource</em> Bab 4.C.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang KPI program (alarm-to-accident ratio, P–F interval)" sebagai bekal masuk; tanpa bekal itu, KPI program (alarm-to-accident ratio, P–F interval) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar KPI program (alarm-to-accident ratio, P–F interval) untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada business case PDM: justifikasi ekonomi (avoided downtime". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem ultrasonik menangkap kebocoran dan bantalan kurang pelumas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil KPI program (alarm-to-accident ratio, P–F interval) sebagai bahan mentahnya.</p>
-
+  <p>Menjawab keberatan supervisor lapangan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksa tim sibuk menambah beban 40 jam/minggu tanpa melepas tugas lama.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Menjawab: 'Teknisi Kami Tidak Memahami Analisis Getaran'</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan kurikulum bertahap dan dukungan perangkat lunak modern.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung waktu yang dibutuhkan untuk mencapai kemandirian rute dasar [S4].</p>
+  <h4>Poin bahasan</h4>
+  <p>Untuk tahap awal, teknisi cukup belajar cara <em>mounting</em> benar dan mengambil rute (pelatihan 2–3 hari), sementara analisis spektrum kompleks dapat dibantu vendor atau mentor.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rasio waktu mandiri $= t_{\text{latih\_awal}} / t_{\text{pilot\_total}} \times 100\%$ [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tekankan bahwa teknologi saat ini sudah menyediakan peringatan warna sederhana bagi operator.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pelatihan dasar 3 hari ($0{,}6$ minggu) dari <em>pilot</em> 24 minggu hanya $2{,}5\%$ total jadwal [S4]. Latihan: berapa persen porsi pelatihan 5 hari terhadap proyek 20 minggu (100 hari kerja)? (jawaban: $5\%$).</p>
+  <h4>Batas cakupan</h4>
+  <p>Terkait matriks kompetensi Bab 8.C.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menurunkan kecemasan perubahan teknologi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengharapkan seluruh kru menjadi spesialis FFT dalam satu minggu.</p>
+  </details>
+  <details>
+  <summary><h3>E. Mengubah 'Ya' Menjadi Tanggal Mulai Konkret</h3></summary>
+  <p><strong>Catatan:</strong> Menutup rapat dengan 3 tindakan langsung minggu pertama.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun daftar 3 langkah <em>kick-off</em> ber-PIC dan bertenggat [S1].</p>
+  <h4>Poin bahasan</h4>
+  <p>Jangan meninggalkan ruang rapat hanya dengan ucapan 'nanti kita kaji': sepakati (1) tanggal penunjukan PIC <em>pilot</em>, (2) batas waktu tarik data <em>baseline</em>, dan (3) tanggal rapat tinjauan pertama.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kesiapan <em>kick-off</em> $= N_{\text{tindak\_jelas}} / 3 \times 100\%$ [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kirim ringkasan keputusan rapat dalam waktu 24 jam ke seluruh peserta.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika ketiga keputusan memiliki tanggal dan nama PIC resmi ($3/3 = 100\%$), proyek langsung berjalan [S1]. Latihan: bila baru 2 dari 3 ditetapkan tanggalnya, berapa persen kesiapannya? (jawaban: $66{,}7\%$).</p>
+  <h4>Batas cakupan</h4>
+  <p>Tidak membahas <em>meeting facilitation</em> umum.</p>
+  <h4>Keterkaitan</h4>
+  <p>Langkah penutup pengajuan anggaran.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengakhiri presentasi tanpa meminta keputusan jadwal konkret.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 18: Parameter penentu dan sensitivitasnya pada business case PDM: justifikasi ekonomi (avoided downtime</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Menghitung ROI PDM: Program Monitoring dari Nol" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Perawatan Prediktif dan Condition Monitoring). Isi bab bergerak melalui pengertian business case PDM: justifikasi ekonomi (avoided downtime dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar business case PDM: justifikasi ekonomi (avoided downtime; Mekanisme business case PDM: justifikasi ekonomi (avoided downtime langkah demi langkah; Penerapan business case PDM: justifikasi ekonomi (avoided downtime pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada business case PDM: justifikasi ekonomi (avoided downtime sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 18: Sintesis, Peta Jalan 12 Bulan, dan Rujukan Kunci</h2></summary>
+<p><strong>Catatan:</strong> Merangkum langkah membangun program PdM bernilai tinggi dari nol hingga mapan.</p>
   <details>
-  <summary><h3>A. Pengertian business case PDM: justifikasi ekonomi (avoided downtime dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Checklist 7 Langkah Membangun Program dari Nol</h3></summary>
+  <p><strong>Catatan:</strong> Menyatukan urutan seluruh buku dalam satu panduan saku.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan business case PDM: justifikasi ekonomi (avoided downtime secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada business case PDM: justifikasi ekonomi (avoided downtime. Pada akhir subbab, pembaca sanggup membedakan business case PDM: justifikasi ekonomi (avoided downtime dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada business case PDM: justifikasi ekonomi (avoided downtime.</p>
-
+  <p>Pembaca mampu memantau kemajuan program dari langkah 1 hingga 7 [S1, S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian business case PDM: justifikasi ekonomi (avoided downtime dalam parameter penentu dan sensitivitasnya pada business case PDM: justifikasi ekonomi (avoided downtime</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: ultrasonik menangkap kebocoran dan bantalan kurang pelumas; dimensi hitung terkait: ISO 17359 memberi kerangka program pemantauan kondisi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Tujuh langkah: (1) kunci <em>baseline</em> &amp; biaya <em>downtime</em>, (2) pilih <em>pilot</em> 10–25 aset, (3) susun <em>business case</em> konservatif, (4) pilih alat tepat (Buku 40), (5) atur alarm sehat (Buku 39), (6) eksekusi &amp; catat <em>Save Sheet</em>, (7) evaluasi <em>Go/No-Go</em> &amp; <em>scaling</em>.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti business case PDM: justifikasi ekonomi (avoided downtime sebagaimana dirumuskan pakem kelompok Perawatan Prediktif dan Condition Monitoring: ISO 17359 memberi kerangka program pemantauan kondisi. Pembaca dikenalkan pada kosakata pokoknya — business case PDM: justifikasi ekonomi (avoided downtime — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada business case PDM: justifikasi ekonomi (avoided downtime, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Progres program $= N_{\text{langkah\_tuntas}} / 7 \times 100\%$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur business case PDM: justifikasi ekonomi (avoided downtime diringkas oleh pakem kelompok berikut: analisis getaran untuk bantalan, roda gigi, pompa, motor. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi business case PDM: justifikasi ekonomi (avoided downtime pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Jangan melompati langkah 1 dan 2 walau didesak segera membeli sensor.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus business case PDM: justifikasi ekonomi (avoided downtime dari awal sampai akhir: rumusan soal, penerapan pakem ultrasonik menangkap kebocoran dan bantalan kurang pelumas pada business case PDM: justifikasi ekonomi (avoided downtime, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data business case PDM: justifikasi ekonomi (avoided downtime yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang business case PDM: justifikasi ekonomi (avoided downtime dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada business case PDM: justifikasi ekonomi (avoided downtime. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar business case PDM: justifikasi ekonomi (avoided downtime") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tim yang sudah menuntaskan 5 langkah pertama berada di progres $5/7 \approx 71{,}4\%$ [S1]. Latihan: bila 6 langkah selesai, berapa persen progresnya? (jawaban: $85{,}7\%$).</p>
+  <h4>Batas cakupan</h4>
+  <p>Rangkuman eksekutif seluruh buku.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, business case PDM: justifikasi ekonomi (avoided downtime meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada business case PDM: justifikasi ekonomi (avoided downtime. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar business case PDM: justifikasi ekonomi (avoided downtime", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem emisi akustik dan analisis arus motor melengkapi rute PdM; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil business case PDM: justifikasi ekonomi (avoided downtime sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar business case PDM: justifikasi ekonomi (avoided downtime</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan business case PDM: justifikasi ekonomi (avoided downtime secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada business case PDM: justifikasi ekonomi (avoided downtime. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai business case PDM: justifikasi ekonomi (avoided downtime — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam parameter penentu dan sensitivitasnya pada business case PDM: justifikasi ekonomi (avoided downtime</li>
-    <li>Pokok hubungan dasar business case PDM: justifikasi ekonomi (avoided downtime pada subbab ini</li>
-    <li>Kerangka: termografi inframerah menemukan sambungan listrik panas; dimensi hitung terkait: analisis oli membaca partikel aus dan degradasi pelumas</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: business case PDM: justifikasi ekonomi (avoided downtime dipahami mengikuti pakem kelompok Perawatan Prediktif dan Condition Monitoring — ultrasonik menangkap kebocoran dan bantalan kurang pelumas. Unsur istilah yang menyusunnya (business case PDM: justifikasi ekonomi (avoided downtime) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada business case PDM: justifikasi ekonomi (avoided downtime umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada business case PDM: justifikasi ekonomi (avoided downtime bertumpu pada pakem kelompok ini: interval pantau lebih pendek dari interval P-F. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal business case PDM: justifikasi ekonomi (avoided downtime dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada business case PDM: justifikasi ekonomi (avoided downtime diambil kasus yang memuat business case PDM: justifikasi ekonomi (avoided downtime, lalu business case PDM: justifikasi ekonomi (avoided downtime dikerjakan mengikuti pakem analisis getaran untuk bantalan, roda gigi, pompa, motor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data business case PDM: justifikasi ekonomi (avoided downtime dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga business case PDM: justifikasi ekonomi (avoided downtime harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada business case PDM: justifikasi ekonomi (avoided downtime dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian business case PDM: justifikasi ekonomi (avoided downtime dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme business case PDM: justifikasi ekonomi (avoided downtime langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian business case PDM: justifikasi ekonomi (avoided downtime dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, business case PDM: justifikasi ekonomi (avoided downtime kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme business case PDM: justifikasi ekonomi (avoided downtime langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada business case PDM: justifikasi ekonomi (avoided downtime dengan pakem ISO 17359 memberi kerangka program pemantauan kondisi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Penghubung praktis lintas buku CM.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada business case PDM: justifikasi ekonomi (avoided downtime, kekeliruan khas pembaca adalah tertukar antara business case PDM: justifikasi ekonomi (avoided downtime dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memulai dari langkah 4 (beli alat) sebelum langkah 1 (ukur <em>baseline</em>).</p>
   </details>
-
   <details>
-  <summary><h3>C. Mekanisme business case PDM: justifikasi ekonomi (avoided downtime langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Mengawal Disiplin Nilai Jangka Panjang (Tahun 2+)</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga program tetap menghasilkan ROI tinggi setelah antusiasme awal mereda.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan business case PDM: justifikasi ekonomi (avoided downtime secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada business case PDM: justifikasi ekonomi (avoided downtime. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil business case PDM: justifikasi ekonomi (avoided downtime dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menghitung rasio retensi manfaat pada Tahun 2 dibanding Tahun 1 [S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme business case PDM: justifikasi ekonomi (avoided downtime langkah demi langkah dalam parameter penentu dan sensitivitasnya pada business case PDM: justifikasi ekonomi (avoided downtime</li>
-    <li>Kerangka: ISO 17359 memberi kerangka program pemantauan kondisi; kerangka kerja terkait: ultrasonik menangkap kebocoran dan bantalan kurang pelumas</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Lanjutkan audit kuartalan <em>scorecard</em>, pembaruan <em>baseline</em> pasca-<em>overhaul</em>, dan <em>training</em> kader baru agar program tidak jatuh ke fase <em>zombie program</em> (Bab 12).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah business case PDM: justifikasi ekonomi (avoided downtime, dibaca persis dalam pakem kelompok Perawatan Prediktif dan Condition Monitoring: interval pantau lebih pendek dari interval P-F. Pembaca dikenalkan pada kosakata pokoknya — business case PDM: justifikasi ekonomi (avoided downtime — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada business case PDM: justifikasi ekonomi (avoided downtime, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Retensi nilai $= B_{\text{Tahun2}} / B_{\text{Tahun1}} \times 100\%$ (target $\ge 100\%$) [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: emisi akustik dan analisis arus motor melengkapi rute PdM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks business case PDM: justifikasi ekonomi (avoided downtime.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada business case PDM: justifikasi ekonomi (avoided downtime, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Sertakan target KPI keandalan pada evaluasi kinerja tahunan manajer terkait.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada business case PDM: justifikasi ekonomi (avoided downtime yang memuat business case PDM: justifikasi ekonomi (avoided downtime: diketahui dan ditanyakan ditulis lebih dulu, pakem analisis oli membaca partikel aus dan degradasi pelumas diterapkan pada business case PDM: justifikasi ekonomi (avoided downtime baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada business case PDM: justifikasi ekonomi (avoided downtime diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada business case PDM: justifikasi ekonomi (avoided downtime, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada business case PDM: justifikasi ekonomi (avoided downtime. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar business case PDM: justifikasi ekonomi (avoided downtime") dan subbab berikutnya ("Penerapan business case PDM: justifikasi ekonomi (avoided downtime pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bila manfaat terverifikasi naik dari Rp 400 jt (Thn 1) ke Rp 520 jt (Thn 2), retensi nilai $= 130\%$ [S4]. Latihan: hitung retensi nilai jika turun dari Rp 500 jt menjadi Rp 400 jt (jawaban: $80\%$; perlu audit Bab 12).</p>
+  <h4>Batas cakupan</h4>
+  <p>Tidak membahas insentif bonus HR.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar business case PDM: justifikasi ekonomi (avoided downtime" sebagai bekal masuk; tanpa bekal itu, business case PDM: justifikasi ekonomi (avoided downtime kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan business case PDM: justifikasi ekonomi (avoided downtime pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem ISO 17359 memberi kerangka program pemantauan kondisi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjamin kelanggengan program.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada business case PDM: justifikasi ekonomi (avoided downtime ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (emisi akustik dan analisis arus motor melengkapi rute PdM); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Berhenti membuat <em>Save Sheet</em> setelah proyek <em>pilot</em> disetujui.</p>
   </details>
-
   <details>
-  <summary><h3>D. Penerapan business case PDM: justifikasi ekonomi (avoided downtime pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Menyiapkan Langkah Berikutnya dalam Ekosistem Seri</h3></summary>
+  <p><strong>Catatan:</strong> Mengarahkan pembaca ke buku lanjutan sesuai tantangan berikutnya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan business case PDM: justifikasi ekonomi (avoided downtime secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada business case PDM: justifikasi ekonomi (avoided downtime. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil business case PDM: justifikasi ekonomi (avoided downtime dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu memetakan kebutuhan lanjutan ke Buku 09, 17, 22, 33, 39, 40, dan 43.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan business case PDM: justifikasi ekonomi (avoided downtime pada kasus nyata dalam parameter penentu dan sensitivitasnya pada business case PDM: justifikasi ekonomi (avoided downtime</li>
-    <li>Kerangka: termografi inframerah menemukan sambungan listrik panas; dimensi hitung terkait: analisis oli membaca partikel aus dan degradasi pelumas</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Setelah program PdM berjalan stabil: dalami <strong>Buku 09</strong> untuk integrasi keandalan penuh, <strong>Buku 17</strong> untuk biaya kegagalan rinci, <strong>Buku 43</strong> untuk LCC/TCO aset, dan <strong>Buku 59</strong> untuk efisiensi energi pabrik.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: business case PDM: justifikasi ekonomi (avoided downtime dipahami mengikuti pakem kelompok Perawatan Prediktif dan Condition Monitoring — ultrasonik menangkap kebocoran dan bantalan kurang pelumas. Unsur istilah yang menyusunnya (business case PDM: justifikasi ekonomi (avoided downtime) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada business case PDM: justifikasi ekonomi (avoided downtime umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Keterhubungan seri: 7 buku tetangga saling melengkapi ($100\%$ cakupan teknis–ekonomis).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada business case PDM: justifikasi ekonomi (avoided downtime bertumpu pada pakem kelompok ini: analisis getaran untuk bantalan, roda gigi, pompa, motor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal business case PDM: justifikasi ekonomi (avoided downtime dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gunakan peta ini saat menyusun rencana belajar tahunan tim keandalan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada business case PDM: justifikasi ekonomi (avoided downtime diambil kasus yang memuat business case PDM: justifikasi ekonomi (avoided downtime, lalu business case PDM: justifikasi ekonomi (avoided downtime dikerjakan mengikuti pakem analisis oli membaca partikel aus dan degradasi pelumas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data business case PDM: justifikasi ekonomi (avoided downtime dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga business case PDM: justifikasi ekonomi (avoided downtime harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada business case PDM: justifikasi ekonomi (avoided downtime dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme business case PDM: justifikasi ekonomi (avoided downtime langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model business case PDM: justifikasi ekonomi (avoided downtime") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Membagi anggaran belajar Rp 20 jt merata ke 4 topik utama (<em>Buku 33, 39, 40, 41</em>) memberi Rp 5 jt/topik ($25\%$) [S4]. Latihan: bila Rp 24 jt dibagi ke 6 buku, berapa jatah per buku? (jawaban: Rp 4 jt/buku).</p>
+  <h4>Batas cakupan</h4>
+  <p>Menjaga batas cakupan tetap tegas.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme business case PDM: justifikasi ekonomi (avoided downtime langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, business case PDM: justifikasi ekonomi (avoided downtime kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model business case PDM: justifikasi ekonomi (avoided downtime", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada business case PDM: justifikasi ekonomi (avoided downtime dengan pakem termografi inframerah menemukan sambungan listrik panas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Navigasi penutup seri.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada business case PDM: justifikasi ekonomi (avoided downtime, kekeliruan khas pembaca adalah tertukar antara business case PDM: justifikasi ekonomi (avoided downtime dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mencari rumus analisis LCC 20 tahun penuh di buku bisnis <em>pilot</em> PdM.</p>
   </details>
-
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model business case PDM: justifikasi ekonomi (avoided downtime</h3></summary>
-
+  <summary><h3>D. Latihan Penutup: Draf Business Case 15 Menit</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun kerangka angka awal untuk satu sistem terburuk di pabrik Anda.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan business case PDM: justifikasi ekonomi (avoided downtime secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada business case PDM: justifikasi ekonomi (avoided downtime. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil business case PDM: justifikasi ekonomi (avoided downtime dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menghitung <em>payback</em> kasar untuk 1 sistem nyata secara instan [S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada business case PDM: justifikasi ekonomi (avoided downtime</li>
-    <li>Pokok kegagalan model business case PDM: justifikasi ekonomi (avoided downtime pada subbab ini</li>
-    <li>Kerangka: termografi inframerah menemukan sambungan listrik panas; dimensi hitung terkait: analisis oli membaca partikel aus dan degradasi pelumas</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Ambil 1 mesin terburuk: estimasikan jam henti setahun, margin/jam, <em>capture rate</em> $50\%$, serta estimasi CAPEX/OPEX sederhana untuk melihat kelayakan awal sebelum riset mendalam.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: business case PDM: justifikasi ekonomi (avoided downtime dipahami mengikuti pakem kelompok Perawatan Prediktif dan Condition Monitoring — analisis oli membaca partikel aus dan degradasi pelumas. Istilah penyusunnya — business case PDM: justifikasi ekonomi (avoided downtime — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada business case PDM: justifikasi ekonomi (avoided downtime. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$\text{Payback}_{\text{kasar}} = C_{\text{CAPEX}} / (0{,}5 H_{\text{dt}} C_{\text{dt/jam}} - C_{\text{OPEX}}) \times 12$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada business case PDM: justifikasi ekonomi (avoided downtime bertumpu pada pakem kelompok ini: emisi akustik dan analisis arus motor melengkapi rute PdM. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal business case PDM: justifikasi ekonomi (avoided downtime dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Diskusikan draf kasar ini dengan supervisor produksi sebelum mengajukan proposal resmi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada business case PDM: justifikasi ekonomi (avoided downtime diambil kasus yang memuat business case PDM: justifikasi ekonomi (avoided downtime, lalu business case PDM: justifikasi ekonomi (avoided downtime dikerjakan mengikuti pakem termografi inframerah menemukan sambungan listrik panas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data business case PDM: justifikasi ekonomi (avoided downtime dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga business case PDM: justifikasi ekonomi (avoided downtime harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada business case PDM: justifikasi ekonomi (avoided downtime. Ruang subbab sebelumnya ("Penerapan business case PDM: justifikasi ekonomi (avoided downtime pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait business case PDM: justifikasi ekonomi (avoided downtime") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Mesin henti 40 jam/thn @Rp 15 jt/jam ($50\% \to$ Rp 300 jt), OPEX Rp 60 jt, CAPEX Rp 360 jt $\to$ bersih Rp 240 jt/thn $\to$ <em>payback</em> $= 18$ bulan [S4]. Latihan: hitung <em>payback</em> kasar bila CAPEX Rp 240 jt, henti 30 jam @Rp 20 jt ($50\%$), dan OPEX Rp 140 jt (jawaban: Rp 160 jt bersih; <em>payback</em> $= 18$ bulan).</p>
+  <h4>Batas cakupan</h4>
+  <p>Wajib divalidasi keuangan sebelum pengajuan anggaran final.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan business case PDM: justifikasi ekonomi (avoided downtime pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, business case PDM: justifikasi ekonomi (avoided downtime kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait business case PDM: justifikasi ekonomi (avoided downtime", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada business case PDM: justifikasi ekonomi (avoided downtime dengan pakem ISO 17359 memberi kerangka program pemantauan kondisi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Pertanyaan terbuka terkait business case PDM: justifikasi ekonomi (avoided downtime</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan business case PDM: justifikasi ekonomi (avoided downtime secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada business case PDM: justifikasi ekonomi (avoided downtime. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil business case PDM: justifikasi ekonomi (avoided downtime dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait business case PDM: justifikasi ekonomi (avoided downtime dalam parameter penentu dan sensitivitasnya pada business case PDM: justifikasi ekonomi (avoided downtime</li>
-    <li>Kerangka: ISO 17359 memberi kerangka program pemantauan kondisi; kerangka kerja terkait: analisis getaran untuk bantalan, roda gigi, pompa, motor</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti business case PDM: justifikasi ekonomi (avoided downtime sebagaimana dirumuskan pakem kelompok Perawatan Prediktif dan Condition Monitoring: emisi akustik dan analisis arus motor melengkapi rute PdM. Pembaca dikenalkan pada kosakata pokoknya — business case PDM: justifikasi ekonomi (avoided downtime — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada business case PDM: justifikasi ekonomi (avoided downtime, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur business case PDM: justifikasi ekonomi (avoided downtime diringkas oleh pakem kelompok berikut: analisis getaran untuk bantalan, roda gigi, pompa, motor. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi business case PDM: justifikasi ekonomi (avoided downtime pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus business case PDM: justifikasi ekonomi (avoided downtime dari awal sampai akhir: rumusan soal, penerapan pakem analisis oli membaca partikel aus dan degradasi pelumas pada business case PDM: justifikasi ekonomi (avoided downtime, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data business case PDM: justifikasi ekonomi (avoided downtime yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang business case PDM: justifikasi ekonomi (avoided downtime dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada business case PDM: justifikasi ekonomi (avoided downtime. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model business case PDM: justifikasi ekonomi (avoided downtime") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model business case PDM: justifikasi ekonomi (avoided downtime" sebagai bekal masuk; tanpa bekal itu, business case PDM: justifikasi ekonomi (avoided downtime kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada business case PDM: justifikasi ekonomi (avoided downtime untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: menghitung ROI PDM: Program Monitoring dari Nol". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem ISO 17359 memberi kerangka program pemantauan kondisi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil business case PDM: justifikasi ekonomi (avoided downtime sebagai bahan mentahnya.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 19: Sintesis dan pertanyaan terbuka: menghitung ROI PDM: Program Monitoring dari Nol</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Menghitung ROI PDM: Program Monitoring dari Nol" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Perawatan Prediktif dan Condition Monitoring). Isi bab bergerak melalui pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini; Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini; Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini; Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: menghitung ROI PDM: Program Monitoring dari Nol sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: menghitung ROI PDM: Program Monitoring dari Nol. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian sintesis dalam sintesis dan pertanyaan terbuka: menghitung ROI PDM: Program Monitoring dari Nol</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: ultrasonik menangkap kebocoran dan bantalan kurang pelumas; kerangka kerja terkait: ISO 17359 memberi kerangka program pemantauan kondisi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Perawatan Prediktif dan Condition Monitoring: ISO 17359 memberi kerangka program pemantauan kondisi. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: menghitung ROI PDM: Program Monitoring dari Nol, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: termografi inframerah menemukan sambungan listrik panas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: menghitung ROI PDM: Program Monitoring dari Nol yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem analisis oli membaca partikel aus dan degradasi pelumas diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: menghitung ROI PDM: Program Monitoring dari Nol. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: menghitung ROI PDM: Program Monitoring dari Nol. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem ultrasonik menangkap kebocoran dan bantalan kurang pelumas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: menghitung ROI PDM: Program Monitoring dari Nol. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sintesis dan pertanyaan terbuka: menghitung ROI PDM: Program Monitoring dari Nol</li>
-    <li>Pokok kegagalan model sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: analisis oli membaca partikel aus dan degradasi pelumas; dimensi hitung terkait: analisis getaran untuk bantalan, roda gigi, pompa, motor</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Perawatan Prediktif dan Condition Monitoring: ISO 17359 memberi kerangka program pemantauan kondisi. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: menghitung ROI PDM: Program Monitoring dari Nol umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ultrasonik menangkap kebocoran dan bantalan kurang pelumas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: menghitung ROI PDM: Program Monitoring dari Nol yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem emisi akustik dan analisis arus motor melengkapi rute PdM diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: menghitung ROI PDM: Program Monitoring dari Nol dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem interval pantau lebih pendek dari interval P-F dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: menghitung ROI PDM: Program Monitoring dari Nol. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai sintesis dalam sintesis dan pertanyaan terbuka: menghitung ROI PDM: Program Monitoring dari Nol</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: termografi inframerah menemukan sambungan listrik panas; dimensi hitung terkait: interval pantau lebih pendek dari interval P-F</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Perawatan Prediktif dan Condition Monitoring — ISO 17359 memberi kerangka program pemantauan kondisi. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: menghitung ROI PDM: Program Monitoring dari Nol. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: interval pantau lebih pendek dari interval P-F. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: menghitung ROI PDM: Program Monitoring dari Nol diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem ultrasonik menangkap kebocoran dan bantalan kurang pelumas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: menghitung ROI PDM: Program Monitoring dari Nol. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: menghitung ROI PDM: Program Monitoring dari Nol dengan pakem termografi inframerah menemukan sambungan listrik panas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Aksi langsung pasca-membaca buku.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menunda hitungan awal berbulan-bulan sambil menunggu data sempurna.</p>
   </details>
-
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
+  <summary><h3>E. Daftar Rujukan Kunci dan Penutup</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum keempat standar dan buku pegangan primer Buku 41.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: menghitung ROI PDM: Program Monitoring dari Nol. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: menghitung ROI PDM: Program Monitoring dari Nol.</p>
-
+  <p>Pembaca mampu memverifikasi edisi, tahun, dan peran tiap pustaka utama [S1–S4].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan sintesis dalam sintesis dan pertanyaan terbuka: menghitung ROI PDM: Program Monitoring dari Nol</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: analisis getaran untuk bantalan, roda gigi, pompa, motor; kerangka kerja terkait: ISO 17359 memberi kerangka program pemantauan kondisi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Empat rujukan utama: `[S1]` <strong>ISO 17359:2018</strong> (panduan umum penetapan program CM &amp; analisis biaya–manfaat), `[S2]` <strong>Mobley, R. K. (2002)</strong> (<em>An Introduction to Predictive Maintenance</em>, ed. 2, ISBN `978-0-7506-7531-4`), `[S3]` <strong>SMRP Best Practices Metrics &amp; BoK — Pilar 5</strong> (2024, `smrp.org`), dan `[S4]` <strong>ISO 13374-1:2003 / ISO 20816-3:2022</strong> (kerangka data &amp; kriteria evaluasi mesin industri).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Perawatan Prediktif dan Condition Monitoring — ISO 17359 memberi kerangka program pemantauan kondisi. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: menghitung ROI PDM: Program Monitoring dari Nol umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Validitas pustaka primer $= 4/4 = 100\%$ terverifikasi relevan dan aktif.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: analisis getaran untuk bantalan, roda gigi, pompa, motor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gunakan daftar pustaka ini sebagai lampiran resmi pada <em>business case</em> manajemen.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: menghitung ROI PDM: Program Monitoring dari Nol diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem interval pantau lebih pendek dari interval P-F sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: menghitung ROI PDM: Program Monitoring dari Nol. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Dari 4 rujukan primer, 2 adalah standar internasional ISO ($50\%$), 1 buku pegangan klasik ($25\%$), dan 1 kerangka metrik asosiasi ($25\%$) [S1–S4]. Latihan: bila ditambahkan 1 laporan keuangan internal pabrik, berapa persen proporsi sumber eksternal dari total 5 sumber? (jawaban: $4/5 = 80\%$).</p>
+  <h4>Batas cakupan</h4>
+  <p>Penyesuaian aturan pajak &amp; akuntansi merujuk kebijakan negara/perusahaan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: menghitung ROI PDM: Program Monitoring dari Nol dengan pakem termografi inframerah menemukan sambungan listrik panas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menutup keseluruhan Buku 41.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mencantumkan klaim angka ROI tanpa mencantumkan sumber standar atau asumsi dasarnya.</p>
   </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: menghitung ROI PDM: Program Monitoring dari Nol. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: menghitung ROI PDM: Program Monitoring dari Nol.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sintesis dalam sintesis dan pertanyaan terbuka: menghitung ROI PDM: Program Monitoring dari Nol</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: analisis getaran untuk bantalan, roda gigi, pompa, motor; dimensi hitung terkait: emisi akustik dan analisis arus motor melengkapi rute PdM</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Perawatan Prediktif dan Condition Monitoring: ISO 17359 memberi kerangka program pemantauan kondisi. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: menghitung ROI PDM: Program Monitoring dari Nol. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: termografi inframerah menemukan sambungan listrik panas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: menghitung ROI PDM: Program Monitoring dari Nol yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem analisis oli membaca partikel aus dan degradasi pelumas diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: menghitung ROI PDM: Program Monitoring dari Nol. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem analisis getaran untuk bantalan, roda gigi, pompa, motor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: menghitung ROI PDM: Program Monitoring dari Nol. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai sintesis dalam sintesis dan pertanyaan terbuka: menghitung ROI PDM: Program Monitoring dari Nol</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: interval pantau lebih pendek dari interval P-F; kerangka kerja terkait: ultrasonik menangkap kebocoran dan bantalan kurang pelumas</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Perawatan Prediktif dan Condition Monitoring — ISO 17359 memberi kerangka program pemantauan kondisi. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: menghitung ROI PDM: Program Monitoring dari Nol. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: analisis getaran untuk bantalan, roda gigi, pompa, motor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: menghitung ROI PDM: Program Monitoring dari Nol diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem interval pantau lebih pendek dari interval P-F sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: menghitung ROI PDM: Program Monitoring dari Nol. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Perawatan Prediktif dan Condition Monitoring. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: menghitung ROI PDM: Program Monitoring dari Nol dengan pakem analisis oli membaca partikel aus dan degradasi pelumas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
