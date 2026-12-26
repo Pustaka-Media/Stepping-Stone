@@ -115,9 +115,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung pembagian energi berguna (<em>useful heat</em>) vs rugi utama (gas buang, radiasi dinding, air/kondensat).</p>
   <h4>Poin bahasan</h4><p>Input energi: nilai kalor bahan bakar × laju konsumsi + panas masuk udara/bahan baku; Output berguna: reaksi kalsinasi (semen), penguapan air (kertas), pemanasan <em>billet/slab</em> (baja); Rugi dominan: gas buang (<em>flue gas</em>), panas radiasi/konveksi dinding, pendinginan/kebocoran uap; Uji tutup neraca: selisih tak terjelaskan (<em>unaccounted loss</em>) idealnya kecil (< 5–10%).</p>
-  <h4>Definisi &amp; notasi</h4><p><em>Heat balance</em>; <em>useful heat</em>; <em>unaccounted loss</em>.</p>
+  <h4>Definisi &amp; notasi</h4><p>Q_in = total input energi bahan bakar [GJ/jam]; Q_useful = energi diserap proses [GJ/jam]; Q_loss = rugi gas buang + radiasi [GJ/jam]; η_th = Q_useful / Q_in [%].</p>
   <h4>Rumus &amp; prosedur</h4><p>1) Tentukan kotak batas sistem. 2) Jumlahkan input panas total. 3) Hitung porsi panas terpakai dan tiap kelompok kehilangan untuk mendapatkan grafik <em>Sankey</em> sederhana.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: neraca panas <em>reheat furnace</em> baja tua kerap menunjukkan hanya 35–45% panas benar-benar diserap <em>billet</em>, sementara 30–40% terbuang bersama gas buang suhu tinggi — itulah alasan pemulihan panas udara bakar sangat menguntungkan. Latihan: sebutkan satu kerugian terbesar pada sistem <em>dryer</em> pabrik kertas. (Sumber: U.S. DOE Process Heating Guidance &amp; Continental Furnaces Benchmarks (2026); U.S. DOE / AIChE, Pulp and Paper Industry Energy Bandwidth Study).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: furnace menyerap Q_in = 100 GJ/jam, membuang 38 GJ/jam gas buang dan 17 GJ/jam dinding/pintu → Q_useful = 45 GJ/jam (η_th = 45%). Latihan: hitung η_th jika Q_in = 80 GJ/jam dan total rugi = 44 GJ/jam. (Kunci: 45%). (Sumber: U.S. DOE Process Heating Guidance &amp; Continental Furnaces Benchmarks (2026); U.S. DOE / AIChE, Pulp and Paper Industry Energy Bandwidth Study).</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup simulasi termodinamika fluida CFD tiga dimensi.</p>
   <h4>Keterkaitan</h4><p>Digunakan pada diagnosis Bab 3, 7, dan 11.</p>
   <h4>Kesalahan umum</h4><p>Langsung mengusulkan ganti <em>burner</em> tanpa menyusun peta kehilangan panas terlebih dahulu.</p>
@@ -128,9 +128,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menilai efisiensi operasional <em>fan</em> (IDF) melalui kurva laju alir, ΔP, dan metode kontrol (<em>damper</em> vs VFD).</p>
   <h4>Poin bahasan</h4><p>Daya poros kipas: P (kW) = (Q × ΔP) / (η_fan × 1.000); Menutup <em>damper</em> membuang energi gesekan buatan; VFD memotong daya mengikuti pendekatan hukum kubik; Setiap kebocoran udara palsu (<em>false air</em>) memaksa kipas mengisap volume lebih besar pada suhu tinggi; Pengukuran wajib: daya listrik aktual kW, ΔP melintasi kipas, suhu gas, dan bukaan <em>damper</em>.</p>
-  <h4>Definisi &amp; notasi</h4><p>Daya kipas (Q × ΔP); <em>damper throttling</em>; <em>false air</em>.</p>
+  <h4>Definisi &amp; notasi</h4><p>Q = laju alir gas [m³/s]; ΔP = selisih tekanan total kipas [Pa]; η_fan = efisiensi kipas-motor gabungan [desimal]; P = daya [kW] = (Q × ΔP) / (η_fan × 1.000).</p>
   <h4>Rumus &amp; prosedur</h4><p>1) Catat bukaan <em>damper</em> aktual selama seminggu penuh. 2) Bila <em>damper</em> selalu terbuka hanya 50–75%, hitung potensi penghematan jika diganti VFD. 3) Hitung tambahan volume gas akibat <em>false air</em>.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: IDF fan semen yang terus beroperasi dengan bukaan <em>damper</em> 65% membuang puluhan persen daya listrik; kombinasi perbaikan kebocoran dan pemasangan VFD memberi penghematan ganda. Latihan: mengapa perbaikan kebocoran udara palsu di <em>preheater</em> langsung meringankan beban listrik IDF fan? (Sumber: UNIDO (2019), Benchmarking Report Cement Sector &amp; IEA Dry-Process Kiln Benchmarks).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kipas mengalirkan Q = 150 m³/s pada ΔP = 4.200 Pa dengan η_fan = 0,72 → P = (150 × 4.200) / (0,72 × 1.000) = 875 kW. Bila false air dikurangi 10% (Q = 135 m³/s), daya turun ≈ 788 kW sebelum efek kubik. Latihan: hitung daya kipas bila Q = 100 m³/s, ΔP = 3.000 Pa, dan η_fan = 0,75. (Kunci: 400 kW). (Sumber: UNIDO (2019), Benchmarking Report Cement Sector &amp; IEA Dry-Process Kiln Benchmarks).</p>
   <h4>Batas Cakupan</h4><p>Desain aerodinamika sudu kipas di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4><p>Menjadi dasar teknis studi kasus IDF fan semen di Bab 5.</p>
   <h4>Kesalahan umum</h4><p>Hanya mengganti motor ke VFD tanpa menutup titik kebocoran udara palsu yang membebani kipas.</p>
@@ -185,9 +185,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membaca peta rugi panas utama <em>kiln</em> untuk memilih target perbaikan berdampak terbesar.</p>
   <h4>Poin bahasan</h4><p>Gas buang keluar <em>preheater</em> (suhu tinggi): sumber rugi terbesar bila <em>excess air</em> tinggi atau <em>stage</em> kurang efisien; Udara buang <em>clinker cooler</em> (<em>cooler vent air</em>) bila pemulihan panas belum optimal; Radiasi dan konveksi permukaan <em>shell rotary kiln</em> (ditandai <em>hot spot</em> refraktori); Kebocoran udara palsu (<em>false air in-leakage</em>) yang mendinginkan proses dan membebani kipas.</p>
-  <h4>Definisi &amp; notasi</h4><p><em>Clinker cooler</em>; <em>preheater exit gas</em>; radiasi <em>shell</em>; <em>false air</em>.</p>
+  <h4>Definisi &amp; notasi</h4><p>ΔO2 = O2_preheater_exit - O2_kiln_inlet [%]; indikasi false air = (O2_exit - O2_inlet) / (21 - O2_exit) × 100% (aproksimasi pengenceran udara).</p>
   <h4>Rumus &amp; prosedur</h4><p>1) Ukur suhu dan kadar O2 di <em>kiln inlet</em> dan puncak <em>preheater</em>. 2) Lakukan pemindaian inframerah (<em>kiln shell scanner</em>) untuk mencari <em>hot spot</em>. 3) Evaluasi efisiensi pemulihan panas <em>cooler</em> ke udara sekunder/tersier.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: audit menemukan kadar O2 melonjak dari 2,5% di <em>kiln inlet</em> menjadi 6,2% di keluaran <em>preheater</em> — bukti kuat adanya kebocoran <em>false air</em> masif di sambungan <em>seal</em> dan <em>inspection door</em>. Latihan: sebutkan dua kerugian langsung akibat masuknya <em>false air</em> dingin ke menara <em>preheater</em>. (Sumber: EU CLM BREF (Best Available Techniques Reference Document for Cement, Lime and Magnesium Oxide); UNIDO (2019), Benchmarking Report Cement Sector &amp; IEA Dry-Process Kiln Benchmarks).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila O2 naik dari 2,5% di kiln inlet ke 6,2% di keluaran preheater, tambahan pengenceran udara palsu ≈ (6,2 - 2,5) / (21 - 6,2) × 100% = 25% volume udara tambahan! Latihan: hitung aproksimasi % tambahan udara jika O2 naik dari 2,0% ke 5,0%. (Kunci: 18,75%). (Sumber: EU CLM BREF (Best Available Techniques Reference Document for Cement, Lime and Magnesium Oxide); UNIDO (2019), Benchmarking Report Cement Sector &amp; IEA Dry-Process Kiln Benchmarks).</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup desain refraktori metalurgi atau perhitungan kimia klinker <em>C3S/C2S</em>.</p>
   <h4>Keterkaitan</h4><p>Mengarahkan intervensi <em>kiln</em> di Bab 4.</p>
   <h4>Kesalahan umum</h4><p>Menganggap <em>hot spot</em> pada dinding <em>kiln</em> hanya masalah mekanis tanpa menghitung panas yang terbuang.</p>
@@ -281,9 +281,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggunakan pemantauan <em>kiln shell scanner</em> untuk merencanakan perawatan refraktori berbasis efisiensi.</p>
   <h4>Poin bahasan</h4><p><em>Hot spot</em> terjadi saat bata refraktori menipis atau <em>coating</em> rontok; Pada suhu permukaan 350–450°C, rugi panas radiasi naik tajam (sebanding T^4); Pemantauan kontinu mencegah kerusakan baja <em>shell</em> sekaligus mempertahankan suhu proses; Prioritaskan penggantian bata tahan api berkualitas baik pada <em>zone</em> transisi dan bakar.</p>
-  <h4>Definisi &amp; notasi</h4><p><em>Kiln shell scanner</em>; <em>coating</em>; rugi radiasi (T^4).</p>
+  <h4>Definisi &amp; notasi</h4><p>T = suhu absolut permukaan shell [Kelvin, K = °C + 273,15]; hukum Stefan-Boltzmann: rugi radiasi q ∝ T^4 [W/m²].</p>
   <h4>Rumus &amp; prosedur</h4><p>1) Tinjau peta suhu permukaan <em>shell</em> mingguan. 2) Tandai segmen dengan suhu di atas batas normal (misal > 350°C). 3) Hitung perkiraan kehilangan panas ekstra untuk memperkuat jadwal perbaikan saat <em>shutdown</em>.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: menjaga kestabilan <em>coating</em> dan mengganti segmen refraktori yang menipis menurunkan suhu rata-rata permukaan <em>shell</em> 40°C sehingga menghemat panas radiasi sekaligus memperpanjang umur <em>kiln</em>. Latihan: mengapa kehilangan panas radiasi melonjak drastis saat suhu <em>shell</em> naik sedikit? (Sumber: EU CLM BREF (Best Available Techniques Reference Document for Cement, Lime and Magnesium Oxide)).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada hot spot 390°C (663 K) dibanding normal 350°C (623 K), rasio radiasi = (663 / 623)^4 = 1,28 (+28% rugi radiasi lokal!). Latihan: hitung rasio radiasi antara 400°C (673 K) dan 300°C (573 K). (Kunci: 1,90 atau +90%). (Sumber: EU CLM BREF (Best Available Techniques Reference Document for Cement, Lime and Magnesium Oxide)).</p>
   <h4>Batas Cakupan</h4><p>Analisis kegagalan mekanis <em>tyre/roller kiln</em> berada pada <strong>Buku 19</strong>.</p>
   <h4>Keterkaitan</h4><p>Melengkapi kendali panas <em>kiln</em>.</p>
   <h4>Kesalahan umum</h4><p>Hanya mengandalkan kipas pendingin luar (<em>shell cooling fans</em>) secara permanen tanpa memperbaiki refraktori saat <em>shutdown</em>.</p>
@@ -325,9 +325,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi hambatan lokal (<em>pressure drop</em>) pada <em>cyclone</em>, <em>ducting</em>, dan <em>baghouse/ESP</em>.</p>
   <h4>Poin bahasan</h4><p>Penumpukan debu di <em>ducting</em> atau <em>filter bag</em> tersumbat menaikkan ΔP sistem secara signifikan; Setiap kenaikan ΔP menuntut kenaikan daya kipas lurus (P ∝ Q × ΔP); Jadwal <em>cleaning</em> <em>baghouse</em> berbasis tekanan diferensial mencegah pemborosan daya berlebih; Periksa keausan sudu dan celah (<em>clearance</em>) antara impeler dan <em>inlet cone</em>.</p>
-  <h4>Definisi &amp; notasi</h4><p><em>Pressure drop</em> (ΔP); <em>baghouse fouling</em>; <em>inlet cone clearance</em>.</p>
+  <h4>Definisi &amp; notasi</h4><p>ΔP = penurunan tekanan saluran [Pa]; ΔP_turun = penghematan hambatan; daya kipas linear terhadap ΔP pada aliran tetap (P ∝ ΔP).</p>
   <h4>Rumus &amp; prosedur</h4><p>1) Ukur ΔP tiap segmen dari keluar <em>preheater</em> hingga cerobong. 2) Periksa segmen dengan penurunan tekanan di atas desain. 3) Bersihkan endapan debu dan optimalkan siklus <em>pulsing</em> filter.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: perbaikan <em>inlet cone</em> aus dan pembersihan <em>ducting</em> memangkas ΔP sistem sebesar 350 Pa, langsung mengurangi beban kerja motor IDF fan sekitar 5%. Latihan: bagaimana hubungan matematis sederhana antara ΔP dan daya kipas? (Sumber: UNIDO (2019), Benchmarking Report Cement Sector &amp; IEA Dry-Process Kiln Benchmarks).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pembersihan ducting memangkas ΔP dari 5.000 Pa menjadi 4.650 Pa (-7%) pada Q = 150 m³/s dan η = 0,72 → daya turun 73 kW (hemat 73 × 7.800 = 569.400 kWh/thn). Latihan: hitung hemat kW jika ΔP turun 400 Pa pada Q = 120 m³/s dan η = 0,75. (Kunci: 64 kW). (Sumber: UNIDO (2019), Benchmarking Report Cement Sector &amp; IEA Dry-Process Kiln Benchmarks).</p>
   <h4>Batas Cakupan</h4><p>Perancangan sistem kendali polusi debu berada di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4><p>Melengkapi audit kipas sebelum pemasangan VFD.</p>
   <h4>Kesalahan umum</h4><p>Memaksa motor kipas bekerja lebih keras untuk mengatasi filter yang sudah jenuh debu.</p>
@@ -338,9 +338,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung potensi penghematan listrik VFD pada IDF fan dengan mempertimbangkan <em>operating profile</em> nyata.</p>
   <h4>Poin bahasan</h4><p>Hukum afinitas: penurunan volume gas 15% (setelah <em>false air</em> turun) dan hilangnya rugi <em>damper</em> menghasilkan penghematan daya besar; Catatan keamanan: waspadai frekuensi kritis (<em>critical speed</em>) resonansi getaran kipas besar; Pastikan pendinginan ruang panel VFD bersih dari debu semen konduktif; Sediakan opsi <em>bypass</em> manual/pengaman untuk menjamin operasi <em>kiln</em> tidak terganggu.</p>
-  <h4>Definisi &amp; notasi</h4><p>VFD <em>retrofit</em>; frekuensi kritis; ruang panel bebas debu semen.</p>
+  <h4>Definisi &amp; notasi</h4><p>VFD = Variable Frequency Drive; N_2/N_1 = rasio kecepatan kipas [desimal]; rugi inverter ≈ 3%; P_VFD = daya input sistem.</p>
   <h4>Rumus &amp; prosedur</h4><p>1) Lakukan uji getaran (<em>bump test</em>) untuk memetakan pita frekuensi kritis yang harus dilewati (skip frequency). 2) Hitung penghematan dengan profil beban 12 bulan. 3) Lakukan <em>commissioning</em> bertahap bersama tim listrik dan proses.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: setelah volume gas turun akibat penutupan <em>false air</em> (Bab 4A) dan <em>damper</em> dibuka 100%, kecepatan IDF fan cukup berjalan di ~82% kecepatan nominal — daya turun dari 1.150 kW menjadi <strong>~780 kW</strong> (termasuk rugi <em>inverter</em> ≈ 2–3%). Latihan: mengapa ruang panel VFD di pabrik semen membutuhkan filtrasi debu dan pendinginan ekstra? (Sumber: UNIDO (2019), Benchmarking Report Cement Sector &amp; IEA Dry-Process Kiln Benchmarks; ISO 50001:2018 + Amd 1:2024, ISO 50002-1:2025, &amp; EVO IPMVP Core Concepts 2022).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: beban awal 1.150 kW (dengan damper tercekik 65%). Setelah false air turun dan damper dibuka penuh 100%, aliran desain cukup pada ~88% kecepatan (koreksi hukum kubik + efisiensi kipas + rugi VFD 3% → 1.150 × 0,88^3 ≈ 783 kW, dibulatkan ~780 kW). Latihan: jika daya awal 500 kW tanpa cekikan damper, berapa daya teoretis pada 80% kecepatan? (Kunci: 256 kW). (Sumber: UNIDO (2019), Benchmarking Report Cement Sector &amp; IEA Dry-Process Kiln Benchmarks; ISO 50001:2018 + Amd 1:2024, ISO 50002-1:2025, &amp; EVO IPMVP Core Concepts 2022).</p>
   <h4>Batas Cakupan</h4><p>Harmonik kelistrikan tegangan menengah (MV VFD) berada pada bidang Kelistrikan.</p>
   <h4>Keterkaitan</h4><p>Menjadi intervensi listrik utama Studi Kasus 1.</p>
   <h4>Kesalahan umum</h4><p>Memasang MV VFD namun tetap membiarkan <em>inlet damper</em> tertutup separuh.</p>
@@ -548,9 +548,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguji penurunan tekanan <em>header</em> secara bertahap sesuai kebutuhan minimum pengeringan <em>grade</em> kertas.</p>
   <h4>Poin bahasan</h4><p>Tekanan uap lebih rendah berarti suhu lebih rendah → rugi panas permukaan pipa berkurang; Pada pabrik ber-CHP, tekanan ekstraksi turbin lebih rendah menghasilkan daya listrik tambahan per ton uap!; Pastikan katup pengurang tekanan (<em>PRV</em>) tidak membuang kerja ekspansi saat tidak dibutuhkan; Uji perlahan hanya saat <em>grade</em> kertas ringan berjalan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Optimasi tekanan <em>header</em>; CHP (<em>Combined Heat and Power</em>); PRV.</p>
+  <h4>Definisi &amp; notasi</h4><p>P_header = tekanan uap header [bar]; CHP = Combined Heat and Power; ΔW = tambahan listrik turbin [kW].</p>
   <h4>Rumus &amp; prosedur</h4><p>1) Tentukan <em>grade</em> kertas yang membutuhkan tekanan tertinggi vs terendah. 2) Uji penurunan tekanan 0,2–0,3 bar sambil memantau kadar air keluar <em>reel</em>. 3) Catat perubahan rasio listrik turbin.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: menurunkan tekanan <em>header</em> dari 6,0 bar ke 5,4 bar saat produksi kertas tipis menjaga mutu kering tetap sama sekaligus meningkatkan output listrik turbin <em>back-pressure</em> internal. Latihan: mengapa penurunan tekanan ekstraksi uap pada sistem CHP meningkatkan produksi listrik? (Sumber: IIP Network / IEA, Pulp and Paper Industrial Efficiency Technology &amp; Measures; U.S. DOE / AIChE, Pulp and Paper Industry Energy Bandwidth Study).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menurunkan tekanan ekstraksi turbin dari 6,0 bar ke 5,4 bar pada aliran uap 25 t/jam menambah daya listrik internal ≈ 120 kW (960.000 kWh/thn pada 8.000 jam). Latihan: jika tambahan daya 80 kW berjalan 7.500 jam/thn, berapa kWh/thn ekstra listrik dihasilkan? (Kunci: 600.000 kWh/thn). (Sumber: IIP Network / IEA, Pulp and Paper Industrial Efficiency Technology &amp; Measures; U.S. DOE / AIChE, Pulp and Paper Industry Energy Bandwidth Study).</p>
   <h4>Batas Cakupan</h4><p>Desain turbin uap berada di cabang Konversi Energi.</p>
   <h4>Keterkaitan</h4><p>Menyelaraskan <em>powerhouse</em> dengan kebutuhan nyata <em>paper machine</em>.</p>
   <h4>Kesalahan umum</h4><p>Menurunkan tekanan uap terlalu cepat saat <em>grade</em> kertas tebal sedang diproduksi sehingga kecepatan mesin harus diperlambat.</p>
@@ -605,9 +605,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengoptimalkan laju udara buang (<em>exhaust</em>) dan menjaga titik embun (<em>dew point</em>) <em>hood</em> pada rentang hemat.</p>
   <h4>Poin bahasan</h4><p><em>Closed hood</em> menjaga udara lembap hangat di sekitar silinder dan meminimalkan masuknya udara luar dingin (<em>infiltration</em>); Jika exhaust terlalu besar, panas terbuang percuma; jika terlalu kecil, timbul kondensasi di langit-langit <em>hood</em>; Pasang/perbaiki panel pintu <em>hood</em> yang selalu terbuka oleh operator; Sesuaikan kecepatan kipas exhaust dengan VFD berdasarkan sensor kelembapan/<em>dew point</em>.</p>
-  <h4>Definisi &amp; notasi</h4><p><em>Closed hood</em>; <em>dew point</em>; <em>exhaust balance</em>; <em>infiltration</em>.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dew point = titik embun udara lembap hood [°C]; Q_ex = laju udara exhaust [m³/s]; infiltrasi = udara luar dingin masuk tak terkendali.</p>
   <h4>Rumus &amp; prosedur</h4><p>1) Tutup celah dan panel pintu <em>hood</em> yang rusak. 2) Ukur kelembapan dan suhu udara keluar <em>hood</em>. 3) Turunkan laju <em>exhaust</em> bertahap hingga <em>dew point</em> optimal aman tercapai.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: menurunkan aliran udara buang berlebih sebesar 18% dengan menaikkan suhu titik embun <em>hood</em> memangkas beban panas udara segar masuk sekaligus menurunkan daya listrik kipas <em>exhaust</em>. Latihan: sebutkan dampak negatif jika laju <em>exhaust hood</em> terlalu tinggi. (Sumber: U.S. DOE / AIChE, Pulp and Paper Industry Energy Bandwidth Study; IIP Network / IEA, Pulp and Paper Industrial Efficiency Technology &amp; Measures).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: mengecilkan laju exhaust berlebih dari 50 m³/s ke 41 m³/s (-18%) menghemat beban pemanasan udara masuk sebesar ≈ 9 m³/s × 1,1 kg/m³ × 1,0 kJ/(kg·K) × ΔT(45 K) = 445 kW_th! Latihan: hitung hemat kW_th bila exhaust turun 5 m³/s pada ΔT = 40 K (ρ ≈ 1,1). (Kunci: 220 kW_th). (Sumber: U.S. DOE / AIChE, Pulp and Paper Industry Energy Bandwidth Study; IIP Network / IEA, Pulp and Paper Industrial Efficiency Technology &amp; Measures).</p>
   <h4>Batas Cakupan</h4><p>Desain aerodinamika <em>hood</em> pabrik pembuat berada di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan kualitas suhu gas buang bagi <em>heat recovery</em> di Bab 9C.</p>
   <h4>Kesalahan umum</h4><p>Membiarkan pintu geser <em>closed hood</em> terbuka permanen demi memudahkan pengamatan visual.</p>
@@ -631,9 +631,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengoptimalkan target kelembapan akhir (<em>reel moisture</em>) sesuai toleransi mutu.</p>
   <h4>Poin bahasan</h4><p>Target standar umumnya 7–8%; mengeringkan hingga 5% (<em>over-drying</em>) membuang uap <strong>ekstra</strong> sekaligus merugikan berat jual produk; Setiap 1% <em>over-drying</em> menuntut beban uap lebih besar karena air terikat makin sulit dilepaskan; Kalibrasi rutin sensor <em>scanner</em> kelembapan agar kontrol otomatis tidak bias; Sinergi perbaikan <em>press</em> dan <em>profil</em> menghasilkan lembaran merata.</p>
-  <h4>Definisi &amp; notasi</h4><p><em>Reel moisture</em>; <em>over-drying penalty</em>; kalibrasi <em>scanner</em>.</p>
+  <h4>Definisi &amp; notasi</h4><p>Reel moisture = kadar air akhir gulungan [%]; over-drying = selisih di bawah target spesifikasi [%]; beban uap tambahan ≈ 1,5–2% per 1% over-drying.</p>
   <h4>Rumus &amp; prosedur</h4><p>1) Bandingkan rata-rata <em>reel moisture</em> aktual terhadap spesifikasi pelanggan. 2) Periksa seberapa besar variasi melintang (<em>CD</em>). 3) Naikkan <em>set-point</em> kelembapan bertahap 0,2% setelah variasi profil menyempit.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: menaikkan rata-rata kelembapan akhir dari 6,2% menjadi 7,4% (sesuai spesifikasi 7–8%) memangkas beban uap <em>dryer</em> secara langsung sekaligus memperbaiki kelenturan kertas. Latihan: sebutkan dua kerugian langsung akibat <em>over-drying</em> di pabrik kertas. (Sumber: U.S. DOE / AIChE, Pulp and Paper Industry Energy Bandwidth Study).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menaikkan kelembapan akhir dari 6,2% ke 7,4% (+1,2% poin) memangkas beban uap sekitar 1,2 × 1,8% ≈ 2,2% (pada konsumsi 2,5 t uap/t kertas → hemat ~0,055 t/t atau 8.250 t uap/thn di 150.000 t/thn). Latihan: bila pabrik 100.000 t/thn menghemat 0,04 t uap/t, berapa ton uap/thn dihemat? (Kunci: 4.000 t/thn). (Sumber: U.S. DOE / AIChE, Pulp and Paper Industry Energy Bandwidth Study).</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup sistem kontrol mutu otomatis <em>QCS</em> pabrikan.</p>
   <h4>Keterkaitan</h4><p>Melengkapi penghematan proses pengeringan.</p>
   <h4>Kesalahan umum</h4><p>Menyetel target kelembapan jauh di bawah spesifikasi hanya untuk menghindari klaim kertas lembap.</p>
@@ -745,9 +745,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan empat kelompok rugi panas utama <em>reheat furnace</em>.</p>
   <h4>Poin bahasan</h4><p>Gas buang suhu tinggi (<em>flue gas</em>): rugi terbesar (sering 30–40%+ jika tanpa pemulihan panas memadai); Panas hilang lewat dinding refraktori/isolasi dan bukaan pintu <em>charge/discharge</em>; Panas terserap air pendingin <em>skid pipe</em> (bila isolasi <em>skid</em> rontok); Udara berlebih (<em>excess air</em>) dan waktu tunggu tungku (<em>holding/delay time</em>).</p>
-  <h4>Definisi &amp; notasi</h4><p><em>Flue gas loss</em>; <em>skid pipe cooling</em>; <em>door opening loss</em>; <em>holding time</em>.</p>
+  <h4>Definisi &amp; notasi</h4><p>Q_flue = rugi gas buang [% dari input]; Q_wall = rugi dinding &amp; pintu [%]; Q_skid = rugi air pendingin skid pipe [%].</p>
   <h4>Rumus &amp; prosedur</h4><p>1) Ukur suhu &amp; kadar O2 gas buang sebelum <em>recuperator</em>. 2) Pindai suhu dinding dan area sekitar pintu dengan kamera termal. 3) Catat persentase jam tunggu (<em>delay</em>) saat mesin giling berhenti sementara tungku tetap panas.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: inspeksi termal menemukan lapisan isolasi pada pipa <em>skid</em> air pendingin rontok sebagian, membuang panas langsung ke air pendingin dan menaikkan beban bahan bakar. Latihan: sebutkan dua jalur kehilangan panas terbesar pada <em>reheat furnace</em> konvensional. (Sumber: U.S. DOE Process Heating Guidance &amp; Continental Furnaces Benchmarks (2026)).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: neraca panas tungku 100 GJ/jam menunjukkan gas buang 38 GJ/jam (38%), dinding/pintu 12 GJ/jam (12%), skid pipe 8 GJ/jam (8%), sehingga hanya 42 GJ/jam (42%) terserap billet. Latihan: jika isolasi skid diperbaiki memotong rugi dari 8 ke 4 GJ/jam, berapa % efisiensi tungku naik? (Kunci: +4% poin menjadi 46%). (Sumber: U.S. DOE Process Heating Guidance &amp; Continental Furnaces Benchmarks (2026)).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas perhitungan konduksi metalurgi <em>slab</em> atau <em>scale formation</em> kimia.</p>
   <h4>Keterkaitan</h4><p>Mengarahkan intervensi tungku di Bab 12 dan Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Hanya memantau total gas bulanan tanpa mengetahui jam <em>holding</em> saat lini giling berhenti.</p>
@@ -802,9 +802,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengoptimalkan kadar O2 gas buang di tiap zona tungku sambil menjaga pembakaran sempurna (CO rendah).</p>
   <h4>Poin bahasan</h4><p>Pada tungku bersuhu tinggi (> 1.000°C), udara berlebih sangat boros karena panas gas buang ikut tinggi; Kalibrasi sensor <em>zirconia oxygen probe</em> untuk menjaga O2 stabil di rentang aman (misal 2–3%); Kurangi pembakaran tak seragam antar-zona agar tidak ada pemanasan berlebih lokal; Hasil awal kasus: pengurangan <em>excess air</em> memangkas konsumsi gas sekitar 5–6%.</p>
-  <h4>Definisi &amp; notasi</h4><p>O2 <em>trim</em>; <em>zirconia probe</em>; pembakaran zona.</p>
+  <h4>Definisi &amp; notasi</h4><p>O2_flue = kadar oksigen gas buang sebelum recuperator [%]; excess air ≈ O2 / (21 - O2) × 100%.</p>
   <h4>Rumus &amp; prosedur</h4><p>1) Periksa kalibrasi <em>probe</em> oksigen terhadap alat ukur portabel terverifikasi. 2) Turunkan <em>set-point</em> O2 bertahap per 0,3% sambil memeriksa kadar CO dan kualitas pemanasan <em>billet</em>. 3) Kunci hasil dalam SOP operator.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: satu zona tungku sebelumnya berjalan di O2 6,5% akibat sensor meleset; koreksi ke 2,5% segera menghemat gas alam secara terasa tanpa mengubah jadwal produksi. Latihan: mengapa <em>excess air</em> jauh lebih merugikan pada tungku baja 1.200°C dibanding <em>boiler</em> air panas 90°C? (Sumber: U.S. DOE Process Heating Guidance &amp; Continental Furnaces Benchmarks (2026)).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menurunkan O2 gas buang dari 6,5% (excess air ≈ 45%) ke 2,5% (excess air ≈ 13,5%) memangkas massa udara berlebih yang dipanaskan di 1.200°C sehingga gas alam hemat ≈ 5–6%. Latihan: hitung perkiraan % excess air bila O2 = 3,0%. (Kunci: 16,7%). (Sumber: U.S. DOE Process Heating Guidance &amp; Continental Furnaces Benchmarks (2026)).</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup desain kontrol katup <em>ratio regulator</em> internal.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan kualitas gas buang bersih bagi <em>recuperator</em> Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Mengandalkan warna nyala api secara visual saja tanpa alat ukur gas buang.</p>
@@ -872,9 +872,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan karakter <em>recuperator</em> (kontinu) dan <em>regenerative burner</em> (siklik) dari sudut efisiensi energi.</p>
   <h4>Poin bahasan</h4><p><em>Recuperator</em> (penukar panas kontinu): memanaskan udara bakar hingga kisaran 400–550°C dari gas buang; <em>Regenerative burner</em> (dua pembakar bergantian dengan media keramik): dapat memanaskan udara lebih tinggi lagi (> 800°C); Contoh U.S. DOE: pemanasan awal udara bakar hingga 800°F (~427°C) memangkas bahan bakar <strong>22%</strong> dengan <em>simple payback</em> <strong>15–19 bulan</strong> (pada kondisi contoh DOE); Batas tegas: desain rinci geometri <em>burner</em> &amp; penukar panas metalurgi di luar cakupan buku ini.</p>
-  <h4>Definisi &amp; notasi</h4><p><em>Recuperator</em>; <em>regenerative burner</em>; <em>combustion air preheat</em>.</p>
+  <h4>Definisi &amp; notasi</h4><p>T_air_in/out = suhu udara masuk/keluar recuperator [°C]; Q_rec = panas pulih ke udara pembakaran [kW_th atau % hemat].</p>
   <h4>Rumus &amp; prosedur</h4><p>1) Ukur suhu gas buang sebelum dan sesudah <em>recuperator</em> eksisting untuk menilai kinerjanya. 2) Pastikan udara panas tetap tersalurkan lewat pipa terisolasi baik menuju <em>burner</em>. 3) Evaluasi kelayakan <em>upgrade</em> jika <em>recuperator</em> lama bocor atau kurang efektif.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: memperbaiki kebocoran tabung dan insulasi saluran udara panas <em>recuperator</em> menaikkan suhu udara pembakaran dari 280°C kembali ke 430°C sehingga kebutuhan gas turun terasa. Latihan: sebutkan satu perbedaan mendasar cara kerja <em>recuperator</em> dan <em>regenerative burner</em>. (Sumber: U.S. DOE Process Heating Guidance &amp; Continental Furnaces Benchmarks (2026)).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: memanaskan awal udara pembakaran dari 30°C hingga 427°C (800°F) menggunakan recuperator memangkas konsumsi gas alam tungku hingga ≈ 22% (acuan U.S. DOE, payback 15–19 bulan). Latihan: bila gas awal 50 GJ/jam dan air preheat menghemat 20%, berapa GJ/jam dihemat? (Kunci: 10 GJ/jam). (Sumber: U.S. DOE Process Heating Guidance &amp; Continental Furnaces Benchmarks (2026)).</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup desain metalurgi paduan tahan panas <em>recuperator</em>.</p>
   <h4>Keterkaitan</h4><p>Menjadi intervensi <em>CAPEX</em> utama pada Studi Kasus 3.</p>
   <h4>Kesalahan umum</h4><p>Membiarkan saluran udara bakar yang sudah dipanaskan <em>recuperator</em> telanjang tanpa isolasi menuju <em>burner</em>.</p>
@@ -911,9 +911,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memeriksa kelengkapan isolasi <em>hot air duct</em> dan pemakaian VFD pada <em>combustion air fan</em>.</p>
   <h4>Poin bahasan</h4><p>Isolasi saluran udara panas (400°C+) wajib utuh sampai katup <em>burner</em>; Sesuaikan kapasitas <em>combustion air fan</em> dengan VFD saat volume udara dingin menurun; Pastikan katup pengaman dan ekspansi (<em>expansion joint</em>) tidak bocor; Pantau suhu udara di <em>header burner</em> terjauh dibanding keluar <em>recuperator</em>.</p>
-  <h4>Definisi &amp; notasi</h4><p><em>Hot air duct insulation</em>; <em>expansion joint</em>; <em>combustion air fan</em>.</p>
+  <h4>Definisi &amp; notasi</h4><p>ΔT_duct = selisih suhu udara keluar recuperator vs masuk burner terjauh [°C]; target desain ΔT_duct ≤ 20°C.</p>
   <h4>Rumus &amp; prosedur</h4><p>1) Ukur selisih suhu udara keluar <em>recuperator</em> vs masuk <em>burner</em> terjauh. 2) Bila turun > 20–30°C, periksa kerusakan isolasi atau kebocoran udara dingin. 3) Jadwalkan perbaikan isolasi tahan suhu tinggi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: menutup celah <em>expansion joint</em> dan menambal isolasi saluran udara panas mengembalikan suhu di <em>burner</em> zona terakhir sebesar +28°C. Latihan: mengapa saluran udara bakar hasil pemulihan panas sangat penting diisolasi dengan baik? (Sumber: U.S. DOE Process Heating Guidance &amp; Continental Furnaces Benchmarks (2026)).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: penambalan isolasi saluran udara panas memangkas ΔT_duct dari 48°C menjadi 20°C (+28°C kembali ke burner!), meningkatkan suhu efektif udara bakar dan menstabilkan nyala zona akhir. Latihan: bila T_keluar_rec = 440°C dan T_burner = 415°C, apakah masih memenuhi target ≤ 20°C? (Kunci: belum, ΔT = 25°C). (Sumber: U.S. DOE Process Heating Guidance &amp; Continental Furnaces Benchmarks (2026)).</p>
   <h4>Batas Cakupan</h4><p>Perhitungan ketebalan isolasi silinder detail merujuk <strong>Buku 43</strong>.</p>
   <h4>Keterkaitan</h4><p>Melengkapi keandalan sistem pemulihan panas.</p>
   <h4>Kesalahan umum</h4><p>Mengukur suhu udara bakar hanya tepat di keluaran <em>recuperator</em> tanpa mengecek suhu aktual di <em>burner</em>.</p>
@@ -1095,9 +1095,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan lima peluang cepat di pabrik makanan memakai pola Buku 61.</p>
   <h4>Poin bahasan</h4><p>Peluang utama: <em>steam trap</em> dan isolasi pipa pasteurisasi/sterilisasi (meniru Kasus Kertas); Pengembalian kondensat bersih dan pemulihan panas air cuci (meniru Kasus Kertas); Optimasi pembakaran O2 trim <em>boiler</em> (meniru Kasus Semen/Baja); Efisiensi <em>chilled water</em> dan <em>cold storage</em> (merujuk <strong>Buku 56</strong>).</p>
-  <h4>Definisi &amp; notasi</h4><p>Replikasi industri pangan; <em>sterilization steam</em>; <em>wash water heat recovery</em>.</p>
+  <h4>Definisi &amp; notasi</h4><p>R_cond = rasio pengembalian kondensat [%]; Q_hemat = m_dot × c_p × ΔT_feedwater [kW_th].</p>
   <h4>Rumus &amp; prosedur</h4><p>1) Petakan konsumsi uap per ton produk jadi. 2) Jalankan survei <em>steam trap</em> dan cek <em>condensate return</em>. 3) Evaluasi <em>waste heat</em> dari <em>exhaust</em> pengering/oven.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pabrik susu mereplikasi pola Kasus Kertas dengan memperbaiki <em>trap</em> bocor dan memanfaatkan kondensat untuk memanaskan air CIP sehingga konsumsi gas <em>boiler</em> turun 11%. Latihan: studi kasus mana di Buku 61 yang paling mirip strukturnya dengan pabrik pengolahan makanan? (Sumber: U.S. DOE / AIChE, Pulp and Paper Industry Energy Bandwidth Study; ISO 50001:2018 + Amd 1:2024, ISO 50002-1:2025, &amp; EVO IPMVP Core Concepts 2022).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pabrik susu mengembalikan 4.000 kg/jam kondensat 85°C menggantikan air 25°C (ΔT = 60 K) → panas pulih = (4.000/3.600) × 4,187 × 60 = 279 kW_th! Latihan: hitung kW_th bila 1,0 kg/s air dipanaskan 50 K. (Kunci: 209,4 kW_th). (Sumber: U.S. DOE / AIChE, Pulp and Paper Industry Energy Bandwidth Study; ISO 50001:2018 + Amd 1:2024, ISO 50002-1:2025, &amp; EVO IPMVP Core Concepts 2022).</p>
   <h4>Batas Cakupan</h4><p>Standar higienitas pangan (<em>food-grade</em>) tetap menjadi prioritas utama di luar energi.</p>
   <h4>Keterkaitan</h4><p>Membuktikan fleksibilitas metode Buku 61.</p>
   <h4>Kesalahan umum</h4><p>Menerapkan penukar panas pemulihan langsung pada air yang berisiko kontaminasi produk pangan.</p>
@@ -1108,9 +1108,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengadaptasi strategi <em>drying</em> dan <em>exhaust hood</em> dari Kasus Kertas ke mesin tekstil.</p>
   <h4>Poin bahasan</h4><p>Peluang utama: pengurangan <em>over-drying</em> dan penyeimbangan <em>exhaust</em> mesin <em>stenter</em> (meniru Bab 9); Pemulihan panas dari air limbah pencelupan panas (<em>hot dye effluent</em>) untuk memanaskan air baku masuk; Perbaikan <em>steam trap</em>, isolasi pipa uap panjang, dan VFD kipas sirkulasi; Pengendalian tekanan udara tekan untuk mesin tenun <em>air-jet loom</em>.</p>
-  <h4>Definisi &amp; notasi</h4><p>Replikasi tekstil; <em>stenter exhaust</em>; <em>hot effluent heat recovery</em>.</p>
+  <h4>Definisi &amp; notasi</h4><p>Exhaust stenter = udara panas lembap pengering kain [m³/s]; Q_waste = potensi panas buang untuk air baku pencelupan.</p>
   <h4>Rumus &amp; prosedur</h4><p>1) Ukur kelembapan kain masuk dan keluar <em>stenter</em>. 2) Pastikan kelembapan <em>exhaust</em> terukur agar udara buang tidak berlebihan. 3) Pindai kebocoran uap di area pencelupan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: mengendalikan kelembapan <em>exhaust</em> mesin <em>stenter</em> dan memasang penukar panas air limbah pencelupan panas memangkas kebutuhan uap secara signifikan. Latihan: sebutkan dua analogi langsung antara mesin <em>paper drying</em> dan mesin <em>stenter</em> tekstil. (Sumber: U.S. DOE / AIChE, Pulp and Paper Industry Energy Bandwidth Study).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: memulihkan panas dari 3 kg/s air limbah pencelupan 75°C (turun ke 45°C, ΔT = 30 K) memulihkan panas 3 × 4,187 × 30 = 376,8 kW_th. Latihan: hitung kW_th bila 2 kg/s air limbah turun suhu 25 K. (Kunci: 209,4 kW_th). (Sumber: U.S. DOE / AIChE, Pulp and Paper Industry Energy Bandwidth Study).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas kimia zat warna tekstil.</p>
   <h4>Keterkaitan</h4><p>Melengkapi panduan replikasi sektoral.</p>
   <h4>Kesalahan umum</h4><p>Menghiraukan penumpukan serat/benang pada saringan penukar panas pemulihan.</p>
