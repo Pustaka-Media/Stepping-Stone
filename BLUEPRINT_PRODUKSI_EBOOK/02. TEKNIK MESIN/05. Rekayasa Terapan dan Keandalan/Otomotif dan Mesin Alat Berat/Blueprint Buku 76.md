@@ -43,7 +43,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Ubah beban total kendaraan ke Newton. 2. Kalikan dengan koefisien C_rr untuk memperoleh daya rugi gulir F_r × v.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: mobil 1.500 kg (14.715 N) dengan C_rr = 0,010 melaju 100 km/jam (27,8 m/s) mengalami F_r = 147 N dan rugi daya 4,09 kW. Hitung rugi daya jika tekanan kurang menaikkan C_rr ke 0,014.</p>
   <h4>Batas Cakupan</h4><p>Fokus efisiensi mekanik gulir; kimia karet di rumpun Polimer.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan ke tren ban EV Bab 14.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan langsung ke analisis efisiensi jarak tempuh ban EV pada Bab 12E.</p>
   <h4>Kesalahan umum</h4><p>Menganggap ban tekanan rendah tidak berpengaruh pada borosnya bahan bakar.</p>
   </details>
   <details>
@@ -51,7 +51,7 @@
   <p><strong>Catatan:</strong> Menegaskan pembagian materi dengan sistem kemudi/suspensi (Buku 75) serta kimia karet (rumpun Polimer).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menegaskan pembagian materi dengan sistem kemudi/suspensi (Buku 75) serta kimia karet (rumpun Polimer).</p>
-  <h4>Poin bahasan</h4><p>Buku 76 berfokus pada konstruksi ban, kode ukuran, tekanan/suhu, pola aus, penggantian/retread, dan armada niaga. (Halderman, 2020)</p>
+  <h4>Poin bahasan</h4><p>Buku 76 berfokus pada konstruksi ban, kode ukuran, tekanan/suhu, pola aus, penggantian/retread, dan armada niaga. (Halderman, 2020; UNECE, 2025)</p>
   <h4>Definisi &amp; notasi</h4><p>Buku 75 (alignment/suspensi) vs Buku 76 (ban/roda) vs Bidang 09 (limbah ban).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Rujuk Buku 75 saat sumber masalah ada pada camber/caster/toe. 2. Rujuk Bidang 09 untuk pengolahan limbah ban akhir pakai.</p>
   <h4>Contoh &amp; latihan</h4><p>Masalah ban aus bahu dalam dapat dipicu sudut camber (Buku 75) atau tekanan kurang (Buku 76). Sebutkan dua parameter yang menjadi fokus utama Buku 76.</p>
@@ -64,7 +64,7 @@
   <p><strong>Catatan:</strong> Mengenali penandaan wajib DOT, ECE, SNI, dan indikator batas keausan tapak (TWI).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali penandaan wajib DOT, ECE, SNI, dan indikator batas keausan tapak (TWI).</p>
-  <h4>Poin bahasan</h4><p>Di Indonesia, ban yang beredar wajib memenuhi SNI dan kode produksi DOT/minggu-tahun pembuatan untuk melacak umur simpan karet. (Halderman, 2020)</p>
+  <h4>Poin bahasan</h4><p>Di Indonesia, ban yang beredar wajib memenuhi SNI dan kode produksi DOT/minggu-tahun pembuatan untuk melacak umur simpan karet. (Halderman, 2020; UNECE, 2025)</p>
   <h4>Definisi &amp; notasi</h4><p>TWI = Tread Wear Indicator (tonjolan 1,6 mm di dalam alur utama); DOT WWYY.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Baca 4 digit akhir kode DOT (minggu dan tahun produksi). 2. Periksa kedalaman alur dibanding tonjolan TWI.</p>
   <h4>Contoh &amp; latihan</h4><p>Ban berkode akhir '1424' diproduksi pada minggu ke-14 tahun 2024. Sebutkan satu alasan mengapa ban baru yang tersimpan lama bertahun-tahun tetap mengalami penuaan karet (hardening).</p>
@@ -77,7 +77,7 @@
   <p><strong>Catatan:</strong> Memetakan bagian bead, sidewall, shoulder, tread, belt, carcass, serta rim flange dan valve stem.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan bagian bead, sidewall, shoulder, tread, belt, carcass, serta rim flange dan valve stem.</p>
-  <h4>Poin bahasan</h4><p>Kesatuan kedap udara antara bead ban tubeless dan bahu pelek (bead seat) menentukan keamanan tekanan sepanjang perjalanan. (Halderman, 2020)</p>
+  <h4>Poin bahasan</h4><p>Kesatuan kedap udara antara bead ban tubeless dan bahu pelek (bead seat) menentukan keamanan tekanan sepanjang perjalanan. (Halderman, 2020; UNECE, 2025)</p>
   <h4>Definisi &amp; notasi</h4><p>Tubeless vs tube-type; rim width; bead seat; valve stem.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Periksa kondisi karet pentil (valve stem) setiap kali ganti ban. 2. Pastikan ukuran lebar pelek sesuai rentang yang diizinkan pabrikan ban.</p>
   <h4>Contoh &amp; latihan</h4><p>Pentil karet yang getas retak dapat menyebabkan kebocoran halus misterius di kecepatan tinggi meski tapak ban tidak tertusuk paku. Sebutkan fungsi lapisan inner liner pada ban tubeless.</p>
@@ -139,7 +139,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Wajibkan sistem TPMS aktif pada mobil pemakai ban RFT. 2. Evaluasi kompromi bobot lebih berat dan bantingan lebih keras.</p>
   <h4>Contoh &amp; latihan</h4><p>Tanpa lampu peringatan TPMS, pengemudi mobil ber-RFT sering tidak menyadari bahwa satu bannya telah kempes total karena dinding sampingnya tetap kaku. Mengapa ban EV cenderung memakai busa peredam suara di bagian dalam tapak?</p>
   <h4>Batas Cakupan</h4><p>Teknologi konstruksi ban modern.</p>
-  <h4>Keterkaitan</h4><p>Jembatan ke tren masa depan Bab 14.</p>
+  <h4>Keterkaitan</h4><p>Jembatan menuju pembahasan tren konstruksi ban masa depan pada Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Menambal ban RFT sembarangan setelah dijalankan jauh dalam kondisi tanpa angin.</p>
   </details>
   <details>
@@ -332,7 +332,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung ambang kecepatan saat lapisan air tidak sempat dibuang alur ban sehingga ban mengambang penuh.</p>
   <h4>Poin bahasan</h4><p>Saat terjadi aquaplaning, koefisien gesekan jatuh mendekati nol sehingga setir dan rem mendadak tidak merespons. (Gillespie, 2021)</p>
-  <h4>Definisi &amp; notasi</h4><p>Rumus empiris NASA/Horne: v_hydro (km/jam) ≈ 6,34 × akar(P_kPa) atau 10,35 × akar(P_psi) (mph→km/jam approx).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rumus empiris NASA/Horne: v_hydro (mph) ≈ 10,35 × akar(P_psi), setara dengan v_hydro (km/jam) ≈ 16,66 × akar(P_psi) = 6,34 × akar(P_kPa).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Kurangi kecepatan drastis saat hujan lebat dan genangan air. 2. Pastikan kedalaman alur ban di atas 3 mm untuk musim hujan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: rumus empiris menunjukkan ban bertekanan 32 psi (220 kPa) mulai berisiko aquaplaning di genangan tebal pada kecepatan sekitar 94 km/jam (6,34 × akar(220) ≈ 94 km/jam). Hitung ambang kecepatan jika tekanan ban turun menjadi 24 psi (165 kPa).</p>
   <h4>Batas Cakupan</h4><p>Aproksimasi genangan air tebal tanpa aliran alur.</p>
@@ -585,7 +585,7 @@
   <p><strong>Catatan:</strong> Menghitung efektivitas finansial ban armada berdasarkan harga beli, umur tempuh, dan potensi vulkanisir ulang.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung efektivitas finansial ban armada berdasarkan harga beli, umur tempuh, dan potensi vulkanisir ulang.</p>
-  <h4>Poin bahasan</h4><p>Armada logistik besar tidak memilih ban dari harga beli termurah melainkan dari biaya per kilometer terendah termasuk efisiensi bahan bakar. (Halderman, 2020)</p>
+  <h4>Poin bahasan</h4><p>Armada logistik besar tidak memilih ban dari harga beli termurah melainkan dari biaya per kilometer terendah termasuk efisiensi bahan bakar. (Goodyear OTR Data Book; Wong, 2024)</p>
   <h4>Definisi &amp; notasi</h4><p>CPK = (Harga ban + biaya servis - nilai sisa karkas) / total km tempuh.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Catat odometer pemasangan dan pencabutan setiap nomor seri ban. 2. Bandingkan CPK antar-merek pada rute beban serupa.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: Ban A seharga Rp3.000.000 menempuh 60.000 km memberi CPK = Rp50/km; Ban B seharga Rp4.200.000 menempuh 100.000 km memberi CPK = Rp42/km (16% lebih hemat). Hitung CPK Ban B bila karkasnya mampu divulkanisir ulang sekali lagi seharga Rp1.500.000 untuk tambahan 80.000 km.</p>
@@ -598,7 +598,7 @@
   <p><strong>Catatan:</strong> Membedakan metode cold-cure (pre-cured) vs hot-cure serta syarat mutlak kelaikan karkas (casing).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan metode cold-cure (pre-cured) vs hot-cure serta syarat mutlak kelaikan karkas (casing).</p>
-  <h4>Poin bahasan</h4><p>Vulkanisir memanfaatkan kembali karkas ban truk berkualitas tinggi sehingga memangkas biaya sekaligus limbah karet dan energi produksi. (Halderman, 2020)</p>
+  <h4>Poin bahasan</h4><p>Vulkanisir memanfaatkan kembali karkas ban truk berkualitas tinggi sehingga memangkas biaya sekaligus limbah karet dan energi produksi. (Goodyear OTR Data Book; Wong, 2024)</p>
   <h4>Definisi &amp; notasi</h4><p>Inspection shearography/NDT casing; pre-cured tread; drive/trailer axle.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Periksa kondisi karkas dengan teliti sebelum divulkanisir. 2. Utamakan pemakaian ban vulkanisir di sumbu penggerak (drive) atau trailer, bukan sumbu kemudi bus penumpang.</p>
   <h4>Contoh &amp; latihan</h4><p>Proses retreading truk modern memakai mesin inspeksi tak merusak untuk mendeteksi pemisahan lapisan dalam karkas sebelum tapak baru ditempelkan. Mengapa standar kualitas vulkanisir sangat bergantung pada riwayat tekanan angin ban selama pemakaian pertama?</p>
@@ -611,7 +611,7 @@
   <p><strong>Catatan:</strong> Memahami perbedaan ban truk bertanda 'Regroovable' yang memiliki lapisan karet ekstra di bawah alur dari ban penumpang biasa.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami perbedaan ban truk bertanda 'Regroovable' yang memiliki lapisan karet ekstra di bawah alur dari ban penumpang biasa.</p>
-  <h4>Poin bahasan</h4><p>Regrooving hanya boleh dilakukan oleh operator terlatih pada ban truk khusus bertanda regroovable untuk memperpanjang jarak tempuh sebelum karkas divulkanisir. (Halderman, 2020)</p>
+  <h4>Poin bahasan</h4><p>Regrooving hanya boleh dilakukan oleh operator terlatih pada ban truk khusus bertanda regroovable untuk memperpanjang jarak tempuh sebelum karkas divulkanisir. (Goodyear OTR Data Book; Wong, 2024)</p>
   <h4>Definisi &amp; notasi</h4><p>Tanda cetakan dinding 'REGROOVABLE'; batas sisa karet di atas sabuk baja.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pastikan tertulis REGROOVABLE pada dinding samping. 2. Ukur kedalaman alur sisa agar pisau panas tidak menyentuh sabuk baja teratas.</p>
   <h4>Contoh &amp; latihan</h4><p>Mengukir alur terlalu dalam hingga menggores sabuk baja memungkinkan air masuk mengkaratkan kawat baja dan memicu ledakan ban fatal. Mengapa ban mobil penumpang dilarang keras untuk di-regroove?</p>
@@ -624,7 +624,7 @@
   <p><strong>Catatan:</strong> Menjelaskan risiko keausan tak rata jika dua ban kembar belakang berbeda diameter atau tekanan serta bahaya batu terjepit.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan risiko keausan tak rata jika dua ban kembar belakang berbeda diameter atau tekanan serta bahaya batu terjepit.</p>
-  <h4>Poin bahasan</h4><p>Perbedaan diameter lebih dari beberapa milimeter memaksa ban yang lebih besar menanggung hampir seluruh beban dan cepat panas berlebih. (Halderman, 2020)</p>
+  <h4>Poin bahasan</h4><p>Perbedaan diameter lebih dari beberapa milimeter memaksa ban yang lebih besar menanggung hampir seluruh beban dan cepat panas berlebih. (Goodyear OTR Data Book; Wong, 2024)</p>
   <h4>Definisi &amp; notasi</h4><p>Dual spacing; valve stem extender; stone ejector.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pasangkan dua ban kembar dengan selisih diameter sekecil mungkin dan tekanan serupa. 2. Periksa celah antar-ban secara rutin untuk menyingkirkan batu tajam terjepit.</p>
   <h4>Contoh &amp; latihan</h4><p>Batu tajam yang terjepit di antara dua ban belakang truk dapat menusuk dinding samping saat ban mengembang panas atau melontar ke kaca mobil di belakangnya di jalan tol. Mengapa pengemudi truk wajib mengecek juga ban sisi dalam yang sulit terlihat?</p>
@@ -637,7 +637,7 @@
   <p><strong>Catatan:</strong> Menegaskan prosedur keselamatan wajib saat mengisi ulang ban truk bertekanan 90 hingga 120 psi pasca-perbaikan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menegaskan prosedur keselamatan wajib saat mengisi ulang ban truk bertekanan 90 hingga 120 psi pasca-perbaikan.</p>
-  <h4>Poin bahasan</h4><p>Ban truk menyimpan energi udara bertekanan jauh lebih besar dibanding ban penumpang sehingga wajib diisi di dalam sangkar baja pengaman. (Halderman, 2020)</p>
+  <h4>Poin bahasan</h4><p>Ban truk menyimpan energi udara bertekanan jauh lebih besar dibanding ban penumpang sehingga wajib diisi di dalam sangkar baja pengaman. (Goodyear OTR Data Book; Wong, 2024)</p>
   <h4>Definisi &amp; notasi</h4><p>Tire safety cage; clip-on chuck; selang panjang minimal 3 m.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Gunakan selalu selang pengisi dengan ujung klip (clip-on) sehingga teknisi berdiri jauh di luar garis lemparan pelek. 2. Wajib periksa zipper failure pada dinding samping ban yang pernah jalan kempes.</p>
   <h4>Contoh &amp; latihan</h4><p>Fenomena zipper failure terjadi ketika benang kawat baja dinding ban truk patah berantai akibat pernah melaju jauh kurang angin lalu meledak hebat saat dipompa kembali. Mengapa dilarang berdiri sejajar lurus di depan dinding samping saat memompa ban truk?</p>
@@ -655,7 +655,7 @@
   <p><strong>Catatan:</strong> Menjelaskan indeks Ton-Kilometer-Per-Hour (TKPH) untuk mencegah panas berlebih pada dump truck tambang.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan indeks Ton-Kilometer-Per-Hour (TKPH) untuk mencegah panas berlebih pada dump truck tambang.</p>
-  <h4>Poin bahasan</h4><p>Setiap ban tambang raksasa memiliki batas TKPH maksimum berdasarkan kombinasi beban rata-rata dan kecepatan rata-rata harian agar karet tidak meleleh dari dalam. (Halderman, 2020)</p>
+  <h4>Poin bahasan</h4><p>Setiap ban tambang raksasa memiliki batas TKPH maksimum berdasarkan kombinasi beban rata-rata dan kecepatan rata-rata harian agar karet tidak meleleh dari dalam. (Goodyear OTR Data Book; Wong, 2024)</p>
   <h4>Definisi &amp; notasi</h4><p>TKPH = Q_rata (ton) × V_rata (km/jam); syarat TKPH ban ≥ TKPH lokasi.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Hitung beban rata-rata kosong dan isi. 2. Hitung kecepatan rata-rata siklus angkut termasuk waktu berhenti. 3. Pastikan TKPH situs tidak melampaui rating ban.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: dump truck membawa beban ban rata-rata Q = 25 ton pada kecepatan rata-rata siklus V = 18 km/jam memiliki kebutuhan TKPH = 25 × 18 = 450. Hitung TKPH baru jika kecepatan rata-rata naik ke 24 km/jam akibat jalan diperhalus.</p>
@@ -681,7 +681,7 @@
   <p><strong>Catatan:</strong> Membedakan ban pneumatik berisi udara dari ban karet padat bebas bocor untuk lantai industri rata.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan ban pneumatik berisi udara dari ban karet padat bebas bocor untuk lantai industri rata.</p>
-  <h4>Poin bahasan</h4><p>Forklift dalam ruangan memilih ban karet padat atau cushion karena kebal terhadap tusukan paku/potongan besi dan stabil saat mengangkat tinggi. (Halderman, 2020)</p>
+  <h4>Poin bahasan</h4><p>Forklift dalam ruangan memilih ban karet padat atau cushion karena kebal terhadap tusukan paku/potongan besi dan stabil saat mengangkat tinggi. (Goodyear OTR Data Book; Wong, 2024)</p>
   <h4>Definisi &amp; notasi</h4><p>Solid resilient tire; non-marking rubber; cushion tire.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pilih ban non-marking putih/abu bila lantai pabrik makanan/farmasi harus bebas bekas hitam. 2. Ganti ban bila garis indikator aus samping tercapai.</p>
   <h4>Contoh &amp; latihan</h4><p>Karena tidak memiliki rongga udara peredam, ban forklift padat menyalurkan hampir seluruh getaran lantai berlubang langsung ke tulang belakang operator dan beban rak. Sebutkan satu alasan mengapa ban padat tidak cocok untuk kecepatan jalan raya.</p>
@@ -694,7 +694,7 @@
   <p><strong>Catatan:</strong> Mengenal kode E (earthmover), L (loader), G (grader), serta kedalaman alur standar (100% vs 150% vs 250%).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenal kode E (earthmover), L (loader), G (grader), serta kedalaman alur standar (100% vs 150% vs 250%).</p>
-  <h4>Poin bahasan</h4><p>Alat muat di area tambang batu tajam memakai kompon tahan sayat dan alur ekstra dalam (L-5) dibanding ban kecepatan angkut jarak jauh (E-3). (Halderman, 2020)</p>
+  <h4>Poin bahasan</h4><p>Alat muat di area tambang batu tajam memakai kompon tahan sayat dan alur ekstra dalam (L-5) dibanding ban kecepatan angkut jarak jauh (E-3). (Goodyear OTR Data Book; Wong, 2024)</p>
   <h4>Definisi &amp; notasi</h4><p>TRA codes: E-3, E-4, L-3, L-5; rantai pelindung ban (tire chain).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Cocokkan kode kompon terhadap risiko utama: panas kecepatan (haul) atau sobekan batu (loading). 2. Bersihkan jalan angkut dari pecahan batu tajam.</p>
   <h4>Contoh &amp; latihan</h4><p>Memasang ban berpola tapak sangat tebal (L-5) pada dump truck pengangkut jarak jauh justru memperburuk penumpukan panas karena karet tebal sulit melepas kalor. Mengapa road housekeeping sangat menentukan umur ban tambang bernilai ratusan juta rupiah?</p>
@@ -707,7 +707,7 @@
   <p><strong>Catatan:</strong> Memahami risiko ledakan pirolisis internal (self-ignition) bila ban OTR raksasa terkena panas ekstrem atau korsleting listrik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami risiko ledakan pirolisis internal (self-ignition) bila ban OTR raksasa terkena panas ekstrem atau korsleting listrik.</p>
-  <h4>Poin bahasan</h4><p>Jika alat berat menyentuh kabel listrik tegangan tinggi atau mengalami rem terbakar, pengemudi diinstruksikan menjaga jarak evakuasi aman ratusan meter selama berjam-jam. (Halderman, 2020)</p>
+  <h4>Poin bahasan</h4><p>Jika alat berat menyentuh kabel listrik tegangan tinggi atau mengalami rem terbakar, pengemudi diinstruksikan menjaga jarak evakuasi aman ratusan meter selama berjam-jam. (Goodyear OTR Data Book; Wong, 2024)</p>
   <h4>Definisi &amp; notasi</h4><p>Pyrolysis explosion; exclusion zone; nitrogen fill.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Terapkan zona aman darurat segera bila ban raksasa mengeluarkan asap putih/bau karet terbakar. 2. Jangan mendekati ban panas dari arah dinding samping.</p>
   <h4>Contoh &amp; latihan</h4><p>Gas mudah terbakar dapat terbentuk dari karet panas di dalam rongga ban OTR yang terisi udara biasa; itulah sebabnya pengisian nitrogen murni sangat direkomendasikan untuk alat berat tambang. Sebutkan satu langkah wajib sebelum memadamkan kebakaran ban OTR.</p>
@@ -725,7 +725,7 @@
   <p><strong>Catatan:</strong> Menjelaskan arti peringkat kelas A hingga E pada hambatan gulir, cengkeraman pengereman basah, dan angka desibel luar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan arti peringkat kelas A hingga E pada hambatan gulir, cengkeraman pengereman basah, dan angka desibel luar.</p>
-  <h4>Poin bahasan</h4><p>Label ban resmi membantu pembeli menilai secara objektif kompromi antara hemat bahan bakar, jarak rem basah, dan kebisingan jalan. (Halderman, 2020)</p>
+  <h4>Poin bahasan</h4><p>Label ban resmi membantu pembeli menilai secara objektif kompromi antara hemat bahan bakar, jarak rem basah, dan kebisingan jalan. (UNECE, 2025)</p>
   <h4>Definisi &amp; notasi</h4><p>Rolling resistance class; wet grip class; external rolling noise (dB).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Prioritaskan kelas wet grip tinggi untuk daerah bercurah hujan lebat. 2. Pertimbangkan hambatan gulir rendah untuk armada jarak jauh dan EV.</p>
   <h4>Contoh &amp; latihan</h4><p>Perbedaan jarak pengereman basah antara ban kelas A dan kelas E pada 80 km/jam dapat mencapai belasan meter dalam pengujian standar. Sebutkan kompromi klasik dalam desain kompon antara hambatan gulir rendah dan cengkeraman basah.</p>
@@ -808,7 +808,7 @@
   <p><strong>Catatan:</strong> Mengenal struktur jari-jari polimer elastis yang menopang beban tanpa risiko pecah atau kempes akibat paku.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenal struktur jari-jari polimer elastis yang menopang beban tanpa risiko pecah atau kempes akibat paku.</p>
-  <h4>Poin bahasan</h4><p>Ban airless sangat menjanjikan untuk armada otonom, kendaraan utilitas, dan forklift luar ruang meski tantangan kebisingan serta panas kecepatan tinggi masih dikembangkan. (Pacejka, 2012)</p>
+  <h4>Poin bahasan</h4><p>Ban airless sangat menjanjikan untuk armada otonom, kendaraan utilitas, dan forklift luar ruang meski tantangan kebisingan serta panas kecepatan tinggi masih dikembangkan. (Wong, 2024; UNECE, 2025)</p>
   <h4>Definisi &amp; notasi</h4><p>NPT = Non-Pneumatic Tire; deformable polymer spokes.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Evaluasi keunggulan bebas bocor pada lokasi banyak paku/serpihan besi. 2. Bandingkan kenyamanan dan efisiensi gulir terhadap ban pneumatik tradisional.</p>
   <h4>Contoh &amp; latihan</h4><p>Kelemahan utama ban tanpa udara pada mobil penumpang jalan tol saat ini adalah getaran tambahan, hambatan gulir, serta risiko kerikil terjebak di celah jari-jari. Sebutkan satu sektor yang paling cepat mengadopsi ban tanpa udara.</p>
@@ -821,7 +821,7 @@
   <p><strong>Catatan:</strong> Menjelaskan integrasi sensor suhu, beban aktual, keausan tapak, dan kondisi jalan langsung di dalam lapisan dalam ban.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan integrasi sensor suhu, beban aktual, keausan tapak, dan kondisi jalan langsung di dalam lapisan dalam ban.</p>
-  <h4>Poin bahasan</h4><p>Data waktu nyata dari dalam ban memungkinkan sistem ABS/ESC menyesuaikan strategi pengereman secara otomatis saat aspal berubah dari kering ke basah. (Pacejka, 2012)</p>
+  <h4>Poin bahasan</h4><p>Data waktu nyata dari dalam ban memungkinkan sistem ABS/ESC menyesuaikan strategi pengereman secara otomatis saat aspal berubah dari kering ke basah. (Wong, 2024; UNECE, 2025)</p>
   <h4>Definisi &amp; notasi</h4><p>Intelligent tire; in-tire strain &amp; temperature sensor; V2V road hazard alert.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pahami manfaat peringatan dini kondisi aquaplaning dan aus kritis. 2. Pertimbangkan tantangan ketahanan sensor terhadap jutaan siklus guncangan dan panas.</p>
   <h4>Contoh &amp; latihan</h4><p>Armada logistik yang menggunakan sensor beban dan suhu tertanam mampu mencegah ledakan ban tol sekaligus menghitung efisiensi muatan aktual. Sebutkan satu manfaat data kondisi gesekan ban bagi pengembangan mobil otonom.</p>
@@ -909,7 +909,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Gunakan M/T hanya untuk armada off-road/perkebunan berlumpur berat. 2. Jaga jarak pengereman ekstra jauh saat melaju di jalan aspal hujan.</p>
   <h4>Contoh &amp; latihan</h4><p>Pengemudi truk ringan perkebunan yang memakai ban M/T harus ekstra waspada saat masuk aspal licin karena area kontak karet aktual lebih sempit daripada ban aspal biasa. Mengapa blok lebar ban M/T terasa sangat berisik di kecepatan 80 km/jam?</p>
   <h4>Batas Cakupan</h4><p>Ban khusus medan ekstrem.</p>
-  <h4>Keterkaitan</h4><p>Membandingkan langsung Bab 12C.</p>
+  <h4>Keterkaitan</h4><p>Membandingkan langsung karakteristik tapak kasar ini dengan ban All-Terrain (A/T) pada Bab 13C.</p>
   <h4>Kesalahan umum</h4><p>Mengira ban M/T otomatis paling mencengkeram di jalan beton basah.</p>
   </details>
   <details>
@@ -921,7 +921,7 @@
   <h4>Definisi &amp; notasi</h4><p>Parameter keputusan: % aspal vs tanah, curah hujan, target umur, kenyamanan, dan biaya.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Tentukan 2 prioritas utama rute harian. 2. Saring kelas ban yang sesuai. 3. Pastikan ukuran, LI, dan SR memenuhi spesifikasi pelat pintu.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk mobil listrik perkotaan di iklim hujan tropis, ban H/T khusus EV berhambatan gulir rendah dan wet grip kelas A jauh lebih tepat dibanding ban A/T gagah. Pilih kelas ban terbaik untuk kendaraan teknisi tambang dengan rute 50% aspal dan 50% batu kerikil.</p>
-  <h4>Batas Cakupan</h4><p>Penghubung praktis menuju studi kasus Bab 14.</p>
+  <h4>Batas Cakupan</h4><p>Penghubung praktis menuju studi kasus diagnosis dan pemilihan ban nyata pada Bab 14.</p>
   <h4>Keterkaitan</h4><p>Melengkapi seluruh bab jenis ban.</p>
   <h4>Kesalahan umum</h4><p>Membeli ban semata karena motif dinding samping agresif tanpa mempertimbangkan keselamatan aspal basah.</p>
   </details>
@@ -1061,7 +1061,7 @@
   <h4>Definisi &amp; notasi</h4><p>Kunci torsi; tire cage (truk); patch-plug internal.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Perhatikan apakah teknisi mengencangkan akhir memakai kunci torsi. 2. Pastikan ban bekas yang ditambal dibuka dari pelek untuk dicek sisi dalamnya.</p>
   <h4>Contoh &amp; latihan</h4><p>Bengkel yang bersedia menambal benjol dinding samping dengan lem panas demi menuruti permintaan pelanggan justru membahayakan nyawa pengemudi. Sebutkan tiga ciri utama bengkel ban yang menerapkan praktik aman.</p>
-  <h4>Batas Cakupan</h4><p>Menutup Bab 14 dan membuka evaluasi lintas buku Bab 15.</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 15 dan membuka pembahasan kumpulan salah kaprah pada Bab 16.</p>
   <h4>Keterkaitan</h4><p>Edukasi konsumen otomotif.</p>
   <h4>Kesalahan umum</h4><p>Memilih bengkel semata berdasarkan biaya tambal paling murah di pinggir jalan.</p>
   </details>
@@ -1131,7 +1131,7 @@
   <h4>Definisi &amp; notasi</h4><p>Trade-off lebar tapak: grip kering naik vs risiko aquaplaning hujan naik.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pilih lebar ban seimbang sesuai bobot mobil dan kondisi iklim hujan. 2. Pastikan kualitas alur pembuangan air selalu baik.</p>
   <h4>Contoh &amp; latihan</h4><p>Mobil ringan yang dipasangi ban super lebar ala mobil balap sering terasa berenang liar di jalan tol basah bergenangan. Sebutkan alasan mengapa mobil reli lintasan hujan atau salju justru memakai ban relatif ramping.</p>
-  <h4>Batas Cakupan</h4><p>Menutup Bab 15 dan membuka rangkuman Bab 16.</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 16 dan membuka ringkasan konsep kunci pada Bab 17.</p>
   <h4>Keterkaitan</h4><p>Menerapkan fisika aquaplaning Bab 5C.</p>
   <h4>Kesalahan umum</h4><p>Menganggap makin lebar ban makin kebal terhadap segala kondisi jalan licin.</p>
   </details>
@@ -1201,7 +1201,7 @@
   <h4>Definisi &amp; notasi</h4><p>Evaluasi terpadu akhir buku.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Hitung OD dan kecocokan ganti ukuran ban. 2. Evaluasi ambang aquaplaning saat tekanan turun. 3. Pilih langkah perbaikan tepat untuk paku di bahu ban.</p>
   <h4>Contoh &amp; latihan</h4><p>Skenario: pengemudi sedan mengeluh ban belakang botak di tengah dan setir bergetar di 100 km/jam. Tentukan dua kemungkinan akar masalah paling utama dan urutan pemeriksaannya.</p>
-  <h4>Batas Cakupan</h4><p>Menutup Bab 16 menuju transisi drivetrain Buku 77.</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 17 menuju bab transisi drivetrain pada Bab 18.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan kelanjutan ke Buku 77.</p>
   <h4>Kesalahan umum</h4><p>Hanya berfokus pada harga ban tanpa memperhatikan keamanan hujan dan indeks beban.</p>
   </details>
@@ -1283,4 +1283,7 @@
 <li>Gillespie, T. D. (2021). Fundamentals of Vehicle Dynamics (Revised Edition). SAE International. ISBN 978-1-4686-0176-3.</li>
 <li>Halderman, J. D. (2020). Automotive Technology: Principles, Diagnosis, and Service (6th ed.). Pearson. ISBN 978-0-13-525727-2.</li>
 <li>Reimpell, J., Stoll, H., &amp; Betzler, J. W. (2001). The Automotive Chassis: Engineering Principles (2nd ed.). Butterworth-Heinemann. ISBN 0-7506-5054-0.</li>
+<li>UNECE (2025). UN Regulation No. 117: Uniform provisions concerning the approval of tyres with regard to rolling sound emissions and/or to adhesion on wet surfaces and/or to rolling resistance (Revision 5). https://unece.org/sites/default/files/2025-09/R117r5e.pdf</li>
+<li>Goodyear Tire &amp; Rubber Company. Off-The-Road (OTR) Engineering Data Book: TKPH/TMPH Rating Guidelines (SAE J1098). https://otrtires.com/wp-content/uploads/19-Goodyear-OTR-Databook-Orientation.pdf</li>
+<li>Wong, J. Y. (2024). Terramechanics and Off-Road Vehicle Engineering: Terrain Behaviour and Off-Road Mobility (3rd ed.). Butterworth-Heinemann. ISBN 978-0-443-15614-4.</li>
 </ul>
