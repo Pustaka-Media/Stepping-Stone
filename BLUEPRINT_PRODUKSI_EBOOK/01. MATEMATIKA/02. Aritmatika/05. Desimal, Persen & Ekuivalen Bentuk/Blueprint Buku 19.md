@@ -402,7 +402,7 @@
 <li>Jika diperlukan, uji persamaan dengan perkalian silang.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p><strong>Contoh:</strong> Periksa apakah $96\%=\frac{24}{25}$. Perkalian silang memberi $96\times25=2400$ dan $100\times24=2400$, jadi nilainya setara. Selain itu, $\frac{24}{25}\times100\%=96\%$ dan FPB(24, 25) = 1, sehingga pecahannya paling sederhana. <strong>Latihan:</strong> Periksa klaim bahwa $42\%=\frac{21}{50}$. <strong>Jawaban:</strong> Benar, sebab $42\times50=2100$ dan $100\times21=2100$. FPB(21, 50) = 1, sehingga bentuknya paling sederhana.</p>
+<p><strong>Contoh:</strong> Periksa apakah $96\%=\frac{24}{25}$. Perkalian silang memberi $96\times25=2400$ dan $100\times24=2400$, jadi nilainya setara. Di samping itu, $\frac{24}{25}\times100\%=96\%$ dan FPB(24, 25) = 1, sehingga pecahannya paling sederhana. <strong>Latihan:</strong> Periksa klaim bahwa $42\%=\frac{21}{50}$. <strong>Jawaban:</strong> Benar, sebab $42\times50=2100$ dan $100\times21=2100$. FPB(21, 50) = 1, sehingga bentuknya paling sederhana.</p>
 <h4>Batas Cakupan</h4>
 <p>Subbab ini memeriksa kesetaraan dan kesederhanaan, bukan menghitung persen dari kuantitas atau membandingkan rasio dalam situasi kompleks. Nilai tempat desimal dibahas di Buku 18, sedangkan tabel ekuivalen tiga bentuk dan desimal berulang dibahas di Buku 20.</p>
 <h4>Keterkaitan</h4>
