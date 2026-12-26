@@ -2,5129 +2,2574 @@
 
 <h2>Daftar Bab Buku 54</h2>
 
-<p><strong>Batas Cakupan:</strong> Steam system efficiency: audit steam trap, kebocoran uap, kondensat recovery; isolasi dan hot spots; optimasi tekanan dan blowdown; flash steam; header balance; ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan Keandalan) di Konversi Energi dan Termofluida; heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) di Konversi Energi dan Termofluida. Neraca utilitas pabrik dan manajemen aset utilitas ada di Buku 47 (Rekayasa Terapan dan Keandalan). TIDAK membahas teknologi ketel dan pembakar (milik Buku 36 (Rekayasa Terapan dan Keandalan) di Konversi Energi dan Termofluida), tidak membahas desain jaringan pipa (milik rumpun Gambar Teknik, CAD, dan Simulasi di Konstruksi dan Perancangan Mekanikal), dan tidak membahas keselamatan bejana tekan (milik Buku 45 (Rekayasa Terapan dan Keandalan))</p>
+<p><strong>Batas Cakupan:</strong> Steam system efficiency: audit steam trap, kebocoran uap eksternal, pemulihan kondensat; insulasi termal dan survei hot spots; optimasi tekanan operasi dan blowdown; pemanfaatan flash steam; keseimbangan header bertingkat (HP/MP/LP); efisiensi pemakaian akhir; pemantauan daring, keselamatan kerja uap, analisis ekonomi/CO2, serta tata kelola ISO 50001. Teknologi peralatan ketel dan pembakar milik Buku 36 (Konversi Energi dan Termofluida); perancangan termal penukar kalor milik Buku 42; keselamatan bejana tekan milik Buku 45; neraca utilitas pabrik terpadu dan manajemen aset utilitas milik Buku 47. TIDAK membahas desain jaringan pipa CAD maupun perizinan statuter ketel uap.</p>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: steam yang Hemat: Sistem Uap dari Ketel ke Proses</h2></summary>
+<summary><h2>Bab 1: Peta Efisiensi Sistem Uap Industri dan Batas Cakupan</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Steam yang Hemat: Sistem Uap dari Ketel ke Proses" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Energi dan Utilitas Pabrik). Isi bab bergerak melalui pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini; Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah; Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini; Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: steam yang Hemat: Sistem Uap dari Ketel ke Proses sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab pembuka membangun kerangka empat zona sistem uap (pembangkitan, distribusi, pemakaian akhir, dan pemulihan kondensat) menurut U.S. DOE Sourcebook Edisi 2 agar peluang penghematan energi dapat diprioritaskan secara sistemik.</p>
 
   <details>
-  <summary><h3>A. Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Empat zona sistem uap dari umpan ketel hingga pemulihan kondensat</h3></summary>
 
+  <p><strong>Catatan:</strong> Memetakan batas fisik empat zona sistem uap dan mengidentifikasi titik ukur utama untuk perhitungan efisiensi distribusi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: steam yang Hemat: Sistem Uap dari Ketel ke Proses. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Memetakan aliran massa dan entalpi melintasi empat zona sistem uap industri.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian peta dalam peta dan kedudukan bahasan: steam yang Hemat: Sistem Uap dari Ketel ke Proses</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: kebocoran udara tekan adalah quick win paling umum; kerangka kerja terkait: udara tekan disebut utilitas termahal di pabrik</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Zona pembangkitan, distribusi, pemakaian akhir proses, dan pemulihan kondensat/air umpan; interaksi antara sisi pasokan dan sisi permintaan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Manajemen Energi dan Utilitas Pabrik: baseline energi (EnB) menjadi pembanding kinerja. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: steam yang Hemat: Sistem Uap dari Ketel ke Proses. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$\eta_{\text{dist}} = \frac{\dot{m}_{\text{useful}}}{\dot{m}_{\text{gen}}} \times 100\%$; mass balance; enthalpy loop.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gambarkan diagram blok sederhana dari pompa air umpan hingga return header kondensat. Catat laju alir massa dan tekanan pada tiap batas zona.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: steam yang Hemat: Sistem Uap dari Ketel ke Proses yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem udara tekan disebut utilitas termahal di pabrik diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Jika ketel menghasilkan 12.000 kg/jam uap tetapi hanya 9.960 kg/jam tiba berguna di proses, efisiensi distribusi adalah $9.960/12.000 = 83{,}0\%$. Latihan: hitung selisih kehilangan massa (jawaban: 2.040 kg/jam).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: steam yang Hemat: Sistem Uap dari Ketel ke Proses. Ruang subbab berikutnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Teknologi konstruksi ruang bakar ketel dan HRSG diserahkan ke Buku 36; neraca seluruh utilitas pabrik di luar uap milik Buku 47.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: steam yang Hemat: Sistem Uap dari Ketel ke Proses. Ke depan, hasilnya diteruskan ke "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem ISO 50001 berjalan pada siklus Plan-Do-Check-Act dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: steam yang Hemat: Sistem Uap dari Ketel ke Proses. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme peta dalam peta dan kedudukan bahasan: steam yang Hemat: Sistem Uap dari Ketel ke Proses</li>
-    <li>Pokok kedudukan bahasan buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: kebocoran udara tekan adalah quick win paling umum; kerangka kerja terkait: udara tekan disebut utilitas termahal di pabrik</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Manajemen Energi dan Utilitas Pabrik: baseline energi (EnB) menjadi pembanding kinerja. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: steam yang Hemat: Sistem Uap dari Ketel ke Proses umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem udara tekan disebut utilitas termahal di pabrik pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: steam yang Hemat: Sistem Uap dari Ketel ke Proses dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem ISO 50001 berjalan pada siklus Plan-Do-Check-Act; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
+  <p>Menjadi kerangka induk bagi pemodelan neraca uap pada Bab 2 dan seluruh audit lapangan Bab 3–17.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: steam yang Hemat: Sistem Uap dari Ketel ke Proses. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengoptimalkan efisiensi pembakaran ketel sambil membiarkan kebocoran distribusi membuang 17% uap yang sudah diproduksi.</p>
+  <p><em>Sumber: U.S. DOE EERE/NREL, Improving Steam System Performance Sourcebook (2nd Ed., DOE/GO-102012-3423).</em></p>
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>B. Mengapa pendekatan sistem mengalahkan perbaikan komponen terpisah</h3></summary>
 
+  <p><strong>Catatan:</strong> Menghitung efek penggandaan energi ketika penghematan pada ujung proses merambat balik ke kebutuhan bahan bakar ketel.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: steam yang Hemat: Sistem Uap dari Ketel ke Proses. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: steam yang Hemat: Sistem Uap dari Ketel ke Proses.</p>
-
+  <p>Menjelaskan dampak berantai penghematan pada sisi pengguna terhadap beban distribusi, ketel, dan pompa air umpan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam peta dan kedudukan bahasan: steam yang Hemat: Sistem Uap dari Ketel ke Proses</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung peta pada subbab ini</li>
-    <li>Kerangka: penggunaan energi signifikan: boiler, chiller, kompresor; dimensi hitung terkait: udara tekan disebut utilitas termahal di pabrik</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Efek penggandaan (compounding savings) ketika pengurangan 1 MW beban uap proses otomatis menurunkan kehilangan pipa, laju blowdown, dan bahan bakar ketel.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Manajemen Energi dan Utilitas Pabrik: udara tekan disebut utilitas termahal di pabrik. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: steam yang Hemat: Sistem Uap dari Ketel ke Proses umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>$\Delta Q_{\text{fuel}} = \frac{\Delta Q_{\text{process}}}{\eta_{\text{boiler}} \cdot \eta_{\text{dist}}}$; steam multiplier.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: penggunaan energi signifikan: boiler, chiller, kompresor. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Mulai audit dari sisi pemakaian akhir dan kebocoran (sisi permintaan) sebelum menyimpulkan kebutuhan penambahan kapasitas ketel baru.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem ISO 50001 berjalan pada siklus Plan-Do-Check-Act pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Penghematan 500 kW panas pada sisi proses dengan $\eta_{\text{boiler}} = 0{,}82$ dan $\eta_{\text{dist}} = 0{,}85$ menurunkan konsumsi bahan bakar sekitar $500/(0{,}82 \times 0{,}85) = 717{,}4\text{ kW}$. Latihan: hitung penghematan jika $\eta_{\text{boiler}}$ naik ke 0,88 (jawaban: 668,4 kW).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: steam yang Hemat: Sistem Uap dari Ketel ke Proses. Ruang subbab sebelumnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup pemodelan dinamika beban uap transien detik-per-detik pada kontrol turbin uap.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem baseline energi (EnB) menjadi pembanding kinerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: steam yang Hemat: Sistem Uap dari Ketel ke Proses. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: steam yang Hemat: Sistem Uap dari Ketel ke Proses.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait peta dalam peta dan kedudukan bahasan: steam yang Hemat: Sistem Uap dari Ketel ke Proses</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: penggunaan energi signifikan: boiler, chiller, kompresor; dimensi hitung terkait: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Manajemen Energi dan Utilitas Pabrik: baseline energi (EnB) menjadi pembanding kinerja. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: steam yang Hemat: Sistem Uap dari Ketel ke Proses. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: steam yang Hemat: Sistem Uap dari Ketel ke Proses yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem ISO 50001 berjalan pada siklus Plan-Do-Check-Act diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: steam yang Hemat: Sistem Uap dari Ketel ke Proses dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem penggunaan energi signifikan: boiler, chiller, kompresor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: steam yang Hemat: Sistem Uap dari Ketel ke Proses. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan peta dalam peta dan kedudukan bahasan: steam yang Hemat: Sistem Uap dari Ketel ke Proses</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung; dimensi hitung terkait: udara tekan disebut utilitas termahal di pabrik</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: steam yang Hemat: Sistem Uap dari Ketel ke Proses umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: baseline energi (EnB) menjadi pembanding kinerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: steam yang Hemat: Sistem Uap dari Ketel ke Proses diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: steam yang Hemat: Sistem Uap dari Ketel ke Proses. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: steam yang Hemat: Sistem Uap dari Ketel ke Proses dengan pakem udara tekan disebut utilitas termahal di pabrik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi alasan strategis urutan pembahasan dari audit lapangan sebelum optimasi header dan tekanan pada Bab 11–13.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Membeli ketel tambahan berkapasitas besar padahal defisit tekanan semata-mata dipicu puluhan steam trap gagal terbuka.</p>
+  <p><em>Sumber: U.S. DOE EERE/NREL Sourcebook (2nd Ed.); ISO 50001:2018.</em></p>
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>C. Indikator kinerja energi (EnPI) sistem uap berbasis ISO 50001:2018</h3></summary>
 
+  <p><strong>Catatan:</strong> Merancang baseline SEC dan indikator kinerja terukur sesuai pendekatan siklus PDCA ISO 50001:2018.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: steam yang Hemat: Sistem Uap dari Ketel ke Proses. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menyusun indikator kinerja energi spesifik untuk memantau tren penghematan sistem uap secara objektif.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam peta dalam peta dan kedudukan bahasan: steam yang Hemat: Sistem Uap dari Ketel ke Proses</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: ISO 50001 berjalan pada siklus Plan-Do-Check-Act; dimensi hitung terkait: penggunaan energi signifikan: boiler, chiller, kompresor</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Specific Energy Consumption (SEC) dalam ton uap/ton produk atau kWh bahan bakar/ton uap; penetapan baseline energi (EnB) dan faktor normalisasi cuaca/produksi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Manajemen Energi dan Utilitas Pabrik: ISO 50001 berjalan pada siklus Plan-Do-Check-Act. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: steam yang Hemat: Sistem Uap dari Ketel ke Proses. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$SEC = \frac{\dot{m}_{\text{steam}}}{\dot{P}_{\text{product}}}$; EnPI (Energy Performance Indicator); EnB (Energy Baseline).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: baseline energi (EnB) menjadi pembanding kinerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kumpulkan data konsumsi uap dan volume produksi minimal 12 bulan untuk membentuk regresi garis dasar sebelum proyek penghematan dijalankan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: steam yang Hemat: Sistem Uap dari Ketel ke Proses yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem kebocoran udara tekan adalah quick win paling umum diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pabrik mengolah 4.000 ton produk/bulan dengan 10.000 ton uap, menghasilkan $SEC = 2{,}50\text{ ton uap/ton produk}$. Setelah audit menurunkan uap ke 8.800 ton, $SEC$ turun ke 2,20 (hemat 12%). Latihan: hitung persentase penurunan SEC bila uap turun ke 9.000 ton (jawaban: 10%).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: steam yang Hemat: Sistem Uap dari Ketel ke Proses. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas tata cara sertifikasi eksternal ISO 50001 oleh badan akreditasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: steam yang Hemat: Sistem Uap dari Ketel ke Proses untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyediakan metrik evaluasi untuk tinjauan KPI dan peta jalan Bab 18–19.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membandingkan total pemakaian bahan bakar mentah bulanan tanpa menormalisasinya terhadap perubahan volume produksi.</p>
+  <p><em>Sumber: ISO 50001:2018 (Energy Management Systems).</em></p>
+  </details>
 
+  <details>
+  <summary><h3>D. Properti dasar uap jenuh dan panas laten untuk audit lapangan</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyiapkan parameter entalpi standar IAPWS-IF97 sebagai basis hitung neraca panas seluruh bab buku.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menggunakan nilai entalpi cairan jenuh ($h_f$), panas laten ($h_{fg}$), dan entalpi uap jenuh ($h_g$) dalam perhitungan cepat.</p>
+  <h4>Poin bahasan</h4>
+  <p>Keunggulan panas laten pada suhu konstan; pembacaan tabel uap IAPWS-IF97 pada 10 bar abs, 4 bar abs, dan tekanan atmosfer.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>$h_g = h_f + h_{fg}$ (kJ/kg); pada 10 bar abs: $T_{\text{sat}} = 179{,}9\text{ °C}$, $h_f = 762{,}8$, $h_{fg} = 2.014{,}3$, $h_g = 2.777{,}1\text{ kJ/kg}$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tentukan tekanan absolut ($P_{\text{abs}} = P_{\text{gauge}} + 1{,}013\text{ bar}$), lalu ambil nilai $h_f$ dan $h_{fg}$ dari tabel uap jenuh.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Porsi panas laten pada 10 bar abs adalah $2.014{,}3/2.777{,}1 = 72{,}5\%$ dari total entalpi uap. Latihan: hitung porsi panas laten pada 1,013 bar abs dengan $h_f = 419{,}1$ dan $h_{fg} = 2.256{,}4\text{ kJ/kg}$ (jawaban: 84,3%).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas derivasi persamaan keadaan uap lewat jenuh superheater bertekanan ultra-kritis.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi tabel referensi utama untuk seluruh perhitungan flash steam (Bab 8) dan kondensat (Bab 7).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan tekanan gauge langsung ke tabel uap absolut sehingga menimbulkan kesalahan temperatur jenuh.</p>
+  <p><em>Sumber: IAPWS-IF97; U.S. DOE Steam System Sourcebook (2nd Ed.).</em></p>
+  </details>
+
+  <details>
+  <summary><h3>E. Peta pemisahan dari buku tetangga dan ruang lingkup praktik</h3></summary>
+
+  <p><strong>Catatan:</strong> Memperjelas batas irisan antar-buku dalam cabang agar tidak terjadi tumpang tindih materi teknis.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memastikan cakupan buku tetap fokus pada efisiensi operasional uap dari ketel hingga proses.</p>
+  <h4>Poin bahasan</h4>
+  <p>Perbedaan tugas dengan Buku 36 (peralatan ketel/pembakar), Buku 42 (desain heat exchanger), Buku 45 (keselamatan bejana tekan), dan Buku 47 (manajemen utilitas terpadu).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Boundary definition; scope check; operational steam efficiency.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Periksa apakah setiap topik studi mengarah pada penghematan bahan bakar, air, atau penekanan kerugian uap tanpa merancang ulang perangkat keras ketel utama.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Audit perbaikan steam trap dan insulasi katup termasuk Buku 54; perancangan ketebalan cangkang steam drum termasuk Buku 45. Latihan: klasifikasikan pemulihan panas blowdown vs desain pembakar low-NOx (jawaban: Buku 54 vs Buku 36).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup tata letak gambar isometrik CAD jaringan pipa baru maupun sertifikasi keselamatan operator ketel uap.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjaga kohesi seluruh seri Teknik Mesin pada cabang Rekayasa Terapan dan Keandalan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengulang bab teori pembakaran dan pemilihan burner dari buku peralatan ketel sehingga fokus audit uap kabur.</p>
+  <p><em>Sumber: U.S. DOE EERE/NREL Sourcebook (2nd Ed.).</em></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Sejarah perkembangan pemahaman tentang heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)</h2></summary>
+<summary><h2>Bab 2: Neraca Massa, Energi, dan Pengukuran Aliran Uap</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Steam yang Hemat: Sistem Uap dari Ketel ke Proses" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Energi dan Utilitas Pabrik). Isi bab bergerak melalui besaran penentu dan hubungan dasar heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan); Mekanisme heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) langkah demi langkah; Bukti, data, dan contoh pendukung heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan); Salah tafsir yang lazim mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memandu pembangunan neraca massa dan energi sistem uap pabrik untuk mengkuantifikasi ke mana setiap kilogram uap dan megajoule energi mengalir sebelum kampanye perbaikan dimulai.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)</h3></summary>
+  <summary><h3>A. Penyusunan neraca massa uap (ketel, proses, blowdown, dan hilang)</h3></summary>
 
+  <p><strong>Catatan:</strong> Menggunakan neraca air makeup sederhana untuk menghitung besaran kehilangan sistem yang belum terukur.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai heat exchanger milik Buku 42 (Rekayasa Terapan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menutup persamaan kekekalan massa untuk menemukan porsi uap tak terlacak (unaccounted steam).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)</li>
-    <li>Pokok hubungan dasar heat exchanger milik Buku 42 (Rekayasa Terapan pada subbab ini</li>
-    <li>Pokok keandalan) pada subbab ini</li>
-    <li>Kerangka: ISO 50001 berjalan pada siklus Plan-Do-Check-Act; kerangka kerja terkait: udara tekan disebut utilitas termahal di pabrik</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Hubungan antara air makeup ($\dot{m}_{\text{mu}}$), kembalian kondensat ($\dot{m}_{\text{cond}}$), uap produksi ($\dot{m}_s$), laju blowdown ($\dot{m}_{\text{bd}}$), dan kehilangan kebocoran/venting.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) sebagaimana dirumuskan pakem kelompok Manajemen Energi dan Utilitas Pabrik: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap. Istilah penyusunnya — heat exchanger milik Buku 42 (Rekayasa Terapan; keandalan) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$\dot{m}_{\text{mu}} + \dot{m}_{\text{cond}} = \dot{m}_s + \dot{m}_{\text{bd}}$; $\dot{m}_{\text{loss}} = \dot{m}_{\text{mu}} - \dot{m}_{\text{bd}} - \dot{m}_{\text{direct}}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) diringkas oleh pakem kelompok berikut: penggunaan energi signifikan: boiler, chiller, kompresor. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Ukur total air makeup pada pompa masuk dan kondensat kembali pada tangki umpan selama 24 jam tunak. Kurangkan blowdown dan pemakaian uap injeksi langsung.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus heat exchanger milik Buku 42 (Rekayasa Terapan dari awal sampai akhir: rumusan soal, penerapan pakem ISO 50001 berjalan pada siklus Plan-Do-Check-Act pada heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data heat exchanger milik Buku 42 (Rekayasa Terapan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Bila makeup 4.200 kg/jam, blowdown 900 kg/jam, dan uap injeksi langsung 500 kg/jam, kehilangan uap dan kondensat terbuang mencapai $4.200 - 900 - 500 = 2.800\text{ kg/jam}$. Latihan: hitung persen pemulihan kondensat jika total uap 10.000 kg/jam dan uap langsung 500 kg/jam (jawaban: 70,5%).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Ruang subbab berikutnya ("Mekanisme heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup neraca reaksi kimia air demineralisasi pada instalasi water treatment plant.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Ke depan, hasilnya diteruskan ke "Mekanisme heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem udara tekan disebut utilitas termahal di pabrik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) sebagai bahan mentahnya.</p>
-
+  <p>Menentukan besaran potensi penghematan air dan panas pada Bab 7 dan Bab 10.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem penggunaan energi signifikan: boiler, chiller, kompresor, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengabaikan uap injeksi langsung ke proses sehingga seluruh selisih air makeup dianggap kebocoran pipa.</p>
+  <p><em>Sumber: U.S. DOE Sourcebook (2nd Ed.); ASME PTC 4-2013 (R2023).</em></p>
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) langkah demi langkah</h3></summary>
+  <summary><h3>B. Penilaian efisiensi ketel operasional berbasis metode tidak langsung</h3></summary>
 
+  <p><strong>Catatan:</strong> Menurunkan nilai ekonomi marjinal per ton uap dengan mempertimbangkan suhu air umpan dan efisiensi aktual ketel.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Pada akhir subbab, pembaca sanggup membedakan heat exchanger milik Buku 42 (Rekayasa Terapan dari keandalan) dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan).</p>
-
+  <p>Memanfaatkan konsep rugi-rugi ASME PTC 4-2013 (R2023) untuk menentukan biaya sebenarnya per ton uap.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme heat exchanger milik Buku 42 (Rekayasa Terapan dalam sejarah perkembangan pemahaman tentang heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)</li>
-    <li>Pokok keandalan) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: udara tekan disebut utilitas termahal di pabrik; dimensi hitung terkait: kebocoran udara tekan adalah quick win paling umum</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Perbedaan efisiensi langsung (rasio output/input) vs tidak langsung (100% dikurangi rugi gas buang, radiasi, dan blowdown); dampak excess air O2.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan), dibaca persis dalam pakem kelompok Manajemen Energi dan Utilitas Pabrik: baseline energi (EnB) menjadi pembanding kinerja. Istilah penyusunnya — heat exchanger milik Buku 42 (Rekayasa Terapan; keandalan) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$\eta_{\text{ind}} = 100\% - (L_{\text{dry flue}} + L_{\text{moisture}} + L_{\text{rad}} + L_{\text{bd}})$; $C_{\text{steam}} = \frac{C_{\text{fuel}} \cdot (h_g - h_{fw})}{\eta_{\text{boiler}}}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kebocoran udara tekan adalah quick win paling umum. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan pembacaan suhu cerobong dan kadar O2 flue gas sebagai indikator kesehatan biaya uap saat ini untuk memvaluasi setiap kilogram kebocoran uap.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) yang memuat heat exchanger milik Buku 42 (Rekayasa Terapan: diketahui dan ditanyakan ditulis lebih dulu, pakem ISO 50001 berjalan pada siklus Plan-Do-Check-Act diterapkan pada heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada heat exchanger milik Buku 42 (Rekayasa Terapan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pada efisiensi 82%, entalpi uap 2.777,1 kJ/kg, air umpan 377 kJ/kg (90 °C), dan harga energi USD 0,04/kWh_th, biaya bahan bakar uap adalah $(2.400{,}1/3.600)/0{,}82 \times 0{,}04 \times 1.000 = \text{USD } 32{,}52\text{/ton}$. Latihan: hitung biaya jika air umpan dingin 25 °C ($h_{fw} = 104{,}8$ kJ/kg) (jawaban: USD 36,21/ton).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)") dan subbab berikutnya ("Bukti, data, dan contoh pendukung heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Prosedur uji penerimaan formal lengkap ketel baru merujuk langsung ke kode ASME PTC 4-2013 (R2023) dan Buku 36.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)" sebagai bekal masuk; tanpa bekal itu, heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menetapkan harga marjinal uap (USD/ton) untuk seluruh analisis ROI audit pada Bab 3–17.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kebocoran udara tekan adalah quick win paling umum); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menghitung penghematan kebocoran uap menggunakan harga gas mentah tanpa membaginya dengan efisiensi ketel.</p>
+  <p><em>Sumber: ASME PTC 4-2013 (R2023, Fired Steam Generators).</em></p>
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)</h3></summary>
+  <summary><h3>C. Pemilihan dan koreksi alat ukur laju alir uap (orifice, vortex, DP)</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengoreksi kesalahan pembacaan densitas uap pada flowmeter DP agar neraca header tidak meleset.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai heat exchanger milik Buku 42 (Rekayasa Terapan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghindari salah hitung energi akibat pembacaan flowmeter uap yang tidak terkompensasi tekanan dan suhu.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung heat exchanger milik Buku 42 (Rekayasa Terapan pada subbab ini</li>
-    <li>Kerangka: ISO 50001 berjalan pada siklus Plan-Do-Check-Act; kerangka kerja terkait: penggunaan energi signifikan: boiler, chiller, kompresor</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Prinsip vortex shedding vs differential pressure orifice; efek penyimpangan tekanan aktual terhadap densitas uap ($\rho$); kebutuhan kompensasi P/T.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) sebagaimana dirumuskan pakem kelompok Manajemen Energi dan Utilitas Pabrik: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung. Unsur istilah yang menyusunnya (heat exchanger milik Buku 42 (Rekayasa Terapan; keandalan)) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>$\dot{m}_{\text{corr}} = \dot{m}_{\text{ind}} \sqrt{\frac{\rho_{\text{act}}}{\rho_{\text{design}}}}$ untuk meter DP/orifice.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) diringkas oleh pakem kelompok berikut: baseline energi (EnB) menjadi pembanding kinerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Catat tekanan garis aktual saat membaca panel flowmeter. Bila tekanan berbeda &gt;5% dari basis desain meter, lakukan koreksi akar rasio densitas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus heat exchanger milik Buku 42 (Rekayasa Terapan dari awal sampai akhir: rumusan soal, penerapan pakem udara tekan disebut utilitas termahal di pabrik pada heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data heat exchanger milik Buku 42 (Rekayasa Terapan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Meter orifice yang dirancang pada 10 bar abs ($\rho = 5{,}15\text{ kg/m}^3$) tetapi beroperasi pada 8 bar abs ($\rho = 4{,}16\text{ kg/m}^3$) akan membaca terlalu tinggi sebesar faktor $\sqrt{5{,}15/4{,}16} = 1{,}113$ (+11,3%). Latihan: jika panel menunjukkan 10.000 kg/jam, hitung laju massa sebenarnya (jawaban: 8.987 kg/jam).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Ruang subbab sebelumnya ("Mekanisme heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup pemrograman sinyal HART/Modbus transmitter tekanan diferensial.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem penggunaan energi signifikan: boiler, chiller, kompresor; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil heat exchanger milik Buku 42 (Rekayasa Terapan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dalam sejarah perkembangan pemahaman tentang heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)</li>
-    <li>Pokok keandalan) pada subbab ini</li>
-    <li>Kerangka: ISO 50001 berjalan pada siklus Plan-Do-Check-Act; dimensi hitung terkait: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) sebagaimana dirumuskan pakem kelompok Manajemen Energi dan Utilitas Pabrik: udara tekan disebut utilitas termahal di pabrik. Unsur istilah yang menyusunnya (heat exchanger milik Buku 42 (Rekayasa Terapan; keandalan)) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) diringkas oleh pakem kelompok berikut: baseline energi (EnB) menjadi pembanding kinerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus heat exchanger milik Buku 42 (Rekayasa Terapan dari awal sampai akhir: rumusan soal, penerapan pakem efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung pada heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data heat exchanger milik Buku 42 (Rekayasa Terapan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)" sebagai bekal masuk; tanpa bekal itu, heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem kebocoran udara tekan adalah quick win paling umum; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) sebagai bahan mentahnya.</p>
-
+  <p>Menjaga ketelitian data sub-metering untuk neraca header pada Bab 12.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem baseline energi (EnB) menjadi pembanding kinerja, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menerima angka totalizer uap dari panel lama tanpa mengecek apakah kompensasi tekanan-suhu aktif.</p>
+  <p><em>Sumber: U.S. DOE Sourcebook (2nd Ed.); ISO 5167.</em></p>
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)</h3></summary>
+  <summary><h3>D. Kualitas uap (dryness fraction) dan dampak uap basah pada proses</h3></summary>
 
+  <p><strong>Catatan:</strong> Menilai dampak langsung fraksi kekeringan uap terhadap efisiensi transfer panas dan keausan peralatan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Pada akhir subbab, pembaca sanggup membedakan heat exchanger milik Buku 42 (Rekayasa Terapan dari keandalan) dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan).</p>
-
+  <p>Mengidentifikasi kehilangan kapasitas pemanasan akibat uap basah yang membawa tetesan air (carryover).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam heat exchanger milik Buku 42 (Rekayasa Terapan dalam sejarah perkembangan pemahaman tentang heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)</li>
-    <li>Pokok keandalan) pada subbab ini</li>
-    <li>Kerangka: ISO 50001 berjalan pada siklus Plan-Do-Check-Act; kerangka kerja terkait: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Definisi fraksi kekeringan $x$; pengaruh water hammer, erosi katup PRV, serta penurunan laju transfer panas akibat film air ekstra.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — penggunaan energi signifikan: boiler, chiller, kompresor. Istilah penyusunnya — heat exchanger milik Buku 42 (Rekayasa Terapan; keandalan) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$h = h_f + x \cdot h_{fg}$; untuk $x = 0{,}95$ pada 10 bar abs, panas laten efektif turun 5%.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) bertumpu pada pakem kelompok ini: baseline energi (EnB) menjadi pembanding kinerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Periksa kondisi separator kelembapan (moisture separator) dan penguras header utama sebelum titik pemakaian proses kritis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) diambil kasus yang memuat heat exchanger milik Buku 42 (Rekayasa Terapan, lalu heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dikerjakan mengikuti pakem EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data heat exchanger milik Buku 42 (Rekayasa Terapan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada 10 bar abs ($h_{fg} = 2.014{,}3\text{ kJ/kg}$), uap basah $x = 0{,}92$ kehilangan energi laten $0{,}08 \times 2.014{,}3 = 161{,}1\text{ kJ/kg}$ dibanding uap jenuh kering. Latihan: hitung energi laten tersedia pada $x = 0{,}96$ (jawaban: 1.933,7 kJ/kg).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas penggunaan kalorimeter throttling laboratorium secara konstruktif.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)" sebagai bekal masuk; tanpa bekal itu, heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) untuk dipakai pada bab berikutnya, "Keterkaitan optimasi tekanan dan blowdown dengan bahasan lain di buku ini". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dengan pakem kebocoran udara tekan adalah quick win paling umum; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mendukung pemeriksaan titik drainase header pada Bab 12 dan kinerja trap Bab 3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menaikkan laju alir uap untuk mengejar target suhu padahal masalah sebenarnya adalah uap basah yang merusak katup.</p>
+  <p><em>Sumber: Spirax Sarco Steam Engineering Tutorials; IAPWS-IF97.</em></p>
+  </details>
 
+  <details>
+  <summary><h3>E. Visualisasi diagram Sankey dan identifikasi prioritas rugi terbesar</h3></summary>
+
+  <p><strong>Catatan:</strong> Memetakan aliran energi pabrik secara visual agar urutan proyek penghematan paling cepat balik modal.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengubah tabel neraca energi menjadi diagram Sankey agar pemangku kepentingan langsung melihat kebocoran terbesar.</p>
+  <h4>Poin bahasan</h4>
+  <p>Proporsi lebar panah energi input bahan bakar, uap berguna, rugi gas buang, blowdown, radiasi pipa, trap gagal, dan kondensat terbuang.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Energy loss share $\% = \frac{Q_{\text{loss},i}}{Q_{\text{fuel}}} \times 100\%$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Urutkan seluruh komponen rugi dari megajoule/jam terbesar ke terkecil dan tandai tiga penyumbang utama sebagai target proyek 12 bulan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dari input bahan bakar 10 MW: 6,2 MW menjadi panas berguna proses (62%), 1,8 MW rugi cerobong, 0,9 MW kondensat terbuang, 0,6 MW trap &amp; bocor, 0,3 MW blowdown, dan 0,2 MW pipa tak berinsulasi. Latihan: hitung total persen rugi dari distribusi/recovery (jawaban: 15%).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penggunaan perangkat lunak grafis Sankey spesifik tidak dibatasi pada satu merek.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi ringkasan awal sebelum masuk ke audit detail steam trap pada Bab 3–4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghabiskan waktu memperbaiki rugi insulasi 0,2 MW sebelum menangani 0,9 MW kondensat yang dibuang ke selokan.</p>
+  <p><em>Sumber: U.S. DOE Sourcebook (2nd Ed.); ISO 50001:2018.</em></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Keterkaitan optimasi tekanan dan blowdown dengan bahasan lain di buku ini</h2></summary>
+<summary><h2>Bab 3: Prinsip Kerja dan Klasifikasi Steam Trap Industri</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Steam yang Hemat: Sistem Uap dari Ketel ke Proses" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Energi dan Utilitas Pabrik). Isi bab bergerak melalui besaran penentu dan hubungan dasar optimasi tekanan dan blowdown; Mekanisme optimasi tekanan dan blowdown langkah demi langkah; Bukti, data, dan contoh pendukung optimasi tekanan dan blowdown; Pertanyaan terbuka terkait optimasi tekanan dan blowdown. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan optimasi tekanan dan blowdown dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Steam trap adalah katup otomatis yang membuang kondensat dan udara sembari menahan uap hidup. Bab ini mengupas tiga keluarga utama trap (mekanis, termostatik, termodinamik) agar auditor dapat memilih dan mendiagnosis trap secara tepat.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar optimasi tekanan dan blowdown</h3></summary>
+  <summary><h3>A. Steam trap mekanis: inverted bucket dan float &amp; thermostatic</h3></summary>
 
+  <p><strong>Catatan:</strong> Menguraikan cara kerja fisik trap mekanis serta penempatan tepatnya di jaringan distribusi dan proses.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan optimasi tekanan dan blowdown secara tepat dalam rangkaian keterkaitan optimasi tekanan dan blowdown dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan optimasi tekanan dari blowdown dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan optimasi tekanan dan blowdown dengan bahasan lain di buku ini.</p>
-
+  <p>Membedakan mekanisme pengapungan dan aplikasi optimal trap tipe mekanis.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam keterkaitan optimasi tekanan dan blowdown dengan bahasan lain di buku ini</li>
-    <li>Pokok hubungan dasar optimasi tekanan pada subbab ini</li>
-    <li>Pokok blowdown pada subbab ini</li>
-    <li>Kerangka: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung; kerangka kerja terkait: penggunaan energi signifikan: boiler, chiller, kompresor</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Float &amp; thermostatic (F&amp;T) untuk pengeluaran kondensat kontinu di penukar kalor; inverted bucket untuk tahan water hammer dan jalur header utama.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: optimasi tekanan dan blowdown dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — baseline energi (EnB) menjadi pembanding kinerja. Pembaca dikenalkan pada kosakata pokoknya — optimasi tekanan; blowdown — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan optimasi tekanan dan blowdown dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>F&amp;T trap; inverted bucket trap; air vent integral; continuous vs intermittent discharge.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada optimasi tekanan dan blowdown bertumpu pada pakem kelompok ini: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal optimasi tekanan dan blowdown dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pasang F&amp;T di hilir beban proses termodulasi dengan risiko stall; gunakan inverted bucket dengan priming seal pada jalur uap kotor bertekanan tinggi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan optimasi tekanan dan blowdown dengan bahasan lain di buku ini diambil kasus yang memuat optimasi tekanan, lalu optimasi tekanan dan blowdown dikerjakan mengikuti pakem udara tekan disebut utilitas termahal di pabrik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data optimasi tekanan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga optimasi tekanan dan blowdown harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Reboiler 800 kg/jam kondensat memakai trap F&amp;T agar tidak terjadi genangan kondensat saat beban turun ke 30%. Latihan: jelaskan risiko utama bila inverted bucket kehilangan water seal saat uap superheat (jawaban: blow-through uap hidup).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan optimasi tekanan dan blowdown dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Mekanisme optimasi tekanan dan blowdown langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup perhitungan dimensi internal pegas katup pabrikan.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, optimasi tekanan dan blowdown meletakkan bekal bagi seluruh rangkaian keterkaitan optimasi tekanan dan blowdown dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Mekanisme optimasi tekanan dan blowdown langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan keterkaitan optimasi tekanan dan blowdown dengan bahasan lain di buku ini dengan pakem EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mendasari prosedur pengujian akustik dan termal untuk trap mekanis pada Bab 4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada optimasi tekanan dan blowdown, kekeliruan khas pembaca adalah tertukar antara optimasi tekanan dan blowdown, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memasang trap F&amp;T di area terbuka berisiko beku tanpa insulasi sehingga pelampung mudah pecah.</p>
+  <p><em>Sumber: Spirax Sarco; U.S. DOE Steam Tip Sheets.</em></p>
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme optimasi tekanan dan blowdown langkah demi langkah</h3></summary>
+  <summary><h3>B. Steam trap termostatik: bimetallic dan balanced pressure</h3></summary>
 
+  <p><strong>Catatan:</strong> Menjelaskan prinsip subcooling dan batas penerapan trap termostatik agar salah diagnosis dapat dicegah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan optimasi tekanan dan blowdown secara tepat dalam rangkaian keterkaitan optimasi tekanan dan blowdown dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan optimasi tekanan dari blowdown dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan optimasi tekanan dan blowdown dengan bahasan lain di buku ini.</p>
-
+  <p>Menganalisis pemanfaatan beda suhu antara uap jenuh dan kondensat terdinginkan (subcooled).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme optimasi tekanan dalam keterkaitan optimasi tekanan dan blowdown dengan bahasan lain di buku ini</li>
-    <li>Pokok blowdown langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung; dimensi hitung terkait: baseline energi (EnB) menjadi pembanding kinerja</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Kelebihan pembuangan udara saat start-up dan ukuran kompak; kekurangan tertahannya kondensat panas pada beban penukar kalor kritis (waterlogging).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: optimasi tekanan dan blowdown dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — ISO 50001 berjalan pada siklus Plan-Do-Check-Act. Istilah penyusunnya — optimasi tekanan; blowdown — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan optimasi tekanan dan blowdown dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Subcooling $\Delta T_{\text{sub}} = T_{\text{sat}} - T_{\text{discharge}}$ (umumnya 5–30 °C).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada optimasi tekanan dan blowdown bertumpu pada pakem kelompok ini: udara tekan disebut utilitas termahal di pabrik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal optimasi tekanan dan blowdown dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gunakan trap termostatik pada sistem steam tracing atau aplikasi yang sengaja memanfaatkan panas sensibel kondensat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan optimasi tekanan dan blowdown dengan bahasan lain di buku ini diambil kasus yang memuat optimasi tekanan, lalu optimasi tekanan dan blowdown dikerjakan mengikuti pakem kebocoran udara tekan adalah quick win paling umum sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data optimasi tekanan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga optimasi tekanan dan blowdown harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Trap bimetallic yang disetel membuang pada 20 °C di bawah $T_{\text{sat}}$ 180 °C akan membuka di 160 °C dan menghemat flash steam di pipa tracing. Latihan: sebutkan dampak bila trap ini dipasang pada reboiler cepat (jawaban: kondensat menggenang/waterlogging).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan optimasi tekanan dan blowdown dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar optimasi tekanan dan blowdown") dan subbab berikutnya ("Bukti, data, dan contoh pendukung optimasi tekanan dan blowdown") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menggantikan kurva kalibrasi ekspansi kapsul pabrikan tertentu.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar optimasi tekanan dan blowdown" sebagai bekal masuk; tanpa bekal itu, optimasi tekanan dan blowdown kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung optimasi tekanan dan blowdown", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan keterkaitan optimasi tekanan dan blowdown dengan bahasan lain di buku ini dengan pakem efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi perbandingan langsung dengan trap termodinamik pada subbab 3.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada optimasi tekanan dan blowdown, kekeliruan khas pembaca adalah tertukar antara optimasi tekanan dan blowdown, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira trap termostatik yang dingin di bagian luar pasti gagal tertutup padahal memang sedang menahan subcooling normal.</p>
+  <p><em>Sumber: U.S. DOE Steam Tip Sheets; Spirax Sarco.</em></p>
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung optimasi tekanan dan blowdown</h3></summary>
+  <summary><h3>C. Steam trap termodinamik (disk trap) dan pola siklus buka-tutup</h3></summary>
 
+  <p><strong>Catatan:</strong> Memahami siklus kerja normal trap termodinamik dan efek backpressure return header.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan optimasi tekanan dan blowdown secara tepat dalam rangkaian keterkaitan optimasi tekanan dan blowdown dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai optimasi tekanan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mengenali mekanisme kerja trap cakram berbasis prinsip Bernoulli dan kecepatan uap flash.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam keterkaitan optimasi tekanan dan blowdown dengan bahasan lain di buku ini</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung optimasi tekanan pada subbab ini</li>
-    <li>Kerangka: kebocoran udara tekan adalah quick win paling umum; dimensi hitung terkait: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Bentuk ringkas, tahan tekanan tinggi dan water hammer; pola suara klik ritmis buka-tutup normal vs bunyi desis kontinu saat gagal terbuka.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti optimasi tekanan dan blowdown sebagaimana dirumuskan pakem kelompok Manajemen Energi dan Utilitas Pabrik: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung. Istilah penyusunnya — optimasi tekanan; blowdown — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan optimasi tekanan dan blowdown dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Thermodynamic disk trap; flash steam backpressure; cycling frequency.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur optimasi tekanan dan blowdown diringkas oleh pakem kelompok berikut: udara tekan disebut utilitas termahal di pabrik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi optimasi tekanan dan blowdown pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Dengarkan siklus normal (umumnya membuka 2–6 kali per menit). Hindari penggunaan bila backpressure return header melampaui 80% tekanan masuk.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus optimasi tekanan dari awal sampai akhir: rumusan soal, penerapan pakem EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap pada optimasi tekanan dan blowdown, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data optimasi tekanan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang optimasi tekanan dan blowdown dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Disk trap pada header 10 bar abs membuka selama 1 detik dan menutup 15 detik secara teratur. Jika cakram berbunyi cepat terus-menerus (machine-gunning), cek keausan dudukan atau tekanan balik tinggi. Latihan: hitung rasio backpressure jika $P_{\text{in}} = 10$ bar dan $P_{\text{back}} = 8{,}5$ bar (jawaban: 85%, berisiko gagal tutup).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan optimasi tekanan dan blowdown dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Mekanisme optimasi tekanan dan blowdown langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait optimasi tekanan dan blowdown") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas desain metalurgi pengerasan cakram untuk tekanan ultra-tinggi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme optimasi tekanan dan blowdown langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, optimasi tekanan dan blowdown kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait optimasi tekanan dan blowdown", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem kebocoran udara tekan adalah quick win paling umum; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil optimasi tekanan dan blowdown sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait optimasi tekanan dan blowdown</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan optimasi tekanan dan blowdown secara tepat dalam rangkaian keterkaitan optimasi tekanan dan blowdown dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil optimasi tekanan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait optimasi tekanan dalam keterkaitan optimasi tekanan dan blowdown dengan bahasan lain di buku ini</li>
-    <li>Pokok blowdown pada subbab ini</li>
-    <li>Kerangka: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap; kerangka kerja terkait: ISO 50001 berjalan pada siklus Plan-Do-Check-Act</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: optimasi tekanan dan blowdown dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — baseline energi (EnB) menjadi pembanding kinerja. Unsur istilah yang menyusunnya (optimasi tekanan; blowdown) diurai lebih dulu, sebab kekeliruan pada keterkaitan optimasi tekanan dan blowdown dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada optimasi tekanan dan blowdown bertumpu pada pakem kelompok ini: penggunaan energi signifikan: boiler, chiller, kompresor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal optimasi tekanan dan blowdown dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan optimasi tekanan dan blowdown dengan bahasan lain di buku ini diambil kasus yang memuat optimasi tekanan, lalu optimasi tekanan dan blowdown dikerjakan mengikuti pakem kebocoran udara tekan adalah quick win paling umum sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data optimasi tekanan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga optimasi tekanan dan blowdown harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan optimasi tekanan dan blowdown dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung optimasi tekanan dan blowdown") dan subbab berikutnya ("Sejarah singkat pemahaman tentang optimasi tekanan dan blowdown") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung optimasi tekanan dan blowdown" sebagai bekal masuk; tanpa bekal itu, optimasi tekanan dan blowdown kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang optimasi tekanan dan blowdown", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan keterkaitan optimasi tekanan dan blowdown dengan bahasan lain di buku ini dengan pakem udara tekan disebut utilitas termahal di pabrik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang optimasi tekanan dan blowdown</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan optimasi tekanan dan blowdown secara tepat dalam rangkaian keterkaitan optimasi tekanan dan blowdown dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil optimasi tekanan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang optimasi tekanan dalam keterkaitan optimasi tekanan dan blowdown dengan bahasan lain di buku ini</li>
-    <li>Pokok blowdown pada subbab ini</li>
-    <li>Kerangka: kebocoran udara tekan adalah quick win paling umum; kerangka kerja terkait: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah optimasi tekanan dan blowdown, dibaca persis dalam pakem kelompok Manajemen Energi dan Utilitas Pabrik: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap. Istilah penyusunnya — optimasi tekanan; blowdown — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan optimasi tekanan dan blowdown dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ISO 50001 berjalan pada siklus Plan-Do-Check-Act. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks optimasi tekanan dan blowdown.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada optimasi tekanan dan blowdown, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan optimasi tekanan dan blowdown dengan bahasan lain di buku ini yang memuat optimasi tekanan: diketahui dan ditanyakan ditulis lebih dulu, pakem udara tekan disebut utilitas termahal di pabrik diterapkan pada optimasi tekanan dan blowdown baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada optimasi tekanan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada optimasi tekanan dan blowdown, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan optimasi tekanan dan blowdown dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait optimasi tekanan dan blowdown") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan optimasi tekanan dan blowdown") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait optimasi tekanan dan blowdown" sebagai bekal masuk; tanpa bekal itu, optimasi tekanan dan blowdown kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan optimasi tekanan dan blowdown", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem baseline energi (EnB) menjadi pembanding kinerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan optimasi tekanan dan blowdown</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan optimasi tekanan dan blowdown secara tepat dalam rangkaian keterkaitan optimasi tekanan dan blowdown dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan optimasi tekanan dari blowdown dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan optimasi tekanan dan blowdown dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan optimasi tekanan dalam keterkaitan optimasi tekanan dan blowdown dengan bahasan lain di buku ini</li>
-    <li>Pokok blowdown pada subbab ini</li>
-    <li>Kerangka: udara tekan disebut utilitas termahal di pabrik; dimensi hitung terkait: baseline energi (EnB) menjadi pembanding kinerja</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti optimasi tekanan dan blowdown sebagaimana dirumuskan pakem kelompok Manajemen Energi dan Utilitas Pabrik: ISO 50001 berjalan pada siklus Plan-Do-Check-Act. Istilah penyusunnya — optimasi tekanan; blowdown — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan optimasi tekanan dan blowdown dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur optimasi tekanan dan blowdown diringkas oleh pakem kelompok berikut: udara tekan disebut utilitas termahal di pabrik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi optimasi tekanan dan blowdown pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus optimasi tekanan dari awal sampai akhir: rumusan soal, penerapan pakem kebocoran udara tekan adalah quick win paling umum pada optimasi tekanan dan blowdown, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data optimasi tekanan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang optimasi tekanan dan blowdown dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan optimasi tekanan dan blowdown dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang optimasi tekanan dan blowdown") dan subbab berikutnya ("Sintesis sementara mengenai optimasi tekanan dan blowdown") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang optimasi tekanan dan blowdown" sebagai bekal masuk; tanpa bekal itu, optimasi tekanan dan blowdown kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai optimasi tekanan dan blowdown", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil optimasi tekanan dan blowdown sebagai bahan mentahnya.</p>
-
+  <p>Menjadi dasar pengenalan suara ultrasonik trap disk pada Bab 4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada optimasi tekanan dan blowdown rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan optimasi tekanan dan blowdown dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem udara tekan disebut utilitas termahal di pabrik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menganggap disk trap yang berbunyi lebih sering akibat hujan deras di area terbuka sebagai trap rusak permanen.</p>
+  <p><em>Sumber: Spirax Sarco; U.S. DOE Sourcebook (2nd Ed.).</em></p>
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai optimasi tekanan dan blowdown</h3></summary>
+  <summary><h3>D. Kriteria sizing kapasitas kondensat dan safety factor</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengikat sizing steam trap ke beban kondensat aktual dan $\Delta P$ minimum, bukan sekadar diameter pipa.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan optimasi tekanan dan blowdown secara tepat dalam rangkaian keterkaitan optimasi tekanan dan blowdown dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan optimasi tekanan dari blowdown dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan optimasi tekanan dan blowdown dengan bahasan lain di buku ini.</p>
-
+  <p>Menghitung kapasitas pembuangan trap berdasarkan beban panas, tekanan diferensial, dan faktor beban awal (start-up).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai optimasi tekanan dalam keterkaitan optimasi tekanan dan blowdown dengan bahasan lain di buku ini</li>
-    <li>Pokok blowdown pada subbab ini</li>
-    <li>Kerangka: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap; dimensi hitung terkait: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Perbedaan kapasitas kondensat operasi tunak vs beban start-up dingin; faktor keamanan umum (2× untuk F&amp;T/disk, 3× untuk inverted bucket pada header).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: optimasi tekanan dan blowdown dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — ISO 50001 berjalan pada siklus Plan-Do-Check-Act. Istilah penyusunnya — optimasi tekanan; blowdown — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan optimasi tekanan dan blowdown dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$\dot{m}_{\text{cap}} = SF \cdot \dot{m}_{\text{cond,run}}$, dengan $\Delta P = P_{\text{in}} - P_{\text{back}}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada optimasi tekanan dan blowdown bertumpu pada pakem kelompok ini: baseline energi (EnB) menjadi pembanding kinerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal optimasi tekanan dan blowdown dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung kondensat dari beban panas ($Q / h_{fg}$), tentukan $\Delta P$ minimum saat modulasi, lalu pilih ukuran orifice dari kurva pabrikan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan optimasi tekanan dan blowdown dengan bahasan lain di buku ini diambil kasus yang memuat optimasi tekanan, lalu optimasi tekanan dan blowdown dikerjakan mengikuti pakem penggunaan energi signifikan: boiler, chiller, kompresor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data optimasi tekanan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga optimasi tekanan dan blowdown harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Bila beban proses 400 kg/jam pada $\Delta P = 4$ bar dan digunakan faktor keamanan 2, pilih kapasitas trap minimal 800 kg/jam pada 4 bar (bukan 10 bar). Latihan: hitung beban kondensat dari penukar kalor 500 kW dengan $h_{fg} = 2.014\text{ kJ/kg}$ (jawaban: 893,7 kg/jam).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan optimasi tekanan dan blowdown dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan optimasi tekanan dan blowdown") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup sizing pipa kondensat return header multi-trap.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan optimasi tekanan dan blowdown" sebagai bekal masuk; tanpa bekal itu, optimasi tekanan dan blowdown kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan optimasi tekanan dan blowdown dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Isolasi dan hot spots". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan keterkaitan optimasi tekanan dan blowdown dengan bahasan lain di buku ini dengan pakem udara tekan disebut utilitas termahal di pabrik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mencegah kegagalan stall dan penuaan dini trap sebelum audit Bab 4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih ukuran trap hanya menyamakan diameter pipa masuk (pipe-size matching) tanpa menghitung tekanan diferensial.</p>
+  <p><em>Sumber: U.S. DOE Sourcebook (2nd Ed.); Spirax Sarco.</em></p>
+  </details>
 
+  <details>
+  <summary><h3>E. Pemasangan perpipaan sekitar trap dan komponen pendukung wajib</h3></summary>
+
+  <p><strong>Catatan:</strong> Menetapkan standar tata letak stasiun steam trap agar handal beroperasi dan mudah diaudit.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memeriksa kelengkapan strainer, isolation valve, test valve, check valve, dan sight glass di sekitar trap.</p>
+  <h4>Poin bahasan</h4>
+  <p>Jarak pipa drip leg, posisi strainer Y horizontal agar kotoran terkumpul, fungsi check valve untuk mencegah backflow kondensat saat shutdown.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Drip leg; Y-strainer; swing/lift check valve; isolation valve; test tee.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pastikan trap dipasang datar/sesuai orientasi tanda panah aliran, mudah diakses dari lantai kerja, dan memiliki kran isolasi hulu-hilir untuk perawatan aman.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada header DN150, kantong drip leg berukuran minimal DN100 sedalam 300 mm menangkap air lebih efektif sebelum masuk ke trap 3/4 inci. Latihan: sebutkan dua fungsi utama memasang test tee di hilir trap (jawaban: uji visual pembuangan dan verifikasi gagal terbuka).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas analisis tegangan ekspansi termal pipa utama.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memudahkan pelaksanaan survei visual dan verifikasi perbaikan pada Bab 4 dan Bab 5.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasang strainer menghadap ke atas sehingga kotoran langsung jatuh kembali menyumbat orifice saat aliran berhenti.</p>
+  <p><em>Sumber: Spirax Sarco; U.S. DOE Steam Tip Sheets.</em></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Isolasi dan hot spots</h2></summary>
+<summary><h2>Bab 4: Audit Steam Trap di Lapangan dan Estimasi Kerugian Uap</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Steam yang Hemat: Sistem Uap dari Ketel ke Proses" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Energi dan Utilitas Pabrik). Isi bab bergerak melalui mekanisme isolasi dan hot spots langkah demi langkah; Bukti, data, dan contoh pendukung isolasi dan hot spots; Penerapan isolasi dan hot spots pada kasus nyata; Batas keabsahan dan kegagalan model isolasi dan hot spots. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan isolasi dan hot spots sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas eksekusi survei steam trap skala pabrik menggunakan kombinasi ultrasonik, termometer inframerah/kontak, serta pengamatan visual untuk memisahkan trap sehat, gagal terbuka (blow-through), dan gagal tertutup (cold).</p>
 
   <details>
-  <summary><h3>A. Mekanisme isolasi dan hot spots langkah demi langkah</h3></summary>
+  <summary><h3>A. Pengujian ultrasonik kontak untuk mendeteksi kebocoran uap hidup</h3></summary>
 
+  <p><strong>Catatan:</strong> Menstandarkan teknik mendengarkan ultrasonik untuk mengidentifikasi trap gagal terbuka dengan presisi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan isolasi dan hot spots secara tepat dalam rangkaian isolasi dan hot spots. Pada akhir subbab, pembaca sanggup membedakan isolasi dari hot spots dan memilih pendekatan yang tepat untuk masing-masing di dalam isolasi dan hot spots.</p>
-
+  <p>Menggunakan detektor ultrasonik frekuensi tinggi (36–44 kHz) guna membedakan aliran kondensat tenang dari desis uap berkecepatan tinggi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme isolasi dalam isolasi dan hot spots</li>
-    <li>Pokok hot spots langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: kebocoran udara tekan adalah quick win paling umum; dimensi hitung terkait: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Penempatan ujung probe logam langsung pada bodi trap di sisi outlet/seat; pengenalan pola suara (disk klik, F&amp;T aliran halus, inverted bucket berselang, gagal terbuka desis keras).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti isolasi dan hot spots sebagaimana dirumuskan pakem kelompok Manajemen Energi dan Utilitas Pabrik: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung. Pembaca dikenalkan pada kosakata pokoknya — isolasi; hot spots — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di isolasi dan hot spots, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Ultrasonic contact probe; dB reading; live steam bypass; ambient noise rejection.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur isolasi dan hot spots diringkas oleh pakem kelompok berikut: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi isolasi dan hot spots pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Sesuaikan sensitivitas alat sehingga kebisingan pipa sekitar teredam. Uji selama 20–30 detik penuh untuk menangkap satu siklus buka-tutup lengkap.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus isolasi dari awal sampai akhir: rumusan soal, penerapan pakem ISO 50001 berjalan pada siklus Plan-Do-Check-Act pada isolasi dan hot spots, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data isolasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang isolasi dan hot spots dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Trap F&amp;T sehat menampilkan aliran tenang rendah (~15–25 dB), sedangkan trap gagal terbuka mencatat desis kontinu keras (~65–80 dB). Latihan: mengapa probe kontak wajib ditempelkan pada logam tanpa cat tebal (jawaban: mencegah atenuasi gelombang suara frekuensi tinggi).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini isolasi dan hot spots dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung isolasi dan hot spots") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pemrosesan sinyal akustik digital FFT di laboratorium.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, isolasi dan hot spots meletakkan bekal bagi seluruh rangkaian isolasi dan hot spots. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung isolasi dan hot spots", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem udara tekan disebut utilitas termahal di pabrik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil isolasi dan hot spots sebagai bahan mentahnya.</p>
-
+  <p>Dikombinasikan dengan pembacaan suhu pada subbab 4.B agar tingkat salah diagnosis minimum.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada isolasi dan hot spots rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam isolasi dan hot spots. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mendengarkan trap hanya 2 detik sehingga trap intermiten yang sedang membuang kondensat dikira gagal terbuka.</p>
+  <p><em>Sumber: U.S. DOE Steam Tip Sheet #1; Spirax Sarco.</em></p>
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung isolasi dan hot spots</h3></summary>
+  <summary><h3>B. Verifikasi suhu hulu-hilir dengan termometer kontak dan IR</h3></summary>
 
+  <p><strong>Catatan:</strong> Memadukan pembacaan suhu dan ultrasonik untuk menyingkirkan salah diagnosis trap sehat maupun tersumbat.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan isolasi dan hot spots secara tepat dalam rangkaian isolasi dan hot spots. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok isolasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menghindari diagnosis keliru akibat suhu tinggi atau rendah palsu pada pipa di sekitar steam trap.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam isolasi dan hot spots</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung isolasi pada subbab ini</li>
-    <li>Kerangka: udara tekan disebut utilitas termahal di pabrik; dimensi hitung terkait: baseline energi (EnB) menjadi pembanding kinerja</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Pengukuran beda suhu $\Delta T = T_{\text{in}} - T_{\text{out}}$ pada logam polos; efek flash steam yang membuat pipa hilir tampak sepanas suhu jenuh tekanan balik; deteksi trap gagal tertutup (dingin).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: isolasi dan hot spots dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — penggunaan energi signifikan: boiler, chiller, kompresor. Istilah penyusunnya — isolasi; hot spots — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam isolasi dan hot spots. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$\Delta T_{\text{trap}} = T_{\text{in}} - T_{\text{out}}$; emissivity; contact thermocouple.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada isolasi dan hot spots bertumpu pada pakem kelompok ini: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal isolasi dan hot spots dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Ukur pada permukaan logam yang sama jaraknya (150–300 mm) di hulu dan hilir trap. Gunakan termokopel kontak jika permukaan baja tahan karat mengilap.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi isolasi dan hot spots diambil kasus yang memuat isolasi, lalu isolasi dan hot spots dikerjakan mengikuti pakem kebocoran udara tekan adalah quick win paling umum sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data isolasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga isolasi dan hot spots harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Trap bertekanan 10 bar abs ($T_{\text{in}} = 179{,}9\text{ °C}$) yang dingin pada 45 °C di sisi masuk maupun keluar menandakan gagal tertutup/tersumbat strainer. Latihan: tafsirkan kondisi trap dengan $T_{\text{in}} = 179{,}9\text{ °C}$ dan $T_{\text{out}} = 101\text{ °C}$ (jawaban: normal membuang ke return atmosfer).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini isolasi dan hot spots dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme isolasi dan hot spots langkah demi langkah") dan subbab berikutnya ("Penerapan isolasi dan hot spots pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Termografi IR tidak dapat diandalkan sendirian untuk memastikan kebocoran uap hidup pada return header bertekanan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme isolasi dan hot spots langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, isolasi dan hot spots kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan isolasi dan hot spots pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan isolasi dan hot spots dengan pakem baseline energi (EnB) menjadi pembanding kinerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan isolasi dan hot spots pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan isolasi dan hot spots secara tepat dalam rangkaian isolasi dan hot spots. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil isolasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan isolasi dalam isolasi dan hot spots</li>
-    <li>Pokok hot spots pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: udara tekan disebut utilitas termahal di pabrik; dimensi hitung terkait: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: isolasi dan hot spots dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — kebocoran udara tekan adalah quick win paling umum. Pembaca dikenalkan pada kosakata pokoknya — isolasi; hot spots — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di isolasi dan hot spots, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada isolasi dan hot spots bertumpu pada pakem kelompok ini: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal isolasi dan hot spots dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi isolasi dan hot spots diambil kasus yang memuat isolasi, lalu isolasi dan hot spots dikerjakan mengikuti pakem udara tekan disebut utilitas termahal di pabrik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data isolasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga isolasi dan hot spots harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini isolasi dan hot spots dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung isolasi dan hot spots") dan subbab berikutnya ("Batas keabsahan dan kegagalan model isolasi dan hot spots") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung isolasi dan hot spots" sebagai bekal masuk; tanpa bekal itu, isolasi dan hot spots kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model isolasi dan hot spots", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan isolasi dan hot spots dengan pakem ISO 50001 berjalan pada siklus Plan-Do-Check-Act; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melengkapi data suara ultrasonik (4.A) sebelum mengklasifikasikan status trap pada subbab 4.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada isolasi dan hot spots, kekeliruan khas pembaca adalah tertukar antara isolasi dan hot spots, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyimpulkan trap bocor semata-mata karena suhu pipa keluar tinggi, padahal return header memang bertekanan 4 bar.</p>
+  <p><em>Sumber: U.S. DOE Steam Tip Sheet #1; ASTM C1055.</em></p>
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model isolasi dan hot spots</h3></summary>
+  <summary><h3>C. Klasifikasi status audit, penandaan tag fisik, dan basis data trap</h3></summary>
 
+  <p><strong>Catatan:</strong> Menyiapkan skema identifikasi fisik dan metrik tingkat kegagalan trap untuk dikelola tahunan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan isolasi dan hot spots secara tepat dalam rangkaian isolasi dan hot spots. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai isolasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Membangun sistem pelabelan dan pencatatan kondisi trap agar tim perawatan dapat mengeksekusi penggantian tanpa salah lokasi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam isolasi dan hot spots</li>
-    <li>Pokok kegagalan model isolasi pada subbab ini</li>
-    <li>Pokok hot spots pada subbab ini</li>
-    <li>Kerangka: ISO 50001 berjalan pada siklus Plan-Do-Check-Act; kerangka kerja terkait: kebocoran udara tekan adalah quick win paling umum</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Kategori standar: Good/Operating, Failed Open (Blow-through), Failed Closed (Cold/Plugged), Rapid Cycling, Out of Service; penandaan kode warna tag tahan panas.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti isolasi dan hot spots sebagaimana dirumuskan pakem kelompok Manajemen Energi dan Utilitas Pabrik: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap. Istilah penyusunnya — isolasi; hot spots — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam isolasi dan hot spots. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Trap tag ID; failure rate $\% = \frac{N_{\text{failed}}}{N_{\text{active}}} \times 100\%$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur isolasi dan hot spots diringkas oleh pakem kelompok berikut: udara tekan disebut utilitas termahal di pabrik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi isolasi dan hot spots pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pasang label aluminium bernomor unik di setiap trap. Catat lokasi gedung/isometrik, tipe, ukuran, tekanan operasi, hasil suhu/dB, dan status akhir dalam tablet audit.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus isolasi dari awal sampai akhir: rumusan soal, penerapan pakem ISO 50001 berjalan pada siklus Plan-Do-Check-Act pada isolasi dan hot spots, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data isolasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang isolasi dan hot spots dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Dari 500 trap aktif, ditemukan 60 trap gagal terbuka (12%) dan 20 trap gagal tertutup (4%), sehingga total failure rate adalah $80/500 = 16\%$. Latihan: hitung target jumlah trap gagal maksimal bila perusahaan menetapkan batas terbaik industri &lt;5% (jawaban: &lt;25 trap).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini isolasi dan hot spots dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan isolasi dan hot spots pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai isolasi dan hot spots") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup konfigurasi perangkat lunak cloud komersial spesifik.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan isolasi dan hot spots pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, isolasi dan hot spots kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai isolasi dan hot spots", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil isolasi dan hot spots sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai isolasi dan hot spots</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan isolasi dan hot spots secara tepat dalam rangkaian isolasi dan hot spots. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai isolasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai isolasi dalam isolasi dan hot spots</li>
-    <li>Pokok hot spots pada subbab ini</li>
-    <li>Kerangka: penggunaan energi signifikan: boiler, chiller, kompresor; kerangka kerja terkait: udara tekan disebut utilitas termahal di pabrik</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: isolasi dan hot spots dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — baseline energi (EnB) menjadi pembanding kinerja. Istilah penyusunnya — isolasi; hot spots — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam isolasi dan hot spots. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada isolasi dan hot spots bertumpu pada pakem kelompok ini: penggunaan energi signifikan: boiler, chiller, kompresor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal isolasi dan hot spots dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi isolasi dan hot spots diambil kasus yang memuat isolasi, lalu isolasi dan hot spots dikerjakan mengikuti pakem EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data isolasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga isolasi dan hot spots harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam isolasi dan hot spots. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model isolasi dan hot spots") dan subbab berikutnya ("Sejarah singkat pemahaman tentang isolasi dan hot spots") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model isolasi dan hot spots" sebagai bekal masuk; tanpa bekal itu, isolasi dan hot spots kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang isolasi dan hot spots", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan isolasi dan hot spots dengan pakem kebocoran udara tekan adalah quick win paling umum; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi dasar penghitungan kerugian tahunan pada subbab 4.D dan rencana perbaikan Bab 5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada isolasi dan hot spots, kekeliruan khas pembaca adalah tertukar antara isolasi dan hot spots, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyimpan catatan audit hanya dengan deskripsi lokasi umum seperti dekat pompa A sehingga teknisi salah mengganti trap.</p>
+  <p><em>Sumber: U.S. DOE Sourcebook (2nd Ed.).</em></p>
   </details>
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang isolasi dan hot spots</h3></summary>
+  <summary><h3>D. Estimasi kehilangan uap dan biaya tahunan dari trap gagal terbuka</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengubah daftar trap rusak menjadi angka rupiah/dolar kerugian bahan bakar tahunan yang mudah dipahami manajemen.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan isolasi dan hot spots secara tepat dalam rangkaian isolasi dan hot spots. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil isolasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mengkuantifikasi laju uap hilang menggunakan rumus aliran orifice tercekik (Napier) untuk mendukung persetujuan anggaran perbaikan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang isolasi dalam isolasi dan hot spots</li>
-    <li>Pokok hot spots pada subbab ini</li>
-    <li>Kerangka: penggunaan energi signifikan: boiler, chiller, kompresor; kerangka kerja terkait: udara tekan disebut utilitas termahal di pabrik</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Asumsi ukuran orifice efektif gagal terbuka, tekanan absolut hulu, koefisien buang ($C_d$), dan konversi jam operasi tahunan ke biaya bahan bakar.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: isolasi dan hot spots dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — penggunaan energi signifikan: boiler, chiller, kompresor. Istilah penyusunnya — isolasi; hot spots — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam isolasi dan hot spots. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Laju bocor orifice kritis (Napier): $\dot{m} \approx 0{,}0171 \cdot C_d \cdot P_{\text{abs}} \cdot d^2$ (estimasi kg/jam, $P$ bar abs, $d$ mm).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada isolasi dan hot spots bertumpu pada pakem kelompok ini: baseline energi (EnB) menjadi pembanding kinerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal isolasi dan hot spots dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kalikan jumlah trap gagal terbuka dengan rata-rata laju kebocoran (umumnya 5–15 kg/jam tergantung orifice dan tekanan), jam operasi tahunan, serta harga marjinal uap (Bab 2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi isolasi dan hot spots diambil kasus yang memuat isolasi, lalu isolasi dan hot spots dikerjakan mengikuti pakem udara tekan disebut utilitas termahal di pabrik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data isolasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga isolasi dan hot spots harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Untuk 60 trap gagal terbuka dengan rata-rata bocor 8 kg/jam selama 8.000 jam/tahun, total kehilangan mencapai $60 \times 8 \times 8.000 / 1.000 = 3.840\text{ ton/tahun}$. Pada USD 32,52/ton, kerugian mencapai USD 124.877/tahun. Latihan: hitung kerugian jika diperbaiki sehingga tinggal 10 trap gagal (jawaban: USD 20.813/tahun).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam isolasi dan hot spots. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai isolasi dan hot spots") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam isolasi dan hot spots") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Formula berlaku estimasi konservatif untuk uap kering; campuran kondensat-uap menurunkan sedikit laju massa uap hidup sebenarnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai isolasi dan hot spots" sebagai bekal masuk; tanpa bekal itu, isolasi dan hot spots kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam isolasi dan hot spots", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan isolasi dan hot spots dengan pakem EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi angka pembenaran investasi program pemeliharaan trap rutin pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung kebocoran uap hanya menggunakan tekanan gauge tanpa menambah tekanan atmosfer.</p>
+  <p><em>Sumber: U.S. DOE Sourcebook (2nd Ed.); Spirax Sarco.</em></p>
   </details>
 
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam isolasi dan hot spots</h3></summary>
+  <summary><h3>E. Prioritas perbaikan cepat dan jadwal survei tahunan</h3></summary>
 
+  <p><strong>Catatan:</strong> Membangun siklus survei-perbaikan berkelanjutan dengan prioritas berbasis payback period.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan isolasi dan hot spots secara tepat dalam rangkaian isolasi dan hot spots. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai isolasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menyusun urutan penggantian trap yang memberi penghematan energi terbesar dalam waktu tercepat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam isolasi dalam isolasi dan hot spots</li>
-    <li>Pokok hot spots pada subbab ini</li>
-    <li>Kerangka: baseline energi (EnB) menjadi pembanding kinerja; kerangka kerja terkait: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Prioritas 1: trap tekanan tinggi gagal terbuka; Prioritas 2: trap proses kritis gagal tertutup (risiko kualitas/water hammer); Prioritas 3: trap tracing gagal ringan; frekuensi audit (6 bulan untuk HP, 12 bulan untuk LP).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah isolasi dan hot spots, dibaca persis dalam pakem kelompok Manajemen Energi dan Utilitas Pabrik: kebocoran udara tekan adalah quick win paling umum. Unsur istilah yang menyusunnya (isolasi; hot spots) diurai lebih dulu, sebab kekeliruan pada isolasi dan hot spots umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Payback period $= \frac{C_{\text{replace}}}{S_{\text{annual}}}$; PM frequency.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: baseline energi (EnB) menjadi pembanding kinerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks isolasi dan hot spots.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada isolasi dan hot spots, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Jadwalkan tim perbaikan segera setelah survei selesai, jangan menunda hingga turnaround tahun depan bila trap memiliki kran isolasi hulu-hilir.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang isolasi dan hot spots yang memuat isolasi: diketahui dan ditanyakan ditulis lebih dulu, pakem efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung diterapkan pada isolasi dan hot spots baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada isolasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada isolasi dan hot spots, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Mengganti satu trap gagal terbuka seharga USD 350 yang membuang 8 kg/jam (USD 2.081/tahun) memiliki masa balik modal hanya $350/2.081 \times 12 = 2{,}0\text{ bulan}$. Latihan: hitung payback jika biaya ganti naik menjadi USD 500 (jawaban: 2,9 bulan).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam isolasi dan hot spots. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang isolasi dan hot spots") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menggantikan izin kerja panas/panas permukaan untuk penggantian trap tanpa isolasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang isolasi dan hot spots" sebagai bekal masuk; tanpa bekal itu, isolasi dan hot spots kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal isolasi dan hot spots untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami optimasi tekanan dan blowdown". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem ISO 50001 berjalan pada siklus Plan-Do-Check-Act dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mengarahkan manajemen suku cadang trap pada Bab 18 dan audit KPI Bab 19.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melakukan survei audit setiap tahun namun tidak pernah mengeksekusi perbaikan atas daftar temuan tahun sebelumnya.</p>
+  <p><em>Sumber: U.S. DOE Steam Tip Sheet #1; ISO 50001:2018.</em></p>
+  </details>
 
+  <details>
+  <summary><h3>F. Verifikasi pasca-perbaikan dan pembaruan baseline kehilangan trap</h3></summary>
+
+  <p><strong>Catatan:</strong> Menutup siklus verifikasi lapangan agar setiap rupiah penghematan perbaikan trap didukung bukti uji fisik pasca-penggantian.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memastikan penggantian trap benar-benar menghentikan kebocoran uap hidup serta merekam penghematan bersih dalam daftar trap aktif.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pengujian ulang ultrasonik dan suhu kontak 24–72 jam pasca-instalasi; pengecekan kebocoran gasket/flensa dan kran bypass tertutup rapat; pembaruan status database dari Failed Open ke Good/Operating; penghitungan reduksi failure rate aktual.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Post-repair verification; verified savings $\Delta \dot{m}_{\text{saved}}$; failure rate reduction $\Delta FR = FR_{\text{awal}} - FR_{\text{akhir}}$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tunggu trap mencapai kondisi operasi tunak (minimal 30 menit pasca-start). Ulangi uji kontak ultrasonik 20–30 detik dan ukur beda suhu logam polos, lalu arsipkan nilai sesudah perbaikan bersama tanggal penggantian dan nomor suku cadang.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada pabrik dengan 500 trap aktif, penggantian 45 dari 60 trap gagal terbuka menurunkan failure rate dari 16,0% menjadi $35/500 = 7{,}0\%$. Jika rata-rata bocor per trap 8 kg/jam pada 8.000 jam/tahun, penghematan terverifikasi mencapai $45 \times 8 \times 8.000 / 1.000 = 2.880\text{ ton/tahun}$ atau USD 93.658/tahun (pada USD 32,52/ton). Latihan: hitung sisa potensi penghematan bila 15 trap gagal terbuka terakhir turut diganti (jawaban: 960 ton/tahun atau USD 31.219/tahun).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup klaim penghematan otomatis tanpa pengukuran ulang sesudah instalasi (deemed savings tidak diterima untuk audit IPMVP).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup siklus audit lapangan Bab 4 sebelum pemantauan trap daring dan pemeliharaan berkelanjutan pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menandai trap otomatis sehat di database segera setelah perintah kerja ditutup tanpa pernah diuji ulang di bawah tekanan operasi normal.</p>
+  <p><em>Sumber: U.S. DOE Steam Tip Sheet #1; IPMVP Core Concepts.</em></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Perbandingan pendekatan dalam memahami optimasi tekanan dan blowdown</h2></summary>
+<summary><h2>Bab 5: Deteksi dan Perbaikan Kebocoran Uap Eksternal</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Steam yang Hemat: Sistem Uap dari Ketel ke Proses" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Energi dan Utilitas Pabrik). Isi bab bergerak melalui besaran penentu dan hubungan dasar optimasi tekanan dan blowdown; Mekanisme optimasi tekanan dan blowdown langkah demi langkah; Penerapan optimasi tekanan dan blowdown pada kasus nyata; Batas keabsahan dan kegagalan model optimasi tekanan dan blowdown. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami optimasi tekanan dan blowdown sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Kebocoran uap terlihat jelas sebagai semburan putih pada valve packing, gasket flange, dan pipa berlubang, namun sering dibiarkan. Bab ini mengkuantifikasi laju kebocoran Napier dan memandu metode penambalan permanen maupun sementara.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar optimasi tekanan dan blowdown</h3></summary>
+  <summary><h3>A. Titik rawan kebocoran eksternal pada jaringan uap pabrik</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengidentifikasi titik kebocoran eksternal tipikal untuk ditindaklanjuti sebelum menjadi kegagalan besar.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan optimasi tekanan dan blowdown secara tepat dalam rangkaian perbandingan pendekatan dalam memahami optimasi tekanan dan blowdown. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai optimasi tekanan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memetakan lokasi langganan kebocoran eksternal untuk mempercepat inspeksi rutin operator.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami optimasi tekanan dan blowdown</li>
-    <li>Pokok hubungan dasar optimasi tekanan pada subbab ini</li>
-    <li>Pokok blowdown pada subbab ini</li>
-    <li>Kerangka: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap; kerangka kerja terkait: baseline energi (EnB) menjadi pembanding kinerja</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Valve gland packing yang aus akibat siklus buka-tutup, gasket flange yang kendor akibat siklus termal, sambungan ulir kecil, dan lubang korosi pada drip leg mati.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: optimasi tekanan dan blowdown dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — udara tekan disebut utilitas termahal di pabrik. Unsur istilah yang menyusunnya (optimasi tekanan; blowdown) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami optimasi tekanan dan blowdown umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Plume length; gland packing leak; flange blow-out; fugitive steam loss.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada optimasi tekanan dan blowdown bertumpu pada pakem kelompok ini: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal optimasi tekanan dan blowdown dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Lakukan survei visual pagi/sore hari saat udara lembap dingin karena kepulan uap lebih kontras terlihat; tandai posisi kebocoran dengan pita keselamatan dan tag.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami optimasi tekanan dan blowdown diambil kasus yang memuat optimasi tekanan, lalu optimasi tekanan dan blowdown dikerjakan mengikuti pakem kebocoran udara tekan adalah quick win paling umum sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data optimasi tekanan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga optimasi tekanan dan blowdown harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Dari survei 1 hari di area proses, ditemukan 4 kebocoran valve stem, 3 gasket flange merembes, dan 1 lubang kecil pada pipa vent. Latihan: sebutkan 2 penyebab utama kendornya baut flange uap setelah start-up (jawaban: relaksasi creep gasket dan siklus ekspansi termal).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami optimasi tekanan dan blowdown. Ruang subbab berikutnya ("Mekanisme optimasi tekanan dan blowdown langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pengamatan visual dapat meremehkan kebocoran uap lewat jenuh (superheated) yang tampak transparan dekat orifice.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, optimasi tekanan dan blowdown meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami optimasi tekanan dan blowdown. Ke depan, hasilnya diteruskan ke "Mekanisme optimasi tekanan dan blowdown langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami optimasi tekanan dan blowdown dengan pakem baseline energi (EnB) menjadi pembanding kinerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi input langsung perhitungan kehilangan massa Napier pada subbab 5.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada optimasi tekanan dan blowdown, kekeliruan khas pembaca adalah tertukar antara optimasi tekanan dan blowdown, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengabaikan semburan uap kecil di area rak pipa tinggi hanya karena tidak mengganggu lantai kerja operator.</p>
+  <p><em>Sumber: U.S. DOE Steam Tip Sheet #5.</em></p>
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme optimasi tekanan dan blowdown langkah demi langkah</h3></summary>
+  <summary><h3>B. Perhitungan laju kebocoran uap dengan persamaan Napier</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengukur kerugian kebocoran uap menggunakan hukum kuadrat diameter orifice Napier.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan optimasi tekanan dan blowdown secara tepat dalam rangkaian perbandingan pendekatan dalam memahami optimasi tekanan dan blowdown. Pada akhir subbab, pembaca sanggup membedakan optimasi tekanan dari blowdown dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami optimasi tekanan dan blowdown.</p>
-
+  <p>Mengonversi diameter lubang kebocoran dan tekanan uap menjadi kehilangan massa (kg/jam) dan biaya tahunan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme optimasi tekanan dalam perbandingan pendekatan dalam memahami optimasi tekanan dan blowdown</li>
-    <li>Pokok blowdown langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: kebocoran udara tekan adalah quick win paling umum; kerangka kerja terkait: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Persamaan aliran tercekik Napier (choked flow) untuk uap jenuh keluar ke atmosfer; pengaruh faktor bentuk lubang ($C_d = 0{,}6$–$0{,}75$) terhadap akurasi estimasi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: optimasi tekanan dan blowdown dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — penggunaan energi signifikan: boiler, chiller, kompresor. Istilah penyusunnya — optimasi tekanan; blowdown — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami optimasi tekanan dan blowdown. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$w\,[\text{lb/jam}] = 51{,}43 \cdot P_{\text{psia}} \cdot A_{\text{in}^2} \cdot C_d$; konversi ke kg/jam dengan faktor 0,4536.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada optimasi tekanan dan blowdown bertumpu pada pakem kelompok ini: baseline energi (EnB) menjadi pembanding kinerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal optimasi tekanan dan blowdown dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Perkirakan diameter lubang ekuivalen ($d$, mm) dari lebar awal kepulan uap dengan penggaris acuan jarak aman (hindari kontak langsung tangan!). Masukkan $P_{\text{abs}}$ dan $C_d = 0{,}70$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami optimasi tekanan dan blowdown diambil kasus yang memuat optimasi tekanan, lalu optimasi tekanan dan blowdown dikerjakan mengikuti pakem EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data optimasi tekanan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga optimasi tekanan dan blowdown harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada $P_{\text{abs}} = 10\text{ bar}$ ($C_d = 0{,}70$), perhitungan Python menunjukkan lubang $d = 3\text{ mm}$ membocorkan $25{,}9\text{ kg/jam}$, sedangkan lubang $d = 6\text{ mm}$ membocorkan $103{,}8\text{ kg/jam}$ (4× lebih besar!). Latihan: hitung tonase bocor tahunan (8.000 jam) untuk lubang 3 mm (jawaban: 207,2 ton/tahun).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami optimasi tekanan dan blowdown dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar optimasi tekanan dan blowdown") dan subbab berikutnya ("Penerapan optimasi tekanan dan blowdown pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hati-hati bahaya luka bakar tak kasat mata; estimasi lubang wajib dilakukan dari jarak aman tanpa menyentuh semburan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar optimasi tekanan dan blowdown" sebagai bekal masuk; tanpa bekal itu, optimasi tekanan dan blowdown kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan optimasi tekanan dan blowdown pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami optimasi tekanan dan blowdown dengan pakem kebocoran udara tekan adalah quick win paling umum; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menyediakan data biaya kerugian untuk menjustifikasi perbaikan online pada subbab 5.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada optimasi tekanan dan blowdown, kekeliruan khas pembaca adalah tertukar antara optimasi tekanan dan blowdown, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menaksir kerugian kebocoran 6 mm hanya dua kali lipat dari 3 mm padahal aliran sebanding dengan kuadrat diameter ($d^2$).</p>
+  <p><em>Sumber: U.S. DOE Steam Tip Sheet #5; Spirax Sarco.</em></p>
   </details>
 
   <details>
-  <summary><h3>C. Penerapan optimasi tekanan dan blowdown pada kasus nyata</h3></summary>
+  <summary><h3>C. Opsi perbaikan: pengencangan aman, perbaikan on-line, dan isolasi permanen</h3></summary>
 
+  <p><strong>Catatan:</strong> Menimbang keselamatan kerja dan nilai ekonomi antara perbaikan on-line sementara dan perbaikan permanen.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan optimasi tekanan dan blowdown secara tepat dalam rangkaian perbandingan pendekatan dalam memahami optimasi tekanan dan blowdown. Pada akhir subbab, pembaca sanggup membedakan optimasi tekanan dari blowdown dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami optimasi tekanan dan blowdown.</p>
-
+  <p>Memilih teknik perbaikan kebocoran sesuai kondisi akses isolasi dan risiko keselamatan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan optimasi tekanan dalam perbandingan pendekatan dalam memahami optimasi tekanan dan blowdown</li>
-    <li>Pokok blowdown pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: baseline energi (EnB) menjadi pembanding kinerja; kerangka kerja terkait: ISO 50001 berjalan pada siklus Plan-Do-Check-Act</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Pengencangan gland packing bertahap, injeksi sealant on-line (leak sealing clamp) oleh kontraktor spesialis sebagai jembatan hingga shutdown, serta penggantian gasket/packing permanen saat isolasi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: optimasi tekanan dan blowdown dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — baseline energi (EnB) menjadi pembanding kinerja. Istilah penyusunnya — optimasi tekanan; blowdown — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami optimasi tekanan dan blowdown. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>On-line leak sealing; clamp injection; re-packing; ASME PCC-2.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada optimasi tekanan dan blowdown bertumpu pada pakem kelompok ini: ISO 50001 berjalan pada siklus Plan-Do-Check-Act. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal optimasi tekanan dan blowdown dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Dilarang keras mengencangkan baut flange bertekanan tinggi tanpa prosedur evaluasi rekayasa. Catat setiap perbaikan sementara ke dalam daftar kerja wajib turnaround.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami optimasi tekanan dan blowdown diambil kasus yang memuat optimasi tekanan, lalu optimasi tekanan dan blowdown dikerjakan mengikuti pakem penggunaan energi signifikan: boiler, chiller, kompresor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data optimasi tekanan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga optimasi tekanan dan blowdown harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Kebocoran flange 10 bar sebesar 25,9 kg/jam yang merugikan USD 6.738/tahun dapat disegel sementara dengan injeksi sealant (USD 2.200) sambil menunggu shutdown 8 bulan kemudian. Latihan: hitung payback perbaikan sementara tersebut (jawaban: 3,9 bulan).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami optimasi tekanan dan blowdown. Ruang subbab sebelumnya ("Mekanisme optimasi tekanan dan blowdown langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model optimasi tekanan dan blowdown") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Perhitungan ketebalan mekanis clamp bertekanan khusus merujuk pada kode ASME PCC-2.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme optimasi tekanan dan blowdown langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, optimasi tekanan dan blowdown kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model optimasi tekanan dan blowdown", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami optimasi tekanan dan blowdown dengan pakem efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Terhubung ke pencegahan kehilangan panas permukaan pipa pada Bab 6.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada optimasi tekanan dan blowdown, kekeliruan khas pembaca adalah tertukar antara optimasi tekanan dan blowdown, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Membiarkan clamp penambal sementara terpasang permanen selama bertahun-tahun tanpa menjadwalkan penggantian gasket aslinya.</p>
+  <p><em>Sumber: ASME PCC-2; U.S. DOE Sourcebook (2nd Ed.).</em></p>
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model optimasi tekanan dan blowdown</h3></summary>
+  <summary><h3>D. Deteksi kebocoran uap lewat jenuh yang tidak terlihat menggunakan akustik</h3></summary>
 
+  <p><strong>Catatan:</strong> Menerapkan deteksi akustik jarak jauh agar kebocoran uap superheat terdeteksi aman.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan optimasi tekanan dan blowdown secara tepat dalam rangkaian perbandingan pendekatan dalam memahami optimasi tekanan dan blowdown. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok optimasi tekanan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menemukan kebocoran uap superheat transparan yang sering terlewat oleh pengamatan mata biasa.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam perbandingan pendekatan dalam memahami optimasi tekanan dan blowdown</li>
-    <li>Pokok kegagalan model optimasi tekanan pada subbab ini</li>
-    <li>Pokok blowdown pada subbab ini</li>
-    <li>Kerangka: kebocoran udara tekan adalah quick win paling umum; dimensi hitung terkait: udara tekan disebut utilitas termahal di pabrik</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Alasan fisik uap lewat jenuh tampak jernih di dekat titik bocor sebelum terkondensasi jauh di udara; pemanfaatan kamera akustik ultrasonik jarak jauh untuk memindai rak pipa tinggi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti optimasi tekanan dan blowdown sebagaimana dirumuskan pakem kelompok Manajemen Energi dan Utilitas Pabrik: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap. Unsur istilah yang menyusunnya (optimasi tekanan; blowdown) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami optimasi tekanan dan blowdown umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Ultrasonic imaging camera; superheated steam leak; acoustic triangulation.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur optimasi tekanan dan blowdown diringkas oleh pakem kelompok berikut: penggunaan energi signifikan: boiler, chiller, kompresor. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi optimasi tekanan dan blowdown pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pindai area katup isolasi utama dan saluran bypass di dekat outlet superheater dari lantai kerja menggunakan kamera akustik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus optimasi tekanan dari awal sampai akhir: rumusan soal, penerapan pakem efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung pada optimasi tekanan dan blowdown, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data optimasi tekanan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang optimasi tekanan dan blowdown dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Kamera akustik menemukan kebocoran tersembunyi pada katup drain superheater 40 bar yang tidak terlihat mata namun mengeluarkan energi bunyi kuat di 40 kHz. Latihan: sebutkan dua bahaya keselamatan terbesar saat pekerja mendekati kebocoran uap superheat tanpa alat deteksi (jawaban: luka bakar parah dan amputasi semburan tekanan tinggi).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami optimasi tekanan dan blowdown dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan optimasi tekanan dan blowdown pada kasus nyata") dan subbab berikutnya ("Sintesis sementara mengenai optimasi tekanan dan blowdown") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup metode optik inframerah laser jarak jauh.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan optimasi tekanan dan blowdown pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, optimasi tekanan dan blowdown kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai optimasi tekanan dan blowdown", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem udara tekan disebut utilitas termahal di pabrik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil optimasi tekanan dan blowdown sebagai bahan mentahnya.</p>
-
+  <p>Menambah cakupan audit kebocoran pada area header bertekanan tinggi (Bab 12).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Berjalan di area uap bertekanan tinggi sambil mengibaskan tangan untuk mencari sumber kebocoran yang tidak terlihat.</p>
+  <p><em>Sumber: U.S. DOE Steam Tip Sheet #5.</em></p>
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai optimasi tekanan dan blowdown</h3></summary>
+  <summary><h3>E. Program perbaikan berkelanjutan dan pencatatan leak tag</h3></summary>
 
+  <p><strong>Catatan:</strong> Membangun disiplin penutupan kebocoran uap berkelanjutan dengan dukungan tag visual dan metrik backlog.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan optimasi tekanan dan blowdown secara tepat dalam rangkaian perbandingan pendekatan dalam memahami optimasi tekanan dan blowdown. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai optimasi tekanan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memastikan setiap semburan uap yang ditemukan masuk ke sistem tiket pemeliharaan dan tidak hilang tanpa tindak lanjut.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai optimasi tekanan dalam perbandingan pendekatan dalam memahami optimasi tekanan dan blowdown</li>
-    <li>Pokok blowdown pada subbab ini</li>
-    <li>Kerangka: udara tekan disebut utilitas termahal di pabrik; kerangka kerja terkait: ISO 50001 berjalan pada siklus Plan-Do-Check-Act</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Siklus tag-log-repair-verify; pembaruan bulanan daftar kebocoran terbuka (open steam leak backlog); target penutupan dalam 30 hari untuk kebocoran terisolasi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti optimasi tekanan dan blowdown sebagaimana dirumuskan pakem kelompok Manajemen Energi dan Utilitas Pabrik: udara tekan disebut utilitas termahal di pabrik. Pembaca dikenalkan pada kosakata pokoknya — optimasi tekanan; blowdown — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami optimasi tekanan dan blowdown, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Leak log; backlog aging; verification photo; closure rate %.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur optimasi tekanan dan blowdown diringkas oleh pakem kelompok berikut: penggunaan energi signifikan: boiler, chiller, kompresor. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi optimasi tekanan dan blowdown pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Berikan nomor unik tiap kebocoran, catat tanggal temuan, estimasi kg/jam, serta lampirkan foto sebelum-sesudah saat tiket ditutup di CMMS.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus optimasi tekanan dari awal sampai akhir: rumusan soal, penerapan pakem EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap pada optimasi tekanan dan blowdown, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data optimasi tekanan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang optimasi tekanan dan blowdown dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Dengan memangkas backlog kebocoran terbuka dari 25 titik menjadi 3 titik dalam satu kuartal, pabrik menghemat sekitar 350 ton uap per kuartal. Latihan: hitung penghematan dolar per kuartal pada harga USD 32,52/ton (jawaban: USD 11.382).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami optimasi tekanan dan blowdown dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model optimasi tekanan dan blowdown") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pengaturan antarmuka software CMMS disesuaikan dengan sistem internal masing-masing perusahaan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model optimasi tekanan dan blowdown" sebagai bekal masuk; tanpa bekal itu, optimasi tekanan dan blowdown kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami optimasi tekanan dan blowdown untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem ISO 50001 berjalan pada siklus Plan-Do-Check-Act; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil optimasi tekanan dan blowdown sebagai bahan mentahnya.</p>
-
+  <p>Menutup rangkaian audit fisik trap dan kebocoran eksternal sebelum beralih ke insulasi (Bab 6).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melakukan kampanye audit kebocoran satu kali saja tanpa membangun rutinitas pelaporan harian operator.</p>
+  <p><em>Sumber: ISO 50001:2018; U.S. DOE Sourcebook (2nd Ed.).</em></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Salah tafsir yang lazim tentang ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan</h2></summary>
+<summary><h2>Bab 6: Insulasi Termal, Hot Spots, dan Rugi Radiasi Pipa</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Steam yang Hemat: Sistem Uap dari Ketel ke Proses" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Energi dan Utilitas Pabrik). Isi bab bergerak melalui besaran penentu dan hubungan dasar ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan; Batas keabsahan dan kegagalan model ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan; Salah tafsir yang lazim mengenai ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan; Pertanyaan terbuka terkait ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengkuantifikasi kehilangan panas pada pipa, katup, dan flange uap yang tidak terisolasi maupun rusak, sekaligus memandu survei termografi inframerah untuk perbaikan insulasi cepat balik modal.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan</h3></summary>
+  <summary><h3>A. Perhitungan kehilangan panas pipa uap telanjang vs berinsulasi</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengkuantifikasi kehilangan panas permukaan pipa uap telanjang secara tepat untuk menghitung potensi hemat energi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan secara tepat dalam rangkaian salah tafsir yang lazim tentang ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ketel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghitung rugi energi konveksi dan radiasi dari permukaan pipa uap panas ke udara ambien.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan</li>
-    <li>Pokok hubungan dasar ketel pada subbab ini</li>
-    <li>Pokok HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan pada subbab ini</li>
-    <li>Kerangka: ISO 50001 berjalan pada siklus Plan-Do-Check-Act; dimensi hitung terkait: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Luas permukaan luar pipa silinder ($\pi \cdot OD \cdot L$); koefisien gabung konveksi-radiasi ($h_{c+r}$); persentase reduksi rugi panas setelah isolasi dipasang (umumnya 85–95%).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — ISO 50001 berjalan pada siklus Plan-Do-Check-Act. Unsur istilah yang menyusunnya (ketel; HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>$Q_{\text{bare}} = h_{c+r} \cdot (\pi \cdot OD \cdot L) \cdot (T_s - T_a)$; $Q_{\text{saved}} = Q_{\text{bare}} - Q_{\text{ins}}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan bertumpu pada pakem kelompok ini: kebocoran udara tekan adalah quick win paling umum. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Ukur diameter luar pipa, panjang segmen telanjang, suhu permukaan logam ($T_s$), serta suhu udara sekitar ($T_a$). Gunakan $h_{c+r} \approx 16$–$20\text{ W/(m}^2\cdot\text{K)}$ untuk estimasi cepat ruang terbuka tenang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan diambil kasus yang memuat ketel, lalu ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan dikerjakan mengikuti pakem udara tekan disebut utilitas termahal di pabrik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ketel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Untuk pipa DN100 ($OD = 114{,}3\text{ mm}$) sepanjang 50 m pada 175 °C ($T_a = 30\text{ °C}$), perhitungan Python memberikan luas $17{,}95\text{ m}^2$, rugi telanjang $46{,}86\text{ kW}$, dan setelah diisolasi turun menjadi $4{,}69\text{ kW}$ (hemat $42{,}17\text{ kW}$). Latihan: hitung penghematan energi per tahun untuk 8.000 jam (jawaban: 337.360 kWh).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Angka estimasi permukaan tenang harus dinaikkan apabila pipa berada pada lorong berangin kencang.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan dengan pakem EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi tolok ukur langsung pembenaran ekonomi perbaikan insulasi pada subbab 6.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan, kekeliruan khas pembaca adalah tertukar antara ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menghitung luas permukaan pipa menggunakan diameter nominal alih-alih diameter luar aktual (OD).</p>
+  <p><em>Sumber: U.S. DOE Steam Tip Sheet #2; ASTM C680.</em></p>
   </details>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan</h3></summary>
+  <summary><h3>B. Rugi panas tersembunyi pada katup, flange, dan fitting terbuka</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengubah daftar katup dan flange terbuka menjadi setara panjang pipa telanjang agar mudah divaluasi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan secara tepat dalam rangkaian salah tafsir yang lazim tentang ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ketel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menaksir ekuivalen panjang pipa telanjang dari komponen katup dan flange yang sering dibiarkan terbuka.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan</li>
-    <li>Pokok kegagalan model ketel pada subbab ini</li>
-    <li>Pokok HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan pada subbab ini</li>
-    <li>Kerangka: ISO 50001 berjalan pada siklus Plan-Do-Check-Act; dimensi hitung terkait: penggunaan energi signifikan: boiler, chiller, kompresor</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Aturan praktis ekuivalen panjang pipa telanjang (satu gate valve terbuka setara ~0,6–1,5 m pipa telanjang; satu pasangan flange setara ~0,4–0,8 m tergantung ukuran); manfaat jaket insulasi lepas-pasang (removable blanket).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — penggunaan energi signifikan: boiler, chiller, kompresor. Unsur istilah yang menyusunnya (ketel; HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Removable insulation jacket/blanket; equivalent bare pipe length.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan bertumpu pada pakem kelompok ini: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung jumlah flange dan katup telanjang pada ruang ketel dan rak pipa proses. Prioritaskan pemasangan selimut insulasi lepas-pasang untuk katup yang sering dirawat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan diambil kasus yang memuat ketel, lalu ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan dikerjakan mengikuti pakem kebocoran udara tekan adalah quick win paling umum sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ketel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Dua puluh gate valve DN100 yang terbuka setara dengan sekitar 24 m pipa telanjang (~22,5 kW rugi panas kontinu). Latihan: hitung biaya bahan bakar hilang per tahun bila biaya energi termal efektif USD 0,049/kWh (jawaban: USD 8.820/tahun).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan") dan subbab berikutnya ("Salah tafsir yang lazim mengenai ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas perancangan ketebalan selimut akustik peredam bising katup.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan" sebagai bekal masuk; tanpa bekal itu, ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan dengan pakem baseline energi (EnB) menjadi pembanding kinerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan secara tepat dalam rangkaian salah tafsir yang lazim tentang ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan. Pada akhir subbab, pembaca sanggup membedakan ketel dari HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai ketel dalam salah tafsir yang lazim tentang ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan</li>
-    <li>Pokok HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan pada subbab ini</li>
-    <li>Kerangka: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung; kerangka kerja terkait: udara tekan disebut utilitas termahal di pabrik</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan, dibaca persis dalam pakem kelompok Manajemen Energi dan Utilitas Pabrik: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung. Istilah penyusunnya — ketel; HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kebocoran udara tekan adalah quick win paling umum. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan yang memuat ketel: diketahui dan ditanyakan ditulis lebih dulu, pakem EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap diterapkan pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ketel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan") dan subbab berikutnya ("Pertanyaan terbuka terkait ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan" sebagai bekal masuk; tanpa bekal itu, ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem penggunaan energi signifikan: boiler, chiller, kompresor dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Melengkapi survei termografi IR pada subbab 6.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kebocoran udara tekan adalah quick win paling umum); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menolak mengisolasi katup uap dengan alasan sulit dibuka saat perawatan padahal tersedia jaket velcro/kawat lepas-pasang.</p>
+  <p><em>Sumber: U.S. DOE Steam Tip Sheet #2.</em></p>
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan</h3></summary>
+  <summary><h3>C. Survei termografi inframerah untuk pemetaan hot spots</h3></summary>
 
+  <p><strong>Catatan:</strong> Menjalankan survei termografi terkalibrasi untuk memetakan area kehilangan panas tersembunyi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan secara tepat dalam rangkaian salah tafsir yang lazim tentang ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan. Pada akhir subbab, pembaca sanggup membedakan ketel dari HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan.</p>
-
+  <p>Menggunakan kamera termal IR guna menemukan insulasi basah, tipis, atau robek yang menurunkan efektivitas termal.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait ketel dalam salah tafsir yang lazim tentang ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan</li>
-    <li>Pokok HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan pada subbab ini</li>
-    <li>Kerangka: udara tekan disebut utilitas termahal di pabrik; kerangka kerja terkait: penggunaan energi signifikan: boiler, chiller, kompresor</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Koreksi emisivitas permukaan jaket aluminium mengilap (emisivitas rendah ~0,05–0,20) vs permukaan logam teroksidasi/cat (~0,80–0,90); deteksi selisih suhu permukaan lebih dari 15 °C di atas area sehat.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan, dibaca persis dalam pakem kelompok Manajemen Energi dan Utilitas Pabrik: ISO 50001 berjalan pada siklus Plan-Do-Check-Act. Pembaca dikenalkan pada kosakata pokoknya — ketel; HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Infrared thermography (IRT); emissivity ($\varepsilon$); hot spot anomaly.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Lakukan survei dari jarak aman saat beban uap penuh. Tempelkan pita hitam beremisivitas diketahui atau ukur dengan termokopel kontak sebagai titik kalibrasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan yang memuat ketel: diketahui dan ditanyakan ditulis lebih dulu, pakem baseline energi (EnB) menjadi pembanding kinerja diterapkan pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ketel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pada jaket insulasi pipa 10 bar, area sehat tercatat 42 °C sementara satu segmen sepanjang 3 m terbaca 118 °C akibat wol mineral jenuh air bocor dari atas. Latihan: sebutkan dampak air di dalam insulasi terhadap konduktivitas termal (jawaban: melonjak tajam karena air menggeser udara diam).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan") dan subbab berikutnya ("Sejarah singkat pemahaman tentang ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Kamera IR tidak mengukur ketebalan sisa korosi baja di bawah insulasi (ranah inspeksi integritas API RP 583).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan" sebagai bekal masuk; tanpa bekal itu, ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem udara tekan disebut utilitas termahal di pabrik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menyambung langsung ke peringatan risiko CUI pada pipa berinsulasi basah.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mempercayai angka suhu rendah pada layar kamera IR saat membidik jaket aluminium baru yang mengilap memantulkan langit.</p>
+  <p><em>Sumber: U.S. DOE Sourcebook (2nd Ed.); ASTM C1055.</em></p>
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan</h3></summary>
+  <summary><h3>D. Optimasi ketebalan insulasi ekonomis dan keselamatan sentuh</h3></summary>
 
+  <p><strong>Catatan:</strong> Memastikan ketebalan insulasi memenuhi sekaligus syarat payback energi dan perlindungan luka bakar personel.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan secara tepat dalam rangkaian salah tafsir yang lazim tentang ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ketel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menentukan ketebalan insulasi yang menyeimbangkan biaya investasi awal terhadap penghematan panas dan batas suhu aman kulit.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang ketel dalam salah tafsir yang lazim tentang ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan</li>
-    <li>Pokok HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan pada subbab ini</li>
-    <li>Kerangka: udara tekan disebut utilitas termahal di pabrik; dimensi hitung terkait: baseline energi (EnB) menjadi pembanding kinerja</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Batas suhu sentuh keselamatan personel (umumnya &le; 60 °C untuk permukaan logam menurut panduan ASTM C1055); hukum penurunan hasil (diminishing returns) untuk penambahan ketebalan ekstra.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan, dibaca persis dalam pakem kelompok Manajemen Energi dan Utilitas Pabrik: baseline energi (EnB) menjadi pembanding kinerja. Pembaca dikenalkan pada kosakata pokoknya — ketel; HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Economic insulation thickness; ASTM C1055 burn threshold (60 °C); simple payback.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kebocoran udara tekan adalah quick win paling umum. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Bandingkan biaya tambahan material+pasang tiap kenaikan 25 mm tebal insulasi terhadap nilai energi yang terselamatkan selama 3–5 tahun.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan yang memuat ketel: diketahui dan ditanyakan ditulis lebih dulu, pakem penggunaan energi signifikan: boiler, chiller, kompresor diterapkan pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ketel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Memasang insulasi 65 mm wol mineral pada pipa 50 m DN100 menghemat 42,17 kW (setara ~USD 16.530/tahun pada tarif termal efektif USD 0,049/kWh) dengan biaya pasang sekitar USD 5.500 (payback ~4 bulan). Latihan: hitung payback jika biaya pasang naik ke USD 8.265 (jawaban: 6 bulan).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup perhitungan isolasi kriogenik di bawah 0 °C.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan" sebagai bekal masuk; tanpa bekal itu, ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan untuk dipakai pada bab berikutnya, "Heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melengkapi strategi pemulihan panas pada Bab 7–8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih insulasi tipis murah hanya untuk menghemat modal awal namun membiarkan permukaan jaket melebihi 75 °C dan membahayakan pekerja.</p>
+  <p><em>Sumber: ASTM C680; ASTM C1055; U.S. DOE Tip Sheet #2.</em></p>
+  </details>
 
+  <details>
+  <summary><h3>E. Pemeliharaan jaket tahan air dan pencegahan penurunan mutu insulasi</h3></summary>
+
+  <p><strong>Catatan:</strong> Menetapkan disiplin pemeliharaan jaket insulasi agar efisiensi termal bertahan lama dan aman dari kebakaran.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjaga keawetan investasi insulasi agar tidak cepat rusak akibat hujan, injakan teknisi, dan kebocoran cairan proses.</p>
+  <h4>Poin bahasan</h4>
+  <p>Tumpang tindih jaket searah gravitasi, penyegelan sambungan, larangan menginjak pipa berinsulasi sebagai pijakan tangga, dan pemeriksaan visual pasca-hujan.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Weather barrier; caulking; jacketing overlap; insulation protection.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Masukkan inspeksi kerusakan jaket ke daftar periksa rutin operator bulanan. Perbaiki segera jaket penyok sebelum air hujan merembes ke seluruh segmen.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Penggantian segmen jaket rusak 2 m seharga USD 180 menyelamatkan 10 m insulasi kering senilai USD 1.100 sekaligus mencegah korosi eksternal pipa. Latihan: sebutkan dua alasan mengapa insulasi yang pernah terendam minyak wajib segera diganti (jawaban: hilangnya daya isolasi dan risiko kebakaran spontan/auto-ignition).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Detail pencegahan korosi di bawah insulasi (CUI) API RP 583 dibahas mendalam pada Buku 48.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup pembahasan distribusi permukaan sebelum masuk ke pemulihan kondensat pada Bab 7.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan insulasi yang telah tersiram kebocoran oli tetap terpasang pada pipa uap panas bersuhu di atas 180 °C.</p>
+  <p><em>Sumber: U.S. DOE Sourcebook (2nd Ed.); API RP 583 (referensi silang).</em></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)</h2></summary>
+<summary><h2>Bab 7: Pemulihan Kondensat dan Sistem Pengembalian ke Ketel</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Steam yang Hemat: Sistem Uap dari Ketel ke Proses" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Energi dan Utilitas Pabrik). Isi bab bergerak melalui pengertian heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan); Mekanisme heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) langkah demi langkah; Bukti, data, dan contoh pendukung heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Setiap liter kondensat yang dibuang ke selokan berarti membuang air olahan mahal, bahan kimia water treatment, dan energi panas sensibel. Bab ini membahas desain operasional dan perhitungan nilai ekonomi pemulihan kondensat.</p>
 
   <details>
-  <summary><h3>A. Pengertian heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Nilai ekonomi dan penghematan bahan bakar pemulihan kondensat</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengkuantifikasi nilai ganda kondensat sebagai penghemat bahan bakar, air bersih, dan kimia pengolahan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) secara tepat dalam rangkaian heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil heat exchanger milik Buku 42 (Rekayasa Terapan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mengkuantifikasi penghematan energi, air makeup, dan kimia pengolahan air dari peningkatan persentase kembalian kondensat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian heat exchanger milik Buku 42 (Rekayasa Terapan dalam heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)</li>
-    <li>Pokok keandalan) pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung; dimensi hitung terkait: udara tekan disebut utilitas termahal di pabrik</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Perbandingan entalpi kondensat panas (80–95 °C) terhadap air makeup dingin (25 °C); dampak pengurangan beban bahan bakar ketel, biaya air demineralisasi, dan penurunan laju blowdown.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — udara tekan disebut utilitas termahal di pabrik. Pembaca dikenalkan pada kosakata pokoknya — heat exchanger milik Buku 42 (Rekayasa Terapan; keandalan) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$Q_{\text{rec}} = \dot{m}_{\text{cond}} \cdot (h_{\text{cond}} - h_{\text{mu}})$; $Q_{\text{fuel saved}} = \frac{Q_{\text{rec}}}{\eta_{\text{boiler}}}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) bertumpu pada pakem kelompok ini: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung selisih entalpi tiap kg kondensat yang dikembalikan dibanding air dingin. Bagi dengan efisiensi ketel untuk memperoleh penghematan bahan bakar aktual.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) diambil kasus yang memuat heat exchanger milik Buku 42 (Rekayasa Terapan, lalu heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dikerjakan mengikuti pakem baseline energi (EnB) menjadi pembanding kinerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data heat exchanger milik Buku 42 (Rekayasa Terapan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Mengembalikan 8.000 kg/jam kondensat 90 °C ($h = 377\text{ kJ/kg}$) menggantikan air makeup 25 °C ($h = 104{,}8\text{ kJ/kg}$) memulihkan $604{,}9\text{ kW}$ panas dan menghemat $737{,}7\text{ kW}$ bahan bakar ($\eta = 0{,}82$). Selama 8.000 jam pada USD 0,04/kWh_th, hemat USD 236.054/tahun. Latihan: hitung penghematan per tahun jika suhu kondensat 80 °C ($h = 335\text{ kJ/kg}$) (jawaban: USD 199.644/tahun).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Angka belum menyertakan penghematan tambahan dari biaya bahan kimia dan penurunan biaya pengolahan air limbah panas.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) meletakkan bekal bagi seluruh rangkaian heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dengan pakem EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) secara tepat dalam rangkaian heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil heat exchanger milik Buku 42 (Rekayasa Terapan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)</li>
-    <li>Pokok hubungan dasar heat exchanger milik Buku 42 (Rekayasa Terapan pada subbab ini</li>
-    <li>Pokok keandalan) pada subbab ini</li>
-    <li>Kerangka: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap; kerangka kerja terkait: baseline energi (EnB) menjadi pembanding kinerja</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) sebagaimana dirumuskan pakem kelompok Manajemen Energi dan Utilitas Pabrik: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung. Istilah penyusunnya — heat exchanger milik Buku 42 (Rekayasa Terapan; keandalan) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) diringkas oleh pakem kelompok berikut: kebocoran udara tekan adalah quick win paling umum. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus heat exchanger milik Buku 42 (Rekayasa Terapan dari awal sampai akhir: rumusan soal, penerapan pakem EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap pada heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data heat exchanger milik Buku 42 (Rekayasa Terapan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem udara tekan disebut utilitas termahal di pabrik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) sebagai bahan mentahnya.</p>
-
+  <p>Menjadi argumen finansial utama proyek pemulihan kondensat pada subbab 7.B–E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kebocoran udara tekan adalah quick win paling umum, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menghitung penghematan kondensat hanya berdasarkan biaya air PDAM murah sambil melupakan kandungan panasnya yang jauh lebih bernilai.</p>
+  <p><em>Sumber: U.S. DOE Steam Tip Sheet #8; IAPWS-IF97.</em></p>
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) langkah demi langkah</h3></summary>
+  <summary><h3>B. Sistem kondensat gravitasi vs berpompa (listrik dan pump-trap)</h3></summary>
 
+  <p><strong>Catatan:</strong> Memilih sistem pemompaan kondensat panas yang bebas kavitasi dan sesuai area klasifikasi pabrik.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) secara tepat dalam rangkaian heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Pada akhir subbab, pembaca sanggup membedakan heat exchanger milik Buku 42 (Rekayasa Terapan dari keandalan) dan memilih pendekatan yang tepat untuk masing-masing di dalam heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan).</p>
-
+  <p>Memilih metode pengangkutan kondensat kembali ke tangki umpan berdasarkan elevasi dan risiko kavitasi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme heat exchanger milik Buku 42 (Rekayasa Terapan dalam heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)</li>
-    <li>Pokok keandalan) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung; dimensi hitung terkait: baseline energi (EnB) menjadi pembanding kinerja</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Return gravitasi alami bila tangki lebih rendah; pompa listrik (perlu NPSH memadai agar bebas kavitasi pada air panas); pompa mekanis bertenaga uap/udara (pressure-powered pump) tanpa risiko kavitasi dan tahan area berbahaya.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — kebocoran udara tekan adalah quick win paling umum. Unsur istilah yang menyusunnya (heat exchanger milik Buku 42 (Rekayasa Terapan; keandalan)) diurai lebih dulu, sebab kekeliruan pada heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>NPSHA vs NPSHR; vapor pressure; pressure-powered pump (PPP); motive steam.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) bertumpu pada pakem kelompok ini: udara tekan disebut utilitas termahal di pabrik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Periksa elevasi titik tertinggi pengembalian kondensat dan suhu air. Jika suhu mendekati 95–100 °C di tangki atmosfer, pertimbangkan pompa mekanis atau peningkatan tinggi statis (head) tangki suplai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) diambil kasus yang memuat heat exchanger milik Buku 42 (Rekayasa Terapan, lalu heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dikerjakan mengikuti pakem penggunaan energi signifikan: boiler, chiller, kompresor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data heat exchanger milik Buku 42 (Rekayasa Terapan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Penukar kalor di lantai dasar mengalirkan kondensat 95 °C ke tangki deaerator setinggi 8 m; pompa sentrifugal biasa sering kavitasi sehingga diganti pompa mekanis bertenaga uap dengan motive steam minimal 2 bar di atas head balik. Latihan: hitung tekanan statis minimal kolom air 8 m (jawaban: ~0,78 bar).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)") dan subbab berikutnya ("Bukti, data, dan contoh pendukung heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas kalkulasi kurva karakteristik pompa sentrifugal multi-tingkat.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)" sebagai bekal masuk; tanpa bekal itu, heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dengan pakem efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mencegah genangan kondensat dan water hammer pada header balik Bab 12.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan), kekeliruan khas pembaca adalah tertukar antara heat exchanger milik Buku 42 (Rekayasa Terapan dan keandalan), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memasang pompa listrik sentrifugal standar untuk memompa kondensat 98 °C dari elevasi rendah tanpa menyediakan NPSH cukup.</p>
+  <p><em>Sumber: Spirax Sarco; U.S. DOE Sourcebook (2nd Ed.).</em></p>
   </details>
 
   <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)</h3></summary>
+  <summary><h3>C. Pemantauan kontaminasi kondensat dan proteksi ketel</h3></summary>
 
+  <p><strong>Catatan:</strong> Membangun sistem pengawasan kualitas kondensat daring agar pemulihan tinggi tetap aman bagi ketel.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) secara tepat dalam rangkaian heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Pada akhir subbab, pembaca sanggup membedakan heat exchanger milik Buku 42 (Rekayasa Terapan dari keandalan) dan memilih pendekatan yang tepat untuk masing-masing di dalam heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan).</p>
-
+  <p>Melindungi ketel dari kerusakan kerak atau busa akibat kondensat proses yang tercemar minyak, gula, atau asam.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung heat exchanger milik Buku 42 (Rekayasa Terapan pada subbab ini</li>
-    <li>Kerangka: penggunaan energi signifikan: boiler, chiller, kompresor; kerangka kerja terkait: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Risiko kebocoran tabung penukar kalor yang membawa fluida proses masuk ke jalur kondensat; pemantauan konduktivitas, pH, kekeruhan, dan detektor hidrokarbon daring; katup pengalih otomatis (dump valve).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) sebagaimana dirumuskan pakem kelompok Manajemen Energi dan Utilitas Pabrik: udara tekan disebut utilitas termahal di pabrik. Pembaca dikenalkan pada kosakata pokoknya — heat exchanger milik Buku 42 (Rekayasa Terapan; keandalan) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Conductivity probe ($\mu$S/cm); oil-in-water detector; auto-divert valve; contamination threshold.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) diringkas oleh pakem kelompok berikut: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pasang sensor konduktivitas dan katup pengalih 3-arah sebelum kondensat masuk tangki umpan. Atur batas alarm agar aliran tercemar segera dibuang sementara sambil memicu penyelidikan kebocoran.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus heat exchanger milik Buku 42 (Rekayasa Terapan dari awal sampai akhir: rumusan soal, penerapan pakem kebocoran udara tekan adalah quick win paling umum pada heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data heat exchanger milik Buku 42 (Rekayasa Terapan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Kondensat bersih umumnya memiliki konduktivitas &lt; 10–20 $\mu$S/cm. Lonjakan mendadak ke 120 $\mu$S/cm langsung mengaktifkan katup pengalih untuk melindungi ketel dari priming dan carryover. Latihan: sebutkan dampak fatal jika minyak masuk bersama kondensat ke dalam ketel (jawaban: isolasi termal lokal pada tabung ketel yang memicu overheating dan pecah tabung).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Ruang subbab sebelumnya ("Mekanisme heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) langkah demi langkah") dan subbab berikutnya ("Penerapan heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Batas toleransi kimia air umpan eksak mengikuti tekanan operasi ketel dan pedoman ASME/ABMA.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem baseline energi (EnB) menjadi pembanding kinerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Penerapan heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) secara tepat dalam rangkaian heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil heat exchanger milik Buku 42 (Rekayasa Terapan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan heat exchanger milik Buku 42 (Rekayasa Terapan dalam heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)</li>
-    <li>Pokok keandalan) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: penggunaan energi signifikan: boiler, chiller, kompresor; kerangka kerja terkait: udara tekan disebut utilitas termahal di pabrik</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — udara tekan disebut utilitas termahal di pabrik. Pembaca dikenalkan pada kosakata pokoknya — heat exchanger milik Buku 42 (Rekayasa Terapan; keandalan) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) bertumpu pada pakem kelompok ini: ISO 50001 berjalan pada siklus Plan-Do-Check-Act. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) diambil kasus yang memuat heat exchanger milik Buku 42 (Rekayasa Terapan, lalu heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dikerjakan mengikuti pakem kebocoran udara tekan adalah quick win paling umum sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data heat exchanger milik Buku 42 (Rekayasa Terapan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)" sebagai bekal masuk; tanpa bekal itu, heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dengan pakem EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjamin keamanan sistem ketel ketika persentase pemulihan kondensat dinaikkan mendekati 85–95%.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan), kekeliruan khas pembaca adalah tertukar antara heat exchanger milik Buku 42 (Rekayasa Terapan dan keandalan), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Membuang seluruh kondensat secara permanen hanya karena takut kontaminasi tanpa pernah mempertimbangkan sensor konduktivitas pengaman.</p>
+  <p><em>Sumber: U.S. DOE Steam Tip Sheet #8.</em></p>
   </details>
 
   <details>
-  <summary><h3>F. Salah tafsir yang lazim mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)</h3></summary>
+  <summary><h3>D. Pencegahan water hammer dan perancangan kemiringan pipa balik</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengenali penyebab fisis water hammer pada jalur dua-fasa serta langkah praktis pencegahannya.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) secara tepat dalam rangkaian heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Pada akhir subbab, pembaca sanggup membedakan heat exchanger milik Buku 42 (Rekayasa Terapan dari keandalan) dan memilih pendekatan yang tepat untuk masing-masing di dalam heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan).</p>
-
+  <p>Menghilangkan hentakan air berbahaya pada saluran kondensat dua-fasa (cair + uap flash).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dalam heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)</li>
-    <li>Pokok keandalan) pada subbab ini</li>
-    <li>Kerangka: kebocoran udara tekan adalah quick win paling umum; dimensi hitung terkait: udara tekan disebut utilitas termahal di pabrik</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Penyebab utama water hammer kondensat (kantong air dingin bertemu kantong uap flash yang langsung mengembun cepat); kemiringan pipa minimal 1:100 searah aliran; larangan mencampur langsung discharge trap tekanan tinggi ke pipa dingin.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — udara tekan disebut utilitas termahal di pabrik. Unsur istilah yang menyusunnya (heat exchanger milik Buku 42 (Rekayasa Terapan; keandalan)) diurai lebih dulu, sebab kekeliruan pada heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Water hammer; two-phase condensate flow; slope 1:100; thermal shock.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) bertumpu pada pakem kelompok ini: ISO 50001 berjalan pada siklus Plan-Do-Check-Act. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Lakukan peninjauan jalur pipa balik untuk menghilangkan kantong rendah tanpa drain dan sambungan tee tegak lurus yang memicu tumbukan aliran.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) diambil kasus yang memuat heat exchanger milik Buku 42 (Rekayasa Terapan, lalu heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dikerjakan mengikuti pakem efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data heat exchanger milik Buku 42 (Rekayasa Terapan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Saluran balik sepanjang 60 m harus memiliki penurunan elevasi kontinu sekitar 0,60 m menuju tangki pengumpul. Latihan: sebutkan dua gejala fisik water hammer yang paling merusak pada jaringan uap (jawaban: lonjakan tekanan sesaat yang memecahkan bodi katup/trap dan rusaknya tumpuan pipa).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Ruang subbab sebelumnya ("Penerapan heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) pada kasus nyata") dan subbab berikutnya ("Sintesis sementara mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis tegangan transien dinamika fluida CFD berada di luar cakupan audit efisiensi ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dengan pakem kebocoran udara tekan adalah quick win paling umum; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan keselamatan operasi pipa balik dengan manajemen flash steam pada Bab 8.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan), kekeliruan khas pembaca adalah tertukar antara heat exchanger milik Buku 42 (Rekayasa Terapan dan keandalan), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memasukkan pipa discharge bertekanan tinggi ke bagian bawah tangki kondensat dingin melalui pipa panjang tanpa diffuser atau pemisah flash.</p>
+  <p><em>Sumber: Spirax Sarco; U.S. DOE Sourcebook (2nd Ed.).</em></p>
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)</h3></summary>
+  <summary><h3>E. Audit persentase pemulihan dan identifikasi kondensat terbuang</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengidentifikasi titik buang kondensat tersembunyi untuk meningkatkan rasio pengembalian menuju standar terbaik industri.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) secara tepat dalam rangkaian heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok heat exchanger milik Buku 42 (Rekayasa Terapan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menghitung gap antara kondensat aktual yang kembali dan potensi maksimum kondensat bersih di pabrik.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dalam heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)</li>
-    <li>Pokok keandalan) pada subbab ini</li>
-    <li>Kerangka: baseline energi (EnB) menjadi pembanding kinerja; dimensi hitung terkait: kebocoran udara tekan adalah quick win paling umum</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Pemetaan setiap titik buang terbuka (open drain, sump, saluran pendingin); penentuan prioritas penyambungan kembali berdasarkan debit, jarak pipa, dan tingkat kebersihan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) sebagaimana dirumuskan pakem kelompok Manajemen Energi dan Utilitas Pabrik: penggunaan energi signifikan: boiler, chiller, kompresor. Unsur istilah yang menyusunnya (heat exchanger milik Buku 42 (Rekayasa Terapan; keandalan)) diurai lebih dulu, sebab kekeliruan pada heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Condensate return rate $\% = \frac{\dot{m}_{\text{cond}}}{\dot{m}_s - \dot{m}_{\text{direct}}} \times 100\%$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) diringkas oleh pakem kelompok berikut: udara tekan disebut utilitas termahal di pabrik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Berjalanlah menyusuri seluruh parit drainase di area produksi untuk mencari kepulan air panas mengalir. Ukur laju alir dengan ember dan stopwatch untuk menghitung potensi jam/tahun.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus heat exchanger milik Buku 42 (Rekayasa Terapan dari awal sampai akhir: rumusan soal, penerapan pakem kebocoran udara tekan adalah quick win paling umum pada heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data heat exchanger milik Buku 42 (Rekayasa Terapan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pabrik menghasilkan 10.000 kg/jam uap (500 kg/jam injeksi langsung), namun hanya 6.100 kg/jam kondensat kembali ($64{,}2\%$). Menangkap 2.400 kg/jam yang sebelumnya terbuang menaikkan rasio ke $89{,}5\%$. Latihan: hitung tambahan volume kondensat bersih yang terkumpul dalam 8.000 jam (jawaban: 19.200 ton/tahun).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pengadaan pipa balik baru skala besar tetap mempertimbangkan analisis tata letak fasilitas pada Buku 47.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)" sebagai bekal masuk; tanpa bekal itu, heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) untuk dipakai pada bab berikutnya, "Bukti dan data mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem baseline energi (EnB) menjadi pembanding kinerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) sebagai bahan mentahnya.</p>
+  <p>Menutup bahasan cairan kondensat dan membuka pemanfaatan uap sekundernya (flash steam) pada Bab 8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menilai rasio pemulihan kondensat 65% sudah baik padahal standar fasilitas proses tertutup dapat mencapai 85–90%.</p>
+  <p><em>Sumber: U.S. DOE Steam Tip Sheet #8.</em></p>
+  </details>
 
+  <details>
+  <summary><h3>F. Integrasi tangki kondensat dan deaerator terhadap risiko back-pressure</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjamin pengembalian kondensat panas tetap aman bagi pompa dan tidak mengganggu kinerja trap lain di jaringan.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengoordinasikan titik masuk kondensat bertekanan tinggi ke tangki penerima atmosfer atau deaerator agar tidak menimbulkan water hammer maupun lonjakan tekanan balik.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pemisahan jalur pengembalian tekanan tinggi dan rendah (dedicated flash tank sebelum tangki atmosfer); ukuran pipa vent tanpa hambatan; kontrol level dan pompa transfer kondensat tahan kavitasi (NPSH tersedia); pencegahan uap masuk ke suction pompa.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Back-pressure $P_{\text{back}}$; $\text{NPSH}_a = \frac{P_{\text{tank}} - P_v}{\rho g} + z_{\text{head}} - h_f$; flash steam vent sizing.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Rancang kepala statis ($z_{\text{head}}$) tangki kondensat cukup di atas centerline pompa (umumnya $\ge 2$ m untuk suhu dekat titik didih) dan jaga suhu tangki di bawah batas kavitasi desain atau gunakan pompa berpenggerak uap/mekanis bila suhu melebihi 98 °C.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk air kondensat pada 95 °C ($P_v = 84{,}5\text{ kPa abs}$, $\rho = 961{,}9\text{ kg/m}^3$) dalam tangki atmosfer ($P_{\text{tank}} = 101{,}3\text{ kPa abs}$), suku tekanan hanya memberi $(101{,}3 - 84{,}5) \times 1.000 / (961{,}9 \times 9{,}81) = 1{,}78\text{ m}$ head. Dengan tinggi elevasi 2,0 m dan rugi friksi 0,5 m, $\text{NPSH}_a = 3{,}28\text{ m}$. Latihan: hitung penurunan $\text{NPSH}_a$ jika suhu naik menjadi 99 °C ($P_v = 97{,}8\text{ kPa abs}$, $\rho = 959{,}0\text{ kg/m}^3$) (jawaban: $\approx 1{,}87\text{ m}$).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup perancangan struktur sipil rangka dudukan tangki atau analisis dinamika transien water hammer 3D.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan pemulihan kondensat Bab 7 langsung ke skema pemanfaatan flash steam pada Bab 8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggabungkan keluaran kondensat bertekanan 10 bar langsung ke pipa pengembalian atmosfer bersama trap kecil sehingga back-pressure memblokir drainase peralatan rendah.</p>
+  <p><em>Sumber: Spirax Sarco; U.S. DOE Sourcebook (2nd Ed.).</em></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Bukti dan data mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)</h2></summary>
+<summary><h2>Bab 8: Pemanfaatan Flash Steam dari Kondensat Bertekanan</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Steam yang Hemat: Sistem Uap dari Ketel ke Proses" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Energi dan Utilitas Pabrik). Isi bab bergerak melalui mekanisme heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) langkah demi langkah; Bukti, data, dan contoh pendukung heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan); Penerapan heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) pada kasus nyata; Salah tafsir yang lazim mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ketika kondensat bertekanan tinggi dilepas ke tekanan lebih rendah, sebagian cairannya langsung menguap menjadi flash steam. Bab ini mengajarkan cara menghitung fraksi flash steam dan menangkapnya kembali ke proses tekanan rendah.</p>
 
   <details>
-  <summary><h3>A. Mekanisme heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) langkah demi langkah</h3></summary>
+  <summary><h3>A. Termodinamika pembentukan flash steam dan rumus fraksi uap</h3></summary>
 
+  <p><strong>Catatan:</strong> Membedakan secara kuantitatif kepulan flash steam alami dari uap bocor menggunakan perhitungan fraksi isentalpik.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) secara tepat dalam rangkaian bukti dan data mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil heat exchanger milik Buku 42 (Rekayasa Terapan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menghitung persentase massa kondensat yang menguap seketika ketika tekanannya diturunkan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme heat exchanger milik Buku 42 (Rekayasa Terapan dalam bukti dan data mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)</li>
-    <li>Pokok keandalan) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: baseline energi (EnB) menjadi pembanding kinerja; dimensi hitung terkait: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Prinsip proses isentalpik ($h_1 = h_2$) saat melewati steam trap; pelepasan kelebihan panas sensibel cairan menjadi panas laten pada tekanan rendah.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) sebagaimana dirumuskan pakem kelompok Manajemen Energi dan Utilitas Pabrik: penggunaan energi signifikan: boiler, chiller, kompresor. Unsur istilah yang menyusunnya (heat exchanger milik Buku 42 (Rekayasa Terapan; keandalan)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>$x_{\text{flash}} = \frac{h_{f,1} - h_{f,2}}{h_{fg,2}} \times 100\%$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) diringkas oleh pakem kelompok berikut: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Ambil $h_{f,1}$ pada tekanan absolut hulu, lalu ambil $h_{f,2}$ dan $h_{fg,2}$ pada tekanan absolut tujuan (bejana flash atau atmosfer).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus heat exchanger milik Buku 42 (Rekayasa Terapan dari awal sampai akhir: rumusan soal, penerapan pakem EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap pada heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data heat exchanger milik Buku 42 (Rekayasa Terapan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Kondensat 10 bar abs ($h_{f,1} = 762{,}8\text{ kJ/kg}$) yang dilepas ke atmosfer ($h_{f,2} = 419{,}1$, $h_{fg,2} = 2.256{,}4$) menghasilkan $x_{\text{flash}} = (762{,}8 - 419{,}1)/2.256{,}4 = 15{,}23\%$. Jika dilepas ke 4 bar abs ($h_{f,3} = 604{,}7$, $h_{fg,3} = 2.133{,}4$), hasilnya $7{,}41\%$. Latihan: hitung massa flash steam dari 2.000 kg/jam kondensat 10 bar ke atmosfer (jawaban: 304,6 kg/jam).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Kondensat yang sudah terdinginkan di bawah suhu jenuh tekanan hulu (subcooled) akan menghasilkan persentase flash lebih kecil.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem ISO 50001 berjalan pada siklus Plan-Do-Check-Act; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) sebagai bahan mentahnya.</p>
-
+  <p>Menjadi rumus inti untuk desain operasional flash vessel pada subbab 8.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menganggap kepulan uap putih di pipa vent tangki kondensat sebagai kebocoran trap padahal itu adalah flash steam alami.</p>
+  <p><em>Sumber: IAPWS-IF97; Spirax Sarco; U.S. DOE Steam Tip Sheet #3.</em></p>
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)</h3></summary>
+  <summary><h3>B. Konsep pemisahan pada flash vessel dan integrasi ke header LP</h3></summary>
 
+  <p><strong>Catatan:</strong> Memastikan kesepadanan profil beban uap tekanan rendah sebelum membangun sistem pemulihan flash steam.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) secara tepat dalam rangkaian bukti dan data mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai heat exchanger milik Buku 42 (Rekayasa Terapan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memanfaatkan tangki pemisah flash steam untuk memasok uap bertekanan rendah tanpa membakar bahan bakar ekstra.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam bukti dan data mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung heat exchanger milik Buku 42 (Rekayasa Terapan pada subbab ini</li>
-    <li>Kerangka: baseline energi (EnB) menjadi pembanding kinerja; kerangka kerja terkait: ISO 50001 berjalan pada siklus Plan-Do-Check-Act</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Fungsi flash vessel: menurunkan kecepatan aliran agar tetesan air jatuh ke bawah sementara uap kering naik keluar melalui puncak ke header LP atau deaerator.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — baseline energi (EnB) menjadi pembanding kinerja. Istilah penyusunnya — heat exchanger milik Buku 42 (Rekayasa Terapan; keandalan) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Flash vessel; steam velocity limit (&lt; 3 m/s); pressure relief protection; LP demand match.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) bertumpu pada pakem kelompok ini: ISO 50001 berjalan pada siklus Plan-Do-Check-Act. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pastikan kapasitas beban pengguna uap tekanan rendah selalu lebih besar daripada produksi flash steam minimum agar tidak terjadi tekanan berlebih yang membuang uap lewat katup pengaman.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) diambil kasus yang memuat heat exchanger milik Buku 42 (Rekayasa Terapan, lalu heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dikerjakan mengikuti pakem efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data heat exchanger milik Buku 42 (Rekayasa Terapan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Dari 4.000 kg/jam kondensat 10 bar yang diturunkan ke 4 bar abs ($7{,}41\%$), dihasilkan 296,4 kg/jam uap LP gratis yang menghemat sekitar 210 kW beban ketel. Latihan: hitung penghematan tahunan (8.000 jam) jika 296,4 kg/jam dinilai USD 32,52/ton (jawaban: USD 77.111/tahun).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Ruang subbab sebelumnya ("Mekanisme heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) langkah demi langkah") dan subbab berikutnya ("Penerapan heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Perhitungan ketebalan mekanis cangkang bertekanan flash vessel tunduk pada ASME VIII Div. 1 dan Buku 45.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dengan pakem kebocoran udara tekan adalah quick win paling umum; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) secara tepat dalam rangkaian bukti dan data mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok heat exchanger milik Buku 42 (Rekayasa Terapan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan heat exchanger milik Buku 42 (Rekayasa Terapan dalam bukti dan data mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)</li>
-    <li>Pokok keandalan) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: penggunaan energi signifikan: boiler, chiller, kompresor; dimensi hitung terkait: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — ISO 50001 berjalan pada siklus Plan-Do-Check-Act. Unsur istilah yang menyusunnya (heat exchanger milik Buku 42 (Rekayasa Terapan; keandalan)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) bertumpu pada pakem kelompok ini: penggunaan energi signifikan: boiler, chiller, kompresor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) diambil kasus yang memuat heat exchanger milik Buku 42 (Rekayasa Terapan, lalu heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dikerjakan mengikuti pakem kebocoran udara tekan adalah quick win paling umum sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data heat exchanger milik Buku 42 (Rekayasa Terapan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)" sebagai bekal masuk; tanpa bekal itu, heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dengan pakem baseline energi (EnB) menjadi pembanding kinerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mengarahkan keseimbangan pasokan-permintaan header LP pada Bab 12.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan), kekeliruan khas pembaca adalah tertukar antara heat exchanger milik Buku 42 (Rekayasa Terapan dan keandalan), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memasang flash vessel untuk menghasilkan uap LP 2 bar ketika tidak ada satu pun peralatan proses di sekitarnya yang membutuhkan uap 2 bar.</p>
+  <p><em>Sumber: U.S. DOE Steam Tip Sheet #3; Spirax Sarco.</em></p>
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)</h3></summary>
+  <summary><h3>C. Pemulihan panas flash steam pada deaerator dan pemanas air makeup</h3></summary>
 
+  <p><strong>Catatan:</strong> Memanfaatkan deaerator sebagai penyerap flash steam paling handal untuk memangkas beban uap hidup.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) secara tepat dalam rangkaian bukti dan data mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai heat exchanger milik Buku 42 (Rekayasa Terapan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memanfaatkan uap flash langsung untuk memanaskan air umpan ketel dan membuang oksigen terlarut.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dalam bukti dan data mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)</li>
-    <li>Pokok keandalan) pada subbab ini</li>
-    <li>Kerangka: udara tekan disebut utilitas termahal di pabrik; dimensi hitung terkait: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Keunggulan deaerator sebagai penerima flash steam yang stabil sepanjang hari; kontrol tekanan balik dengan katup spill-over (backpressure valve) menuju kondensor uap atau vent.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — baseline energi (EnB) menjadi pembanding kinerja. Unsur istilah yang menyusunnya (heat exchanger milik Buku 42 (Rekayasa Terapan; keandalan)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Deaerator; spill-over valve; backpressure control; oxygen stripping.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) bertumpu pada pakem kelompok ini: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Arahkan keluaran atas flash vessel ke jalur suplai uap deaerator bertekanan rendah (~1,2–1,5 bar abs) dan sediakan katup PRV cadangan bila suplai flash kurang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) diambil kasus yang memuat heat exchanger milik Buku 42 (Rekayasa Terapan, lalu heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dikerjakan mengikuti pakem udara tekan disebut utilitas termahal di pabrik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data heat exchanger milik Buku 42 (Rekayasa Terapan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Memasok 300 kg/jam flash steam ke deaerator langsung mengurangi bukaan katup uap hidup dari header utama sebesar volume yang sama. Latihan: mengapa tangki umpan tidak boleh melampaui suhu operasi maksimum pompa umpan (jawaban: risiko kavitasi pompa umpan ketel).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Ruang subbab sebelumnya ("Penerapan heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup perhitungan kimia oxygen scavenger (sulfit/hidrazin).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dengan pakem ISO 50001 berjalan pada siklus Plan-Do-Check-Act; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Terhubung ke optimasi suhu air umpan dan efisiensi ketel pada Bab 2 dan Bab 9.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan), kekeliruan khas pembaca adalah tertukar antara heat exchanger milik Buku 42 (Rekayasa Terapan dan keandalan), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengalirkan seluruh flash steam tanpa kontrol tekanan sehingga suhu tangki air umpan berfluktuasi tajam dan mengganggu pompa.</p>
+  <p><em>Sumber: U.S. DOE Sourcebook (2nd Ed.).</em></p>
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)</h3></summary>
+  <summary><h3>D. Kondensor uap vent (vent condenser) untuk kehilangan flash tersisa</h3></summary>
 
+  <p><strong>Catatan:</strong> Memakai vent condenser sebagai solusi praktis ketika uap flash tidak ekonomis dikirim ke header LP jarak jauh.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) secara tepat dalam rangkaian bukti dan data mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Pada akhir subbab, pembaca sanggup membedakan heat exchanger milik Buku 42 (Rekayasa Terapan dari keandalan) dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan).</p>
-
+  <p>Menangkap sisa panas dari pipa vent tangki kondensat terbuka ketika tidak ada beban uap LP dekat tangki.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait heat exchanger milik Buku 42 (Rekayasa Terapan dalam bukti dan data mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)</li>
-    <li>Pokok keandalan) pada subbab ini</li>
-    <li>Kerangka: ISO 50001 berjalan pada siklus Plan-Do-Check-Act; dimensi hitung terkait: kebocoran udara tekan adalah quick win paling umum</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Prinsip penukar kalor vent condenser menggunakan air makeup dingin sebagai penyerap panas agar uap flash mengembun dan menetes kembali ke tangki.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — ISO 50001 berjalan pada siklus Plan-Do-Check-Act. Unsur istilah yang menyusunnya (heat exchanger milik Buku 42 (Rekayasa Terapan; keandalan)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Vent condenser; heat recovery; makeup preheating; plume abatement.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) bertumpu pada pakem kelompok ini: baseline energi (EnB) menjadi pembanding kinerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Periksa apakah terdapat kepulan uap permanen dari pipa vent tangki. Ukur aliran air makeup harian yang melewati area tangki untuk melihat kecukupan pendinginan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) diambil kasus yang memuat heat exchanger milik Buku 42 (Rekayasa Terapan, lalu heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dikerjakan mengikuti pakem efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data heat exchanger milik Buku 42 (Rekayasa Terapan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Menangkap 200 kg/jam flash steam yang sebelumnya terbuang ke udara menggunakan air makeup dingin menaikkan suhu air makeup sekitar 15–20 °C dan menghilangkan polusi uap putih di atap gedung. Latihan: hitung penghematan air suling jika seluruh 200 kg/jam kembali menjadi cairan selama 8.000 jam (jawaban: 1.600 ton air/tahun).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)") dan subbab berikutnya ("Sintesis sementara mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Rancangan termal pelat/tabung internal vent condenser merupakan lingkup Buku 42.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)" sebagai bekal masuk; tanpa bekal itu, heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dengan pakem kebocoran udara tekan adalah quick win paling umum; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melengkapi strategi kehilangan air dan energi dari tangki pengumpul Bab 7.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengarahkan pipa vent tangki kondensat ke saluran air hujan bawah tanah untuk menyembunyikan kepulan uap tanpa menangkap panasnya.</p>
+  <p><em>Sumber: Spirax Sarco; U.S. DOE Steam Tip Sheet #3.</em></p>
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)</h3></summary>
+  <summary><h3>E. Evaluasi ekonomi pemulihan flash steam dan batasan operasional</h3></summary>
 
+  <p><strong>Catatan:</strong> Memastikan tekanan flash vessel tetap memberi selisih tekanan aman bagi seluruh steam trap hulu.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) secara tepat dalam rangkaian bukti dan data mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai heat exchanger milik Buku 42 (Rekayasa Terapan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menilai kelayakan finansial proyek flash steam dibandingkan perbaikan berbiaya lebih rendah.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dalam bukti dan data mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)</li>
-    <li>Pokok keandalan) pada subbab ini</li>
-    <li>Kerangka: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap; kerangka kerja terkait: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Komponen biaya (vessel, pipa, katup kontrol, isolasi, safety valve), risiko backpressure ke steam trap hulu, serta ambang payback minimal proyek.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — udara tekan disebut utilitas termahal di pabrik. Istilah penyusunnya — heat exchanger milik Buku 42 (Rekayasa Terapan; keandalan) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Flash recovery payback; backpressure margin; safety relief valve.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) bertumpu pada pakem kelompok ini: ISO 50001 berjalan pada siklus Plan-Do-Check-Act. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pastikan seluruh steam trap yang bermuara ke flash vessel memiliki tekanan hulu minimal 1,5–2× tekanan vessel agar pembuangan kondensat tidak terhambat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) diambil kasus yang memuat heat exchanger milik Buku 42 (Rekayasa Terapan, lalu heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dikerjakan mengikuti pakem baseline energi (EnB) menjadi pembanding kinerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data heat exchanger milik Buku 42 (Rekayasa Terapan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Jika biaya instalasi sistem flash vessel adalah USD 45.000 dan penghematan bahan bakar USD 77.111/tahun, masa balik modalnya hanya 7,0 bulan. Latihan: hitung payback jika penghematan turun menjadi USD 30.000/tahun (jawaban: 18,0 bulan).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak memperhitungkan perubahan insentif pajak efisiensi energi nasional.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)" sebagai bekal masuk; tanpa bekal itu, heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dengan pakem efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi penyeimbang keputusan portofolio proyek penghematan energi pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Meningkatkan tekanan flash vessel terlalu tinggi sehingga trap bertekanan menengah di dekatnya berhenti membuang kondensat (stall).</p>
+  <p><em>Sumber: U.S. DOE Steam Tip Sheet #3.</em></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Parameter penentu dan sensitivitasnya pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan</h2></summary>
+<summary><h2>Bab 9: Optimasi Boiler Blowdown dan Pemulihan Panasnya</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Steam yang Hemat: Sistem Uap dari Ketel ke Proses" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Energi dan Utilitas Pabrik). Isi bab bergerak melalui pengertian ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan dan kedudukannya dalam bab ini; Mekanisme ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan langkah demi langkah; Batas keabsahan dan kegagalan model ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan; Pertanyaan terbuka terkait ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Blowdown menjaga kadar padatan terlarut (TDS) air ketel agar tidak terjadi priming dan kerak, tetapi membuang air panas bertekanan tinggi. Bab ini memodelkan laju blowdown optimal dan cara memulihkan panasnya.</p>
 
   <details>
-  <summary><h3>A. Pengertian ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Neraca TDS dan perhitungan persentase blowdown minimum</h3></summary>
 
+  <p><strong>Catatan:</strong> Menghitung laju blowdown minimum secara matematis agar air panas tidak terbuang berlebihan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ketel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menghitung laju blowdown yang benar-benar dibutuhkan berdasarkan mutu air umpan dan batas TDS ketel.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian ketel dalam parameter penentu dan sensitivitasnya pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan</li>
-    <li>Pokok HRSG (peralatan) milik Buku 36 (Rekayasa Terapan pada subbab ini</li>
-    <li>Pokok dan kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung; kerangka kerja terkait: udara tekan disebut utilitas termahal di pabrik</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Hubungan langsung antara $TDS_{\text{fw}}$ (air umpan gabungan makeup + kondensat) dan batas maksimum $TDS_{\max}$ sesuai tekanan ketel dan pedoman produsen.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan, dibaca persis dalam pakem kelompok Manajemen Energi dan Utilitas Pabrik: ISO 50001 berjalan pada siklus Plan-Do-Check-Act. Pembaca dikenalkan pada kosakata pokoknya — ketel; HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$BD\% = \frac{TDS_{\text{fw}}}{TDS_{\max} - TDS_{\text{fw}}} \times 100\%$; $\dot{m}_{\text{bd}} = \dot{m}_s \cdot \frac{BD\%}{100}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kebocoran udara tekan adalah quick win paling umum. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Ukur $TDS$ air umpan dan air ketel secara rutin. Hitung $BD\%$ teoretis dan bandingkan terhadap bukaan katup blowdown aktual di lapangan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan yang memuat ketel: diketahui dan ditanyakan ditulis lebih dulu, pakem udara tekan disebut utilitas termahal di pabrik diterapkan pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ketel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Untuk produksi uap 10.000 kg/jam, $TDS_{\text{fw}} = 250\text{ ppm}$, dan batas $TDS_{\max} = 3.000\text{ ppm}$, perhitungan Python menghasilkan $BD\% = 9{,}09\%$ ($909{,}1\text{ kg/jam}$). Bila batas dinaikkan aman ke $3.500\text{ ppm}$, $BD\%$ turun ke $7{,}69\%$. Latihan: hitung pengurangan aliran blowdown (jawaban: 140 kg/jam).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan. Ruang subbab berikutnya ("Mekanisme ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Batas kimia silika, alkalinitas, dan fosfat tetap harus dipatuhi selain nilai TDS total.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan. Ke depan, hasilnya diteruskan ke "Mekanisme ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ketel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme ketel dalam parameter penentu dan sensitivitasnya pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan</li>
-    <li>Pokok HRSG (peralatan) milik Buku 36 (Rekayasa Terapan pada subbab ini</li>
-    <li>Pokok langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung; dimensi hitung terkait: baseline energi (EnB) menjadi pembanding kinerja</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan sebagaimana dirumuskan pakem kelompok Manajemen Energi dan Utilitas Pabrik: baseline energi (EnB) menjadi pembanding kinerja. Pembaca dikenalkan pada kosakata pokoknya — ketel; HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan diringkas oleh pakem kelompok berikut: udara tekan disebut utilitas termahal di pabrik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ketel dari awal sampai akhir: rumusan soal, penerapan pakem EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ketel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan. Ruang subbab sebelumnya ("Pengertian ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan sebagai bahan mentahnya.</p>
-
+  <p>Terhubung langsung ke manfaat pemulihan kondensat murni pada Bab 7 untuk menekan $TDS_{\text{fw}}$.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem udara tekan disebut utilitas termahal di pabrik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Membuka katup blowdown kontinu secara tetap berdasarkan kebiasaan lama meskipun rasio kondensat bersih telah naik drastis.</p>
+  <p><em>Sumber: U.S. DOE Steam Tip Sheet #9; ASME/ABMA guidelines.</em></p>
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan</h3></summary>
+  <summary><h3>B. Blowdown otomatis berbasis konduktivitas vs manual berkala</h3></summary>
 
+  <p><strong>Catatan:</strong> Memisahkan fungsi kontrol TDS otomatis dan pembuangan lumpur dasar guna mencegah pemborosan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ketel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menjelaskan keuntungan stabilitas TDS dan penghematan energi menggunakan kontrol blowdown kontinu otomatis.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan</li>
-    <li>Pokok kegagalan model ketel pada subbab ini</li>
-    <li>Pokok HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan pada subbab ini</li>
-    <li>Kerangka: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap; dimensi hitung terkait: udara tekan disebut utilitas termahal di pabrik</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Kelemahan blowdown manual (osilasi TDS tinggi-rendah yang boros panas atau rawan carryover); keunggulan sensor konduktivitas inline dengan katup kontrol termodulasi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung. Pembaca dikenalkan pada kosakata pokoknya — ketel; HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Automatic surface blowdown; bottom blowdown (lumpur); TDS setpoint band.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan bertumpu pada pakem kelompok ini: udara tekan disebut utilitas termahal di pabrik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gunakan blowdown permukaan kontinu otomatis untuk mengendalikan TDS, sedangkan blowdown dasar (bottom) hanya dilakukan singkat periodik untuk membuang endapan lumpur.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan diambil kasus yang memuat ketel, lalu ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan dikerjakan mengikuti pakem EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ketel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Peralihan dari manual (rata-rata blowdown 11%) ke kontrol otomatis presisi (setpoint 8%) pada ketel 10 ton/jam menghemat 300 kg/jam air jenuh 180 °C. Latihan: sebutkan mengapa blowdown dasar berdurasi lama sangat tidak efisien (jawaban: membuang banyak air panas tanpa menurunkan lumpur jauh lebih baik dari semburan singkat).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup pemrograman PID controller katup modulasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan dengan pakem baseline energi (EnB) menjadi pembanding kinerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menurunkan rugi bahan bakar dasar pada neraca ASME PTC 4 Bab 2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan katup blowdown dasar bocor perlahan (passing) tanpa terdeteksi karena saluran buangnya tertutup di bawah lantai.</p>
+  <p><em>Sumber: U.S. DOE Steam Tip Sheet #9; Spirax Sarco.</em></p>
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan</h3></summary>
+  <summary><h3>C. Pengaruh peningkatan kualitas air makeup terhadap blowdown</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengevaluasi pengaruh langsung mutu air umpan terhadap siklus konsentrasi dan energi terbuang.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ketel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menunjukkan bagaimana pemurnian air (RO/softener) atau kembalian kondensat memangkas energi yang terbuang.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait ketel dalam parameter penentu dan sensitivitasnya pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan</li>
-    <li>Pokok HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan pada subbab ini</li>
-    <li>Kerangka: udara tekan disebut utilitas termahal di pabrik; dimensi hitung terkait: baseline energi (EnB) menjadi pembanding kinerja</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Dampak penurunan $TDS_{\text{fw}}$ dari 250 ppm menjadi 50 ppm melalui penambahan RO atau kenaikan kembalian kondensat bersih.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan, dibaca persis dalam pakem kelompok Manajemen Energi dan Utilitas Pabrik: kebocoran udara tekan adalah quick win paling umum. Istilah penyusunnya — ketel; HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Cycles of concentration $COC = \frac{TDS_{\text{boiler}}}{TDS_{\text{fw}}}$; inverse energy savings.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Hitung ulang $BD\%$ dan total tonase air panas terbuang bila air umpan dimurnikan. Bandingkan penghematan energi ketel terhadap biaya operasi membran RO.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan yang memuat ketel: diketahui dan ditanyakan ditulis lebih dulu, pakem baseline energi (EnB) menjadi pembanding kinerja diterapkan pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ketel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Menurunkan $TDS_{\text{fw}}$ dari 250 ppm ke 50 ppm (dengan $TDS_{\max} = 3.000\text{ ppm}$) memangkas $BD\%$ dari $9{,}09\%$ turun drastis menjadi $1{,}69\%$ (turun ~81%). Latihan: hitung $COC$ pada kedua kondisi tersebut (jawaban: 12 kali vs 60 kali).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan") dan subbab berikutnya ("Sintesis sementara mengenai ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pengoperasian kimia resin penukar ion dan membran RO berada di luar lingkup efisiensi termal ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan" sebagai bekal masuk; tanpa bekal itu, ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem ISO 50001 berjalan pada siklus Plan-Do-Check-Act dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menggabungkan manfaat ekonomi pengolahan air dengan efisiensi bahan bakar Bab 2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya menghitung penghematan air saat mengevaluasi proyek RO tanpa memasukkan penghematan panas blowdown.</p>
+  <p><em>Sumber: U.S. DOE Sourcebook (2nd Ed.).</em></p>
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan</h3></summary>
+  <summary><h3>D. Pemulihan panas blowdown dua tahap: flash tank dan heat exchanger</h3></summary>
 
+  <p><strong>Catatan:</strong> Merangkai pemulihan panas blowdown dua tahap untuk efisiensi maksimum dan pendinginan limbah aman.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan. Pada akhir subbab, pembaca sanggup membedakan ketel dari HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan.</p>
-
+  <p>Menangkap kembali hampir seluruh energi air blowdown sebelum dibuang ke instalasi pengolah limbah.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai ketel dalam parameter penentu dan sensitivitasnya pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan</li>
-    <li>Pokok HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan pada subbab ini</li>
-    <li>Kerangka: ISO 50001 berjalan pada siklus Plan-Do-Check-Act; dimensi hitung terkait: kebocoran udara tekan adalah quick win paling umum</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Tahap 1: flash steam tank untuk mengambil ~15% uap bersih ke deaerator; Tahap 2: heat exchanger air-ke-air untuk memanaskan awal air makeup dingin dari sisa air blowdown ~100 °C.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap. Pembaca dikenalkan pada kosakata pokoknya — ketel; HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$Q_{\text{bd hx}} = \dot{m}_{\text{liquid}} \cdot c_p \cdot (T_{\text{in}} - T_{\text{out}})$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan bertumpu pada pakem kelompok ini: kebocoran udara tekan adalah quick win paling umum. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Susun rangkaian seri: katup blowdown, ke flash tank, lalu ke penukar kalor makeup, hingga suhu buang aman (&lt; 45–50 °C untuk drainase).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan diambil kasus yang memuat ketel, lalu ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan dikerjakan mengikuti pakem udara tekan disebut utilitas termahal di pabrik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ketel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Dari 909 kg/jam blowdown 10 bar abs: tahap 1 menghasilkan ~138 kg/jam flash steam (~15,2%); sisa 771 kg/jam air 100 °C didinginkan ke 40 °C memulihkan $771/3.600 \times 4{,}18 \times 60 = 53{,}7\text{ kW}$ panas tambahan. Latihan: hitung suhu buang akhir jika efisiensi penukar kalor ditingkatkan agar pulih 62,7 kW (jawaban: ~30 °C).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Perancangan luas pelat/tabung internal penukar kalor mengacu pada Buku 42.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan" sebagai bekal masuk; tanpa bekal itu, ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan untuk dipakai pada bab berikutnya, "Mekanisme di balik flash steam". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan dengan pakem efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi konsep pemulihan flash steam Bab 8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membuang air blowdown bersuhu 100 °C langsung ke parit drainase beton sehingga merusak saluran dan membahayakan lingkungan.</p>
+  <p><em>Sumber: U.S. DOE Steam Tip Sheet #9; Spirax Sarco.</em></p>
+  </details>
 
+  <details>
+  <summary><h3>E. Evaluasi penghematan energi dan payback proyek blowdown recovery</h3></summary>
+
+  <p><strong>Catatan:</strong> Memastikan kapasitas dan jam operasi blowdown mencukupi sebelum berinvestasi pada skid recovery.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengukur kelayakan finansial instalasi kontrol TDS otomatis dan sistem pemulihan panas blowdown.</p>
+  <h4>Poin bahasan</h4>
+  <p>Total penghematan tahunan gabungan (panas flash + panas penukar kalor + penurunan konsumsi air/kimia); biaya instalasi peralatan dan pemeliharaan.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Simple payback $= \frac{C_{\text{cap}}}{S_{\text{thermal}} + S_{\text{water}}}$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung nilai uang tahunan untuk kedua tahap pemulihan energi serta bandingkan terhadap modal investasi paket skid otomatis.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Paket pemulihan panas blowdown berbiaya USD 30.000 yang menghemat USD 28.000/tahun memiliki masa balik modal ~12,9 bulan. Latihan: hitung payback jika biaya instalasi pipa mencapai USD 39.000 (jawaban: ~16,7 bulan).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada evaluasi finansial sederhana tanpa menghitung pajak depresiasi korporasi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Masuk ke pemeringkatan portofolio proyek energi pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membangun sistem pemulihan panas mahal pada ketel kecil yang blowdown-nya hanya berjalan 1 jam per hari.</p>
+  <p><em>Sumber: U.S. DOE Steam Tip Sheet #9.</em></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Mekanisme di balik flash steam</h2></summary>
+<summary><h2>Bab 10: Pengurangan Beban Uap Berlebih dan Optimasi Tekanan Operasi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Steam yang Hemat: Sistem Uap dari Ketel ke Proses" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Energi dan Utilitas Pabrik). Isi bab bergerak melalui mekanisme flash steam langkah demi langkah; Bukti, data, dan contoh pendukung flash steam; Penerapan flash steam pada kasus nyata; Pertanyaan terbuka terkait flash steam. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik flash steam sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Banyak pabrik mengoperasikan ketel dan header pada tekanan jauh lebih tinggi daripada kebutuhan sebenarnya, sehingga meningkatkan rugi kebocoran, flash steam, dan suhu cerobong. Bab ini membahas strategi penurunan tekanan terkendali.</p>
 
   <details>
-  <summary><h3>A. Mekanisme flash steam langkah demi langkah</h3></summary>
+  <summary><h3>A. Dampak penurunan tekanan ketel terhadap rugi-rugi sistem</h3></summary>
 
+  <p><strong>Catatan:</strong> Memetakan efek penurunan tekanan terhadap efisiensi ketel, kebocoran, dan rugi radiasi secara serentak.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan flash steam secara tepat dalam rangkaian mekanisme di balik flash steam. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok flash steam tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menjelaskan empat sumber penghematan sekaligus ketika tekanan pembangkitan uap diturunkan mendekati kebutuhan minimum proses.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme flash steam langkah demi langkah dalam mekanisme di balik flash steam</li>
-    <li>Kerangka: ISO 50001 berjalan pada siklus Plan-Do-Check-Act; dimensi hitung terkait: kebocoran udara tekan adalah quick win paling umum</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Penurunan suhu gas buang cerobong (efisiensi ketel naik), penurunan laju kebocoran uap (Napier linear terhadap $P$), penurunan rugi panas permukaan pipa (suhu jenuh turun), serta penurunan fraksi flash steam.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti flash steam sebagaimana dirumuskan pakem kelompok Manajemen Energi dan Utilitas Pabrik: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung. Istilah penyusunnya — flash steam — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik flash steam. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$\Delta T_{\text{sat}}$; Napier linear ratio $\frac{P_2}{P_1}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur flash steam diringkas oleh pakem kelompok berikut: penggunaan energi signifikan: boiler, chiller, kompresor. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi flash steam pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Identifikasi peralatan proses yang membutuhkan tekanan tertinggi (critical user) lalu ukur apakah margin tekanan ketel dapat diturunkan 1–2 bar tanpa mengganggu produksi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus flash steam dari awal sampai akhir: rumusan soal, penerapan pakem udara tekan disebut utilitas termahal di pabrik pada flash steam, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data flash steam yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang flash steam dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Menurunkan tekanan header dari 10 bar abs ($T_{\text{sat}} = 179{,}9\text{ °C}$) ke 8 bar abs ($170{,}4\text{ °C}$) menurunkan laju kebocoran lubang tetap sebesar 20% dan suhu dinding pipa turun 9,5 °C. Latihan: hitung persen penghematan laju kebocoran bila tekanan diturunkan dari 12 bar abs ke 9 bar abs (jawaban: 25%).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik flash steam. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung flash steam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Uji penurunan tekanan tidak boleh melampaui batas carry-over ketel (kecepatan lepas uap di drum naik saat densitas turun).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, flash steam meletakkan bekal bagi seluruh rangkaian mekanisme di balik flash steam. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung flash steam", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem kebocoran udara tekan adalah quick win paling umum; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil flash steam sebagai bahan mentahnya.</p>
-
+  <p>Menjadi dasar pengaturan header bertingkat pada Bab 12.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada flash steam rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik flash steam. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem penggunaan energi signifikan: boiler, chiller, kompresor, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menurunkan tekanan ketel secara drastis dalam satu hari tanpa memverifikasi kemampuan aliran katup kontrol proses (Cv).</p>
+  <p><em>Sumber: U.S. DOE Steam Tip Sheet #4.</em></p>
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung flash steam</h3></summary>
+  <summary><h3>B. Identifikasi pengguna tekanan tertinggi dan hambatan penurunan tekanan</h3></summary>
 
+  <p><strong>Catatan:</strong> Mendeteksi bottleneck tekanan melalui profil pengukuran aktual dari ketel sampai titik pakai.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan flash steam secara tepat dalam rangkaian mekanisme di balik flash steam. Pada akhir subbab, pembaca sanggup membedakan flash steam dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik flash steam.</p>
-
+  <p>Menemukan peralatan bottleneck yang memaksa seluruh sistem bertahan pada tekanan tinggi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam mekanisme di balik flash steam</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung flash steam pada subbab ini</li>
-    <li>Kerangka: kebocoran udara tekan adalah quick win paling umum; kerangka kerja terkait: penggunaan energi signifikan: boiler, chiller, kompresor</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Pengguna kritis (mis. reaktor suhu tinggi, injeksi stripper, turbin); verifikasi apakah masalah sebenarnya hanyalah pipa cabang terlalu kecil atau strainer tersumbat.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti flash steam sebagaimana dirumuskan pakem kelompok Manajemen Energi dan Utilitas Pabrik: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap. Unsur istilah yang menyusunnya (flash steam) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik flash steam umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pressure profile audit; bottleneck equipment; line pressure drop $\Delta P$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur flash steam diringkas oleh pakem kelompok berikut: udara tekan disebut utilitas termahal di pabrik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi flash steam pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pasang pengukur tekanan terkalibrasi di outlet ketel, header utama, dan inlet tiap peralatan pengguna utama pada saat beban puncak.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus flash steam dari awal sampai akhir: rumusan soal, penerapan pakem penggunaan energi signifikan: boiler, chiller, kompresor pada flash steam, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data flash steam yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang flash steam dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Dari audit terlihat hanya 1 autoclave kecil (8% total beban) yang meminta 9 bar, sementara 92% pabrik cukup memakai 5 bar. Mengganti pemanas khusus lokal dapat memungkinkan seluruh ketel utama turun tekanan. Latihan: sebutkan kerugian jika 1 beban kecil memaksa 10 ton/jam uap dibangkitkan lebih tinggi (jawaban: pemborosan energi distribusi di seluruh jalur).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik flash steam. Ruang subbab sebelumnya ("Mekanisme flash steam langkah demi langkah") dan subbab berikutnya ("Penerapan flash steam pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup desain ulang ukuran pipa cabang baru (domain CAD/pipa).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme flash steam langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, flash steam kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan flash steam pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem ISO 50001 berjalan pada siklus Plan-Do-Check-Act; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil flash steam sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan flash steam pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan flash steam secara tepat dalam rangkaian mekanisme di balik flash steam. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai flash steam — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan flash steam pada kasus nyata dalam mekanisme di balik flash steam</li>
-    <li>Kerangka: ISO 50001 berjalan pada siklus Plan-Do-Check-Act; dimensi hitung terkait: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: flash steam dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — kebocoran udara tekan adalah quick win paling umum. Istilah penyusunnya — flash steam — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik flash steam. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada flash steam bertumpu pada pakem kelompok ini: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal flash steam dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik flash steam diambil kasus yang memuat flash steam, lalu flash steam dikerjakan mengikuti pakem baseline energi (EnB) menjadi pembanding kinerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data flash steam dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga flash steam harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik flash steam dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung flash steam") dan subbab berikutnya ("Pertanyaan terbuka terkait flash steam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung flash steam" sebagai bekal masuk; tanpa bekal itu, flash steam kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait flash steam", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan mekanisme di balik flash steam dengan pakem udara tekan disebut utilitas termahal di pabrik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Terhubung ke optimasi pemanfaatan PRV vs turbin tekanan balik pada Bab 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada flash steam, kekeliruan khas pembaca adalah tertukar antara flash steam dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengandalkan angka tekanan pada label spesifikasi lama peralatan tanpa menguji tekanan aktual proses.</p>
+  <p><em>Sumber: U.S. DOE Steam Tip Sheet #4; Sourcebook (2nd Ed.).</em></p>
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait flash steam</h3></summary>
+  <summary><h3>C. Pemangkasan uap idle, beban mati, dan deadleg aktif</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengungkap beban uap tersembunyi melalui audit jam non-produksi (baseload test).</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan flash steam secara tepat dalam rangkaian mekanisme di balik flash steam. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil flash steam dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menghapus aliran uap yang mengalir terus-menerus ke peralatan yang sedang tidak memproduksi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait flash steam dalam mekanisme di balik flash steam</li>
-    <li>Kerangka: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung; kerangka kerja terkait: udara tekan disebut utilitas termahal di pabrik</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Penggunaan katup isolasi otomatis pada unit batch saat standby; pemotongan atau isolasi mati (blind) deadleg panjang yang tetap panas tanpa fungsi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: flash steam dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap. Pembaca dikenalkan pada kosakata pokoknya — flash steam — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik flash steam, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Idle steam load; deadleg elimination; automated isolation.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada flash steam bertumpu pada pakem kelompok ini: penggunaan energi signifikan: boiler, chiller, kompresor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal flash steam dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Lakukan audit sistem uap pada akhir pekan saat pabrik berhenti berproduksi untuk membaca beban dasar (baseload) yang seharusnya minimal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik flash steam diambil kasus yang memuat flash steam, lalu flash steam dikerjakan mengikuti pakem udara tekan disebut utilitas termahal di pabrik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data flash steam dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga flash steam harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Uji akhir pekan mengungkap 1.200 kg/jam uap tetap mengalir ke 3 tangki kosong dan 2 jalur tracing musim dingin yang lupa dimatikan. Latihan: hitung penghematan biaya jika beban mati 1.200 kg/jam dimatikan 2.000 jam/tahun pada USD 32,52/ton (jawaban: USD 78.048/tahun).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik flash steam dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan flash steam pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang flash steam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Jalur yang berfungsi untuk pemanasan darurat proteksi beku tetap dipertahankan sesuai kebutuhan iklim.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan flash steam pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, flash steam kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang flash steam", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan mekanisme di balik flash steam dengan pakem kebocoran udara tekan adalah quick win paling umum; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menurunkan beban dasar energi pada analisis tren EnPI Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan jalur uap ke gedung yang sudah dibongkar tetap terbuka hanya karena katup utamanya macet.</p>
+  <p><em>Sumber: U.S. DOE Sourcebook (2nd Ed.); ISO 50001:2018.</em></p>
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang flash steam</h3></summary>
+  <summary><h3>D. Penggunaan uap bertekanan lebih rendah untuk proses pemanasan</h3></summary>
 
+  <p><strong>Catatan:</strong> Memanfaatkan kenaikan panas laten uap tekanan rendah untuk pemanasan bersuhu moderat.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan flash steam secara tepat dalam rangkaian mekanisme di balik flash steam. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok flash steam tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mengevaluasi peluang pemindahan pengguna panas sensibel/suhu moderat dari header HP ke header LP.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang flash steam dalam mekanisme di balik flash steam</li>
-    <li>Kerangka: ISO 50001 berjalan pada siklus Plan-Do-Check-Act; dimensi hitung terkait: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Keunggulan panas laten uap bertekanan rendah yang justru lebih tinggi ($h_{fg}$ di 4 bar abs = 2.133 kJ/kg vs 10 bar abs = 2.014 kJ/kg) pada suhu memadai untuk pemanas air dan pengering.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti flash steam sebagaimana dirumuskan pakem kelompok Manajemen Energi dan Utilitas Pabrik: baseline energi (EnB) menjadi pembanding kinerja. Pembaca dikenalkan pada kosakata pokoknya — flash steam — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik flash steam, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Latent heat advantage; LP migration; heat transfer area check.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur flash steam diringkas oleh pakem kelompok berikut: ISO 50001 berjalan pada siklus Plan-Do-Check-Act. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi flash steam pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Verifikasi kecukupan beda suhu LMTD penukar kalor saat uap diturunkan tekanannya; pastikan pipa masuk dan trap mampu melewatkan volume spesifik lebih besar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus flash steam dari awal sampai akhir: rumusan soal, penerapan pakem penggunaan energi signifikan: boiler, chiller, kompresor pada flash steam, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data flash steam yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang flash steam dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Untuk memanaskan air proses dari 30 °C ke 70 °C, uap 4 bar abs ($T_{\text{sat}} = 143{,}6\text{ °C}$) sudah memberi margin $\Delta T$ sangat lebar sekaligus menyediakan panas laten 5,9% lebih tinggi per kg dibanding 10 bar. Latihan: hitung selisih $h_{fg}$ per kg (jawaban: 119,1 kJ/kg).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik flash steam. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait flash steam") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam flash steam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Perhitungan ulang dimensi permukaan penukar kalor untuk pemindahan tekanan rendah mengikuti Buku 42.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait flash steam" sebagai bekal masuk; tanpa bekal itu, flash steam kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam flash steam", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil flash steam sebagai bahan mentahnya.</p>
-
+  <p>Mendukung keseimbangan header HP/MP/LP pada Bab 12.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai uap 10 bar untuk memanaskan air sanitasi 60 °C sehingga membebani trap dan menghasilkan flash steam tinggi.</p>
+  <p><em>Sumber: IAPWS-IF97; U.S. DOE Sourcebook (2nd Ed.).</em></p>
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam flash steam</h3></summary>
+  <summary><h3>E. Uji coba bertahap penurunan tekanan dan validasi keselamatan</h3></summary>
 
+  <p><strong>Catatan:</strong> Menjalankan uji penurunan tekanan bertahap dengan pemantauan bukaan katup kontrol proses.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan flash steam secara tepat dalam rangkaian mekanisme di balik flash steam. Pada akhir subbab, pembaca sanggup membedakan flash steam dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik flash steam.</p>
-
+  <p>Menetapkan protokol langkah demi langkah penurunan tekanan agar stabilitas proses tetap terjaga.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam flash steam dalam mekanisme di balik flash steam</li>
-    <li>Kerangka: penggunaan energi signifikan: boiler, chiller, kompresor; dimensi hitung terkait: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Penurunan bertahap 0,2–0,5 bar per langkah sambil memantau suhu proses, tinggi air drum ketel, arus pompa, dan respons katup PRV/kontrol.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: flash steam dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung. Unsur istilah yang menyusunnya (flash steam) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik flash steam umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Step-down trial; drum swell check; control valve % open.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada flash steam bertumpu pada pakem kelompok ini: udara tekan disebut utilitas termahal di pabrik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal flash steam dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Dokumentasikan batas alarm rendah, siapkan rencana rollback cepat jika kualitas produk terpengaruh, dan sosialisasikan pada operator setiap shift.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik flash steam diambil kasus yang memuat flash steam, lalu flash steam dikerjakan mengikuti pakem ISO 50001 berjalan pada siklus Plan-Do-Check-Act sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data flash steam dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga flash steam harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Penurunan tekanan bertahap 0,5 bar tiap 3 hari dari 10 bar ke 8,5 bar berhasil tanpa satu pun keluhan suhu produk serta menurunkan laju konsumsi bahan bakar ketel ~1,8%. Latihan: tanda apa yang muncul pada bukaan katup kontrol jika tekanan sudah terlalu rendah (jawaban: bukaan katup mendekati 90–100% terus-menerus).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik flash steam dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang flash steam") dan subbab berikutnya ("Sintesis sementara mengenai flash steam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup penyetelan ulang pegas katup pengaman (PSV) tanpa izin inspektur berwenang.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang flash steam" sebagai bekal masuk; tanpa bekal itu, flash steam kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai flash steam", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan mekanisme di balik flash steam dengan pakem kebocoran udara tekan adalah quick win paling umum; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai flash steam</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan flash steam secara tepat dalam rangkaian mekanisme di balik flash steam. Pada akhir subbab, pembaca sanggup membedakan flash steam dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik flash steam.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai flash steam dalam mekanisme di balik flash steam</li>
-    <li>Kerangka: udara tekan disebut utilitas termahal di pabrik; dimensi hitung terkait: ISO 50001 berjalan pada siklus Plan-Do-Check-Act</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: flash steam dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — kebocoran udara tekan adalah quick win paling umum. Pembaca dikenalkan pada kosakata pokoknya — flash steam — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik flash steam, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada flash steam bertumpu pada pakem kelompok ini: baseline energi (EnB) menjadi pembanding kinerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal flash steam dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik flash steam diambil kasus yang memuat flash steam, lalu flash steam dikerjakan mengikuti pakem EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data flash steam dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga flash steam harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik flash steam dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam flash steam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam flash steam" sebagai bekal masuk; tanpa bekal itu, flash steam kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik flash steam untuk dipakai pada bab berikutnya, "Teknik analisis terkait isolasi dan hot spots". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan mekanisme di balik flash steam dengan pakem efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menutup optimasi sisi tekanan sebelum masuk ke pemanfaatan daya mekanis PRV pada Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menurunkan tekanan ketel 3 bar sekaligus saat shift malam tanpa memberi tahu operator unit produksi hilir.</p>
+  <p><em>Sumber: U.S. DOE Steam Tip Sheet #4.</em></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Teknik analisis terkait isolasi dan hot spots</h2></summary>
+<summary><h2>Bab 11: Katup Penurun Tekanan (PRV) dan Turbin Tekanan Balik (BPST)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Steam yang Hemat: Sistem Uap dari Ketel ke Proses" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Energi dan Utilitas Pabrik). Isi bab bergerak melalui mekanisme isolasi dan hot spots langkah demi langkah; Penerapan isolasi dan hot spots pada kasus nyata; Batas keabsahan dan kegagalan model isolasi dan hot spots; Pertanyaan terbuka terkait isolasi dan hot spots. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait isolasi dan hot spots sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Penurunan tekanan uap melalui PRV bersifat isentalpik sehingga membuang potensi kerja mekanis (eksergi). Bab ini membandingkan kinerja PRV terhadap peluang kogenerasi menggunakan Back-Pressure Steam Turbine (BPST).</p>
 
   <details>
-  <summary><h3>A. Mekanisme isolasi dan hot spots langkah demi langkah</h3></summary>
+  <summary><h3>A. Evaluasi efisiensi eksergi pada stasiun PRV eksisting</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengidentifikasi stasiun PRV beraliran besar sebagai target konversi energi ke listrik.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan isolasi dan hot spots secara tepat dalam rangkaian teknik analisis terkait isolasi dan hot spots. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok isolasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menilai besarnya potensi kerja mekanis yang hilang akibat pencekikan uap melintasi katup PRV.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme isolasi dalam teknik analisis terkait isolasi dan hot spots</li>
-    <li>Pokok hot spots langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: ISO 50001 berjalan pada siklus Plan-Do-Check-Act; dimensi hitung terkait: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Perbedaan proses isentalpik ($h_1 = h_2$, rugi eksergi besar) di PRV vs ekspansi isentropik ideal di turbin uap; efek superheating ringan uap jenuh setelah melewati PRV.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti isolasi dan hot spots sebagaimana dirumuskan pakem kelompok Manajemen Energi dan Utilitas Pabrik: udara tekan disebut utilitas termahal di pabrik. Unsur istilah yang menyusunnya (isolasi; hot spots) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait isolasi dan hot spots umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Isenthalpic expansion; exergy destruction; superheat gain $\Delta T_{\text{sh}}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur isolasi dan hot spots diringkas oleh pakem kelompok berikut: baseline energi (EnB) menjadi pembanding kinerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi isolasi dan hot spots pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Catat laju alir rata-rata harian dan rasio tekanan hulu-hilir ($P_1 / P_2$) pada setiap stasiun PRV pabrik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus isolasi dari awal sampai akhir: rumusan soal, penerapan pakem efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung pada isolasi dan hot spots, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data isolasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang isolasi dan hot spots dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Stasiun PRV yang menurunkan 15.000 kg/jam uap dari 10 bar abs ke 4 bar abs terus-menerus membuang potensi daya listrik ratusan kW selama 8.000 jam/tahun. Latihan: sebutkan dampak termal bila uap jenuh melewati PRV isentalpik (jawaban: menjadi sedikit lewat jenuh/superheated).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait isolasi dan hot spots. Ruang subbab berikutnya ("Penerapan isolasi dan hot spots pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas desain mekanis internal katup kendali globa maupun analisis kebisingan akustik aerodinamis.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, isolasi dan hot spots meletakkan bekal bagi seluruh rangkaian teknik analisis terkait isolasi dan hot spots. Ke depan, hasilnya diteruskan ke "Penerapan isolasi dan hot spots pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem penggunaan energi signifikan: boiler, chiller, kompresor; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil isolasi dan hot spots sebagai bahan mentahnya.</p>
-
+  <p>Menjadi dasar penyaringan kelayakan turbin tekanan balik pada subbab 11.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada isolasi dan hot spots rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait isolasi dan hot spots. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem baseline energi (EnB) menjadi pembanding kinerja, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menganggap energi pada stasiun PRV tidak ada yang hilang karena total entalpi sebelum dan sesudah katup sama.</p>
+  <p><em>Sumber: U.S. DOE Steam Tip Sheet #11; IAPWS-IF97.</em></p>
   </details>
 
   <details>
-  <summary><h3>B. Penerapan isolasi dan hot spots pada kasus nyata</h3></summary>
+  <summary><h3>B. Estimasi daya listrik dari turbin tekanan balik (BPST)</h3></summary>
 
+  <p><strong>Catatan:</strong> Menaksir daya listrik realistis pengganti PRV menggunakan parameter entropi konstan dan efisiensi turbin.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan isolasi dan hot spots secara tepat dalam rangkaian teknik analisis terkait isolasi dan hot spots. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai isolasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghitung daya listrik kotor yang dapat dibangkitkan bila PRV diganti turbin uap tekanan balik.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan isolasi dalam teknik analisis terkait isolasi dan hot spots</li>
-    <li>Pokok hot spots pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: penggunaan energi signifikan: boiler, chiller, kompresor; kerangka kerja terkait: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Persamaan daya turbin berdasarkan penurunan entalpi isentropik ($\Delta h_s$), efisiensi isentropik turbin ($\eta_t$), dan efisiensi generator ($\eta_g$).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: isolasi dan hot spots dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — ISO 50001 berjalan pada siklus Plan-Do-Check-Act. Unsur istilah yang menyusunnya (isolasi; hot spots) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait isolasi dan hot spots umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>$W_{\text{el}} = \dot{m}_s \cdot \Delta h_s \cdot \eta_t \cdot \eta_g$ (kW).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada isolasi dan hot spots bertumpu pada pakem kelompok ini: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal isolasi dan hot spots dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Ambil $\Delta h_s$ dari tabel/diagram Mollier antara $P_1$ dan $P_2$ pada entropi konstan; gunakan $\eta_t \approx 0{,}55$–$0{,}70$ untuk turbin skala kecil-menengah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait isolasi dan hot spots diambil kasus yang memuat isolasi, lalu isolasi dan hot spots dikerjakan mengikuti pakem penggunaan energi signifikan: boiler, chiller, kompresor sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data isolasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga isolasi dan hot spots harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Untuk aliran $\dot{m}_s = 15.000\text{ kg/jam}$ ($4{,}17\text{ kg/s}$), misalkan $\Delta h_s = 150\text{ kJ/kg}$, $\eta_t = 0{,}60$, dan $\eta_g = 0{,}94$, daya listrik adalah $4{,}17 \times 150 \times 0{,}60 \times 0{,}94 = 352{,}5\text{ kW}$. Latihan: hitung produksi listrik tahunan untuk 8.000 jam (jawaban: 2.820.000 kWh).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait isolasi dan hot spots. Ruang subbab sebelumnya ("Mekanisme isolasi dan hot spots langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model isolasi dan hot spots") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Perhitungan tidak mencakup desain rotor, bantalan, dan sistem pelumasan turbin (ranah mesin berputar/Buku 36).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme isolasi dan hot spots langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, isolasi dan hot spots kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model isolasi dan hot spots", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan teknik analisis terkait isolasi dan hot spots dengan pakem kebocoran udara tekan adalah quick win paling umum; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi pembanding langsung bagi beban daya listrik PLN pada neraca utilitas Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada isolasi dan hot spots, kekeliruan khas pembaca adalah tertukar antara isolasi dan hot spots, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengalikan laju alir uap dengan efisiensi generator saja tanpa memasukkan efisiensi isentropik turbin aktual.</p>
+  <p><em>Sumber: U.S. DOE Sourcebook (2nd Ed.); Steam Tip Sheet #11.</em></p>
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model isolasi dan hot spots</h3></summary>
+  <summary><h3>C. Desuperheating dan perlindungan uap proses hilir PRV/BPST</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengendalikan kualitas uap jenuh pasca-ekspansi agar pemanasan proses tetap maksimal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan isolasi dan hot spots secara tepat dalam rangkaian teknik analisis terkait isolasi dan hot spots. Pada akhir subbab, pembaca sanggup membedakan isolasi dari hot spots dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait isolasi dan hot spots.</p>
-
+  <p>Menjaga temperatur uap keluar PRV atau turbin agar tetap sesuai kebutuhan pemanasan proses.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam teknik analisis terkait isolasi dan hot spots</li>
-    <li>Pokok kegagalan model isolasi pada subbab ini</li>
-    <li>Pokok hot spots pada subbab ini</li>
-    <li>Kerangka: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung; dimensi hitung terkait: kebocoran udara tekan adalah quick win paling umum</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Prinsip spray water desuperheater; rasio air pendingin untuk menurunkan suhu uap lewat jenuh kembali mendekati suhu jenuh guna meningkatkan koefisien transfer panas.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: isolasi dan hot spots dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — ISO 50001 berjalan pada siklus Plan-Do-Check-Act. Istilah penyusunnya — isolasi; hot spots — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait isolasi dan hot spots. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$\dot{m}_w = \dot{m}_s \cdot \frac{h_{\text{in}} - h_{\text{target}}}{h_{\text{target}} - h_w}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada isolasi dan hot spots bertumpu pada pakem kelompok ini: kebocoran udara tekan adalah quick win paling umum. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal isolasi dan hot spots dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pastikan jarak pipa lurus memadai di hilir nosel semprot agar air benar-benar menguap seluruhnya sebelum menyentuh elbow atau sensor suhu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait isolasi dan hot spots diambil kasus yang memuat isolasi, lalu isolasi dan hot spots dikerjakan mengikuti pakem baseline energi (EnB) menjadi pembanding kinerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data isolasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga isolasi dan hot spots harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Uap yang turun dari 20 bar ke 4 bar sering menjadi lewat jenuh; menyemprotkan sekitar 3–5% massa air kondensat panas mengembalikan kondisi jenuh optimal. Latihan: mengapa air makeup keras tidak boleh dipakai pada desuperheater (jawaban: meninggalkan kerak padat pada pipa dan turbin).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait isolasi dan hot spots dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan isolasi dan hot spots pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait isolasi dan hot spots") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup perhitungan pola butiran atomisasi nosel semprot.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan isolasi dan hot spots pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, isolasi dan hot spots kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait isolasi dan hot spots", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan teknik analisis terkait isolasi dan hot spots dengan pakem penggunaan energi signifikan: boiler, chiller, kompresor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjamin efisiensi peralatan pemanas proses di hilir header tekanan rendah (Bab 12).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan uap lewat jenuh 40 °C masuk ke penukar kalor permukaan tanpa desuperheating sehingga koefisien perpindahan panas turun.</p>
+  <p><em>Sumber: Spirax Sarco; U.S. DOE Sourcebook (2nd Ed.).</em></p>
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait isolasi dan hot spots</h3></summary>
+  <summary><h3>D. Konfigurasi paralel PRV cadangan dan kontrol tekanan header</h3></summary>
 
+  <p><strong>Catatan:</strong> Menata setpoint paralel turbin dan PRV agar suplai uap proses tidak pernah terputus.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan isolasi dan hot spots secara tepat dalam rangkaian teknik analisis terkait isolasi dan hot spots. Pada akhir subbab, pembaca sanggup membedakan isolasi dari hot spots dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait isolasi dan hot spots.</p>
-
+  <p>Menjaga keandalan pasokan uap proses ketika turbin BPST mengalami perjalanan darurat (trip) atau perawatan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait isolasi dalam teknik analisis terkait isolasi dan hot spots</li>
-    <li>Pokok hot spots pada subbab ini</li>
-    <li>Kerangka: kebocoran udara tekan adalah quick win paling umum; dimensi hitung terkait: udara tekan disebut utilitas termahal di pabrik</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Pengaturan PRV paralel bertekanan setpoint sedikit lebih rendah (0,2–0,3 bar di bawah setpoint header LP) sehingga otomatis membuka seketika saat turbin turun beban.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti isolasi dan hot spots sebagaimana dirumuskan pakem kelompok Manajemen Energi dan Utilitas Pabrik: penggunaan energi signifikan: boiler, chiller, kompresor. Unsur istilah yang menyusunnya (isolasi; hot spots) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait isolasi dan hot spots umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Split-range control; backpressure setpoint; failover response.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur isolasi dan hot spots diringkas oleh pakem kelompok berikut: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi isolasi dan hot spots pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Uji fungsi buka cepat PRV cadangan secara berkala pada saat pengujian rutin keselamatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus isolasi dari awal sampai akhir: rumusan soal, penerapan pakem kebocoran udara tekan adalah quick win paling umum pada isolasi dan hot spots, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data isolasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang isolasi dan hot spots dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Jika header LP dijaga 4,0 bar g oleh turbin BPST, PRV paralel disetel pada 3,8 bar g agar selalu siaga menutup kekurangan pasokan saat permintaan melonjak. Latihan: apa yang terjadi jika PRV disetel lebih tinggi 4,2 bar g (jawaban: PRV akan mengambil alih seluruh aliran sehingga turbin menganggur).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait isolasi dan hot spots. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model isolasi dan hot spots") dan subbab berikutnya ("Sintesis sementara mengenai isolasi dan hot spots") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas desain logic interlok PLC/DCS turbin penggerak.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model isolasi dan hot spots" sebagai bekal masuk; tanpa bekal itu, isolasi dan hot spots kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai isolasi dan hot spots", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem ISO 50001 berjalan pada siklus Plan-Do-Check-Act; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil isolasi dan hot spots sebagai bahan mentahnya.</p>
-
+  <p>Menjamin kestabilan header bertingkat yang dibahas pada Bab 12.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melepas stasiun PRV lama sepenuhnya setelah memasang turbin BPST sehingga pabrik berhenti total saat turbin dirawat.</p>
+  <p><em>Sumber: U.S. DOE Steam Tip Sheet #11.</em></p>
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai isolasi dan hot spots</h3></summary>
+  <summary><h3>E. Screening kelayakan finansial BPST vs PRV biasa</h3></summary>
 
+  <p><strong>Catatan:</strong> Menghitung spark spread realistis sebelum menyetujui proyek turbin tekanan balik.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan isolasi dan hot spots secara tepat dalam rangkaian teknik analisis terkait isolasi dan hot spots. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok isolasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menentukan batas minimum aliran uap, beda tekanan, dan tarif listrik agar investasi BPST layak secara ekonomi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai isolasi dalam teknik analisis terkait isolasi dan hot spots</li>
-    <li>Pokok hot spots pada subbab ini</li>
-    <li>Kerangka: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung; dimensi hitung terkait: kebocoran udara tekan adalah quick win paling umum</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Biaya modal (turbin, generator, gearbox, panel sinkronisasi, pipa bypass) dibanding penghematan tagihan listrik tahunan dikurangi energi uap ekstra (~5–10% akibat kerja diekstrak).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah isolasi dan hot spots, dibaca persis dalam pakem kelompok Manajemen Energi dan Utilitas Pabrik: kebocoran udara tekan adalah quick win paling umum. Pembaca dikenalkan pada kosakata pokoknya — isolasi; hot spots — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait isolasi dan hot spots, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Net savings $= (W_{\text{el}} \cdot C_{\text{elec}}) - (W_{\text{el}}/\eta_g/\eta_b \cdot C_{\text{fuel}})$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks isolasi dan hot spots.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada isolasi dan hot spots, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Bandingkan rasio harga listrik per kWh terhadap harga bahan bakar per kWh termal (spark spread); proyek BPST sangat menarik bila rasio &gt; 2,5–3,0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait isolasi dan hot spots yang memuat isolasi: diketahui dan ditanyakan ditulis lebih dulu, pakem penggunaan energi signifikan: boiler, chiller, kompresor diterapkan pada isolasi dan hot spots baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada isolasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada isolasi dan hot spots, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pada tarif listrik USD 0,10/kWh dan biaya bahan bakar efektif USD 0,04/kWh_th, produksi 352,5 kW menghasilkan penghematan bersih tahunan sekitar USD 160.000/tahun sebelum biaya perawatan. Latihan: hitung penghematan kotor listrik untuk 2.820.000 kWh pada USD 0,10/kWh (jawaban: USD 282.000/tahun).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait isolasi dan hot spots. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait isolasi dan hot spots") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak memasukkan insentif karbon atau tarif interkoneksi jual listrik ke grid.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait isolasi dan hot spots" sebagai bekal masuk; tanpa bekal itu, isolasi dan hot spots kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait isolasi dan hot spots untuk dipakai pada bab berikutnya, "Studi kasus: header balance pada sistem nyata". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem udara tekan disebut utilitas termahal di pabrik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Dimasukkan ke ranking proyek energi pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasang BPST pada stasiun PRV yang alirannya sangat fluktuatif dan sering berhenti sehingga turbin bekerja pada efisiensi buruk.</p>
+  <p><em>Sumber: U.S. DOE Steam Tip Sheet #11.</em></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Studi kasus: header balance pada sistem nyata</h2></summary>
+<summary><h2>Bab 12: Keseimbangan Header Uap Bertingkat (HP, MP, LP)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Steam yang Hemat: Sistem Uap dari Ketel ke Proses" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Energi dan Utilitas Pabrik). Isi bab bergerak melalui pengertian header balance dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar header balance; Bukti, data, dan contoh pendukung header balance; Salah tafsir yang lazim mengenai header balance. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: header balance pada sistem nyata sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Jaringan header uap bertingkat rentan terhadap kelebihan uap tekanan rendah (venting) maupun defisit mendadak. Bab ini membahas penyusunan neraca header HP/MP/LP dan pengendalian pembuangan uap ke atmosfer.</p>
 
   <details>
-  <summary><h3>A. Pengertian header balance dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Arsitektur neraca header uap HP, MP, dan LP</h3></summary>
 
+  <p><strong>Catatan:</strong> Membuat neraca tiga tingkat tekanan pada beragam kondisi beban guna mendeteksi venting uap.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan header balance secara tepat dalam rangkaian studi kasus: header balance pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil header balance dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Memetakan seluruh sumber pasokan dan beban konsumsi pada setiap tingkat tekanan header.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian header balance dalam studi kasus: header balance pada sistem nyata</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung; dimensi hitung terkait: kebocoran udara tekan adalah quick win paling umum</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Sumber HP (ketel/HRSG), konsumen HP (turbin penggerak/reaktor), transfer antar-header (PRV/BPST), sumber LP (flash vessel/exhaust turbin), serta katup buang berlebih (vent).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti header balance sebagaimana dirumuskan pakem kelompok Manajemen Energi dan Utilitas Pabrik: ISO 50001 berjalan pada siklus Plan-Do-Check-Act. Pembaca dikenalkan pada kosakata pokoknya — header balance — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: header balance pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$\sum \dot{m}_{\text{in},i} = \sum \dot{m}_{\text{out},i}$ pada setiap level header $i \in \{HP, MP, LP\}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur header balance diringkas oleh pakem kelompok berikut: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi header balance pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Susun tabel matriks tiga baris (HP, MP, LP) untuk kondisi beban puncak, normal, dan beban rendah musim dingin/malam.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus header balance dari awal sampai akhir: rumusan soal, penerapan pakem udara tekan disebut utilitas termahal di pabrik pada header balance, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data header balance yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang header balance dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Header LP menerima 3.500 kg/jam dari exhaust turbin dan 1.500 kg/jam dari PRV sementara beban proses 5.000 kg/jam (seimbang). Saat proses turun ke 3.000 kg/jam, muncul surplus 500 kg/jam yang berisiko terbuang lewat vent. Latihan: hitung persen pemborosan jika 500 kg/jam terbuang ke udara dari total 5.000 kg/jam (jawaban: 10%).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: header balance pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar header balance") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas kalkulasi penurunan tekanan hidrolika pipa cabang (ranah desain jaringan).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, header balance meletakkan bekal bagi seluruh rangkaian studi kasus: header balance pada sistem nyata. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar header balance", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem baseline energi (EnB) menjadi pembanding kinerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil header balance sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar header balance</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan header balance secara tepat dalam rangkaian studi kasus: header balance pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok header balance tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam studi kasus: header balance pada sistem nyata</li>
-    <li>Pokok hubungan dasar header balance pada subbab ini</li>
-    <li>Kerangka: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap; kerangka kerja terkait: penggunaan energi signifikan: boiler, chiller, kompresor</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: header balance dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung. Unsur istilah yang menyusunnya (header balance) diurai lebih dulu, sebab kekeliruan pada studi kasus: header balance pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada header balance bertumpu pada pakem kelompok ini: ISO 50001 berjalan pada siklus Plan-Do-Check-Act. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal header balance dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: header balance pada sistem nyata diambil kasus yang memuat header balance, lalu header balance dikerjakan mengikuti pakem baseline energi (EnB) menjadi pembanding kinerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data header balance dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga header balance harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: header balance pada sistem nyata. Ruang subbab sebelumnya ("Pengertian header balance dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung header balance") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian header balance dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, header balance kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung header balance", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan studi kasus: header balance pada sistem nyata dengan pakem udara tekan disebut utilitas termahal di pabrik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi gambaran menyeluruh yang mengikat Bab 8 (flash), Bab 10 (optimasi P), dan Bab 11 (BPST).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada header balance, kekeliruan khas pembaca adalah tertukar antara header balance dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Hanya memeriksa neraca rata-rata bulanan sehingga venting harian saat pergantian shift batch tidak terdeteksi.</p>
+  <p><em>Sumber: U.S. DOE Sourcebook (2nd Ed.); ISO 50001:2018.</em></p>
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung header balance</h3></summary>
+  <summary><h3>B. Menghilangkan venting uap berlebih dari header LP</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengubah penggerak turbin/motor secara taktis untuk menyeimbangkan header LP tanpa membuang uap.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan header balance secara tepat dalam rangkaian studi kasus: header balance pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai header balance — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mengidentifikasi akar penyebab katup vent atmosfer terbuka dan strategi teknis menghilangkannya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam studi kasus: header balance pada sistem nyata</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung header balance pada subbab ini</li>
-    <li>Kerangka: penggunaan energi signifikan: boiler, chiller, kompresor; kerangka kerja terkait: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Pergeseran beban dari turbin uap ke motor listrik (swing drive), pengalihan uap ke deaerator/pemanas air umpan, serta modulasi otomatis PRV dan exhaust turbin.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti header balance sebagaimana dirumuskan pakem kelompok Manajemen Energi dan Utilitas Pabrik: penggunaan energi signifikan: boiler, chiller, kompresor. Istilah penyusunnya — header balance — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: header balance pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Steam venting; swing drive; dump condenser; steam balance controller.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur header balance diringkas oleh pakem kelompok berikut: ISO 50001 berjalan pada siklus Plan-Do-Check-Act. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi header balance pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Ukur durasi dan estimasi laju uap yang keluar dari katup vent/silencer atap selama 7 hari penuh.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus header balance dari awal sampai akhir: rumusan soal, penerapan pakem udara tekan disebut utilitas termahal di pabrik pada header balance, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data header balance yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang header balance dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Mengalihkan 1 pompa berdaya 110 kW dari penggerak turbin uap ke motor listrik saat surplus LP memangkas 1.200 kg/jam uap terbuang ke udara (hemat ~USD 39.000/tahun pada 1.000 jam surplus). Latihan: sebutkan dampak akustik dan lingkungan bila vent LP dibiarkan membuka terus (jawaban: kebisingan tinggi dan polusi termal/plume).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: header balance pada sistem nyata. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar header balance") dan subbab berikutnya ("Salah tafsir yang lazim mengenai header balance") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pengaturan proteksi motor listrik cadangan ditangani tim kelistrikan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar header balance" sebagai bekal masuk; tanpa bekal itu, header balance kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai header balance", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem baseline energi (EnB) menjadi pembanding kinerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil header balance sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai header balance</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan header balance secara tepat dalam rangkaian studi kasus: header balance pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok header balance tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai header balance dalam studi kasus: header balance pada sistem nyata</li>
-    <li>Kerangka: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung; kerangka kerja terkait: udara tekan disebut utilitas termahal di pabrik</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: header balance dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung. Pembaca dikenalkan pada kosakata pokoknya — header balance — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: header balance pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada header balance bertumpu pada pakem kelompok ini: penggunaan energi signifikan: boiler, chiller, kompresor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal header balance dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: header balance pada sistem nyata diambil kasus yang memuat header balance, lalu header balance dikerjakan mengikuti pakem baseline energi (EnB) menjadi pembanding kinerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data header balance dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga header balance harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: header balance pada sistem nyata. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung header balance") dan subbab berikutnya ("Pertanyaan terbuka terkait header balance") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung header balance" sebagai bekal masuk; tanpa bekal itu, header balance kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait header balance", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan studi kasus: header balance pada sistem nyata dengan pakem udara tekan disebut utilitas termahal di pabrik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menekan rugi massa tak tercatat pada neraca Bab 2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada header balance, kekeliruan khas pembaca adalah tertukar antara header balance dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menutup manual katup vent pengaman tanpa mengalihkan kelebihan pasokan uap sehingga tekanan header naik berbahaya.</p>
+  <p><em>Sumber: U.S. DOE Sourcebook (2nd Ed.).</em></p>
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait header balance</h3></summary>
+  <summary><h3>C. Drainase header utama, kantong air (drip leg), dan separator</h3></summary>
 
+  <p><strong>Catatan:</strong> Memastikan tata letak drip leg dan cabang atas header menjaga kualitas uap kering.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan header balance secara tepat dalam rangkaian studi kasus: header balance pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil header balance dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mencegah akumulasi kondensat pada header distribusi agar uap kering dan bebas water hammer.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait header balance dalam studi kasus: header balance pada sistem nyata</li>
-    <li>Kerangka: ISO 50001 berjalan pada siklus Plan-Do-Check-Act; dimensi hitung terkait: udara tekan disebut utilitas termahal di pabrik</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Jarak antar-drip leg pada jalur lurus (umumnya 30–50 m dan di tiap titik naik/rendah), ukuran diameter kantong drip leg, serta fungsi separator kelembapan di hilir ketel.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti header balance sebagaimana dirumuskan pakem kelompok Manajemen Energi dan Utilitas Pabrik: penggunaan energi signifikan: boiler, chiller, kompresor. Unsur istilah yang menyusunnya (header balance) diurai lebih dulu, sebab kekeliruan pada studi kasus: header balance pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Drip leg spacing; moisture separator; condensate pocket; entrainment.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur header balance diringkas oleh pakem kelompok berikut: udara tekan disebut utilitas termahal di pabrik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi header balance pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Audit setiap jalur pipa utama sepanjang rak pabrik untuk memastikan seluruh drip leg memiliki trap berfungsi baik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus header balance dari awal sampai akhir: rumusan soal, penerapan pakem efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung pada header balance, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data header balance yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang header balance dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Header DN200 sepanjang 200 m membutuhkan minimal 5 titik drip leg aktif dengan trap inverted bucket atau F&amp;T yang diuji setiap 6 bulan. Latihan: mengapa pipa cabang ke peralatan proses selalu diambil dari puncak header utama (jawaban: agar hanya mengambil uap kering dan meninggalkan kondensat di dasar).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: header balance pada sistem nyata. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai header balance") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan header balance") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Detail kekuatan struktural penyangga pipa tidak dibahas di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai header balance" sebagai bekal masuk; tanpa bekal itu, header balance kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan header balance", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem ISO 50001 berjalan pada siklus Plan-Do-Check-Act; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil header balance sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan header balance</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan header balance secara tepat dalam rangkaian studi kasus: header balance pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil header balance dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan header balance dalam studi kasus: header balance pada sistem nyata</li>
-    <li>Kerangka: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap; dimensi hitung terkait: udara tekan disebut utilitas termahal di pabrik</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah header balance, dibaca persis dalam pakem kelompok Manajemen Energi dan Utilitas Pabrik: kebocoran udara tekan adalah quick win paling umum. Istilah penyusunnya — header balance — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: header balance pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks header balance.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada header balance, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: header balance pada sistem nyata yang memuat header balance: diketahui dan ditanyakan ditulis lebih dulu, pakem udara tekan disebut utilitas termahal di pabrik diterapkan pada header balance baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada header balance diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada header balance, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: header balance pada sistem nyata. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait header balance") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait header balance" sebagai bekal masuk; tanpa bekal itu, header balance kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: header balance pada sistem nyata untuk dipakai pada bab berikutnya, "Pendalaman: ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem baseline energi (EnB) menjadi pembanding kinerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mencegah uap basah merusak efisiensi proses seperti dijelaskan pada Bab 2.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada header balance ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menyambungkan cabang pemakaian uap langsung dari sisi bawah header utama sehingga air kondensat ikut masuk ke penukar kalor.</p>
+  <p><em>Sumber: Spirax Sarco; U.S. DOE Sourcebook (2nd Ed.).</em></p>
+  </details>
 
+  <details>
+  <summary><h3>D. Manajemen pemanasan awal header (warm-up) saat start-up</h3></summary>
+
+  <p><strong>Catatan:</strong> Menertibkan prosedur warm-up agar header aman dari water hammer dan bebas bypass uap pasca-start.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghindari kejutan termal dan kehilangan uap berlebih saat menyalakan header dingin.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pembukaan katup bypass warm-up kecil secara bertahap; pembuangan udara awal melalui air vent otomatis; penutupan kembali drain manual setelah uap kering mengalir.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Warm-up rate; bypass crack-open; thermal expansion; vent closure.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Buat daftar periksa start-up yang mencantumkan perintah wajib menutup seluruh katup bypass drain manual pasca-pemanasan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Satu katup drain manual DN25 yang lupa ditutup setelah warm-up pada 10 bar dapat membuang lebih dari 100 kg/jam uap terus-menerus selama berbulan-bulan. Latihan: sebutkan alasan udara wajib dibuang dari header sebelum beban proses dibuka (jawaban: udara menurunkan suhu jenuh uap dan menghambat transfer panas).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup pemrograman urutan pemanasan ruang bakar ketel (Buku 36).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menekan kehilangan energi start-up pada pabrik batch yang sering berhenti-hidup.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan katup bypass trap terbuka sedikit secara permanen karena operator khawatir header akan penuh air.</p>
+  <p><em>Sumber: Spirax Sarco; U.S. DOE Steam Tip Sheets.</em></p>
+  </details>
+
+  <details>
+  <summary><h3>E. Penyelarasan penjadwalan beban ketel paralel (load allocation)</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengatur alokasi beban multi-ketel pada titik efisiensi terbaik tanpa mengorbankan keandalan pasokan.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengoptimalkan pembagian beban pada fasilitas yang memiliki beberapa ketel beroperasi bersamaan.</p>
+  <h4>Poin bahasan</h4>
+  <p>Prinsip pembebanan ketel paling efisien terlebih dahulu (base-load), pemanfaatan satu ketel sebagai swing boiler, serta menghindari operasi banyak ketel di beban terlalu rendah (&lt; 30%).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Optimal dispatch; turn-down ratio; part-load efficiency.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Plot kurva efisiensi masing-masing ketel terhadap % beban (25–100%). Uji apakah mematikan 1 ketel cadangan memungkinkan ketel tersisa berjalan di pita efisiensi puncak (65–85%).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Menjalankan 2 ketel masing-masing pada beban 35% (efisiensi ~77%) lebih boros daripada 1 ketel pada beban 70% (efisiensi ~84%), selama kapasitas cadangan panas terpenuhi. Latihan: hitung selisih persentase efisiensi beban tersebut (jawaban: 7 poin persen).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas desain kontrol pembakaran gas/udara internal burner (Buku 36).</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengintegrasikan kinerja pasokan ke penghematan total sistem Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyalakan seluruh ketel secara bersamaan dengan pembagian beban rata demi kenyamanan operator padahal boros bahan bakar.</p>
+  <p><em>Sumber: U.S. DOE Sourcebook (2nd Ed.); ASME PTC 4-2013 (R2023).</em></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Pendalaman: ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan</h2></summary>
+<summary><h2>Bab 13: Efisiensi Uap di Peralatan Pemakaian Akhir Proses</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Steam yang Hemat: Sistem Uap dari Ketel ke Proses" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Energi dan Utilitas Pabrik). Isi bab bergerak melalui pengertian ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan; Batas keabsahan dan kegagalan model ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan; Salah tafsir yang lazim mengenai ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Hingga 70% potensi gangguan efisiensi berawal dari cara uap dipakai di sisi proses. Bab ini membahas masalah praktis operasional di koil pemanas, jaket reaktor, pemanas udara, dan injeksi uap langsung tanpa merancang ulang perangkat keras.</p>
 
   <details>
-  <summary><h3>A. Pengertian ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Pencegahan stalling dan waterlogging pada koil serta penukar kalor</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengatasi gejala stall akibat modulasi beban rendah dengan kombinasi pump-trap yang tepat.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan secara tepat dalam rangkaian pendalaman: ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ketel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mendeteksi fenomena tekanan masuk uap turun di bawah tekanan balik kondensat saat beban proses melambat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian ketel dalam pendalaman: ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan</li>
-    <li>Pokok HRSG (peralatan) milik Buku 36 (Rekayasa Terapan pada subbab ini</li>
-    <li>Pokok dan kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap; kerangka kerja terkait: kebocoran udara tekan adalah quick win paling umum</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Mekanisme stall akibat katup kontrol termodulasi menurunkan tekanan ruang uap; gejala suara pukulan, suhu fluktuatif, dan korosi asam karbonat akibat genangan kondensat.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan sebagaimana dirumuskan pakem kelompok Manajemen Energi dan Utilitas Pabrik: ISO 50001 berjalan pada siklus Plan-Do-Check-Act. Unsur istilah yang menyusunnya (ketel; HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan) diurai lebih dulu, sebab kekeliruan pada pendalaman: ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Stall condition ($P_{\text{steam}} \le P_{\text{back}}$); pump-trap combination; vacuum breaker.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan diringkas oleh pakem kelompok berikut: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Bandingkan tekanan uap di dalam penukar kalor saat beban 20–40% terhadap total head balik return header. Bila terlalu rendah, pasang pump-trap atau vacuum breaker.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ketel dari awal sampai akhir: rumusan soal, penerapan pakem EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ketel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Jika tekanan ruang uap turun ke 0,8 bar g sementara return header menekan balik 1,2 bar g, kondensat berhenti mengalir keluar hingga tergenang penuh. Latihan: sebutkan dampak penumpukan kondensat terhadap laju perpindahan panas (jawaban: luas permukaan kondensasi tertutup air sehingga suhu proses jatuh).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Perancangan ulang jumlah lintasan dan diameter tabung penukar kalor berada di Buku 42.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan meletakkan bekal bagi seluruh rangkaian pendalaman: ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem udara tekan disebut utilitas termahal di pabrik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan secara tepat dalam rangkaian pendalaman: ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ketel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pendalaman: ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung ketel pada subbab ini</li>
-    <li>Kerangka: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap; kerangka kerja terkait: kebocoran udara tekan adalah quick win paling umum</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — ISO 50001 berjalan pada siklus Plan-Do-Check-Act. Pembaca dikenalkan pada kosakata pokoknya — ketel; HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan bertumpu pada pakem kelompok ini: baseline energi (EnB) menjadi pembanding kinerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan diambil kasus yang memuat ketel, lalu ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan dikerjakan mengikuti pakem efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ketel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan. Ruang subbab sebelumnya ("Pengertian ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pendalaman: ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan dengan pakem udara tekan disebut utilitas termahal di pabrik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan secara tepat dalam rangkaian pendalaman: ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ketel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pendalaman: ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan</li>
-    <li>Pokok kegagalan model ketel pada subbab ini</li>
-    <li>Pokok HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan pada subbab ini</li>
-    <li>Kerangka: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap; kerangka kerja terkait: kebocoran udara tekan adalah quick win paling umum</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — penggunaan energi signifikan: boiler, chiller, kompresor. Istilah penyusunnya — ketel; HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan bertumpu pada pakem kelompok ini: ISO 50001 berjalan pada siklus Plan-Do-Check-Act. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan diambil kasus yang memuat ketel, lalu ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan dikerjakan mengikuti pakem kebocoran udara tekan adalah quick win paling umum sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ketel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan") dan subbab berikutnya ("Salah tafsir yang lazim mengenai ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan" sebagai bekal masuk; tanpa bekal itu, ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pendalaman: ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan dengan pakem efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan secara tepat dalam rangkaian pendalaman: ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan. Pada akhir subbab, pembaca sanggup membedakan ketel dari HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai ketel dalam pendalaman: ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan</li>
-    <li>Pokok HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan pada subbab ini</li>
-    <li>Kerangka: penggunaan energi signifikan: boiler, chiller, kompresor; dimensi hitung terkait: baseline energi (EnB) menjadi pembanding kinerja</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan sebagaimana dirumuskan pakem kelompok Manajemen Energi dan Utilitas Pabrik: ISO 50001 berjalan pada siklus Plan-Do-Check-Act. Istilah penyusunnya — ketel; HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan diringkas oleh pakem kelompok berikut: kebocoran udara tekan adalah quick win paling umum. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ketel dari awal sampai akhir: rumusan soal, penerapan pakem penggunaan energi signifikan: boiler, chiller, kompresor pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ketel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan") dan subbab berikutnya ("Pertanyaan terbuka terkait ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan" sebagai bekal masuk; tanpa bekal itu, ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem udara tekan disebut utilitas termahal di pabrik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan sebagai bahan mentahnya.</p>
-
+  <p>Melengkapi kriteria sizing F&amp;T trap Bab 3 dan pemompaan kondensat Bab 7.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kebocoran udara tekan adalah quick win paling umum, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menaikkan bukaan bypass trap untuk mengusir kondensat tergenang sehingga justru menyemburkan uap hidup ke return header.</p>
+  <p><em>Sumber: Spirax Sarco; U.S. DOE Sourcebook (2nd Ed.).</em></p>
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan</h3></summary>
+  <summary><h3>B. Penghilangan udara dan gas tak terkondensasi (air venting)</h3></summary>
 
+  <p><strong>Catatan:</strong> Menerapkan pembuangan udara efektif pada peralatan proses untuk menjaga suhu permukaan seragam.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan secara tepat dalam rangkaian pendalaman: ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ketel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menjelaskan dampak buruk keberadaan udara tipis di permukaan koil terhadap suhu jenuh efektif dan perpindahan panas.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait ketel dalam pendalaman: ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan</li>
-    <li>Pokok HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan pada subbab ini</li>
-    <li>Kerangka: kebocoran udara tekan adalah quick win paling umum; kerangka kerja terkait: ISO 50001 berjalan pada siklus Plan-Do-Check-Act</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Hukum tekanan parsial Dalton ($P_{\text{total}} = P_{\text{steam}} + P_{\text{air}}$); lapisan film udara isolator yang menurunkan koefisien transfer panas hingga separuhnya.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan sebagaimana dirumuskan pakem kelompok Manajemen Energi dan Utilitas Pabrik: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap. Unsur istilah yang menyusunnya (ketel; HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan) diurai lebih dulu, sebab kekeliruan pada pendalaman: ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Dalton's law; non-condensable gas (NCG); automatic air vent; start-up purge.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan diringkas oleh pakem kelompok berikut: penggunaan energi signifikan: boiler, chiller, kompresor. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pasang air vent termostatik pada titik terjauh dari saluran masuk uap di peralatan bervolume besar (seperti autoclave, silinder pengering, atau tangki pemanas).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ketel dari awal sampai akhir: rumusan soal, penerapan pakem baseline energi (EnB) menjadi pembanding kinerja pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ketel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada tekanan total 4 bar abs, jika terdapat 10% udara ($P_{\text{steam}} = 3{,}6$ bar abs), suhu jenuh turun dari 143,6 °C menjadi sekitar 139,9 °C sekaligus memperlambat laju kondensasi secara tajam. Latihan: jelaskan mengapa lapisan udara tipis menghambat kondensasi (jawaban: udara bertindak sebagai penghalang difusi dan isolator termal).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan") dan subbab berikutnya ("Sejarah singkat pemahaman tentang ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas analisis kimia sumber CO2 terlarut dalam air umpan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan" sebagai bekal masuk; tanpa bekal itu, ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan sebagai bahan mentahnya.</p>
-
+  <p>Meningkatkan unjuk kerja proses tanpa menambah tekanan ketel pada Bab 10.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap steam trap selalu sanggup membuang udara cepat pada awal pemanasan tanpa menyediakan air vent terpisah.</p>
+  <p><em>Sumber: Spirax Sarco; U.S. DOE Steam Tip Sheets.</em></p>
   </details>
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan</h3></summary>
+  <summary><h3>C. Optimasi penggunaan uap langsung (sparging dan stripping)</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengendalikan laju injeksi uap langsung berbasis parameter proses untuk mencegah uap lolos percuma.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan secara tepat dalam rangkaian pendalaman: ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ketel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mengurangi pemborosan pada proses yang menyuntikkan uap langsung ke cairan atau kolom pemisah.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang ketel dalam pendalaman: ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan</li>
-    <li>Pokok HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan pada subbab ini</li>
-    <li>Kerangka: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap; kerangka kerja terkait: udara tekan disebut utilitas termahal di pabrik</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Pengendalian laju alir berbasis umpan balik suhu/rasio produk; pemakaian sparger injeksi tenang untuk mencegah water hammer dan menjamin gelembung uap terkondensasi penuh sebelum mencapai permukaan cairan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan sebagaimana dirumuskan pakem kelompok Manajemen Energi dan Utilitas Pabrik: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung. Istilah penyusunnya — ketel; HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Direct steam injection; stripping ratio; submergence depth; condensing efficiency.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan diringkas oleh pakem kelompok berikut: kebocoran udara tekan adalah quick win paling umum. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pasang flowmeter dan katup kontrol pada jalur uap langsung; periksa apakah terdapat kepulan uap tak terkondensasi keluar dari permukaan tangki terbuka.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ketel dari awal sampai akhir: rumusan soal, penerapan pakem ISO 50001 berjalan pada siklus Plan-Do-Check-Act pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ketel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Menjaga rasio uap stripping sesuai batas kebutuhan minimum memotong konsumsi uap 8% pada kolom distilasi dengan aliran dasar 2.500 kg/jam (hemat 200 kg/jam). Latihan: hitung penghematan tahunan (8.000 jam) pada USD 32,52/ton (jawaban: USD 52.032/tahun).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan") dan subbab berikutnya ("Sintesis sementara mengenai ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup pemodelan kesetimbangan uap-cair kolom distilasi kimia.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan" sebagai bekal masuk; tanpa bekal itu, ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem penggunaan energi signifikan: boiler, chiller, kompresor; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan sebagai bahan mentahnya.</p>
-
+  <p>Memengaruhi langsung perhitungan neraca air makeup pada Bab 2.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membuka katup injeksi uap tangki pencuci berdasarkan hitungan waktu tetap tanpa sensor suhu akhir cairan.</p>
+  <p><em>Sumber: U.S. DOE Sourcebook (2nd Ed.).</em></p>
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan</h3></summary>
+  <summary><h3>D. Efisiensi sistem steam tracing untuk pipa dan instrumen</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengendalikan jalur steam tracing secara zona suhu guna menekan kehilangan energi latar.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan secara tepat dalam rangkaian pendalaman: ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan. Pada akhir subbab, pembaca sanggup membedakan ketel dari HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan.</p>
-
+  <p>Mengoptimalkan jalur tracing uap kecil agar menjaga viskositas fluida tanpa membakar energi berlebih saat cuaca hangat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai ketel dalam pendalaman: ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan</li>
-    <li>Pokok HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan pada subbab ini</li>
-    <li>Kerangka: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap; dimensi hitung terkait: udara tekan disebut utilitas termahal di pabrik</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Penggunaan trap termostatik hemat energi yang membuang pada suhu subcooled; pemakaian ambient temperature control valve (self-acting) untuk mematikan tracing saat suhu udara luar cukup hangat.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan, dibaca persis dalam pakem kelompok Manajemen Energi dan Utilitas Pabrik: penggunaan energi signifikan: boiler, chiller, kompresor. Istilah penyusunnya — ketel; HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Steam tracing; ambient control valve; heat transfer cement; condensate collection.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ISO 50001 berjalan pada siklus Plan-Do-Check-Act. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kelompokkan jalur tracing per zona suhu operasi; matikan segera jalur tracing yang tidak lagi dibutuhkan oleh produk musiman.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan yang memuat ketel: diketahui dan ditanyakan ditulis lebih dulu, pakem udara tekan disebut utilitas termahal di pabrik diterapkan pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ketel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Memasang katup kontrol suhu ambien pada jaringan tracing 200 m menurunkan pemakaian uap tracing hingga 30–50% sepanjang tahun. Latihan: sebutkan mengapa trap F&amp;T umumnya boros dibanding bimetallic pada sistem tracing (jawaban: bimetallic menahan dan memanfaatkan panas sensibel kondensat lebih optimal).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Perbandingan biaya investasi dengan electric heat tracing tidak dibahas mendalam.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan" sebagai bekal masuk; tanpa bekal itu, ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: ketel dan HRSG (peralatan) milik Buku 36 (Rekayasa Terapan dan untuk dipakai pada bab berikutnya, "Model teoretis untuk heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melengkapi prioritas survei audit steam trap Bab 4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghidupkan seluruh jalur tracing pelindung beku sepanjang tahun di iklim tropis atau musim panas tanpa pernah menutup suplai.</p>
+  <p><em>Sumber: U.S. DOE Steam Tip Sheets; Spirax Sarco.</em></p>
+  </details>
 
+  <details>
+  <summary><h3>E. Dampak penurunan kualitas permukaan panas (fouling dan kerak sisi air)</h3></summary>
+
+  <p><strong>Catatan:</strong> Mendeteksi penurunan transfer panas sejak dini agar tidak mendorong kenaikan tekanan seluruh pabrik.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menunjukkan bagaimana kerak di sisi uap maupun deposit produk di sisi proses memaksa kenaikan tekanan operasi.</p>
+  <h4>Poin bahasan</h4>
+  <p>Deteksi gejala kenaikan suhu uap masuk yang dibutuhkan untuk mempertahankan suhu produk; pembersihan berkala agar kebutuhan tekanan header tetap rendah.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Thermal fouling resistance $R_f$; heat duty recovery; approach temperature.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pantau beda suhu pendekatan (approach temperature) antara uap masuk dan produk keluar setiap bulan; jadwalkan pembersihan sebelum operator meminta kenaikan tekanan ketel.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Kenaikan approach temperature dari 15 °C menjadi 28 °C menandakan lapisan kerak tebal yang dapat menurunkan efisiensi produksi 10–15%. Latihan: hubungkan pencegahan kerak sisi uap dengan tata kelola kualitas air (jawaban: kondensat bersih dan bebas carryover mineral dari ketel).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Analisis detail fouling dan pembersihan bundel exchanger shell-and-tube dibahas khusus pada Buku 48.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup siklus sisi pemakai sebelum beralih ke otomasi pengukuran dan pemantauan pada Bab 14.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Meminta operator menaikkan tekanan ketel 2 bar terus-menerus untuk menutupi masalah koil pemanas yang kotor.</p>
+  <p><em>Sumber: U.S. DOE Sourcebook (2nd Ed.).</em></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Model teoretis untuk heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)</h2></summary>
+<summary><h2>Bab 14: Pemantauan Daring, Sub-Metering, dan Otomasi Pengendalian Uap</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Steam yang Hemat: Sistem Uap dari Ketel ke Proses" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Energi dan Utilitas Pabrik). Isi bab bergerak melalui pengertian heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan); Mekanisme heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) langkah demi langkah; Batas keabsahan dan kegagalan model heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Tanpa pengukuran kontinu, efisiensi yang sudah diperbaiki akan cepat merosot kembali. Bab ini membahas strategi sub-metering per area, sensor pemantau steam trap nirkabel, dan integrasi data ke dashboard energi ISO 50001.</p>
 
   <details>
-  <summary><h3>A. Pengertian heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Strategi sub-metering uap per departemen dan unit produksi</h3></summary>
 
+  <p><strong>Catatan:</strong> Menerapkan sub-metering berbasis prinsip Pareto agar titik pemborosan cepat terlihat.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) secara tepat dalam rangkaian model teoretis untuk heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai heat exchanger milik Buku 42 (Rekayasa Terapan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menentukan titik pemasangan flowmeter yang paling bernilai untuk memisahkan konsumsi tiap unit proses.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian heat exchanger milik Buku 42 (Rekayasa Terapan dalam model teoretis untuk heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)</li>
-    <li>Pokok keandalan) pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: kebocoran udara tekan adalah quick win paling umum; dimensi hitung terkait: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Prinsip Pareto: fokuskan meter pada 20% konsumen terbesar yang menyumbang 80% pemakaian uap; alokasi biaya internal (cost center) untuk mendorong akuntabilitas penghematan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) sebagaimana dirumuskan pakem kelompok Manajemen Energi dan Utilitas Pabrik: udara tekan disebut utilitas termahal di pabrik. Pembaca dikenalkan pada kosakata pokoknya — heat exchanger milik Buku 42 (Rekayasa Terapan; keandalan) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Sub-metering; cost allocation; energy champion; variance tracking.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) diringkas oleh pakem kelompok berikut: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Petakan diagram distribusi utama dan beri prioritas meter baru pada cabang uap berkapasitas di atas 10% total produksi ketel.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus heat exchanger milik Buku 42 (Rekayasa Terapan dari awal sampai akhir: rumusan soal, penerapan pakem ISO 50001 berjalan pada siklus Plan-Do-Check-Act pada heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data heat exchanger milik Buku 42 (Rekayasa Terapan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Memasang 4 meter vortex terkompensasi P/T pada empat gedung produksi utama mengungkap Gedung C memakai 35% lebih banyak uap per ton produk dibanding Gedung A. Latihan: sebutkan manfaat non-teknis sub-metering bagi manajer produksi (jawaban: menumbuhkan rasa tanggung jawab anggaran energi di masing-masing unit).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup konfigurasi jaringan ethernet industri atau server historian.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) meletakkan bekal bagi seluruh rangkaian model teoretis untuk heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem baseline energi (EnB) menjadi pembanding kinerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) secara tepat dalam rangkaian model teoretis untuk heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok heat exchanger milik Buku 42 (Rekayasa Terapan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam model teoretis untuk heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)</li>
-    <li>Pokok hubungan dasar heat exchanger milik Buku 42 (Rekayasa Terapan pada subbab ini</li>
-    <li>Pokok keandalan) pada subbab ini</li>
-    <li>Kerangka: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung; kerangka kerja terkait: penggunaan energi signifikan: boiler, chiller, kompresor</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — kebocoran udara tekan adalah quick win paling umum. Pembaca dikenalkan pada kosakata pokoknya — heat exchanger milik Buku 42 (Rekayasa Terapan; keandalan) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) bertumpu pada pakem kelompok ini: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) diambil kasus yang memuat heat exchanger milik Buku 42 (Rekayasa Terapan, lalu heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dikerjakan mengikuti pakem baseline energi (EnB) menjadi pembanding kinerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data heat exchanger milik Buku 42 (Rekayasa Terapan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Ruang subbab sebelumnya ("Pengertian heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan model teoretis untuk heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dengan pakem penggunaan energi signifikan: boiler, chiller, kompresor; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menyediakan data granular bagi indikator EnPI ISO 50001 pada Bab 1 dan Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan), kekeliruan khas pembaca adalah tertukar antara heat exchanger milik Buku 42 (Rekayasa Terapan dan keandalan), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Membagi biaya tagihan gas ketel secara rata per luas lantai gedung tanpa memperhatikan intensitas pemakaian uap sebenarnya.</p>
+  <p><em>Sumber: ISO 50001:2018; U.S. DOE Sourcebook (2nd Ed.).</em></p>
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) langkah demi langkah</h3></summary>
+  <summary><h3>B. Sistem pemantau steam trap nirkabel (wireless acoustic/thermal)</h3></summary>
 
+  <p><strong>Catatan:</strong> Memfokuskan investasi pemantau trap kontinu pada titik bertekanan tinggi atau sulit dijangkau.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) secara tepat dalam rangkaian model teoretis untuk heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok heat exchanger milik Buku 42 (Rekayasa Terapan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menilai kapan sensor kontinu nirkabel layak dipasang menggantikan atau melengkapi survei manual tahunan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme heat exchanger milik Buku 42 (Rekayasa Terapan dalam model teoretis untuk heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)</li>
-    <li>Pokok keandalan) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: udara tekan disebut utilitas termahal di pabrik; dimensi hitung terkait: baseline energi (EnB) menjadi pembanding kinerja</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Prinsip kerja sensor clamp-on nirkabel (baterai tahan lama, membaca suhu masuk/keluar dan getaran akustik); prioritas pemasangan pada trap kritis bertekanan tinggi dan area berbahaya.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — penggunaan energi signifikan: boiler, chiller, kompresor. Pembaca dikenalkan pada kosakata pokoknya — heat exchanger milik Buku 42 (Rekayasa Terapan; keandalan) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Wireless trap monitor; real-time failure alert; battery life; hazardous area rating.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) bertumpu pada pakem kelompok ini: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung biaya kerugian rata-rata jika satu trap kritis gagal terbuka selama 6 bulan sebelum survei berikutnya dibanding harga sensor nirkabel.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) diambil kasus yang memuat heat exchanger milik Buku 42 (Rekayasa Terapan, lalu heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dikerjakan mengikuti pakem udara tekan disebut utilitas termahal di pabrik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data heat exchanger milik Buku 42 (Rekayasa Terapan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Memasang 15 sensor nirkabel pada trap header utama 10 bar menangkap kegagalan trap dalam 24 jam dibanding 180 hari (survei tahunan), menyelamatkan lebih dari 100 ton uap per kejadian. Latihan: hitung penghematan per kejadian pada USD 32,52/ton (jawaban: USD 3.252).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Sensor nirkabel tidak menggantikan kebutuhan perawatan fisik katup isolasi dan strainer.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)" sebagai bekal masuk; tanpa bekal itu, heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan model teoretis untuk heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dengan pakem ISO 50001 berjalan pada siklus Plan-Do-Check-Act; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melengkapi siklus audit manual Bab 4 untuk trap bernilai energi tinggi.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan), kekeliruan khas pembaca adalah tertukar antara heat exchanger milik Buku 42 (Rekayasa Terapan dan keandalan), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memasang sensor pemantau nirkabel mahal pada seluruh trap kecil tracing berbiaya rendah yang payback-nya lebih dari 10 tahun.</p>
+  <p><em>Sumber: U.S. DOE Sourcebook (2nd Ed.); Spirax Sarco.</em></p>
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)</h3></summary>
+  <summary><h3>C. Pelacakan data DCS untuk anomali venting, blowdown, dan kondensat</h3></summary>
 
+  <p><strong>Catatan:</strong> Memakai rasio air makeup terhadap produksi uap sebagai alarm pemborosan termurah dan tercepat.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) secara tepat dalam rangkaian model teoretis untuk heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Pada akhir subbab, pembaca sanggup membedakan heat exchanger milik Buku 42 (Rekayasa Terapan dari keandalan) dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan).</p>
-
+  <p>Memanfaatkan sensor eksisting pada DCS untuk mendeteksi pemborosan uap secara harian tanpa menunggu audit tahunan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam model teoretis untuk heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)</li>
-    <li>Pokok kegagalan model heat exchanger milik Buku 42 (Rekayasa Terapan pada subbab ini</li>
-    <li>Pokok keandalan) pada subbab ini</li>
-    <li>Kerangka: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap; kerangka kerja terkait: penggunaan energi signifikan: boiler, chiller, kompresor</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Penyiapan tren harian untuk rasio air makeup terhadap uap (indikator kehilangan kondensat/bocor), konduktivitas blowdown, dan suhu air umpan deaerator.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) sebagaimana dirumuskan pakem kelompok Manajemen Energi dan Utilitas Pabrik: kebocoran udara tekan adalah quick win paling umum. Unsur istilah yang menyusunnya (heat exchanger milik Buku 42 (Rekayasa Terapan; keandalan)) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>DCS trending; makeup-to-steam ratio; automated exception report.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) diringkas oleh pakem kelompok berikut: ISO 50001 berjalan pada siklus Plan-Do-Check-Act. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tetapkan batas alarm peringatan dini bila rasio makeup/uap melompat lebih dari 3–5 poin persen di atas rata-rata mingguan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus heat exchanger milik Buku 42 (Rekayasa Terapan dari awal sampai akhir: rumusan soal, penerapan pakem efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung pada heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data heat exchanger milik Buku 42 (Rekayasa Terapan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Lonjakan rasio makeup dari 18% ke 26% pada hari Selasa langsung terdeteksi dalam rapat pagi sehingga tim menemukan katup drain tangki kondensat terbuka sebagian dalam 4 jam. Latihan: hitung tambahan air makeup (kg/jam) jika uap 10.000 kg/jam dan rasio naik 8 poin persen (jawaban: 800 kg/jam).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Ruang subbab sebelumnya ("Mekanisme heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup pemrograman skrip laporan otomatis SCADA khusus vendor.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) secara tepat dalam rangkaian model teoretis untuk heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil heat exchanger milik Buku 42 (Rekayasa Terapan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dalam model teoretis untuk heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)</li>
-    <li>Pokok keandalan) pada subbab ini</li>
-    <li>Kerangka: udara tekan disebut utilitas termahal di pabrik; kerangka kerja terkait: ISO 50001 berjalan pada siklus Plan-Do-Check-Act</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan), dibaca persis dalam pakem kelompok Manajemen Energi dan Utilitas Pabrik: baseline energi (EnB) menjadi pembanding kinerja. Pembaca dikenalkan pada kosakata pokoknya — heat exchanger milik Buku 42 (Rekayasa Terapan; keandalan) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penggunaan energi signifikan: boiler, chiller, kompresor. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) yang memuat heat exchanger milik Buku 42 (Rekayasa Terapan: diketahui dan ditanyakan ditulis lebih dulu, pakem udara tekan disebut utilitas termahal di pabrik diterapkan pada heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada heat exchanger milik Buku 42 (Rekayasa Terapan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)") dan subbab berikutnya ("Pertanyaan terbuka terkait heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)" sebagai bekal masuk; tanpa bekal itu, heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem kebocoran udara tekan adalah quick win paling umum dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjaga keutuhan neraca massa Bab 2 secara waktu nyata.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (penggunaan energi signifikan: boiler, chiller, kompresor); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menumpuk ribuan data DCS dalam server historian tanpa pernah membuat grafik tren rasio efisiensi harian.</p>
+  <p><em>Sumber: ISO 50001:2018; U.S. DOE Sourcebook (2nd Ed.).</em></p>
   </details>
 
   <details>
-  <summary><h3>F. Pertanyaan terbuka terkait heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)</h3></summary>
+  <summary><h3>D. Kontrol pemanasan berbasis kebutuhan (demand-side automation)</h3></summary>
 
+  <p><strong>Catatan:</strong> Menghubungkan stabilitas loop kendali permintaan dengan penghematan konsumsi puncak uap.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) secara tepat dalam rangkaian model teoretis untuk heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Pada akhir subbab, pembaca sanggup membedakan heat exchanger milik Buku 42 (Rekayasa Terapan dari keandalan) dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan).</p>
-
+  <p>Menghilangkan overshoot suhu dan aliran uap dengan menyetel loop kendali proses yang responsif.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait heat exchanger milik Buku 42 (Rekayasa Terapan dalam model teoretis untuk heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)</li>
-    <li>Pokok keandalan) pada subbab ini</li>
-    <li>Kerangka: penggunaan energi signifikan: boiler, chiller, kompresor; kerangka kerja terkait: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Eliminasi katup kontrol hunting (naik-turun berosilasi); penyesuaian PID pada penukar kalor proses; pemakaian katup otomatis on/off terhubung jadwal batch.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap. Pembaca dikenalkan pada kosakata pokoknya — heat exchanger milik Buku 42 (Rekayasa Terapan; keandalan) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Control loop tuning; hunting oscillation; batch setpoint ramp.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) bertumpu pada pakem kelompok ini: kebocoran udara tekan adalah quick win paling umum. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Audit daftar loop kendali uap yang masih dioperasikan secara manual oleh operator dan identifikasi penyebabnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) diambil kasus yang memuat heat exchanger milik Buku 42 (Rekayasa Terapan, lalu heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dikerjakan mengikuti pakem baseline energi (EnB) menjadi pembanding kinerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data heat exchanger milik Buku 42 (Rekayasa Terapan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Memperbaiki 1 katup kontrol uap yang hunting ±15% menstabilkan tekanan header sekaligus menurunkan konsumsi puncak sekitar 4%. Latihan: jelaskan mengapa operator sering meletakkan loop PID ke mode manual (jawaban: tuning lambat/tidak stabil atau katup kebesaran).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Derivasi teori kendali PID domain Laplace berada di luar fokus buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)" sebagai bekal masuk; tanpa bekal itu, heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan model teoretis untuk heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dengan pakem udara tekan disebut utilitas termahal di pabrik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menunjang keberhasilan penurunan tekanan ketel Bab 10.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menambah kapasitas ketel untuk meredam ayunan tekanan padahal pemicunya hanyalah katup kontrol proses yang berosilasi.</p>
+  <p><em>Sumber: U.S. DOE Sourcebook (2nd Ed.).</em></p>
   </details>
 
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)</h3></summary>
+  <summary><h3>E. Dashboard KPI energi uap untuk rapat tinjauan bulanan</h3></summary>
 
+  <p><strong>Catatan:</strong> Menerapkan kurva CuSum dan 6 metrik inti untuk mengawal agar penghematan energi tidak meluntur.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) secara tepat dalam rangkaian model teoretis untuk heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai heat exchanger milik Buku 42 (Rekayasa Terapan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menyusun tampilan satu halaman indikator energi uap agar manajemen cepat mengambil keputusan korektif.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam heat exchanger milik Buku 42 (Rekayasa Terapan dalam model teoretis untuk heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)</li>
-    <li>Pokok keandalan) pada subbab ini</li>
-    <li>Kerangka: penggunaan energi signifikan: boiler, chiller, kompresor; dimensi hitung terkait: kebocoran udara tekan adalah quick win paling umum</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Enam metrik inti: SEC (ton uap/ton produk), rasio makeup/uap, persentase kondensat kembali, failure rate steam trap, jumlah kebocoran terbuka, dan efisiensi cerobong ketel.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — kebocoran udara tekan adalah quick win paling umum. Unsur istilah yang menyusunnya (heat exchanger milik Buku 42 (Rekayasa Terapan; keandalan)) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Energy dashboard; target vs actual; CuSum (Cumulative Sum of Savings).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) bertumpu pada pakem kelompok ini: penggunaan energi signifikan: boiler, chiller, kompresor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tampilkan grafik CuSum penghematan kumulatif untuk membuktikan keberlanjutan proyek efisiensi dibandingkan baseline EnB tahun lalu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) diambil kasus yang memuat heat exchanger milik Buku 42 (Rekayasa Terapan, lalu heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dikerjakan mengikuti pakem efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data heat exchanger milik Buku 42 (Rekayasa Terapan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Grafik CuSum memperlihatkan penghematan kumulatif naik stabil hingga USD 180.000 pada bulan ke-9, lalu melandai datar saat 12 trap baru mulai gagal; manajemen langsung memicu inspeksi ulang. Latihan: tafsirkan arti kemiringan negatif pada kurva CuSum energi (jawaban: pemakaian energi memburuk di atas baseline).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menentukan alat BI visualisasi tertentu.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan)" sebagai bekal masuk; tanpa bekal itu, heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) untuk dipakai pada bab berikutnya, "Pendalaman: optimasi tekanan dan blowdown". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan model teoretis untuk heat exchanger milik Buku 42 (Rekayasa Terapan dan Keandalan) dengan pakem udara tekan disebut utilitas termahal di pabrik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi perangkat pelaporan utama bagi manajemen ISO 50001 pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membuat dashboard yang terlalu banyak menampilkan angka mentah tanpa garis target maupun tren pembanding.</p>
+  <p><em>Sumber: ISO 50001:2018.</em></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Pendalaman: optimasi tekanan dan blowdown</h2></summary>
+<summary><h2>Bab 15: Keselamatan Operasional Sistem Uap dan Pencegahan Insiden</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Steam yang Hemat: Sistem Uap dari Ketel ke Proses" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Energi dan Utilitas Pabrik). Isi bab bergerak melalui bukti, data, dan contoh pendukung optimasi tekanan dan blowdown; Penerapan optimasi tekanan dan blowdown pada kasus nyata; Batas keabsahan dan kegagalan model optimasi tekanan dan blowdown; Salah tafsir yang lazim mengenai optimasi tekanan dan blowdown. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: optimasi tekanan dan blowdown sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Setiap upaya penghematan energi wajib berjalan di dalam batas keselamatan kerja uap panas bertekanan. Bab ini mengulas risiko luka bakar, water hammer, ruang terbatas, dan prosedur isolasi energi aman selama audit dan perbaikan.</p>
 
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung optimasi tekanan dan blowdown</h3></summary>
+  <summary><h3>A. Bahaya water hammer, thermal shock, dan lonjakan tekanan</h3></summary>
 
+  <p><strong>Catatan:</strong> Memastikan setiap aktivitas pengoperasian katup uap mematuhi protokol pembuangan air awal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan optimasi tekanan dan blowdown secara tepat dalam rangkaian pendalaman: optimasi tekanan dan blowdown. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai optimasi tekanan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mengenali mekanisme fisik water hammer serta kondisi operasi yang memicunya pada jaringan uap.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pendalaman: optimasi tekanan dan blowdown</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung optimasi tekanan pada subbab ini</li>
-    <li>Kerangka: baseline energi (EnB) menjadi pembanding kinerja; dimensi hitung terkait: ISO 50001 berjalan pada siklus Plan-Do-Check-Act</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Beda antara water hammer kondensat (kantong air dingin bertemu uap) dan steam-propelled slug hammer saat katup utama dibuka terlalu cepat.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti optimasi tekanan dan blowdown sebagaimana dirumuskan pakem kelompok Manajemen Energi dan Utilitas Pabrik: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap. Unsur istilah yang menyusunnya (optimasi tekanan; blowdown) diurai lebih dulu, sebab kekeliruan pada pendalaman: optimasi tekanan dan blowdown umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Thermal shock; condensate slug; slow valve opening; isolation interlock.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur optimasi tekanan dan blowdown diringkas oleh pakem kelompok berikut: penggunaan energi signifikan: boiler, chiller, kompresor. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi optimasi tekanan dan blowdown pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Buka katup utama header secara perlahan melalui jalur bypass warm-up; pastikan seluruh kantong air telah dikuras habis sebelum tekanan penuh masuk.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus optimasi tekanan dari awal sampai akhir: rumusan soal, penerapan pakem udara tekan disebut utilitas termahal di pabrik pada optimasi tekanan dan blowdown, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data optimasi tekanan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang optimasi tekanan dan blowdown dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Membuka katup gate DN150 pada header dingin berisi air dapat melontarkan sumbat air pada kecepatan puluhan meter/detik dan memecahkan bodi katup besi cor. Latihan: sebutkan dua langkah pencegahan saat memulihkan operasi pasca-shutdown (jawaban: buka drain terlebih dahulu dan lakukan warm-up bertahap lewat bypass).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: optimasi tekanan dan blowdown. Ruang subbab berikutnya ("Penerapan optimasi tekanan dan blowdown pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis kekuatan material dan keselamatan bejana tekan dibahas mendalam pada Buku 45.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, optimasi tekanan dan blowdown meletakkan bekal bagi seluruh rangkaian pendalaman: optimasi tekanan dan blowdown. Ke depan, hasilnya diteruskan ke "Penerapan optimasi tekanan dan blowdown pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil optimasi tekanan dan blowdown sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan optimasi tekanan dan blowdown pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan optimasi tekanan dan blowdown secara tepat dalam rangkaian pendalaman: optimasi tekanan dan blowdown. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil optimasi tekanan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan optimasi tekanan dalam pendalaman: optimasi tekanan dan blowdown</li>
-    <li>Pokok blowdown pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: kebocoran udara tekan adalah quick win paling umum; kerangka kerja terkait: penggunaan energi signifikan: boiler, chiller, kompresor</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: optimasi tekanan dan blowdown dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — udara tekan disebut utilitas termahal di pabrik. Pembaca dikenalkan pada kosakata pokoknya — optimasi tekanan; blowdown — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: optimasi tekanan dan blowdown, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada optimasi tekanan dan blowdown bertumpu pada pakem kelompok ini: kebocoran udara tekan adalah quick win paling umum. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal optimasi tekanan dan blowdown dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: optimasi tekanan dan blowdown diambil kasus yang memuat optimasi tekanan, lalu optimasi tekanan dan blowdown dikerjakan mengikuti pakem baseline energi (EnB) menjadi pembanding kinerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data optimasi tekanan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga optimasi tekanan dan blowdown harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: optimasi tekanan dan blowdown. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung optimasi tekanan dan blowdown") dan subbab berikutnya ("Batas keabsahan dan kegagalan model optimasi tekanan dan blowdown") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung optimasi tekanan dan blowdown" sebagai bekal masuk; tanpa bekal itu, optimasi tekanan dan blowdown kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model optimasi tekanan dan blowdown", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pendalaman: optimasi tekanan dan blowdown dengan pakem EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi syarat keselamatan mutlak saat mengeksekusi penyesuaian header Bab 12.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada optimasi tekanan dan blowdown, kekeliruan khas pembaca adalah tertukar antara optimasi tekanan dan blowdown, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyalahkan cacat pabrikasi katup ketika bodi katup retak pasca-start-up tergesa-gesa tanpa pembuangan air.</p>
+  <p><em>Sumber: U.S. DOE Sourcebook (2nd Ed.); Spirax Sarco.</em></p>
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model optimasi tekanan dan blowdown</h3></summary>
+  <summary><h3>B. Proteksi luka bakar kontak, semburan uap, dan batas ASTM C1055</h3></summary>
 
+  <p><strong>Catatan:</strong> Menerapkan batas aman permukaan 60 °C dan pengamanan fisik pada area akses pekerja.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan optimasi tekanan dan blowdown secara tepat dalam rangkaian pendalaman: optimasi tekanan dan blowdown. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai optimasi tekanan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menjaga suhu permukaan logam terjangkau pekerja dan menetapkan jarak aman saat audit kebocoran.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pendalaman: optimasi tekanan dan blowdown</li>
-    <li>Pokok kegagalan model optimasi tekanan pada subbab ini</li>
-    <li>Pokok blowdown pada subbab ini</li>
-    <li>Kerangka: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap; dimensi hitung terkait: baseline energi (EnB) menjadi pembanding kinerja</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Ambang batas suhu sentuh maksimum permukaan logam panas (~60 °C untuk kontak singkat tanpa luka bakar); APD sarung tangan/pelindung wajah tahan uap panas; larangan inspeksi jarak dekat pada kebocoran bertekanan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti optimasi tekanan dan blowdown sebagaimana dirumuskan pakem kelompok Manajemen Energi dan Utilitas Pabrik: udara tekan disebut utilitas termahal di pabrik. Pembaca dikenalkan pada kosakata pokoknya — optimasi tekanan; blowdown — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: optimasi tekanan dan blowdown, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>ASTM C1055 (heated system surface conditions); PPE thermal; exclusion zone.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur optimasi tekanan dan blowdown diringkas oleh pakem kelompok berikut: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi optimasi tekanan dan blowdown pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Berikan insulasi atau sangkar pelindung (cage/guard) pada setiap pipa uap dan badan trap di bawah ketinggian 2,1 m yang berpotensi tersentuh pekerja.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus optimasi tekanan dari awal sampai akhir: rumusan soal, penerapan pakem kebocoran udara tekan adalah quick win paling umum pada optimasi tekanan dan blowdown, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data optimasi tekanan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang optimasi tekanan dan blowdown dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pipa uap 10 bar telanjang pada 179,9 °C dapat menyebabkan luka bakar parah hanya dalam kontak sepersekian detik, sedangkan permukaan berinsulasi di bawah 55 °C aman terhadap sentuhan tak sengaja. Latihan: sebutkan alternatif selain insulasi wol mineral untuk pipa perlindungan personel (jawaban: sangkar kawat/guard logam).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: optimasi tekanan dan blowdown. Ruang subbab sebelumnya ("Penerapan optimasi tekanan dan blowdown pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai optimasi tekanan dan blowdown") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup prosedur medis penanganan luka bakar termal.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan optimasi tekanan dan blowdown pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, optimasi tekanan dan blowdown kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai optimasi tekanan dan blowdown", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil optimasi tekanan dan blowdown sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai optimasi tekanan dan blowdown</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan optimasi tekanan dan blowdown secara tepat dalam rangkaian pendalaman: optimasi tekanan dan blowdown. Pada akhir subbab, pembaca sanggup membedakan optimasi tekanan dari blowdown dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: optimasi tekanan dan blowdown.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai optimasi tekanan dalam pendalaman: optimasi tekanan dan blowdown</li>
-    <li>Pokok blowdown pada subbab ini</li>
-    <li>Kerangka: udara tekan disebut utilitas termahal di pabrik; kerangka kerja terkait: ISO 50001 berjalan pada siklus Plan-Do-Check-Act</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: optimasi tekanan dan blowdown dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — baseline energi (EnB) menjadi pembanding kinerja. Unsur istilah yang menyusunnya (optimasi tekanan; blowdown) diurai lebih dulu, sebab kekeliruan pada pendalaman: optimasi tekanan dan blowdown umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada optimasi tekanan dan blowdown bertumpu pada pakem kelompok ini: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal optimasi tekanan dan blowdown dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: optimasi tekanan dan blowdown diambil kasus yang memuat optimasi tekanan, lalu optimasi tekanan dan blowdown dikerjakan mengikuti pakem udara tekan disebut utilitas termahal di pabrik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data optimasi tekanan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga optimasi tekanan dan blowdown harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: optimasi tekanan dan blowdown. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model optimasi tekanan dan blowdown") dan subbab berikutnya ("Sejarah singkat pemahaman tentang optimasi tekanan dan blowdown") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model optimasi tekanan dan blowdown" sebagai bekal masuk; tanpa bekal itu, optimasi tekanan dan blowdown kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang optimasi tekanan dan blowdown", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pendalaman: optimasi tekanan dan blowdown dengan pakem efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mendukung kelayakan keselamatan dari proyek insulasi pada Bab 6.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada optimasi tekanan dan blowdown, kekeliruan khas pembaca adalah tertukar antara optimasi tekanan dan blowdown, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Membiarkan pipa pembuangan kondensat terbuka pada tepi jalur pejalan kaki tanpa pelindung maupun penanda panas.</p>
+  <p><em>Sumber: ASTM C1055; U.S. DOE Steam Tip Sheet #2.</em></p>
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang optimasi tekanan dan blowdown</h3></summary>
+  <summary><h3>C. Prosedur LOTO dan isolasi aman saat penggantian trap dan gasket</h3></summary>
 
+  <p><strong>Catatan:</strong> Menegakkan prinsip verifikasi nol energi saat setiap tindakan perawatan perpipaan uap.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan optimasi tekanan dan blowdown secara tepat dalam rangkaian pendalaman: optimasi tekanan dan blowdown. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai optimasi tekanan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menjamin zero energy state sebelum teknisi membuka sambungan flange atau mengganti steam trap.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang optimasi tekanan dalam pendalaman: optimasi tekanan dan blowdown</li>
-    <li>Pokok blowdown pada subbab ini</li>
-    <li>Kerangka: baseline energi (EnB) menjadi pembanding kinerja; dimensi hitung terkait: udara tekan disebut utilitas termahal di pabrik</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Penggunaan konfigurasi isolasi ganda (double block and bleed) untuk sistem bertekanan tinggi/kritis; pelepasan tekanan sisa melalui vent sebelum baut flange dilonggarkan; pelepasan kunci LOTO terkoordinasi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: optimasi tekanan dan blowdown dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung. Istilah penyusunnya — optimasi tekanan; blowdown — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: optimasi tekanan dan blowdown. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>LOTO (Lock-Out Tag-Out); DBB (Double Block and Bleed); zero energy verification; line break permit.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada optimasi tekanan dan blowdown bertumpu pada pakem kelompok ini: kebocoran udara tekan adalah quick win paling umum. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal optimasi tekanan dan blowdown dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tutup kran hulu dan hilir, buka kran test/drain di antara keduanya untuk membuktikan tidak ada tekanan maupun uap terperangkap (dan pastikan kran isolasi tidak passing).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: optimasi tekanan dan blowdown diambil kasus yang memuat optimasi tekanan, lalu optimasi tekanan dan blowdown dikerjakan mengikuti pakem ISO 50001 berjalan pada siklus Plan-Do-Check-Act sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data optimasi tekanan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga optimasi tekanan dan blowdown harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Saat membuka flange hilir, longgarkan baut yang terjauh dari tubuh terlebih dahulu agar jika masih ada sisa uap panas akan menyembur menjauhi teknisi. Latihan: apa fungsi kran bleed di antara dua kran blok tertutup (jawaban: memverifikasi isolasi rapat dan membuang uap terperangkap).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: optimasi tekanan dan blowdown. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai optimasi tekanan dan blowdown") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan optimasi tekanan dan blowdown") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Detail izin kerja spesifik lokasi mengikuti peraturan K3 perusahaan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai optimasi tekanan dan blowdown" sebagai bekal masuk; tanpa bekal itu, optimasi tekanan dan blowdown kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan optimasi tekanan dan blowdown", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pendalaman: optimasi tekanan dan blowdown dengan pakem EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan optimasi tekanan dan blowdown</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan optimasi tekanan dan blowdown secara tepat dalam rangkaian pendalaman: optimasi tekanan dan blowdown. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai optimasi tekanan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan optimasi tekanan dalam pendalaman: optimasi tekanan dan blowdown</li>
-    <li>Pokok blowdown pada subbab ini</li>
-    <li>Kerangka: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung; kerangka kerja terkait: penggunaan energi signifikan: boiler, chiller, kompresor</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: optimasi tekanan dan blowdown dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — ISO 50001 berjalan pada siklus Plan-Do-Check-Act. Unsur istilah yang menyusunnya (optimasi tekanan; blowdown) diurai lebih dulu, sebab kekeliruan pada pendalaman: optimasi tekanan dan blowdown umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada optimasi tekanan dan blowdown bertumpu pada pakem kelompok ini: penggunaan energi signifikan: boiler, chiller, kompresor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal optimasi tekanan dan blowdown dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: optimasi tekanan dan blowdown diambil kasus yang memuat optimasi tekanan, lalu optimasi tekanan dan blowdown dikerjakan mengikuti pakem efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data optimasi tekanan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga optimasi tekanan dan blowdown harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: optimasi tekanan dan blowdown. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang optimasi tekanan dan blowdown") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam optimasi tekanan dan blowdown") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang optimasi tekanan dan blowdown" sebagai bekal masuk; tanpa bekal itu, optimasi tekanan dan blowdown kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam optimasi tekanan dan blowdown", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pendalaman: optimasi tekanan dan blowdown dengan pakem udara tekan disebut utilitas termahal di pabrik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi syarat sebelum mengeksekusi rencana perbaikan trap Bab 4 dan kebocoran Bab 5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada optimasi tekanan dan blowdown, kekeliruan khas pembaca adalah tertukar antara optimasi tekanan dan blowdown, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Membuka sambungan trap segera setelah kran isolasi diputar tanpa memverifikasi suhu dan tekanan sisa melalui drain.</p>
+  <p><em>Sumber: OSHA 1910.147 (referensi umum LOTO); U.S. DOE Sourcebook (2nd Ed.).</em></p>
   </details>
 
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam optimasi tekanan dan blowdown</h3></summary>
+  <summary><h3>D. Keselamatan pembuangan kondensat panas dan pengelolaan air limbah</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengamankan seluruh titik pembuangan kondensat panas dan blowdown agar bebas risiko melepuh.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan optimasi tekanan dan blowdown secara tepat dalam rangkaian pendalaman: optimasi tekanan dan blowdown. Pada akhir subbab, pembaca sanggup membedakan optimasi tekanan dari blowdown dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: optimasi tekanan dan blowdown.</p>
-
+  <p>Mencegah cedera akibat uap mendadak (flash) saat pengujian test tee atau pembuangan blowdown.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam optimasi tekanan dalam pendalaman: optimasi tekanan dan blowdown</li>
-    <li>Pokok blowdown pada subbab ini</li>
-    <li>Kerangka: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung; kerangka kerja terkait: penggunaan energi signifikan: boiler, chiller, kompresor</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Arahkan pipa keluar katup test trap menjauhi jalur lalu lintas orang; gunakan tangki quench/blowdown berpendingin agar air buang ke selokan bersuhu aman (&lt; 45–50 °C).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti optimasi tekanan dan blowdown sebagaimana dirumuskan pakem kelompok Manajemen Energi dan Utilitas Pabrik: kebocoran udara tekan adalah quick win paling umum. Pembaca dikenalkan pada kosakata pokoknya — optimasi tekanan; blowdown — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: optimasi tekanan dan blowdown, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Quench tank; blowdown separator; safe discharge direction; scald hazard.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur optimasi tekanan dan blowdown diringkas oleh pakem kelompok berikut: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi optimasi tekanan dan blowdown pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Periksa secara rutin arah semburan semua katup test trap dan saluran pembuangan terbuka di area pabrik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus optimasi tekanan dari awal sampai akhir: rumusan soal, penerapan pakem penggunaan energi signifikan: boiler, chiller, kompresor pada optimasi tekanan dan blowdown, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data optimasi tekanan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang optimasi tekanan dan blowdown dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Semburan air blowdown 180 °C yang langsung mengenai genangan air dingin dapat melepaskan semburan uap flash mendadak sejauh beberapa meter. Latihan: sebutkan manfaat tambahan pendinginan air buang dengan makeup (jawaban: memulihkan energi panas terbuang).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: optimasi tekanan dan blowdown. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan optimasi tekanan dan blowdown") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Baku mutu pembuangan air limbah kimia mengacu pada regulasi lingkungan setempat.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan optimasi tekanan dan blowdown" sebagai bekal masuk; tanpa bekal itu, optimasi tekanan dan blowdown kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: optimasi tekanan dan blowdown untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami isolasi dan hot spots". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem baseline energi (EnB) menjadi pembanding kinerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil optimasi tekanan dan blowdown sebagai bahan mentahnya.</p>
+  <p>Terhubung langsung ke sistem pemulihan blowdown pada Bab 9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menguji trap dengan membuka penuh test tee yang menghadap langsung ke arah pekerja lain atau panel listrik.</p>
+  <p><em>Sumber: Spirax Sarco; U.S. DOE Steam Tip Sheet #9.</em></p>
+  </details>
 
+  <details>
+  <summary><h3>E. Keselamatan saat masuk ruang terbatas dan audit area bersuhu tinggi</h3></summary>
+
+  <p><strong>Catatan:</strong> Melindungi keselamatan auditor saat bekerja di ruang terbatas dan lingkungan bersuhu ekstrem.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengelola risiko stres panas, kebisingan tinggi, dan keterbatasan oksigen saat inspeksi ruang ketel atau saluran pipa sempit.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pengukuran atmosfer sebelum masuk area bawah tanah/pit kondensat (oksigen, gas beracun, suhu); penjadwalan istirahat hidrasi untuk auditor saat survei termal di ruang ketel; pelindung telinga dekat PRV/vent.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Confined space entry; heat stress index; hearing protection; buddy system.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Terapkan sistem kerja berpasangan (buddy system) bila auditor memeriksa pit kondensat atau rak pipa tinggi yang sulit diakses.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Audit di atas rak pipa bersuhu 48 °C membatasi durasi paparan efektif auditor maksimal 30–40 menit sebelum istirahat pendinginan dan hidrasi. Latihan: sebutkan satu bahaya tersembunyi di pit kondensat yang tertutup lama (jawaban: kekurangan oksigen akibat penggantian uap atau suhu ekstrem).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Prosedur penyelamatan darurat ruang terbatas dikelola oleh tim tanggap darurat K3.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi aspek K3 sebelum beralih ke analisis ekonomi energi pada Bab 16.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melakukan audit sendirian di dalam terowongan utilitas panas tanpa melapor kepada pengawas shift.</p>
+  <p><em>Sumber: U.S. DOE Sourcebook (2nd Ed.).</em></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Perbandingan pendekatan dalam memahami isolasi dan hot spots</h2></summary>
+<summary><h2>Bab 16: Analisis Ekonomi, Dekarbonisasi, dan Emisi Karbon Sistem Uap</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Steam yang Hemat: Sistem Uap dari Ketel ke Proses" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Energi dan Utilitas Pabrik). Isi bab bergerak melalui bukti, data, dan contoh pendukung isolasi dan hot spots; Penerapan isolasi dan hot spots pada kasus nyata; Salah tafsir yang lazim mengenai isolasi dan hot spots; Pertanyaan terbuka terkait isolasi dan hot spots. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami isolasi dan hot spots sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Setiap ton uap yang dihemat langsung memangkas tagihan bahan bakar dan emisi gas rumah kaca (CO2). Bab ini mengonversi penghematan energi fisik menjadi indikator finansial (NPV, IRR, Payback) serta pengurangan emisi karbon Scope 1.</p>
 
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung isolasi dan hot spots</h3></summary>
+  <summary><h3>A. Konversi penghematan uap menjadi reduksi emisi CO2 (Scope 1)</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengkuantifikasi reduksi emisi karbon Scope 1 langsung dari setiap proyek penghematan sistem uap.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan isolasi dan hot spots secara tepat dalam rangkaian perbandingan pendekatan dalam memahami isolasi dan hot spots. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai isolasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghitung dampak iklim langsung dari setiap proyek penghematan bahan bakar ketel uap.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami isolasi dan hot spots</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung isolasi pada subbab ini</li>
-    <li>Kerangka: penggunaan energi signifikan: boiler, chiller, kompresor; dimensi hitung terkait: udara tekan disebut utilitas termahal di pabrik</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Faktor emisi gas alam (~0,202 kg CO2/kWh_th atau 53,06 kg CO2/MMBtu pada LHV/HHV acuan) dan batubara (~0,34 kg CO2/kWh_th); konversi penghematan ton uap ke ton CO2/tahun.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah isolasi dan hot spots, dibaca persis dalam pakem kelompok Manajemen Energi dan Utilitas Pabrik: penggunaan energi signifikan: boiler, chiller, kompresor. Istilah penyusunnya — isolasi; hot spots — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami isolasi dan hot spots. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$E_{\text{CO2}} = Q_{\text{fuel saved}} \cdot EF_{\text{fuel}}$ (ton CO2/tahun).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ISO 50001 berjalan pada siklus Plan-Do-Check-Act. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks isolasi dan hot spots.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada isolasi dan hot spots, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kalikan penghematan bahan bakar tahunan (dalam kWh_th atau GJ) dengan faktor emisi bahan bakar ketel aktual.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami isolasi dan hot spots yang memuat isolasi: diketahui dan ditanyakan ditulis lebih dulu, pakem kebocoran udara tekan adalah quick win paling umum diterapkan pada isolasi dan hot spots baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada isolasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada isolasi dan hot spots, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Menghemat 737,7 kW bahan bakar gas alam dari pemulihan kondensat selama 8.000 jam (5.901.600 kWh_th) menekan emisi sebesar $5.901{,}6 \times 0{,}202 = 1.192\text{ ton CO2/tahun}$. Latihan: hitung emisi yang dicegah jika ketel memakai bahan bakar batubara (faktor 0,34 kg CO2/kWh_th) (jawaban: 2.007 ton CO2/tahun).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami isolasi dan hot spots dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan isolasi dan hot spots pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Faktor emisi tepat per jenis bahan bakar harus mengikuti inventaris nasional atau panduan IPCC terkini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, isolasi dan hot spots meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami isolasi dan hot spots. Ke depan, hasilnya diteruskan ke "Penerapan isolasi dan hot spots pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan isolasi dan hot spots pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan isolasi dan hot spots secara tepat dalam rangkaian perbandingan pendekatan dalam memahami isolasi dan hot spots. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil isolasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan isolasi dalam perbandingan pendekatan dalam memahami isolasi dan hot spots</li>
-    <li>Pokok hot spots pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: udara tekan disebut utilitas termahal di pabrik; dimensi hitung terkait: kebocoran udara tekan adalah quick win paling umum</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: isolasi dan hot spots dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap. Pembaca dikenalkan pada kosakata pokoknya — isolasi; hot spots — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami isolasi dan hot spots, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada isolasi dan hot spots bertumpu pada pakem kelompok ini: ISO 50001 berjalan pada siklus Plan-Do-Check-Act. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal isolasi dan hot spots dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami isolasi dan hot spots diambil kasus yang memuat isolasi, lalu isolasi dan hot spots dikerjakan mengikuti pakem baseline energi (EnB) menjadi pembanding kinerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data isolasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga isolasi dan hot spots harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami isolasi dan hot spots dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung isolasi dan hot spots") dan subbab berikutnya ("Salah tafsir yang lazim mengenai isolasi dan hot spots") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung isolasi dan hot spots" sebagai bekal masuk; tanpa bekal itu, isolasi dan hot spots kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai isolasi dan hot spots", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami isolasi dan hot spots dengan pakem kebocoran udara tekan adalah quick win paling umum; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mendukung pelaporan keberlanjutan dan target dekarbonisasi manajemen ISO 50001 pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada isolasi dan hot spots, kekeliruan khas pembaca adalah tertukar antara isolasi dan hot spots, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Melaporkan penghematan emisi uap memakai faktor emisi listrik jaringan PLN alih-alih faktor emisi bahan bakar ketel.</p>
+  <p><em>Sumber: ISO 50001:2018; U.S. DOE Sourcebook (2nd Ed.).</em></p>
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai isolasi dan hot spots</h3></summary>
+  <summary><h3>B. Evaluasi finansial proyek uap: Payback, NPV, dan IRR</h3></summary>
 
+  <p><strong>Catatan:</strong> Menyajikan perbandingan kelayakan finansial yang konsisten lintas skala proyek efisiensi uap.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan isolasi dan hot spots secara tepat dalam rangkaian perbandingan pendekatan dalam memahami isolasi dan hot spots. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok isolasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membandingkan proyek perbaikan cepat (trap/bocor/insulasi) terhadap proyek modal besar (flash/BPST/blowdown).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai isolasi dalam perbandingan pendekatan dalam memahami isolasi dan hot spots</li>
-    <li>Pokok hot spots pada subbab ini</li>
-    <li>Kerangka: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap; kerangka kerja terkait: baseline energi (EnB) menjadi pembanding kinerja</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Periode pengembalian modal sederhana (simple payback), nilai kini bersih (NPV), serta tingkat pengembalian internal (IRR) untuk horizon 5–10 tahun.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti isolasi dan hot spots sebagaimana dirumuskan pakem kelompok Manajemen Energi dan Utilitas Pabrik: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap. Pembaca dikenalkan pada kosakata pokoknya — isolasi; hot spots — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami isolasi dan hot spots, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$NPV = \sum_{t=1}^{n} \frac{CF_t}{(1+r)^t} - C_0$; $PB = \frac{C_0}{CF_{\text{annual}}}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur isolasi dan hot spots diringkas oleh pakem kelompok berikut: penggunaan energi signifikan: boiler, chiller, kompresor. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi isolasi dan hot spots pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Gunakan tingkat diskonto perusahaan (10–12%); pisahkan arus kas dari penghematan energi, air makeup, dan kimia perawatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus isolasi dari awal sampai akhir: rumusan soal, penerapan pakem udara tekan disebut utilitas termahal di pabrik pada isolasi dan hot spots, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data isolasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang isolasi dan hot spots dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Paket perbaikan 60 trap dan insulasi 50 m pipa berbiaya modal total USD 26.500 dengan penghematan tahunan USD 141.400 memiliki payback hanya 2,2 bulan dan NPV positif sangat tinggi. Latihan: hitung arus kas kumulatif akhir tahun ke-3 tanpa diskonto (jawaban: USD 397.700).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami isolasi dan hot spots dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan isolasi dan hot spots pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait isolasi dan hot spots") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup perhitungan insentif pajak energi atau struktur pembiayaan ESCO pihak ketiga.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan isolasi dan hot spots pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, isolasi dan hot spots kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait isolasi dan hot spots", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem kebocoran udara tekan adalah quick win paling umum; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil isolasi dan hot spots sebagai bahan mentahnya.</p>
-
+  <p>Menjadi alat seleksi utama portofolio investasi pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada isolasi dan hot spots rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami isolasi dan hot spots. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem penggunaan energi signifikan: boiler, chiller, kompresor, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menunda proyek payback 3 bulan hanya demi menunggu dana investasi modal besar tahun depan.</p>
+  <p><em>Sumber: U.S. DOE Sourcebook (2nd Ed.).</em></p>
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait isolasi dan hot spots</h3></summary>
+  <summary><h3>C. Pemeringkatan peluang berdasarkan kurva biaya penghematan (MACC)</h3></summary>
 
+  <p><strong>Catatan:</strong> Menyusun prioritas eksekusi swadana dari kurva biaya penghematan uap.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan isolasi dan hot spots secara tepat dalam rangkaian perbandingan pendekatan dalam memahami isolasi dan hot spots. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok isolasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menyusun urutan eksekusi seluruh temuan audit dari biaya paling rendah per ton CO2 atau per ton uap.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait isolasi dalam perbandingan pendekatan dalam memahami isolasi dan hot spots</li>
-    <li>Pokok hot spots pada subbab ini</li>
-    <li>Kerangka: udara tekan disebut utilitas termahal di pabrik; dimensi hitung terkait: kebocoran udara tekan adalah quick win paling umum</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Konsep Marginal Abatement Cost Curve (MACC): batang proyek paling kiri (negatif/payback tercepat) dieksekusi terlebih dahulu untuk membiayai proyek tahap berikutnya.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah isolasi dan hot spots, dibaca persis dalam pakem kelompok Manajemen Energi dan Utilitas Pabrik: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung. Pembaca dikenalkan pada kosakata pokoknya — isolasi; hot spots — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami isolasi dan hot spots, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Abatement cost $= \frac{EAC - S_{\text{annual}}}{\Delta E_{\text{CO2}}}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kebocoran udara tekan adalah quick win paling umum. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks isolasi dan hot spots.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada isolasi dan hot spots, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutkan minimal 6 proyek uap (perbaikan trap, kebocoran, insulasi, kondensat, flash, BPST) berdasarkan nilai payback terpendek.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami isolasi dan hot spots yang memuat isolasi: diketahui dan ditanyakan ditulis lebih dulu, pakem ISO 50001 berjalan pada siklus Plan-Do-Check-Act diterapkan pada isolasi dan hot spots baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada isolasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada isolasi dan hot spots, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pendapatan dari perbaikan trap dan kebocoran pada bulan 1–3 dapat membiayai pemasangan insulasi pada bulan 4–6 dan proyek blowdown recovery pada tahun ke-2 (model swadana/self-funding). Latihan: sebutkan 2 proyek uap yang umumnya selalu berada di posisi paling kiri MACC (jawaban: perbaikan trap gagal terbuka dan kebocoran eksternal).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami isolasi dan hot spots. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai isolasi dan hot spots") dan subbab berikutnya ("Sejarah singkat pemahaman tentang isolasi dan hot spots") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis MACC mengasumsikan interaksi tumpang tindih antar-proyek sudah dinormalisasi agar tidak terjadi penghitungan ganda.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai isolasi dan hot spots" sebagai bekal masuk; tanpa bekal itu, isolasi dan hot spots kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang isolasi dan hot spots", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem udara tekan disebut utilitas termahal di pabrik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghindari pengklaiman ganda penghematan energi pada Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan penghematan seluruh proyek secara terpisah tanpa mengurangi efek perubahan harga marjinal uap pasca-proyek sebelumnya.</p>
+  <p><em>Sumber: ISO 50001:2018; U.S. DOE Sourcebook (2nd Ed.).</em></p>
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang isolasi dan hot spots</h3></summary>
+  <summary><h3>D. Menghindari penghitungan ganda (double counting) antar-proyek</h3></summary>
 
+  <p><strong>Catatan:</strong> Menghitung efek perkalian efisiensi secara berurutan agar klaim penghematan selalu akurat.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan isolasi dan hot spots secara tepat dalam rangkaian perbandingan pendekatan dalam memahami isolasi dan hot spots. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok isolasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menjaga kredibilitas angka penghematan energi ketika beberapa proyek berjalan pada sistem yang sama.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang isolasi dalam perbandingan pendekatan dalam memahami isolasi dan hot spots</li>
-    <li>Pokok hot spots pada subbab ini</li>
-    <li>Kerangka: penggunaan energi signifikan: boiler, chiller, kompresor; dimensi hitung terkait: kebocoran udara tekan adalah quick win paling umum</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Efek interaksi: ketika tekanan ketel diturunkan, penghematan dari perbaikan trap dan insulasi menjadi sedikit lebih kecil per unit; urutkan kalkulasi dari permintaan ke pasokan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti isolasi dan hot spots sebagaimana dirumuskan pakem kelompok Manajemen Energi dan Utilitas Pabrik: udara tekan disebut utilitas termahal di pabrik. Pembaca dikenalkan pada kosakata pokoknya — isolasi; hot spots — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami isolasi dan hot spots, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Sequential savings calculation; net adjusted savings.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur isolasi dan hot spots diringkas oleh pakem kelompok berikut: penggunaan energi signifikan: boiler, chiller, kompresor. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi isolasi dan hot spots pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Hitung ulang harga marjinal uap dan laju kebocoran menggunakan tekanan serta efisiensi terbaru setiap kali satu proyek besar dimasukkan ke model.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus isolasi dari awal sampai akhir: rumusan soal, penerapan pakem EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap pada isolasi dan hot spots, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data isolasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang isolasi dan hot spots dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Jika perbaikan trap menghemat 10% beban dan efisiensi ketel naik 4%, penghematan total bukan 14%, melainkan $1 - (0{,}90 \times 0{,}96) = 13{,}6\%$! Latihan: hitung penghematan gabungan dari dua perbaikan berurutan masing-masing 15% dan 10% (jawaban: 23,5%).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami isolasi dan hot spots. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait isolasi dan hot spots") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Model spreadsheet sederhana memadai selama rantai urutan perhitungan dikunci secara konsisten.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait isolasi dan hot spots" sebagai bekal masuk; tanpa bekal itu, isolasi dan hot spots kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami isolasi dan hot spots untuk dipakai pada bab berikutnya, "Model teoretis untuk header balance". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil isolasi dan hot spots sebagai bahan mentahnya.</p>
+  <p>Memperkuat akurasi pelaporan penghematan ke komite energi ISO 50001.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengumumkan total penghematan 40% di rapat direksi dari penjumlahan mentah lima studi kasus terpisah padahal tagihan gas hanya turun 22%.</p>
+  <p><em>Sumber: ISO 50001:2018; IPMVP.</em></p>
+  </details>
 
+  <details>
+  <summary><h3>E. Peluang elektrifikasi panas suhu rendah dan heat pump uap</h3></summary>
+
+  <p><strong>Catatan:</strong> Menempatkan elektrifikasi panas suhu rendah pada posisi tepat setelah efisiensi dasar tercapai.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Meninjau secara singkat arah transisi jangka panjang untuk beban uap di bawah 100–120 °C.</p>
+  <h4>Poin bahasan</h4>
+  <p>Konsep industrial heat pump dan pemanas listrik untuk memutus ketergantungan bahan bakar fosil pada beban air panas dan uap LP ketika listrik terbarukan tersedia.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>COP (Coefficient of Performance); industrial heat pump; fuel switching.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Identifikasi apakah pabrik memiliki sumber panas buang (40–60 °C) dari menara pendingin atau kondensat yang dapat dinaikkan suhunya oleh heat pump.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Heat pump dengan COP 3,0 menghasilkan 3 kW panas dari 1 kW listrik, menjadi kompetitif ketika rasio harga listrik terhadap gas turun di bawah 2,5 dan tersedia listrik rendah emisi. Latihan: sebutkan syarat utama agar dekarbonisasi lewat elektrifikasi efektif (jawaban: rasio tarif listrik rendah atau sumber listrik terbarukan).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas desain kompresor refrigeran suhu tinggi secara rinci.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan perbaikan sistem uap konvensional menuju peta jalan jangka panjang Bab 19.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengusulkan heat pump mahal sebelum memperbaiki kebocoran dasar trap, insulasi, dan pemulihan kondensat.</p>
+  <p><em>Sumber: U.S. DOE Sourcebook (2nd Ed.); ISO 50001:2018.</em></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Model teoretis untuk header balance</h2></summary>
+<summary><h2>Bab 17: Verifikasi Penghematan (M&amp;V) dan Audit Ulang Pasca-Proyek</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Steam yang Hemat: Sistem Uap dari Ketel ke Proses" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Energi dan Utilitas Pabrik). Isi bab bergerak melalui pengertian header balance dan kedudukannya dalam bab ini; Mekanisme header balance langkah demi langkah; Bukti, data, dan contoh pendukung header balance; Penerapan header balance pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk header balance sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menetapkan prosedur Measurement and Verification (M&amp;V) agar manfaat finansial dan penghematan bahan bakar dari seluruh proyek perbaikan sistem uap benar-benar terbukti secara objektif.</p>
 
   <details>
-  <summary><h3>A. Pengertian header balance dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Prinsip pengukuran dan verifikasi (M&amp;V) pasca-implementasi</h3></summary>
 
+  <p><strong>Catatan:</strong> Menerapkan rencana M&amp;V sederhana agar hasil penghematan uap dapat dipertanggungjawabkan ke bagian keuangan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan header balance secara tepat dalam rangkaian model teoretis untuk header balance. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai header balance — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menyusun rencana pembuktian penghematan energi mengacu pada pendekatan International Performance Measurement and Verification Protocol (IPMVP).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian header balance dalam model teoretis untuk header balance</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung; kerangka kerja terkait: udara tekan disebut utilitas termahal di pabrik</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Pemilihan opsi M&amp;V: isolasi komponen retrofit (Opsi A/B, mis. aliran trap/suhu pipa) vs seluruh fasilitas (Opsi C, membandingkan tagihan bahan bakar setelah dinormalisasi produksi).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: header balance dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — kebocoran udara tekan adalah quick win paling umum. Unsur istilah yang menyusunnya (header balance) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk header balance umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>IPMVP Options A–D; baseline adjustment; verified savings.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada header balance bertumpu pada pakem kelompok ini: penggunaan energi signifikan: boiler, chiller, kompresor. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal header balance dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tetapkan metode M&amp;V dan lokasi titik ukur sebelum pekerjaan perbaikan dimulai agar data awal (baseline) terekam lengkap.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk header balance diambil kasus yang memuat header balance, lalu header balance dikerjakan mengikuti pakem udara tekan disebut utilitas termahal di pabrik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data header balance dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga header balance harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Untuk proyek pemulihan kondensat 8.000 kg/jam, dilakukan Opsi B dengan mengukur debit dan suhu kondensat langsung selama 30 hari pasca-startup lalu dibandingkan terhadap beban bahan bakar ketel. Latihan: sebutkan satu faktor eksternal yang wajib dinormalisasi pada Opsi C (jawaban: volume produksi atau suhu lingkungan musiman).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk header balance. Ruang subbab berikutnya ("Mekanisme header balance langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup audit sertifikasi auditor M&amp;V profesional bersertifikat CMVP.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, header balance meletakkan bekal bagi seluruh rangkaian model teoretis untuk header balance. Ke depan, hasilnya diteruskan ke "Mekanisme header balance langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan model teoretis untuk header balance dengan pakem baseline energi (EnB) menjadi pembanding kinerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme header balance langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan header balance secara tepat dalam rangkaian model teoretis untuk header balance. Pada akhir subbab, pembaca sanggup membedakan header balance dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk header balance.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme header balance langkah demi langkah dalam model teoretis untuk header balance</li>
-    <li>Kerangka: kebocoran udara tekan adalah quick win paling umum; dimensi hitung terkait: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah header balance, dibaca persis dalam pakem kelompok Manajemen Energi dan Utilitas Pabrik: penggunaan energi signifikan: boiler, chiller, kompresor. Unsur istilah yang menyusunnya (header balance) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk header balance umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks header balance.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada header balance, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk header balance yang memuat header balance: diketahui dan ditanyakan ditulis lebih dulu, pakem ISO 50001 berjalan pada siklus Plan-Do-Check-Act diterapkan pada header balance baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada header balance diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada header balance, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk header balance. Ruang subbab sebelumnya ("Pengertian header balance dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung header balance") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian header balance dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, header balance kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung header balance", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem kebocoran udara tekan adalah quick win paling umum dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Melengkapi kurva CuSum pemantauan pada Bab 14.E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada header balance ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengabaikan pengambilan data baseline sebelum perbaikan sehingga klaim penghematan pasca-proyek tidak dapat dibuktikan.</p>
+  <p><em>Sumber: ISO 50001:2018; IPMVP.</em></p>
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung header balance</h3></summary>
+  <summary><h3>B. Normalisasi variabel produksi dan cuaca pada evaluasi tahunan</h3></summary>
 
+  <p><strong>Catatan:</strong> Menggunakan regresi sederhana berbasis ton produksi guna membuktikan penghematan riil.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan header balance secara tepat dalam rangkaian model teoretis untuk header balance. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok header balance tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Memisahkan penghematan akibat proyek efisiensi dari fluktuasi pesanan pabrik maupun perubahan iklim musiman.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam model teoretis untuk header balance</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung header balance pada subbab ini</li>
-    <li>Kerangka: baseline energi (EnB) menjadi pembanding kinerja; dimensi hitung terkait: ISO 50001 berjalan pada siklus Plan-Do-Check-Act</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Regresi linear konsumsi bahan bakar ketel terhadap ton produk dan suhu luar ($Q_{\text{exp}} = a + b \cdot P + c \cdot HDD$); perhitungan selisih aktual vs ekspektasi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti header balance sebagaimana dirumuskan pakem kelompok Manajemen Energi dan Utilitas Pabrik: udara tekan disebut utilitas termahal di pabrik. Pembaca dikenalkan pada kosakata pokoknya — header balance — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk header balance, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Regression baseline; coefficient of determination ($R^2$); normalized savings.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur header balance diringkas oleh pakem kelompok berikut: kebocoran udara tekan adalah quick win paling umum. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi header balance pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Bangun model regresi mingguan/bulanan minimal 12 titik data; pastikan nilai $R^2$ memadai (&gt; 0,75) sebelum dipakai memverifikasi proyek.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus header balance dari awal sampai akhir: rumusan soal, penerapan pakem ISO 50001 berjalan pada siklus Plan-Do-Check-Act pada header balance, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data header balance yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang header balance dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Bila produksi naik 15% tetapi tagihan bahan bakar ketel hanya naik 6%, model normalisasi membuktikan efisiensi riil membaik ~7,8% dibanding ekspektasi baseline lama. Latihan: mengapa tanpa normalisasi manajemen bisa salah mengira proyek gagal saat produksi sedang melonjak (jawaban: total tagihan bahan bakar mentah tampak naik).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk header balance dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme header balance langkah demi langkah") dan subbab berikutnya ("Penerapan header balance pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pemodelan regresi deret waktu non-linear kompleks.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme header balance langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, header balance kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan header balance pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil header balance sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan header balance pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan header balance secara tepat dalam rangkaian model teoretis untuk header balance. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok header balance tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan header balance pada kasus nyata dalam model teoretis untuk header balance</li>
-    <li>Kerangka: kebocoran udara tekan adalah quick win paling umum; kerangka kerja terkait: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: header balance dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — udara tekan disebut utilitas termahal di pabrik. Unsur istilah yang menyusunnya (header balance) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk header balance umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada header balance bertumpu pada pakem kelompok ini: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal header balance dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk header balance diambil kasus yang memuat header balance, lalu header balance dikerjakan mengikuti pakem ISO 50001 berjalan pada siklus Plan-Do-Check-Act sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data header balance dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga header balance harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk header balance. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung header balance") dan subbab berikutnya ("Pertanyaan terbuka terkait header balance") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung header balance" sebagai bekal masuk; tanpa bekal itu, header balance kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait header balance", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan model teoretis untuk header balance dengan pakem baseline energi (EnB) menjadi pembanding kinerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mendukung pelaporan EnPI tahunan ISO 50001 pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada header balance, kekeliruan khas pembaca adalah tertukar antara header balance dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Membandingkan tagihan bahan bakar bulan Ramadan atau libur panjang langsung dengan bulan produksi penuh tanpa normalisasi.</p>
+  <p><em>Sumber: ISO 50001:2018.</em></p>
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait header balance</h3></summary>
+  <summary><h3>C. Uji verifikasi lapangan terhadap kualitas perbaikan fisik</h3></summary>
 
+  <p><strong>Catatan:</strong> Menyertakan uji verifikasi lapangan sebagai syarat penutupan kerja perbaikan uap.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan header balance secara tepat dalam rangkaian model teoretis untuk header balance. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai header balance — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memastikan seluruh pekerjaan penggantian trap, insulasi, dan perbaikan kebocoran memenuhi mutu pemasangan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait header balance dalam model teoretis untuk header balance</li>
-    <li>Kerangka: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap; dimensi hitung terkait: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Daftar cek inspeksi ulang: uji ultrasonik trap baru (memastikan tidak passing/kotoran), verifikasi kerapatan jaket insulasi dengan kamera IR, serta uji bebas bocor pada gasket baru.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti header balance sebagaimana dirumuskan pakem kelompok Manajemen Energi dan Utilitas Pabrik: baseline energi (EnB) menjadi pembanding kinerja. Istilah penyusunnya — header balance — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk header balance. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Quality close-out; post-repair IR check; zero leak verification.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur header balance diringkas oleh pakem kelompok berikut: udara tekan disebut utilitas termahal di pabrik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi header balance pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Lakukan sampling ulang minimal 20% titik perbaikan atau 100% pada perbaikan tekanan tinggi dalam 14 hari setelah pekerjaan selesai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus header balance dari awal sampai akhir: rumusan soal, penerapan pakem EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap pada header balance, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data header balance yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang header balance dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Uji ultrasonik pasca-penggantian menemukan 3 dari 60 trap baru kotor karena kotoran pipa lama akibat strainer lupa dibersihkan; tindakan cepat memulihkan penghematan penuh. Latihan: sebutkan mengapa katup strainer wajib dibilas sebelum mengoperasikan trap baru (jawaban: mencegah kotoran langsung mengganjal dudukan katup baru).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk header balance. Ruang subbab sebelumnya ("Penerapan header balance pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang header balance") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menggantikan inspeksi las bertekanan kode API/ASME bila menyangkut pipa utama.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan header balance pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, header balance kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang header balance", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem ISO 50001 berjalan pada siklus Plan-Do-Check-Act; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil header balance sebagai bahan mentahnya.</p>
-
+  <p>Menjaga keawetan perbaikan fisik dari Bab 4–6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menutup kontrak pekerjaan insulasi hanya dari berita acara jumlah meter tanpa mengecek suhu permukaan menggunakan termometer IR.</p>
+  <p><em>Sumber: U.S. DOE Sourcebook (2nd Ed.).</em></p>
   </details>
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang header balance</h3></summary>
+  <summary><h3>D. Analisis ketidakpastian hasil pengukuran penghematan</h3></summary>
 
+  <p><strong>Catatan:</strong> Melaporkan penghematan energi sebagai rentang realistis berdasarkan ketidakpastian alat ukur.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan header balance secara tepat dalam rangkaian model teoretis untuk header balance. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai header balance — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menyatakan secara jujur rentang keyakinan perhitungan penghematan sesuai ketelitian sensor lapangan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang header balance dalam model teoretis untuk header balance</li>
-    <li>Kerangka: kebocoran udara tekan adalah quick win paling umum; dimensi hitung terkait: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Perambatan ketidakpastian dasar dari error flowmeter (±2%), termokopel (±1 °C), dan estimasi orifice trap; pentingnya menyajikan rentang estimasi konservatif.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti header balance sebagaimana dirumuskan pakem kelompok Manajemen Energi dan Utilitas Pabrik: kebocoran udara tekan adalah quick win paling umum. Unsur istilah yang menyusunnya (header balance) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk header balance umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Uncertainty band; conservative baseline; sensitivity check.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur header balance diringkas oleh pakem kelompok berikut: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi header balance pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Lakukan uji sensitivitas sederhana (±10% pada asumsi jam operasi dan laju bocor) agar manajemen memahami batas bawah dan atas penghematan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus header balance dari awal sampai akhir: rumusan soal, penerapan pakem ISO 50001 berjalan pada siklus Plan-Do-Check-Act pada header balance, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data header balance yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang header balance dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Estimasi penghematan perbaikan trap sebesar USD 124.877/tahun dengan rentang sensitivitas ±15% dilaporkan sebagai USD 106.000–143.000/tahun untuk menjaga ekspektasi anggaran realistis. Latihan: hitung batas bawah konservatif jika estimasi awal USD 80.000 dengan margin ±20% (jawaban: USD 64.000).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk header balance dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait header balance") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Derivasi statistik GUM (Guide to the Expression of Uncertainty in Measurement) penuh tidak diperlukan untuk laporan audit energi pabrik.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait header balance" sebagai bekal masuk; tanpa bekal itu, header balance kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk header balance untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: steam yang Hemat: Sistem Uap dari Ketel ke Proses". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil header balance sebagai bahan mentahnya.</p>
+  <p>Menambah kredibilitas presentasi manajemen pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyajikan angka penghematan estimasi dengan ketelitian desimal palsu (mis. USD 124.877,43) dari asumsi ukuran lubang kasar.</p>
+  <p><em>Sumber: ASME PTC 4-2013 (R2023); IPMVP.</em></p>
+  </details>
 
+  <details>
+  <summary><h3>E. Pencegahan degradasi ulang penghematan (savings persistence)</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengunci disiplin audit dan pemeliharaan tahunan agar penghematan energi bersifat permanen.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjaga agar penghematan sistem uap tidak menghilang perlahan dalam 1–2 tahun akibat kurangnya perawatan rutin.</p>
+  <h4>Poin bahasan</h4>
+  <p>Fenomena backsliding (laju kegagalan trap kembali merangkak naik 5–10%/tahun, insulasi robek, kebocoran kecil diabaikan); penguncian prosedur pemeliharaan preventif pada CMMS.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Savings persistence; PM lock-in; trap failure trend; annual re-audit.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Masukkan jadwal survei trap, pemeriksaan kebocoran eksternal, dan cek rasio makeup ke kalender kerja tahunan tetap (bukan proyek sekali selesai).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Fasilitas yang menjalankan audit trap rutin tiap tahun mempertahankan failure rate di bawah 5%, sedangkan fasilitas tanpa audit kembali melampaui 18% dalam 3 tahun. Latihan: hitung berapa tahun hingga 500 trap kembali ke 15% rusak jika laju kegagalan 5%/tahun tanpa perawatan (jawaban: sekitar 3 tahun).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup perancangan struktur organisasi perusahaan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi penutup siklus M&amp;V menuju tata kelola permanen pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap proyek penghematan uap sebagai tugas satu kali selesai sehingga anggaran audit tahunan dihapus di tahun kedua.</p>
+  <p><em>Sumber: ISO 50001:2018; U.S. DOE Sourcebook (2nd Ed.).</em></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Sintesis dan pertanyaan terbuka: steam yang Hemat: Sistem Uap dari Ketel ke Proses</h2></summary>
+<summary><h2>Bab 18: Tata Kelola Manajemen Energi Uap dan Standar ISO 50001</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Steam yang Hemat: Sistem Uap dari Ketel ke Proses" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Energi dan Utilitas Pabrik). Isi bab bergerak melalui besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini; Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata; Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini; Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: steam yang Hemat: Sistem Uap dari Ketel ke Proses sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menempatkan seluruh perbaikan teknis uap di dalam struktur organisasi berkelanjutan berbasis ISO 50001:2018 agar tanggung jawab, anggaran, pelatihan operator, dan audit berjalan konsisten.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini</h3></summary>
+  <summary><h3>A. Pembentukan tim lintas fungsi manajemen energi uap</h3></summary>
 
+  <p><strong>Catatan:</strong> Menyusun struktur tim lintas departemen dengan pembagian peran jelas untuk mengawal efisiensi uap.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: steam yang Hemat: Sistem Uap dari Ketel ke Proses. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membangun struktur tim yang menyatukan operasi ketel, proses produksi, pemeliharaan, dan keuangan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sintesis dan pertanyaan terbuka: steam yang Hemat: Sistem Uap dari Ketel ke Proses</li>
-    <li>Pokok hubungan dasar sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: baseline energi (EnB) menjadi pembanding kinerja; dimensi hitung terkait: kebocoran udara tekan adalah quick win paling umum</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Peran Energy Manager, operator ketel, insinyur proses, teknisi instrumen/perawatan, dan pengawas keuangan; jadwal rapat tinjauan bulanan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Manajemen Energi dan Utilitas Pabrik — penggunaan energi signifikan: boiler, chiller, kompresor. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: steam yang Hemat: Sistem Uap dari Ketel ke Proses, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Cross-functional energy team; RACI matrix; monthly energy review.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: baseline energi (EnB) menjadi pembanding kinerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tetapkan satu koordinator khusus sistem uap yang memiliki akses langsung ke data DCS serta wewenang mengajukan tiket perbaikan prioritas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: steam yang Hemat: Sistem Uap dari Ketel ke Proses diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Rapat bulanan 45 menit meninjau 6 metrik KPI Bab 14.E dan memantau status 5 proyek perbaikan uap teratas menghasilkan eksekusi jauh lebih cepat dibanding rapat tahunan. Latihan: tentukan siapa yang bertanggung jawab memverifikasi perbaikan kebocoran uap vs menyetujui investasi BPST (jawaban: pemeliharaan vs manajemen puncak/keuangan).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: steam yang Hemat: Sistem Uap dari Ketel ke Proses. Ruang subbab berikutnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengatur skema penggajian atau struktur HR korporasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: steam yang Hemat: Sistem Uap dari Ketel ke Proses. Ke depan, hasilnya diteruskan ke "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: steam yang Hemat: Sistem Uap dari Ketel ke Proses dengan pakem udara tekan disebut utilitas termahal di pabrik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjamin eksekusi nyata dari seluruh daftar proyek hasil audit Bab 4–13.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyerahkan seluruh tanggung jawab efisiensi uap hanya kepada operator ketel padahal sebagian besar pemborosan terjadi di unit produksi.</p>
+  <p><em>Sumber: ISO 50001:2018 (Klausul 5 Kepemimpinan).</em></p>
   </details>
 
   <details>
-  <summary><h3>B. Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata</h3></summary>
+  <summary><h3>B. Penyelarasan SOP operasional dan standar perawatan preventif</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengintegrasikan praktik hemat uap langsung ke dalam SOP operasi dan PM tahunan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: steam yang Hemat: Sistem Uap dari Ketel ke Proses. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mengubah pengetahuan teknis audit menjadi prosedur kerja tertulis yang wajib dipatuhi lintas shift.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan sintesis dalam sintesis dan pertanyaan terbuka: steam yang Hemat: Sistem Uap dari Ketel ke Proses</li>
-    <li>Pokok pertanyaan terbuka buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: udara tekan disebut utilitas termahal di pabrik; dimensi hitung terkait: baseline energi (EnB) menjadi pembanding kinerja</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Pembaruan SOP warm-up header, penutupan drain manual, jadwal blowdown dasar, aturan penggantian insulasi pasca-perbaikan pipa, serta checklist pemeriksaan kebocoran rutin.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Manajemen Energi dan Utilitas Pabrik: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: steam yang Hemat: Sistem Uap dari Ketel ke Proses, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>SOP integration; CMMS preventive task; shift handover checklist.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: baseline energi (EnB) menjadi pembanding kinerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pastikan setiap prosedur kerja singkat (1–2 halaman), dilengkapi gambar/foto lokasi jelas, dan tersimpan di tempat mudah diakses operator.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: steam yang Hemat: Sistem Uap dari Ketel ke Proses yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem ISO 50001 berjalan pada siklus Plan-Do-Check-Act diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Menambahkan satu baris wajib tutup katup drain warm-up pada daftar periksa serah terima shift berhasil memangkas kebocoran bypass musiman sebesar 90%. Latihan: buat 2 butir checklist perawatan pasca-perbaikan katup uap (jawaban: pasang kembali jaket insulasi dan uji bebas bocor packing).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: steam yang Hemat: Sistem Uap dari Ketel ke Proses dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup tata kelola dokumen hukum ketenagakerjaan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghubungkan pelajaran keselamatan Bab 15 ke rutinitas kerja harian.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (baseline energi (EnB) menjadi pembanding kinerja); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menyimpan hasil audit konsultan energi di lemari direksi tanpa pernah memperbarui SOP harian operator di lapangan.</p>
+  <p><em>Sumber: ISO 50001:2018 (Klausul 8 Operasi).</em></p>
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini</h3></summary>
+  <summary><h3>C. Pelatihan operator, teknisi, dan insinyur sistem uap</h3></summary>
 
+  <p><strong>Catatan:</strong> Membangun kompetensi praktis lintas peran guna menopang efisiensi harian.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: steam yang Hemat: Sistem Uap dari Ketel ke Proses. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: steam yang Hemat: Sistem Uap dari Ketel ke Proses.</p>
-
+  <p>Meningkatkan kesadaran energi sehingga seluruh personel dapat mengenali dan melaporkan pemborosan sejak dini.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sintesis dan pertanyaan terbuka: steam yang Hemat: Sistem Uap dari Ketel ke Proses</li>
-    <li>Pokok kegagalan model sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung; dimensi hitung terkait: ISO 50001 berjalan pada siklus Plan-Do-Check-Act</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Kurikulum ringkas berbasis peran: operator (deteksi plume/water hammer/warm-up), teknisi (pemasangan trap/strainer/insulasi), insinyur (neraca massa/EnPI/optimasi header).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Manajemen Energi dan Utilitas Pabrik: kebocoran udara tekan adalah quick win paling umum. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: steam yang Hemat: Sistem Uap dari Ketel ke Proses. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Role-based training; competency refresh; spot-a-leak campaign.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: penggunaan energi signifikan: boiler, chiller, kompresor. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Lakukan sesi pelatihan praktis di lapangan selama 2 jam tiap tahun termasuk demo mendengarkan trap sehat vs gagal terbuka menggunakan detektor ultrasonik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem udara tekan disebut utilitas termahal di pabrik pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Setelah pelatihan pengenalan uap, jumlah laporan kebocoran dini oleh operator naik 3× lipat sehingga sebagian besar semburan diperbaiki sebelum membesar. Latihan: sebutkan satu materi wajib yang perlu diajarkan kepada teknisi insulasi baru (jawaban: arah tumpang tindih jaket anti-air dan larangan membiarkan katup terbuka).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: steam yang Hemat: Sistem Uap dari Ketel ke Proses. Ruang subbab sebelumnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas persyaratan lisensi sertifikasi operator ketel statuter nasional.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem ISO 50001 berjalan pada siklus Plan-Do-Check-Act; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: steam yang Hemat: Sistem Uap dari Ketel ke Proses. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai sintesis dalam sintesis dan pertanyaan terbuka: steam yang Hemat: Sistem Uap dari Ketel ke Proses</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: ISO 50001 berjalan pada siklus Plan-Do-Check-Act; kerangka kerja terkait: penggunaan energi signifikan: boiler, chiller, kompresor</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Manajemen Energi dan Utilitas Pabrik: kebocoran udara tekan adalah quick win paling umum. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: steam yang Hemat: Sistem Uap dari Ketel ke Proses, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: udara tekan disebut utilitas termahal di pabrik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem penggunaan energi signifikan: boiler, chiller, kompresor pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: steam yang Hemat: Sistem Uap dari Ketel ke Proses dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem ISO 50001 berjalan pada siklus Plan-Do-Check-Act; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
+  <p>Menutup kesenjangan kompetensi teknis untuk menjaga keawetan program efisiensi.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: steam yang Hemat: Sistem Uap dari Ketel ke Proses. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem udara tekan disebut utilitas termahal di pabrik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Membeli alat uji ultrasonik canggih tanpa melatih teknisi cara menggunakannya dengan benar di lapangan.</p>
+  <p><em>Sumber: U.S. DOE Sourcebook (2nd Ed.); ISO 50001:2018.</em></p>
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini</h3></summary>
+  <summary><h3>D. Pengelolaan anggaran bergulir (revolving fund) untuk efisiensi uap</h3></summary>
 
+  <p><strong>Catatan:</strong> Menerapkan mekanisme anggaran bergulir agar penghematan sistem uap membiayai perawatannya sendiri.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: steam yang Hemat: Sistem Uap dari Ketel ke Proses. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menjamin ketersediaan dana rutin untuk perbaikan trap, kebocoran, dan insulasi tanpa terhambat siklus anggaran kaku.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait sintesis dalam sintesis dan pertanyaan terbuka: steam yang Hemat: Sistem Uap dari Ketel ke Proses</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: udara tekan disebut utilitas termahal di pabrik; dimensi hitung terkait: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Mekanisme menyisihkan sebagian (mis. 20–30%) dari penghematan tahunan terverifikasi ke pos dana khusus perawatan efisiensi uap tahun berikutnya.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Manajemen Energi dan Utilitas Pabrik: udara tekan disebut utilitas termahal di pabrik. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: steam yang Hemat: Sistem Uap dari Ketel ke Proses, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Revolving energy fund; ring-fenced budget; self-funding cycle.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: ISO 50001 berjalan pada siklus Plan-Do-Check-Act. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Buka pos anggaran tahunan khusus berdasar persentase dari estimasi biaya uap tahunan pabrik (1–2%) untuk memastikan tidak ada penundaan penggantian trap rusak.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem kebocoran udara tekan adalah quick win paling umum pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Menyediakan anggaran khusus USD 40.000/tahun untuk pemeliharaan trap dan insulasi rutin berhasil menjaga penghematan tahunan di atas USD 200.000 secara konsisten. Latihan: hitung rasio manfaat terhadap biaya anggaran tersebut (jawaban: 5:1).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: steam yang Hemat: Sistem Uap dari Ketel ke Proses dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pengaturan pembukuan pajak dan akuntansi dana bergulir mengikuti kebijakan keuangan internal.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: steam yang Hemat: Sistem Uap dari Ketel ke Proses. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan sintesis dalam sintesis dan pertanyaan terbuka: steam yang Hemat: Sistem Uap dari Ketel ke Proses</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: ISO 50001 berjalan pada siklus Plan-Do-Check-Act; dimensi hitung terkait: efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Manajemen Energi dan Utilitas Pabrik: kebocoran udara tekan adalah quick win paling umum. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: steam yang Hemat: Sistem Uap dari Ketel ke Proses umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ISO 50001 berjalan pada siklus Plan-Do-Check-Act. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: steam yang Hemat: Sistem Uap dari Ketel ke Proses yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem udara tekan disebut utilitas termahal di pabrik diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: steam yang Hemat: Sistem Uap dari Ketel ke Proses. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem efisiensi boiler ASME PTC 4.1: metode langsung dan tak langsung dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Memastikan keberlanjutan ekonomi dari MACC Bab 16.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ISO 50001 berjalan pada siklus Plan-Do-Check-Act); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menghapus pos pemeliharaan steam trap setiap kali terjadi pemotongan anggaran sementara tanpa menyadari tagihan bahan bakar justru melonjak jauh lebih besar.</p>
+  <p><em>Sumber: ISO 50001:2018.</em></p>
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
+  <summary><h3>E. Audit internal sistem uap dan tinjauan manajemen tahunan</h3></summary>
 
+  <p><strong>Catatan:</strong> Menutup siklus tata kelola ISO 50001 untuk memastikan perbaikan efisiensi terus berlanjut.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: steam yang Hemat: Sistem Uap dari Ketel ke Proses. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: steam yang Hemat: Sistem Uap dari Ketel ke Proses.</p>
-
+  <p>Memastikan keseluruhan sistem manajemen energi uap terus membaik mengikuti siklus PDCA ISO 50001.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai sintesis dalam sintesis dan pertanyaan terbuka: steam yang Hemat: Sistem Uap dari Ketel ke Proses</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: ISO 50001 berjalan pada siklus Plan-Do-Check-Act; kerangka kerja terkait: EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Agenda audit tahunan: verifikasi pembaruan EnB/EnPI, hasil audit trap/bocor/insulasi, status M&amp;V proyek, serta penetapan target penghematan tahun berikutnya.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Manajemen Energi dan Utilitas Pabrik: penggunaan energi signifikan: boiler, chiller, kompresor. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: steam yang Hemat: Sistem Uap dari Ketel ke Proses umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Internal energy audit; management review; PDCA closure; continuous improvement.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: kebocoran udara tekan adalah quick win paling umum. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Sandingkan capaian tahun ini terhadap target awal serta perbarui daftar 5 proyek prioritas terbesar untuk tahun mendatang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem EnPI: kWh/ton refrigerasi, kWh/Nm3 udara, GJ/ton uap pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Tinjauan tahunan 2026 mencatat penurunan SEC uap pabrik dari 2,50 ke 2,18 ton uap/ton produk (-12,8%) dan menyetujui proyek tahap berikutnya berupa pemulihan panas blowdown otomatis. Latihan: sebutkan 2 bukti nyata bahwa sistem PDCA berjalan efektif (jawaban: penutupan temuan audit tepat waktu dan perbaikan tren SEC tahun-ke-tahun).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: steam yang Hemat: Sistem Uap dari Ketel ke Proses. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Audit internal ini merupakan persiapan praktis, bukan audit sertifikasi resmi eksternal.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Manajemen Energi dan Utilitas Pabrik. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem baseline energi (EnB) menjadi pembanding kinerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan seluruh lapisan tata kelola menuju sintesis peta jalan Bab 19.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjadikan tinjauan tahunan sekadar rapat seremonial tanpa menetapkan anggaran dan target terukur.</p>
+  <p><em>Sumber: ISO 50001:2018 (Klausul 9–10).</em></p>
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 19: Sintesis Program Hemat Uap dan Peta Jalan 12–24 Bulan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab penutup merangkum seluruh komponen teknis dan ekonomis buku menjadi peta jalan implementasi praktis 12–24 bulan bagi pabrik industri dari tahap stabilisasi dasar hingga optimasi lanjutan.</p>
+
+  <details>
+  <summary><h3>A. Rekapitulasi metrik penghematan terpadu dari ketel hingga proses</h3></summary>
+
+  <p><strong>Catatan:</strong> Merangkum seluruh peluang efisiensi uap berdasarkan dampak energi dan kecepatan balik modal.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyatukan seluruh estimasi penghematan dari lima pilar utama: steam trap, kebocoran eksternal, insulasi, kondensat/flash, dan blowdown/tekanan.</p>
+  <h4>Poin bahasan</h4>
+  <p>Tabel perbandingan potensi penghematan energi, air, biaya modal, masa balik modal, serta tingkat kesulitan teknis tiap pilar.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Integrated savings matrix; priority tiering; benchmark SEC.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan matriks sintesis ini sebagai lembar ringkasan eksekutif saat memulai program efisiensi uap di fasilitas baru.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Ringkasan ilustratif: perbaikan trap (USD 104 rb/th, PB ~2 bln), insulasi 50 m (USD 16,5 rb/th, PB ~4 bln), pemulihan kondensat (USD 236 rb/th), flash steam LP (USD 77 rb/th, PB ~7 bln), blowdown recovery (USD 28 rb/th, PB ~13 bln). Latihan: urutkan 3 proyek teratas berdasarkan payback tercepat (jawaban: trap, kebocoran/insulasi, flash steam).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Angka riil sangat bergantung pada tekanan operasi, jam kerja tahunan, serta tarif bahan bakar lokal masing-masing fasilitas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan seluruh bab perhitungan teknis Bab 2–17 dalam satu pandangan utuh.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan persentase penghematan satu pabrik secara mentah ke pabrik lain yang profil bebannya berbeda jauh.</p>
+  <p><em>Sumber: U.S. DOE EERE/NREL Sourcebook (2nd Ed.).</em></p>
+  </details>
+
+  <details>
+  <summary><h3>B. Fase 1 (Bulan 1–6): audit cepat dan perbaikan berbiaya rendah</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyusun urutan kerja 6 bulan pertama untuk mengklaim penghematan cepat dan bersih.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengamankan kemenangan cepat (quick wins) untuk membangun kepercayaan manajemen dan mendanai tahap berikutnya.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pelaksanaan survei steam trap lengkap, kampanye tag &amp; tutup kebocoran eksternal, perbaikan insulasi telanjang, penutupan drain bypass manual, dan penetapan baseline EnB.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Quick wins; no-cost/low-cost actions; baseline lock.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Selesaikan seluruh perbaikan isolasi/trap paling kritis dalam 90 hari pertama sambil mulai mencatat data harian rasio makeup/uap.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada akhir Bulan 6, fasilitas tipikal sudah berhasil menekan failure rate trap di bawah 8% dan mengurangi konsumsi bahan bakar ketel 4–8% tanpa belanja modal besar. Latihan: sebutkan 1 tindakan tanpa biaya (no-cost) yang berdampak instan (jawaban: menutup katup drain bypass manual yang lupa tertutup atau mematikan uap deadleg).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup modifikasi struktural pipa utama yang membutuhkan shutdown panjang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi landasan keuangan dan data akurat sebelum memasuki investasi modal Fase 2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung membeli sistem kontrol canggih sebelum menyelesaikan kebocoran dasar yang terlihat jelas di lapangan.</p>
+  <p><em>Sumber: U.S. DOE Sourcebook (2nd Ed.); ISO 50001:2018.</em></p>
+  </details>
+
+  <details>
+  <summary><h3>C. Fase 2 (Bulan 7–12): pemulihan kondensat, flash steam, dan blowdown</h3></summary>
+
+  <p><strong>Catatan:</strong> Memandu pelaksanaan proyek pemulihan termal menengah selama paruh kedua tahun pertama.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengeksekusi proyek modal menengah untuk mengoptimalkan pemanfaatan kembali air panas dan uap sekunder.</p>
+  <h4>Poin bahasan</h4>
+  <p>Penyambungan kembali jalur kondensat terbuang, pemasangan sensor konduktivitas pengaman, instalasi flash vessel menuju deaerator/header LP, dan otomatisasi blowdown berbasis TDS.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Medium-capex phase; condensate &amp; flash integration; blowdown automation.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Manfaatkan jendela jadwal perawatan tahunan (turnaround pendek) untuk menyambungkan tie-in pipa kondensat dan flash vessel.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Akhir Bulan 12 menargetkan rasio kembalian kondensat melampaui 85%, laju blowdown stabil di bawah 8%, dan efisiensi distribusi naik di atas 90%. Latihan: mengapa sensor konduktivitas wajib dipasang sebelum kondensat proses tercemar dihubungkan kembali ke tangki umpan (jawaban: melindungi ketel dari minyak/kerak mendadak).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pengadaan bejana flash dan penukar kalor khusus tunduk pada jadwal lead time vendor.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan perbaikan dasar Fase 1 menuju optimasi tekanan dan kogenerasi Fase 3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasang pipa balik kondensat baru tanpa memverifikasi kecukupan NPSH pompa maupun kemiringan 1:100 bebas water hammer.</p>
+  <p><em>Sumber: U.S. DOE Steam Tip Sheets #3, #8, #9.</em></p>
+  </details>
+
+  <details>
+  <summary><h3>D. Fase 3 (Bulan 13–24): optimasi tekanan, BPST, dan sub-metering cerdas</h3></summary>
+
+  <p><strong>Catatan:</strong> Menempatkan optimasi tekanan, kogenerasi, dan otomasi sebagai puncak peta jalan 24 bulan.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membawa fasilitas ke tingkat kematangan efisiensi tinggi melalui optimasi sistem menyeluruh dan pemantauan otomatis.</p>
+  <h4>Poin bahasan</h4>
+  <p>Uji coba penurunan tekanan bertahap, studi kelayakan turbin tekanan balik (BPST) pengganti PRV besar, pemasangan sub-metering Pareto, sensor trap nirkabel titik kritis, serta integrasi dashboard CuSum.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>System optimization; smart monitoring; continuous improvement.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan data bersih hasil Fase 1–2 untuk memastikan ukuran turbin BPST tidak kebesaran akibat beban bocor lama yang sudah dihilangkan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dengan beban uap yang sudah ramping dan stabil pasca-Fase 2, ukuran turbin BPST dapat dipilih tepat sasaran sehingga bekerja pada efisiensi puncak sepanjang tahun. Latihan: jelaskan risiko jika ukuran BPST ditentukan sebelum kebocoran pabrik diperbaiki (jawaban: turbin menjadi kebesaran dan turun efisiensi setelah kebocoran diperbaiki).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penerapan penuh digitalisasi prediktif disesuaikan dengan kematangan infrastruktur TI pabrik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyelesaikan peta jalan peningkatan performa uap 24 bulan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Merancang kapasitas pembangkitan kogenerasi menggunakan data konsumsi boros sebelum audit dasar selesai.</p>
+  <p><em>Sumber: U.S. DOE Sourcebook (2nd Ed.); Steam Tip Sheet #11.</em></p>
+  </details>
+
+  <details>
+  <summary><h3>E. Keterbatasan penerapan buku dan acuan standar terbaru</h3></summary>
+
+  <p><strong>Catatan:</strong> Memberikan penegasan batas penerapan teknis dan acuan standar primer yang digunakan di sepanjang buku.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyatakan secara jelas batas keabsahan data ilustratif buku serta kewajiban verifikasi regulasi lokal.</p>
+  <h4>Poin bahasan</h4>
+  <p>Sifat angka contoh untuk tujuan pembelajaran rekayasa; keharusan mengecek ulang edisi terbaru ASME PTC 4, ISO 50001, ASTM C1055, serta peraturan keselamatan ketel uap pemerintah setempat.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Engineering disclaimer; site-specific verification; standard currency.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Selalu gunakan data pengujian lapangan langsung, spesifikasi tekanan desain resmi, dan persetujuan insinyur berwenang sebelum mengubah parameter operasi ketel dan header uap.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Seluruh contoh buku mengacu pada properti uap IAPWS-IF97 dan metodologi standar aktif hingga 2026 (ASME PTC 4-2013 R2023, ISO 50001:2018, U.S. DOE Sourcebook 2nd Ed.). Latihan: sebutkan 2 standar lokal/nasional yang perlu dipadankan saat menerapkan rekomendasi buku ini (jawaban: regulasi keselamatan pesawat uap nasional dan baku mutu air limbah daerah).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Buku ini bukan pengganti inspeksi statuter ketel uap maupun jasa rekayasa berlisensi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup keseluruhan kerangka Blueprint Buku 54 secara utuh dan dapat diaudit.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengubah setelan tekanan ketel atau katup pengaman hanya berdasarkan contoh numerik buku tanpa evaluasi teknis spesifik fasilitas.</p>
+  <p><em>Sumber: U.S. DOE Sourcebook (2nd Ed.); ASME PTC 4-2013 (R2023); ISO 50001:2018.</em></p>
+  </details>
+
+</details>
+
+<h2>Daftar Pustaka Kunci</h2>
+<ul>
+  <li>U.S. Department of Energy (DOE), Advanced Manufacturing Office &amp; NREL. (2012). <em>Improving Steam System Performance: A Sourcebook for Industry</em> (2nd Edition, Revised, DOE/GO-102012-3423, DOI: 10.2172/1094887). https://energy.gov/sites/prod/files/2014/05/f15/steamsourcebook.pdf</li>
+  <li>American Society of Mechanical Engineers (ASME). (2023). <em>ASME PTC 4-2013 (R2023): Fired Steam Generators — Performance Test Code</em> (ISBN 978-0-7918-6899-7). https://www.asme.org/codes-standards/find-codes-standards/fired-steam-generators</li>
+  <li>International Organization for Standardization (ISO). (2018). <em>ISO 50001:2018 — Energy Management Systems: Requirements with Guidance for Use</em>.</li>
+  <li>U.S. Department of Energy (DOE) BestPractices Steam Program. <em>Steam Tip Sheets</em> (#1 Steam Trap Inspection, #2 Insulate Distribution Lines, #3 Flash Steam Recovery, #4 Lower Steam Pressure, #5 Repair Steam Leaks, #8 Condensate Return, #9 Boiler Blowdown Recovery, #11 Backpressure Steam Turbines).</li>
+  <li>International Association for the Properties of Water and Steam (IAPWS). <em>IAPWS-IF97 Industrial Formulation for the Thermodynamic Properties of Water and Steam</em>.</li>
+  <li>ASTM International. <em>ASTM C680</em> (Heat Gain or Loss and Surface Temperatures of Insulated Pipe) dan <em>ASTM C1055</em> (Heated System Surface Conditions Producing Contact Burn Injuries).</li>
+  <li>Efficiency Valuation Organization (EVO). <em>International Performance Measurement and Verification Protocol (IPMVP)</em> — Opsi A–D verifikasi penghematan energi.</li>
+  <li>Spirax Sarco. <em>The Steam and Condensate Loop — Steam Engineering Tutorials</em>.</li>
+</ul>
