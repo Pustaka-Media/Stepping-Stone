@@ -50,7 +50,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Tulis persamaan fungsi dan kendala geometri. 2. Eliminasi variabel bebas (ketebalan/luas). 3. Maksimalkan indeks material M yang muncul.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk pelat lentur datar, CFRP (E ≈ 70 GPa kuasi-isotropik, ρ ≈ 1,55 g/cm³) menghasilkan E^(1/3)/ρ ≈ 2,66, jauh melampaui baja (205^(1/3)/7,85 ≈ 0,75). Latihan: Hitung indeks E^(1/2)/ρ untuk aluminium (E = 70 GPa, ρ = 2,7 g/cm³) dibanding baja (205 GPa, 7,85 g/cm³).</p>
   <h4>Batas Cakupan</h4><p>Berlaku pada geometri elastis sederhana tanpa kendala ruang ekstrem.</p>
-  <h4>Keterkaitan</h4><p>Menjadi alat kuantitatif utama pada studi kasus dirgantara (Bab 6) dan otomotif (Bab 7).</p>
+  <h4>Keterkaitan</h4><p>Menjadi alat kuantitatif utama pada studi kasus dirgantara (Bab 7) dan otomotif (Bab 8).</p>
   <h4>Kesalahan umum</h4><p>Menukar eksponen pelat lentur (1/3) dengan batang tarik (1).</p>
   </details>
   <details>
@@ -63,7 +63,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Evaluasi tegangan kerja maksimum σ dan geometri cacat Y. 2. Hitung a_c = (1/π)(K_IC/(Y σ))². 3. Pastikan ukuran retak kritis jauh melampaui batas deteksi inspeksi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada σ = 200 MPa dan Y = 1,12, alumina (K_IC = 4 MPa·√m) hanya menoleransi retak a_c ≈ 0,10 mm, sedangkan baja (K_IC = 60 MPa·√m) menoleransi a_c ≈ 22,8 mm. Latihan: Jelaskan implikasi nilai a_c 0,10 mm terhadap kebutuhan kontrol cacat keramik.</p>
   <h4>Batas Cakupan</h4><p>Asumsi mekanika patah elastik linier (LEFM).</p>
-  <h4>Keterkaitan</h4><p>Mendasari pembahasan ketangguhan keramik teknik Bab 4.</p>
+  <h4>Keterkaitan</h4><p>Mendasari pembahasan ketangguhan keramik teknik Bab 3.</p>
   <h4>Kesalahan umum</h4><p>Merancang komponen keramik penahan beban tarik tanpa memeriksa cacat permukaan mikro.</p>
   </details>
   <details>
@@ -107,7 +107,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Tentukan apakah komponen membutuhkan daur ulang leleh atau stabilitas suhu tinggi non-leleh. 2. Cocokkan ke termoplastik, termoset, atau elastomer. 3. Periksa kompatibilitas kimia pelarut.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Casing perkakas memakai termoplastik cetak injeksi ABS/PA-GF, papan sirkuit PCB memakai termoset epoksi FR-4, dan gasket segel minyak memakai elastomer FKM/NBR. Latihan: Mengapa thermoset epoksi yang hangus tidak dapat dicairkan dan dicetak ulang seperti botol PET?</p>
   <h4>Batas Cakupan</h4><p>Tidak mengulas mekanisme reaksi polimerisasi radikal bebas.</p>
-  <h4>Keterkaitan</h4><p>Menjadi dasar matriks komposit Bab 5.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar matriks komposit Bab 4.</p>
   <h4>Kesalahan umum</h4><p>Mengira semua plastik dapat didaur ulang dengan cara dicairkan ulang.</p>
   </details>
   <details>
@@ -146,7 +146,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Atur lokasi <em>gate</em> cetakan agar garis pertemuan aliran (<em>weld line</em>) menjauh dari zona tegangan tarik puncak. 2. Hitung perbedaan kekuatan searah vs tegak lurus aliran. 3. Gunakan serat pendek pada bentuk kompleks bervolume jutaan unit.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: <em>Intake manifold</em> mobil modern dari PA66-GF30 memotong massa besar dan biaya perakitan dibanding aluminium cor. Latihan: Mengapa <em>weld line</em> pada plastik berpenguat serat jauh lebih lemah dibanding daerah aliran utama?</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas optimasi <em>mold flow</em> perangkat lunak injeksi.</p>
-  <h4>Keterkaitan</h4><p>Menjembatani polimer biasa ke komposit serat panjang Bab 5.</p>
+  <h4>Keterkaitan</h4><p>Menjembatani polimer biasa ke komposit serat panjang Bab 4.</p>
   <h4>Kesalahan umum</h4><p>Menganggap komponen plastik GF30 bersifat isotropik di semua arah.</p>
   </details>
   <details>
@@ -260,7 +260,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Tentukan persentase beban aksial vs geser/torsi. 2. Rancang tumpukan *<em>simetris</em>* terhadap bidang tengah untuk menghindari kopling lentur–tarik. 3. Sisipkan minimal 10% serat tiap arah guna menghindari retak matriks.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Tabung poros penggerak torsi didominasi serat ±45° untuk menahan tegangan geser maksimum, sedangkan bilah sayap penahan lentur didominasi serat 0°. Latihan: Mengapa tumpukan asimetris [0/0/90/90] akan melengkung sendiri setelah keluar dari oven autoclave?</p>
   <h4>Batas Cakupan</h4><p>Tidak menguraikan matriks kekakuan ABD teori laminat klasik (CLT).</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan aturan campuran Bab 4A ke studi kasus sayap pesawat Bab 6.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan aturan campuran Bab 4A ke studi kasus sayap pesawat Bab 7.</p>
   <h4>Kesalahan umum</h4><p>Menyusun seluruh serat di arah 0° pada komponen yang menerima beban torsi.</p>
   </details>
   <details>
@@ -273,7 +273,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Pastikan <em>face sheet</em> kuat menahan tarik/tekan lentur. 2. Pastikan <em>core</em> tahan geser (<em>core shear</em>) dan lekuk lokal. 3. Pasang <em>potting insert</em> padat pada titik lubang baut agar <em>core</em> tidak remuk.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Menambah ketebalan inti ringan 4× lipat pada panel sandwich dengan kulit sama dapat meningkatkan kekakuan lentur belasan kali lipat dengan kenaikan massa kecil. Latihan: Apa yang terjadi jika baut dikencangkan langsung menembus panel <em>honeycomb</em> tanpa <em>insert</em> penguat?</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas optimasi ukuran sel <em>honeycomb</em>.</p>
-  <h4>Keterkaitan</h4><p>Mendukung studi kasus dirgantara (Bab 6) dan kapal balap (Bab 8).</p>
+  <h4>Keterkaitan</h4><p>Mendukung studi kasus dirgantara (Bab 7) dan peralatan olahraga/otomotif (Bab 8/12).</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan kerentanan delaminasi akibat impak rendah pada panel sandwich.</p>
   </details>
   <details>
@@ -286,7 +286,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Periksa risiko benturan jatuh alat saat perawatan. 2. Lakukan inspeksi ultrasonik (UT/C-scan) jika terjadi impak. 3. Terapkan batas regangan desain konservatif (mis. 0,3–0,4% regangan izin tekan).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Komponen kulit sayap CFRP yang kejatuhan kunci pas dapat tampak utuh namun kehilangan daya tekan di area delaminasi internal sehingga wajib diperiksa ultrasonik. Latihan: Mengapa ketahanan tekan pasca-impak (CAI) lebih kritis dari kuat tarik murni pada komposit pesawat?</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas kriteria kegagalan Tsai-Wu atau Hashin.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan mode cacat ke kebutuhan NDT Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan mode cacat ke kebutuhan NDT Bab 14.</p>
   <h4>Kesalahan umum</h4><p>Mengandalkan inspeksi visual mata telanjang untuk menilai keamanan komponen CFRP pasca-benturan.</p>
   </details>
   <details>
@@ -343,7 +343,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Evaluasi rentang suhu pengereman dominan (suhu dingin jalan raya vs sirkuit/pendaratan pesawat). 2. Pilih C/SiC untuk umur pakai tinggi dan efisiensi jalan raya. 3. Pasangkan dengan kampas rem formulasi khusus.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Mengganti cakram besi cor 12 kg/roda dengan cakram C/SiC 6 kg/roda memangkas total 24 kg <em>unsprung/rotational mass</em> pada empat roda mobil performa. Latihan: Mengapa rem karbon-karbon balap tidak ideal digunakan pada mobil keluarga di jalan basah bersuhu dingin?</p>
   <h4>Batas Cakupan</h4><p>Tidak memodelkan perpindahan panas konveksi ventilasi cakram.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan sifat kejut termal (Bab 3E) dengan aplikasi otomotif Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan sifat kejut termal (Bab 3E) dengan aplikasi otomotif Bab 8.</p>
   <h4>Kesalahan umum</h4><p>Memasang kampas rem logam standar pada cakram keramik karbon.</p>
   </details>
   <details>
@@ -356,7 +356,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Gunakan FML pada zona badan pesawat rawan fatik dan impak burung. 2. Manfaatkan sifat konduktif lapisan aluminium luar sebagai proteksi sambaran petir. 3. Gunakan alat bor khusus saat perakitan lubang keling.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Bagian atas <em>fuselage</em> pesawat berbadan lebar tertentu memakai panel GLARE yang menghemat massa sekaligus memperlambat laju pertumbuhan retak fatik jauh melampaui pelat Al 2024 padat. Latihan: Apa dua keunggulan GLARE dibandingkan panel CFRP murni saat terkena sambaran petir?</p>
   <h4>Batas Cakupan</h4><p>Tidak merinci metode perbaikan tambalan lapangan GLARE.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan komposit polimer (Bab 4) dengan studi kasus dirgantara Bab 6.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan komposit polimer (Bab 4) dengan studi kasus dirgantara Bab 7.</p>
   <h4>Kesalahan umum</h4><p>Mengebor panel GLARE dengan kecepatan tinggi tanpa pendingin hingga merusak matriks epoksi di tepi lubang.</p>
   </details>
   <details>
@@ -400,7 +400,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Jaga suhu operasi jauh di bawah suhu Curie T_c agar polarisasi tidak hilang (<em>depoling</em>). 2. Pilih PZT untuk gaya aktuasi besar atau PVDF untuk sensor fleksibel luas. 3. Perhatikan regulasi bebas timbal (RoHS) untuk pengganti PZT.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Injektor bahan bakar <em>common-rail</em> piezoelektrik membuka katup jauh lebih cepat daripada solenoida elektromagnetik sehingga pembakaran lebih presisi dan irit. Latihan: Apa yang terjadi pada kemampuan piezoelektrik PZT bila dipanaskan melewati suhu Curie?</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas rangkaian pengkondisi sinyal penguat muatan.</p>
-  <h4>Keterkaitan</h4><p>Mendukung studi kasus <em>structural health monitoring</em> Bab 13.</p>
+  <h4>Keterkaitan</h4><p>Mendukung studi kasus <em>structural health monitoring</em> Bab 12E dan Bab 14.</p>
   <h4>Kesalahan umum</h4><p>Menerapkan beban tarik kuat langsung pada elemen keramik PZT tanpa <em>preload</em> tekan.</p>
   </details>
   <details>
@@ -413,7 +413,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Rancang kumparan pengatur arus listrik berdaya rendah. 2. Pastikan stabilitas suspensi agar partikel besi tidak mengendap lama. 3. Integrasikan dengan sensor akselerasi bodi kendaraan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Sistem suspensi adaptif mobil sport menyesuaikan kekerasan peredam setiap ~1–2 ms mengikuti kondisi jalan tanpa katup mekanik rumit. Latihan: Apa keunggulan peredam fluida MR dibanding katup hidrolik mekanis biasa?</p>
   <h4>Batas Cakupan</h4><p>Tidak menguraikan persamaan rheologi Bingham penuh.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan material cerdas ke studi kasus otomotif Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan material cerdas ke studi kasus otomotif Bab 8.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan potensi pengendapan partikel (<em>sedimentation</em>) jika aditif tidak sesuai.</p>
   </details>
   <details>
@@ -457,7 +457,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Bandingkan indeks kekakuan spesifik dan ketahanan korosi CFRP vs Al. 2. Tambahkan jaring tembaga di kulit luar untuk jalur sambaran petir. 3. Lakukan isolasi listrik pada titik sambung logam.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Kulit CFRP pada pesawat jarak jauh modern memangkas biaya perawatan korosi secara besar dibandingkan badan aluminium klasik. Latihan: Mengapa CFRP murni membutuhkan jaring logam tipis di permukaan luar pesawat?</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas detail sertifikasi kelaikudaraan FAA/EASA.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan sifat CFRP Bab 4 dengan sambungan hibrida Bab 14.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan sifat CFRP Bab 4 dengan sambungan hibrida Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Mengira bodi komposit otomatis lebih murah biaya awalnya dibanding aluminium.</p>
   </details>
   <details>
@@ -579,7 +579,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Beri label identifikasi polimer (ISO 11469). 2. Kurangi jumlah variasi plastik tak kompatibel. 3. Rancang akses pembongkaran komponen baterai dan logam mulia.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Penandaan simbol &gt;PA66-GF30&lt; di balik panel otomotif memudahkan pemilahan daur ulang cepat di akhir masa pakai mobil. Latihan: Mengapa sambungan perekat struktural penuh menyulitkan pemisahan logam dari komposit saat daur ulang?</p>
   <h4>Batas Cakupan</h4><p>Menutup studi kasus otomotif Bab 8 dan membuka turbin/energi Bab 9.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan isu keberlanjutan Bab 16.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan isu keberlanjutan Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Merancang bodi multi-material tanpa memikirkan jalur pemisahan limbah akhir.</p>
   </details>
 </details>
@@ -649,7 +649,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Rancang strategi akhir masa pakai sejak tahap pengadaan ladang angin. 2. Bandingkan jejak karbon <em>landfill</em> vs <em>co-processing</em>. 3. Pantau kematangan komersial bilah termoplastik.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Memotong bilah tua untuk <em>co-processing</em> pabrik semen mengurangi limbah tempat pembuangan akhir sekaligus menggantikan sebagian bahan bakar fosil dan pasir silika. Latihan: Mengapa bilah berbasis resin termoplastik menjanjikan solusi ekonomi sirkular lebih baik dibanding epoksi?</p>
   <h4>Batas Cakupan</h4><p>Menutup studi kasus energi Bab 9 dan membuka pelindung termal Bab 10.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan keberlanjutan Bab 16.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan keberlanjutan Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Membangun infrastruktur energi terbarukan tanpa rencana pengelolaan limbah komposit akhir pakainya.</p>
   </details>
 </details>
@@ -999,7 +999,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Lindungi permukaan patahan agar tidak tergores atau tersentuh tangan. 2. Lapisi sampel isolator (polimer/keramik) dengan lapisan emas/karbon tipis sebelum masuk SEM. 3. Telusuri arah retak mundur ke titik inisiasi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Analisis SEM pada komponen CFRP patah yang menunjukkan serat mulus bersih tanpa sisa resin menandakan kegagalan ikatan antarmuka (<em>poor adhesion</em>) antara serat dan matriks. Latihan: Mengapa sampel polimer dan keramik perlu dilapisi logam sangat tipis (<em>sputter coating</em>) sebelum pengamatan SEM?</p>
   <h4>Batas Cakupan</h4><p>Tidak menguraikan SOP mikroskop gaya atom (AFM).</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan bukti kegagalan ke evaluasi keandalan Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan bukti kegagalan ke evaluasi keandalan Bab 16.</p>
   <h4>Kesalahan umum</h4><p>Membersihkan patahan komponen keramik dengan sikat kasar sehingga bukti inisiasi cacat hilang.</p>
   </details>
 </details>
@@ -1265,9 +1265,9 @@
   <h4>Definisi &amp; notasi</h4><p>Kombinasi SiC–PEEK–Si₃N₄–logam.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi zona tekanan/kejut (logam), zona gesek abrasif (<em>seal</em> SiC), dan zona korosi kimia (PTFE/PEEK). 2. Pasang gasket lunak di tumpuan keramik. 3. Verifikasi batas suhu fluida terhadap T_g polimer.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Mencoba membuat seluruh bodi pompa dari keramik padat akan memicu risiko pecah akibat benturan luar; memadukan rumah logam + <em>liner</em> keramik/polimer memberi keamanan optimal. Latihan: Jelaskan fungsi spesifik masing-masing dari SiC, PEEK, dan Si₃N₄ pada pompa tersebut.</p>
-  <h4>Batas Cakupan</h4><p>Ilustrasi konseptual sistem pompa industri.</p>
-  <h4>Keterkaitan</h4><p>Mengintegrasikan Bab 2, 3, 9B, 12C, dan 13D.</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan perbedaan ekspansi termal antara <em>liner</em> polimer dan rumah pompa logam pada suhu tinggi.</p>
+  <h4>Batas Cakupan</h4><p>Ilustrasi konseptual manajemen termal paket baterai EV; tidak membahas elektrokimia sel litium-ion.</p>
+  <h4>Keterkaitan</h4><p>Mengintegrasikan Bab 2, 3, 4, 10C, 10E, dan 13B–13C.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan TIM konduktif listrik (seperti pasta logam murni) pada modul baterai bertegangan tinggi tanpa lapisan isolator dielektrik.</p>
   </details>
   <details>
   <summary><h3>E. Daftar periksa spesifikasi akhir sebelum rilis pengadaan</h3></summary>
