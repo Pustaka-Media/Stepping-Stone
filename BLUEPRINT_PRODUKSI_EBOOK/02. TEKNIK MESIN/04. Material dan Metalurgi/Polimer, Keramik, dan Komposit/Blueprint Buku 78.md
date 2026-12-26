@@ -510,8 +510,7 @@
 <details>
 <summary><h2>Bab 4: Rule of mixtures (isostrain dan isostress)</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini membahas Rule of mixtures (isostrain dan isostress) melalui rangkaian materi: Model Voigt (isostrain) untuk modulus longitudinal $E_1$, Model Reuss (isostress) untuk modulus transversal $E_2$, Fraksi beban yang ditanggung serat terhadap matriks, Modulus geser dalam bidang ($G_{12}$) dan rasio Poisson ($
-u_{12}$), Kekuatan tarik longitudinal dan fraksi volume minimum.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Rule of mixtures (isostrain dan isostress) melalui rangkaian materi: Model Voigt (isostrain) untuk modulus longitudinal $E_1$, Model Reuss (isostress) untuk modulus transversal $E_2$, Fraksi beban yang ditanggung serat terhadap matriks, Modulus geser dalam bidang ($G_{12}$) dan rasio Poisson ($\nu_{12}$), Kekuatan tarik longitudinal dan fraksi volume minimum.</p>
 
   <details>
   <summary><h3>A. Model Voigt (isostrain) untuk modulus longitudinal $E_1$</h3></summary>
@@ -602,8 +601,7 @@ u_{12}$), Kekuatan tarik longitudinal dan fraksi volume minimum.</p>
   <p>Tidak membahas redistribusi tegangan dinamis setelah satu serat putus.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Model Reuss (isostress) untuk modulus transversal $E_2$</em>, subbab ini menjadi fondasi langsung untuk <em>Modulus geser dalam bidang ($G_{12}$) dan rasio Poisson ($
-u_{12}$)</em>. <em>Sumber:</em> Kaw, A. K. (2006). <em>Mechanics of Composite Materials</em> (2nd ed.). CRC Press.</p>
+  <p>Melanjutkan pembahasan <em>Model Reuss (isostress) untuk modulus transversal $E_2$</em>, subbab ini menjadi fondasi langsung untuk <em>Modulus geser dalam bidang ($G_{12}$) dan rasio Poisson ($\nu_{12}$)</em>. <em>Sumber:</em> Kaw, A. K. (2006). <em>Mechanics of Composite Materials</em> (2nd ed.). CRC Press.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira pembagian gaya antara serat dan matriks hanya ditentukan oleh fraksi volume (60:40).</p>
@@ -611,8 +609,7 @@ u_{12}$)</em>. <em>Sumber:</em> Kaw, A. K. (2006). <em>Mechanics of Composite Ma
   </details>
 
   <details>
-  <summary><h3>D. Modulus geser dalam bidang ($G_{12}$) dan rasio Poisson ($
-u_{12}$)</h3></summary>
+  <summary><h3>D. Modulus geser dalam bidang ($G_{12}$) dan rasio Poisson ($\nu_{12}$)</h3></summary>
 
   <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu melengkapi empat konstanta elastik utama satu lamina ortotropik.</p>
   <p><strong>Brief:</strong></p>
@@ -639,9 +636,7 @@ u_{12}$)</h3></summary>
   <p>Melanjutkan pembahasan <em>Fraksi beban yang ditanggung serat terhadap matriks</em>, subbab ini menjadi fondasi langsung untuk <em>Kekuatan tarik longitudinal dan fraksi volume minimum</em>. <em>Sumber:</em> Kaw, A. K. (2006). <em>Mechanics of Composite Materials</em> (2nd ed.). CRC Press.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menyama-ratakan nilai $
-u_{21} = 
-u_{12}$ seperti pada material logam isotropik.</p>
+  <p>Menyama-ratakan nilai $\nu_{21} = \nu_{12}$ seperti pada material logam isotropik.</p>
 
   </details>
 
@@ -670,8 +665,7 @@ u_{12}$ seperti pada material logam isotropik.</p>
   <p>Tidak membahas variasi kekuatan statistik Weibull antar-filamen serat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Modulus geser dalam bidang ($G_{12}$) dan rasio Poisson ($
-u_{12}$)</em>, subbab ini menjadi fondasi langsung untuk <em>Tiga mekanisme ikatan antarmuka: mekanik, kimia, elektrostatik</em>. <em>Sumber:</em> Chawla, K. K. (2012). <em>Composite Materials: Science and Engineering</em> (3rd ed.). Springer.</p>
+  <p>Melanjutkan pembahasan <em>Modulus geser dalam bidang ($G_{12}$) dan rasio Poisson ($\nu_{12}$)</em>, subbab ini menjadi fondasi langsung untuk <em>Tiga mekanisme ikatan antarmuka: mekanik, kimia, elektrostatik</em>. <em>Sumber:</em> Chawla, K. K. (2012). <em>Composite Materials: Science and Engineering</em> (3rd ed.). Springer.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengasumsikan kekuatan komposit selalu naik meski hanya diberi sedikit serat di bawah $V_{f,\text{min}}$.</p>
@@ -791,7 +785,7 @@ u_{12}$)</em>, subbab ini menjadi fondasi langsung untuk <em>Tiga mekanisme ikat
   <p>Pembaca mampu menjelaskan mengapa antarmuka sedang yang mengizinkan sedikit pull-out meningkatkan ketangguhan retak.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Landasan konsep dan notasi: Ikatan lemah menurunkan kekuatan transversal dan geser; ikatan terlalu kaku pada matriks rapuh meneruskan retak lurus mematahkan serat seketika.</li><li>Langkah analisis utama: sesuaikan kekuatan antarmuka dengan aplikasi (struktur tekan/geser butuh ikatan kuat.</li><li>Titik kendali dan verifikasi: evaluasi permukaan patahan lewat inspeksi visual/SEM.</li></ul>
+  <ul><li>Landasan konsep dan notasi: Ikatan lemah menurunkan kekuatan transversal dan geser; ikatan terlalu kaku pada matriks rapuh meneruskan retak lurus mematahkan serat seketika.</li><li>Langkah analisis utama: sesuaikan kekuatan antarmuka dengan aplikasi (struktur tekan/geser butuh ikatan kuat; impak tinggi butuh penyerapan energi defleksi retak).</li><li>Titik kendali dan verifikasi: evaluasi permukaan patahan lewat inspeksi visual/SEM.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Ikatan lemah menurunkan kekuatan transversal dan geser; ikatan terlalu kaku pada matriks rapuh meneruskan retak lurus mematahkan serat seketika.</p>
@@ -2075,7 +2069,7 @@ u_{12}$)</em>, subbab ini menjadi fondasi langsung untuk <em>Tiga mekanisme ikat
   <p>Pipa FRP DN300 bertekanan $6$ bar ($\sigma_h = PD/2t$) memakai kuat tarik izin hoop $60$ MPa. Hitung tebal dinding struktural minimumnya. <em>Kunci singkat:</em> $t = (0{,}6\times 300)/(2\times 60) = 1{,}5$ mm (ditambah lapisan barrier dalam $2{,}5$ mm $\Rightarrow$ total $\ge 4{,}0$ mm).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup perhitungan rugi gesek dan water hammer penuh (Buku 78).</p>
+  <p>Tidak mencakup perhitungan rugi gesek dan water hammer penuh (buku/rumpun mekanika fluida dan perpipaan).</p>
 
   <h4>Keterkaitan</h4>
   <p>Melanjutkan pembahasan <em>Panel arsitektural, bodi kendaraan, dan tangki ringan</em>, subbab ini menjadi fondasi langsung untuk <em>Lambung perahu nelayan dan kapal kerja FRP</em>. <em>Sumber:</em> Chawla, K. K. (2012). <em>Composite Materials: Science and Engineering</em> (3rd ed.). Springer.</p>
@@ -2358,15 +2352,11 @@ u_{12}$)</em>, subbab ini menjadi fondasi langsung untuk <em>Tiga mekanisme ikat
   <details>
   <summary><h3>A. Latihan lengkap sifat elastik lamina E-glass/epoksi</h3></summary>
 
-  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menghitung $E_1, E_2, 
-u_{12}, 
-u_{21}$, dan densitas dari sifat serat dan matriks.</p>
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menghitung $E_1, E_2, \nu_{12}, \nu_{21}$, dan densitas dari sifat serat dan matriks.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung $E_1, E_2, 
-u_{12}, 
-u_{21}$, dan densitas dari sifat serat dan matriks.</p>
+  <p>Pembaca mampu menghitung $E_1, E_2, \nu_{12}, \nu_{21}$, dan densitas dari sifat serat dan matriks.</p>
 
   <h4>Poin bahasan</h4>
   <ul><li>Landasan konsep dan notasi: Gunakan $E_1=E_f V_f + E_m V_m$, $1/E_2 = V_f/E_f + V_m/E_m$, $\nu_{12}=\nu_f V_f + \nu_m V_m$, dan $\rho_c = \rho_f V_f + \rho_m V_m$.</li><li>Langkah analisis utama: pastikan $V_f + V_m = 1$.</li><li>Titik kendali dan verifikasi: verifikasi $\nu_{21} = \nu_{12} (E_2 / E_1)$.</li></ul>
@@ -2548,7 +2538,7 @@ u_{21}$, dan densitas dari sifat serat dan matriks.</p>
   <p>Pipa air laut DN200 beroperasi pada tekanan $10$ bar ($1{,}0$ MPa). Jika kuat tarik izin hoop struktural adalah $80$ MPa, hitung tebal lapisan struktural minimumnya. <em>Kunci singkat:</em> $t_s = (1{,}0\times 200)/(2\times 80) = 1{,}25$ mm (ditambah barrier dalam $2{,}5$ mm $\Rightarrow$ total min $3{,}75$ mm).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup perancangan katup dan pompa air laut (Buku 77–78).</p>
+  <p>Tidak mencakup perancangan katup dan pompa air laut (buku/rumpun mekanika fluida dan korosi pipa).</p>
 
   <h4>Keterkaitan</h4>
   <p>Melanjutkan pembahasan <em>Latihan merancang ketebalan dan urutan tumpukan panel</em>, subbab ini menjadi fondasi langsung untuk <em>Pemilihan sudut filament winding optimal ($\pm 55^\circ$)</em>. <em>Sumber:</em> Chawla, K. K. (2012). <em>Composite Materials: Science and Engineering</em> (3rd ed.). Springer.</p>
