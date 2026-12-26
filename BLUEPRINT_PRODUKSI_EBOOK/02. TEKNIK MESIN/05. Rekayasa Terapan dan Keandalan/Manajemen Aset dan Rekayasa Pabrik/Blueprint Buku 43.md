@@ -837,7 +837,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>(1) Normalisasi <em>CAPEX</em> ketiga vendor. (2) Hitung <em>OPEX</em> tahunan dan kalikan <code>PVIFA</code>. (3) Kurangi nilai kini <em>salvage</em> dan urutkan dari terendah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada $r=10\%, n=10\text{ thn}$ (<code>PVIFA=6,1446</code>, faktor thn 10 = <code>0,3855</code>): Vendor A (<code>C_eval=300, OPEX=120, Salv=20</code>) -> <code>PVLCC = 300 + 737,4 - 7,7 = Rp1.029,7 juta</code>. Vendor B (<code>C_eval=360, OPEX=95, Salv=40</code>) -> <code>PVLCC = 360 + 583,7 - 15,4 = Rp928,3 juta</code>. Vendor B paling hemat <code>Rp101,4 juta</code> meski <em>CAPEX</em>-nya <code>Rp60 juta</code> lebih mahal. Latihan: Berapa <em>simple payback</em> atas selisih <em>CAPEX</em> Vendor B vs A? Jawaban: <code>60 / (120 - 95) = 2,4 tahun</code>.</p>
+  <p>Pada $r=10\%, n=10\text{ thn}$ (<code>PVIFA=6,1446</code>, faktor thn 10 = <code>0,3855</code>): Vendor A (<code>C_eval=300, OPEX=120, Salv=20</code>) -> <code>PVLCC = 300 + 737,4 - 7,7 = Rp1.029,7 juta</code>. Vendor B (<code>C_eval=360, OPEX=95, Salv=40</code>) -> <code>PVLCC = 360 + 583,7 - 15,4 = Rp928,3 juta</code>. Vendor C (<code>C_eval=420, OPEX=100, Salv=30</code>) -> <code>PVLCC = 420 + 614,5 - 11,6 = Rp1.022,9 juta</code>. Vendor B paling hemat <code>Rp101,4 juta</code> meski <em>CAPEX</em>-nya <code>Rp60 juta</code> lebih mahal. Latihan: Berapa <em>simple payback</em> atas selisih <em>CAPEX</em> Vendor B vs A? Jawaban: <code>60 / (120 - 95) = 2,4 tahun</code>.</p>
   <h4>Batas Cakupan</h4>
   <p>Contoh perbandingan komprehensif 3 vendor dalam satu tabel keputusan.</p>
   <h4>Keterkaitan</h4>
