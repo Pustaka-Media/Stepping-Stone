@@ -3208,7 +3208,7 @@
 <h4>Keterkaitan</h4>
 <p>Pembedaan busur dan juring mencegah tertukarnya rumus panjang busur dan luas juring pada Subbab D.</p>
 <h4>Kesalahan umum</h4>
-<p>Tali busur tidak selalu merupakan diameter. Selain itu, panjang busur tidak boleh dinyatakan dalam satuan persegi, dan luas juring tidak boleh dinyatakan dalam satuan panjang.</p>
+<p>Tali busur tidak selalu merupakan diameter. Di samping itu, panjang busur tidak boleh dinyatakan dalam satuan persegi, dan luas juring tidak boleh dinyatakan dalam satuan panjang.</p>
 </details>
 
 <details>
@@ -3478,7 +3478,7 @@
 <h4>Keterkaitan</h4>
 <p>Sifat tegak lurus memberi alasan geometris bagi penggunaan teorema Pythagoras, bukan sekadar pola hitung yang dihafalkan.</p>
 <h4>Kesalahan umum</h4>
-<p>Jangan menganggap ruas pusat ke titik luar sebagai jari-jari. Selain itu, pada persamaan Pythagoras, sisi miringnya adalah ruas dari pusat ke titik luar.</p>
+<p>Jangan menganggap ruas pusat ke titik luar sebagai jari-jari. Di samping itu, pada persamaan Pythagoras, sisi miringnya adalah ruas dari pusat ke titik luar.</p>
 </details>
 
 <details>
