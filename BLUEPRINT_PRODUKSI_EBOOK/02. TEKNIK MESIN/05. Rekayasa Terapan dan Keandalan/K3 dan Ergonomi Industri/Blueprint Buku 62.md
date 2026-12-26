@@ -44,15 +44,15 @@
   <p><strong>Catatan:</strong> Memetakan urutan kekuatan hukum dari Undang-Undang, Peraturan Pemerintah, hingga Peraturan Menteri Ketenagakerjaan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengurutkan kedudukan hukum UU No. 1/1970, PP No. 50/2012, dan Permenaker terkait P2K3 serta penilaian SMK3 [S1, S2, S4].</p>
+  <p>Pembaca mampu mengurutkan kedudukan hukum UU No. 1/1970, PP No. 50/2012, dan Permenaker terkait P2K3 serta penilaian SMK3 [S1, S2, S4, S5].</p>
   <h4>Poin bahasan</h4>
   <p>Di Indonesia, kewajiban hukum K3 tersusun hierarkis: <strong>UU No. 1 Tahun 1970</strong> tentang Keselamatan Kerja sebagai payung utama [S1]; <strong>PP No. 50 Tahun 2012</strong> yang menjabarkan penerapan dan penilaian SMK3 [S2]; serta peraturan teknis menteri seperti <strong>Permenaker No. 26 Tahun 2014</strong> (penyelenggaraan penilaian penerapan SMK3) dan <strong>Permenaker No. 13 Tahun 2025</strong> tentang P2K3 yang mencabut PER.04/MEN/1987 [S5].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Regulasi wajib (<em>mandatory</em>): aturan hukum pemerintah yang wajib dipatuhi dan memiliki sanksi hukum; Standar sukarela (<em>voluntary</em>): standar internasional seperti ISO 45001:2018 yang diadopsi secara bisnis.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan kepatuhan: Undang-Undang (UU No. 1/1970) → Peraturan Pemerintah (PP No. 50/2012) → Permenaker Teknis (misal Permenaker 26/2014 &amp; Permenaker 13/2025) → Kebijakan Internal Perusahaan [S1, S2, S4].</p>
+  <p>Urutan kepatuhan: Undang-Undang (UU No. 1/1970) → Peraturan Pemerintah (PP No. 50/2012) → Permenaker Teknis (misal Permenaker 26/2014 &amp; Permenaker 13/2025) → Kebijakan Internal Perusahaan [S1, S2, S4, S5].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Ketika sebuah perusahaan hanya mengadopsi ISO 45001:2018 namun belum membentuk P2K3 sesuai ketentuan hukum Indonesia terbaru (Permenaker 13/2025), perusahaan tersebut tetap melanggar kewajiban regulasi nasional [S3, S4]. Latihan: sebutkan peraturan menteri terbaru yang mencabut PER.04/MEN/1987 tentang P2K3.</p>
+  <p>Ketika sebuah perusahaan hanya mengadopsi ISO 45001:2018 namun belum membentuk P2K3 sesuai ketentuan hukum Indonesia terbaru (Permenaker 13/2025), perusahaan tersebut tetap melanggar kewajiban regulasi nasional [S3, S5]. Latihan: sebutkan peraturan menteri terbaru yang mencabut PER.04/MEN/1987 tentang P2K3.</p>
   <h4>Batas Cakupan</h4>
   <p>Gambaran umum regulasi nasional K3 Indonesia (status per pembaruan 2025/2026); tidak membahas hukum pidana atau litigasi kasus spesifik.</p>
   <h4>Keterkaitan</h4>
@@ -238,7 +238,7 @@
   <p><strong>Catatan:</strong> Membahas kekuatan prinsip UU No. 1/1970 yang tetap relevan sekaligus perlunya dukungan peraturan turunan mutakhir.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan mengapa perusahaan modern tetap membutuhkan peraturan turunan seperti PP No. 50/2012 dan Permenaker terbaru di atas UU No. 1/1970 [S1, S2, S4].</p>
+  <p>Pembaca mampu menjelaskan mengapa perusahaan modern tetap membutuhkan peraturan turunan seperti PP No. 50/2012 dan Permenaker terbaru di atas UU No. 1/1970 [S1, S2, S4, S5].</p>
   <h4>Poin bahasan</h4>
   <p>Meski diterbitkan tahun 1970, prinsip pencegahan dan hak pekerja dalam UU No. 1/1970 tetap menjadi fondasi hukum kokoh [S1]. Namun perkembangan otomasi, bahan kimia baru, kesehatan mental kerja, dan pola kerja fleksibel membuat perusahaan wajib memadukannya dengan regulasi turunan modern serta ISO 45001:2018 [S2–S4].</p>
   <h4>Definisi &amp; notasi</h4>
@@ -678,15 +678,15 @@
   <p><strong>Catatan:</strong> Menjembatani syarat partisipasi pekerja ISO 45001 dengan lembaga resmi P2K3 di Indonesia.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan bagaimana rapat P2K3 yang aktif langsung memenuhi sebagian besar bukti Klausul 5.4 ISO 45001 [S3, S4].</p>
+  <p>Pembaca mampu menjelaskan bagaimana rapat P2K3 yang aktif langsung memenuhi sebagian besar bukti Klausul 5.4 ISO 45001 [S3, S5].</p>
   <h4>Poin bahasan</h4>
   <p>Di Indonesia, <strong>Panitia Pembina K3 (P2K3)</strong> yang memadukan unsur pengusaha/pengurus dan perwakilan pekerja (kini diatur oleh Permenaker No. 13/2025) adalah wadah ideal untuk menyalurkan konsultasi, partisipasi pekerja, serta pemantauan rekomendasi perbaikan secara resmi [S3, S4].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>P2K3: badan pembantu di tempat kerja sebagai wadah kerja sama antara pengusaha dan pekerja untuk mengembangkan kerja sama saling pengertian dan partisipasi efektif di bidang K3 [S4].</p>
+  <p>P2K3: badan pembantu di tempat kerja sebagai wadah kerja sama antara pengusaha dan pekerja untuk mengembangkan kerja sama saling pengertian dan partisipasi efektif di bidang K3 [S5].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bukti ganda efisien: notulen rapat P2K3 bulanan yang memuat bahasan risiko, laporan bahaya pekerja, dan tindak lanjut pimpinan langsung menjadi bukti kuat bagi audit SMK3 <em>sekaligus</em> ISO 45001 [S2–S4].</p>
+  <p>Bukti ganda efisien: notulen rapat P2K3 bulanan yang memuat bahasan risiko, laporan bahaya pekerja, dan tindak lanjut pimpinan langsung menjadi bukti kuat bagi audit SMK3 <em>sekaligus</em> ISO 45001 [S2, S3, S5].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Ketika rapat P2K3 dihadiri langsung ketua (pimpinan puncak) dan perwakilan operator dengan daftar aksi terpantau, P2K3 berhenti menjadi rapat formalitas dan berubah menjadi mesin penggerak K3 [S3, S4]. Latihan: sebutkan satu tanda bahwa rapat P2K3 di suatu pabrik masih berjalan pasif.</p>
+  <p>Ketika rapat P2K3 dihadiri langsung ketua (pimpinan puncak) dan perwakilan operator dengan daftar aksi terpantau, P2K3 berhenti menjadi rapat formalitas dan berubah menjadi mesin penggerak K3 [S3, S5]. Latihan: sebutkan satu tanda bahwa rapat P2K3 di suatu pabrik masih berjalan pasif.</p>
   <h4>Batas Cakupan</h4>
   <p>Ringkasan pengantar P2K3; tata cara pembentukan &amp; pelaporan lengkap dibahas pada Bab 10.</p>
   <h4>Keterkaitan</h4>
@@ -748,13 +748,13 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menjelaskan dua syarat agar daftar peraturan K3 (<em>legal register</em>) tetap hidup dan berguna [S2, S3].</p>
   <h4>Poin bahasan</h4>
-  <p>Perusahaan wajib mengidentifikasi, memperbarui, dan menilai kepatuhannya terhadap seluruh regulasi relevan (misal UU 1/1970, PP 50/2012, Permenaker 5/2018, Permenaker 13/2025) [S1–S4]. Dari sana diturunkan tujuan K3 yang terukur, dipantau, dan dikomunikasikan [S3].</p>
+  <p>Perusahaan wajib mengidentifikasi, memperbarui, dan menilai kepatuhannya terhadap seluruh regulasi relevan (misal UU 1/1970, PP 50/2012, Permenaker 5/2018, Permenaker 13/2025) [S1, S2, S5, S6]. Dari sana diturunkan tujuan K3 yang terukur, dipantau, dan dikomunikasikan [S3].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Legal register: daftar terkelola seluruh peraturan pemerintah, izin alat, dan syarat K3 lain yang berlaku bagi perusahaan.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Format cek kepatuhan: Nomor Aturan → Pasal Relevan → Bukti Penerapan Aktual → Status (Patuh / Belum Patuh + Rencana Aksi) [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Memiliki daftar peraturan tebal yang masih mencantumkan Permenaker PER.04/MEN/1987 tanpa memperbaruinya ke Permenaker 13/2025 adalah bukti daftar hukum tidak dipelihara [S4]. Latihan: sebutkan satu kewajiban hukum yang paling sering berubah dan wajib dievaluasi ulang berkala (misal masa berlaku riksa uji alat berat/boiler).</p>
+  <p>Memiliki daftar peraturan tebal yang masih mencantumkan Permenaker PER.04/MEN/1987 tanpa memperbaruinya ke Permenaker 13/2025 adalah bukti daftar hukum tidak dipelihara [S5]. Latihan: sebutkan satu kewajiban hukum yang paling sering berubah dan wajib dievaluasi ulang berkala (misal masa berlaku riksa uji alat berat/boiler).</p>
   <h4>Batas Cakupan</h4>
   <p>Tata kelola regulasi tingkat sistem manajemen.</p>
   <h4>Keterkaitan</h4>
@@ -945,7 +945,7 @@
   <p><strong>Catatan:</strong> Menyajikan panduan cepat agar satu kumpulan bukti dokumen sekaligus menjawab kedua audit K3.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mencocokkan persyaratan kunci PP No. 50/2012 (P2K3, 12 elemen, sertifikasi Kemnaker) ke klausul padanan ISO 45001:2018 [S2–S4].</p>
+  <p>Pembaca mampu mencocokkan persyaratan kunci PP No. 50/2012 (P2K3, 12 elemen, sertifikasi Kemnaker) ke klausul padanan ISO 45001:2018 [S2–S5].</p>
   <h4>Poin bahasan</h4>
   <p>Gunakan matriks persilangan tunggal: Kebijakan K3 (Elemen 1 PP 50 ↔ K5.2 ISO), Perencanaan/HIRARC (Prinsip 2 ↔ K6.1), Partisipasi/P2K3 (PP 50 &amp; Permenaker 13/2025 ↔ K5.4), Pengendalian Dokumen (Elemen 4 ↔ K7.5), Pembelian/Kontraktor (Elemen 5 ↔ K8.1.4), Audit Internal (Elemen 11 ↔ K9.2), dan Tinjauan Manajemen (Prinsip 5 ↔ K9.3) [S2–S4].</p>
   <h4>Definisi &amp; notasi</h4>
@@ -1034,15 +1034,15 @@
   <p><strong>Catatan:</strong> Menyoroti pembaruan penting di Indonesia: pencabutan PER.04/MEN/1987 oleh Permenaker No. 13 Tahun 2025 tentang P2K3.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan kedudukan hukum P2K3 dan status terbaru PER.04/MEN/1987 yang dicabut oleh Permenaker No. 13/2025 [S1, S4].</p>
+  <p>Pembaca mampu menjelaskan kedudukan hukum P2K3 dan status terbaru PER.04/MEN/1987 yang dicabut oleh Permenaker No. 13/2025 [S1, S5].</p>
   <h4>Poin bahasan</h4>
   <p>Pembentukan <strong>P2K3</strong> berakar pada Pasal 10 UU No. 1/1970 [S1]. Di tingkat peraturan menteri, <strong>Permenaker No. 13 Tahun 2025</strong> resmi menggantikan (mencabut) <strong>Permenaker No. PER.04/MEN/1987</strong> dalam mengatur pembentukan, susunan, dan keanggotaan P2K3 [S5].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>P2K3: wadah kerja sama pengusaha/pengurus dan pekerja/buruh untuk mengembangkan kerja sama saling pengertian dan partisipasi efektif dalam bidang K3 [S4].</p>
+  <p>P2K3: wadah kerja sama pengusaha/pengurus dan pekerja/buruh untuk mengembangkan kerja sama saling pengertian dan partisipasi efektif dalam bidang K3 [S5].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan verifikasi hukum: selalu periksa status regulasi di JDIH Kemnaker/BPK sebelum menyusun SK P2K3 baru agar merujuk regulasi aktif (`Permenaker 13/2025`, bukan aturan lama yang sudah dicabut) [S4].</p>
+  <p>Aturan verifikasi hukum: selalu periksa status regulasi di JDIH Kemnaker/BPK sebelum menyusun SK P2K3 baru agar merujuk regulasi aktif (`Permenaker 13/2025`, bukan aturan lama yang sudah dicabut) [S5].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Banyak perusahaan masih melampirkan rujukan `PER.04/MEN/1987` di dalam dokumen manual K3 mereka — memperbaruinya ke `Permenaker No. 13 Tahun 2025` menunjukkan daftar regulasi perusahaan benar-benar hidup [S4]. Latihan: sebutkan nomor peraturan yang resmi mengatur P2K3 saat ini.</p>
+  <p>Banyak perusahaan masih melampirkan rujukan `PER.04/MEN/1987` di dalam dokumen manual K3 mereka — memperbaruinya ke `Permenaker No. 13 Tahun 2025` menunjukkan daftar regulasi perusahaan benar-benar hidup [S5]. Latihan: sebutkan nomor peraturan yang resmi mengatur P2K3 saat ini.</p>
   <h4>Batas Cakupan</h4>
   <p>Ringkasan kedudukan regulasi terkini; rincian administratif pengesahan daerah mengikuti ketentuan Dinas Ketenagakerjaan provinsi/kota setempat.</p>
   <h4>Keterkaitan</h4>
@@ -1055,13 +1055,13 @@
   <p><strong>Catatan:</strong> Menjelaskan komposisi berimbang antara unsur pengusaha/pengurus dan perwakilan pekerja/buruh.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyebutkan susunan inti P2K3 (ketua, sekretaris, anggota) serta peran unsur pengusaha dan pekerja [S4].</p>
+  <p>Pembaca mampu menyebutkan susunan inti P2K3 (ketua, sekretaris, anggota) serta peran unsur pengusaha dan pekerja [S5].</p>
   <h4>Poin bahasan</h4>
-  <p>Sesuai ketentuan terbaru, P2K3 terdiri atas unsur <strong>pengusaha/pengurus</strong> dan unsur <strong>pekerja/buruh</strong> dengan susunan pengurus mencakup <strong>ketua</strong>, <strong>sekretaris</strong>, dan <strong>anggota</strong> [S4]. Secara praktik baik, ketua berasal dari pimpinan puncak/manajer tertinggi di tempat kerja dan sekretaris diemban oleh Ahli K3 Umum yang kompeten [S2, S4].</p>
+  <p>Sesuai ketentuan terbaru, P2K3 terdiri atas unsur <strong>pengusaha/pengurus</strong> dan unsur <strong>pekerja/buruh</strong> dengan susunan pengurus mencakup <strong>ketua</strong>, <strong>sekretaris</strong>, dan <strong>anggota</strong> [S5]. Secara praktik baik, ketua berasal dari pimpinan puncak/manajer tertinggi di tempat kerja dan sekretaris diemban oleh Ahli K3 Umum yang kompeten [S2, S4].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Ahli K3 Umum: tenaga teknis berkeahlian khusus dari luar atau dalam perusahaan yang ditunjuk untuk membantu penyelenggaraan K3.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Cek struktur sehat: Ketua memiliki wewenang memutuskan anggaran/penghentian kerja; Sekretaris mengoordinasikan teknis &amp; administrasi K3; Anggota mewakili lintas departemen dan shift kerja pekerja [S4].</p>
+  <p>Cek struktur sehat: Ketua memiliki wewenang memutuskan anggaran/penghentian kerja; Sekretaris mengoordinasikan teknis &amp; administrasi K3; Anggota mewakili lintas departemen dan shift kerja pekerja [S5].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Jika ketua P2K3 dijabat oleh staf junior tanpa wewenang anggaran, setiap rekomendasi pengamanan mesin hanya mengendap di notulen rapat tanpa pernah terealisasi [S2]. Latihan: mengapa anggota P2K3 sebaiknya mencakup perwakilan operator dari lini produksi berisiko tinggi?</p>
   <h4>Batas Cakupan</h4>
@@ -1076,7 +1076,7 @@
   <p><strong>Catatan:</strong> Mengubah rapat P2K3 bulanan dari kegiatan formalitas menjadi forum pemecahan masalah bahaya kerja nyata.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyusun lima agenda tetap rapat P2K3 bulanan berdurasi 60 menit [S2, S4].</p>
+  <p>Pembaca mampu menyusun lima agenda tetap rapat P2K3 bulanan berdurasi 60 menit [S2, S5].</p>
   <h4>Poin bahasan</h4>
   <p>Agenda efektif: (1) tinjauan tindak lanjut notulen bulan lalu, (2) statistik insiden/near-miss dan laporan bahaya pekerja, (3) hasil inspeksi area &amp; temuan pengujian lingkungan kerja, (4) status izin alat/kompetensi/rencana K3, dan (5) saran perbaikan dari wakil pekerja [S2, S4].</p>
   <h4>Definisi &amp; notasi</h4>
@@ -1097,13 +1097,13 @@
   <p><strong>Catatan:</strong> Menjelaskan pentingnya arsip notulen, daftar hadir, dan pelaporan triwulanan ke instansi ketenagakerjaan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyebutkan empat bukti dokumenter P2K3 yang paling sering diperiksa saat audit SMK3 [S2, S4].</p>
+  <p>Pembaca mampu menyebutkan empat bukti dokumenter P2K3 yang paling sering diperiksa saat audit SMK3 [S2, S5].</p>
   <h4>Poin bahasan</h4>
   <p>Bukti kunci yang lazim diperiksa auditor: (1) SK pembentukan dan pengesahan P2K3 aktif, (2) sertifikat penunjukan Ahli K3 Umum yang masih berlaku, (3) notulen rapat bulanan lengkap dengan daftar hadir dan status tindak lanjut, serta (4) bukti penyampaian laporan kegiatan P2K3 berkala (triwulanan) ke dinas ketenagakerjaan setempat [S2, S4].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Pelaporan berkala P2K3: laporan tertulis pencapaian program dan kecelakaan kerja yang dikirim sesuai ketentuan regulasi daerah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Checklist arsip audit: SK Aktif + Lisensi AK3U + 12 Notulen/Daftar Hadir + Bukti Tanda Terima Laporan Triwulanan [S2, S4].</p>
+  <p>Checklist arsip audit: SK Aktif + Lisensi AK3U + 12 Notulen/Daftar Hadir + Bukti Tanda Terima Laporan Triwulanan [S2, S5].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Tanda terima pengiriman laporan P2K3 yang rapi membuktikan kepatuhan aktif sekaligus menghindarkan perusahaan dari temuan Mayor pada audit eksternal [S2]. Latihan: mengapa masa berlaku SKP Ahli K3 Umum wajib dipantau minimal 90 hari sebelum kedaluwarsa?</p>
   <h4>Batas Cakupan</h4>
@@ -1694,13 +1694,13 @@
   <p><strong>Catatan:</strong> Membangun dukungan puncak, mengukur kesenjangan terhadap regulasi, dan mengaktifkan struktur organisasi K3 resmi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu merinci empat capaian wajib Kuartal 1 pada proyek penerapan SMK3 dan ISO 45001 [S2–S4].</p>
+  <p>Pembaca mampu merinci empat capaian wajib Kuartal 1 pada proyek penerapan SMK3 dan ISO 45001 [S2–S5].</p>
   <h4>Poin bahasan</h4>
   <p>Langkah awal 3 bulan pertama: (1) lakukan <strong>Initial Review / Gap Analysis</strong> terhadap PP No. 50/2012 (kategori 64/122/166) dan ISO 45001:2018, (2) tetapkan &amp; tandatangani Kebijakan K3 bersama puncak manajemen, (3) bentuk atau perbarui SK <strong>P2K3</strong> sesuai Permenaker No. 13/2025, dan (4) susun <em>Legal Register</em> aktif [S2–S4].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Gap analysis: perbandingan jujur kondisi K3 aktual perusahaan hari ini terhadap setiap persyaratan regulasi dan standar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Keluaran Q1: Laporan Gap Analysis + Kebijakan K3 Sah + SK P2K3 Terkini + Legal Register Awal + Rencana Anggaran Q2–Q4 [S2, S4].</p>
+  <p>Keluaran Q1: Laporan Gap Analysis + Kebijakan K3 Sah + SK P2K3 Terkini + Legal Register Awal + Rencana Anggaran Q2–Q4 [S2, S5].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Gap analysis jujur di awal langsung memetakan mana risiko kritis nyawa yang harus diperbaiki segera minggu ini — bahkan sebelum menulis prosedur tambahan [S2]. Latihan: sebutkan satu alasan mengapa dukungan direksi wajib diamankan di Bulan 1 sebelum tim mulai bekerja.</p>
   <h4>Batas Cakupan</h4>
@@ -1736,7 +1736,7 @@
   <p><strong>Catatan:</strong> Menjalankan seluruh sistem agar menghasilkan bukti rekaman operasional nyata minimal 3 bulan sebelum diaudit.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyebutkan empat bukti operasional penting yang wajib terkumpul selama Kuartal 3 [S2–S4].</p>
+  <p>Pembaca mampu menyebutkan empat bukti operasional penting yang wajib terkumpul selama Kuartal 3 [S2–S5].</p>
   <h4>Poin bahasan</h4>
   <p>Di Kuartal 3, fokus beralih ke <strong>pembuktian lapangan nyata</strong>: jalankan riksa uji alat wajib &amp; uji lingkungan kerja (bising/debu/cahaya), lengkapi jadwal MCU pekerja, adakan rapat P2K3 rutin beraksi nyata, lakukan simulasi tanggap darurat (<em>fire/evacuation drill</em>), dan kumpulkan rekaman PTW/inspeksi aktif [S2–S4].</p>
   <h4>Definisi &amp; notasi</h4>
@@ -1757,7 +1757,7 @@
   <p><strong>Catatan:</strong> Menguji kesiapan akhir lewat audit internal mandiri, memperbaiki temuan, dan mengikuti audit sertifikasi resmi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengurutkan empat langkah penutup Kuartal 4 sebelum mengundang lembaga audit eksternal [S2–S4].</p>
+  <p>Pembaca mampu mengurutkan empat langkah penutup Kuartal 4 sebelum mengundang lembaga audit eksternal [S2–S5].</p>
   <h4>Poin bahasan</h4>
   <p>Urutan akhir: (1) laksanakan <strong>Audit Internal</strong> penuh oleh tim independen, (2) tutup seluruh temuan mayor/kritis internal dan verifikasi di lapangan, (3) gelar rapat <strong>Tinjauan Manajemen Puncak</strong> berbasis data 9–12 bulan, dan (4) jalani <strong>Audit Eksternal Sertifikasi</strong> SMK3 dan/atau ISO 45001 [S2–S4].</p>
   <h4>Definisi &amp; notasi</h4>
@@ -1867,9 +1867,9 @@
   <p><strong>Catatan:</strong> Melatih penyusunan respons tindakan korektif lengkap berbasis akar masalah dan bukti objektif.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyusun rencana koreksi segera, akar masalah, dan tindakan sistemik untuk temuan izin riksa uji forklift kedaluwarsa [S2–S4].</p>
+  <p>Pembaca mampu menyusun rencana koreksi segera, akar masalah, dan tindakan sistemik untuk temuan izin riksa uji forklift kedaluwarsa [S2–S5].</p>
   <h4>Poin bahasan</h4>
-  <p>Skenario: auditor menemukan 1 dari 4 forklift pabrik memiliki izin riksa uji yang sudah kedaluwarsa 2 bulan, dan notulen rapat P2K3 hanya dibuat 2 kali dalam 6 bulan terakhir [S2, S4].</p>
+  <p>Skenario: auditor menemukan 1 dari 4 forklift pabrik memiliki izin riksa uji yang sudah kedaluwarsa 2 bulan, dan notulen rapat P2K3 hanya dibuat 2 kali dalam 6 bulan terakhir [S2, S5].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Format respons CAPA: Koreksi Segera → Akar Masalah → Tindakan Sistemik → Bukti Penutupan.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1888,7 +1888,7 @@
   <p><strong>Catatan:</strong> Menyediakan alat cek ringkas bagi koordinator K3 baru sebelum hari audit perdana.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memverifikasi 6 pos kesiapan utama perusahaan menjelang audit SMK3 atau ISO 45001 [S2–S4].</p>
+  <p>Pembaca mampu memverifikasi 6 pos kesiapan utama perusahaan menjelang audit SMK3 atau ISO 45001 [S2–S5].</p>
   <h4>Poin bahasan</h4>
   <p>Enam pos cek cepat: (1) Kebijakan K3 bertanda tangan puncak &amp; dipahami pekerja, (2) SK P2K3 aktif sesuai Permenaker 13/2025 + bukti rapat &amp; laporan, (3) HIRARC mutakhir melibatkan operator, (4) izin riksa uji &amp; SIO masih berlaku + SDS berbahasa Indonesia, (5) jalur evakuasi, APAR, P3K, PTW &amp; LOTO siap pakai, dan (6) audit internal + tinjauan manajemen telah terlaksana [S2–S4].</p>
   <h4>Definisi &amp; notasi</h4>
@@ -1914,9 +1914,9 @@
   <p><strong>Catatan:</strong> Mengikat seluruh 17 bab sebelumnya dalam satu kesatuan utuh antara kepatuhan hukum nasional, kerangka PDCA global, dan budaya manusia.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan hubungan saling menguatkan antara UU No. 1/1970, PP No. 50/2012, Permenaker terbaru, ISO 45001:2018, dan budaya K3 [S1–S4].</p>
+  <p>Pembaca mampu menjelaskan hubungan saling menguatkan antara UU No. 1/1970, PP No. 50/2012, Permenaker terbaru, ISO 45001:2018, dan budaya K3 [S1–S5].</p>
   <h4>Poin bahasan</h4>
-  <p>Sistem K3 yang tangguh di Indonesia berdiri di atas tiga kaki yang seimbang: <strong>kepatuhan hukum nasional</strong> (UU 1/1970, PP 50/2012 dengan 64/122/166 kriteria, Permenaker 26/2014 &amp; Permenaker 13/2025), <strong>kerangka manajemen internasional PDCA</strong> (ISO 45001:2018 Klausul 4–10), serta <strong>kepemimpinan puncak dan partisipasi nyata pekerja</strong> [S1–S4].</p>
+  <p>Sistem K3 yang tangguh di Indonesia berdiri di atas tiga kaki yang seimbang: <strong>kepatuhan hukum nasional</strong> (UU 1/1970, PP 50/2012 dengan 64/122/166 kriteria, Permenaker 26/2014 &amp; Permenaker 13/2025), <strong>kerangka manajemen internasional PDCA</strong> (ISO 45001:2018 Klausul 4–10), serta <strong>kepemimpinan puncak dan partisipasi nyata pekerja</strong> [S1–S5].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Keseimbangan tiga kaki: Regulasi + Sistem PDCA + Budaya Manusia.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1935,7 +1935,7 @@
   <p><strong>Catatan:</strong> Memetakan secara tegas arah pendalaman bagi pembaca yang membutuhkan topik khusus di luar fondasi sistem manajemen K3.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyebutkan tiga buku/bidang lanjutan sesuai batas cakupan Buku 62.</p>
+  <p>Pembaca mampu menyebutkan tiga buku/bidang lanjutan sesuai batas cakupan Buku 62 [S2, S3].</p>
   <h4>Poin bahasan</h4>
   <p>Setelah fondasi sistem manajemen K3 di Buku 62 kuat, pendalaman khusus diarahkan ke: <strong>Buku 66–68 (Rekayasa Terapan dan Keandalan)</strong> untuk ergonomi, postur kerja, dan beban kerja fisik/kognitif; <strong>Bidang 10 (Teknik Sipil)</strong> untuk SMK3 khusus proyek konstruksi; serta <strong>Bidang 09 (Ilmu Lingkungan)</strong> untuk sistem manajemen lingkungan <strong>ISO 14001</strong> secara penuh [S2, S3].</p>
   <h4>Definisi &amp; notasi</h4>
@@ -1956,15 +1956,15 @@
   <p><strong>Catatan:</strong> Menekankan kejujuran data, kepentingan keselamatan jiwa di atas segalanya, dan kewajiban memantau regulasi terbaru pemerintah.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan dua komitmen etika utama praktisi K3 (kejujuran pelaporan dan pemutakhiran status regulasi aktif) [S1–S4].</p>
+  <p>Pembaca mampu menjelaskan dua komitmen etika utama praktisi K3 (kejujuran pelaporan dan pemutakhiran status regulasi aktif) [S1–S5].</p>
   <h4>Poin bahasan</h4>
-  <p>Praktisi K3 memikul tanggung jawab moral menjaga nyawa sesama pekerja. Hal ini menuntut <strong>integritas mutlak</strong> (tidak memalsukan notulen P2K3, izin alat, atau statistik kecelakaan) serta <strong>kewajiban belajar terus-menerus</strong> memantau pencabutan dan penerbitan regulasi baru melalui kanal resmi pemerintah (seperti JDIH Kemnaker/BPK) [S4].</p>
+  <p>Praktisi K3 memikul tanggung jawab moral menjaga nyawa sesama pekerja. Hal ini menuntut <strong>integritas mutlak</strong> (tidak memalsukan notulen P2K3, izin alat, atau statistik kecelakaan) serta <strong>kewajiban belajar terus-menerus</strong> memantau pencabutan dan penerbitan regulasi baru melalui kanal resmi pemerintah (seperti JDIH Kemnaker/BPK) [S5].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Integritas K3: keberanian menyampaikan fakta bahaya apa adanya meski berpotensi menunda target produksi sesaat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kebiasaan 6 bulan sekali: buka JDIH BPK/Kemnaker → periksa apakah ada Permenaker baru yang mencabut aturan di Legal Register → perbarui dokumen dan sosialisasikan ke P2K3 [S4].</p>
+  <p>Kebiasaan 6 bulan sekali: buka JDIH BPK/Kemnaker → periksa apakah ada Permenaker baru yang mencabut aturan di Legal Register → perbarui dokumen dan sosialisasikan ke P2K3 [S5].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh nyata manfaat memantau regulasi resmi adalah tertangkapnya <strong>Permenaker No. 13 Tahun 2025</strong> yang resmi mencabut <strong>PER.04/MEN/1987</strong> tentang P2K3 [S4]. Latihan: sebutkan mengapa menyembunyikan data bahaya demi menyenangkan atasan adalah tindakan paling berisiko bagi karier dan nyawa pekerja.</p>
+  <p>Contoh nyata manfaat memantau regulasi resmi adalah tertangkapnya <strong>Permenaker No. 13 Tahun 2025</strong> yang resmi mencabut <strong>PER.04/MEN/1987</strong> tentang P2K3 [S5]. Latihan: sebutkan mengapa menyembunyikan data bahaya demi menyenangkan atasan adalah tindakan paling berisiko bagi karier dan nyawa pekerja.</p>
   <h4>Batas Cakupan</h4>
   <p>Prinsip etika profesi umum.</p>
   <h4>Keterkaitan</h4>
@@ -1977,13 +1977,13 @@
   <p><strong>Catatan:</strong> Mengajak pembaca mengambil langkah pertama yang konkret dalam 14–30 hari ke depan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu merumuskan tiga aksi awal sederhana untuk memperkuat fondasi K3 di unit kerjanya [S2–S4].</p>
+  <p>Pembaca mampu merumuskan tiga aksi awal sederhana untuk memperkuat fondasi K3 di unit kerjanya [S2–S5].</p>
   <h4>Poin bahasan</h4>
-  <p>Mulai dari tiga langkah ringan: (1) periksa apakah SK <strong>P2K3</strong> dan <em>Legal Register</em> sudah merujuk <strong>Permenaker No. 13/2025</strong> dan aturan aktif terbaru, (2) lakukan 1 kali jalan keliling lapangan bersama perwakilan operator untuk mengidentifikasi 3 bahaya fisik terbesar, dan (3) periksa masa berlaku seluruh izin riksa uji alat kritis dan APAR di area Anda [S2–S4].</p>
+  <p>Mulai dari tiga langkah ringan: (1) periksa apakah SK <strong>P2K3</strong> dan <em>Legal Register</em> sudah merujuk <strong>Permenaker No. 13/2025</strong> dan aturan aktif terbaru, (2) lakukan 1 kali jalan keliling lapangan bersama perwakilan operator untuk mengidentifikasi 3 bahaya fisik terbesar, dan (3) periksa masa berlaku seluruh izin riksa uji alat kritis dan APAR di area Anda [S2–S5].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>First-step action plan: jembatan langsung dari teori buku ke tindakan penyelamatan nyata.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Target 30 hari: Cek Status Hukum (P2K3/Legal Register) → 1 Safety Walk Partisipatif → Audit Cepat Izin Alat &amp; APAR [S2–S4].</p>
+  <p>Target 30 hari: Cek Status Hukum (P2K3/Legal Register) → 1 Safety Walk Partisipatif → Audit Cepat Izin Alat &amp; APAR [S2–S5].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Satu kunjungan lapangan jujur bersama operator sering kali menemukan perbaikan berbiaya sangat kecil (seperti merapikan jalur kabel atau mengganti label botol kimia) yang langsung mengurangi risiko cedera hari itu juga [S2]. Latihan: jadwalkan tanggal pasti untuk 1 sesi <em>safety walk</em> pertama Anda minggu depan.</p>
   <h4>Batas Cakupan</h4>
@@ -1998,15 +1998,15 @@
   <p><strong>Catatan:</strong> Menutup Buku 62 dengan daftar lengkap dasar hukum Indonesia dan standar internasional terverifikasi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menelusuri kembali setiap angka kriteria, pita skor, klausul PDCA, dan status pencabutan regulasi ke sumber resminya [S1–S4].</p>
+  <p>Pembaca mampu menelusuri kembali setiap angka kriteria, pita skor, klausul PDCA, dan status pencabutan regulasi ke sumber resminya [S1–S6].</p>
   <h4>Poin bahasan</h4>
-  <p>Seluruh isi cetak biru ini mengacu pada empat sumber resmi terverifikasi: <strong>UU No. 1 Tahun 1970</strong> tentang Keselamatan Kerja [S1], <strong>PP No. 50 Tahun 2012</strong> tentang Penerapan SMK3 (termasuk 64/122/166 kriteria) [S2], <strong>ISO 45001:2018</strong> (<em>Occupational health and safety management systems — Requirements with guidance for use</em>) [S3], serta regulasi pelaksana aktif <strong>Permenaker No. 26 Tahun 2014</strong> (pita skor 0–59%, 60–84%, 85–100% dan penghargaan) dan <strong>Permenaker No. 13 Tahun 2025</strong> tentang P2K3 (mencabut PER.04/MEN/1987) [S5].</p>
+  <p>Seluruh isi cetak biru ini mengacu pada enam sumber resmi terverifikasi: <strong>UU No. 1 Tahun 1970</strong> tentang Keselamatan Kerja [S1], <strong>PP No. 50 Tahun 2012</strong> tentang Penerapan SMK3 (termasuk 64/122/166 kriteria) [S2], <strong>ISO 45001:2018</strong> (<em>Occupational health and safety management systems — Requirements with guidance for use</em>) [S3], <strong>Permenaker No. 26 Tahun 2014</strong> (pita skor 0–59%, 60–84%, 85–100% dan penghargaan) [S4], <strong>Permenaker No. 13 Tahun 2025</strong> tentang P2K3 (mencabut PER.04/MEN/1987) [S5], serta <strong>Permenaker No. 5 Tahun 2018</strong> tentang K3 Lingkungan Kerja [S6].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Rujukan resmi terverifikasi: dokumen hukum negara Republik Indonesia dan standar internasional ISO.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Jalur penelusuran: Payung hukum umum → [S1]; Prinsip &amp; kriteria SMK3 → [S2]; Klausul 4–10 PDCA → [S3]; Pita skor penilaian &amp; aturan P2K3 terkini → [S4].</p>
+  <p>Jalur penelusuran: Payung hukum umum → [S1]; Prinsip &amp; kriteria SMK3 → [S2]; Klausul 4–10 PDCA → [S3]; Pita skor penilaian SMK3 → [S4]; aturan P2K3 terkini → [S5]; ambang batas lingkungan kerja → [S6].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebelum menerbitkan naskah buku jadi atau memulai proyek audit eksternal, selalu cocokkan teks pasal terbaru langsung di situs resmi `peraturan.bpk.go.id` / JDIH Kemnaker untuk memastikan tidak ada peraturan revisi lanjutan setelah 2025/2026 [S4]. Latihan: verifikasi satu tautan resmi JDIH untuk Permenaker No. 13 Tahun 2025.</p>
+  <p>Sebelum menerbitkan naskah buku jadi atau memulai proyek audit eksternal, selalu cocokkan teks pasal terbaru langsung di situs resmi `peraturan.bpk.go.id` / JDIH Kemnaker untuk memastikan tidak ada peraturan revisi lanjutan setelah 2025/2026 [S4, S5]. Latihan: verifikasi satu tautan resmi JDIH untuk Permenaker No. 13 Tahun 2025.</p>
   <h4>Batas Cakupan</h4>
   <p>Daftar rujukan inti cetak biru; pembaruan regulasi lanjutan di masa depan wajib dicek ulang pada saat produksi naskah.</p>
   <h4>Keterkaitan</h4>
