@@ -966,7 +966,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Rancang kepala statis ($z_{\text{head}}$) tangki kondensat cukup di atas centerline pompa (umumnya $\ge 2$ m untuk suhu dekat titik didih) dan jaga suhu tangki di bawah batas kavitasi desain atau gunakan pompa berpenggerak uap/mekanis bila suhu melebihi 98 °C.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk air kondensat pada 95 °C ($P_v = 84{,}5\text{ kPa abs}$, $\rho = 961{,}9\text{ kg/m}^3$) dalam tangki atmosfer ($P_{\text{tank}} = 101{,}3\text{ kPa abs}$), suku tekanan hanya memberi $(101{,}3 - 84{,}5) \times 1.000 / (961{,}9 \times 9{,}81) = 1{,}78\text{ m}$ head. Dengan tinggi elevasi 2,0 m dan rugi friksi 0,5 m, $\text{NPSH}_a = 3{,}28\text{ m}$. Latihan: hitung penurunan $\text{NPSH}_a$ jika suhu naik menjadi 99 °C ($P_v = 97{,}8\text{ kPa abs}$, $\rho = 959{,}0\text{ kg/m}^3$) (jawaban: $\approx 1{,}87\text{ m}$).</p>
+  <p>Untuk air kondensat pada 95 °C ($P_v = 84{,}5\text{ kPa abs}$, $\rho = 961{,}9\text{ kg/m}^3$) dalam tangki atmosfer ($P_{\text{tank}} = 101{,}3\text{ kPa abs}$), suku tekanan hanya memberi $(101{,}3 - 84{,}5) \times 1.000 / (961{,}9 \times 9{,}81) = 1{,}78\text{ m}$ head. Dengan tinggi elevasi 2,0 m dan rugi friksi 0,5 m, $\text{NPSH}_a = 3{,}28\text{ m}$. Latihan: hitung penurunan $\text{NPSH}_a$ jika suhu naik menjadi 99 °C ($P_v = 97{,}8\text{ kPa abs}$, $\rho = 959{,}0\text{ kg/m}^3$) (jawaban: turun $\approx 1{,}41\text{ m}$, dari $3{,}28\text{ m}$ menjadi $1{,}87\text{ m}$).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup perancangan struktur sipil rangka dudukan tangki atau analisis dinamika transien water hammer 3D.</p>
   <h4>Keterkaitan</h4>
