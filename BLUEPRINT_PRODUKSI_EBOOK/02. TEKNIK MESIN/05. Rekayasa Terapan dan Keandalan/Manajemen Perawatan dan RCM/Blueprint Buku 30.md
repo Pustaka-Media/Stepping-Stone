@@ -918,7 +918,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun empat tahapan transisi terencana saat memindahkan cakupan kerja ke vendor baru atau kembali ke <em>in-house</em> [S1, S3].</p>
   <h4>Poin bahasan</h4>
-  <p>Transisi mendadak dalam seminggu hampir selalu memicu lonjakan gangguan mesin. Laksanakan empat tahap: (1) <strong>Audit baseline kondisi aset &amp; <em>backlog</strong></em> sebelum serah terima, (2) <strong>Transfer dokumentasi</strong> (<em>drawing</em>, <em>Job Plan</em>, daftar <em>spare part</em>), (3) <strong>Periode kerja paralel (<em>shadowing</em>)</strong> selama 2–4 minggu, dan (4) <strong>Evaluasi gerbang akhir</strong> sebelum kendali penuh dialihkan [S1, S3].</p>
+  <p>Transisi mendadak dalam seminggu hampir selalu memicu lonjakan gangguan mesin. Laksanakan empat tahap: (1) <strong>Audit baseline kondisi aset dan backlog</strong> sebelum serah terima, (2) <strong>Transfer dokumentasi</strong> (<em>drawing</em>, <em>Job Plan</em>, daftar <em>spare part</em>), (3) <strong>Periode kerja paralel (<em>shadowing</em>)</strong> selama 2–4 minggu, dan (4) <strong>Evaluasi gerbang akhir</strong> sebelum kendali penuh dialihkan [S1, S3].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Transition shadowing: fase tumpang tindih singkat tempat tim lama dan tim baru bekerja bersama untuk memastikan tidak ada konteks lapangan yang hilang.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1584,7 +1584,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Status 3 tingkat per titik: Siap (bukti lengkap &amp; aktif) | Perlu Rapikan (dokumen tertinggal) | Kesenjangan Besar (segera buat rencana aksi) [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Mengecek 3 sampel <em>work order</em> kontraktor sebelum audit eksternal langsung menemukan satu lembar hasil <em>alignment</em> yang belum terunggah ke CMMS sehingga sempat dilengkapi lebih awal [S3]. Latihan: nilai secara jujur titik mana dari keenam poin di atas yang paling lemah di fasilitas Anda saat ini (jawaban: sesuaikan kondisi nyata unit Anda).</p>
+  <p>Mengecek 3 sampel <em>work order</em> kontraktor sebelum audit eksternal langsung menemukan satu lembar hasil <em>alignment</em> yang belum terunggah ke CMMS sehingga sempat dilengkapi lebih awal [S3]. Latihan: nilai secara jujur titik mana dari keenam poin di atas yang paling lemah di fasilitas Anda saat ini (jawaban: contoh — tidak adanya bukti uji praktik di matriks kompetensi untuk 3 teknisi aset kritis; segera jadwalkan asesmen lapangan bertanda tangan).</p>
   <h4>Batas Cakupan</h4>
   <p>Pemeriksaan mandiri internal; tidak menggantikan audit sertifikasi resmi oleh badan terakreditasi.</p>
   <h4>Keterkaitan</h4>
@@ -1912,9 +1912,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Organizational health check: penilaian cepat mandiri untuk menentukan urutan pembenahan tahunan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Panduan skor: 7–8 `Ya` (Matang — pertahankan &amp; optimalkan) | 4–6 `Ya` (Transisi — tutup 2 celah utama dulu) | ≤ 3 `Ya` (Dasar — fokus bentuk peran <em>planner</em> &amp; RACI dulu) [S1, S2].</p>
+  <p>Rubrik praktis buku ini (dirangkum dari prinsip [S1, S2]): 7–8 `Ya` (Matang — pertahankan &amp; optimalkan) | 4–6 `Ya` (Transisi — tutup 2 celah utama dulu) | ≤ 3 `Ya` (Dasar — fokus bentuk peran <em>planner</em> &amp; RACI dulu).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika fasilitas hanya menjawab `Ya` pada 2 butir, jangan buru-buru merancang <em>dual career ladder</em> rumit; fokuslah memisahkan peran <em>planner</em> dan menyusun RACI dasar terlebih dahulu [S2]. Latihan: beri skor jujur untuk fasilitas Anda hari ini dan pilih 1 butir `Tidak` paling mendesak untuk diperbaiki bulan depan (jawaban: sesuaikan kondisi nyata unit Anda).</p>
+  <p>Jika fasilitas hanya menjawab `Ya` pada 2 butir, jangan buru-buru merancang <em>dual career ladder</em> rumit; fokuslah memisahkan peran <em>planner</em> dan menyusun RACI dasar terlebih dahulu [S2]. Latihan: beri skor jujur untuk fasilitas Anda hari ini dan pilih 1 butir `Tidak` paling mendesak untuk diperbaiki bulan depan (jawaban: contoh — bila mendapat 3 `Ya` dan 5 `Tidak` dengan <em>planner</em> belum fokus <em>future work</em>, jadikan pemisahan peran <em>planner</em> dan RACI sebagai prioritas #1).</p>
   <h4>Batas Cakupan</h4>
   <p>Diagnostik cepat manajemen perawatan.</p>
   <h4>Keterkaitan</h4>
@@ -1934,13 +1934,13 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menjelaskan secara menyeluruh bagaimana struktur, peran <em>planner</em>, matriks kompetensi, dan kontrol kontraktor saling menopang [S1–S3].</p>
   <h4>Poin bahasan</h4>
-  <p>Buku 30 menegaskan bahwa keandalan mesin tidak mungkin bertahan lama hanya dengan mengandalkan pahlawan individu atau perangkat lunak mahal. Organisasi perawatan yang tangguh berdiri di atas empat tiang terhubung: <strong>struktur dan rasio kerja sehat</strong> (sentral/desentral/hibrida, <em>planner</em>, <em>span of control</em>), <strong>koordinasi lintas disiplin</strong>, <strong>kompetensi dan rencana suksesi terukur</strong>, serta <strong>kendali mutu kontraktor dari pra-kualifikasi hingga <em>scorecard</strong></em> [S1–S3].</p>
+  <p>Buku 30 menegaskan bahwa keandalan mesin tidak mungkin bertahan lama hanya dengan mengandalkan pahlawan individu atau perangkat lunak mahal. Organisasi perawatan yang tangguh berdiri di atas empat tiang terhubung: <strong>struktur dan rasio kerja sehat</strong> (sentral/desentral/hibrida, <em>planner</em>, <em>span of control</em>), <strong>koordinasi lintas disiplin</strong>, <strong>kompetensi dan rencana suksesi terukur</strong>, serta <strong>kendali mutu kontraktor dari pra-kualifikasi hingga</strong> <em>scorecard</em> [S1–S3].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Four-pillar maintenance organization: kesatuan struktur, koordinasi, kapabilitas manusia, dan tata kelola pihak ketiga.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Rumus ingatan akhir: Struktur Jelas + Peran Terpisah (<em>Planner</em> vs <em>Supervisor</em>) + Kompetensi Teruji + Kontrol Kontraktor = Kinerja Aset Berkelanjutan [S1–S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pabrik yang memiliki keempat tiang tersebut mampu mempertahankan keandalan tinggi bahkan ketika pimpinan proyek atau teknisi senior berganti [S1, S3]. Latihan: sebutkan satu dari empat tiang yang paling mendesak diperkuat di fasilitas Anda saat ini (jawaban: sesuaikan kondisi nyata unit Anda).</p>
+  <p>Pabrik yang memiliki keempat tiang tersebut mampu mempertahankan keandalan tinggi bahkan ketika pimpinan proyek atau teknisi senior berganti [S1, S3]. Latihan: sebutkan satu dari empat tiang yang paling mendesak diperkuat di fasilitas Anda saat ini (jawaban: contoh — bila <em>schedule compliance</em> di bawah 50%, prioritaskan tiang struktur &amp; pemisahan peran <em>planner</em> terlebih dahulu).</p>
   <h4>Batas Cakupan</h4>
   <p>Sintesis penutup tanpa memperkenalkan materi baru.</p>
   <h4>Keterkaitan</h4>
@@ -1959,7 +1959,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Series roadmap: peta kesinambungan bacaan antar-buku dalam cabang Rekayasa Terapan dan Keandalan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Navigasi cepat: Organisasi &amp; SDM → Buku 30 | Studi kasus RCM → Buku 31 | Metodologi RCM → Buku 22 | Operasi CMMS → Buku 24 | K3 khusus → Buku 62.</p>
+  <p>Urutan transisi ke Buku 31: (1) pastikan peran <em>planner</em>, supervisor, dan RE sudah terpetakan jelas → (2) siapkan <em>competency matrix</em> dasar kru <em>pilot</em> → (3) terapkan seluruh struktur tersebut pada proyek penyelamatan <em>breakdown</em> pertama di Buku 31.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Dengan memahami pembagian peran <em>planner–supervisor–RE</em> di Buku 30, pembaca akan jauh lebih mudah menyerap langkah implementasi lintas tim pada studi kasus pabrik di Buku 31 [S1]. Latihan: buku mana yang Anda rujuk jika ingin memperdalam pengelolaan prosedur P2K3 dan LOTO (jawaban: Buku 62 pada rumpun K3 dan Ergonomi Industri).</p>
   <h4>Batas Cakupan</h4>
@@ -1997,13 +1997,13 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu merumuskan tiga langkah konkret 30 hari pertama untuk menertibkan organisasi perawatan [S1, S2].</p>
   <h4>Poin bahasan</h4>
-  <p>Mulai dari tiga aksi sederhana tanpa anggaran besar: (1) gambar ulang bagan peran aktual beserta draf <strong>RACI 8 proses inti</strong> bersama tim, (2) ukur <strong>rasio <em>planner–teknisi</em>, <em>span of control</em>, dan perkiraan <em>ready backlog</strong></em> minggu ini, dan (3) pilih <strong>10 tugas paling kritis</strong> untuk menyusun lembar awal <em>competency matrix</em> atau meninjau satu <em>SOW</em> kontraktor aktif [S1–S3].</p>
+  <p>Mulai dari tiga aksi sederhana tanpa anggaran besar: (1) gambar ulang bagan peran aktual beserta draf <strong>RACI 8 proses inti</strong> bersama tim, (2) ukur <strong>rasio planner–teknisi, span of control, dan perkiraan ready backlog</strong> minggu ini, dan (3) pilih <strong>10 tugas paling kritis</strong> untuk menyusun lembar awal <em>competency matrix</em> atau meninjau satu <em>SOW</em> kontraktor aktif [S1–S3].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>30-day starter plan: langkah pembuka realistis untuk memicu perbaikan tata kelola secara bertahap.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Target mingguan: M1 (Bagan &amp; RACI) → M2 (Hitung Rasio &amp; Backlog) → M3–M4 (Draf Matriks 10 Tugas / Review 1 SOW Vendor) [S1, S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Mengidentifikasi tepat satu kekosongan peran utama (seperti belum adanya pemisahan <em>future work</em> bagi <em>planner</em>) sering kali langsung memberi dampak efisiensi nyata dalam satu kuartal [S2]. Latihan: tuliskan nama satu pihak dari Operasi atau Pengadaan yang akan Anda ajak berdiskusi pada Minggu ke-1 (jawaban: sesuaikan struktur unit Anda).</p>
+  <p>Mengidentifikasi tepat satu kekosongan peran utama (seperti belum adanya pemisahan <em>future work</em> bagi <em>planner</em>) sering kali langsung memberi dampak efisiensi nyata dalam satu kuartal [S2]. Latihan: tuliskan nama satu pihak dari Operasi atau Pengadaan yang akan Anda ajak berdiskusi pada Minggu ke-1 (jawaban: contoh — Supervisor Produksi lini utama atau Manajer Pengadaan untuk menyepakati batas RACI <em>kitting</em> dan evaluasi vendor).</p>
   <h4>Batas Cakupan</h4>
   <p>Panduan aksi mandiri penutup buku.</p>
   <h4>Keterkaitan</h4>
