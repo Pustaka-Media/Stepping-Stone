@@ -220,7 +220,7 @@
   <h4>Poin bahasan</h4><p>Definisi 4-divergensi ∂μ Vμ = (1/c)∂V⁰/∂t + ∇·V; definisi operator d&#x27;Alembert □ ≡ ∂μ∂μ = (1/c²)∂²/∂t² − ∇²; pembuktian invariansi skalar □&#x27; = □ di bawah transformasi Lorentz. Sumber: Zangwill, A. (2013), Modern Electrodynamics, Bab 22.</p>
   <h4>Definisi &amp; notasi</h4><p>□ operator d&#x27;Alembert (m⁻²); Vμ medan 4-vektor sembarang; ∇² operator Laplacian spasial (m⁻²).</p>
   <h4>Rumus &amp; prosedur</h4><p>Ekspansi □ = ημν ∂μ ∂ν = η⁰⁰ ∂₀² + η¹¹ ∂₁² + η²² ∂₂² + η³³ ∂₃² = (1/c²)∂²/∂t² − ∇². Bandingkan tanda dengan pilihan metrik (−,+,+,+) yang memberi −□.</p>
-  <h4>Contoh &amp; latihan</h4><p>Terapkan □ pada fungsi gelombang datar f(kx − ωt): diperoleh (k² − ω²/c²)f&#x27;&#x27;, yang bernilai nol tepat saat ω = ck. Latihan: tunjukkan bahwa solusi f(x + ct) juga memenuhi □f = 0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Terapkan □ pada fungsi gelombang datar f(kx − ωt): diperoleh (ω²/c² − k²)f&#x27;&#x27;, yang bernilai nol tepat saat ω = ck. Latihan: tunjukkan bahwa solusi f(x + ct) juga memenuhi □f = 0.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas fungsi Green 4D penuh maupun perambatan gelombang dalam plasma anisotropik.</p>
   <h4>Keterkaitan</h4><p>Menjadi operator utama bagi persamaan gelombang 4-potensial pada gauge Lorenz di Bab 6.</p>
   <h4>Kesalahan umum</h4><p>Lupa bahwa tanda □ bergantung pada konvensi tanda tangan metrik sehingga tertukar tanda dengan sumber μ₀Jμ.</p>
@@ -233,7 +233,7 @@
   <h4>Poin bahasan</h4><p>Definisi tensor peringkat-2 Tμν dari hukum transformasi T&#x27;μν = Λμα Λνβ Tαβ; indeks bebas vs indeks boneka (dummy); kriteria manifest covariance bila seluruh suku persamaan bertipe tensor sama. Sumber: Landau, L. D., &amp; Lifshitz, E. M. (1975), The Classical Theory of Fields (4th ed.), Bab 1.</p>
   <h4>Definisi &amp; notasi</h4><p>Tμν tensor peringkat-2 kontravarian; δμν tensor Kronecker; Λμα matriks transformasi Lorentz.</p>
   <h4>Rumus &amp; prosedur</h4><p>1) Periksa setiap suku memiliki indeks bebas sama persis (jumlah maupun letak atas/bawah). 2) Pastikan indeks berulang muncul tepat sekali di atas dan sekali di bawah. 3) Ganti nama indeks boneka bila terjadi benturan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Persamaan ∂μFμν = μ₀Jν valid secara indeks karena μ terikat (atas–bawah) dan ν bebas di posisi atas pada kedua ruas. Latihan: temukan kesalahan indeks pada ungkapan Aμ = Bμν Cν + Dμ.</p>
+  <h4>Contoh &amp; latihan</h4><p>Persamaan ∂μFμν = μ₀Jν valid secara indeks karena μ terikat (atas–bawah) dan ν bebas di posisi atas pada kedua ruas. Latihan: temukan kesalahan posisi indeks bebas dan indeks terikat pada ungkapan A<sup>μ</sup> = B<sup>μ</sup><sub>ν</sub> C<sup>ν</sup> + D<sub>μ</sub> (petunjuk: indeks bebas μ di kiri atas tidak cocok dengan D<sub>μ</sub> di kanan bawah).</p>
   <h4>Batas Cakupan</h4><p>Berfokus pada tensor Kartesius datar Minkowski berperingkat hingga dua (cukup untuk Maxwell, Fμν, dan Tμν).</p>
   <h4>Keterkaitan</h4><p>Menjadi checklist verifikasi formal sebelum menurunkan persamaan Bab 4 hingga Bab 17.</p>
   <h4>Kesalahan umum</h4><p>Mencampur indeks atas dan bawah untuk indeks bebas di kedua sisi tanda sama dengan.</p>
@@ -493,14 +493,14 @@
   <h4>Kesalahan umum</h4><p>Menyebut B sebagai vektor sejati (polar) padahal B adalah komponen spasial tensor antisimetri (bivector/pseudovektor).</p>
   </details>
   <details>
-  <summary><h3>D. Tensor Kuat Medan Campuran Fμν dan Kontraksi Aljabar</h3></summary>
+  <summary><h3>D. Tensor Kuat Medan Campuran F<sup>μ</sup><sub>ν</sub> dan Kontraksi Aljabar</h3></summary>
   <p><strong>Catatan:</strong> Mengenal bentuk tensor campuran satu indeks atas dan satu indeks bawah yang kerap dipakai dalam aksi dan persamaan gaya.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menghitung kontraksi Fμν Fμν dan jejak Tr(F) untuk memverifikasi identitas aljabar tensor.</p>
-  <h4>Poin bahasan</h4><p>Definisi Fμν = ημα Fαν; jejak (trace) Fμμ = 0 akibat sifat antisimetri; sifat kuadrat Fμα Fαν yang berperan dalam tensor energi–momentum. Sumber: Landau, L. D., &amp; Lifshitz, E. M. (1975), The Classical Theory of Fields (4th ed.), Bab 3.</p>
+  <h4>Poin bahasan</h4><p>Definisi F<sup>μ</sup><sub>ν</sub> = η<sup>μα</sup> F<sub>αν</sub>; jejak (trace) F<sup>μ</sup><sub>μ</sub> = 0 akibat sifat antisimetri; sifat kuadrat F<sup>μ</sup><sub>α</sub> F<sup>α</sup><sub>ν</sub> yang berperan dalam tensor energi–momentum. Sumber: Landau, L. D., &amp; Lifshitz, E. M. (1975), The Classical Theory of Fields (4th ed.), Bab 3.</p>
   <h4>Definisi &amp; notasi</h4><p>Fμν tensor campuran peringkat (1,1); Tr(F) = Fμμ.</p>
   <h4>Rumus &amp; prosedur</h4><p>Kalikan matriks η di sebelah kiri matriks Fμν: baris ke-0 dipertahankan, baris ke-1 hingga ke-3 dibalik tandanya. Jumlahkan diagonal utama untuk mengecek Tr(F) = 0.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk medan murni E = E₀ x̂, komponen campuran F⁰₁ = E₀/c dan F¹₀ = E₀/c (simetris!), sehingga F⁰₁ F¹₀ = E₀²/c². Latihan: buktikan bahwa Fμν selalu memenuhi Fμμ = 0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk medan murni E = E₀ x̂, komponen campuran F<sup>0</sup><sub>1</sub> = E₀/c dan F<sup>1</sup><sub>0</sub> = E₀/c (simetris!), sehingga F<sup>0</sup><sub>1</sub> F<sup>1</sup><sub>0</sub> = E₀²/c². Latihan: buktikan bahwa F<sup>μ</sup><sub>ν</sub> selalu memenuhi F<sup>μ</sup><sub>μ</sub> = 0.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada manipulasi aljabar tensor lokal; penerapan dalam Lagrangian dan energi–momentum dilanjutkan di Bab 15 dan 17.</p>
   <h4>Keterkaitan</h4><p>Mempermudah penurunan persamaan gaya Lorentz (Bab 13) dan perhitungan invarian Fμν Fμν (Bab 10).</p>
   <h4>Kesalahan umum</h4><p>Mengira tensor campuran Fμν tetap antisimetri seperti Fμν (padahal blok waktu–ruang menjadi simetris).</p>
@@ -531,7 +531,7 @@
   <h4>Poin bahasan</h4><p>Konvensi ε₀₁₂₃ = +1 (sehingga ε⁰¹²³ = −1 pada tanda tangan (+,−,−,−) akibat det(η) = −1); nilai genap +1, ganjil −1, indeks berulang 0; sifat transformasi sebagai pseudotensor terhadap paritas. Sumber: Jackson, J. D. (1998), Classical Electrodynamics (3rd ed.), Bab 11.</p>
   <h4>Definisi &amp; notasi</h4><p>εμνρσ pseudotensor Levi-Civita kovarian; εμνρσ kontravarian; det(η) = −1.</p>
   <h4>Rumus &amp; prosedur</h4><p>1) Mulai dari urutan baku (0,1,2,3) bernilai +1. 2) Hitung jumlah pertukaran (transposisi) pasangan indeks menuju urutan yang dicari. 3) Untuk jumlah genap beri +, ganjil beri −.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk ε⁰²¹³, satu pertukaran menukar 2 dan 1 dari (0,1,2,3) sehingga ε⁰²¹³ = −1, dan setelah menaikkan semua indeks diperoleh ε⁰²¹³ = +1. Latihan: tentukan nilai ε₁₂₃₀ dan ε³²¹⁰.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk indeks kovarian ε<sub>0213</sub>, satu pertukaran menukar 2 dan 1 dari (0,1,2,3) sehingga ε<sub>0213</sub> = −1; setelah menaikkan seluruh keempat indeks dengan det(η) = −1 diperoleh komponen kontravarian ε<sup>0213</sup> = +1. Latihan: tentukan nilai ε₁₂₃₀ dan ε³²¹⁰.</p>
   <h4>Batas Cakupan</h4><p>Hanya pada ruang-waktu datar 4D; faktor √(−g) pada ruang-waktu lengkung tidak digunakan (ranah relativitas umum).</p>
   <h4>Keterkaitan</h4><p>Menjadi alat utama penyusun dual tensor Hodge F̃μν pada subbab B dan persamaan Maxwell homogen Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Menganggap ε⁰¹²³ = ε₀₁₂₃ = +1 tanpa memperhitungkan hasil kali empat faktor metrik (+1)(−1)(−1)(−1) = −1.</p>
@@ -741,7 +741,7 @@
   <h4>Poin bahasan</h4><p>Bentuk baku ∂μFμν = μ₀Jν (tanda tangan (+,−,−,−)); indeks μ terikat (0..3) dan ν bebas (0..3); verifikasi satuan [∂μ][Fμν] = m⁻¹·T = A/m² · (N/A²) = [μ₀Jν]. Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics (5th ed.), Bab 12.</p>
   <h4>Definisi &amp; notasi</h4><p>∂μ = ((1/c)∂/∂t, ∇); Fμν tensor kontravarian (T); μ₀ = 4π × 10⁻⁷ N/A²; Jν = (cρ, J).</p>
   <h4>Rumus &amp; prosedur</h4><p>Substitusikan Fμν = ∂μAν − ∂νAμ ke ∂μFμν = μ₀Jν untuk memperoleh □Aν − ∂ν(∂μAμ) = μ₀Jν, yang langsung menjadi □Aν = μ₀Jν pada gauge Lorenz.</p>
-  <h4>Contoh &amp; latihan</h4><p>Verifikasi satuan SI: [μ₀] = T·m/A dan [Jν] = A/m², sehingga hasil kalinya [μ₀Jν] = T/m, sama persis dengan [∂μFμν] = m⁻¹·T. Latihan: tuliskan bentuk persamaan ini dengan indeks ν diturunkan (∂μFμν = μ₀Jν).</p>
+  <h4>Contoh &amp; latihan</h4><p>Verifikasi satuan SI: [μ₀] = T·m/A dan [Jν] = A/m², sehingga hasil kalinya [μ₀Jν] = T/m, sama persis dengan [∂μFμν] = m⁻¹·T. Latihan: tuliskan bentuk persamaan ∂<sub>μ</sub>F<sup>μν</sup> = μ₀J<sup>ν</sup> dengan indeks bebas ν diturunkan menjadi ∂<sub>μ</sub>F<sup>μ</sup><sub>ν</sub> = μ₀J<sub>ν</sub>.</p>
   <h4>Batas Cakupan</h4><p>Hanya meninjau ruang hampa (sumber bebas/total Jν); formulasi makroskopik medium material menggunakan tensor Dμν tidak diperdalam.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan langsung 4-arus Bab 4 dan tensor Fμν Bab 7.</p>
   <h4>Kesalahan umum</h4><p>Menulis urutan indeks ∂μFνμ = μ₀Jν yang menghasilkan tanda negatif salah karena sifat antisimetri Fνμ = −Fμν.</p>
@@ -1073,7 +1073,7 @@
   <h4>Poin bahasan</h4><p>Evaluasi T&#x27;⁰⁰ = Λ⁰α Λ⁰β Tαβ untuk gelombang datar merambat sepanjang +x dengan T⁰⁰ = T⁰¹ = T¹⁰ = T¹¹ = u; penyederhanaan menghasilkan u&#x27; = γ²(1 − β)² u = ((1 − β)/(1 + β)) u. Sumber: Landau, L. D., &amp; Lifshitz, E. M. (1975), The Classical Theory of Fields (4th ed.), Bab 6.</p>
   <h4>Definisi &amp; notasi</h4><p>Λ⁰⁰ = γ; Λ⁰¹ = −γβ; u kerapatan energi awal.</p>
   <h4>Rumus &amp; prosedur</h4><p>1) Tulis empat suku penjumlahan α,β ∈ {0,1}. 2) Faktorkan u sehingga diperoleh γ²(1 − 2β + β²)u. 3) Gunakan γ² = 1/((1−β)(1+β)) untuk menyederhanakan menjadi ((1−β)/(1+β))u.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk boost menjauh pada β = 0,6, diperoleh (1 − 0,6)/(1 + 0,6) = 0,4/1,6 = 0,25, artinya kerapatan energi gelombang turun menjadi seperempat nilai asal — konsisten persis dengan Bab 10! Latihan: hitung rasio u&#x27;/u saat pengamat bergerak mendekati sumber.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk boost menjauh pada β = 0,8, diperoleh (1 − 0,8)/(1 + 0,8) = 0,2/1,8 = 1/9 ≈ 0,111, artinya kerapatan energi gelombang turun menjadi sepersembilan nilai asal; hal ini konsisten dengan faktor kuadrat Doppler! Latihan: hitung rasio u&#x27;/u saat pengamat bergerak mendekati sumber pada β = 0,8 (jawaban: 9).</p>
   <h4>Batas Cakupan</h4><p>Khusus gelombang bidang datar searah boost; sudut miring memerlukan faktor (1 − β cos θ)².</p>
   <h4>Keterkaitan</h4><p>Menjadi pembuktian langsung yang mengantar efek Doppler dan aberasi cahaya pada Bab 16.</p>
   <h4>Kesalahan umum</h4><p>Mentransformasikan kerapatan energi u seperti energi partikel E&#x27; = γE tanpa memasukkan suku fluks Poynting T⁰¹ dan tekanan T¹¹.</p>
@@ -1244,7 +1244,7 @@
   <h4>Poin bahasan</h4><p>Eksperimen Bertozzi (1964): waktu terbang dan energi panas elektron 0,5–15 MeV membuktikan v berhenti tepat di c meski energi kinetik terus naik; peluruhan muon atmosfer pada β ≈ 0,995; sinkronisasi fase RF akselerator sebagai verifikasi harian ωc = |q|B/(γm). Sumber: Griffiths, D. J. (2023), Introduction to Electrodynamics (5th ed.), Bab 12.</p>
   <h4>Definisi &amp; notasi</h4><p>E_k energi kinetik (MeV); t waktu terbang (ns); L jarak lintasan (m).</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan v_klasik = √(2E_k/m) dengan v_rel = c√(1 − (mc²/(mc² + E_k))²) pada E_k = 1,5 MeV dan 15 MeV untuk elektron (mc² = 0,511 MeV).</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada eksperimen Bertozzi (lintasan 8,4 m), elektron berenergi 4,5 MeV menurut rumus klasik akan melaju 4,2c (sangat mustahil!), sedangkan data kalorimetri dan waktu terbang tepat menunjukkan v ≈ 0,994c (sesuai prediksi relativitas). Latihan: hitung γ dan waktu tempuh elektron 15 MeV untuk lintasan 8,4 m.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada eksperimen Bertozzi (lintasan 8,4 m), elektron berenergi 4,5 MeV menurut rumus klasik akan melaju 4,2c (sangat mustahil!), sedangkan data kalorimetri dan waktu terbang tepat menunjukkan v ≈ 0,9948c (dibulatkan 0,995c, dengan γ ≈ 9,806; sesuai prediksi relativitas). Latihan: hitung γ dan waktu tempuh elektron 15 MeV untuk lintasan 8,4 m.</p>
   <h4>Batas Cakupan</h4><p>Rincian desain mesin betatron, sinkrotron, dan LHC dipelajari secara penuh pada Buku 08.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan rumus dinamika Bab 13 dengan validasi eksperimental laboratorium nyata.</p>
   <h4>Kesalahan umum</h4><p>Mengira bukti relativitas hanya berasal dari pengamatan astronomi jauh dan tidak teruji di laboratorium pengajaran.</p>
@@ -1267,7 +1267,7 @@
   <p><strong>Catatan:</strong> Menyusun tabel translasi cepat agar pembaca tidak terjebak beda tanda saat membaca buku rujukan utama seperti Jackson, Griffiths, atau Landau–Lifshitz.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu mengonversi setiap persamaan utama Bab 2–17 antara kedua konvensi tanda tangan metrik dengan akurat.</p>
-  <h4>Poin bahasan</h4><p>Perbandingan baris per baris: ds², uμuμ, ∂μ, □, Fμν, ∂μFμν, I₁ = FμνFμν, Kμ, L_EM, dan Tμν; pemetaan konvensi buku teks: Jackson/Landau–Lifshitz (+,−,−,−) vs Griffiths/Zangwill/Peskin (−,+,+,+ atau catatan kaki). Sumber: Jackson, J. D. (1998), Classical Electrodynamics (3rd ed.), Preface; Griffiths, D. J. (2023), Introduction to Electrodynamics (5th ed.), Bab 12.</p>
+  <h4>Poin bahasan</h4><p>Perbandingan baris per baris: ds², uμuμ, ∂μ, □, Fμν, ∂μFμν, I₁ = FμνFμν, Kμ, L_EM, dan Tμν; pemetaan konvensi buku teks: Jackson/Landau–Lifshitz (+,−,−,−) vs Griffiths edisi ke-5/Zangwill (−,+,+,+; pastikan memeriksa definisi interval ds² di awal Bab Relativitas masing-masing buku). Sumber: Jackson, J. D. (1998), Classical Electrodynamics (3rd ed.), Preface; Griffiths, D. J. (2023), Introduction to Electrodynamics (5th ed.), Bab 12.</p>
   <h4>Definisi &amp; notasi</h4><p>g_sign ∈ {+1, −1} pengali tanda metrik.</p>
   <h4>Rumus &amp; prosedur</h4><p>Identifikasi tanda tangan dari nilai uμuμ (+c² artinya (+,−,−,−); −c² artinya (−,+,+,+)) sebelum menyalin persamaan apa pun dari sumber luar.</p>
   <h4>Contoh &amp; latihan</h4><p>Saat berpindah dari tanda tangan (+,−,−,−) ke (−,+,+,+), tanda FμνFμν tetap sama yaitu 2(B² − E²/c²) karena menaikkan dua indeks dengan (−η)(−η) memberikan faktor (+1), sedangkan tanda uμuμ dan ds² berbalik tanda! Latihan: periksa perubahan tanda pada persamaan gelombang □Aμ = ±μ₀Jμ.</p>
@@ -1283,7 +1283,7 @@
   <h4>Poin bahasan</h4><p>Sintesis konseptual–matematis: (1) Kegagalan Galilean melahirkan kebutuhan Lorentz; (2) Kontraksi panjang dan invariansi muatan melahirkan gaya magnetik dari elektrostatik; (3) Tensor Fμν, dua invarian (I₁, I₂), dan kovariansi dua persamaan Maxwell menuntaskan unifikasi penuh; (4) Persiapan jembatan menuju Buku 08. Sumber: Zangwill, A. (2013), Modern Electrodynamics, Bab 22; Purcell, E. M., &amp; Morin, D. J. (2013), Electricity and Magnetism (3rd ed.).</p>
   <h4>Definisi &amp; notasi</h4><p>Peta korespondensi lengkap: (ρ,J)↔Jμ; (φ/c,A)↔Aμ; (E/c,B)↔Fμν; (u,S/c,−σ)↔Tμν; (ω/c,k)↔kμ.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan peta sintesis ini untuk memecahkan soal multi-langkah dari pemilihan kerangka, transformasi medan, hingga perhitungan gaya/energi tanpa salah konvensi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Latihan akhir sintesis: sebuah berkas elektron β = 0,9 memasuki daerah medan silang E_y = 2,0 × 10⁶ V/m dan B_z = 0,01 T; (a) klasifikasikan medan memakai I₁ dan I₂; (b) cari kerangka murni B; (c) hitung 4-gaya Kμ di kerangka laboratorium.</p>
+  <h4>Contoh &amp; latihan</h4><p>Latihan akhir sintesis: sebuah berkas elektron β = 0,9 memasuki daerah medan silang E_y = 2,0 × 10⁶ V/m dan B_z = 0,01 T; (a) klasifikasikan medan memakai I₁ dan I₂; (b) cari kerangka murni B; (c) hitung 4-gaya K<sup>μ</sup> di kerangka laboratorium. Kunci ringkas: (a) I₁ = (2,0×10⁶)² − (2,9979×10⁸ × 0,01)² ≈ −4,99×10¹² V²/m² &lt; 0 dan I₂ = 0 (dominasi magnet); (b) v = E/B = 2,00×10⁸ m/s (β ≈ 0,667); (c) dengan q = −e dan γ ≈ 2,294, komponen K<sup>0</sup> = K<sup>1</sup> = K<sup>3</sup> = 0 dan K<sup>2</sup> ≈ +2,57×10⁻¹³ N.</p>
   <h4>Batas Cakupan</h4><p>Tidak menyertakan solusi numerik panjang proyek antena atau akselerator (Buku 08 &amp; Buku 09).</p>
   <h4>Keterkaitan</h4><p>Menyimpulkan seluruh alur konseptual Buku 07 dan menyerahkan tongkat estafet kepada Buku 08.</p>
   <h4>Kesalahan umum</h4><p>Menghafal daftar rumus transformasi tanpa memeriksa invarian I₁ dan I₂ sebagai alat uji kebenaran jawaban.</p>
