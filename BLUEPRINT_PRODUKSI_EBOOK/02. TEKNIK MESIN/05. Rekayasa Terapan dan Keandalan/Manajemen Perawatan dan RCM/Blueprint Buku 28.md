@@ -21,7 +21,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan skala TA dari outage <= 48 jam.</p>
   <h4>Poin bahasan</h4><p>Ribuan MH dalam hitungan hari, kontraktor masal.</p>
-  <h4>Definisi &amp; notasi</h4><p>Biaya TA sering 20-40% anggaran perawatan tahunan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Turnaround (TA/STO) adalah penghentian pabrik terencana multi-minggu; Man-Hours (MH) adalah satuan beban kerja (orang x jam); Outage singkat adalah henti terencana &lt;= 48 jam.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Tetapkan siklus TA (2-4 th). (2) Bentuk tim TA khusus. (3) Jaga lingkup.</p>
   <h4>Contoh &amp; latihan</h4><p>TA 21 hari menyerap 40.000 MH setara 1 tahun kerja rutin. Latihan: buku bahas outage <= 48 jam (kunci: Buku 26).</p>
   <h4>Batas Cakupan</h4><p>Proyek kapital di Buku 50.</p>
@@ -57,7 +57,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyelaraskan tim pada urutan prioritas.</p>
   <h4>Poin bahasan</h4><p>Zero LTI, no leak startup, tepat waktu, tepat anggaran.</p>
-  <h4>Definisi &amp; notasi</h4><p>1 hari molor = 1 hari margin produksi hilang.</p>
+  <h4>Definisi &amp; notasi</h4><p>Safety (TRIR = kasus cedera per 200.000 MH), Quality (rework ratio pasca-startup), Schedule (selisih hari aktual vs baseline), Cost (varians aktual vs anggaran TA).</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Tetapkan target angka. (2) Sosialisasikan ke vendor. (3) Pantau harian.</p>
   <h4>Contoh &amp; latihan</h4><p>Hemat 2 hari di margin Rp 500 jt/hr menyelamatkan Rp 1 M. Latihan: urutan teratas sasaran TA (kunci: keselamatan/K3).</p>
   <h4>Batas Cakupan</h4><p>Ekonomi downtime di Buku 17.</p>
@@ -69,9 +69,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Izin hukum sering menentukan tanggal T-0.</p>
   <h4>Poin bahasan</h4><p>Bejana tekan, boiler, perpipaan kritis.</p>
-  <h4>Definisi &amp; notasi</h4><p>Interval sertifikasi jadi penggerak siklus TA.</p>
+  <h4>Definisi &amp; notasi</h4><p>Interval TA (T_TA, dalam tahun) adalah jarak waktu antar-shutdown mayor; RBI (Risk-Based Inspection) adalah metode penetapan frekuensi inspeksi berbasis risiko.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Terima daftar inspeksi wajib. (2) Masuk worklist awal. (3) Jadwalkan bersih.</p>
-  <h4>Contoh &amp; latihan</h4><p>Reaktor wajib buka tiap 4 th jadi jangkar TA. Latihan: buku bahas RBI (kunci: Buku 44).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika reaktor memiliki batas inspeksi wajib regulasi setiap 4 tahun, maka siklus TA disetel 4 tahun; memperpanjang 1 tahun lewat RBI menambah 25% produksi siklus. Latihan: bila 1 tahun operasi ekstra bernilai Rp 80 M dan biaya kajian RBI Rp 2 M, hitung rasio manfaat terhadap biaya kajian (kunci: 80 / 2 = 40x).</p>
   <h4>Batas Cakupan</h4><p>RBI rinci di Buku 44-45.</p>
   <h4>Keterkaitan</h4><p>Kaitan lintas cabang. Sumber: Lenahan (2005), Bab 3.</p>
   </details>
@@ -83,7 +83,7 @@
   <h4>Poin bahasan</h4><p>26 harian, 46 EPC/EPCM, 50 kapital.</p>
   <h4>Definisi &amp; notasi</h4><p>Pisahkan kode biaya bila kapital menumpang TA.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Pisahkan worklist. (2) Lindungi jalur kritis TA.</p>
-  <h4>Contoh &amp; latihan</h4><p>Proyek kompresor baru diisolasi agar tak tunda restart. Latihan: buku bahas EPC/EPCM (kunci: Buku 46).</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari 100 WO perawatan pabrik, 70 WO berdurasi &lt;= 8 jam ditangani perencanaan rutin (Buku 26), sedangkan 30 WO memerlukan penghentian sistem total &gt; 48 jam dan masuk lingkup TA (Buku 28). Latihan: jika 120 tugas inspeksi tersedia dan 45 tugas wajib henti total, berapa persen yang masuk lingkup TA? (kunci: 45/120 x 100% = 37,5%).</p>
   <h4>Batas Cakupan</h4><p>Sesuai Batas Cakupan.</p>
   <h4>Keterkaitan</h4><p>Kerapian seri. Sumber: Palmer (2019), Bab 11.</p>
   </details>
@@ -112,7 +112,7 @@
   <h4>Poin bahasan</h4><p>Daftar final beku; late add perlu izin puncak.</p>
   <h4>Definisi &amp; notasi</h4><p>Late add = pekerjaan masuk sesudah tanggal freeze.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Umumkan tanggal freeze. (2) Tandatangani daftar. (3) Tolak tambahan non-K3.</p>
-  <h4>Contoh &amp; latihan</h4><p>Tambahan pasca freeze memicu tunda material dan lembur mahal. Latihan: pemberi izin late add (kunci: TA Manager/manajemen puncak).</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari 150 usulan pekerjaan awal, saringan Scope Challenge membuang 30 tugas yang dapat dikerjakan saat operasi (20%) dan 15 tugas duplikat (10%), menyisakan 105 tugas sah. Latihan: jika total estimasi awal 10.000 MH dan 22% berhasil dikeluarkan lewat challenge, berapa MH beban kerja TA tersisa? (kunci: 7.800 MH).</p>
   <h4>Batas Cakupan</h4><p>Kunci persiapan tenang.</p>
   <h4>Keterkaitan</h4><p>Disiplin awal TA. Sumber: Lenahan (2005), Bab 3.</p>
   </details>
@@ -146,9 +146,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Nol kerja tanpa gambar dan instruksi.</p>
   <h4>Poin bahasan</h4><p>P&ID, langkah, BOM, hold point QA, K3.</p>
-  <h4>Definisi &amp; notasi</h4><p>Target 100% selesai T-1 bulan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Discovery Work adalah temuan kerusakan baru setelah peralatan dibuka saat TA; Scope Freeze (T-freeze) adalah tanggal penguncian daftar kerja TA.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Pecah paket. (2) Lampirkan torsi/uji. (3) Verifikasi material.</p>
-  <h4>Contoh &amp; latihan</h4><p>Paket HE memuat gambar bundle, gasket, dan uji tekan. Latihan: tenggat ideal work package (kunci: T-1 bulan).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada TA 14 hari dengan anggaran dasar Rp 10 M, cadangan discovery work 15% bernilai Rp 1,5 M; jika temuan korosi reaktor menghabiskan Rp 1,2 M, tersisa Rp 0,3 M (20% cadangan). Latihan: bila anggaran dasar TA Rp 6 M dan cadangan discovery 12%, berapa rupiah cadangan yang disiapkan? (kunci: Rp 720 jt).</p>
   <h4>Batas Cakupan</h4><p>Terkait Buku 26.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 2. Sumber: Palmer (2019), Bab 11.</p>
   </details>
@@ -230,7 +230,7 @@
   <h4>Poin bahasan</h4><p>Tube bundle, gasket khusus, rotor.</p>
   <h4>Definisi &amp; notasi</h4><p>Expediting = pantau aktif vendor sebelum kirim.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Pisahkan >12 mgg. (2) Terbitkan PO awal. (3) Cek progres 50/80%.</p>
-  <h4>Contoh &amp; latihan</h4><p>1 gasket khusus telat 3 hr menahan seluruh unit. Latihan: arti expediting (kunci: pantau aktif vendor).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pengadaan gasket spiral khusus ber-lead time 16 minggu harus terbit PO paling lambat T-20 minggu (buffer 4 minggu) untuk TA pada 1 Juni. Latihan: jika lead time valve 22 minggu dan buffer pengiriman 5 minggu, kapan paling lambat PO terbit sebelum T-0? (kunci: T-27 minggu).</p>
   <h4>Batas Cakupan</h4><p>Kontrak besar Buku 46.</p>
   <h4>Keterkaitan</h4><p>Pengaman jadwal TA. Sumber: Lenahan (2005), Bab 8.</p>
   </details>
@@ -242,7 +242,7 @@
   <h4>Poin bahasan</h4><p>Pagar khusus, label paket TA, inspeksi fisik.</p>
   <h4>Definisi &amp; notasi</h4><p>Target 100% material kritis tiba T-2 mgg.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Terima di laydown. (2) Ukur dimensi. (3) Pre-kitting.</p>
-  <h4>Contoh &amp; latihan</h4><p>Buka peti T-3 mgg menangkap baut stud salah ukuran. Latihan: alasan cek sebelum T-0 (kunci: cegah salah ukuran/cacat).</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari 40 paket kerja TA yang harus siap H-7, 36 paket (90%) sudah lulus verifikasi isi kitting di gudang dan 4 paket menunggu seal; kekurangan ditemukan lebih awal mencegah 16 jam tunggu kru. Latihan: jika 80 paket kerja dijadwalkan dan baru 68 paket lengkap 100%, berapa persen kesiapan kitting? (kunci: 85%).</p>
   <h4>Batas Cakupan</h4><p>Dasar kitting Buku 26.</p>
   <h4>Keterkaitan</h4><p>Nol kejutan bongkar. Sumber: Lenahan (2005), Bab 8.</p>
   </details>
@@ -252,9 +252,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Cegah rebutan mobile crane hari sibuk.</p>
   <h4>Poin bahasan</h4><p>Lifting plan & batas kecepatan angin.</p>
-  <h4>Definisi &amp; notasi</h4><p>Rigger tersertifikasi wajib hadir.</p>
+  <h4>Definisi &amp; notasi</h4><p>Lifting Plan adalah rencana teknis pengangkatan beban berat; Rigger adalah personel tersertifikasi pengikat beban; batas angin aman (v_max, m/s atau knot) adalah ambang henti angkat crane.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Daftar angkatan berat. (2) Jadwal harian crane. (3) Parkir aman.</p>
-  <h4>Contoh &amp; latihan</h4><p>Satu crane 50 ton terkelola menghemat sewa unit ke-2. Latihan: syarat angkatan berat (kunci: lifting plan & rigger).</p>
+  <h4>Contoh &amp; latihan</h4><p>Satu mobile crane 50 ton melayani 8 angkatan berat/hari (rata-rata 45 menit/angkatan = 6 jam aktif) menghemat biaya sewa crane kedua sebesar Rp 12 jt/hari. Latihan: jika ada 12 angkatan berat masing-masing 40 menit dalam shift 8 jam, cukupkah 1 crane? (kunci: 12 x 40 mnt = 480 mnt = 8 jam penuh tanpa buffer; wajib penjadwalan shift malam atau 2 crane).</p>
   <h4>Batas Cakupan</h4><p>K3 angkat di rumpun K3.</p>
   <h4>Keterkaitan</h4><p>Lancar area sempit. Sumber: Lenahan (2005), Bab 8.</p>
   </details>
@@ -264,9 +264,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Jaga kecepatan dan stamina ratusan pekerja.</p>
   <h4>Poin bahasan</h4><p>Rasio fasilitas sesuai jumlah pekerja.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jarak dekat memangkas waktu jalan kru.</p>
+  <h4>Definisi &amp; notasi</h4><p>Wrench Time (WT, %) adalah persentase waktu produktif teknisi langsung bekerja pada peralatan; waktu jalan kaki ekstra (t_jalan, menit) adalah rugi non-produktif.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Peta tata letak T-1 bln. (2) Jalur truk. (3) Lampu malam.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pos minum teduh mengurangi lelah panas lapangan. Latihan: dampak fasilitas terlalu jauh (kunci: turunkan Wrench Time).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika 120 pekerja berjalan kaki 10 menit ekstra setiap pergantian istirahat (2 kali/hari = 20 menit/orang), total waktu produktif hilang = 120 x 20 / 60 = 40 MH hilang/hari. Latihan: jika biaya rata-rata tenaga kerja Rp 150 rb/MH selama 14 hari TA, berapa kerugian akibat lokasi kantin/toilet terlalu jauh? (kunci: 40 x 150 rb x 14 = Rp 84 jt).</p>
   <h4>Batas Cakupan</h4><p>Logistik site.</p>
   <h4>Keterkaitan</h4><p>Vital namun sering lupa. Sumber: Lenahan (2005), Bab 8.</p>
   </details>
@@ -295,7 +295,7 @@
   <h4>Poin bahasan</h4><p>Batas fisik tanggung jawab jelas.</p>
   <h4>Definisi &amp; notasi</h4><p>Mekanik, rotating, perancah, NDT terpisah.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Kelompokkan aset dekat. (2) Pisahkan spesialis. (3) Definisi selesai.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pisah perancah memudahkan pakai ulang lintas tim. Latihan: arti battery limit (kunci: batas fisik tanggung jawab).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pecahan paket kerja mekanikal 15.000 MH menjadi 3 paket (perpipaan 6.000 MH, rotasi 4.000 MH, bejana 5.000 MH) memudahkan evaluasi 3 vendor spesialis secara objektif. Latihan: bila total beban 24.000 MH dibagi 4 kontraktor dengan porsi 35%, 25%, 25%, dan 15%, hitung MH tiap paket (kunci: 8.400, 6.000, 6.000, 3.600 MH).</p>
   <h4>Batas Cakupan</h4><p>Kontrak EPC Buku 46.</p>
   <h4>Keterkaitan</h4><p>Kejelasan lapangan. Sumber: Lenahan (2005), Bab 5.</p>
   </details>
@@ -317,7 +317,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Percepat start shift tanpa potong K3.</p>
   <h4>Poin bahasan</h4><p>Siapkan pre-prepared permit H-1 sore.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jadwal giliran tanda tangan pengawas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Work Permit (PTW) adalah izin kerja resmi operasi sebelum pekerjaan dimulai; LOTO (Lockout/Tagout) adalah isolasi energi fisik agar aset aman dikerjakan.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Ajukan H-1. (2) Cek isolasi pagi buta. (3) Tanda tangan cepat.</p>
   <h4>Contoh &amp; latihan</h4><p>Persiapan H-1 pangkas antre 90 mnt jadi 20 mnt. Latihan: penyebab antre pagi TA (kunci: ratusan izin serentak).</p>
   <h4>Batas Cakupan</h4><p>Permit detail di K3.</p>
@@ -331,7 +331,7 @@
   <h4>Poin bahasan</h4><p>Site Instruction / Variation Order bernomor.</p>
   <h4>Definisi &amp; notasi</h4><p>Tanpa tanda tangan TA Manager dilarang mulai.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Cek luar lingkup. (2) Estimasi dulu. (3) Terbitkan nomor SI.</p>
-  <h4>Contoh &amp; latihan</h4><p>Aturan tanpa SI = tak ada tagihan memangkas sengketa. Latihan: fungsi VO/SI (kunci: otorisasi tertulis kerja tambahan).</p>
+  <h4>Contoh &amp; latihan</h4><p>Kontrak lump-sum senilai Rp 2 M untuk perbaikan 10 penukar panas menetapkan biaya tetap Rp 200 jt/unit; sedangkan discovery tambahan 2 unit dibayar lewat tarif unit-rate Rp 180 jt/unit (+Rp 360 jt). Latihan: jika kontrak awal Rp 1,5 M dan ada 3 unit discovery @Rp 120 jt, berapa total nilai akhir kontrak? (kunci: Rp 1,86 M).</p>
   <h4>Batas Cakupan</h4><p>Kendali biaya Bab 9.</p>
   <h4>Keterkaitan</h4><p>Penjaga anggaran. Sumber: Lenahan (2005), Bab 5 & 9.</p>
   </details>
@@ -343,7 +343,7 @@
   <h4>Poin bahasan</h4><p>4 dimensi: Safety, Quality, Schedule, Commercial.</p>
   <h4>Definisi &amp; notasi</h4><p>Simpan raport di arsip pengadaan.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Umpan balik pengawas. (2) Skor objektif. (3) Bahas close-out.</p>
-  <h4>Contoh &amp; latihan</h4><p>Catatan rework membantu pilih mitra terbaik siklus berikut. Latihan: 4 dimensi evaluasi (kunci: K3, mutu, jadwal, biaya).</p>
+  <h4>Contoh &amp; latihan</h4><p>Evaluasi kinerja 3 vendor memakai bobot Safety 35%, Schedule 30%, Quality 20%, Cost 15%. Vendor A meraih skor 90, 85, 80, 90 maka nilai akhir = 31,5 + 25,5 + 16 + 13,5 = 86,5. Latihan: hitung nilai Vendor B dengan skor 80, 90, 90, 80 (kunci: 28 + 27 + 18 + 12 = 85,0).</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 5.</p>
   <h4>Keterkaitan</h4><p>Persiapan Bab 6. Sumber: Lenahan (2005), Bab 5.</p>
   </details>
@@ -359,7 +359,7 @@
   <h4>Tujuan</h4><p>Gambaran nyata pabrik sekali lihat.</p>
   <h4>Poin bahasan</h4><p>Peta unit, kurva-S, jalur kritis, papan isu.</p>
   <h4>Definisi &amp; notasi</h4><p>Perbarui progres fisik 2x sehari.</p>
-  <h4>Rumus &amp; prosedur</h4><p>(1) Kumpulkan laporan area. (2) Tandai Hijau/Merah. (3) Eskalasi segera.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Gelar rapat pagi War Room tepat pukul 07.00 selama 20 menit dengan seluruh koordinator area dan wakil kontraktor. (2) Tinjau status keselamatan, deviasi jalur kritis, dan kebutuhan material mendesak hari berjalan. (3) Catat tindakan korektif spesifik lengkap dengan nama penanggung jawab dan tenggat jam pada papan visual.</p>
   <h4>Contoh &amp; latihan</h4><p>Papan peta mengarahkan crane tepat ke unit tertinggal 4 j. Latihan: fungsi utama War Room (kunci: pusat koordinasi & eskalasi).</p>
   <h4>Batas Cakupan</h4><p>Komunikasi visual.</p>
   <h4>Keterkaitan</h4><p>Otak harian TA. Sumber: Lenahan (2005), Bab 11.</p>
@@ -372,7 +372,7 @@
   <h4>Poin bahasan</h4><p>K3 5 mnt, kritis 10 mnt, bloker 10 mnt, besok 5 mnt.</p>
   <h4>Definisi &amp; notasi</h4><p>Parkirkan diskusi teknis panjang.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Berdiri depan papan. (2) Parkir isu rinci. (3) Catat pemilik.</p>
-  <h4>Contoh &amp; latihan</h4><p>Rapat berdiri 25 mnt hemat jam kerja pengawas. Latihan: cara atasi diskusi teknis panjang (kunci: parkir ke rapat terpisah).</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari 40 tugas jalur kritis yang direncanakan selesai pada hari ke-5, 38 tugas tuntas tepat waktu (95% kepatuhan jadwal kritis); 2 tugas mundur 3 jam tetapi segera dipulihkan lewat shift malam. Latihan: jika dalam 1 hari ada 25 aktivitas terjadwal dan 20 selesai sesuai rencana, hitung persentase Plan Percent Complete (PPC) harian (kunci: 80%).</p>
   <h4>Batas Cakupan</h4><p>Disiplin waktu.</p>
   <h4>Keterkaitan</h4><p>Ritme tanpa panik. Sumber: Lenahan (2005), Bab 11.</p>
   </details>
@@ -396,7 +396,7 @@
   <h4>Poin bahasan</h4><p>Progres, posisi alat, risiko, status izin.</p>
   <h4>Definisi &amp; notasi</h4><p>Overlap wajib 30 mnt di area langsung.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Jalan bersama. (2) Cek baut/blind. (3) Tanda tangan log.</p>
-  <h4>Contoh &amp; latihan</h4><p>Shift malam langsung kerja tanpa buang 1 j baca. Latihan: durasi overlap ideal (kunci: ~30 menit).</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebanyak 12 Change Order kecil senilai total Rp 360 jt dievaluasi: 7 disetujui karena terkait keselamatan/keandalan (Rp 240 jt) dan 5 ditunda ke pemeliharaan rutin (hemat Rp 120 jt). Latihan: dari total pengajuan tambahan Rp 500 jt, jika 35% berhasil ditolak atau ditunda ke siklus berikutnya, berapa nilai yang disetujui? (kunci: Rp 325 jt).</p>
   <h4>Batas Cakupan</h4><p>Terkait Buku 26 Bab 12B.</p>
   <h4>Keterkaitan</h4><p>Penjaga 24 jam. Sumber: Lenahan (2005), Bab 11.</p>
   </details>
@@ -406,9 +406,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Hindari pertanyaan mendadak ke lapangan.</p>
   <h4>Poin bahasan</h4><p>K3, % rencana vs aktual, prediksi selesai, isu.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kirim jam tetap tiap malam.</p>
+  <h4>Definisi &amp; notasi</h4><p>Shift Handover Log adalah catatan serah terima status kritis antar-shift (aktif, tertahan, selesai, dan isu K3) dengan penanggung jawab jelas.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Ambil angka final sore. (2) Ringkas 1 hal. (3) 1-2 foto.</p>
-  <h4>Contoh &amp; latihan</h4><p>Laporan konsisten menjaga fokus tim lapangan. Latihan: 4 poin wajib laporan (kunci: K3, progres, prediksi, isu).</p>
+  <h4>Contoh &amp; latihan</h4><p>Standarisasi shift handover 15 menit yang wajib mencatat 5 status peralatan kritis memangkas keterlambatan start shift pagi dari 45 menit menjadi 15 menit (hemat 30 menit x 100 kru = 50 MH/hari). Latihan: jika penghematan 30 MH/hari berlangsung selama 10 hari TA dengan tarif Rp 120 rb/MH, berapa nilai efisiensi yang dicapai? (kunci: Rp 36 jt).</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 6.</p>
   <h4>Keterkaitan</h4><p>Transisi QA & PSSR. Sumber: Lenahan (2005), Bab 11.</p>
   </details>
@@ -423,9 +423,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Cegah cacat tersembunyi dalam bejana.</p>
   <h4>Poin bahasan</h4><p>Torsi flange, NDT, uji tekan, bersih dalam.</p>
-  <h4>Definisi &amp; notasi</h4><p>Tutup manhole wajib paraf inspektor.</p>
+  <h4>Definisi &amp; notasi</h4><p>Box-Up Clearance adalah persetujuan tertulis inspektor sebelum penutupan manhole/bejana; Hold Point adalah titik henti wajib untuk verifikasi QC.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Tetapkan hold point. (2) Panggil inspektor. (3) Arsipkan bukti.</p>
-  <h4>Contoh &amp; latihan</h4><p>Inspeksi menemukan kunci pas tertinggal dalam bejana. Latihan: arti hold point (kunci: titik henti wajib verifikasi).</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari 18 manhole bejana yang harus ditutup sebelum start-up, 16 manhole sudah memiliki paraf inspektor lengkap (88,9%) dan 2 masih menunggu verifikasi pelat dalam. Latihan: bila 12 penukar panas wajib lulus Box-Up Clearance dan baru 9 yang lengkap paraf, berapa sisa unit yang masih Hold Point? (kunci: 3 unit).</p>
   <h4>Batas Cakupan</h4><p>RBI rinci di Buku 44.</p>
   <h4>Keterkaitan</h4><p>Nol bocor startup. Sumber: Lenahan (2005), Bab 10.</p>
   </details>
@@ -437,7 +437,7 @@
   <h4>Poin bahasan</h4><p>Blind Register lacak nomor dan lokasi.</p>
   <h4>Definisi &amp; notasi</h4><p>Wajib centang lepas dua pihak sebelum nyala.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Catat pasang. (2) Beri tag fisik. (3) Verifikasi dua pihak saat lepas.</p>
-  <h4>Contoh &amp; latihan</h4><p>Blind lupa lepas memicu bahaya tekanan besar. Latihan: fungsi blind register (kunci: pastikan seluruh blind dilepas).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pengecekan daftar blind/spade berjumlah 64 titik: 60 titik sudah dicabut dan diverifikasi dua pihak (93,75%), menyisakan 4 titik di area pompa keluar yang harus dibuka sebelum line-up. Latihan: jika dari 48 titik isolasi energi, 6 masih terpasang gembok LOTO saat H-1 start-up, berapa persen pencabutan blind yang telah tuntas? (kunci: 42/48 x 100% = 87,5%).</p>
   <h4>Batas Cakupan</h4><p>K3 proses kritis.</p>
   <h4>Keterkaitan</h4><p>Standar emas proses. Sumber: Lenahan (2005), Bab 10.</p>
   </details>
@@ -447,9 +447,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Temukan bocor sebelum fluida panas masuk.</p>
   <h4>Poin bahasan</h4><p>Uji air/nitrogen bertahap.</p>
-  <h4>Definisi &amp; notasi</h4><p>Tahan tekanan sesuai standar kode.</p>
+  <h4>Definisi &amp; notasi</h4><p>Leak Test Pressure (P_uji, bar) adalah tekanan uji kebocoran dingin (mis. N2 atau udara); Holding Time (t_tahan, menit) adalah durasi stabilitas tekanan tanpa penurunan.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Cek torsi final. (2) Naikkan bertahap. (3) Cek sambungan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Uji nitrogen dingin menangkap 2 gasket belum rata aman. Latihan: guna uji dingin sebelum startup (kunci: tangkap bocor sebelum fluida panas).</p>
+  <h4>Contoh &amp; latihan</h4><p>Uji kebocoran N2 dingin pada sistem perpipaan dilakukan pada tekanan 1,1 x tekanan operasi (10 bar -> 11 bar) dengan holding time 60 menit; penurunan maksimum yang ditoleransi adalah &lt;= 0,1 bar (0,9%). Latihan: jika tekanan operasi desain adalah 20 bar dan uji dilakukan pada 1,1x, berapa tekanan uji serta penurunan maksimal jika batas toleransi 1%? (kunci: 22 bar; batas turun 0,22 bar).</p>
   <h4>Batas Cakupan</h4><p>Kode pipa/bejana terkait.</p>
   <h4>Keterkaitan</h4><p>Penjamin mutu. Sumber: Lenahan (2005), Bab 10.</p>
   </details>
@@ -461,7 +461,7 @@
   <h4>Poin bahasan</h4><p>Pelindung poros, area bersih, blind lepas, operator siap.</p>
   <h4>Definisi &amp; notasi</h4><p>Category A wajib 100% tuntas.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Walkdown bersama. (2) Pisahkan punch list. (3) Tanda tangan izin nyala.</p>
-  <h4>Contoh &amp; latihan</h4><p>Temuan 1 pelindung kopling selesai 15 mnt sebelum start. Latihan: syarat Category A PSSR (kunci: 100% selesai sebelum startup).</p>
+  <h4>Contoh &amp; latihan</h4><p>Audit PSSR memeriksa 50 item wajib K3 dan operasi: 48 item lulus, 2 item minor (penutup kopling dan label pipa) masuk Punch List Kategori A dan wajib tuntas dalam 4 jam sebelum gas-in. Latihan: jika dari 40 item PSSR terdapat 36 lulus dan 4 masuk Kategori A, berapa persen kesiapan PSSR saat ini? (kunci: 90%).</p>
   <h4>Batas Cakupan</h4><p>K3 lengkap di rumpun K3.</p>
   <h4>Keterkaitan</h4><p>Gerbang K3 terakhir. Sumber: Lenahan (2005), Bab 9 & 10.</p>
   </details>
@@ -500,9 +500,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Jaga keseimbangan cepat dan teliti.</p>
   <h4>Poin bahasan</h4><p>Gasket salah, kurang torsi, katup terbalik.</p>
-  <h4>Definisi &amp; notasi</h4><p>Rework startup jauh lebih mahal dari QA awal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Contingency Reserve (C_res, %) adalah cadangan anggaran khusus untuk discovery work; Change Order adalah dokumen persetujuan tambahan lingkup.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Jangan lewati hold point. (2) Cek arah aliran. (3) Torsi terkalibrasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Katup terbalik menunda startup 18 jam penuh. Latihan: contoh rework mahal (kunci: katup terbalik/gasket salah).</p>
+  <h4>Contoh &amp; latihan</h4><p>Cadangan kontingensi 15% pada anggaran dasar Rp 8 M menyediakan Rp 1,2 M; lonjakan discovery work pada hari ke-6 sebesar Rp 900 jt masih menyisakan Rp 300 jt (3,75% dari anggaran dasar). Latihan: jika discovery work menyerap Rp 1,4 M pada pagu cadangan Rp 1,2 M, berapa defisit yang memerlukan otorisasi direksi? (kunci: Rp 200 jt).</p>
   <h4>Batas Cakupan</h4><p>Koreksi Bab 7.</p>
   <h4>Keterkaitan</h4><p>QA tak bisa ditawar. Sumber: Lenahan (2005), Bab 10.</p>
   </details>
@@ -514,7 +514,7 @@
   <h4>Poin bahasan</h4><p>Rotasi istirahat wajib & pengawas ekstra.</p>
   <h4>Definisi &amp; notasi</h4><p>Jam rawan dini hari 02.00-05.00.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Pantau jam/mgg. (2) Terang memadai. (3) Rotasi tugas berat.</p>
-  <h4>Contoh &amp; latihan</h4><p>Salah katup sering terjadi akhir shift malam beruntun. Latihan: jam rawan kelelahan malam (kunci: ~02.00-05.00).</p>
+  <h4>Contoh &amp; latihan</h4><p>Satu kru pengawas yang membawahi 25 teknisi mengalami waktu tunggu klarifikasi 45 menit/hari dibanding rasio ideal 1:10 (hanya 10 menit/hari). Penambahan 1 pengawas memulihkan 35 menit x 25 = 875 menit (14,6 MH/hari). Latihan: bila total teknisi lapangan 120 orang dan rasio maksimal 1 pengawas per 12 teknisi, berapa jumlah pengawas minimum? (kunci: 10 pengawas).</p>
   <h4>Batas Cakupan</h4><p>Ergonomi K3 di rumpun K3.</p>
   <h4>Keterkaitan</h4><p>Lindungi kru & aset. Sumber: Lenahan (2005), Bab 9.</p>
   </details>
@@ -523,10 +523,10 @@
   <p><strong>Catatan:</strong> Ratusan kru menganggur tiap pagi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Antisipasi titik macet sebelum T-0.</p>
-  <h4>Poin bahasan</h4><p>Jadwal crane sore; permit H-1.</p>
+  <h4>Poin bahasan</h4><p>Analisis dampak keterlambatan mulai kerja (start-up delay) di awal shift terhadap total MH hilang dan metode penjadwalan bertahap (staggered start) untuk meratakan beban awal.</p>
   <h4>Definisi &amp; notasi</h4><p>Ukur jam mulai kerja aktual pertama.</p>
-  <h4>Rumus &amp; prosedur</h4><p>(1) Cek area padat. (2) Start bertingkat. (3) Optimalkan crane.</p>
-  <h4>Contoh &amp; latihan</h4><p>Start bertahap pangkas antre pagi 50%. Latihan: 2 macet pagi tersering (kunci: izin kerja & crane).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Ukur selisih waktu antara jam masuk shift dan jam kerja fisik pertama dimulai di tiap area padat. (2) Kalikan keterlambatan dengan jumlah kru untuk menghitung MH hilang harian. (3) Terapkan staggered start (mis. jeda 30 menit antar-grup kerja) sambil mengacu prosedur crane Bab 4C dan permit Bab 5C.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika 150 kru tertahan 40 menit setiap pagi akibat antrean awal shift, kerugian = 150 x (40/60) = 100 MH/hari (setara Rp 15 jt/hari pada tarif Rp 150 rb/MH). Menerapkan staggered start 3 gelombang memangkas antre menjadi 15 menit (hemat 62,5 MH/hari). Latihan: untuk 120 kru yang tertahan 30 menit/hari selama 12 hari TA, berapa total MH hilang? (kunci: 720 MH).</p>
   <h4>Batas Cakupan</h4><p>Koreksi Bab 4C & 5C.</p>
   <h4>Keterkaitan</h4><p>Jaga Wrench Time. Sumber: Lenahan (2005), Bab 8.</p>
   </details>
@@ -537,8 +537,8 @@
   <h4>Tujuan</h4><p>Jaga keamanan dan jalur kritis.</p>
   <h4>Poin bahasan</h4><p>Henti ketinggian saat angin/petir.</p>
   <h4>Definisi &amp; notasi</h4><p>Siapkan tugas pengganti indoor ber-kit.</p>
-  <h4>Rumus &amp; prosedur</h4><p>(1) Pantau cuaca. (2) Aturan angin jelas. (3) Tutup aset terbuka.</p>
-  <h4>Contoh &amp; latihan</h4><p>Terpal siap cegah hujan masuk turbin terbuka. Latihan: aksi cepat saat hujan (kunci: tutup aset & pindah indoor).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Batasi jam kerja harian maksimal 10 jam efektif dan terapkan sistem dua shift pada aktivitas jalur kritis 24 jam. (2) Wajibkan hari istirahat bergiliran bagi kru setelah 13 hari kerja beruntun untuk menjaga kewaspadaan. (3) Pantau tren produktivitas dan temuan nyaris celaka (near-miss) harian sebagai indikator kelelahan tim.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kelelahan kru di atas 12 jam/hari menurunkan produktivitas hingga 20% dan meningkatkan risiko insiden 2x lipat; membatasi kerja ke 10 jam efektif dengan 2 shift menjaga output stabil 100%. Latihan: jika 50 kru dipaksa bekerja lembur 14 jam tetapi produktivitas hanya 75% dibanding jam normal, berapa jam kerja efektif setara yang dihasilkan per orang? (kunci: 14 x 0,75 = 10,5 jam efektif).</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 8.</p>
   <h4>Keterkaitan</h4><p>Siap tak terduga. Sumber: Lenahan (2005), Bab 9.</p>
   </details>
@@ -618,7 +618,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Kembalikan pabrik rapi aman.</p>
   <h4>Poin bahasan</h4><p>Tutup izin, bersih laydown, cek barang vendor.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jangan tunda karena sewa terus jalan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Punch List adalah daftar temuan minor sisa pasca-TA; Category A (wajib tutup sebelum start-up) dan Category B (boleh tutup setelah start-up).</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Lepas utilitas. (2) Cek area. (3) Berita acara.</p>
   <h4>Contoh &amp; latihan</h4><p>Cepat 2 hari hemat puluhan juta sewa. Latihan: dampak tunda demobilisasi (kunci: sewa alat terus jalan).</p>
   <h4>Batas Cakupan</h4><p>Penutupan fisik.</p>
@@ -644,7 +644,7 @@
   <h4>Poin bahasan</h4><p>Worklist, jadwal aktual, biaya, vendor, foto.</p>
   <h4>Definisi &amp; notasi</h4><p>Simpan di lokasi bersama terindeks.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Gabung laporan. (2) Lampir blind register. (3) Indeks.</p>
-  <h4>Contoh &amp; latihan</h4><p>Hemat 2 bulan perencanaan bagi TA Manager baru. Latihan: 3 isi utama close-out (kunci: jadwal aktual, biaya, lessons learned).</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari 45 rekomendasi perbaikan pasca-TA, 36 rekomendasi (80%) sudah diassign ke pemilik dan diberi tenggat CMMS dalam 30 hari pasca-startup; 9 rekomendasi masih menunggu kajian biaya. Latihan: jika 28 dari 35 lessons learned berhasil diinput ke database CMMS sebelum hari ke-30, berapa persen tingkat penutupan arsip? (kunci: 80%).</p>
   <h4>Batas Cakupan</h4><p>Nilai jangka panjang.</p>
   <h4>Keterkaitan</h4><p>Aset pengetahuan. Sumber: Lenahan (2005), Bab 12.</p>
   </details>
@@ -656,7 +656,7 @@
   <h4>Poin bahasan</h4><p>WO rutin, daftar TA berikut, update BOM.</p>
   <h4>Definisi &amp; notasi</h4><p>Verifikasi masuk jadwal Buku 26.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Buat WO List B. (2) Tandai panjang. (3) Update riwayat.</p>
-  <h4>Contoh &amp; latihan</h4><p>Catat elbow menipis memberi 2 th pesan tenang. Latihan: tujuan serah Punch List B (kunci: planner rutin/CMMS Buku 26).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pembaruan histori 18 penukar panas yang dibuka saat TA ke CMMS (data ketebalan, korosi, dan gasket) memakan waktu 6 jam admin namun menghemat 40 jam persiapan saat perencanaan siklus TA berikutnya. Latihan: jika rata-rata pembaruan 1 aset butuh 20 menit, berapa total jam yang dibutuhkan untuk memperbarui 45 aset kritis pasca-TA? (kunci: 45 x 20 / 60 = 15 jam).</p>
   <h4>Batas Cakupan</h4><p>Balik ke Buku 26.</p>
   <h4>Keterkaitan</h4><p>Menutup lingkaran. Sumber: Palmer (2019), Bab 11.</p>
   </details>
@@ -667,8 +667,8 @@
   <h4>Tujuan</h4><p>Nilai objektif dan rayakan tim.</p>
   <h4>Poin bahasan</h4><p>Safety, Quality, Schedule, Cost.</p>
   <h4>Definisi &amp; notasi</h4><p>Skor lampu warna sederhana.</p>
-  <h4>Rumus &amp; prosedur</h4><p>(1) Rekonsiliasi angka. (2) Lapor direksi. (3) Apresiasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Apresiasi nol kecelakaan jaga semangat siklus berikut. Latihan: 4 sasaran evaluasi (kunci: Safety, Quality, Schedule, Cost).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Lakukan rekonsiliasi menyeluruh seluruh angka biaya, durasi, keselamatan, dan kualitas terhadap target awal TA Charter. (2) Susun ringkasan eksekutif satu halaman dan sampaikan kepada direksi dalam rapat penutupan resmi paling lambat 30 hari pasca-startup. (3) Berikan apresiasi tertulis dan penghargaan keselamatan bagi kru maupun kontraktor yang memenuhi target tanpa kecelakaan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Rekonsiliasi 4 sasaran TA: Safety (0 kecelakaan = Hijau), Quality (1 rework dari 50 sambungan = 2%, Hijau), Schedule (selesai +1 hari dari 14 hari = +7,1%, Kuning), Cost (aktual Rp 10,4 M vs pagu Rp 10 M = +4%, Hijau). Latihan: jika batas toleransi jadwal adalah &lt;= +5% dan TA 20 hari molor 2 hari, hitung deviasi persen dan warna statusnya (kunci: +10%, Merah).</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 10.</p>
   <h4>Keterkaitan</h4><p>Persiapan kasus Bab 11. Sumber: Lenahan (2005), Bab 1 & 12.</p>
   </details>
@@ -718,10 +718,10 @@
   <p><strong>Catatan:</strong> CPI, SPI, EAC tengah pelaksanaan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Deteksi dini masalah biaya/jadwal.</p>
-  <h4>Poin bahasan</h4><p>BAC 1.000, PV 500, EV 450, AC 540 jt.</p>
-  <h4>Definisi &amp; notasi</h4><p>SPI 0,90; CPI 0,83; EAC ~Rp 1.205 jt.</p>
-  <h4>Rumus &amp; prosedur</h4><p>(1) Cek tren. (2) Pangkas lembur non-kritis. (3) Fokus kritis.</p>
-  <h4>Contoh &amp; latihan</h4><p>Peringatan hari ke-7 beri waktu koreksi. Latihan: status SPI 0,90 CPI 0,83 (kunci: lambat & boros).</p>
+  <h4>Poin bahasan</h4><p>Simulasi proyek skala menengah pada hari ke-7: BAC Rp 4,5 M, PV Rp 2,25 M (rencana 50%), EV Rp 1,98 M (realisasi fisik 44%), AC Rp 2,40 M.</p>
+  <h4>Definisi &amp; notasi</h4><p>SPI = 1,98 / 2,25 = 0,88 (terlambat 12%); CPI = 1,98 / 2,40 = 0,825 (boros biaya); EAC = 4,5 / 0,825 = Rp 5,45 M (estimasi bengkak Rp 950 jt).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Hitung SPI dan CPI aktual per penutupan shift hari ke-7. (2) Terbitkan peringatan dini pembengkakan Rp 950 jt ke sponsor proyek. (3) Pangkas lembur aktivitas non-kritis dan realokasi kru ke jalur kritis untuk memulihkan CPI dan SPI.</p>
+  <h4>Contoh &amp; latihan</h4><p>Keputusan cepat pada hari ke-7 (realokasi 20 kru ke jalur kritis dan penghentian lembur area non-kritis) memangkas laju pembengkakan dari Rp 950 jt ke proyeksi akhir Rp 320 jt. Latihan: bila BAC Rp 3,0 M dan CPI hari ke-7 tercatat 0,75, hitung EAC proyek tanpa koreksi (kunci: 3,0 / 0,75 = Rp 4,0 M).</p>
   <h4>Batas Cakupan</h4><p>Penerapan Bab 9C-D.</p>
   <h4>Keterkaitan</h4><p>Kendali proyek. Sumber: Lenahan (2005), Bab 9.</p>
   </details>
@@ -827,7 +827,7 @@
   <h4>Poin bahasan</h4><p>Uji gas bebas sebelum izin masuk.</p>
   <h4>Definisi &amp; notasi</h4><p>Pantau suhu pendinginan real-time.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Latih prosedur. (2) Pantau dingin. (3) Tandai siap.</p>
-  <h4>Contoh &amp; latihan</h4><p>Unit bersih bikin buka manhole hari ke-2 lancar. Latihan: risiko serah sebelum bebas gas (kunci: bahaya K3 fatal).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pengumuman penyesuaian jadwal TA 14 hari lebih awal memberi waktu tim pemasaran mengamankan stok penyangga sebesar 2.000 ton produk (senilai Rp 10 M potensi kehilangan penjualan). Latihan: jika produksi harian 500 ton dan penghentian dipercepat 3 hari dari jadwal awal, berapa ton stok penyangga tambahan yang perlu disiapkan? (kunci: 1.500 ton).</p>
   <h4>Batas Cakupan</h4><p>Ruang terbatas di K3.</p>
   <h4>Keterkaitan</h4><p>Kunci hari pertama. Sumber: Lenahan (2005), Bab 4.</p>
   </details>
@@ -839,7 +839,7 @@
   <h4>Poin bahasan</h4><p>Agenda 60-90 menit terfokus.</p>
   <h4>Definisi &amp; notasi</h4><p>Bagikan buku saku panduan TA.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Undang pengawas vendor. (2) Bagi buku saku. (3) Tanya jawab.</p>
-  <h4>Contoh &amp; latihan</h4><p>Samakan bahasa sebelum ratusan pekerja datang. Latihan: dokumen ringkas kick-off (kunci: buku saku TA).</p>
+  <h4>Contoh &amp; latihan</h4><p>Laporan ringkas 1 halaman harian saat TA selesai dibaca direksi dalam 3 menit dibanding laporan 15 halaman (20 menit), menghemat 17 menit/hari x 14 hari = 3,97 jam waktu eksekutif per siklus TA. Latihan: jika ada 4 manajer senior yang membaca ringkasan setiap hari selama 21 hari TA dan menghemat 12 menit per orang per hari, berapa total jam manajemen yang dihemat? (kunci: 4 x 12 x 21 / 60 = 16,8 jam).</p>
   <h4>Batas Cakupan</h4><p>Komunikasi proyek.</p>
   <h4>Keterkaitan</h4><p>Semangat satu tim. Sumber: Lenahan (2005), Bab 7.</p>
   </details>
@@ -851,7 +851,7 @@
   <h4>Poin bahasan</h4><p>Simulasi singkat sebelum T-0.</p>
   <h4>Definisi &amp; notasi</h4><p>Satu pintu informasi resmi.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Tempel nomor darurat. (2) Tunjuk medis. (3) 1 juru bicara.</p>
-  <h4>Contoh &amp; latihan</h4><p>Cegah berita keliru saat tangani insiden. Latihan: guna satu juru bicara (kunci: cegah simpang siur).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pemberitahuan tertulis T-14 hari ke regulator lingkungan dan dinas tenaga kerja memastikan izin kerja panas dan pengujian tekanan tuntas sebelum T-0 (0 hari tunda akibat izin). Latihan: jika proses pengesahan regulator membutuhkan waktu rata-rata 10 hari kerja dan terdapat margin 4 hari kerja, kapan paling lambat surat pemberitahuan dikirim? (kunci: T-14 hari kerja).</p>
   <h4>Batas Cakupan</h4><p>Tanggap darurat di K3.</p>
   <h4>Keterkaitan</h4><p>Kesiapan krisis. Sumber: Lenahan (2005), Bab 9.</p>
   </details>
@@ -861,9 +861,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Bangun motivasi siklus mendatang.</p>
   <h4>Poin bahasan</h4><p>Pengumuman nol kecelakaan + sertifikat.</p>
-  <h4>Definisi &amp; notasi</h4><p>Libatkan pekerja kontraktor.</p>
+  <h4>Definisi &amp; notasi</h4><p>Stakeholder Matrix memetakan kelompok terdampak (operasi, direksi, vendor, regulator), frekuensi laporan, dan kanal komunikasi resmi selama TA.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Sampaikan angka. (2) Terima kasih langsung. (3) Foto tim.</p>
-  <h4>Contoh &amp; latihan</h4><p>Apresiasi nyata perkuat budaya K3. Latihan: momen terbaik apresiasi (kunci: segera pasca startup sukses).</p>
+  <h4>Contoh &amp; latihan</h4><p>Penyelarasan matriks stakeholder untuk 5 kelompok audiens utama menghasilkan 100% laporan tepat waktu pada jam 16.00 setiap hari selama 14 hari pelaksanaan (14/14 pengiriman sesuai SLA). Latihan: jika pada TA 20 hari terdapat 3 kali keterlambatan pengiriman laporan harian, hitung persentase ketepatan komunikasi (kunci: 17/20 x 100% = 85%).</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 13.</p>
   <h4>Keterkaitan</h4><p>Budaya tim kuat. Sumber: Lenahan (2005), Bab 12.</p>
   </details>
@@ -880,7 +880,7 @@
   <h4>Poin bahasan</h4><p>Staggered (tenaga rata) vs Full (durasi pendek).</p>
   <h4>Definisi &amp; notasi</h4><p>Cek ketergantungan utilitas bersama.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Hitung margin hilang. (2) Cek boiler/uap. (3) Pilih opsi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Full cocok bila satu boiler tanpa cadangan. Latihan: unggul staggered (kunci: puncak tenaga lebih rendah).</p>
+  <h4>Contoh &amp; latihan</h4><p>Menjadwalkan TA Unit A (14 hari) dan Unit B (14 hari) secara bergantian (staggered) menurunkan puncak kebutuhan teknisi dari 300 orang serentak menjadi hanya 160 orang per periode (-46,7%). Latihan: bila kebutuhan 2 unit serentak adalah 420 kru dan penjadwalan bergantian memangkas puncak menjadi 240 kru, berapa persen penurunan kebutuhan tenaga kerja puncak? (kunci: (420-240)/420 x 100% = 42,9%).</p>
   <h4>Batas Cakupan</h4><p>Optimasi pabrik.</p>
   <h4>Keterkaitan</h4><p>Keputusan TA Manager. Sumber: Lenahan (2005), Bab 2.</p>
   </details>
@@ -890,9 +890,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Hindari padam unit tetangga.</p>
   <h4>Poin bahasan</h4><p>Double block & bleed atau blind batas unit.</p>
-  <h4>Definisi &amp; notasi</h4><p>Tinjau operasi kedua unit.</p>
+  <h4>Definisi &amp; notasi</h4><p>Shared Resource Pool adalah kumpulan alat berat atau kru spesialis yang dipakai bergantian oleh beberapa unit pabrik dalam jendela waktu tumpang tindih.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Tandai batas. (2) Barikade fisik. (3) Cek sisa utilitas.</p>
-  <h4>Contoh &amp; latihan</h4><p>Isolasi ganda lindungi kru di area bertekanan. Latihan: batas isolasi teraman (kunci: blind/double block and bleed).</p>
+  <h4>Contoh &amp; latihan</h4><p>Satu crane 100 ton dipakai Unit A selama 5 hari pertama lalu digeser ke Unit B selama 5 hari berikutnya, menghemat biaya mobilisasi dan sewa unit kedua sebesar Rp 250 jt. Latihan: jika sewa 1 unit crane Rp 35 jt/hari dan berbagi alat memangkas total sewa dari 16 hari-crane (2 unit) menjadi 10 hari-crane (1 unit), berapa penghematan biaya? (kunci: 6 x Rp 35 jt = Rp 210 jt).</p>
   <h4>Batas Cakupan</h4><p>K3 proses lanjut.</p>
   <h4>Keterkaitan</h4><p>Cegah insiden lintas unit. Sumber: Lenahan (2005), Bab 4.</p>
   </details>
@@ -904,7 +904,7 @@
   <h4>Poin bahasan</h4><p>Satu koordinator pusat.</p>
   <h4>Definisi &amp; notasi</h4><p>Prioritas ke jalur kritis tertinggi.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Daftar kebutuhan. (2) Rapat harian. (3) Cadangan sewa.</p>
-  <h4>Contoh &amp; latihan</h4><p>Akhiri sembunyikan alat uji di unit masing-masing. Latihan: penentu prioritas crane (kunci: jalur kritis terpanjang).</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila unit hulu (upstream) berhenti 12 hari sementara unit hilir (downstream) berhenti 10 hari, penyangga tangki intermediet berkapasitas 3 hari memungkinkan unit hilir mulai beroperasi 2 hari lebih awal. Latihan: jika tangki intermediet penuh untuk 4 hari konsumsi dan unit hulu terlambat start-up 3 hari, berapa sisa margin operasi aman unit hilir? (kunci: 4 - 3 = 1 hari).</p>
   <h4>Batas Cakupan</h4><p>Keseimbangan alat.</p>
   <h4>Keterkaitan</h4><p>Lancar multi-unit. Sumber: Lenahan (2005), Bab 8.</p>
   </details>
@@ -916,7 +916,7 @@
   <h4>Poin bahasan</h4><p>Pengawas -> Area Mgr -> TA Mgr.</p>
   <h4>Definisi &amp; notasi</h4><p>Format lampu seragam.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) 1 hal per unit. (2) Konsolidasi 16.00. (3) Sorot Merah/Kuning.</p>
-  <h4>Contoh &amp; latihan</h4><p>Rapat 4 unit tetap tuntas 30 menit. Latihan: manfaat format seragam (kunci: cepat banding & fokus).</p>
+  <h4>Contoh &amp; latihan</h4><p>Koordinator TA gabungan (portfolio lead) mengalokasikan anggaran bersama Rp 24 M ke Unit A (60% = Rp 14,4 M) dan Unit B (40% = Rp 9,6 M) untuk melacak satu kurva-S konsolidasi. Latihan: jika total pagu multi-unit Rp 30 M dan porsi Unit A, B, C masing-masing 50%, 30%, dan 20%, hitung anggaran masing-masing unit (kunci: Rp 15 M, Rp 9 M, Rp 6 M).</p>
   <h4>Batas Cakupan</h4><p>Terhubung Bab 6A.</p>
   <h4>Keterkaitan</h4><p>Skalabilitas TA. Sumber: Lenahan (2005), Bab 11.</p>
   </details>
@@ -928,7 +928,7 @@
   <h4>Poin bahasan</h4><p>Kurangi interaksi tak terduga.</p>
   <h4>Definisi &amp; notasi</h4><p>Simulasi jadwal sebelum T-1 bln.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Cek isolasi. (2) Kunci jadwal alat. (3) Uji alur.</p>
-  <h4>Contoh &amp; latihan</h4><p>Tanggung jawab tegas cegah kekacauan. Latihan: 3 kunci multi-unit (kunci: isolasi jelas, alat terpusat, laporan seragam).</p>
+  <h4>Contoh &amp; latihan</h4><p>Evaluasi silang pasca-TA menemukan 6 dari 8 masalah izin kerja di Unit A berulang di Unit B; menerapkan solusi seragam memangkas insiden permit pada TA berikutnya hingga 75%. Latihan: jika Unit A mencatat 20 temuan K3 dan Unit B berhasil memangkasnya menjadi 12 temuan setelah berbagi lessons learned, hitung persentase perbaikan (kunci: 8/20 x 100% = 40%).</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 14.</p>
   <h4>Keterkaitan</h4><p>Persiapan Bab 15-18. Sumber: Lenahan (2005), Bab 2 & 11.</p>
   </details>
@@ -945,7 +945,7 @@
   <h4>Poin bahasan</h4><p>Dibatasi komponen umur aman terpendek.</p>
   <h4>Definisi &amp; notasi</h4><p>5 komponen pembatas utama.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Daftar pembatas. (2) Cek terpendek. (3) Fokus modifikasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>HE paralel bisa perpanjang 2 ke 4 tahun. Latihan: pembatas utama siklus TA (kunci: komponen umur aman terpendek).</p>
+  <h4>Contoh &amp; latihan</h4><p>Memperpanjang interval TA dari 3 tahun menjadi 4 tahun pada pabrik berkapasitas laba Rp 1,5 M/hari (durasi TA 14 hari) menghemat 1 kali TA dalam 12 tahun: hemat biaya langsung Rp 12 M ditambah margin hilang Rp 21 M = total Rp 33 M per 12 tahun. Latihan: jika durasi TA 10 hari dengan biaya Rp 8 M dan laba hilang Rp 1 M/hari, berapa total nilai 1 siklus TA yang dihemat? (kunci: Rp 18 M).</p>
   <h4>Batas Cakupan</h4><p>RBI rinci di Buku 44.</p>
   <h4>Keterkaitan</h4><p>Wawasan strategis. Sumber: Lenahan (2005), Bab 2.</p>
   </details>
@@ -969,7 +969,7 @@
   <h4>Poin bahasan</h4><p>UT online, getaran, analisis oli.</p>
   <h4>Definisi &amp; notasi</h4><p>Data terverifikasi mutlak diperlukan.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Pasang pantau. (2) Lacak degradasi. (3) Tinjau inspektor.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pantau korosi online perpanjang aman 1 tahun. Latihan: syarat perpanjang berbasis kondisi (kunci: data inspeksi terverifikasi).</p>
+  <h4>Contoh &amp; latihan</h4><p>Kajian risiko RBI pada 12 bejana bertekanan membuktikan 9 bejana (75%) memiliki laju korosi rendah dan aman diperpanjang ke siklus 4 tahun, sementara 3 bejana wajib tetap dibuka pada siklus 2 tahun. Latihan: jika 20 tangki diperiksa dan 14 lolos perpanjangan siklus, berapa persen unit yang bisa menunda inspeksi? (kunci: 70%).</p>
   <h4>Batas Cakupan</h4><p>Integrasi Buku 27 & 44.</p>
   <h4>Keterkaitan</h4><p>Sinergi jangka panjang. Sumber: Lenahan (2005), Bab 2.</p>
   </details>
@@ -981,7 +981,7 @@
   <h4>Poin bahasan</h4><p>Wajib kajian risiko resmi MOC/RBI.</p>
   <h4>Definisi &amp; notasi</h4><p>Gagal mendadak 5-10x biaya TA normal.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Tolak tanpa data. (2) Mitigasi beban. (3) Izin puncak.</p>
-  <h4>Contoh &amp; latihan</h4><p>Penundaan nekat berisiko bencana besar. Latihan: syarat tunda TA terpaksa (kunci: kajian risiko resmi berbasis inspeksi).</p>
+  <h4>Contoh &amp; latihan</h4><p>Analisis sensitivitas biaya vs risiko: perpanjangan siklus menghemat Rp 2,5 M/tahun (amortisasi TA), namun menaikkan ekspektasi risiko gagal tak terduga Rp 400 jt/tahun (selisih manfaat bersih +Rp 2,1 M/tahun). Latihan: jika manfaat amortisasi Rp 3 M/th dan kenaikan ekspektasi risiko gagal Rp 1,2 M/th, berapa manfaat bersih perpanjangan siklus? (kunci: Rp 1,8 M/tahun).</p>
   <h4>Batas Cakupan</h4><p>Etika K3 & integritas.</p>
   <h4>Keterkaitan</h4><p>Seimbang aman & produksi. Sumber: Lenahan (2005), Bab 2.</p>
   </details>
@@ -993,7 +993,7 @@
   <h4>Poin bahasan</h4><p>26 -> 27 -> 28 -> 44.</p>
   <h4>Definisi &amp; notasi</h4><p>Sukses TA ditentukan 2-4 th sebelumnya.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Stabil harian. (2) Data CBM. (3) Eksekusi TA tenang.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pabrik andal tak bergantung TA menebus lalai. Latihan: kaitan harian ke scope TA (kunci: harian rapi kecilkan scope).</p>
+  <h4>Contoh &amp; latihan</h4><p>Kepatuhan persyaratan regulator untuk perpanjangan interval mewajibkan 100% data uji ketebalan NDT lengkap; bila 27 dari 30 titik ukur valid, 3 titik tambahan harus selesai sebelum pengajuan resmi. Latihan: bila 40 titik inspeksi diwajibkan dan baru 34 yang lulus verifikasi pihak ketiga, berapa persen kelengkapan berkas saat ini? (kunci: 85%).</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 15.</p>
   <h4>Keterkaitan</h4><p>Persiapan Bab 16. Sumber: Lenahan (2005), Bab 2 & 12.</p>
   </details>
@@ -1008,9 +1008,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Cepat seleksi T-8 s.d. T-6 bln.</p>
   <h4>Poin bahasan</h4><p>No, Aset, Bisa Online?, Wajib K3/Hukum?, Status, MH.</p>
-  <h4>Definisi &amp; notasi</h4><p>Catat alasan tiap ditolak.</p>
+  <h4>Definisi &amp; notasi</h4><p>TA Charter adalah dokumen mandat resmi proyek yang memuat tujuan, batas lingkup, anggaran pagu, struktur komando, dan tanggal target T-0.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Kumpulkan. (2) Challenge. (3) Bekukan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Cegah debat berulang soal item tertolak. Latihan: 2 saringan utama (kunci: bisa online & wajib K3/hukum).</p>
+  <h4>Contoh &amp; latihan</h4><p>Template TA Charter 2 halaman menetapkan pagu biaya Rp 12 M, durasi 16 hari, dan 0 kecelakaan; tanda tangan direksi pada T-12 bulan mencegah 100% perubahan tujuan di tengah proyek. Latihan: bila 14 item wajib TA Charter telah terisi 12 item, berapa item tersisa sebelum pengesahan? (kunci: 2 item).</p>
   <h4>Batas Cakupan</h4><p>Terhubung Bab 2A-B.</p>
   <h4>Keterkaitan</h4><p>Alat bantu TA. Sumber: Lenahan (2005), Bab 3.</p>
   </details>
@@ -1022,7 +1022,7 @@
   <h4>Poin bahasan</h4><p>Tag, P&ID, Pasang, Paraf, Lepas, Cek.</p>
   <h4>Definisi &amp; notasi</h4><p>Hijau hanya pasca cek 2 pihak.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Isi isolasi. (2) Cek harian. (3) Verifikasi PSSR.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dokumen K3 wajib industri proses. Latihan: paraf verifikasi lepas (kunci: 2 pihak).</p>
+  <h4>Contoh &amp; latihan</h4><p>Checklist Scope Freeze berisikan 15 pertanyaan saringan memotong usulan tambahan terlambat dari 40 item menjadi hanya 6 item kritis (-85% perubahan mendadak). Latihan: jika dari 50 usulan baru sesudah T-freeze, 35 berhasil dialihkan ke pemeliharaan rutin, berapa persen stabilitas lingkup yang terjaga? (kunci: 70%).</p>
   <h4>Batas Cakupan</h4><p>Terhubung Bab 7B.</p>
   <h4>Keterkaitan</h4><p>Standar K3 wajib. Sumber: Lenahan (2005), Bab 10.</p>
   </details>
@@ -1034,7 +1034,7 @@
   <h4>Poin bahasan</h4><p>No SI, Foto, MH/Biaya, Kritis?, TTD TA Mgr.</p>
   <h4>Definisi &amp; notasi</h4><p>Salinan di War Room.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Isi temuan. (2) Cek kritis. (3) Terbit SI.</p>
-  <h4>Contoh &amp; latihan</h4><p>Laporan biaya harian selalu akurat. Latihan: penandatangan wajib SI (kunci: TA Manager).</p>
+  <h4>Contoh &amp; latihan</h4><p>Template jadwal induk (Level 2) merangkum 400 aktivitas detail menjadi 25 milestone utama sehingga tinjauan mingguan selesai dalam 30 menit (rata-rata 1,2 menit/milestone). Latihan: jika 18 milestone wajib tuntas pada T-4 minggu dan 15 sudah hijau, berapa persen pencapaian kesiapan milestone? (kunci: 83,3%).</p>
   <h4>Batas Cakupan</h4><p>Terhubung Bab 5D & 6C.</p>
   <h4>Keterkaitan</h4><p>Kendali perubahan. Sumber: Lenahan (2005), Bab 9.</p>
   </details>
@@ -1046,7 +1046,7 @@
   <h4>Poin bahasan</h4><p>LTI, PV/EV/AC, prediksi, top 3 bloker.</p>
   <h4>Definisi &amp; notasi</h4><p>Tabel lampu warna.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Update sore. (2) Presentasi 5 mnt. (3) Kirim.</p>
-  <h4>Contoh &amp; latihan</h4><p>Mudahkan direksi baca tren 2-3 mgg. Latihan: 3 angka EVM laporan (kunci: PV, EV, AC).</p>
+  <h4>Contoh &amp; latihan</h4><p>Form Daily War Room 1 lembar memuat 4 KPI utama (Safety, PPC, Jalur Kritis, Burn Rate) yang memungkinkan identifikasi deviasi dalam &lt; 10 menit saat rapat pagi. Latihan: jika rapat harian dibatasi 20 menit dan terdapat 4 area kerja, berapa alokasi waktu maksimum per area? (kunci: 5 menit/area).</p>
   <h4>Batas Cakupan</h4><p>Terhubung Bab 6E & 9C.</p>
   <h4>Keterkaitan</h4><p>Standar eksekutif. Sumber: Lenahan (2005), Bab 11.</p>
   </details>
@@ -1058,7 +1058,7 @@
   <h4>Poin bahasan</h4><p>Item, Status, Kategori A/B, Pemilik, Tenggat.</p>
   <h4>Definisi &amp; notasi</h4><p>Semua A wajib OK pra-start.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Walkdown. (2) Tutup A. (3) Kirim B ke CMMS.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pastikan tak ada sensor/pelindung terlupa. Latihan: kategori tunda pasca startup (kunci: Kategori B).</p>
+  <h4>Contoh &amp; latihan</h4><p>Form close-out TA mencakup 10 indikator kinerja akhir dan 3 rekomendasi prioritas; pengisian dalam 14 hari pasca-startup mencapai 100% kelengkapan dari 5 koordinator area. Latihan: bila target penutupan buku laporan 30 hari dan dokumen tuntas di hari ke-21, berapa persen percepatan dari target? (kunci: (30-21)/30 x 100% = 30%).</p>
   <h4>Batas Cakupan</h4><p>Terhubung Bab 7D-E.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 16. Sumber: Lenahan (2005), Bab 10.</p>
   </details>
@@ -1075,7 +1075,7 @@
   <h4>Poin bahasan</h4><p>Long-lead jangan lewat T-6 bln.</p>
   <h4>Definisi &amp; notasi</h4><p>Bentuk tim inti & anggaran.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Kunci T-0. (2) PO impor. (3) Scope challenge.</p>
-  <h4>Contoh &amp; latihan</h4><p>Tak kehabisan waktu pesan impor. Latihan: 2 tugas inti T-12..T-6 (kunci: long-lead PO & scope freeze).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada T-12 hingga T-9 bulan, penguncian charter dan lingkup awal menyelesaikan 100% daftar aset kritis (50 unit) sehingga RFQ vendor utama dapat terbit tepat waktu. Latihan: jika 12 dokumen desain awal harus selesai di T-9 bulan dan baru 9 selesai, berapa persen ketertinggalan fase ini? (kunci: 25%).</p>
   <h4>Batas Cakupan</h4><p>Peta waktu praktis.</p>
   <h4>Keterkaitan</h4><p>Disiplin awal. Sumber: Lenahan (2005), Bab 2-3.</p>
   </details>
@@ -1086,8 +1086,8 @@
   <h4>Tujuan</h4><p>Kunci rencana dan mitra.</p>
   <h4>Poin bahasan</h4><p>Kontrak final sekitar T-3 bln.</p>
   <h4>Definisi &amp; notasi</h4><p>Paket siap tinjau vendor.</p>
-  <h4>Rumus &amp; prosedur</h4><p>(1) Selesai gambar. (2) Tender. (3) Uji CPM.</p>
-  <h4>Contoh &amp; latihan</h4><p>Vendor punya waktu mobilisasi tim terbaik. Latihan: waktu final kontrak (kunci: ~T-3 bulan).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Identifikasi seluruh material khusus dan suku cadang impor dengan lead time lebih dari 16 minggu dari daftar lingkup awal. (2) Terbitkan permintaan penawaran (RFQ), selesaikan evaluasi teknis, dan keluarkan Purchase Order resmi pada rentang T-9 hingga T-6 bulan. (3) Tetapkan jadwal inspeksi pabrik (FAT) dan pengawalan pengiriman (expediting) mingguan hingga barang siap kirim.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada T-9 hingga T-6 bulan, penerbitan PO material ber-lead time panjang (16-24 minggu) menyelesaikan 85% nilai kontrak material utama (Rp 5,1 M dari Rp 6 M). Latihan: jika total pengadaan panjang bernilai Rp 8 M dan baru Rp 6 M yang sudah terbit PO, berapa rupiah sisa yang wajib diproses bulan ini? (kunci: Rp 2 M).</p>
   <h4>Batas Cakupan</h4><p>Menuju mobilisasi.</p>
   <h4>Keterkaitan</h4><p>Kertas ke siap. Sumber: Lenahan (2005), Bab 5-6.</p>
   </details>
@@ -1099,7 +1099,7 @@
   <h4>Poin bahasan</h4><p>100% material tiba T-2 mgg.</p>
   <h4>Definisi &amp; notasi</h4><p>Kurang part harus tampak T-2 mgg.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Aktif laydown. (2) Perancah. (3) Kick-off.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kesiapan T-2 mgg tentukan tenang/panik. Latihan: target tiba material kritis (kunci: T-2 minggu).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada T-6 hingga T-3 bulan, 80% paket kerja detail (160 dari 200 paket) harus sudah disetujui dan diverifikasi estimasi MH-nya sebelum masuk tender kontraktor. Latihan: jika rata-rata 1 planner merampungkan 10 paket kerja/minggu, berapa minggu dibutuhkan 4 planner untuk menyelesaikan 160 paket? (kunci: 160 / 40 = 4 minggu).</p>
   <h4>Batas Cakupan</h4><p>Kesiapan lapangan.</p>
   <h4>Keterkaitan</h4><p>Akhir persiapan. Sumber: Lenahan (2005), Bab 4 & 8.</p>
   </details>
@@ -1111,7 +1111,7 @@
   <h4>Poin bahasan</h4><p>Rapat harian 30 mnt tanpa absen.</p>
   <h4>Definisi &amp; notasi</h4><p>PSSR A wajib 100% sebelum start.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Eksekusi CPM. (2) SI. (3) Lulus PSSR.</p>
-  <h4>Contoh &amp; latihan</h4><p>Tenang eksekusi = buah persiapan rapi. Latihan: gerbang akhir sebelum start (kunci: lulus PSSR A).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada T-3 hingga T-1 bulan, 95% material wajib tiba di area staging gudang (190 dari 200 SKU) dan jadwal mobilisasi 150 kru kontraktor sudah final. Latihan: jika 25 item masih dalam pengiriman pada T-30 hari dari total 250 item TA, berapa persen kesiapan material? (kunci: 90%).</p>
   <h4>Batas Cakupan</h4><p>Integrasi Bab 6-7.</p>
   <h4>Keterkaitan</h4><p>Puncak TA. Sumber: Lenahan (2005), Bab 10-11.</p>
   </details>
@@ -1123,7 +1123,7 @@
   <h4>Poin bahasan</h4><p>Lessons 1-2 mgg; tutup buku <=60 hr.</p>
   <h4>Definisi &amp; notasi</h4><p>Punch List B ke planner rutin.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Bersih area. (2) Rapat. (3) Arsip close-out.</p>
-  <h4>Contoh &amp; latihan</h4><p>Hemat berbulan-bulan bagi tim berikutnya. Latihan: tenggat lessons learned (kunci: 1-2 minggu).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada T-30 hari hingga T-0, gladi bersih PSSR dan rapat keselamatan kontraktor diikuti 100% pengawas (20/20 orang) serta verifikasi blind list mencapai 100%. Latihan: bila 6 hari kerja pra-TA dipakai menyelesaikan 18 aktivitas pra-isolasi, berapa target rata-rata aktivitas per hari? (kunci: 3 aktivitas/hari).</p>
   <h4>Batas Cakupan</h4><p>Integrasi Bab 10.</p>
   <h4>Keterkaitan</h4><p>Menutup peta mundur. Sumber: Lenahan (2005), Bab 12.</p>
   </details>
@@ -1140,7 +1140,7 @@
   <h4>Poin bahasan</h4><p>Safety, Quality, Schedule, Cost.</p>
   <h4>Definisi &amp; notasi</h4><p>Persiapan awal hapus kepanikan.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Mulai awal. (2) Freeze. (3) QA & PSSR.</p>
-  <h4>Contoh &amp; latihan</h4><p>Ubah krisis stres jadi proyek terkendali. Latihan: 2 rujukan utama Buku 28 (kunci: Lenahan 2005 & Palmer 2019).</p>
+  <h4>Contoh &amp; latihan</h4><p>Mengukur keterpaduan tiga buku: 80% pekerjaan rutin ditangani Buku 26, 15% anomali kondisi tertangkap Buku 27, dan 5% overhaul besar terkelola Buku 28 sehingga 100% aset kritis tercakup. Latihan: jika pabrik memiliki 1.000 WO/tahun dengan rasio 75% rutin, 20% CBM, dan 5% TA, hitung jumlah WO masing-masing kelompok (kunci: 750, 200, dan 50 WO).</p>
   <h4>Batas Cakupan</h4><p>Tidak menambah teori.</p>
   <h4>Keterkaitan</h4><p>Sintesis Buku 28. Sumber: Lenahan (2005); Palmer (2019).</p>
   </details>
@@ -1152,7 +1152,7 @@
   <h4>Poin bahasan</h4><p>26: rutin. 27: CBM. 28: TA besar.</p>
   <h4>Definisi &amp; notasi</h4><p>CBM saring scope TA; planning jadi fondasi.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Rapi harian. (2) Tutup CBM. (3) TA berbasis data.</p>
-  <h4>Contoh &amp; latihan</h4><p>Keandalan tinggi, biaya stabil, nol LTI. Latihan: urutan peran 3 buku (kunci: planning -> CBM -> TA).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pengalaman TA membuktikan 30% discovery work sebenarnya dapat dicegah jika rute CBM (Buku 27) dijalankan 6 bulan sebelum TA (memangkas 12 dari 40 temuan mendadak). Latihan: jika rata-rata 1 temuan mendadak menelan Rp 50 jt biaya tambahan, berapa penghematan biaya TA dari pencegahan 12 temuan? (kunci: Rp 600 jt).</p>
   <h4>Batas Cakupan</h4><p>Sintesis lintas putaran.</p>
   <h4>Keterkaitan</h4><p>Rangkuman estafet. Sumber: Lenahan (2005); Palmer (2019).</p>
   </details>
@@ -1164,7 +1164,7 @@
   <h4>Poin bahasan</h4><p>44-45 RBI, 46 EPC, 50 kapital.</p>
   <h4>Definisi &amp; notasi</h4><p>Pisah anggaran bila jalan bareng.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Rujuk 44/45/46/50 sesuai kebutuhan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jaga jalur kritis TA bebas gangguan ekspansi. Latihan: buku bahas proyek kapital (kunci: Buku 50).</p>
+  <h4>Contoh &amp; latihan</h4><p>Penerapan standar perencanaan Buku 26 ke dalam paket kerja TA meningkatkan Wrench Time kontraktor dari 32% menjadi 48% (+50% kenaikan produktivitas lapangan). Latihan: untuk TA berbeban 10.000 MH produktif, berapa total jam bayar dibutuhkan pada WT 32% vs WT 48%? (kunci: 31.250 MH vs 20.833 MH, hemat 10.417 MH).</p>
   <h4>Batas Cakupan</h4><p>Sesuai Batas Cakupan.</p>
   <h4>Keterkaitan</h4><p>Navigasi cabang. Sumber: Lenahan (2005), Bab 3 & 5.</p>
   </details>
@@ -1174,9 +1174,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Kaderisasi dan apresiasi aman.</p>
   <h4>Poin bahasan</h4><p>Tinjau close-out 1 th sebelum TA berikut.</p>
-  <h4>Definisi &amp; notasi</h4><p>Tiap siklus wajib lebih baik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Integrated Maintenance Continuum adalah keterhubungan siklus harian (Buku 26), pemantauan kondisi CBM (Buku 27), dan overhaul mayor TA/STO (Buku 28).</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Tinjau arsip. (2) Latih kader. (3) Rayakan KPI.</p>
-  <h4>Contoh &amp; latihan</h4><p>Tak hilang arah saat senior pensiun. Latihan: cara pastikan perbaikan antar siklus (kunci: tinjau close-out sebelumnya).</p>
+  <h4>Contoh &amp; latihan</h4><p>Penyaringan daftar kerja TA berbekal riwayat CBM memangkas durasi shutdown dari 18 hari menjadi 14 hari (hemat 4 hari produksi bernilai Rp 400 jt/hari = Rp 1,6 M). Latihan: jika durasi TA berhasil dipangkas dari 20 hari ke 16 hari dan nilai kehilangan produksi Rp 250 jt/hari, berapa nilai produksi yang diselamatkan? (kunci: Rp 1 M).</p>
   <h4>Batas Cakupan</h4><p>Kepemimpinan teknik.</p>
   <h4>Keterkaitan</h4><p>Warisan berkelanjutan. Sumber: Lenahan (2005), Bab 12.</p>
   </details>
@@ -1188,7 +1188,7 @@
   <h4>Poin bahasan</h4><p>T-12, freeze, CPM, pre-shutdown, blind, PSSR, EVM.</p>
   <h4>Definisi &amp; notasi</h4><p>Utamakan K3, kunci lingkup, jaga mutu.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Terapkan template Bab 16. (2) Latih EV. (3) Arsip rapi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Ubah shutdown jadi operasi aman tepat waktu. Latihan: 2 dokumen K3/mutu krusial pra-start (kunci: blind register & PSSR).</p>
+  <h4>Contoh &amp; latihan</h4><p>Evaluasi kematangan siklus manajemen perawatan memakai 30 indikator (10 dari Buku 26, 10 dari Buku 27, 10 dari Buku 28): skor pabrik 24/30 = 80% (status Matang). Latihan: jika skor Buku 26 adalah 9, Buku 27 adalah 7, dan Buku 28 adalah 8, berapa persen skor gabungan ketiganya? (kunci: 24/30 x 100% = 80%).</p>
   <h4>Batas Cakupan</h4><p>Menutup Buku 28.</p>
   <h4>Keterkaitan</h4><p>Penutup resmi Buku 28. Sumber: Lenahan (2005); Palmer (2019).</p>
   </details>
