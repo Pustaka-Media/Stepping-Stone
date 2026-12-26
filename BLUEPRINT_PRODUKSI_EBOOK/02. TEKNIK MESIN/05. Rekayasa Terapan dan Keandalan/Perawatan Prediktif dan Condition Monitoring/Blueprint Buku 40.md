@@ -56,7 +56,7 @@
   <h4>Keterkaitan</h4>
   <p>Dasar pemilihan akselerometer Bab 3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memasang sensor $500\text{ mV/g}$ ber sensitivitas tinggi pada mesin <em>crusher</em> bergetaran $25\text{ g}$ sehingga sinyal terpotong (<em>clipping</em>).</p>
+  <p>Memasang sensor $500\text{ mV/g}$ bersensitivitas tinggi pada mesin <em>crusher</em> bergetaran $25\text{ g}$ sehingga sinyal terpotong (<em>clipping</em>).</p>
   </details>
   <details>
   <summary><h3>C. Akurasi, Resolusi, dan Pengulangan (Repeatability)</h3></summary>
@@ -594,7 +594,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung laju akumulasi partikel keausan per jam operasi [S4].</p>
   <h4>Poin bahasan</h4>
-  <p>Sensor <em>inductive wear debris</em> mendeteksi ganggun medan magnet setiap kali serpihan logam melewati aliran oli balik (<em>return line</em>), lalu mengelompokkannya menurut ukuran (misal $&gt;100\,\mu\text{m}$, $&gt;250\,\mu\text{m}$) [S4].</p>
+  <p>Sensor <em>inductive wear debris</em> mendeteksi gangguan medan magnet setiap kali serpihan logam melewati aliran oli balik (<em>return line</em>), lalu mengelompokkannya menurut ukuran (misal $&gt;100\,\mu\text{m}$, $&gt;250\,\mu\text{m}$) [S4].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Laju keausan $R_p = \Delta N_{\text{partikel}} / \Delta t_{\text{jam}}$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
