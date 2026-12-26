@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Lanskap Industri Otomotif dan Alat Berat di Indonesia</h2></summary>
 
-<p><strong>Catatan:</strong> Memetakan posisi strategis ekosistem kendaraan bermotor dan alat berat nasional dari perspektif rekayasa operasi, purnajual, dan kebijakan rantai pasok. Rujukan utama bab ini: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Industri Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian.</p>
+<p><strong>Catatan:</strong> Memetakan posisi strategis ekosistem kendaraan bermotor dan alat berat nasional dari perspektif rekayasa operasi, purnajual, dan kebijakan rantai pasok. Rujukan utama bab ini: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian.</p>
 
 <details>
 <summary><h3>A. Segmentasi Pasar Kendaraan Penumpang, Niaga, dan Alat Berat</h3></summary>
@@ -26,16 +26,16 @@
 <p>Karakteristik beban kerja kendaraan ringan, truk niaga ringan hingga berat, serta alat berat konstruksi dan pertambangan.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Audit kondisi awal (karakteristik beban kerja kendaraan ringan, truk niaga ringan hingga berat, serta alat berat konstruksi dan pertambangan); 2) Terapkan pemetaan kelas GVW (kg) terhadap jam operasi tahunan (jam/tahun) dan intensitas pemeliharaan; 3) Bandingkan keluaran dengan target pembedaan segmen niaga ringan, truk tambang <em>off-highway</em>, dan alat berat hidrolik.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Segmentasi Pasar Kendaraan Penumpang, Niaga, dan Alat Berat</em>; 2) Jalankan pemetaan kelas GVW (kg) terhadap jam operasi tahunan (jam/tahun) dan intensitas pemeliharaan; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Truk niaga dengan JBB 8.000–16.000 kg beroperasi 2.500–3.500 jam/tahun dibanding kendaraan penumpang 400–700 jam/tahun, sehingga menuntut arsitektur purnajual berbeda. <strong>Latihan 1A:</strong> Susun skenario beban puncak lapangan dan evaluasi perubahan metrik utama <em>Segmentasi Pasar Kendaraan Penumpang, Niaga, dan Alat Berat</em>.</p>
+<p>Truk niaga dengan JBB 8.000–16.000 kg beroperasi 2.500–3.500 jam/tahun dibanding kendaraan penumpang 400–700 jam/tahun, sehingga menuntut arsitektur purnajual berbeda. <strong>Latihan 1A:</strong> Susun satu skenario perbandingan kondisi normal versus kondisi kendala operasional untuk topik <em>Segmentasi Pasar Kendaraan Penumpang, Niaga, dan Alat Berat</em> dan tentukan metrik pembandingnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Segmentasi Pasar Kendaraan Penumpang, Niaga, dan Alat Berat</em> (Bab 1A); prasyarat pada mata kuliah dasar mekanika teknik, statistika dasar, dan pengantar sistem otomotif, lanjutan pada Bab 1B (Peran ATPM, Agen Tunggal Alat Berat, dan Kontraktor Operasi).</p>
 
 <h4>Keterkaitan</h4>
-<p>Mata kuliah dasar mekanika teknik, statistika dasar, dan pengantar sistem otomotif → Bab 1A → Bab 1B (Peran ATPM, Agen Tunggal Alat Berat, dan Kontraktor Operasi). Sumber: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Industri Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian (bag. 1.1).</p>
+<p>Mata kuliah dasar mekanika teknik, statistika dasar, dan pengantar sistem otomotif → Bab 1A → Bab 1B (Peran ATPM, Agen Tunggal Alat Berat, dan Kontraktor Operasi). Sumber: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari mencampuradukkan metrik penjualan ritel kendaraan penumpang dengan utilisasi jam kerja alat berat.</p>
@@ -59,16 +59,16 @@
 <p>Struktur aliran unit, suku cadang, garansi, dan kontrak pemeliharaan (FMC/MARC).</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Validasi satuan dan definisi struktur aliran unit, suku cadang, garansi, dan kontrak pemeliharaan (FMC/MARC); 2) Kerjakan pemetaan matriks RACI lintas prinsipal–ATPM–diler–operator untuk keandalan armada; 3) Tinjau ulang deviasi akibat menganggap seluruh tanggung jawab kerusakan akibat beban berlebih selalu menjadi tanggungan pabrikan.</p>
+<p>1) Petakan peran prinsipal, ATPM, diler, dan kontraktor; 2) Susun matriks RACI pada alur garansi dan kontrak FMC/MARC; 3) Tetapkan batas tanggung jawab akibat penyalahgunaan operasi.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Pada kontrak Full Maintenance Contract (FMC) alat berat tambang, ATPM menjamin target ketersediaan fisik (PA) sementara kontraktor menjaga disiplin pengoperasian. <strong>Latihan 1B:</strong> Identifikasi 1 anomali data dari struktur aliran unit dan hitung ulang indikator koreksinya.</p>
+<p>Pada kontrak Full Maintenance Contract (FMC) alat berat tambang, ATPM menjamin target ketersediaan fisik (PA) sementara kontraktor menjaga disiplin pengoperasian. <strong>Latihan 1B:</strong> Identifikasi satu kesalahan penerapan umum pada <em>Peran ATPM, Agen Tunggal Alat Berat, dan Kontraktor Operasi</em> dan rancang daftar periksa verifikasi singkat untuk mencegahnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Peran ATPM, Agen Tunggal Alat Berat, dan Kontraktor Operasi</em> (Bab 1B); prasyarat pada Bab 1A (Segmentasi Pasar Kendaraan Penumpang, Niaga, dan Alat Berat), lanjutan pada Bab 1C (Karakteristik Geografis dan Tantangan Iklim Tropis Nusantara).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 1A (Segmentasi Pasar Kendaraan Penumpang, Niaga, dan Alat Berat) → Bab 1B → Bab 1C (Karakteristik Geografis dan Tantangan Iklim Tropis Nusantara). Sumber: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Industri Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian (bag. 1.2).</p>
+<p>Bab 1A (Segmentasi Pasar Kendaraan Penumpang, Niaga, dan Alat Berat) → Bab 1B → Bab 1C (Karakteristik Geografis dan Tantangan Iklim Tropis Nusantara). Sumber: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari menganggap seluruh tanggung jawab kerusakan akibat beban berlebih selalu menjadi tanggungan pabrikan.</p>
@@ -92,16 +92,16 @@
 <p>Kelembapan tinggi, curah hujan musiman, debu tambang, serta keterbatasan infrastruktur logistik suku cadang antar-pulau.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Tetapkan parameter dasar (kelembapan tinggi, curah hujan musiman, debu tambang, serta keterbatasan infrastruktur logistik suku cadang antar-pulau); 2) Susun identifikasi faktor koreksi lingkungan terhadap interval servis dan umur komponen habis pakai; 3) Cek kesesuaian terhadap penyesuaian jadwal perawatan preventif terhadap musim hujan dan kemarau.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Karakteristik Geografis dan Tantangan Iklim Tropis Nusantara</em>; 2) Jalankan identifikasi faktor koreksi lingkungan terhadap interval servis dan umur komponen habis pakai; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Curah hujan tinggi di Kalimantan memicu penurunan traksi jalan angkut dan memperpanjang waktu siklus truk angkut sebesar 15–25% jika tata kelola drainase jalan lemah. <strong>Latihan 1C:</strong> Uji sensitivitas +10% pada variabel <em>kelembapan tinggi</em> untuk menilai dampaknya terhadap penyesuaian jadwal perawatan preventif terhadap musim hujan dan kemarau.</p>
+<p>Curah hujan tinggi di Kalimantan memicu penurunan traksi jalan angkut dan memperpanjang waktu siklus truk angkut sebesar 15–25% jika tata kelola drainase jalan lemah. <strong>Latihan 1C:</strong> Jelaskan satu parameter kunci pada <em>Karakteristik Geografis dan Tantangan Iklim Tropis Nusantara</em> yang paling sensitif mengubah kinerja operasional di lapangan beserta alasan teknisnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Karakteristik Geografis dan Tantangan Iklim Tropis Nusantara</em> (Bab 1C); prasyarat pada Bab 1B (Peran ATPM, Agen Tunggal Alat Berat, dan Kontraktor Operasi), lanjutan pada Bab 1D (Standar Teknis dan Kerangka Regulasi Kunci di Indonesia).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 1B (Peran ATPM, Agen Tunggal Alat Berat, dan Kontraktor Operasi) → Bab 1C → Bab 1D (Standar Teknis dan Kerangka Regulasi Kunci di Indonesia). Sumber: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Industri Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian (bag. 1.3).</p>
+<p>Bab 1B (Peran ATPM, Agen Tunggal Alat Berat, dan Kontraktor Operasi) → Bab 1C → Bab 1D (Standar Teknis dan Kerangka Regulasi Kunci di Indonesia). Sumber: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari menerapkan interval perawatan katalog negara subtropis secara mentah tanpa penyesuaian lingkungan tropis.</p>
@@ -125,16 +125,16 @@
 <p>Keterkaitan UU No. 22/2009, PP No. 55/2012, dan Kepmen ESDM No. 1827 K/30/MEM/2018 sebagai batas operasi.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Kumpulkan data lapangan terkait keterkaitan UU No. 22/2009, PP No. 55/2012, dan Kepmen ESDM No. 1827 K/30/MEM/2018 sebagai batas operasi; 2) Jalankan pemetaan kewajiban keselamatan operasi (KO) sarana jalan raya versus sarana tambang; 3) Koreksi jika muncul risiko menyetarakan aturan kelayakan jalan umum dengan aturan keselamatan operasi tambang tertutup.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Standar Teknis dan Kerangka Regulasi Kunci di Indonesia</em>; 2) Jalankan pemetaan kewajiban keselamatan operasi (KO) sarana jalan raya versus sarana tambang; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Armada jalan raya tunduk pada batas dimensi dan JBB PP No. 55/2012, sedangkan alat berat di dalam IUP tambang diatur melalui SMKP Minerba pada Lampiran IV Kepmen ESDM 1827/2018. <strong>Latihan 1D:</strong> Bandingkan kondisi normal versus musim hujan/ekstrem terhadap batas target pada ruang lingkup regulasi teknis yang relevan bagi insinyur operasi.</p>
+<p>Armada jalan raya tunduk pada batas dimensi dan JBB PP No. 55/2012, sedangkan alat berat di dalam IUP tambang diatur melalui SMKP Minerba pada Lampiran IV Kepmen ESDM 1827/2018. <strong>Latihan 1D:</strong> Susun satu skenario perbandingan kondisi normal versus kondisi kendala operasional untuk topik <em>Standar Teknis dan Kerangka Regulasi Kunci di Indonesia</em> dan tentukan metrik pembandingnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Standar Teknis dan Kerangka Regulasi Kunci di Indonesia</em> (Bab 1D); prasyarat pada Bab 1C (Karakteristik Geografis dan Tantangan Iklim Tropis Nusantara), lanjutan pada Bab 1E (Posisi Buku dalam Disiplin Teknik Mesin dan Rekayasa Terapan).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 1C (Karakteristik Geografis dan Tantangan Iklim Tropis Nusantara) → Bab 1D → Bab 1E (Posisi Buku dalam Disiplin Teknik Mesin dan Rekayasa Terapan). Sumber: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Industri Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian (bag. 1.4).</p>
+<p>Bab 1C (Karakteristik Geografis dan Tantangan Iklim Tropis Nusantara) → Bab 1D → Bab 1E (Posisi Buku dalam Disiplin Teknik Mesin dan Rekayasa Terapan). Sumber: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari menyetarakan aturan kelayakan jalan umum dengan aturan keselamatan operasi tambang tertutup.</p>
@@ -158,16 +158,16 @@
 <p>Perbedaan antara analisis kasus sistemik armada dan diagnosis kegagalan komponen mekanis spesifik.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Petakan batasan teknis pada navigasi studi kasus dari hulu purnajual hingga kebijakan industri; 2) Hitung/analisis lewat panduan pembacaan lintas bab untuk insinyur ATPM, manajer armada tambang, dan perencana konstruksi; 3) Dokumentasikan tindak lanjut Posisi Buku dalam Disiplin Teknik Mesin dan Rekayasa Terapan.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Posisi Buku dalam Disiplin Teknik Mesin dan Rekayasa Terapan</em>; 2) Jalankan panduan pembacaan lintas bab untuk insinyur ATPM, manajer armada tambang, dan perencana konstruksi; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Studi kasus ketersediaan truk tambang di Bab 4–6 memanfaatkan indikator MTBF dan PA tanpa mengulang metode FMEA mikro yang dibahas di rumpun Analisis Kegagalan Mesin. <strong>Latihan 1E:</strong> Rancang satu tindakan mitigasi prioritas pada kasus <em>Posisi Buku dalam Disiplin Teknik Mesin dan Rekayasa Terapan</em> beserta kriteria keberhasilannya.</p>
+<p>Studi kasus ketersediaan truk tambang di Bab 4–6 memanfaatkan indikator MTBF dan PA tanpa mengulang metode FMEA mikro yang dibahas di rumpun Analisis Kegagalan Mesin. <strong>Latihan 1E:</strong> Identifikasi satu kesalahan penerapan umum pada <em>Posisi Buku dalam Disiplin Teknik Mesin dan Rekayasa Terapan</em> dan rancang daftar periksa verifikasi singkat untuk mencegahnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Posisi Buku dalam Disiplin Teknik Mesin dan Rekayasa Terapan</em> (Bab 1E); prasyarat pada Bab 1D (Standar Teknis dan Kerangka Regulasi Kunci di Indonesia), lanjutan pada Bab 2.</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 1D (Standar Teknis dan Kerangka Regulasi Kunci di Indonesia) → Bab 1E → Bab 2. Sumber: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Industri Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian (bag. 1.5).</p>
+<p>Bab 1D (Standar Teknis dan Kerangka Regulasi Kunci di Indonesia) → Bab 1E → Bab 2. Sumber: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari mencari prosedur perancangan mekanisme mesin rinci di dalam buku studi kasus operasi dan industri.</p>
@@ -179,7 +179,7 @@
 <details>
 <summary><h2>Bab 2: Arsitektur Jaringan Servis ATPM dan Operasi Bengkel</h2></summary>
 
-<p><strong>Catatan:</strong> Menganalisis desain kapasitas jaringan purnajual Agen Tunggal Pemegang Merek (ATPM) di Indonesia mulai dari bengkel resmi hingga bengkel satelit. Rujukan utama bab ini: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
+<p><strong>Catatan:</strong> Menganalisis desain kapasitas jaringan purnajual Agen Tunggal Pemegang Merek (ATPM) di Indonesia mulai dari bengkel resmi hingga bengkel satelit. Rujukan utama bab ini: ISO 9001:2015 (manajemen mutu layanan) & Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
 
 <details>
 <summary><h3>A. Model 3S (Sales, Service, Spare Parts) dan Bengkel Satelit</h3></summary>
@@ -198,16 +198,16 @@
 <p>Rasio stall servis terhadap populasi unit terdaftar (<em>units in operation</em>) dan waktu tempuh pelanggan.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Kumpulkan data lapangan terkait rasio stall servis terhadap populasi unit terdaftar (<em>units in operation</em>) dan waktu tempuh pelanggan; 2) Jalankan prosedur penentuan kelas bengkel berdasarkan kepadatan populasi armada dan radius layanan (km); 3) Koreksi jika muncul risiko membangun kapasitas stall seragam di semua cabang tanpa mempertimbangkan populasi unit aktif.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Model 3S (Sales, Service, Spare Parts) dan Bengkel Satelit</em>; 2) Jalankan prosedur penentuan kelas bengkel berdasarkan kepadatan populasi armada dan radius layanan (km); 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk wilayah operasional pertambangan terpencil dengan radius di atas 120 km dari kota provinsi, unit servis bergerak (service truck) menurunkan waktu tunggu respons dibanding membangun bengkel 3S penuh. <strong>Latihan 2A:</strong> Bandingkan kondisi normal versus musim hujan/ekstrem terhadap batas target pada struktur hierarki layanan purnajual ATPM dan diler resmi.</p>
+<p>Untuk wilayah operasional pertambangan terpencil dengan radius di atas 120 km dari kota provinsi, unit servis bergerak (service truck) menurunkan waktu tunggu respons dibanding membangun bengkel 3S penuh. <strong>Latihan 2A:</strong> Identifikasi satu kesalahan penerapan umum pada <em>Model 3S (Sales, Service, Spare Parts) dan Bengkel Satelit</em> dan rancang daftar periksa verifikasi singkat untuk mencegahnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Model 3S (Sales, Service, Spare Parts) dan Bengkel Satelit</em> (Bab 2A); prasyarat pada Bab 1, lanjutan pada Bab 2B (Perhitungan Kapasitas Stall dan Utilisasi Mekanik).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 1 → Bab 2A → Bab 2B (Perhitungan Kapasitas Stall dan Utilisasi Mekanik). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50) (bag. 2.1).</p>
+<p>Bab 1 → Bab 2A → Bab 2B (Perhitungan Kapasitas Stall dan Utilisasi Mekanik). Sumber: ISO 9001:2015 (manajemen mutu layanan) & Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari membangun kapasitas stall seragam di semua cabang tanpa mempertimbangkan populasi unit aktif.</p>
@@ -231,16 +231,16 @@
 <p>Jam tersedia (<em>available hours</em>), jam produktif (<em>clocked hours</em>), dan jam terjual (<em>sold/billed hours</em>).</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Petakan batasan teknis pada penyeimbangan beban kerja mekanik dan penjadwalan janji servis; 2) Hitung/analisis lewat rumus $K = (n_{\text{stall}} \times T_{\text{kerja}} \times \eta) / t_{\text{pekerjaan}}$; 3) Dokumentasikan tindak lanjut Perhitungan Kapasitas Stall dan Utilisasi Mekanik.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Perhitungan Kapasitas Stall dan Utilisasi Mekanik</em>; 2) Jalankan rumus $K = (n_{\text{stall}} \times T_{\text{kerja}} \times \eta) / t_{\text{pekerjaan}}$; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Dengan 8 stall, jam kerja 8 jam/hari, efisiensi 85%, dan durasi servis rata-rata 2,0 jam/unit, kapasitas bengkel mencapai 27,2 unit/hari (dibulatkan 27 unit/hari). <strong>Latihan 2B:</strong> Rancang satu tindakan mitigasi prioritas pada kasus <em>Perhitungan Kapasitas Stall dan Utilisasi Mekanik</em> beserta kriteria keberhasilannya.</p>
+<p>Dengan 8 stall, jam kerja 8 jam/hari, efisiensi 85%, dan durasi servis rata-rata 2,0 jam/unit, kapasitas bengkel mencapai 27,2 unit/hari (dibulatkan 27 unit/hari). <strong>Latihan 2B:</strong> Jelaskan satu parameter kunci pada <em>Perhitungan Kapasitas Stall dan Utilisasi Mekanik</em> yang paling sensitif mengubah kinerja operasional di lapangan beserta alasan teknisnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Perhitungan Kapasitas Stall dan Utilisasi Mekanik</em> (Bab 2B); prasyarat pada Bab 2A (Model 3S (Sales, Service, Spare Parts) dan Bengkel Satelit), lanjutan pada Bab 2C (Alur Kerja Servis (Service Reception hingga Final Inspection)).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 2A (Model 3S (Sales, Service, Spare Parts) dan Bengkel Satelit) → Bab 2B → Bab 2C (Alur Kerja Servis (Service Reception hingga Final Inspection)). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50) (bag. 2.2).</p>
+<p>Bab 2A (Model 3S (Sales, Service, Spare Parts) dan Bengkel Satelit) → Bab 2B → Bab 2C (Alur Kerja Servis (Service Reception hingga Final Inspection)). Sumber: ISO 9001:2015 (manajemen mutu layanan) & Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari mengasumsikan efisiensi stall 100% tanpa memperhitungkan waktu persiapan alat dan tunggu suku cadang.</p>
@@ -264,16 +264,16 @@
 <p>Waktu siklus servis (<em>service lead time</em>), titik hambatan (<em>bottleneck</em>) di area tunggu komponen, dan <em>quality gate</em>.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Audit kondisi awal (waktu siklus servis (<em>service lead time</em>), titik hambatan (<em>bottleneck</em>) di area tunggu komponen, dan <em>quality gate</em>); 2) Terapkan analisis pemetaan aliran nilai (<em>value stream</em>) untuk memangkas jeda administratif sebelum perbaikan; 3) Bandingkan keluaran dengan target tata letak stall, penugasan teknisi, dan pengendalian mutu bengkel.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Alur Kerja Servis (Service Reception hingga Final Inspection)</em>; 2) Jalankan analisis pemetaan aliran nilai (<em>value stream</em>) untuk memangkas jeda administratif sebelum perbaikan; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Pemisahan jalur servis cepat (<em>quick service</em> maksimal 60 menit) dari perbaikan berat mencegah antrean kendaraan perawatan berkala terhambat oleh pekerjaan turun mesin. <strong>Latihan 2C:</strong> Susun skenario beban puncak lapangan dan evaluasi perubahan metrik utama <em>Alur Kerja Servis (Service Reception hingga Final Inspection)</em>.</p>
+<p>Pemisahan jalur servis cepat (<em>quick service</em> maksimal 60 menit) dari perbaikan berat mencegah antrean kendaraan perawatan berkala terhambat oleh pekerjaan turun mesin. <strong>Latihan 2C:</strong> Susun satu skenario perbandingan kondisi normal versus kondisi kendala operasional untuk topik <em>Alur Kerja Servis (Service Reception hingga Final Inspection)</em> dan tentukan metrik pembandingnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Alur Kerja Servis (Service Reception hingga Final Inspection)</em> (Bab 2C); prasyarat pada Bab 2B (Perhitungan Kapasitas Stall dan Utilisasi Mekanik), lanjutan pada Bab 2D (Indikator Kinerja Purnajual: Fix-It-Right-First-Time dan Turnaround Time).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 2B (Perhitungan Kapasitas Stall dan Utilisasi Mekanik) → Bab 2C → Bab 2D (Indikator Kinerja Purnajual: Fix-It-Right-First-Time dan Turnaround Time). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50) (bag. 2.3).</p>
+<p>Bab 2B (Perhitungan Kapasitas Stall dan Utilisasi Mekanik) → Bab 2C → Bab 2D (Indikator Kinerja Purnajual: Fix-It-Right-First-Time dan Turnaround Time). Sumber: ISO 9001:2015 (manajemen mutu layanan) & Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari mengukur produktivitas hanya dari kecepatan penyelesaian tanpa mengaudit tingkat perbaikan ulang (<em>comeback</em>).</p>
@@ -297,16 +297,16 @@
 <p>Fix-It-Right-First-Time (FIRFT), <em>turnaround time</em> (TAT), <em>customer retention</em>, dan rasio <em>comeback</em>.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Validasi satuan dan definisi Fix-It-Right-First-Time (FIRFT), <em>turnaround time</em> (TAT), <em>customer retention</em>, dan rasio <em>comeback</em>; 2) Kerjakan perhitungan $\text{FIRFT} = (1 - N_{\text{comeback}} / N_{\text{total}}) \times 100\%$; 3) Tinjau ulang deviasi akibat mengejar penurunan TAT secara agresif dengan memotong tahapan inspeksi keselamatan akhir.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Indikator Kinerja Purnajual: Fix-It-Right-First-Time dan Turnaround Time</em>; 2) Jalankan perhitungan $\text{FIRFT} = (1 - N_{\text{comeback}} / N_{\text{total}}) \times 100\%$; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Jika dari 400 perintah kerja bulanan terdapat 12 kasus perbaikan ulang untuk keluhan yang sama, maka skor FIRFT tercatat sebesar 97,0% dan menjadi pemicu audit prosedur diagnosis. <strong>Latihan 2D:</strong> Identifikasi 1 anomali data dari Fix-It-Right-First-Time (FIRFT) dan hitung ulang indikator koreksinya.</p>
+<p>Jika dari 400 perintah kerja bulanan terdapat 12 kasus perbaikan ulang untuk keluhan yang sama, maka skor FIRFT tercatat sebesar 97,0% dan menjadi pemicu audit prosedur diagnosis. <strong>Latihan 2D:</strong> Identifikasi satu kesalahan penerapan umum pada <em>Indikator Kinerja Purnajual: Fix-It-Right-First-Time dan Turnaround Time</em> dan rancang daftar periksa verifikasi singkat untuk mencegahnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Indikator Kinerja Purnajual: Fix-It-Right-First-Time dan Turnaround Time</em> (Bab 2D); prasyarat pada Bab 2C (Alur Kerja Servis (Service Reception hingga Final Inspection)), lanjutan pada Bab 2E (Standardisasi Pelatihan Teknisi dan Peralatan Diagnosis).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 2C (Alur Kerja Servis (Service Reception hingga Final Inspection)) → Bab 2D → Bab 2E (Standardisasi Pelatihan Teknisi dan Peralatan Diagnosis). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50) (bag. 2.4).</p>
+<p>Bab 2C (Alur Kerja Servis (Service Reception hingga Final Inspection)) → Bab 2D → Bab 2E (Standardisasi Pelatihan Teknisi dan Peralatan Diagnosis). Sumber: ISO 9001:2015 (manajemen mutu layanan) & Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari mengejar penurunan TAT secara agresif dengan memotong tahapan inspeksi keselamatan akhir.</p>
@@ -330,16 +330,16 @@
 <p>Jenjang teknisi dasar, spesialis sistem, hingga <em>master technician</em> serta kalibrasi alat ukur bengkel.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Tetapkan parameter dasar (jenjang teknisi dasar, spesialis sistem, hingga <em>master technician</em> serta kalibrasi alat ukur bengkel); 2) Susun penyelarasan kurikulum pelatihan dengan profil gangguan paling sering (<em>top failure modes</em>) armada lokal; 3) Cek kesesuaian terhadap kesiapan sumber daya manusia purnajual menghadapi kompleksitas kendaraan modern.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Standardisasi Pelatihan Teknisi dan Peralatan Diagnosis</em>; 2) Jalankan penyelarasan kurikulum pelatihan dengan profil gangguan paling sering (<em>top failure modes</em>) armada lokal; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Ketersediaan satu <em>master technician</em> per 6–8 stall umum memastikan kasus gangguan elektronik dan hidrolik kompleks tidak tertahan melebihi target 24 jam. <strong>Latihan 2E:</strong> Uji sensitivitas +10% pada variabel <em>jenjang teknisi dasar</em> untuk menilai dampaknya terhadap kesiapan sumber daya manusia purnajual menghadapi kompleksitas kendaraan modern.</p>
+<p>Ketersediaan satu <em>master technician</em> per 6–8 stall umum memastikan kasus gangguan elektronik dan hidrolik kompleks tidak tertahan melebihi target 24 jam. <strong>Latihan 2E:</strong> Jelaskan satu parameter kunci pada <em>Standardisasi Pelatihan Teknisi dan Peralatan Diagnosis</em> yang paling sensitif mengubah kinerja operasional di lapangan beserta alasan teknisnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Standardisasi Pelatihan Teknisi dan Peralatan Diagnosis</em> (Bab 2E); prasyarat pada Bab 2D (Indikator Kinerja Purnajual: Fix-It-Right-First-Time dan Turnaround Time), lanjutan pada Bab 3.</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 2D (Indikator Kinerja Purnajual: Fix-It-Right-First-Time dan Turnaround Time) → Bab 2E → Bab 3. Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50) (bag. 2.5).</p>
+<p>Bab 2D (Indikator Kinerja Purnajual: Fix-It-Right-First-Time dan Turnaround Time) → Bab 2E → Bab 3. Sumber: ISO 9001:2015 (manajemen mutu layanan) & Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari membeli perangkat pemindai diagnostik canggih tanpa program pembaruan kompetensi teknisi berkala.</p>
@@ -351,7 +351,7 @@
 <details>
 <summary><h2>Bab 3: Manajemen Rantai Pasok Suku Cadang dan Layanan Purnajual</h2></summary>
 
-<p><strong>Catatan:</strong> Membahas rekayasa logistik suku cadang ATPM di Indonesia untuk menekan downtime armada dan menjaga biaya inventori tetap terkendali. Rujukan utama bab ini: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
+<p><strong>Catatan:</strong> Membahas rekayasa logistik suku cadang ATPM di Indonesia untuk menekan downtime armada dan menjaga biaya inventori tetap terkendali. Rujukan utama bab ini: ISO 9001:2015 (manajemen mutu layanan) & Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
 
 <details>
 <summary><h3>A. Klasifikasi ABC-VED untuk Inventori Suku Cadang</h3></summary>
@@ -370,16 +370,16 @@
 <p>Item <em>fast moving</em>, <em>slow moving</em>, <em>vital</em> (menghentikan unit), <em>essential</em>, dan <em>desirable</em>.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Validasi satuan dan definisi item <em>fast moving</em>, <em>slow moving</em>, <em>vital</em> (menghentikan unit), <em>essential</em>, dan <em>desirable</em>; 2) Kerjakan penyusunan matriks prioritas stok 3×3 untuk menetapkan tingkat layanan (<em>service level</em>) berbeda per kelas; 3) Tinjau ulang deviasi akibat menetapkan kebijakan stok pengaman seragam untuk seluruh kode suku cadang tanpa melihat kekritisan operasi.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Klasifikasi ABC-VED untuk Inventori Suku Cadang</em>; 2) Jalankan penyusunan matriks prioritas stok 3×3 untuk menetapkan tingkat layanan (<em>service level</em>) berbeda per kelas; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Filter bahan bakar dan sensor tekanan oli bernilai rendah tetapi berstatus <em>Vital</em> wajib disimpan di stok pengaman diler agar tidak memicu <em>unit down</em> berhari-hari. <strong>Latihan 3A:</strong> Identifikasi 1 anomali data dari item <em>fast moving</em> dan hitung ulang indikator koreksinya.</p>
+<p>Filter bahan bakar dan sensor tekanan oli bernilai rendah tetapi berstatus <em>Vital</em> wajib disimpan di stok pengaman diler agar tidak memicu <em>unit down</em> berhari-hari. <strong>Latihan 3A:</strong> Jelaskan satu parameter kunci pada <em>Klasifikasi ABC-VED untuk Inventori Suku Cadang</em> yang paling sensitif mengubah kinerja operasional di lapangan beserta alasan teknisnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Klasifikasi ABC-VED untuk Inventori Suku Cadang</em> (Bab 3A); prasyarat pada Bab 2, lanjutan pada Bab 3B (Tingkat Pemenuhan Pesanan (Fill Rate) dan Dampak Backorder).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 2 → Bab 3A → Bab 3B (Tingkat Pemenuhan Pesanan (Fill Rate) dan Dampak Backorder). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50) (bag. 3.1).</p>
+<p>Bab 2 → Bab 3A → Bab 3B (Tingkat Pemenuhan Pesanan (Fill Rate) dan Dampak Backorder). Sumber: ISO 9001:2015 (manajemen mutu layanan) & Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari menetapkan kebijakan stok pengaman seragam untuk seluruh kode suku cadang tanpa melihat kekritisan operasi.</p>
@@ -403,16 +403,16 @@
 <p>Rasio baris pesanan terpenuhi penuh, <em>emergency order</em>, serta waktu tunggu pengiriman darurat.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Tetapkan parameter dasar (rasio baris pesanan terpenuhi penuh, <em>emergency order</em>, serta waktu tunggu pengiriman darurat); 2) Susun formula $\text{Backorder} = N_{\text{baris}} \times (1 - \text{Fill Rate})$; 3) Cek kesesuaian terhadap pengukuran KPI gudang suku cadang regional dan nasional.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Tingkat Pemenuhan Pesanan (Fill Rate) dan Dampak Backorder</em>; 2) Jalankan formula $\text{Backorder} = N_{\text{baris}} \times (1 - \text{Fill Rate})$; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Dengan target fill rate 94% pada 2500 baris pesanan per bulan, tetap timbul 150 baris <em>backorder</em> yang harus dikelola lewat jaringan pengiriman antar-gudang. <strong>Latihan 3B:</strong> Uji sensitivitas +10% pada variabel <em>rasio baris pesanan terpenuhi penuh</em> untuk menilai dampaknya terhadap pengukuran KPI gudang suku cadang regional dan nasional.</p>
+<p>Dengan target fill rate 94% pada 2500 baris pesanan per bulan, tetap timbul 150 baris <em>backorder</em> yang harus dikelola lewat jaringan pengiriman antar-gudang. <strong>Latihan 3B:</strong> Susun satu skenario perbandingan kondisi normal versus kondisi kendala operasional untuk topik <em>Tingkat Pemenuhan Pesanan (Fill Rate) dan Dampak Backorder</em> dan tentukan metrik pembandingnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Tingkat Pemenuhan Pesanan (Fill Rate) dan Dampak Backorder</em> (Bab 3B); prasyarat pada Bab 3A (Klasifikasi ABC-VED untuk Inventori Suku Cadang), lanjutan pada Bab 3C (Arsitektur Gudang Pusat, Gudang Regional, dan Konsinyasi Site).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 3A (Klasifikasi ABC-VED untuk Inventori Suku Cadang) → Bab 3B → Bab 3C (Arsitektur Gudang Pusat, Gudang Regional, dan Konsinyasi Site). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50) (bag. 3.2).</p>
+<p>Bab 3A (Klasifikasi ABC-VED untuk Inventori Suku Cadang) → Bab 3B → Bab 3C (Arsitektur Gudang Pusat, Gudang Regional, dan Konsinyasi Site). Sumber: ISO 9001:2015 (manajemen mutu layanan) & Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari menganggap fill rate 94% sudah bebas risiko padahal 6% kekosongan bisa didominasi komponen kritis.</p>
@@ -436,16 +436,16 @@
 <p>Gudang nasional (<em>parts distribution center</em>), depo pulau, serta stok konsinyasi di lokasi tambang.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Kumpulkan data lapangan terkait gudang nasional (<em>parts distribution center</em>), depo pulau, serta stok konsinyasi di lokasi tambang; 2) Jalankan evaluasi <em>trade-off</em> biaya modal inventori terhadap biaya <em>downtime</em> per jam armada pelanggan; 3) Koreksi jika muncul risiko memangkas stok regional demi efisiensi neraca gudang tanpa menghitung denda <em>downtime</em> kontrak FMC.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Arsitektur Gudang Pusat, Gudang Regional, dan Konsinyasi Site</em>; 2) Jalankan evaluasi <em>trade-off</em> biaya modal inventori terhadap biaya <em>downtime</em> per jam armada pelanggan; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Menempatkan komponen <em>undercarriage</em> dan selang hidrolik di stok konsinyasi dekat lokasi tambang di Kalimantan memangkas waktu tunggu dari 3–5 hari menjadi kurang dari 2 jam. <strong>Latihan 3C:</strong> Bandingkan kondisi normal versus musim hujan/ekstrem terhadap batas target pada koordinasi logistik laut, udara, dan darat lintas pulau.</p>
+<p>Menempatkan komponen <em>undercarriage</em> dan selang hidrolik di stok konsinyasi dekat lokasi tambang di Kalimantan memangkas waktu tunggu dari 3–5 hari menjadi kurang dari 2 jam. <strong>Latihan 3C:</strong> Identifikasi satu kesalahan penerapan umum pada <em>Arsitektur Gudang Pusat, Gudang Regional, dan Konsinyasi Site</em> dan rancang daftar periksa verifikasi singkat untuk mencegahnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Arsitektur Gudang Pusat, Gudang Regional, dan Konsinyasi Site</em> (Bab 3C); prasyarat pada Bab 3B (Tingkat Pemenuhan Pesanan (Fill Rate) dan Dampak Backorder), lanjutan pada Bab 3D (Peramalan Permintaan Komponen Aus dan Musiman).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 3B (Tingkat Pemenuhan Pesanan (Fill Rate) dan Dampak Backorder) → Bab 3C → Bab 3D (Peramalan Permintaan Komponen Aus dan Musiman). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50) (bag. 3.3).</p>
+<p>Bab 3B (Tingkat Pemenuhan Pesanan (Fill Rate) dan Dampak Backorder) → Bab 3C → Bab 3D (Peramalan Permintaan Komponen Aus dan Musiman). Sumber: ISO 9001:2015 (manajemen mutu layanan) & Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari memangkas stok regional demi efisiensi neraca gudang tanpa menghitung denda <em>downtime</em> kontrak FMC.</p>
@@ -469,16 +469,16 @@
 <p>Konsumsi filter, ban, gigi <em>bucket</em>, dan pelumas yang terkait langsung dengan jadwal servis periodik.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Petakan batasan teknis pada sinkronisasi jadwal pemeliharaan preventif dengan rencana pengadaan; 2) Hitung/analisis lewat kalkulasi kebutuhan kuartalan dari perkalian populasi unit aktif, jam kerja/unit, dan laju penggantian; 3) Dokumentasikan tindak lanjut Peramalan Permintaan Komponen Aus dan Musiman.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Peramalan Permintaan Komponen Aus dan Musiman</em>; 2) Jalankan kalkulasi kebutuhan kuartalan dari perkalian populasi unit aktif, jam kerja/unit, dan laju penggantian; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Jika 40 unit truk angkut masing-masing menempuh 450 jam/bulan dengan penggantian filter setiap 250 jam, kebutuhan dasar mencapai $(40 \times 450)/250 = 72$ set filter per bulan. <strong>Latihan 3D:</strong> Rancang satu tindakan mitigasi prioritas pada kasus <em>Peramalan Permintaan Komponen Aus dan Musiman</em> beserta kriteria keberhasilannya.</p>
+<p>Jika 40 unit truk angkut masing-masing menempuh 450 jam/bulan dengan penggantian filter setiap 250 jam, kebutuhan dasar mencapai $(40 \times 450)/250 = 72$ set filter per bulan. <strong>Latihan 3D:</strong> Jelaskan satu parameter kunci pada <em>Peramalan Permintaan Komponen Aus dan Musiman</em> yang paling sensitif mengubah kinerja operasional di lapangan beserta alasan teknisnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Peramalan Permintaan Komponen Aus dan Musiman</em> (Bab 3D); prasyarat pada Bab 3C (Arsitektur Gudang Pusat, Gudang Regional, dan Konsinyasi Site), lanjutan pada Bab 3E (Strategi Suku Cadang Rekondisi (Remanufacturing) dan Jaminan Keaslian).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 3C (Arsitektur Gudang Pusat, Gudang Regional, dan Konsinyasi Site) → Bab 3D → Bab 3E (Strategi Suku Cadang Rekondisi (Remanufacturing) dan Jaminan Keaslian). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50) (bag. 3.4).</p>
+<p>Bab 3C (Arsitektur Gudang Pusat, Gudang Regional, dan Konsinyasi Site) → Bab 3D → Bab 3E (Strategi Suku Cadang Rekondisi (Remanufacturing) dan Jaminan Keaslian). Sumber: ISO 9001:2015 (manajemen mutu layanan) & Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari menggunakan rata-rata historis penjualan suku cadang semata tanpa memantau perubahan populasi armada.</p>
@@ -502,16 +502,16 @@
 <p>Siklus pengembalian inti (<em>core return</em>), uji kinerja setara baru, dan pengendalian suku cadang palsu.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Audit kondisi awal (siklus pengembalian inti (<em>core return</em>), uji kinerja setara baru, dan pengendalian suku cadang palsu); 2) Terapkan perbandingan biaya siklus hidup komponen baru versus <em>reman</em> resmi dengan garansi pabrikan; 3) Bandingkan keluaran dengan target efisiensi biaya operasi armada dan keberlanjutan material.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Strategi Suku Cadang Rekondisi (Remanufacturing) dan Jaminan Keaslian</em>; 2) Jalankan perbandingan biaya siklus hidup komponen baru versus <em>reman</em> resmi dengan garansi pabrikan; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Penggunaan mesin atau pompa hidrolik <em>reman</em> resmi pabrikan umumnya menurunkan biaya penggantian 30–40% dibanding unit baru dengan waktu <em>turnaround</em> lebih singkat. <strong>Latihan 3E:</strong> Susun skenario beban puncak lapangan dan evaluasi perubahan metrik utama <em>Strategi Suku Cadang Rekondisi (Remanufacturing) dan Jaminan Keaslian</em>.</p>
+<p>Penggunaan mesin atau pompa hidrolik <em>reman</em> resmi pabrikan umumnya menurunkan biaya penggantian 30–40% dibanding unit baru dengan waktu <em>turnaround</em> lebih singkat. <strong>Latihan 3E:</strong> Susun satu skenario perbandingan kondisi normal versus kondisi kendala operasional untuk topik <em>Strategi Suku Cadang Rekondisi (Remanufacturing) dan Jaminan Keaslian</em> dan tentukan metrik pembandingnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Strategi Suku Cadang Rekondisi (Remanufacturing) dan Jaminan Keaslian</em> (Bab 3E); prasyarat pada Bab 3D (Peramalan Permintaan Komponen Aus dan Musiman), lanjutan pada Bab 4.</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 3D (Peramalan Permintaan Komponen Aus dan Musiman) → Bab 3E → Bab 4. Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50) (bag. 3.5).</p>
+<p>Bab 3D (Peramalan Permintaan Komponen Aus dan Musiman) → Bab 3E → Bab 4. Sumber: ISO 9001:2015 (manajemen mutu layanan) & Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari menyamakan komponen <em>reman</em> resmi pabrikan dengan rekondisi bengkel umum tanpa jaminan pengujian.</p>
@@ -542,16 +542,16 @@
 <p>Schedule Hours ($H$), Breakdown Maintenance ($BM$), Planned Maintenance ($PM$), Standby ($SB$), dan Working Hours ($WH$).</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Petakan batasan teknis pada disiplin pencatatan <em>time sheet</em> dan sistem manajemen armada (FMS); 2) Hitung/analisis lewat neraca waktu $H = WH + SB + PM + BM$ sebagai basis seluruh perhitungan ketersediaan; 3) Dokumentasikan tindak lanjut Taksonomi Waktu Armada: Kalender, Tersedia, Operasi, Standby, dan Down.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Taksonomi Waktu Armada: Kalender, Tersedia, Operasi, Standby, dan Down</em>; 2) Jalankan neraca waktu $H = WH + SB + PM + BM$ sebagai basis seluruh perhitungan ketersediaan; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Dalam 1 bulan operasi (720 jam), armada mencatat $BM=48$ jam, $PM=36$ jam, dan $SB=56$ jam sehingga jam kerja produktif $WH=580$ jam. <strong>Latihan 4A:</strong> Rancang satu tindakan mitigasi prioritas pada kasus <em>Taksonomi Waktu Armada: Kalender, Tersedia, Operasi, Standby, dan Down</em> beserta kriteria keberhasilannya.</p>
+<p>Dalam 1 bulan operasi (720 jam), armada mencatat $BM=48$ jam, $PM=36$ jam, dan $SB=56$ jam sehingga jam kerja produktif $WH=580$ jam. <strong>Latihan 4A:</strong> Susun satu skenario perbandingan kondisi normal versus kondisi kendala operasional untuk topik <em>Taksonomi Waktu Armada: Kalender, Tersedia, Operasi, Standby, dan Down</em> dan tentukan metrik pembandingnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Taksonomi Waktu Armada: Kalender, Tersedia, Operasi, Standby, dan Down</em> (Bab 4A); prasyarat pada Bab 3, lanjutan pada Bab 4B (Perhitungan Physical Availability (PA) dan Mechanical Availability (MA)).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 3 → Bab 4A → Bab 4B (Perhitungan Physical Availability (PA) dan Mechanical Availability (MA)). Sumber: Hartman & Mutmansky (2002), Introductory Mining Engineering, ed. ke-2, ISBN 978-0-471-34851-1 (bag. 4.1).</p>
+<p>Bab 3 → Bab 4A → Bab 4B (Perhitungan Physical Availability (PA) dan Mechanical Availability (MA)). Sumber: Hartman & Mutmansky (2002), Introductory Mining Engineering, ed. ke-2, ISBN 978-0-471-34851-1.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari menyembunyikan waktu tunggu perbaikan mekanik ke dalam kategori <em>standby</em> untuk mempercantik angka PA.</p>
@@ -575,16 +575,16 @@
 <p>Rumus $PA = (H - (PM+BM))/H \times 100\%$ dan $MA = WH/(WH+BM) \times 100\%$.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Audit kondisi awal (rumus $PA = (H - (PM+BM))/H \times 100\%$ dan $MA = WH/(WH+BM) \times 100\%$); 2) Terapkan analisis sensitivitas PA terhadap durasi perawatan terjadwal ($PM$) dan gangguan mendadak ($BM$); 3) Bandingkan keluaran dengan target pelaporan KPI kontraktor tambang dan evaluasi klausul kontrak.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Perhitungan Physical Availability (PA) dan Mechanical Availability (MA)</em>; 2) Jalankan analisis sensitivitas PA terhadap durasi perawatan terjadwal ($PM$) dan gangguan mendadak ($BM$); 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk data $H=720$ jam, $PM=36$ jam, $BM=48$ jam, dan $WH=580$ jam: $PA = (720-84)/720 = 88.33\%$, sedangkan $MA = 580/(580+48) = 92.36\%$. <strong>Latihan 4B:</strong> Susun skenario beban puncak lapangan dan evaluasi perubahan metrik utama <em>Perhitungan Physical Availability (PA) dan Mechanical Availability (MA)</em>.</p>
+<p>Untuk data $H=720$ jam, $PM=36$ jam, $BM=48$ jam, dan $WH=580$ jam: $PA = (720-84)/720 = 88.33\%$, sedangkan $MA = 580/(580+48) = 92.36\%$. <strong>Latihan 4B:</strong> Identifikasi satu kesalahan penerapan umum pada <em>Perhitungan Physical Availability (PA) dan Mechanical Availability (MA)</em> dan rancang daftar periksa verifikasi singkat untuk mencegahnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Perhitungan Physical Availability (PA) dan Mechanical Availability (MA)</em> (Bab 4B); prasyarat pada Bab 4A (Taksonomi Waktu Armada: Kalender, Tersedia, Operasi, Standby, dan Down), lanjutan pada Bab 4C (Use of Availability (UA) dan Effective Utilization (EU)).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 4A (Taksonomi Waktu Armada: Kalender, Tersedia, Operasi, Standby, dan Down) → Bab 4B → Bab 4C (Use of Availability (UA) dan Effective Utilization (EU)). Sumber: Hartman & Mutmansky (2002), Introductory Mining Engineering, ed. ke-2, ISBN 978-0-471-34851-1 (bag. 4.2).</p>
+<p>Bab 4A (Taksonomi Waktu Armada: Kalender, Tersedia, Operasi, Standby, dan Down) → Bab 4B → Bab 4C (Use of Availability (UA) dan Effective Utilization (EU)). Sumber: Hartman & Mutmansky (2002), Introductory Mining Engineering, ed. ke-2, ISBN 978-0-471-34851-1.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari menggunakan angka PA dan MA secara bergantian tanpa menyebutkan definisi penyebut yang dipakai.</p>
@@ -608,16 +608,16 @@
 <p>Rasio $UA = WH/(H-PM-BM) \times 100\%$ dan $EU = WH/H \times 100\% = PA \times UA$.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Validasi satuan dan definisi rasio $UA = WH/(H-PM-BM) \times 100\%$ dan $EU = WH/H \times 100\% = PA \times UA$; 2) Kerjakan diagnosis pemisah antara masalah pemeliharaan (PA rendah) dan masalah operasional (UA rendah); 3) Tinjau ulang deviasi akibat menyalahkan departemen perawatan ketika produksi turun padahal PA tinggi dan UA merosot akibat hujan.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Use of Availability (UA) dan Effective Utilization (EU)</em>; 2) Jalankan diagnosis pemisah antara masalah pemeliharaan (PA rendah) dan masalah operasional (UA rendah); 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Dengan jam tersedia $636$ jam dan $WH=580$ jam, diperoleh $UA = 580/636 = 91.19\%$ serta $EU = 580/720 = 80.56\%$ (konsisten: $0.8833\times0.9119=0.8056$). <strong>Latihan 4C:</strong> Identifikasi 1 anomali data dari rasio $UA = WH/(H-PM-BM) \times 100\%$ dan $EU = WH/H \times 100\% = PA \times UA$ dan hitung ulang indikator koreksinya.</p>
+<p>Dengan jam tersedia $636$ jam dan $WH=580$ jam, diperoleh $UA = 580/636 = 91.19\%$ serta $EU = 580/720 = 80.56\%$ (konsisten: $0.8833\times0.9119=0.8056$). <strong>Latihan 4C:</strong> Jika tercatat selisih 24 jam antara catatan <em>standby</em> dan log operasi aktual pada total jam tersedia 636 jam, hitung ulang nilai UA dan EU armada tersebut.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Use of Availability (UA) dan Effective Utilization (EU)</em> (Bab 4C); prasyarat pada Bab 4B (Perhitungan Physical Availability (PA) dan Mechanical Availability (MA)), lanjutan pada Bab 4D (Hubungan MTBF, MTTR, dan Inherent Availability ($A_i$)).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 4B (Perhitungan Physical Availability (PA) dan Mechanical Availability (MA)) → Bab 4C → Bab 4D (Hubungan MTBF, MTTR, dan Inherent Availability ($A_i$)). Sumber: Hartman & Mutmansky (2002), Introductory Mining Engineering, ed. ke-2, ISBN 978-0-471-34851-1 (bag. 4.3).</p>
+<p>Bab 4B (Perhitungan Physical Availability (PA) dan Mechanical Availability (MA)) → Bab 4C → Bab 4D (Hubungan MTBF, MTTR, dan Inherent Availability ($A_i$)). Sumber: Hartman & Mutmansky (2002), Introductory Mining Engineering, ed. ke-2, ISBN 978-0-471-34851-1.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari menyalahkan departemen perawatan ketika produksi turun padahal PA tinggi dan UA merosot akibat hujan.</p>
@@ -641,16 +641,16 @@
 <p>Mean Time Between Failures (MTBF), Mean Time To Repair (MTTR), dan $A_i = \text{MTBF}/(\text{MTBF}+\text{MTTR})$.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Tetapkan parameter dasar (Mean Time Between Failures (MTBF), Mean Time To Repair (MTTR), dan $A_i = \text{MTBF}/(\text{MTBF}+\text{MTTR})$); 2) Susun perhitungan dari jumlah kejadian kerusakan ($n$) selama jam operasi $WH$; 3) Cek kesesuaian terhadap penetapan prioritas keandalan untuk armada dengan <em>downtime</em> berulang.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Hubungan MTBF, MTTR, dan Inherent Availability ($A_i$)</em>; 2) Jalankan perhitungan dari jumlah kejadian kerusakan ($n$) selama jam operasi $WH$; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Dari 12 kejadian kerusakan mendadak selama 580 jam kerja dan total perbaikan 48 jam: $\text{MTBF} = 580/12 = 48,33$ jam, $\text{MTTR} = 48/12 = 4,00$ jam, sehingga $A_i = 92,36\%$. <strong>Latihan 4D:</strong> Uji sensitivitas +10% pada variabel <em>Mean Time Between Failures (MTBF)</em> untuk menilai dampaknya terhadap penetapan prioritas keandalan untuk armada dengan <em>downtime</em> berulang.</p>
+<p>Dari 12 kejadian kerusakan mendadak selama 580 jam kerja dan total perbaikan 48 jam: $\text{MTBF} = 580/12 = 48,33$ jam, $\text{MTTR} = 48/12 = 4,00$ jam, sehingga $A_i = 92,36\%$. <strong>Latihan 4D:</strong> Susun satu skenario perbandingan kondisi normal versus kondisi kendala operasional untuk topik <em>Hubungan MTBF, MTTR, dan Inherent Availability ($A_i$)</em> dan tentukan metrik pembandingnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Hubungan MTBF, MTTR, dan Inherent Availability ($A_i$)</em> (Bab 4D); prasyarat pada Bab 4C (Use of Availability (UA) dan Effective Utilization (EU)), lanjutan pada Bab 4E (Standar Pelaporan dan Keselamatan Operasi Tambang (Kepmen ESDM 1827/2018)).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 4C (Use of Availability (UA) dan Effective Utilization (EU)) → Bab 4D → Bab 4E (Standar Pelaporan dan Keselamatan Operasi Tambang (Kepmen ESDM 1827/2018)). Sumber: Hartman & Mutmansky (2002), Introductory Mining Engineering, ed. ke-2, ISBN 978-0-471-34851-1 (bag. 4.4).</p>
+<p>Bab 4C (Use of Availability (UA) dan Effective Utilization (EU)) → Bab 4D → Bab 4E (Standar Pelaporan dan Keselamatan Operasi Tambang (Kepmen ESDM 1827/2018)). Sumber: Hartman & Mutmansky (2002), Introductory Mining Engineering, ed. ke-2, ISBN 978-0-471-34851-1.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari hanya memantau total jam <em>downtime</em> tanpa membedakan antara banyak gangguan pendek versus satu kerusakan besar.</p>
@@ -674,16 +674,16 @@
 <p>Inspeksi kelayakan unit, pengujian rem dan kemudi, serta elemen Keselamatan Operasi (KO) pada SMKP Minerba.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Kumpulkan data lapangan terkait inspeksi kelayakan unit, pengujian rem dan kemudi, serta elemen Keselamatan Operasi (KO) pada SMKP Minerba; 2) Jalankan prosedur penghentian operasi wajib (<em>red tag</em>) ketika parameter keselamatan gagal verifikasi pra-shift; 3) Koreksi jika muncul risiko memaksakan unit yang gagal inspeksi pra-shift tetap beroperasi demi mempertahankan angka EU shift.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Standar Pelaporan dan Keselamatan Operasi Tambang (Kepmen ESDM 1827/2018)</em>; 2) Jalankan prosedur penghentian operasi wajib (<em>red tag</em>) ketika parameter keselamatan gagal verifikasi pra-shift; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Sesuai Lampiran III Kepmen ESDM 1827 K/30/MEM/2018, unit pengangkut dengan temuan kritis sistem pengereman tidak boleh dirilis hanya demi mengejar target PA harian. <strong>Latihan 4E:</strong> Bandingkan kondisi normal versus musim hujan/ekstrem terhadap batas target pada integrasi metrik produktivitas armada dengan audit SMKP Minerba.</p>
+<p>Sesuai Lampiran III Kepmen ESDM 1827 K/30/MEM/2018, unit pengangkut dengan temuan kritis sistem pengereman tidak boleh dirilis hanya demi mengejar target PA harian. <strong>Latihan 4E:</strong> Identifikasi satu kesalahan penerapan umum pada <em>Standar Pelaporan dan Keselamatan Operasi Tambang (Kepmen ESDM 1827/2018)</em> dan rancang daftar periksa verifikasi singkat untuk mencegahnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Standar Pelaporan dan Keselamatan Operasi Tambang (Kepmen ESDM 1827/2018)</em> (Bab 4E); prasyarat pada Bab 4D (Hubungan MTBF, MTTR, dan Inherent Availability ($A_i$)), lanjutan pada Bab 4F (Rekonsiliasi Jam Operasi Harian dengan Pembacaan SMU).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 4D (Hubungan MTBF, MTTR, dan Inherent Availability ($A_i$)) → Bab 4E → Bab 4F (Rekonsiliasi Jam Operasi Harian dengan Pembacaan SMU). Sumber: Hartman & Mutmansky (2002), Introductory Mining Engineering, ed. ke-2, ISBN 978-0-471-34851-1 (bag. 4.5).</p>
+<p>Bab 4D (Hubungan MTBF, MTTR, dan Inherent Availability ($A_i$)) → Bab 4E → Bab 4F (Rekonsiliasi Jam Operasi Harian dengan Pembacaan SMU). Sumber: Hartman & Mutmansky (2002), Introductory Mining Engineering, ed. ke-2, ISBN 978-0-471-34851-1.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari memaksakan unit yang gagal inspeksi pra-shift tetap beroperasi demi mempertahankan angka EU shift.</p>
@@ -707,16 +707,16 @@
 <p>Selisih <em>hour meter</em> kabin, pencatatan <em>time sheet</em> manual, dan toleransi rekonsiliasi bulanan.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Petakan batasan teknis pada akurasi basis data tagihan jasa penambangan dan KPI ketersediaan armada; 2) Hitung/analisis lewat uji silang absolut selisih SMU terhadap total jam kerja log harian unit; 3) Dokumentasikan tindak lanjut Rekonsiliasi Jam Operasi Harian dengan Pembacaan SMU.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Rekonsiliasi Jam Operasi Harian dengan Pembacaan SMU</em>; 2) Jalankan uji silang absolut selisih SMU terhadap total jam kerja log harian unit; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Truk yang mencatat 590 jam kerja manual namun kenaikan SMU hanya 540 jam mengindikasikan 50 jam selisih <em>idle</em> atau galat pencatatan yang langsung mengoreksi angka ketersediaan. <strong>Latihan 4F:</strong> Rancang satu tindakan mitigasi prioritas pada kasus <em>Rekonsiliasi Jam Operasi Harian dengan Pembacaan SMU</em> beserta kriteria keberhasilannya.</p>
+<p>Truk yang mencatat 590 jam kerja manual namun kenaikan SMU hanya 540 jam mengindikasikan 50 jam selisih <em>idle</em> atau galat pencatatan yang langsung mengoreksi angka ketersediaan. <strong>Latihan 4F:</strong> Jelaskan satu parameter kunci pada <em>Rekonsiliasi Jam Operasi Harian dengan Pembacaan SMU</em> yang paling sensitif mengubah kinerja operasional di lapangan beserta alasan teknisnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Rekonsiliasi Jam Operasi Harian dengan Pembacaan SMU</em> (Bab 4F); prasyarat pada Bab 4E (Standar Pelaporan dan Keselamatan Operasi Tambang (Kepmen ESDM 1827/2018)), lanjutan pada Bab 5.</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 4E (Standar Pelaporan dan Keselamatan Operasi Tambang (Kepmen ESDM 1827/2018)) → Bab 4F → Bab 5. Sumber: Hartman & Mutmansky (2002), Introductory Mining Engineering, ed. ke-2, ISBN 978-0-471-34851-1 (bag. 4.6).</p>
+<p>Bab 4E (Standar Pelaporan dan Keselamatan Operasi Tambang (Kepmen ESDM 1827/2018)) → Bab 4F → Bab 5. Sumber: Hartman & Mutmansky (2002), Introductory Mining Engineering, ed. ke-2, ISBN 978-0-471-34851-1.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari menyetujui berita acara kinerja bulanan tanpa mencocokkan log shift dengan angka SMU aktual.</p>
@@ -747,16 +747,16 @@
 <p>Service Meter Unit (SMU), jendela toleransi PM, dan <em>leveling</em> beban kerja bengkel.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Tetapkan parameter dasar (Service Meter Unit (SMU), jendela toleransi PM, dan <em>leveling</em> beban kerja bengkel); 2) Susun penjadwalan mundur (<em>staggering</em>) agar unit dengan SMU berdekatan tidak masuk <em>bay</em> secara bersamaan; 3) Cek kesesuaian terhadap kepatuhan eksekusi PM (<em>PM compliance</em>) terhadap penurunan <em>unscheduled breakdown</em>.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Siklus Preventive Maintenance (PM) Berbasis Jam Mesin (SMU)</em>; 2) Jalankan penjadwalan mundur (<em>staggering</em>) agar unit dengan SMU berdekatan tidak masuk <em>bay</em> secara bersamaan; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Pada armada 24 truk angkut dengan laju 20 jam/hari, rata-rata 1 unit mencapai kelipatan PM 250 jam hampir setiap 0,5 hari, sehingga slot PM harian wajib dijadwalkan tetap. <strong>Latihan 5A:</strong> Uji sensitivitas +10% pada variabel <em>Service Meter Unit (SMU)</em> untuk menilai dampaknya terhadap kepatuhan eksekusi PM (<em>PM compliance</em>) terhadap penurunan <em>unscheduled breakdown</em>.</p>
+<p>Pada armada 24 truk angkut dengan laju 20 jam/hari, rata-rata 1 unit mencapai kelipatan PM 250 jam hampir setiap 0,5 hari, sehingga slot PM harian wajib dijadwalkan tetap. <strong>Latihan 5A:</strong> Identifikasi satu kesalahan penerapan umum pada <em>Siklus Preventive Maintenance (PM) Berbasis Jam Mesin (SMU)</em> dan rancang daftar periksa verifikasi singkat untuk mencegahnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Siklus Preventive Maintenance (PM) Berbasis Jam Mesin (SMU)</em> (Bab 5A); prasyarat pada Bab 4, lanjutan pada Bab 5B (Backlog Management dan Perencanaan Pekerjaan Bengkel).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 4 → Bab 5A → Bab 5B (Backlog Management dan Perencanaan Pekerjaan Bengkel). Sumber: Hartman & Mutmansky (2002), Introductory Mining Engineering, ed. ke-2, ISBN 978-0-471-34851-1 (bag. 5.1).</p>
+<p>Bab 4 → Bab 5A → Bab 5B (Backlog Management dan Perencanaan Pekerjaan Bengkel). Sumber: Hartman & Mutmansky (2002), Introductory Mining Engineering, ed. ke-2, ISBN 978-0-471-34851-1.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari menunda PM 500 jam berulang kali untuk mengejar target tonase harian hingga memicu kegagalan mendadak.</p>
@@ -780,16 +780,16 @@
 <p>Klasifikasi prioritas <em>backlog</em>, kesiapan suku cadang, dan perencanaan paket kerja (<em>work package</em>).</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Kumpulkan data lapangan terkait klasifikasi prioritas <em>backlog</em>, kesiapan suku cadang, dan perencanaan paket kerja (<em>work package</em>); 2) Jalankan penghitungan rasio beban <em>backlog</em> dalam satuan minggu kerja (<em>crew-weeks</em>); 3) Koreksi jika muncul risiko membiarkan laporan temuan kecil operator menumpuk tanpa estimasi jam kerja dan pemesanan komponen.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Backlog Management dan Perencanaan Pekerjaan Bengkel</em>; 2) Jalankan penghitungan rasio beban <em>backlog</em> dalam satuan minggu kerja (<em>crew-weeks</em>); 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Target sehat <em>backlog</em> terencana umumnya dijaga pada rentang 2–4 minggu kerja sehingga teknisi tidak menganggur namun gangguan kritis tidak menumpuk. <strong>Latihan 5B:</strong> Bandingkan kondisi normal versus musim hujan/ekstrem terhadap batas target pada integrasi laporan P2H operator ke dalam sistem CMMS tambang.</p>
+<p>Target sehat <em>backlog</em> terencana umumnya dijaga pada rentang 2–4 minggu kerja sehingga teknisi tidak menganggur namun gangguan kritis tidak menumpuk. <strong>Latihan 5B:</strong> Jelaskan satu parameter kunci pada <em>Backlog Management dan Perencanaan Pekerjaan Bengkel</em> yang paling sensitif mengubah kinerja operasional di lapangan beserta alasan teknisnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Backlog Management dan Perencanaan Pekerjaan Bengkel</em> (Bab 5B); prasyarat pada Bab 5A (Siklus Preventive Maintenance (PM) Berbasis Jam Mesin (SMU)), lanjutan pada Bab 5C (Pemantauan Kondisi Pelumas dan Getaran sebagai Peringatan Dini).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 5A (Siklus Preventive Maintenance (PM) Berbasis Jam Mesin (SMU)) → Bab 5B → Bab 5C (Pemantauan Kondisi Pelumas dan Getaran sebagai Peringatan Dini). Sumber: Hartman & Mutmansky (2002), Introductory Mining Engineering, ed. ke-2, ISBN 978-0-471-34851-1 (bag. 5.2).</p>
+<p>Bab 5A (Siklus Preventive Maintenance (PM) Berbasis Jam Mesin (SMU)) → Bab 5B → Bab 5C (Pemantauan Kondisi Pelumas dan Getaran sebagai Peringatan Dini). Sumber: Hartman & Mutmansky (2002), Introductory Mining Engineering, ed. ke-2, ISBN 978-0-471-34851-1.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari membiarkan laporan temuan kecil operator menumpuk tanpa estimasi jam kerja dan pemesanan komponen.</p>
@@ -813,16 +813,16 @@
 <p>Tren logam aus (Fe, Cu, Al, Si), kontaminasi bahan bakar/air, dan viskositas pelumas.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Petakan batasan teknis pada pengurangan <em>unscheduled breakdown</em> pada mesin, transmisi, dan <em>final drive</em>; 2) Hitung/analisis lewat aturan keputusan eskalasi dari status normal, waspada, hingga henti terencana berbasis tren laboratorium; 3) Dokumentasikan tindak lanjut Pemantauan Kondisi Pelumas dan Getaran sebagai Peringatan Dini.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Pemantauan Kondisi Pelumas dan Getaran sebagai Peringatan Dini</em>; 2) Jalankan aturan keputusan eskalasi dari status normal, waspada, hingga henti terencana berbasis tren laboratorium; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Kenaikan kadar silikon (Si) secara tiba-tiba pada sampel oli mesin mengindikasikan kebocoran jalur saringan udara di lingkungan berdebu dan segera ditindaklanjuti sebelum liner tergores. <strong>Latihan 5C:</strong> Rancang satu tindakan mitigasi prioritas pada kasus <em>Pemantauan Kondisi Pelumas dan Getaran sebagai Peringatan Dini</em> beserta kriteria keberhasilannya.</p>
+<p>Kenaikan kadar silikon (Si) secara tiba-tiba pada sampel oli mesin mengindikasikan kebocoran jalur saringan udara di lingkungan berdebu dan segera ditindaklanjuti sebelum liner tergores. <strong>Latihan 5C:</strong> Susun satu skenario perbandingan kondisi normal versus kondisi kendala operasional untuk topik <em>Pemantauan Kondisi Pelumas dan Getaran sebagai Peringatan Dini</em> dan tentukan metrik pembandingnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Pemantauan Kondisi Pelumas dan Getaran sebagai Peringatan Dini</em> (Bab 5C); prasyarat pada Bab 5B (Backlog Management dan Perencanaan Pekerjaan Bengkel), lanjutan pada Bab 5D (Strategi Manajemen Ban Off-The-Road (OTR) pada Truk Tambang).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 5B (Backlog Management dan Perencanaan Pekerjaan Bengkel) → Bab 5C → Bab 5D (Strategi Manajemen Ban Off-The-Road (OTR) pada Truk Tambang). Sumber: Hartman & Mutmansky (2002), Introductory Mining Engineering, ed. ke-2, ISBN 978-0-471-34851-1 (bag. 5.3).</p>
+<p>Bab 5B (Backlog Management dan Perencanaan Pekerjaan Bengkel) → Bab 5C → Bab 5D (Strategi Manajemen Ban Off-The-Road (OTR) pada Truk Tambang). Sumber: Hartman & Mutmansky (2002), Introductory Mining Engineering, ed. ke-2, ISBN 978-0-471-34851-1.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari menilai hasil uji oli hanya dari satu titik sampel tanpa membaca grafik tren historis unit tersebut.</p>
@@ -846,16 +846,16 @@
 <p>Ton-Kilometer Per Hour (TKPH), tekanan ban panas/dingin, rotasi, dan perlindungan dinding samping.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Audit kondisi awal (Ton-Kilometer Per Hour (TKPH), tekanan ban panas/dingin, rotasi, dan perlindungan dinding samping); 2) Terapkan perbandingan TKPH aktual operasi harian terhadap <em>rating</em> TKPH ban dari pabrikan; 3) Bandingkan keluaran dengan target koordinasi antara <em>road maintenance</em> dan departemen ban tambang.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Strategi Manajemen Ban Off-The-Road (OTR) pada Truk Tambang</em>; 2) Jalankan perbandingan TKPH aktual operasi harian terhadap <em>rating</em> TKPH ban dari pabrikan; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Penurunan kerikil tajam di jalan angkut dan pemantauan tekanan udara otomatis menjaga suhu ban di bawah batas kritis sehingga memperpanjang umur ban ratusan jam. <strong>Latihan 5D:</strong> Susun skenario beban puncak lapangan dan evaluasi perubahan metrik utama <em>Strategi Manajemen Ban Off-The-Road (OTR) pada Truk Tambang</em>.</p>
+<p>Penurunan kerikil tajam di jalan angkut dan pemantauan tekanan udara otomatis menjaga suhu ban di bawah batas kritis sehingga memperpanjang umur ban ratusan jam. <strong>Latihan 5D:</strong> Identifikasi satu kesalahan penerapan umum pada <em>Strategi Manajemen Ban Off-The-Road (OTR) pada Truk Tambang</em> dan rancang daftar periksa verifikasi singkat untuk mencegahnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Strategi Manajemen Ban Off-The-Road (OTR) pada Truk Tambang</em> (Bab 5D); prasyarat pada Bab 5C (Pemantauan Kondisi Pelumas dan Getaran sebagai Peringatan Dini), lanjutan pada Bab 5E (Evaluasi Kontrak Maintenance and Repair Contract (MARC)).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 5C (Pemantauan Kondisi Pelumas dan Getaran sebagai Peringatan Dini) → Bab 5D → Bab 5E (Evaluasi Kontrak Maintenance and Repair Contract (MARC)). Sumber: Hartman & Mutmansky (2002), Introductory Mining Engineering, ed. ke-2, ISBN 978-0-471-34851-1 (bag. 5.4).</p>
+<p>Bab 5C (Pemantauan Kondisi Pelumas dan Getaran sebagai Peringatan Dini) → Bab 5D → Bab 5E (Evaluasi Kontrak Maintenance and Repair Contract (MARC)). Sumber: Hartman & Mutmansky (2002), Introductory Mining Engineering, ed. ke-2, ISBN 978-0-471-34851-1.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari mengabaikan kondisi <em>spillage</em> batuan di area <em>loading</em> yang merobek ban bertekanan tinggi.</p>
@@ -879,16 +879,16 @@
 <p>Jaminan PA kontraktual, <em>cost per hour</em> (CPH), daftar pengecualian penyalahgunaan operasi, dan audit bersama.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Validasi satuan dan definisi jaminan PA kontraktual, <em>cost per hour</em> (CPH), daftar pengecualian penyalahgunaan operasi, dan audit bersama; 2) Kerjakan penilaian skema insentif bulanan saat PA aktual melampaui atau jatuh di bawah target kontrak; 3) Tinjau ulang deviasi akibat menandatangani kontrak MARC tanpa kejelasan definisi kondisi jalan angkut dan tanggung jawab keausan ban.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Evaluasi Kontrak Maintenance and Repair Contract (MARC)</em>; 2) Jalankan penilaian skema insentif bulanan saat PA aktual melampaui atau jatuh di bawah target kontrak; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Pada kontrak MARC dengan target PA 90% dan batas biaya tetap per SMU, selisih 2% PA pada armada 30 unit dapat mengubah jam tersedia operasi hingga ratusan jam per bulan. <strong>Latihan 5E:</strong> Identifikasi 1 anomali data dari jaminan PA kontraktual dan hitung ulang indikator koreksinya.</p>
+<p>Pada kontrak MARC dengan target PA 90% dan batas biaya tetap per SMU, selisih 2% PA pada armada 30 unit dapat mengubah jam tersedia operasi hingga ratusan jam per bulan. <strong>Latihan 5E:</strong> Jelaskan satu parameter kunci pada <em>Evaluasi Kontrak Maintenance and Repair Contract (MARC)</em> yang paling sensitif mengubah kinerja operasional di lapangan beserta alasan teknisnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Evaluasi Kontrak Maintenance and Repair Contract (MARC)</em> (Bab 5E); prasyarat pada Bab 5D (Strategi Manajemen Ban Off-The-Road (OTR) pada Truk Tambang), lanjutan pada Bab 6.</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 5D (Strategi Manajemen Ban Off-The-Road (OTR) pada Truk Tambang) → Bab 5E → Bab 6. Sumber: Hartman & Mutmansky (2002), Introductory Mining Engineering, ed. ke-2, ISBN 978-0-471-34851-1 (bag. 5.5).</p>
+<p>Bab 5D (Strategi Manajemen Ban Off-The-Road (OTR) pada Truk Tambang) → Bab 5E → Bab 6. Sumber: Hartman & Mutmansky (2002), Introductory Mining Engineering, ed. ke-2, ISBN 978-0-471-34851-1.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari menandatangani kontrak MARC tanpa kejelasan definisi kondisi jalan angkut dan tanggung jawab keausan ban.</p>
@@ -919,16 +919,16 @@
 <p>$t_{\text{load}}$, $t_{\text{haul}}$, $t_{\text{dump}}$, $t_{\text{return}}$, dan $t_{\text{spot}}$.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Audit kondisi awal ($t_{\text{load}}$, $t_{\text{haul}}$, $t_{\text{dump}}$, $t_{\text{return}}$, dan $t_{\text{spot}}$); 2) Terapkan formula $T_{\text{siklus}} = t_{\text{load}} + t_{\text{haul}} + t_{\text{dump}} + t_{\text{return}} + t_{\text{spot}}$; 3) Bandingkan keluaran dengan target pengukuran waktu siklus lapangan dengan <em>stopwatch</em> dan data telematika FMS.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Konsep Waktu Siklus Truk Angkut dan Waktu Muat Excavator</em>; 2) Jalankan formula $T_{\text{siklus}} = t_{\text{load}} + t_{\text{haul}} + t_{\text{dump}} + t_{\text{return}} + t_{\text{spot}}$; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Dengan 3,2 menit muat, 9,5 menit angkut bermuatan, 1,2 menit buang, 7,3 menit kembali kosong, dan 0,8 menit manuver, total siklus truk adalah 22,0 menit. <strong>Latihan 6A:</strong> Susun skenario beban puncak lapangan dan evaluasi perubahan metrik utama <em>Konsep Waktu Siklus Truk Angkut dan Waktu Muat Excavator</em>.</p>
+<p>Dengan 3,2 menit muat, 9,5 menit angkut bermuatan, 1,2 menit buang, 7,3 menit kembali kosong, dan 0,8 menit manuver, total siklus truk adalah 22,0 menit. <strong>Latihan 6A:</strong> Jelaskan satu parameter kunci pada <em>Konsep Waktu Siklus Truk Angkut dan Waktu Muat Excavator</em> yang paling sensitif mengubah kinerja operasional di lapangan beserta alasan teknisnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Konsep Waktu Siklus Truk Angkut dan Waktu Muat Excavator</em> (Bab 6A); prasyarat pada Bab 5, lanjutan pada Bab 6B (Perhitungan Match Factor (MF) dan Interpretasi Ketidakseimbangan).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 5 → Bab 6A → Bab 6B (Perhitungan Match Factor (MF) dan Interpretasi Ketidakseimbangan). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50) (bag. 6.1).</p>
+<p>Bab 5 → Bab 6A → Bab 6B (Perhitungan Match Factor (MF) dan Interpretasi Ketidakseimbangan). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari mengabaikan waktu antre dan <em>spot</em> saat mengestimasi siklus pengangkutan dari kecepatan teoretis truk.</p>
@@ -952,16 +952,16 @@
 <p>Formula $MF = (n_{\text{truk}} \times t_{\text{load}}) / (n_{\text{loader}} \times T_{\text{siklus}})$.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Validasi satuan dan definisi formula $MF = (n_{\text{truk}} \times t_{\text{load}}) / (n_{\text{loader}} \times T_{\text{siklus}})$; 2) Kerjakan kriteria $MF < 1$ (alat muat menunggu truk), $MF = 1$ (seimbang teoretis), dan $MF > 1$ (truk mengantre); 3) Tinjau ulang deviasi akibat mempertahankan jumlah truk tetap meskipun jarak angkut ke <em>waste dump</em> terus bertambah.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Perhitungan Match Factor (MF) dan Interpretasi Ketidakseimbangan</em>; 2) Jalankan kriteria $MF < 1$ (alat muat menunggu truk), $MF = 1$ (seimbang teoretis), dan $MF > 1$ (truk mengantre); 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Dengan 5 truk pada 1 <em>excavator</em>, $MF = (5\times3.2)/22.0 = 0.73$ (<em>under-trucked</em>). Menambah menjadi 7 truk menghasilkan $MF = 1.02$ (mendekati seimbang). <strong>Latihan 6B:</strong> Identifikasi 1 anomali data dari formula $MF = (n_{\text{truk}} \times t_{\text{load}}) / (n_{\text{loader}} \times T_{\text{siklus}})$ dan hitung ulang indikator koreksinya.</p>
+<p>Dengan 5 truk pada 1 <em>excavator</em>, $MF = (5\times3.2)/22.0 = 0.73$ (<em>under-trucked</em>). Menambah menjadi 7 truk menghasilkan $MF = 1.02$ (mendekati seimbang). <strong>Latihan 6B:</strong> Apabila jarak angkut bertambah sehingga $T_{\text{siklus}}$ naik dari 22,0 menjadi 26,4 menit ($t_{\text{load}}=3{,}2$ menit), tentukan ulang nilai MF untuk 5 truk dan jumlah truk optimalnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Perhitungan Match Factor (MF) dan Interpretasi Ketidakseimbangan</em> (Bab 6B); prasyarat pada Bab 6A (Konsep Waktu Siklus Truk Angkut dan Waktu Muat Excavator), lanjutan pada Bab 6C (Dampak Antrean Stokastik dan Rasio <em>Bunching</em> di Front Pemuatan).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 6A (Konsep Waktu Siklus Truk Angkut dan Waktu Muat Excavator) → Bab 6B → Bab 6C (Dampak Antrean Stokastik dan Rasio <em>Bunching</em> di Front Pemuatan). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50) (bag. 6.2).</p>
+<p>Bab 6A (Konsep Waktu Siklus Truk Angkut dan Waktu Muat Excavator) → Bab 6B → Bab 6C (Dampak Antrean Stokastik dan Rasio <em>Bunching</em> di Front Pemuatan). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari mempertahankan jumlah truk tetap meskipun jarak angkut ke <em>waste dump</em> terus bertambah.</p>
@@ -985,16 +985,16 @@
 <p>Variasi waktu tempuh antar-operator, gangguan persimpangan jalan, dan waktu tunggu acak.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Tetapkan parameter dasar (variasi waktu tempuh antar-operator, gangguan persimpangan jalan, dan waktu tunggu acak); 2) Susun evaluasi kehilangan produktivitas sistem (<em>system efficiency loss</em>) akibat ketibaan truk yang tidak seragam; 3) Cek kesesuaian terhadap pengaturan lalu lintas jalan angkut dan sistem <em>dispatch</em> dinamis.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Dampak Antrean Stokastik dan Rasio <em>Bunching</em> di Front Pemuatan</em>; 2) Jalankan evaluasi kehilangan produktivitas sistem (<em>system efficiency loss</em>) akibat ketibaan truk yang tidak seragam; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Ketika dua truk tiba bersamaan di satu <em>excavator</em> tanpa metode <em>double-side loading</em>, truk kedua langsung kehilangan 3–4 menit produktif meskipun nilai MF rata-rata harian tampak ideal. <strong>Latihan 6C:</strong> Uji sensitivitas +10% pada variabel <em>variasi waktu tempuh antar-operator</em> untuk menilai dampaknya terhadap pengaturan lalu lintas jalan angkut dan sistem <em>dispatch</em> dinamis.</p>
+<p>Ketika dua truk tiba bersamaan di satu <em>excavator</em> tanpa metode <em>double-side loading</em>, truk kedua langsung kehilangan 3–4 menit produktif meskipun nilai MF rata-rata harian tampak ideal. <strong>Latihan 6C:</strong> Identifikasi satu kesalahan penerapan umum pada <em>Dampak Antrean Stokastik dan Rasio <em>Bunching</em> di Front Pemuatan</em> dan rancang daftar periksa verifikasi singkat untuk mencegahnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Dampak Antrean Stokastik dan Rasio <em>Bunching</em> di Front Pemuatan</em> (Bab 6C); prasyarat pada Bab 6B (Perhitungan Match Factor (MF) dan Interpretasi Ketidakseimbangan), lanjutan pada Bab 6D (Rekayasa Jalan Angkut Tambang dan Pengaruh Rolling Resistance).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 6B (Perhitungan Match Factor (MF) dan Interpretasi Ketidakseimbangan) → Bab 6C → Bab 6D (Rekayasa Jalan Angkut Tambang dan Pengaruh Rolling Resistance). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50) (bag. 6.3).</p>
+<p>Bab 6B (Perhitungan Match Factor (MF) dan Interpretasi Ketidakseimbangan) → Bab 6C → Bab 6D (Rekayasa Jalan Angkut Tambang dan Pengaruh Rolling Resistance). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari berasumsi <em>Match Factor</em> 1,00 otomatis menghasilkan utilisasi 100% tanpa antrean di lapangan.</p>
@@ -1018,16 +1018,16 @@
 <p>Tahanan gelinding (<em>rolling resistance</em>, RR), kemiringan (<em>grade</em>, %), dan standar lebar jalan 3,5× lebar truk.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Kumpulkan data lapangan terkait tahanan gelinding (<em>rolling resistance</em>, RR), kemiringan (<em>grade</em>, %), dan standar lebar jalan 3,5× lebar truk; 2) Jalankan perhitungan tahanan total $TR = RR + \text{Grade}$ sebagai input tabel kecepatan <em>rimpull</em>; 3) Koreksi jika muncul risiko mengalokasikan seluruh anggaran operasi untuk unit produksi utama sambil mengabaikan pemeliharaan jalan.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Rekayasa Jalan Angkut Tambang dan Pengaruh Rolling Resistance</em>; 2) Jalankan perhitungan tahanan total $TR = RR + \text{Grade}$ sebagai input tabel kecepatan <em>rimpull</em>; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Memperbaiki permukaan jalan berlumpur sehingga menurunkan RR dari 6% menjadi 3% dapat menghemat ratusan liter bahan bakar per truk per hari sekaligus menstabilkan waktu siklus. <strong>Latihan 6D:</strong> Bandingkan kondisi normal versus musim hujan/ekstrem terhadap batas target pada peran <em>motor grader</em>, <em>water truck</em>, dan <em>compactor</em> dalam tim penunjang tambang.</p>
+<p>Memperbaiki permukaan jalan berlumpur sehingga menurunkan RR dari 6% menjadi 3% dapat menghemat ratusan liter bahan bakar per truk per hari sekaligus menstabilkan waktu siklus. <strong>Latihan 6D:</strong> Jelaskan satu parameter kunci pada <em>Rekayasa Jalan Angkut Tambang dan Pengaruh Rolling Resistance</em> yang paling sensitif mengubah kinerja operasional di lapangan beserta alasan teknisnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Rekayasa Jalan Angkut Tambang dan Pengaruh Rolling Resistance</em> (Bab 6D); prasyarat pada Bab 6C (Dampak Antrean Stokastik dan Rasio <em>Bunching</em> di Front Pemuatan), lanjutan pada Bab 6E (Penyesuaian Armada terhadap Perubahan Cuaca dan Jarak Angkut).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 6C (Dampak Antrean Stokastik dan Rasio <em>Bunching</em> di Front Pemuatan) → Bab 6D → Bab 6E (Penyesuaian Armada terhadap Perubahan Cuaca dan Jarak Angkut). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50) (bag. 6.4).</p>
+<p>Bab 6C (Dampak Antrean Stokastik dan Rasio <em>Bunching</em> di Front Pemuatan) → Bab 6D → Bab 6E (Penyesuaian Armada terhadap Perubahan Cuaca dan Jarak Angkut). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari mengalokasikan seluruh anggaran operasi untuk unit produksi utama sambil mengabaikan pemeliharaan jalan.</p>
@@ -1051,16 +1051,16 @@
 <p>Batas kemiringan aman saat jalan basah, jeda pengeringan (<em>slippery time</em>), dan manajemen <em>pit-to-dump</em>.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Petakan batasan teknis pada kesinambungan pasokan <em>overburden</em> dan batubara tanpa mengorbankan keselamatan; 2) Hitung/analisis lewat simulasi cepat penambahan 1–2 truk atau pengalihan jarak dekat ketika <em>haul distance</em> berubah; 3) Dokumentasikan tindak lanjut Penyesuaian Armada terhadap Perubahan Cuaca dan Jarak Angkut.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Penyesuaian Armada terhadap Perubahan Cuaca dan Jarak Angkut</em>; 2) Jalankan simulasi cepat penambahan 1–2 truk atau pengalihan jarak dekat ketika <em>haul distance</em> berubah; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Pada proyek tambang terbuka di Kalimantan dengan potensi hujan harian tinggi, manajemen menyediakan cadangan jalan alternatif berbatu untuk rute kritis menuju <em>crusher</em>. <strong>Latihan 6E:</strong> Rancang satu tindakan mitigasi prioritas pada kasus <em>Penyesuaian Armada terhadap Perubahan Cuaca dan Jarak Angkut</em> beserta kriteria keberhasilannya.</p>
+<p>Pada proyek tambang terbuka di Kalimantan dengan potensi hujan harian tinggi, manajemen menyediakan cadangan jalan alternatif berbatu untuk rute kritis menuju <em>crusher</em>. <strong>Latihan 6E:</strong> Susun satu skenario perbandingan kondisi normal versus kondisi kendala operasional untuk topik <em>Penyesuaian Armada terhadap Perubahan Cuaca dan Jarak Angkut</em> dan tentukan metrik pembandingnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Penyesuaian Armada terhadap Perubahan Cuaca dan Jarak Angkut</em> (Bab 6E); prasyarat pada Bab 6D (Rekayasa Jalan Angkut Tambang dan Pengaruh Rolling Resistance), lanjutan pada Bab 6F (Strategi Double-Side Loading untuk Menekan Waktu Tunggu Truk).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 6D (Rekayasa Jalan Angkut Tambang dan Pengaruh Rolling Resistance) → Bab 6E → Bab 6F (Strategi Double-Side Loading untuk Menekan Waktu Tunggu Truk). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50) (bag. 6.5).</p>
+<p>Bab 6D (Rekayasa Jalan Angkut Tambang dan Pengaruh Rolling Resistance) → Bab 6E → Bab 6F (Strategi Double-Side Loading untuk Menekan Waktu Tunggu Truk). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari membiarkan truk tetap melaju di tanjakan licin pascahujan demi mengejar target ritase shift.</p>
@@ -1084,16 +1084,16 @@
 <p>Ruang ayun 90° kiri-kanan, lebar front penggalian minimal, dan disiplin jarak aman truk kedua.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Audit kondisi awal (ruang ayun 90° kiri-kanan, lebar front penggalian minimal, dan disiplin jarak aman truk kedua); 2) Terapkan perbandingan waktu siklus sebelum dan sesudah pemangkasan waktu <em>spot</em> truk; 3) Bandingkan keluaran dengan target layout front pemuatan lebar untuk <em>shovel</em> dan <em>excavator</em> besar.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Strategi Double-Side Loading untuk Menekan Waktu Tunggu Truk</em>; 2) Jalankan perbandingan waktu siklus sebelum dan sesudah pemangkasan waktu <em>spot</em> truk; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Memangkas sudut ayun rata-rata dari 120° menjadi 75° dan menghilangkan jeda mundur truk kedua di <em>double-side loading</em> mempercepat waktu muat sekitar 10–15% per truk. <strong>Latihan 6F:</strong> Susun skenario beban puncak lapangan dan evaluasi perubahan metrik utama <em>Strategi Double-Side Loading untuk Menekan Waktu Tunggu Truk</em>.</p>
+<p>Memangkas sudut ayun rata-rata dari 120° menjadi 75° dan menghilangkan jeda mundur truk kedua di <em>double-side loading</em> mempercepat waktu muat sekitar 10–15% per truk. <strong>Latihan 6F:</strong> Identifikasi satu kesalahan penerapan umum pada <em>Strategi Double-Side Loading untuk Menekan Waktu Tunggu Truk</em> dan rancang daftar periksa verifikasi singkat untuk mencegahnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Strategi Double-Side Loading untuk Menekan Waktu Tunggu Truk</em> (Bab 6F); prasyarat pada Bab 6E (Penyesuaian Armada terhadap Perubahan Cuaca dan Jarak Angkut), lanjutan pada Bab 7.</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 6E (Penyesuaian Armada terhadap Perubahan Cuaca dan Jarak Angkut) → Bab 6F → Bab 7. Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50) (bag. 6.6).</p>
+<p>Bab 6E (Penyesuaian Armada terhadap Perubahan Cuaca dan Jarak Angkut) → Bab 6F → Bab 7. Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari memaksakan <em>double-side loading</em> di front galian sempit yang meningkatkan risiko benturan bak.</p>
@@ -1124,16 +1124,16 @@
 <p>Skala <em>fleet</em>, variasi jenis tanah/batuan, dan kendala ruang kerja di kawasan perkotaan.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Kumpulkan data lapangan terkait skala <em>fleet</em>, variasi jenis tanah/batuan, dan kendala ruang kerja di kawasan perkotaan; 2) Jalankan evaluasi kriteria sewa versus beli (<em>rent vs. own</em>) berdasarkan durasi proyek (bulan) dan utilisasi; 3) Koreksi jika muncul risiko menggunakan asumsi efisiensi tambang jangka panjang untuk memproyeksikan produktivitas proyek kota.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Karakteristik Proyek Infrastruktur versus Operasi Tambang Tetap</em>; 2) Jalankan evaluasi kriteria sewa versus beli (<em>rent vs. own</em>) berdasarkan durasi proyek (bulan) dan utilisasi; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk proyek pematangan lahan jalan tol berdurasi 10 bulan, menyewa armada <em>articulated dump truck</em> dan <em>excavator</em> 20 ton umumnya menekan risiko modal menganggur dibanding pembelian baru. <strong>Latihan 7A:</strong> Bandingkan kondisi normal versus musim hujan/ekstrem terhadap batas target pada strategi pengadaan armada kontraktor infrastruktur nasional.</p>
+<p>Untuk proyek pematangan lahan jalan tol berdurasi 10 bulan, menyewa armada <em>articulated dump truck</em> dan <em>excavator</em> 20 ton umumnya menekan risiko modal menganggur dibanding pembelian baru. <strong>Latihan 7A:</strong> Susun satu skenario perbandingan kondisi normal versus kondisi kendala operasional untuk topik <em>Karakteristik Proyek Infrastruktur versus Operasi Tambang Tetap</em> dan tentukan metrik pembandingnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Karakteristik Proyek Infrastruktur versus Operasi Tambang Tetap</em> (Bab 7A); prasyarat pada Bab 6, lanjutan pada Bab 7B (Klasifikasi dan Fungsi Utama Excavator, Dozer, Grader, dan Compactor).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 6 → Bab 7A → Bab 7B (Klasifikasi dan Fungsi Utama Excavator, Dozer, Grader, dan Compactor). Sumber: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5 (bag. 7.1).</p>
+<p>Bab 6 → Bab 7A → Bab 7B (Klasifikasi dan Fungsi Utama Excavator, Dozer, Grader, dan Compactor). Sumber: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari menggunakan asumsi efisiensi tambang jangka panjang untuk memproyeksikan produktivitas proyek kota.</p>
@@ -1157,16 +1157,16 @@
 <p>Ekskavasi, pengupasan tanah atas (<em>stripping</em>), perataan lapis pondasi, dan pemadatan sesuai Proctor.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Petakan batasan teknis pada sinkronisasi urutan kerja tim alat berat pada jalur kritis proyek; 2) Hitung/analisis lewat pemilihan ukuran kelas <em>bucket</em> dan tenaga mesin berdasarkan volume kerja dan kondisi tanah; 3) Dokumentasikan tindak lanjut Klasifikasi dan Fungsi Utama Excavator, Dozer, Grader, dan Compactor.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Klasifikasi dan Fungsi Utama Excavator, Dozer, Grader, dan Compactor</em>; 2) Jalankan pemilihan ukuran kelas <em>bucket</em> dan tenaga mesin berdasarkan volume kerja dan kondisi tanah; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Pekerjaan lapis pondasi agregat jalan tol mengombinasikan <em>motor grader</em> untuk akurasi elevasi ±10 mm dan <em>vibratory roller</em> 10–12 ton untuk mencapai kepadatan spesifikasi. <strong>Latihan 7B:</strong> Rancang satu tindakan mitigasi prioritas pada kasus <em>Klasifikasi dan Fungsi Utama Excavator, Dozer, Grader, dan Compactor</em> beserta kriteria keberhasilannya.</p>
+<p>Pekerjaan lapis pondasi agregat jalan tol mengombinasikan <em>motor grader</em> untuk akurasi elevasi ±10 mm dan <em>vibratory roller</em> 10–12 ton untuk mencapai kepadatan spesifikasi. <strong>Latihan 7B:</strong> Identifikasi satu kesalahan penerapan umum pada <em>Klasifikasi dan Fungsi Utama Excavator, Dozer, Grader, dan Compactor</em> dan rancang daftar periksa verifikasi singkat untuk mencegahnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Klasifikasi dan Fungsi Utama Excavator, Dozer, Grader, dan Compactor</em> (Bab 7B); prasyarat pada Bab 7A (Karakteristik Proyek Infrastruktur versus Operasi Tambang Tetap), lanjutan pada Bab 7C (Manajemen Mobilisasi, Akses Lokasi, dan Perakitan di Lapangan).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 7A (Karakteristik Proyek Infrastruktur versus Operasi Tambang Tetap) → Bab 7B → Bab 7C (Manajemen Mobilisasi, Akses Lokasi, dan Perakitan di Lapangan). Sumber: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5 (bag. 7.2).</p>
+<p>Bab 7A (Karakteristik Proyek Infrastruktur versus Operasi Tambang Tetap) → Bab 7B → Bab 7C (Manajemen Mobilisasi, Akses Lokasi, dan Perakitan di Lapangan). Sumber: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari memaksa <em>excavator</em> berukuran kecil menggali lapisan batuan keras tanpa <em>breaker</em> atau peledakan.</p>
@@ -1190,16 +1190,16 @@
 <p>Batas dimensi dan beban jembatan lintas provinsi, pengawalan lalu lintas, dan jadwal <em>commissioning</em>.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Audit kondisi awal (batas dimensi dan beban jembatan lintas provinsi, pengawalan lalu lintas, dan jadwal <em>commissioning</em>); 2) Terapkan penyusunan daftar periksa pra-mobilisasi dari <em>workshop</em> kontraktor hingga uji fungsi di lokasi proyek; 3) Bandingkan keluaran dengan target kesiapan infrastruktur akses dan pengendalian jadwal proyek.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Manajemen Mobilisasi, Akses Lokasi, dan Perakitan di Lapangan</em>; 2) Jalankan penyusunan daftar periksa pra-mobilisasi dari <em>workshop</em> kontraktor hingga uji fungsi di lokasi proyek; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Keterlambatan izin angkut <em>lowboy</em> untuk satu <em>crawler crane</em> 80 ton selama 5 hari dapat menggeser jadwal pemasangan <em>girder</em> jembatan di jalur kritis proyek. <strong>Latihan 7C:</strong> Susun skenario beban puncak lapangan dan evaluasi perubahan metrik utama <em>Manajemen Mobilisasi, Akses Lokasi, dan Perakitan di Lapangan</em>.</p>
+<p>Keterlambatan izin angkut <em>lowboy</em> untuk satu <em>crawler crane</em> 80 ton selama 5 hari dapat menggeser jadwal pemasangan <em>girder</em> jembatan di jalur kritis proyek. <strong>Latihan 7C:</strong> Jelaskan satu parameter kunci pada <em>Manajemen Mobilisasi, Akses Lokasi, dan Perakitan di Lapangan</em> yang paling sensitif mengubah kinerja operasional di lapangan beserta alasan teknisnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Manajemen Mobilisasi, Akses Lokasi, dan Perakitan di Lapangan</em> (Bab 7C); prasyarat pada Bab 7B (Klasifikasi dan Fungsi Utama Excavator, Dozer, Grader, dan Compactor), lanjutan pada Bab 7D (Keselamatan Kerja Konstruksi dan Zona Eksklusi Alat Berat).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 7B (Klasifikasi dan Fungsi Utama Excavator, Dozer, Grader, dan Compactor) → Bab 7C → Bab 7D (Keselamatan Kerja Konstruksi dan Zona Eksklusi Alat Berat). Sumber: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5 (bag. 7.3).</p>
+<p>Bab 7B (Klasifikasi dan Fungsi Utama Excavator, Dozer, Grader, dan Compactor) → Bab 7C → Bab 7D (Keselamatan Kerja Konstruksi dan Zona Eksklusi Alat Berat). Sumber: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari memulai perhitungan biaya proyek tanpa memasukkan waktu dan biaya mobilisasi-demobilisasi antar-pulau.</p>
@@ -1223,16 +1223,16 @@
 <p>Zona eksklusi radius ayun, peran pemandu lapangan (<em>spotter</em>), dan inspeksi kestabilan lereng.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Validasi satuan dan definisi zona eksklusi radius ayun, peran pemandu lapangan (<em>spotter</em>), dan inspeksi kestabilan lereng; 2) Kerjakan prosedur komunikasi radio searah dan verifikasi rem parkir sebelum pekerja mendekati unit; 3) Tinjau ulang deviasi akibat mengizinkan pekerja darat berada di area belakang truk <em>dump</em> saat bermanuver mundur tanpa pemandu.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Keselamatan Kerja Konstruksi dan Zona Eksklusi Alat Berat</em>; 2) Jalankan prosedur komunikasi radio searah dan verifikasi rem parkir sebelum pekerja mendekati unit; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Penggunaan <em>spotter</em> bersertifikat dengan jarak aman minimal 1,5 kali panjang <em>boom</em> menjadi kontrol wajib pada proyek pelebaran jalan yang tetap dibuka untuk lalu lintas umum. <strong>Latihan 7D:</strong> Identifikasi 1 anomali data dari zona eksklusi radius ayun dan hitung ulang indikator koreksinya.</p>
+<p>Penggunaan <em>spotter</em> bersertifikat dengan jarak aman minimal 1,5 kali panjang <em>boom</em> menjadi kontrol wajib pada proyek pelebaran jalan yang tetap dibuka untuk lalu lintas umum. <strong>Latihan 7D:</strong> Susun satu skenario perbandingan kondisi normal versus kondisi kendala operasional untuk topik <em>Keselamatan Kerja Konstruksi dan Zona Eksklusi Alat Berat</em> dan tentukan metrik pembandingnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Keselamatan Kerja Konstruksi dan Zona Eksklusi Alat Berat</em> (Bab 7D); prasyarat pada Bab 7C (Manajemen Mobilisasi, Akses Lokasi, dan Perakitan di Lapangan), lanjutan pada Bab 7E (Studi Kasus Kinerja Armada pada Proyek Bendungan dan Jalan Tol).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 7C (Manajemen Mobilisasi, Akses Lokasi, dan Perakitan di Lapangan) → Bab 7D → Bab 7E (Studi Kasus Kinerja Armada pada Proyek Bendungan dan Jalan Tol). Sumber: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5 (bag. 7.4).</p>
+<p>Bab 7C (Manajemen Mobilisasi, Akses Lokasi, dan Perakitan di Lapangan) → Bab 7D → Bab 7E (Studi Kasus Kinerja Armada pada Proyek Bendungan dan Jalan Tol). Sumber: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari mengizinkan pekerja darat berada di area belakang truk <em>dump</em> saat bermanuver mundur tanpa pemandu.</p>
@@ -1256,16 +1256,16 @@
 <p>Kendala lahan bebas, curah hujan tinggi, fluktuasi kadar air tanah, dan antrean <em>disposal</em>.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Tetapkan parameter dasar (kendala lahan bebas, curah hujan tinggi, fluktuasi kadar air tanah, dan antrean <em>disposal</em>); 2) Susun evaluasi perbandingan rencana awal produktivitas harian terhadap realisasi mingguan (<em>planned vs. actual</em>); 3) Cek kesesuaian terhadap pembelajaran rekayasa operasional untuk kontrak konstruksi berbasis waktu.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Studi Kasus Kinerja Armada pada Proyek Bendungan dan Jalan Tol</em>; 2) Jalankan evaluasi perbandingan rencana awal produktivitas harian terhadap realisasi mingguan (<em>planned vs. actual</em>); 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Penyesuaian kadar air tanah lempung melalui teknik <em>aeration</em> atau penambahan material granular stabilisasi menjaga ritme pemadatan tanpa menunggu pengeringan alami berhari-hari. <strong>Latihan 7E:</strong> Uji sensitivitas +10% pada variabel <em>kendala lahan bebas</em> untuk menilai dampaknya terhadap pembelajaran rekayasa operasional untuk kontrak konstruksi berbasis waktu.</p>
+<p>Penyesuaian kadar air tanah lempung melalui teknik <em>aeration</em> atau penambahan material granular stabilisasi menjaga ritme pemadatan tanpa menunggu pengeringan alami berhari-hari. <strong>Latihan 7E:</strong> Identifikasi satu kesalahan penerapan umum pada <em>Studi Kasus Kinerja Armada pada Proyek Bendungan dan Jalan Tol</em> dan rancang daftar periksa verifikasi singkat untuk mencegahnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Studi Kasus Kinerja Armada pada Proyek Bendungan dan Jalan Tol</em> (Bab 7E); prasyarat pada Bab 7D (Keselamatan Kerja Konstruksi dan Zona Eksklusi Alat Berat), lanjutan pada Bab 8.</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 7D (Keselamatan Kerja Konstruksi dan Zona Eksklusi Alat Berat) → Bab 7E → Bab 8. Sumber: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5 (bag. 7.5).</p>
+<p>Bab 7D (Keselamatan Kerja Konstruksi dan Zona Eksklusi Alat Berat) → Bab 7E → Bab 8. Sumber: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari menetapkan denda keterlambatan subkontraktor tanpa mendiagnosis apakah hambatan bersumber dari pembebasan lahan.</p>
@@ -1296,16 +1296,16 @@
 <p>Faktor pengembangan (<em>swell</em>) dan faktor penyusutan (<em>shrinkage</em>) pada berbagai jenis tanah.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Validasi satuan dan definisi faktor pengembangan (<em>swell</em>) dan faktor penyusutan (<em>shrinkage</em>) pada berbagai jenis tanah; 2) Kerjakan rumus $V_{\text{loose}} = V_{\text{bank}} \times (1 + \%\text{swell})$ dan konversi kepadatan; 3) Tinjau ulang deviasi akibat membayar volume ritase truk (LCM) menggunakan harga satuan galian tanah asli (BCM) tanpa konversi.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Faktor Material: Loose, Bank, Compacted, dan Swell/Shrinkage</em>; 2) Jalankan rumus $V_{\text{loose}} = V_{\text{bank}} \times (1 + \%\text{swell})$ dan konversi kepadatan; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Tanah lempung dengan rasio <em>swell</em> 25% mengubah volume galian $100\,\text{m}^3$ bank menjadi $125\,\text{m}^3$ lepas di dalam <em>dump truck</em>. <strong>Latihan 8A:</strong> Identifikasi 1 anomali data dari faktor pengembangan (<em>swell</em>) dan faktor penyusutan (<em>shrinkage</em>) pada berbagai jenis tanah dan hitung ulang indikator koreksinya.</p>
+<p>Tanah lempung dengan rasio <em>swell</em> 25% mengubah volume galian $100\,\text{m}^3$ bank menjadi $125\,\text{m}^3$ lepas di dalam <em>dump truck</em>. <strong>Latihan 8A:</strong> Identifikasi satu kesalahan penerapan umum pada <em>Faktor Material: Loose, Bank, Compacted, dan Swell/Shrinkage</em> dan rancang daftar periksa verifikasi singkat untuk mencegahnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Faktor Material: Loose, Bank, Compacted, dan Swell/Shrinkage</em> (Bab 8A); prasyarat pada Bab 7, lanjutan pada Bab 8B (Estimasi Produktivitas Excavator Hidrolik).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 7 → Bab 8A → Bab 8B (Estimasi Produktivitas Excavator Hidrolik). Sumber: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5 (bag. 8.1).</p>
+<p>Bab 7 → Bab 8A → Bab 8B (Estimasi Produktivitas Excavator Hidrolik). Sumber: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari membayar volume ritase truk (LCM) menggunakan harga satuan galian tanah asli (BCM) tanpa konversi.</p>
@@ -1329,16 +1329,16 @@
 <p>$Q_{\text{lepas}} = q_1 \times K \times (3.600/c_m) \times E$ dan konversi ke BCM.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Tetapkan parameter dasar ($Q_{\text{lepas}} = q_1 \times K \times (3.600/c_m) \times E$ dan konversi ke BCM); 2) Susun analisis pengaruh kedalaman galian dan sudut ayun (<em>swing angle</em>) terhadap waktu siklus $c_m$; 3) Cek kesesuaian terhadap perencanaan jumlah <em>excavator</em> untuk target volume galian harian.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Estimasi Produktivitas Excavator Hidrolik</em>; 2) Jalankan analisis pengaruh kedalaman galian dan sudut ayun (<em>swing angle</em>) terhadap waktu siklus $c_m$; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Dengan $q_1=1.2\,\text{m}^3$, faktor isi $K=0.90$, waktu siklus $c_m=24\,\text{s}$, dan efisiensi kerja $E=0.75$ (45 menit/jam): $Q_{\text{lepas}}=121.5\,\text{LCM/jam}$ atau $Q_{\text{bank}}=97.2\,\text{BCM/jam}$ (rasio <em>swell</em> 1.25). <strong>Latihan 8B:</strong> Uji sensitivitas +10% pada variabel <em>$Q_{\text{lepas}} = q_1 \times K \times (3.600/c_m) \times E$ dan konversi ke BCM</em> untuk menilai dampaknya terhadap perencanaan jumlah <em>excavator</em> untuk target volume galian harian.</p>
+<p>Dengan $q_1=1.2\,\text{m}^3$, faktor isi $K=0.90$, waktu siklus $c_m=24\,\text{s}$, dan efisiensi kerja $E=0.75$ (45 menit/jam): $Q_{\text{lepas}}=121.5\,\text{LCM/jam}$ atau $Q_{\text{bank}}=97.2\,\text{BCM/jam}$ (rasio <em>swell</em> 1.25). <strong>Latihan 8B:</strong> Hitung ulang $Q_{\text{bank}}$ (BCM/jam) jika waktu siklus <em>excavator</em> $c_m$ memburuk 10% dari 24 detik menjadi 26,4 detik akibat kedalaman galian bertambah ($q_1=1{,}2\,\text{m}^3$, $K=0{,}90$, $E=0{,}75$, <em>swell</em> 1,25).</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Estimasi Produktivitas Excavator Hidrolik</em> (Bab 8B); prasyarat pada Bab 8A (Faktor Material: Loose, Bank, Compacted, dan Swell/Shrinkage), lanjutan pada Bab 8C (Produktivitas Bulldozer dan Faktor Koreksi Lapangan).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 8A (Faktor Material: Loose, Bank, Compacted, dan Swell/Shrinkage) → Bab 8B → Bab 8C (Produktivitas Bulldozer dan Faktor Koreksi Lapangan). Sumber: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5 (bag. 8.2).</p>
+<p>Bab 8A (Faktor Material: Loose, Bank, Compacted, dan Swell/Shrinkage) → Bab 8B → Bab 8C (Produktivitas Bulldozer dan Faktor Koreksi Lapangan). Sumber: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari menggunakan efisiensi 100% (60 menit/jam) dan sudut ayun minimum 45° dari brosur untuk pekerjaan lapangan 180°.</p>
@@ -1362,16 +1362,16 @@
 <p>Faktor bilah (<em>blade factor</em>), efisiensi operator, visibilitas, dan faktor kemiringan (<em>grade correction</em>).</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Kumpulkan data lapangan terkait faktor bilah (<em>blade factor</em>), efisiensi operator, visibilitas, dan faktor kemiringan (<em>grade correction</em>); 2) Jalankan evaluasi perbandingan teknik dorong <em>slot dozing</em> terhadap dorong terbuka pada tanah urugan; 3) Koreksi jika muncul risiko mendorong material terlalu jauh (>100 m) memakai <em>dozer</em> alih-alih memindahkannya ke truk angkut.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Produktivitas Bulldozer dan Faktor Koreksi Lapangan</em>; 2) Jalankan evaluasi perbandingan teknik dorong <em>slot dozing</em> terhadap dorong terbuka pada tanah urugan; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Penerapan teknik <em>slot dozing</em> dengan memanfaatkan dinding tanah di sisi bilah dapat menaikkan kapasitas dorong efektif sekitar 15–20% pada jarak dorong menengah. <strong>Latihan 8C:</strong> Bandingkan kondisi normal versus musim hujan/ekstrem terhadap batas target pada optimasi operasi <em>stripping</em> dan perataan area pembuangan (<em>disposal</em>).</p>
+<p>Penerapan teknik <em>slot dozing</em> dengan memanfaatkan dinding tanah di sisi bilah dapat menaikkan kapasitas dorong efektif sekitar 15–20% pada jarak dorong menengah. <strong>Latihan 8C:</strong> Susun satu skenario perbandingan kondisi normal versus kondisi kendala operasional untuk topik <em>Produktivitas Bulldozer dan Faktor Koreksi Lapangan</em> dan tentukan metrik pembandingnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Produktivitas Bulldozer dan Faktor Koreksi Lapangan</em> (Bab 8C); prasyarat pada Bab 8B (Estimasi Produktivitas Excavator Hidrolik), lanjutan pada Bab 8D (Produktivitas Compactor dan Perhitungan Jumlah Lintasan).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 8B (Estimasi Produktivitas Excavator Hidrolik) → Bab 8C → Bab 8D (Produktivitas Compactor dan Perhitungan Jumlah Lintasan). Sumber: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5 (bag. 8.3).</p>
+<p>Bab 8B (Estimasi Produktivitas Excavator Hidrolik) → Bab 8C → Bab 8D (Produktivitas Compactor dan Perhitungan Jumlah Lintasan). Sumber: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari mendorong material terlalu jauh (>100 m) memakai <em>dozer</em> alih-alih memindahkannya ke truk angkut.</p>
@@ -1395,16 +1395,16 @@
 <p>Rumus $Q = (W \times v \times t \times E) / N_{\text{pass}}$ dalam satuan $\text{m}^3/\text{jam}$.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Petakan batasan teknis pada pengendalian mutu uji kepadatan lapangan (<em>sand cone</em> atau nuclear gauge); 2) Hitung/analisis lewat penentuan <em>overlap</em> lintasan (0,2–0,3 m) untuk menjamin tidak ada jalur kurang padat; 3) Dokumentasikan tindak lanjut Produktivitas Compactor dan Perhitungan Jumlah Lintasan.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Produktivitas Compactor dan Perhitungan Jumlah Lintasan</em>; 2) Jalankan penentuan <em>overlap</em> lintasan (0,2–0,3 m) untuk menjamin tidak ada jalur kurang padat; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Dengan lebar efektif drum 2,0 m, kecepatan 4,0 km/jam (4.000 m/jam), tebal lapis padat 0,25 m, efisiensi 0,80, dan 6 lintasan: $Q = (2{,}0\times4.000\times0{,}25\times0{,}80)/6 = 266{,}7\,\text{CCM/jam}$. <strong>Latihan 8D:</strong> Rancang satu tindakan mitigasi prioritas pada kasus <em>Produktivitas Compactor dan Perhitungan Jumlah Lintasan</em> beserta kriteria keberhasilannya.</p>
+<p>Dengan lebar efektif drum 2,0 m, kecepatan 4,0 km/jam (4.000 m/jam), tebal lapis padat 0,25 m, efisiensi 0,80, dan 6 lintasan: $Q = (2{,}0\times4.000\times0{,}25\times0{,}80)/6 = 266{,}7\,\text{CCM/jam}$. <strong>Latihan 8D:</strong> Identifikasi satu kesalahan penerapan umum pada <em>Produktivitas Compactor dan Perhitungan Jumlah Lintasan</em> dan rancang daftar periksa verifikasi singkat untuk mencegahnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Produktivitas Compactor dan Perhitungan Jumlah Lintasan</em> (Bab 8D); prasyarat pada Bab 8C (Produktivitas Bulldozer dan Faktor Koreksi Lapangan), lanjutan pada Bab 8E (Efisiensi Kerja (Job Efficiency) dan Faktor Operator).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 8C (Produktivitas Bulldozer dan Faktor Koreksi Lapangan) → Bab 8D → Bab 8E (Efisiensi Kerja (Job Efficiency) dan Faktor Operator). Sumber: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5 (bag. 8.4).</p>
+<p>Bab 8C (Produktivitas Bulldozer dan Faktor Koreksi Lapangan) → Bab 8D → Bab 8E (Efisiensi Kerja (Job Efficiency) dan Faktor Operator). Sumber: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari menaikkan kecepatan <em>roller</em> melampaui batas spesifikasi sehingga menurunkan energi pemadatan per meter.</p>
@@ -1428,16 +1428,16 @@
 <p>Rentang efisiensi kerja 40–50 menit/jam (0,67–0,83) berdasarkan kondisi manajemen dan lokasi.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Audit kondisi awal (rentang efisiensi kerja 40–50 menit/jam (0,67–0,83) berdasarkan kondisi manajemen dan lokasi); 2) Terapkan validasi asumsi efisiensi dengan pencatatan waktu produktif lapangan selama 3–5 hari uji coba; 3) Bandingkan keluaran dengan target penyusunan jadwal induk dan penawaran tender konstruksi.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Efisiensi Kerja (Job Efficiency) dan Faktor Operator</em>; 2) Jalankan validasi asumsi efisiensi dengan pencatatan waktu produktif lapangan selama 3–5 hari uji coba; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Perbedaan efisiensi antara 50 menit/jam (0,83) dan 40 menit/jam (0,67) menurunkan produksi aktual sebesar 19% sehingga menambah durasi proyek secara signifikan. <strong>Latihan 8E:</strong> Susun skenario beban puncak lapangan dan evaluasi perubahan metrik utama <em>Efisiensi Kerja (Job Efficiency) dan Faktor Operator</em>.</p>
+<p>Perbedaan efisiensi antara 50 menit/jam (0,83) dan 40 menit/jam (0,67) menurunkan produksi aktual sebesar 19% sehingga menambah durasi proyek secara signifikan. <strong>Latihan 8E:</strong> Jelaskan satu parameter kunci pada <em>Efisiensi Kerja (Job Efficiency) dan Faktor Operator</em> yang paling sensitif mengubah kinerja operasional di lapangan beserta alasan teknisnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Efisiensi Kerja (Job Efficiency) dan Faktor Operator</em> (Bab 8E); prasyarat pada Bab 8D (Produktivitas Compactor dan Perhitungan Jumlah Lintasan), lanjutan pada Bab 9.</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 8D (Produktivitas Compactor dan Perhitungan Jumlah Lintasan) → Bab 8E → Bab 9. Sumber: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5 (bag. 8.5).</p>
+<p>Bab 8D (Produktivitas Compactor dan Perhitungan Jumlah Lintasan) → Bab 8E → Bab 9. Sumber: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari menyalin angka efisiensi tertinggi brosur pabrikan ke dalam RAB proyek tanpa cadangan cuaca dan hambatan lokal.</p>
@@ -1468,16 +1468,16 @@
 <p>Rolling Resistance (RR, %), Grade Resistance (GR, %), dan Total Effective Grade ($TR = RR + GR$).</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Petakan batasan teknis pada penilaian kemampuan tanjak maksimum truk angkut bermuatan penuh; 2) Hitung/analisis lewat konversi massa total kendaraan menjadi gaya tahanan dalam kilonewton (kN); 3) Dokumentasikan tindak lanjut Komponen Tahanan Gerak: Rolling Resistance dan Grade Resistance.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Komponen Tahanan Gerak: Rolling Resistance dan Grade Resistance</em>; 2) Jalankan konversi massa total kendaraan menjadi gaya tahanan dalam kilonewton (kN); 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Truk bermuatan total 150 ton (150000 kg) pada tanjakan 8% dengan tahanan gelinding 3% menghadapi tahanan efektif 11%, setara gaya tahanan $F = 150000\times9.81\times0{,}11 = 161865\,\text{N} = 161.87\,\text{kN}$. <strong>Latihan 9A:</strong> Rancang satu tindakan mitigasi prioritas pada kasus <em>Komponen Tahanan Gerak: Rolling Resistance dan Grade Resistance</em> beserta kriteria keberhasilannya.</p>
+<p>Truk bermuatan total 150 ton (150000 kg) pada tanjakan 8% dengan tahanan gelinding 3% menghadapi tahanan efektif 11%, setara gaya tahanan $F = 150000\times9.81\times0{,}11 = 161865\,\text{N} = 161.87\,\text{kN}$. <strong>Latihan 9A:</strong> Jelaskan satu parameter kunci pada <em>Komponen Tahanan Gerak: Rolling Resistance dan Grade Resistance</em> yang paling sensitif mengubah kinerja operasional di lapangan beserta alasan teknisnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Komponen Tahanan Gerak: Rolling Resistance dan Grade Resistance</em> (Bab 9A); prasyarat pada Bab 8, lanjutan pada Bab 9B (Kebutuhan Daya Roda dan Pembacaan Kurva Rimpull-Speed).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 8 → Bab 9A → Bab 9B (Kebutuhan Daya Roda dan Pembacaan Kurva Rimpull-Speed). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50) (bag. 9.1).</p>
+<p>Bab 8 → Bab 9A → Bab 9B (Kebutuhan Daya Roda dan Pembacaan Kurva Rimpull-Speed). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari menghitung tanjakan maksimum hanya dari kemiringan geometri tanpa menjumlahkan nilai RR permukaan.</p>
@@ -1501,16 +1501,16 @@
 <p>Hubungan $P_{\text{roda}} = F \times v$ dengan kecepatan $v$ dalam $\text{m/s}$.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Audit kondisi awal (hubungan $P_{\text{roda}} = F \times v$ dengan kecepatan $v$ dalam $\text{m/s}$); 2) Terapkan penentuan kecepatan stabil di tiap gigi transmisi saat mendaki tanjakan panjang; 3) Bandingkan keluaran dengan target estimasi waktu tempuh realistis pada segmen tanjakan jalan tambang.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Kebutuhan Daya Roda dan Pembacaan Kurva Rimpull-Speed</em>; 2) Jalankan penentuan kecepatan stabil di tiap gigi transmisi saat mendaki tanjakan panjang; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk mempertahankan kecepatan stabil 12,0 km/jam (3,33 m/s) melawan gaya tahanan 161,87 kN, dibutuhkan daya tarik di roda sebesar $P = 161.87\times3.33 = 539.5\,\text{kW}$ (sebelum rugi efisiensi transmisi). <strong>Latihan 9B:</strong> Susun skenario beban puncak lapangan dan evaluasi perubahan metrik utama <em>Kebutuhan Daya Roda dan Pembacaan Kurva Rimpull-Speed</em>.</p>
+<p>Untuk mempertahankan kecepatan stabil 12,0 km/jam (3,33 m/s) melawan gaya tahanan 161,87 kN, dibutuhkan daya tarik di roda sebesar $P = 161.87\times3.33 = 539.5\,\text{kW}$ (sebelum rugi efisiensi transmisi). <strong>Latihan 9B:</strong> Susun satu skenario perbandingan kondisi normal versus kondisi kendala operasional untuk topik <em>Kebutuhan Daya Roda dan Pembacaan Kurva Rimpull-Speed</em> dan tentukan metrik pembandingnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Kebutuhan Daya Roda dan Pembacaan Kurva Rimpull-Speed</em> (Bab 9B); prasyarat pada Bab 9A (Komponen Tahanan Gerak: Rolling Resistance dan Grade Resistance), lanjutan pada Bab 9C (Kinerja Retarder dan Pengereman di Turunan Panjang).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 9A (Komponen Tahanan Gerak: Rolling Resistance dan Grade Resistance) → Bab 9B → Bab 9C (Kinerja Retarder dan Pengereman di Turunan Panjang). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50) (bag. 9.2).</p>
+<p>Bab 9A (Komponen Tahanan Gerak: Rolling Resistance dan Grade Resistance) → Bab 9B → Bab 9C (Kinerja Retarder dan Pengereman di Turunan Panjang). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari menyamakan daya mesin bruto (kW) langsung dengan daya roda tanpa memperhitungkan efisiensi <em>drivetrain</em>.</p>
@@ -1534,16 +1534,16 @@
 <p>Pemilihan gigi turun (<em>downshift</em>), pembuangan energi panas <em>retarder</em>, dan batas kecepatan aman.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Validasi satuan dan definisi pemilihan gigi turun (<em>downshift</em>), pembuangan energi panas <em>retarder</em>, dan batas kecepatan aman; 2) Kerjakan aturan keselamatan tidak mengandalkan rem servis utama untuk pengereman kontinu di turunan; 3) Tinjau ulang deviasi akibat menggunakan kurva <em>rimpull</em> menanjak untuk memperkirakan kecepatan aman saat menuruni lereng curam.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Kinerja Retarder dan Pengereman di Turunan Panjang</em>; 2) Jalankan aturan keselamatan tidak mengandalkan rem servis utama untuk pengereman kontinu di turunan; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Mengacu pada kurva <em>retarding</em> pabrikan, truk 100 ton pada turunan 8% sepanjang 1,2 km wajib mengunci gigi rendah sehingga panas disalurkan lewat sistem <em>oil-cooled retarder</em>. <strong>Latihan 9C:</strong> Identifikasi 1 anomali data dari pemilihan gigi turun (<em>downshift</em>) dan hitung ulang indikator koreksinya.</p>
+<p>Mengacu pada kurva <em>retarding</em> pabrikan, truk 100 ton pada turunan 8% sepanjang 1,2 km wajib mengunci gigi rendah sehingga panas disalurkan lewat sistem <em>oil-cooled retarder</em>. <strong>Latihan 9C:</strong> Identifikasi satu kesalahan penerapan umum pada <em>Kinerja Retarder dan Pengereman di Turunan Panjang</em> dan rancang daftar periksa verifikasi singkat untuk mencegahnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Kinerja Retarder dan Pengereman di Turunan Panjang</em> (Bab 9C); prasyarat pada Bab 9B (Kebutuhan Daya Roda dan Pembacaan Kurva Rimpull-Speed), lanjutan pada Bab 9D (Pengaruh Ketinggian Lokasi (Altitude Derating) dan Suhu Lingkungan).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 9B (Kebutuhan Daya Roda dan Pembacaan Kurva Rimpull-Speed) → Bab 9C → Bab 9D (Pengaruh Ketinggian Lokasi (Altitude Derating) dan Suhu Lingkungan). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50) (bag. 9.3).</p>
+<p>Bab 9B (Kebutuhan Daya Roda dan Pembacaan Kurva Rimpull-Speed) → Bab 9C → Bab 9D (Pengaruh Ketinggian Lokasi (Altitude Derating) dan Suhu Lingkungan). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari menggunakan kurva <em>rimpull</em> menanjak untuk memperkirakan kecepatan aman saat menuruni lereng curam.</p>
@@ -1567,16 +1567,16 @@
 <p>Kepadatan udara ambien, kinerja <em>turbocharger</em>, dan tabel <em>derating</em> mesin pabrikan.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Tetapkan parameter dasar (kepadatan udara ambien, kinerja <em>turbocharger</em>, dan tabel <em>derating</em> mesin pabrikan); 2) Susun koreksi estimasi waktu siklus tanjakan untuk proyek jalan trans-pegunungan di atas 1.500 mdpl; 3) Cek kesesuaian terhadap perencanaan kapasitas pendinginan radiator di iklim tropis lembap.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Pengaruh Ketinggian Lokasi (Altitude Derating) dan Suhu Lingkungan</em>; 2) Jalankan koreksi estimasi waktu siklus tanjakan untuk proyek jalan trans-pegunungan di atas 1.500 mdpl; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Pada mesin aspirasi alami atau beban penuh di ketinggian ekstrem, penurunan densitas oksigen mengurangi kemampuan mendaki sehingga kecepatan aktual turun dibanding tabel permukaan laut. <strong>Latihan 9D:</strong> Uji sensitivitas +10% pada variabel <em>kepadatan udara ambien</em> untuk menilai dampaknya terhadap perencanaan kapasitas pendinginan radiator di iklim tropis lembap.</p>
+<p>Pada mesin aspirasi alami atau beban penuh di ketinggian ekstrem, penurunan densitas oksigen mengurangi kemampuan mendaki sehingga kecepatan aktual turun dibanding tabel permukaan laut. <strong>Latihan 9D:</strong> Jelaskan satu parameter kunci pada <em>Pengaruh Ketinggian Lokasi (Altitude Derating) dan Suhu Lingkungan</em> yang paling sensitif mengubah kinerja operasional di lapangan beserta alasan teknisnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Pengaruh Ketinggian Lokasi (Altitude Derating) dan Suhu Lingkungan</em> (Bab 9D); prasyarat pada Bab 9C (Kinerja Retarder dan Pengereman di Turunan Panjang), lanjutan pada Bab 9E (Optimasi Geometri Ramp dan Konsumsi Bahan Bakar per Ton-km).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 9C (Kinerja Retarder dan Pengereman di Turunan Panjang) → Bab 9D → Bab 9E (Optimasi Geometri Ramp dan Konsumsi Bahan Bakar per Ton-km). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50) (bag. 9.4).</p>
+<p>Bab 9C (Kinerja Retarder dan Pengereman di Turunan Panjang) → Bab 9D → Bab 9E (Optimasi Geometri Ramp dan Konsumsi Bahan Bakar per Ton-km). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari mengasumsikan performa puncak mesin pada ketinggian 0 mdpl tetap berlaku sama di pegunungan tinggi.</p>
@@ -1600,16 +1600,16 @@
 <p>Rentang kemiringan standar jalan angkut tambang 8–10% dan efisiensi energi per ton-km material.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Kumpulkan data lapangan terkait rentang kemiringan standar jalan angkut tambang 8–10% dan efisiensi energi per ton-km material; 2) Jalankan evaluasi perbandingan rute pendek curam versus rute panjang landai menggunakan total energi siklus; 3) Koreksi jika muncul risiko mendesain ramp terlalu curam demi mengurangi volume kupasan tanpa menghitung lonjakan biaya bahan bakar dan ban.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Optimasi Geometri Ramp dan Konsumsi Bahan Bakar per Ton-km</em>; 2) Jalankan evaluasi perbandingan rute pendek curam versus rute panjang landai menggunakan total energi siklus; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Memangkas <em>grade</em> lokal dari 12% menjadi 8% di satu segmen ramp utama dapat meningkatkan kecepatan truk bermuatan dan menurunkan beban termal transmisi secara konsisten. <strong>Latihan 9E:</strong> Bandingkan kondisi normal versus musim hujan/ekstrem terhadap batas target pada perencanaan tambang jangka pendek dan efisiensi emisi armada.</p>
+<p>Memangkas <em>grade</em> lokal dari 12% menjadi 8% di satu segmen ramp utama dapat meningkatkan kecepatan truk bermuatan dan menurunkan beban termal transmisi secara konsisten. <strong>Latihan 9E:</strong> Susun satu skenario perbandingan kondisi normal versus kondisi kendala operasional untuk topik <em>Optimasi Geometri Ramp dan Konsumsi Bahan Bakar per Ton-km</em> dan tentukan metrik pembandingnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Optimasi Geometri Ramp dan Konsumsi Bahan Bakar per Ton-km</em> (Bab 9E); prasyarat pada Bab 9D (Pengaruh Ketinggian Lokasi (Altitude Derating) dan Suhu Lingkungan), lanjutan pada Bab 10.</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 9D (Pengaruh Ketinggian Lokasi (Altitude Derating) dan Suhu Lingkungan) → Bab 9E → Bab 10. Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50) (bag. 9.5).</p>
+<p>Bab 9D (Pengaruh Ketinggian Lokasi (Altitude Derating) dan Suhu Lingkungan) → Bab 9E → Bab 10. Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari mendesain ramp terlalu curam demi mengurangi volume kupasan tanpa menghitung lonjakan biaya bahan bakar dan ban.</p>
@@ -1640,16 +1640,16 @@
 <p>Penyusutan garis lurus, bunga modal, asuransi, pajak alat berat, dan nilai sisa (<em>salvage value</em>).</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Tetapkan parameter dasar (penyusutan garis lurus, bunga modal, asuransi, pajak alat berat, dan nilai sisa (<em>salvage value</em>)); 2) Susun formula penyusutan per jam $D = (P - S) / N_{\text{jam}}$; 3) Cek kesesuaian terhadap perbandingan skema beli tunai, <em>leasing</em>, dan sewa jangka panjang.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Komponen Biaya Kepemilikan (Owning Cost)</em>; 2) Jalankan formula penyusutan per jam $D = (P - S) / N_{\text{jam}}$; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk alat seharga Rp4.500.000.000 dengan nilai sisa Rp900.000.000 dan umur ekonomis 10.000 jam, biaya penyusutan adalah Rp360.000/jam (sebelum bunga dan asuransi). <strong>Latihan 10A:</strong> Uji sensitivitas +10% pada variabel <em>penyusutan garis lurus</em> untuk menilai dampaknya terhadap perbandingan skema beli tunai, <em>leasing</em>, dan sewa jangka panjang.</p>
+<p>Untuk alat seharga Rp4.500.000.000 dengan nilai sisa Rp900.000.000 dan umur ekonomis 10.000 jam, biaya penyusutan adalah Rp360.000/jam (sebelum bunga dan asuransi). <strong>Latihan 10A:</strong> Susun satu skenario perbandingan kondisi normal versus kondisi kendala operasional untuk topik <em>Komponen Biaya Kepemilikan (Owning Cost)</em> dan tentukan metrik pembandingnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Komponen Biaya Kepemilikan (Owning Cost)</em> (Bab 10A); prasyarat pada Bab 9, lanjutan pada Bab 10B (Komponen Biaya Operasi (Operating Cost)).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 9 → Bab 10A → Bab 10B (Komponen Biaya Operasi (Operating Cost)). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50) (bag. 10.1).</p>
+<p>Bab 9 → Bab 10A → Bab 10B (Komponen Biaya Operasi (Operating Cost)). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari menghitung biaya kepemilikan tanpa memasukkan bunga modal dan nilai jual kembali di akhir masa pakai.</p>
@@ -1673,16 +1673,16 @@
 <p>Bahan bakar, pelumas/filter, operator, perbaikan/suku cadang, dan komponen aus (<em>ground engaging tools</em>).</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Kumpulkan data lapangan terkait bahan bakar, pelumas/filter, operator, perbaikan/suku cadang, dan komponen aus (<em>ground engaging tools</em>); 2) Jalankan agregasi biaya variabel dari konsumsi aktual lapangan (L/jam) dan tarif pasar lokal; 3) Koreksi jika muncul risiko menggunakan tarif bahan bakar standar nasional tanpa memasukkan biaya angkut logistik ke lokasi terpencil.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Komponen Biaya Operasi (Operating Cost)</em>; 2) Jalankan agregasi biaya variabel dari konsumsi aktual lapangan (L/jam) dan tarif pasar lokal; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Dengan konsumsi solar 28 L/jam (Rp14.000/L = Rp392.000), pelumas 10% (Rp39.200), operator (Rp85.000), dan estimasi perbaikan 60% penyusutan (Rp216.000), total biaya operasi adalah Rp732.200/jam; ditambah penyusutan dari Bab 10A (Rp360.000/jam), total biaya O&O dasar mencapai Rp1.092.200/jam. <strong>Latihan 10B:</strong> Bandingkan kondisi normal versus musim hujan/ekstrem terhadap batas target pada pengendalian rasio biaya per meter kubik ($\text{Rp/m}^3$) produksi.</p>
+<p>Dengan konsumsi solar 28 L/jam (Rp14.000/L = Rp392.000), pelumas 10% (Rp39.200), operator (Rp85.000), dan estimasi perbaikan 60% penyusutan (Rp216.000), total biaya operasi adalah Rp732.200/jam; ditambah penyusutan dari Bab 10A (Rp360.000/jam), total biaya O&O dasar mencapai Rp1.092.200/jam. <strong>Latihan 10B:</strong> Identifikasi satu kesalahan penerapan umum pada <em>Komponen Biaya Operasi (Operating Cost)</em> dan rancang daftar periksa verifikasi singkat untuk mencegahnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Komponen Biaya Operasi (Operating Cost)</em> (Bab 10B); prasyarat pada Bab 10A (Komponen Biaya Kepemilikan (Owning Cost)), lanjutan pada Bab 10C (Biaya per Satuan Produksi ($\text{Rp/m}^3$ atau $\text{Rp/ton}$)).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 10A (Komponen Biaya Kepemilikan (Owning Cost)) → Bab 10B → Bab 10C (Biaya per Satuan Produksi ($\text{Rp/m}^3$ atau $\text{Rp/ton}$)). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50) (bag. 10.2).</p>
+<p>Bab 10A (Komponen Biaya Kepemilikan (Owning Cost)) → Bab 10B → Bab 10C (Biaya per Satuan Produksi ($\text{Rp/m}^3$ atau $\text{Rp/ton}$)). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari menggunakan tarif bahan bakar standar nasional tanpa memasukkan biaya angkut logistik ke lokasi terpencil.</p>
@@ -1706,16 +1706,16 @@
 <p>Rumus $C_{\text{unit}} = C_{\text{O\&O}} / Q_{\text{aktual}}$.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Petakan batasan teknis pada pemilihan kombinasi ukuran armada terendah biaya (<em>lowest cost per unit</em>); 2) Hitung/analisis lewat analisis perbandingan alat kecil murah versus alat besar mahal pada volume proyek tertentu; 3) Dokumentasikan tindak lanjut Biaya per Satuan Produksi ($\text{Rp/m}^3$ atau $\text{Rp/ton}$).</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Biaya per Satuan Produksi ($\text{Rp/m}^3$ atau $\text{Rp/ton}$)</em>; 2) Jalankan analisis perbandingan alat kecil murah versus alat besar mahal pada volume proyek tertentu; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Dengan biaya O&O Rp1.092.200/jam dan produksi <em>excavator</em> 97,2 BCM/jam, biaya unit penggalian adalah Rp11.237/BCM. <strong>Latihan 10C:</strong> Rancang satu tindakan mitigasi prioritas pada kasus <em>Biaya per Satuan Produksi ($\text{Rp/m}^3$ atau $\text{Rp/ton}$)</em> beserta kriteria keberhasilannya.</p>
+<p>Dengan biaya O&O Rp1.092.200/jam dan produksi <em>excavator</em> 97,2 BCM/jam, biaya unit penggalian adalah Rp11.237/BCM. <strong>Latihan 10C:</strong> Jelaskan satu parameter kunci pada <em>Biaya per Satuan Produksi ($\text{Rp/m}^3$ atau $\text{Rp/ton}$)</em> yang paling sensitif mengubah kinerja operasional di lapangan beserta alasan teknisnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Biaya per Satuan Produksi ($\text{Rp/m}^3$ atau $\text{Rp/ton}$)</em> (Bab 10C); prasyarat pada Bab 10B (Komponen Biaya Operasi (Operating Cost)), lanjutan pada Bab 10D (Analisis Titik Penggantian Ekonomis (Economic Replacement Age)).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 10B (Komponen Biaya Operasi (Operating Cost)) → Bab 10C → Bab 10D (Analisis Titik Penggantian Ekonomis (Economic Replacement Age)). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50) (bag. 10.3).</p>
+<p>Bab 10B (Komponen Biaya Operasi (Operating Cost)) → Bab 10C → Bab 10D (Analisis Titik Penggantian Ekonomis (Economic Replacement Age)). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari memilih alat semata berdasarkan harga beli termurah atau sewa per jam terendah tanpa melihat produktivitas.</p>
@@ -1739,16 +1739,16 @@
 <p>Kurva biaya kumulatif rata-rata per jam (<em>average hourly cost</em>) dan risiko <em>downtime</em>.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Audit kondisi awal (kurva biaya kumulatif rata-rata per jam (<em>average hourly cost</em>) dan risiko <em>downtime</em>); 2) Terapkan evaluasi perbandingan biaya <em>overhaul</em> besar dibanding biaya mengganti unit dengan generasi lebih hemat bahan bakar; 3) Bandingkan keluaran dengan target perencanaan peremajaan armada jangka menengah 5–7 tahun.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Analisis Titik Penggantian Ekonomis (Economic Replacement Age)</em>; 2) Jalankan evaluasi perbandingan biaya <em>overhaul</em> besar dibanding biaya mengganti unit dengan generasi lebih hemat bahan bakar; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Ketika biaya perbaikan tak terjadwal dan kehilangan produksi akibat <em>downtime</em> membuat biaya rata-rata/jam mulai menanjak tajam, unit telah melewati titik ekonomisnya. <strong>Latihan 10D:</strong> Susun skenario beban puncak lapangan dan evaluasi perubahan metrik utama <em>Analisis Titik Penggantian Ekonomis (Economic Replacement Age)</em>.</p>
+<p>Ketika biaya perbaikan tak terjadwal dan kehilangan produksi akibat <em>downtime</em> membuat biaya rata-rata/jam mulai menanjak tajam, unit telah melewati titik ekonomisnya. <strong>Latihan 10D:</strong> Susun satu skenario perbandingan kondisi normal versus kondisi kendala operasional untuk topik <em>Analisis Titik Penggantian Ekonomis (Economic Replacement Age)</em> dan tentukan metrik pembandingnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Analisis Titik Penggantian Ekonomis (Economic Replacement Age)</em> (Bab 10D); prasyarat pada Bab 10C (Biaya per Satuan Produksi ($\text{Rp/m}^3$ atau $\text{Rp/ton}$)), lanjutan pada Bab 10E (Dampak Tarif Sewa, Pajak Daerah, dan Fluktuasi Harga Solar).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 10C (Biaya per Satuan Produksi ($\text{Rp/m}^3$ atau $\text{Rp/ton}$)) → Bab 10D → Bab 10E (Dampak Tarif Sewa, Pajak Daerah, dan Fluktuasi Harga Solar). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50) (bag. 10.4).</p>
+<p>Bab 10C (Biaya per Satuan Produksi ($\text{Rp/m}^3$ atau $\text{Rp/ton}$)) → Bab 10D → Bab 10E (Dampak Tarif Sewa, Pajak Daerah, dan Fluktuasi Harga Solar). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari mempertahankan unit tua terlalu lama hanya karena sudah lunas cicilan tanpa menghitung biaya <em>downtime</em>.</p>
@@ -1772,16 +1772,16 @@
 <p>Skema eskalasi harga bahan bakar (<em>fuel adjustment clause</em>), pajak alat berat daerah, dan biaya mobilisasi.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Validasi satuan dan definisi skema eskalasi harga bahan bakar (<em>fuel adjustment clause</em>), pajak alat berat daerah, dan biaya mobilisasi; 2) Kerjakan uji sensitivitas perubahan harga solar ±20% terhadap total biaya per BCM; 3) Tinjau ulang deviasi akibat menandatangani kontrak tarif tetap jangka panjang tanpa klausul eskalasi harga bahan bakar industri.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Dampak Tarif Sewa, Pajak Daerah, dan Fluktuasi Harga Solar</em>; 2) Jalankan uji sensitivitas perubahan harga solar ±20% terhadap total biaya per BCM; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Jika bahan bakar menyumbang sekitar 35–45% dari total biaya O&O, kenaikan harga solar 20% dapat mendongkrak biaya unit sekitar 7–9% jika tanpa klausul penyesuaian. <strong>Latihan 10E:</strong> Identifikasi 1 anomali data dari skema eskalasi harga bahan bakar (<em>fuel adjustment clause</em>) dan hitung ulang indikator koreksinya.</p>
+<p>Jika bahan bakar menyumbang sekitar 35–45% dari total biaya O&O, kenaikan harga solar 20% dapat mendongkrak biaya unit sekitar 7–9% jika tanpa klausul penyesuaian. <strong>Latihan 10E:</strong> Identifikasi satu kesalahan penerapan umum pada <em>Dampak Tarif Sewa, Pajak Daerah, dan Fluktuasi Harga Solar</em> dan rancang daftar periksa verifikasi singkat untuk mencegahnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Dampak Tarif Sewa, Pajak Daerah, dan Fluktuasi Harga Solar</em> (Bab 10E); prasyarat pada Bab 10D (Analisis Titik Penggantian Ekonomis (Economic Replacement Age)), lanjutan pada Bab 11.</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 10D (Analisis Titik Penggantian Ekonomis (Economic Replacement Age)) → Bab 10E → Bab 11. Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50) (bag. 10.5).</p>
+<p>Bab 10D (Analisis Titik Penggantian Ekonomis (Economic Replacement Age)) → Bab 10E → Bab 11. Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari menandatangani kontrak tarif tetap jangka panjang tanpa klausul eskalasi harga bahan bakar industri.</p>
@@ -1812,16 +1812,16 @@
 <p>Subframe memanjang, <em>mounting bracket</em> fleksibel di dekat kabin, dan larangan pengelasan langsung pada flens sasis.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Audit kondisi awal (subframe memanjang, <em>mounting bracket</em> fleksibel di dekat kabin, dan larangan pengelasan langsung pada flens sasis); 2) Terapkan pemeriksaan tata letak pengencangan (<em>U-bolt</em> atau <em>shear plate</em>) sesuai pedoman <em>body builder</em> ATPM; 3) Bandingkan keluaran dengan target kepatuhan panduan teknis <em>body builder</em> pabrikan truk di Indonesia.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Arsitektur Rangka Sasis dan Sambungan Subframe Karoseri</em>; 2) Jalankan pemeriksaan tata letak pengencangan (<em>U-bolt</em> atau <em>shear plate</em>) sesuai pedoman <em>body builder</em> ATPM; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Pemasangan braket kaku di area belakang kabin menghambat defleksi puntir alami sasis saat melewati jalan tidak rata dan memicu retak lelah pada rel utama. <strong>Latihan 11A:</strong> Susun skenario beban puncak lapangan dan evaluasi perubahan metrik utama <em>Arsitektur Rangka Sasis dan Sambungan Subframe Karoseri</em>.</p>
+<p>Pemasangan braket kaku di area belakang kabin menghambat defleksi puntir alami sasis saat melewati jalan tidak rata dan memicu retak lelah pada rel utama. <strong>Latihan 11A:</strong> Identifikasi satu kesalahan penerapan umum pada <em>Arsitektur Rangka Sasis dan Sambungan Subframe Karoseri</em> dan rancang daftar periksa verifikasi singkat untuk mencegahnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Arsitektur Rangka Sasis dan Sambungan Subframe Karoseri</em> (Bab 11A); prasyarat pada Bab 10, lanjutan pada Bab 11B (Perhitungan Distribusi Beban Gandar (Axle Load Distribution)).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 10 → Bab 11A → Bab 11B (Perhitungan Distribusi Beban Gandar (Axle Load Distribution)). Sumber: PP RI No. 55 Tahun 2012 tentang Kendaraan (Pasal 54, 55, 57, 58, 131) (bag. 11.1).</p>
+<p>Bab 10 → Bab 11A → Bab 11B (Perhitungan Distribusi Beban Gandar (Axle Load Distribution)). Sumber: PP RI No. 55 Tahun 2012 tentang Kendaraan (Pasal 54, 55, 57, 58, 131).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari mengelas langsung gusset atau braket pada flens atas/bawah sasis truk yang dilarang pabrikan.</p>
@@ -1845,16 +1845,16 @@
 <p>Jarak sumbu roda ($L$), berat kosong sumbu ($W_f, W_r$), dan posisi titik berat muatan ($x$).</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Validasi satuan dan definisi jarak sumbu roda ($L$), berat kosong sumbu ($W_f, W_r$), dan posisi titik berat muatan ($x$); 2) Kerjakan rumus $\Delta W_f = W_p (x/L)$ dan $\Delta W_r = W_p - \Delta W_f$; 3) Tinjau ulang deviasi akibat memperpanjang <em>rear overhang</em> tanpa menghitung pergeseran beban yang dapat mengangkat roda kemudi depan.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Perhitungan Distribusi Beban Gandar (Axle Load Distribution)</em>; 2) Jalankan rumus $\Delta W_f = W_p (x/L)$ dan $\Delta W_r = W_p - \Delta W_f$; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Dengan jarak sumbu $L=4.20$ m, beban kosong depan 2600 kg dan belakang 2400 kg, serta muatan 8000 kg pada $x=1.26$ m di depan sumbu belakang: tambahan depan 2400 kg (total 5000 kg) dan belakang 5600 kg (total 8000 kg; JBB 13000 kg). <strong>Latihan 11B:</strong> Identifikasi 1 anomali data dari jarak sumbu roda ($L$) dan hitung ulang indikator koreksinya.</p>
+<p>Dengan jarak sumbu $L=4.20$ m, beban kosong depan 2600 kg dan belakang 2400 kg, serta muatan 8000 kg pada $x=1.26$ m di depan sumbu belakang: tambahan depan 2400 kg (total 5000 kg) dan belakang 5600 kg (total 8000 kg; JBB 13000 kg). <strong>Latihan 11B:</strong> Jelaskan satu parameter kunci pada <em>Perhitungan Distribusi Beban Gandar (Axle Load Distribution)</em> yang paling sensitif mengubah kinerja operasional di lapangan beserta alasan teknisnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Perhitungan Distribusi Beban Gandar (Axle Load Distribution)</em> (Bab 11B); prasyarat pada Bab 11A (Arsitektur Rangka Sasis dan Sambungan Subframe Karoseri), lanjutan pada Bab 11C (Batas Dimensi, JBB, JBI, dan Rasio Tinggi pada PP No. 55 Tahun 2012).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 11A (Arsitektur Rangka Sasis dan Sambungan Subframe Karoseri) → Bab 11B → Bab 11C (Batas Dimensi, JBB, JBI, dan Rasio Tinggi pada PP No. 55 Tahun 2012). Sumber: PP RI No. 55 Tahun 2012 tentang Kendaraan (Pasal 54, 55, 57, 58, 131) (bag. 11.2).</p>
+<p>Bab 11A (Arsitektur Rangka Sasis dan Sambungan Subframe Karoseri) → Bab 11B → Bab 11C (Batas Dimensi, JBB, JBI, dan Rasio Tinggi pada PP No. 55 Tahun 2012). Sumber: PP RI No. 55 Tahun 2012 tentang Kendaraan (Pasal 54, 55, 57, 58, 131).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari memperpanjang <em>rear overhang</em> tanpa menghitung pergeseran beban yang dapat mengangkat roda kemudi depan.</p>
@@ -1878,16 +1878,16 @@
 <p>Tinggi maksimum 4.200 mm dan tidak lebih dari 1,7 × lebar kendaraan; hubungan JBB vs JBI/JBKI.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Tetapkan parameter dasar (tinggi maksimum 4.200 mm dan tidak lebih dari 1,7 × lebar kendaraan; hubungan JBB vs JBI/JBKI); 2) Susun verifikasi $H_{\max} = \min(4.200,\ 1{,}7 \times \text{lebar})$ dalam satuan milimeter; 3) Cek kesesuaian terhadap penilaian kepatuhan desain karoseri terhadap aturan kelas jalan.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Batas Dimensi, JBB, JBI, dan Rasio Tinggi pada PP No. 55 Tahun 2012</em>; 2) Jalankan verifikasi $H_{\max} = \min(4.200,\ 1{,}7 \times \text{lebar})$ dalam satuan milimeter; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk karoseri truk boks selebar 2200 mm, batas tinggi maksimum menurut PP No. 55/2012 Pasal 54 adalah $\min(4.200,\ 1{,}7\times2200) = 3740$ mm (bukan 4.200 mm). <strong>Latihan 11C:</strong> Uji sensitivitas +10% pada variabel <em>tinggi maksimum 4.200 mm dan tidak lebih dari 1</em> untuk menilai dampaknya terhadap penilaian kepatuhan desain karoseri terhadap aturan kelas jalan.</p>
+<p>Untuk karoseri truk boks selebar 2200 mm, batas tinggi maksimum menurut PP No. 55/2012 Pasal 54 adalah $\min(4.200,\ 1{,}7\times2200) = 3740$ mm (bukan 4.200 mm). <strong>Latihan 11C:</strong> Hitung batas tinggi maksimum legal karoseri truk boks jika lebar kendaraan diubah dari 2.200 mm menjadi 2.450 mm berdasarkan Pasal 54 PP No. 55 Tahun 2012.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Batas Dimensi, JBB, JBI, dan Rasio Tinggi pada PP No. 55 Tahun 2012</em> (Bab 11C); prasyarat pada Bab 11B (Perhitungan Distribusi Beban Gandar (Axle Load Distribution)), lanjutan pada Bab 11D (Perhitungan Stabilitas Guling (Rollover) dan Tinggi Titik Berat).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 11B (Perhitungan Distribusi Beban Gandar (Axle Load Distribution)) → Bab 11C → Bab 11D (Perhitungan Stabilitas Guling (Rollover) dan Tinggi Titik Berat). Sumber: PP RI No. 55 Tahun 2012 tentang Kendaraan (Pasal 54, 55, 57, 58, 131) (bag. 11.3).</p>
+<p>Bab 11B (Perhitungan Distribusi Beban Gandar (Axle Load Distribution)) → Bab 11C → Bab 11D (Perhitungan Stabilitas Guling (Rollover) dan Tinggi Titik Berat). Sumber: PP RI No. 55 Tahun 2012 tentang Kendaraan (Pasal 54, 55, 57, 58, 131).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari menggunakan angka tunggal 4.200 mm untuk semua truk tanpa memeriksa batasan 1,7 × lebar kendaraan.</p>
@@ -1911,16 +1911,16 @@
 <p>Tinggi pusat gravitasi (<em>center of gravity</em>, CG), lebar jejak roda (<em>track width</em>), dan faktor stabilitas statis.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Kumpulkan data lapangan terkait tinggi pusat gravitasi (<em>center of gravity</em>, CG), lebar jejak roda (<em>track width</em>), dan faktor stabilitas statis; 2) Jalankan perbandingan percepatan lateral ambang guling akibat pergeseran CG ke atas; 3) Koreksi jika muncul risiko menambah volume bak ke atas demi kapasitas angkut tanpa mengevaluasi posisi titik berat muatan penuh.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Perhitungan Stabilitas Guling (Rollover) dan Tinggi Titik Berat</em>; 2) Jalankan perbandingan percepatan lateral ambang guling akibat pergeseran CG ke atas; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Meninggikan bak muatan kayu atau tangki CPO tanpa memperlebar jejak roda meningkatkan momen guling saat menikung dan menuntut pembatasan kecepatan operasional. <strong>Latihan 11D:</strong> Bandingkan kondisi normal versus musim hujan/ekstrem terhadap batas target pada keselamatan dinamika kendaraan niaga di jalan lintas provinsi berkelok.</p>
+<p>Meninggikan bak muatan kayu atau tangki CPO tanpa memperlebar jejak roda meningkatkan momen guling saat menikung dan menuntut pembatasan kecepatan operasional. <strong>Latihan 11D:</strong> Identifikasi satu kesalahan penerapan umum pada <em>Perhitungan Stabilitas Guling (Rollover) dan Tinggi Titik Berat</em> dan rancang daftar periksa verifikasi singkat untuk mencegahnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Perhitungan Stabilitas Guling (Rollover) dan Tinggi Titik Berat</em> (Bab 11D); prasyarat pada Bab 11C (Batas Dimensi, JBB, JBI, dan Rasio Tinggi pada PP No. 55 Tahun 2012), lanjutan pada Bab 11E (Alur Legalitas Modifikasi: Uji Tipe dan SRUT (Batas Teknis vs Administratif)).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 11C (Batas Dimensi, JBB, JBI, dan Rasio Tinggi pada PP No. 55 Tahun 2012) → Bab 11D → Bab 11E (Alur Legalitas Modifikasi: Uji Tipe dan SRUT (Batas Teknis vs Administratif)). Sumber: PP RI No. 55 Tahun 2012 tentang Kendaraan (Pasal 54, 55, 57, 58, 131) (bag. 11.4).</p>
+<p>Bab 11C (Batas Dimensi, JBB, JBI, dan Rasio Tinggi pada PP No. 55 Tahun 2012) → Bab 11D → Bab 11E (Alur Legalitas Modifikasi: Uji Tipe dan SRUT (Batas Teknis vs Administratif)). Sumber: PP RI No. 55 Tahun 2012 tentang Kendaraan (Pasal 54, 55, 57, 58, 131).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari menambah volume bak ke atas demi kapasitas angkut tanpa mengevaluasi posisi titik berat muatan penuh.</p>
@@ -1944,16 +1944,16 @@
 <p>Pasal 50 dan 52 UU No. 22/2009 (uji tipe modifikasi), Pasal 131 huruf e PP No. 55/2012, dan sanksi Pasal 277.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Petakan batasan teknis pada keterkaitan rekayasa karoseri dengan kebijakan <em>Zero ODOL</em> nasional; 2) Hitung/analisis lewat daftar periksa kesiapan gambar teknik karoseri sebelum diserahkan ke pihak penguji resmi; 3) Dokumentasikan tindak lanjut Alur Legalitas Modifikasi: Uji Tipe dan SRUT (Batas Teknis vs Administratif).</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Alur Legalitas Modifikasi: Uji Tipe dan SRUT (Batas Teknis vs Administratif)</em>; 2) Jalankan daftar periksa kesiapan gambar teknik karoseri sebelum diserahkan ke pihak penguji resmi; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Modifikasi dimensi, daya angkut, atau tipe sasis wajib melewati verifikasi rekayasa ulang dan uji tipe sesuai UU No. 22/2009; buku ini membatasi diri pada aspek teknisnya saja. <strong>Latihan 11E:</strong> Rancang satu tindakan mitigasi prioritas pada kasus <em>Alur Legalitas Modifikasi: Uji Tipe dan SRUT (Batas Teknis vs Administratif)</em> beserta kriteria keberhasilannya.</p>
+<p>Modifikasi dimensi, daya angkut, atau tipe sasis wajib melewati verifikasi rekayasa ulang dan uji tipe sesuai UU No. 22/2009; buku ini membatasi diri pada aspek teknisnya saja. <strong>Latihan 11E:</strong> Jelaskan satu parameter kunci pada <em>Alur Legalitas Modifikasi: Uji Tipe dan SRUT (Batas Teknis vs Administratif)</em> yang paling sensitif mengubah kinerja operasional di lapangan beserta alasan teknisnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Alur Legalitas Modifikasi: Uji Tipe dan SRUT (Batas Teknis vs Administratif)</em> (Bab 11E); prasyarat pada Bab 11D (Perhitungan Stabilitas Guling (Rollover) dan Tinggi Titik Berat), lanjutan pada Bab 11F (Karoseri Khusus: Mobil Tangki Cairan, Dump Truck, dan Wingbox).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 11D (Perhitungan Stabilitas Guling (Rollover) dan Tinggi Titik Berat) → Bab 11E → Bab 11F (Karoseri Khusus: Mobil Tangki Cairan, Dump Truck, dan Wingbox). Sumber: PP RI No. 55 Tahun 2012 tentang Kendaraan (Pasal 54, 55, 57, 58, 131) (bag. 11.5).</p>
+<p>Bab 11D (Perhitungan Stabilitas Guling (Rollover) dan Tinggi Titik Berat) → Bab 11E → Bab 11F (Karoseri Khusus: Mobil Tangki Cairan, Dump Truck, dan Wingbox). Sumber: PP RI No. 55 Tahun 2012 tentang Kendaraan (Pasal 54, 55, 57, 58, 131).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari memotong atau memperpanjang sasis di bengkel las umum tanpa perhitungan struktur dan pengujian tipe resmi.</p>
@@ -1977,16 +1977,16 @@
 <p>Efek guncangan cairan (<em>sloshing</em>) dengan sekat <em>baffle</em>, sudut angkat silinder <em>dump</em>, serta kestabilan pintu sayap hidrolik.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Audit kondisi awal (efek guncangan cairan (<em>sloshing</em>) dengan sekat <em>baffle</em>, sudut angkat silinder <em>dump</em>, serta kestabilan pintu sayap hidrolik); 2) Terapkan verifikasi kapasitas muat legal terhadap massa jenis cairan (CPO, air, BBM) sesuai surat dirjen perhubungan darat; 3) Bandingkan keluaran dengan target perancangan bak khusus untuk komoditas cair, curah, dan logistik palet.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Karoseri Khusus: Mobil Tangki Cairan, Dump Truck, dan Wingbox</em>; 2) Jalankan verifikasi kapasitas muat legal terhadap massa jenis cairan (CPO, air, BBM) sesuai surat dirjen perhubungan darat; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Tangki pengangkut cairan tanpa sekat <em>baffle</em> internal rentan mengalami lonjakan gaya lateral saat pengereman mendadak sehingga memperbesar risiko selip dan guling. <strong>Latihan 11F:</strong> Susun skenario beban puncak lapangan dan evaluasi perubahan metrik utama <em>Karoseri Khusus: Mobil Tangki Cairan, Dump Truck, dan Wingbox</em>.</p>
+<p>Tangki pengangkut cairan tanpa sekat <em>baffle</em> internal rentan mengalami lonjakan gaya lateral saat pengereman mendadak sehingga memperbesar risiko selip dan guling. <strong>Latihan 11F:</strong> Susun satu skenario perbandingan kondisi normal versus kondisi kendala operasional untuk topik <em>Karoseri Khusus: Mobil Tangki Cairan, Dump Truck, dan Wingbox</em> dan tentukan metrik pembandingnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Karoseri Khusus: Mobil Tangki Cairan, Dump Truck, dan Wingbox</em> (Bab 11F); prasyarat pada Bab 11E (Alur Legalitas Modifikasi: Uji Tipe dan SRUT (Batas Teknis vs Administratif)), lanjutan pada Bab 12.</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 11E (Alur Legalitas Modifikasi: Uji Tipe dan SRUT (Batas Teknis vs Administratif)) → Bab 11F → Bab 12. Sumber: PP RI No. 55 Tahun 2012 tentang Kendaraan (Pasal 54, 55, 57, 58, 131) (bag. 11.6).</p>
+<p>Bab 11E (Alur Legalitas Modifikasi: Uji Tipe dan SRUT (Batas Teknis vs Administratif)) → Bab 11F → Bab 12. Sumber: PP RI No. 55 Tahun 2012 tentang Kendaraan (Pasal 54, 55, 57, 58, 131).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari mengisi tangki penuh tanpa menyisakan ruang muai termal atau tanpa memperhitungkan berat jenis komoditas.</p>
@@ -2017,16 +2017,16 @@
 <p>Biaya angkutan per ton-km, persaingan tarif truk, dan jeda pengawasan timbangan.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Kumpulkan data lapangan terkait biaya angkutan per ton-km, persaingan tarif truk, dan jeda pengawasan timbangan; 2) Jalankan pemetaan biaya privat yang dihemat operator dibanding biaya eksternal yang ditanggung publik; 3) Koreksi jika muncul risiko menganggap ODOL semata masalah kelalaian pengemudi tanpa memperbaiki struktur kontrak tarif pengirim barang.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Pemicu Ekonomi dan Rantai Pasok di Balik Praktik ODOL</em>; 2) Jalankan pemetaan biaya privat yang dihemat operator dibanding biaya eksternal yang ditanggung publik; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Operator kerap mengejar penurunan biaya per ton lewat penambahan 40–60% muatan di atas JBI tanpa memasukkan biaya kerusakan prematur rem, ban, dan suspensi armada sendiri. <strong>Latihan 12A:</strong> Bandingkan kondisi normal versus musim hujan/ekstrem terhadap batas target pada analisis akar masalah sebelum merancang intervensi kebijakan <em>Zero ODOL</em>.</p>
+<p>Operator kerap mengejar penurunan biaya per ton lewat penambahan 40–60% muatan di atas JBI tanpa memasukkan biaya kerusakan prematur rem, ban, dan suspensi armada sendiri. <strong>Latihan 12A:</strong> Jelaskan satu parameter kunci pada <em>Pemicu Ekonomi dan Rantai Pasok di Balik Praktik ODOL</em> yang paling sensitif mengubah kinerja operasional di lapangan beserta alasan teknisnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Pemicu Ekonomi dan Rantai Pasok di Balik Praktik ODOL</em> (Bab 12A); prasyarat pada Bab 11, lanjutan pada Bab 12B (Dampak Kelebihan Muatan terhadap Kerusakan Jalan (Hukum Pangkat Empat)).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 11 → Bab 12A → Bab 12B (Dampak Kelebihan Muatan terhadap Kerusakan Jalan (Hukum Pangkat Empat)). Sumber: UU RI No. 22 Tahun 2009 tentang Lalu Lintas dan Angkutan Jalan (Pasal 49, 50, 52, 169, 277) (bag. 12.1).</p>
+<p>Bab 11 → Bab 12A → Bab 12B (Dampak Kelebihan Muatan terhadap Kerusakan Jalan (Hukum Pangkat Empat)). Sumber: UU RI No. 22 Tahun 2009 tentang Lalu Lintas dan Angkutan Jalan (Pasal 49, 50, 52, 169, 277).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari menganggap ODOL semata masalah kelalaian pengemudi tanpa memperbaiki struktur kontrak tarif pengirim barang.</p>
@@ -2050,16 +2050,16 @@
 <p>Konsep daya rusak sumbu (<em>Equivalent Single Axle Load</em>, ESAL) proporsional pangkat empat beban sumbu.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Petakan batasan teknis pada justifikasi teknis penegakan batas MST dan kebijakan <em>Zero ODOL</em>; 2) Hitung/analisis lewat perbandingan faktor daya rusak $(W_2/W_1)^4$ akibat kelebihan muatan 50%; 3) Dokumentasikan tindak lanjut Dampak Kelebihan Muatan terhadap Kerusakan Jalan (Hukum Pangkat Empat).</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Dampak Kelebihan Muatan terhadap Kerusakan Jalan (Hukum Pangkat Empat)</em>; 2) Jalankan perbandingan faktor daya rusak $(W_2/W_1)^4$ akibat kelebihan muatan 50%; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Jika beban satu sumbu meningkat 1,5 kali lipat (kelebihan 50%), maka faktor daya rusak perkerasan melonjak menjadi $1{,}5^4 = 5{,}06$ kali lipat dari kondisi beban legal. <strong>Latihan 12B:</strong> Rancang satu tindakan mitigasi prioritas pada kasus <em>Dampak Kelebihan Muatan terhadap Kerusakan Jalan (Hukum Pangkat Empat)</em> beserta kriteria keberhasilannya.</p>
+<p>Jika beban satu sumbu meningkat 1,5 kali lipat (kelebihan 50%), maka faktor daya rusak perkerasan melonjak menjadi $1{,}5^4 = 5{,}06$ kali lipat dari kondisi beban legal. <strong>Latihan 12B:</strong> Susun satu skenario perbandingan kondisi normal versus kondisi kendala operasional untuk topik <em>Dampak Kelebihan Muatan terhadap Kerusakan Jalan (Hukum Pangkat Empat)</em> dan tentukan metrik pembandingnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Dampak Kelebihan Muatan terhadap Kerusakan Jalan (Hukum Pangkat Empat)</em> (Bab 12B); prasyarat pada Bab 12A (Pemicu Ekonomi dan Rantai Pasok di Balik Praktik ODOL), lanjutan pada Bab 12C (Dampak Teknis terhadap Jarak Pengereman dan Kegagalan Ban).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 12A (Pemicu Ekonomi dan Rantai Pasok di Balik Praktik ODOL) → Bab 12B → Bab 12C (Dampak Teknis terhadap Jarak Pengereman dan Kegagalan Ban). Sumber: UU RI No. 22 Tahun 2009 tentang Lalu Lintas dan Angkutan Jalan (Pasal 49, 50, 52, 169, 277) (bag. 12.2).</p>
+<p>Bab 12A (Pemicu Ekonomi dan Rantai Pasok di Balik Praktik ODOL) → Bab 12B → Bab 12C (Dampak Teknis terhadap Jarak Pengereman dan Kegagalan Ban). Sumber: UU RI No. 22 Tahun 2009 tentang Lalu Lintas dan Angkutan Jalan (Pasal 49, 50, 52, 169, 277).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari mengasumsikan kelebihan muatan 50% hanya mempercepat kerusakan jalan sebesar 50%.</p>
@@ -2083,16 +2083,16 @@
 <p>Energi kinetik proporsional massa, kapasitas termal rem, dan batas beban kecepatan ban.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Audit kondisi awal (energi kinetik proporsional massa, kapasitas termal rem, dan batas beban kecepatan ban); 2) Terapkan evaluasi peningkatan kebutuhan jarak henti akibat massa berlebih di jalan menurun; 3) Bandingkan keluaran dengan target penurunan risiko kecelakaan lalu lintas fatal yang melibatkan kendaraan berat.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Dampak Teknis terhadap Jarak Pengereman dan Kegagalan Ban</em>; 2) Jalankan evaluasi peningkatan kebutuhan jarak henti akibat massa berlebih di jalan menurun; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Pada turunan panjang seperti jalur lintas Jawa–Sumatra, truk bermuatan berlebih mengalami kenaikan suhu rem jauh di atas ambang desain sehingga memicu fenomena <em>brake fade</em>. <strong>Latihan 12C:</strong> Susun skenario beban puncak lapangan dan evaluasi perubahan metrik utama <em>Dampak Teknis terhadap Jarak Pengereman dan Kegagalan Ban</em>.</p>
+<p>Pada turunan panjang seperti jalur lintas Jawa–Sumatra, truk bermuatan berlebih mengalami kenaikan suhu rem jauh di atas ambang desain sehingga memicu fenomena <em>brake fade</em>. <strong>Latihan 12C:</strong> Identifikasi satu kesalahan penerapan umum pada <em>Dampak Teknis terhadap Jarak Pengereman dan Kegagalan Ban</em> dan rancang daftar periksa verifikasi singkat untuk mencegahnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Dampak Teknis terhadap Jarak Pengereman dan Kegagalan Ban</em> (Bab 12C); prasyarat pada Bab 12B (Dampak Kelebihan Muatan terhadap Kerusakan Jalan (Hukum Pangkat Empat)), lanjutan pada Bab 12D (Teknologi Pengawasan: Weigh-in-Motion (WIM) dan Jembatan Timbang).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 12B (Dampak Kelebihan Muatan terhadap Kerusakan Jalan (Hukum Pangkat Empat)) → Bab 12C → Bab 12D (Teknologi Pengawasan: Weigh-in-Motion (WIM) dan Jembatan Timbang). Sumber: UU RI No. 22 Tahun 2009 tentang Lalu Lintas dan Angkutan Jalan (Pasal 49, 50, 52, 169, 277) (bag. 12.3).</p>
+<p>Bab 12B (Dampak Kelebihan Muatan terhadap Kerusakan Jalan (Hukum Pangkat Empat)) → Bab 12C → Bab 12D (Teknologi Pengawasan: Weigh-in-Motion (WIM) dan Jembatan Timbang). Sumber: UU RI No. 22 Tahun 2009 tentang Lalu Lintas dan Angkutan Jalan (Pasal 49, 50, 52, 169, 277).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari menilai kelayakan rem truk hanya dari uji rem kosong di lahan datar.</p>
@@ -2116,16 +2116,16 @@
 <p>Akurasi penimbangan per sumbu, deteksi dimensi otomatis (<em>laser scanner</em>), dan integrasi data.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Validasi satuan dan definisi akurasi penimbangan per sumbu, deteksi dimensi otomatis (<em>laser scanner</em>), dan integrasi data; 2) Kerjakan alur penapisan kendaraan diduga ODOL secara cepat tanpa menimbulkan antrean panjang di jalan nasional; 3) Tinjau ulang deviasi akibat mengandalkan inspeksi manual acak dengan kapasitas jauh di bawah volume lalu lintas harian.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Teknologi Pengawasan: Weigh-in-Motion (WIM) dan Jembatan Timbang</em>; 2) Jalankan alur penapisan kendaraan diduga ODOL secara cepat tanpa menimbulkan antrean panjang di jalan nasional; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Penerapan sensor <em>Weigh-in-Motion</em> di pintu masuk jalan tol memungkinkan penyaringan kendaraan berlebih secara otomatis untuk diarahkan ke pemeriksaan statis terarah. <strong>Latihan 12D:</strong> Identifikasi 1 anomali data dari akurasi penimbangan per sumbu dan hitung ulang indikator koreksinya.</p>
+<p>Penerapan sensor <em>Weigh-in-Motion</em> di pintu masuk jalan tol memungkinkan penyaringan kendaraan berlebih secara otomatis untuk diarahkan ke pemeriksaan statis terarah. <strong>Latihan 12D:</strong> Jelaskan satu parameter kunci pada <em>Teknologi Pengawasan: Weigh-in-Motion (WIM) dan Jembatan Timbang</em> yang paling sensitif mengubah kinerja operasional di lapangan beserta alasan teknisnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Teknologi Pengawasan: Weigh-in-Motion (WIM) dan Jembatan Timbang</em> (Bab 12D); prasyarat pada Bab 12C (Dampak Teknis terhadap Jarak Pengereman dan Kegagalan Ban), lanjutan pada Bab 12E (Strategi Transisi Armada Menuju Kepatuhan Zero ODOL).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 12C (Dampak Teknis terhadap Jarak Pengereman dan Kegagalan Ban) → Bab 12D → Bab 12E (Strategi Transisi Armada Menuju Kepatuhan Zero ODOL). Sumber: UU RI No. 22 Tahun 2009 tentang Lalu Lintas dan Angkutan Jalan (Pasal 49, 50, 52, 169, 277) (bag. 12.4).</p>
+<p>Bab 12C (Dampak Teknis terhadap Jarak Pengereman dan Kegagalan Ban) → Bab 12D → Bab 12E (Strategi Transisi Armada Menuju Kepatuhan Zero ODOL). Sumber: UU RI No. 22 Tahun 2009 tentang Lalu Lintas dan Angkutan Jalan (Pasal 49, 50, 52, 169, 277).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari mengandalkan inspeksi manual acak dengan kapasitas jauh di bawah volume lalu lintas harian.</p>
@@ -2149,16 +2149,16 @@
 <p>Normalisasi dimensi bak, peningkatan konfigurasi sumbu kendaraan, dan integrasi angkutan multimoda.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Tetapkan parameter dasar (normalisasi dimensi bak, peningkatan konfigurasi sumbu kendaraan, dan integrasi angkutan multimoda); 2) Susun evaluasi pergeseran dari truk 2 sumbu kelebihan beban menuju truk 3–4 sumbu dengan JBI legal lebih tinggi; 3) Cek kesesuaian terhadap keselarasan transisi industri logistik dengan target <em>Zero ODOL</em> nasional.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Strategi Transisi Armada Menuju Kepatuhan Zero ODOL</em>; 2) Jalankan evaluasi pergeseran dari truk 2 sumbu kelebihan beban menuju truk 3–4 sumbu dengan JBI legal lebih tinggi; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Mengganti satu truk 4×2 yang dipaksa membawa muatan berlebih dengan konfigurasi 6×2 atau <em>tractor head</em> legal menjaga tonase per rit sekaligus mengembalikan faktor keamanan rem. <strong>Latihan 12E:</strong> Uji sensitivitas +10% pada variabel <em>normalisasi dimensi bak</em> untuk menilai dampaknya terhadap keselarasan transisi industri logistik dengan target <em>Zero ODOL</em> nasional.</p>
+<p>Mengganti satu truk 4×2 yang dipaksa membawa muatan berlebih dengan konfigurasi 6×2 atau <em>tractor head</em> legal menjaga tonase per rit sekaligus mengembalikan faktor keamanan rem. <strong>Latihan 12E:</strong> Susun satu skenario perbandingan kondisi normal versus kondisi kendala operasional untuk topik <em>Strategi Transisi Armada Menuju Kepatuhan Zero ODOL</em> dan tentukan metrik pembandingnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Strategi Transisi Armada Menuju Kepatuhan Zero ODOL</em> (Bab 12E); prasyarat pada Bab 12D (Teknologi Pengawasan: Weigh-in-Motion (WIM) dan Jembatan Timbang), lanjutan pada Bab 13.</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 12D (Teknologi Pengawasan: Weigh-in-Motion (WIM) dan Jembatan Timbang) → Bab 12E → Bab 13. Sumber: UU RI No. 22 Tahun 2009 tentang Lalu Lintas dan Angkutan Jalan (Pasal 49, 50, 52, 169, 277) (bag. 12.5).</p>
+<p>Bab 12D (Teknologi Pengawasan: Weigh-in-Motion (WIM) dan Jembatan Timbang) → Bab 12E → Bab 13. Sumber: UU RI No. 22 Tahun 2009 tentang Lalu Lintas dan Angkutan Jalan (Pasal 49, 50, 52, 169, 277).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari mengubah ukuran bak secara mendadak tanpa menyesuaikan kontrak kapasitas muatan dan jadwal pengiriman pelanggan.</p>
@@ -2170,7 +2170,7 @@
 <details>
 <summary><h2>Bab 13: Rantai Pasok Komponen dan Tingkat Komponen Dalam Negeri (TKDN)</h2></summary>
 
-<p><strong>Catatan:</strong> Menganalisis struktur pemasok Tier 1 hingga Tier 3 serta dinamika lokalisasi komponen industri otomotif dan alat berat di Indonesia. Rujukan utama bab ini: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Industri Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian.</p>
+<p><strong>Catatan:</strong> Menganalisis struktur pemasok Tier 1 hingga Tier 3 serta dinamika lokalisasi komponen industri otomotif dan alat berat di Indonesia. Rujukan utama bab ini: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian.</p>
 
 <details>
 <summary><h3>A. Arsitektur Pemasok Tier 1, Tier 2, dan Tier 3</h3></summary>
@@ -2189,16 +2189,16 @@
 <p>OEM/ATPM, pemasok modul Tier 1, pemasok komponen presisi Tier 2, dan pengecoran/stamping Tier 3.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Validasi satuan dan definisi OEM/ATPM, pemasok modul Tier 1, pemasok komponen presisi Tier 2, dan pengecoran/stamping Tier 3; 2) Kerjakan analisis ketergantungan impor pada sub-komponen berteknologi tinggi (chip, injektor, baja khusus); 3) Tinjau ulang deviasi akibat mengasumsikan tingginya persentase perakitan lokal otomatis berarti seluruh bahan baku telah diproduksi domestik.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Arsitektur Pemasok Tier 1, Tier 2, dan Tier 3</em>; 2) Jalankan analisis ketergantungan impor pada sub-komponen berteknologi tinggi (chip, injektor, baja khusus); 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Walaupun perakitan bodi, sasis, dan interior telah kuat di dalam negeri, sejumlah komponen presisi transmisi dan modul elektronik masih bergantung pada impor Tier 1–2 global. <strong>Latihan 13A:</strong> Identifikasi 1 anomali data dari OEM/ATPM dan hitung ulang indikator koreksinya.</p>
+<p>Walaupun perakitan bodi, sasis, dan interior telah kuat di dalam negeri, sejumlah komponen presisi transmisi dan modul elektronik masih bergantung pada impor Tier 1–2 global. <strong>Latihan 13A:</strong> Susun satu skenario perbandingan kondisi normal versus kondisi kendala operasional untuk topik <em>Arsitektur Pemasok Tier 1, Tier 2, dan Tier 3</em> dan tentukan metrik pembandingnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Arsitektur Pemasok Tier 1, Tier 2, dan Tier 3</em> (Bab 13A); prasyarat pada Bab 12, lanjutan pada Bab 13B (Konsep Perhitungan dan Evaluasi TKDN Industri Otomotif).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 12 → Bab 13A → Bab 13B (Konsep Perhitungan dan Evaluasi TKDN Industri Otomotif). Sumber: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Industri Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian (bag. 13.1).</p>
+<p>Bab 12 → Bab 13A → Bab 13B (Konsep Perhitungan dan Evaluasi TKDN Industri Otomotif). Sumber: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari mengasumsikan tingginya persentase perakitan lokal otomatis berarti seluruh bahan baku telah diproduksi domestik.</p>
@@ -2222,16 +2222,16 @@
 <p>Bobot material lokal, proses produksi domestik, tenaga kerja, dan pengembangan rekayasa.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Tetapkan parameter dasar (bobot material lokal, proses produksi domestik, tenaga kerja, dan pengembangan rekayasa); 2) Susun identifikasi hambatan pencapaian ambang TKDN tinggi pada model volume penjualan rendah; 3) Cek kesesuaian terhadap dukungan kebijakan insentif dan substitusi impor terukur.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Konsep Perhitungan dan Evaluasi TKDN Industri Otomotif</em>; 2) Jalankan identifikasi hambatan pencapaian ambang TKDN tinggi pada model volume penjualan rendah; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Data Kemenperin (2026) melaporkan bahwa sejumlah mobil produksi dalam negeri yang diekspor dari Indonesia telah mencapai tingkat TKDN sekitar 60%. <strong>Latihan 13B:</strong> Uji sensitivitas +10% pada variabel <em>bobot material lokal</em> untuk menilai dampaknya terhadap dukungan kebijakan insentif dan substitusi impor terukur.</p>
+<p>Data Kemenperin (2026) melaporkan bahwa sejumlah mobil produksi dalam negeri yang diekspor dari Indonesia telah mencapai tingkat TKDN sekitar 60%. <strong>Latihan 13B:</strong> Identifikasi satu kesalahan penerapan umum pada <em>Konsep Perhitungan dan Evaluasi TKDN Industri Otomotif</em> dan rancang daftar periksa verifikasi singkat untuk mencegahnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Konsep Perhitungan dan Evaluasi TKDN Industri Otomotif</em> (Bab 13B); prasyarat pada Bab 13A (Arsitektur Pemasok Tier 1, Tier 2, dan Tier 3), lanjutan pada Bab 13C (Lokalisasi Komponen Alat Berat dan Fabrikasi Baja Lokal).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 13A (Arsitektur Pemasok Tier 1, Tier 2, dan Tier 3) → Bab 13B → Bab 13C (Lokalisasi Komponen Alat Berat dan Fabrikasi Baja Lokal). Sumber: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Industri Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian (bag. 13.2).</p>
+<p>Bab 13A (Arsitektur Pemasok Tier 1, Tier 2, dan Tier 3) → Bab 13B → Bab 13C (Lokalisasi Komponen Alat Berat dan Fabrikasi Baja Lokal). Sumber: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari menilai keberhasilan lokalisasi semata dari angka persentase tanpa melihat kedalaman penguasaan teknologi.</p>
@@ -2255,16 +2255,16 @@
 <p>Fabrikasi <em>boom/arm/bucket</em>, bak <em>dump truck</em>, komponen <em>undercarriage</em> versus <em>hydraulic pump</em>.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Kumpulkan data lapangan terkait fabrikasi <em>boom/arm/bucket</em>, bak <em>dump truck</em>, komponen <em>undercarriage</em> versus <em>hydraulic pump</em>; 2) Jalankan evaluasi skala ekonomi volume kecil-menengah alat berat terhadap investasi lini pemesinan presisi; 3) Koreksi jika muncul risiko memaksakan produksi massal komponen hidrolik presisi tinggi di dalam negeri tanpa volume permintaan memadai.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Lokalisasi Komponen Alat Berat dan Fabrikasi Baja Lokal</em>; 2) Jalankan evaluasi skala ekonomi volume kecil-menengah alat berat terhadap investasi lini pemesinan presisi; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Pembuatan <em>bucket excavator</em> dan bak <em>dump truck</em> (<em>vessel</em>) telah berhasil dilokalisasi luas di Indonesia karena volume material baja tinggi dan teknologi fabrikasi yang mapan. <strong>Latihan 13C:</strong> Bandingkan kondisi normal versus musim hujan/ekstrem terhadap batas target pada sinergi galangan fabrikasi nasional dengan prinsipal alat berat global.</p>
+<p>Pembuatan <em>bucket excavator</em> dan bak <em>dump truck</em> (<em>vessel</em>) telah berhasil dilokalisasi luas di Indonesia karena volume material baja tinggi dan teknologi fabrikasi yang mapan. <strong>Latihan 13C:</strong> Bandingkan biaya tahunan fabrikasi lokal versus impor untuk 40 set <em>bucket excavator</em> jika investasi cetakan lokal membutuhkan volume impas minimal 30 set/tahun.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Lokalisasi Komponen Alat Berat dan Fabrikasi Baja Lokal</em> (Bab 13C); prasyarat pada Bab 13B (Konsep Perhitungan dan Evaluasi TKDN Industri Otomotif), lanjutan pada Bab 13D (Kualitas, Pengendalian Variasi, dan Kualifikasi Pemasok Lokal).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 13B (Konsep Perhitungan dan Evaluasi TKDN Industri Otomotif) → Bab 13C → Bab 13D (Kualitas, Pengendalian Variasi, dan Kualifikasi Pemasok Lokal). Sumber: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Industri Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian (bag. 13.3).</p>
+<p>Bab 13B (Konsep Perhitungan dan Evaluasi TKDN Industri Otomotif) → Bab 13C → Bab 13D (Kualitas, Pengendalian Variasi, dan Kualifikasi Pemasok Lokal). Sumber: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari memaksakan produksi massal komponen hidrolik presisi tinggi di dalam negeri tanpa volume permintaan memadai.</p>
@@ -2288,16 +2288,16 @@
 <p>Sistem manajemen mutu otomotif (IATF 16949), pengendalian proses statistik, dan ketertelusuran <em>batch</em>.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Petakan batasan teknis pada peningkatan kapabilitas manufaktur lokal untuk masuk rantai pasok ekspor; 2) Hitung/analisis lewat tahapan kualifikasi dari sampel prototipe (<em>PPAP</em>) menuju produksi massal berkelanjutan; 3) Dokumentasikan tindak lanjut Kualitas, Pengendalian Variasi, dan Kualifikasi Pemasok Lokal.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Kualitas, Pengendalian Variasi, dan Kualifikasi Pemasok Lokal</em>; 2) Jalankan tahapan kualifikasi dari sampel prototipe (<em>PPAP</em>) menuju produksi massal berkelanjutan; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Pemasok Tier 2 domestik sering gagal bukan karena harga tidak bersaing, melainkan akibat ketidakstabilan toleransi dimensi dan lemahnya dokumentasi ketertelusuran material. <strong>Latihan 13D:</strong> Rancang satu tindakan mitigasi prioritas pada kasus <em>Kualitas, Pengendalian Variasi, dan Kualifikasi Pemasok Lokal</em> beserta kriteria keberhasilannya.</p>
+<p>Pemasok Tier 2 domestik sering gagal bukan karena harga tidak bersaing, melainkan akibat ketidakstabilan toleransi dimensi dan lemahnya dokumentasi ketertelusuran material. <strong>Latihan 13D:</strong> Susun satu skenario perbandingan kondisi normal versus kondisi kendala operasional untuk topik <em>Kualitas, Pengendalian Variasi, dan Kualifikasi Pemasok Lokal</em> dan tentukan metrik pembandingnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Kualitas, Pengendalian Variasi, dan Kualifikasi Pemasok Lokal</em> (Bab 13D); prasyarat pada Bab 13C (Lokalisasi Komponen Alat Berat dan Fabrikasi Baja Lokal), lanjutan pada Bab 13E (Risiko Gangguan Rantai Pasok dan Strategi Dual-Sourcing).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 13C (Lokalisasi Komponen Alat Berat dan Fabrikasi Baja Lokal) → Bab 13D → Bab 13E (Risiko Gangguan Rantai Pasok dan Strategi Dual-Sourcing). Sumber: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Industri Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian (bag. 13.4).</p>
+<p>Bab 13C (Lokalisasi Komponen Alat Berat dan Fabrikasi Baja Lokal) → Bab 13D → Bab 13E (Risiko Gangguan Rantai Pasok dan Strategi Dual-Sourcing). Sumber: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari berasumsi komponen dengan harga terendah siap dipakai di lini perakitan OEM tanpa audit proses statistik.</p>
@@ -2321,16 +2321,16 @@
 <p>Pemetaan <em>single point of failure</em>, strategi <em>dual-sourcing</em>, dan stok penyangga komponen kritis.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Audit kondisi awal (pemetaan <em>single point of failure</em>, strategi <em>dual-sourcing</em>, dan stok penyangga komponen kritis); 2) Terapkan penilaian <em>lead time</em> pemesanan laut ditambah waktu kepabeanan sebagai dasar titik pemesanan ulang; 3) Bandingkan keluaran dengan target ketangguhan ekosistem otomotif dan alat berat nasional menghadapi guncangan eksternal.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Risiko Gangguan Rantai Pasok dan Strategi Dual-Sourcing</em>; 2) Jalankan penilaian <em>lead time</em> pemesanan laut ditambah waktu kepabeanan sebagai dasar titik pemesanan ulang; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Kombinasi stok penyangga 4–6 minggu untuk komponen impor kritis dan pemasok cadangan regional mengurangi risiko berhentinya lini perakitan akibat gangguan logistik lintas negara. <strong>Latihan 13E:</strong> Susun skenario beban puncak lapangan dan evaluasi perubahan metrik utama <em>Risiko Gangguan Rantai Pasok dan Strategi Dual-Sourcing</em>.</p>
+<p>Kombinasi stok penyangga 4–6 minggu untuk komponen impor kritis dan pemasok cadangan regional mengurangi risiko berhentinya lini perakitan akibat gangguan logistik lintas negara. <strong>Latihan 13E:</strong> Identifikasi satu kesalahan penerapan umum pada <em>Risiko Gangguan Rantai Pasok dan Strategi Dual-Sourcing</em> dan rancang daftar periksa verifikasi singkat untuk mencegahnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Risiko Gangguan Rantai Pasok dan Strategi Dual-Sourcing</em> (Bab 13E); prasyarat pada Bab 13D (Kualitas, Pengendalian Variasi, dan Kualifikasi Pemasok Lokal), lanjutan pada Bab 14.</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 13D (Kualitas, Pengendalian Variasi, dan Kualifikasi Pemasok Lokal) → Bab 13E → Bab 14. Sumber: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Industri Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian (bag. 13.5).</p>
+<p>Bab 13D (Kualitas, Pengendalian Variasi, dan Kualifikasi Pemasok Lokal) → Bab 13E → Bab 14. Sumber: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari menerapkan konsep <em>just-in-time</em> murni tanpa stok penyangga pada komponen yang melewati rute impor panjang.</p>
@@ -2342,7 +2342,7 @@
 <details>
 <summary><h2>Bab 14: Pemain Indonesia di Pasar Regional ASEAN</h2></summary>
 
-<p><strong>Catatan:</strong> Mengevaluasi posisi Indonesia sebagai basis produksi dan ekspor kendaraan serta peralatan pendukung di kawasan Asia Tenggara. Rujukan utama bab ini: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Industri Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian.</p>
+<p><strong>Catatan:</strong> Mengevaluasi posisi Indonesia sebagai basis produksi dan ekspor kendaraan serta peralatan pendukung di kawasan Asia Tenggara. Rujukan utama bab ini: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian.</p>
 
 <details>
 <summary><h3>A. Keunggulan Komparatif dan Kendala Daya Saing Basis Produksi RI</h3></summary>
@@ -2361,16 +2361,16 @@
 <p>Kapasitas terpasang pabrik, biaya listrik industri, waktu tunggu pelabuhan (<em>dwelling time</em>), dan tenaga kerja.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Petakan batasan teknis pada persaingan menarik investasi perakitan otomotif regional ASEAN; 2) Hitung/analisis lewat analisis perbandingan struktur biaya manufaktur dan distribusi ekspor di kawasan regional; 3) Dokumentasikan tindak lanjut Keunggulan Komparatif dan Kendala Daya Saing Basis Produksi RI.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Keunggulan Komparatif dan Kendala Daya Saing Basis Produksi RI</em>; 2) Jalankan analisis perbandingan struktur biaya manufaktur dan distribusi ekspor di kawasan regional; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Indonesia telah menjadi basis ekspor penting bagi prinsipal global (seperti Toyota, Daihatsu, Mitsubishi Motors, Hyundai, Suzuki, Honda, Isuzu, Wuling, dan Hino) dengan pertumbuhan ekspor 3,5% pada laporan Kemenperin September 2026. <strong>Latihan 14A:</strong> Rancang satu tindakan mitigasi prioritas pada kasus <em>Keunggulan Komparatif dan Kendala Daya Saing Basis Produksi RI</em> beserta kriteria keberhasilannya.</p>
+<p>Indonesia telah menjadi basis ekspor penting bagi prinsipal global (seperti Toyota, Daihatsu, Mitsubishi Motors, Hyundai, Suzuki, Honda, Isuzu, Wuling, dan Hino) dengan pertumbuhan ekspor 3,5% pada laporan Kemenperin September 2026. <strong>Latihan 14A:</strong> Identifikasi satu kesalahan penerapan umum pada <em>Keunggulan Komparatif dan Kendala Daya Saing Basis Produksi RI</em> dan rancang daftar periksa verifikasi singkat untuk mencegahnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Keunggulan Komparatif dan Kendala Daya Saing Basis Produksi RI</em> (Bab 14A); prasyarat pada Bab 13, lanjutan pada Bab 14B (Ekspor Kendaraan Utuh (CBU), Terurai (CKD), dan Komponen).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 13 → Bab 14A → Bab 14B (Ekspor Kendaraan Utuh (CBU), Terurai (CKD), dan Komponen). Sumber: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Industri Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian (bag. 14.1).</p>
+<p>Bab 13 → Bab 14A → Bab 14B (Ekspor Kendaraan Utuh (CBU), Terurai (CKD), dan Komponen). Sumber: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari menjadikan besarnya pasar domestik satu-satunya argumen daya saing tanpa membenahi efisiensi pelabuhan dan logistik.</p>
@@ -2394,16 +2394,16 @@
 <p>Completely Built Up (CBU), Completely Knocked Down (CKD), serta pengiriman komponen OEM lintas pabrik.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Audit kondisi awal (Completely Built Up (CBU), Completely Knocked Down (CKD), serta pengiriman komponen OEM lintas pabrik); 2) Terapkan pemilihan model CBU versus CKD terhadap biaya pengapalan dan bea masuk negara tujuan; 3) Bandingkan keluaran dengan target optimalisasi pemanfaatan kapasitas pabrik domestik saat pasar lokal melambat.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Ekspor Kendaraan Utuh (CBU), Terurai (CKD), dan Komponen</em>; 2) Jalankan pemilihan model CBU versus CKD terhadap biaya pengapalan dan bea masuk negara tujuan; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Kendaraan niaga ringan dan MPV tertentu diekspor dalam bentuk CBU ke pasar ASEAN dan Timur Tengah, sedangkan model dengan tarif impor tinggi dikirim secara CKD untuk dirakit di negara tujuan. <strong>Latihan 14B:</strong> Susun skenario beban puncak lapangan dan evaluasi perubahan metrik utama <em>Ekspor Kendaraan Utuh (CBU), Terurai (CKD), dan Komponen</em>.</p>
+<p>Kendaraan niaga ringan dan MPV tertentu diekspor dalam bentuk CBU ke pasar ASEAN dan Timur Tengah, sedangkan model dengan tarif impor tinggi dikirim secara CKD untuk dirakit di negara tujuan. <strong>Latihan 14B:</strong> Jelaskan satu parameter kunci pada <em>Ekspor Kendaraan Utuh (CBU), Terurai (CKD), dan Komponen</em> yang paling sensitif mengubah kinerja operasional di lapangan beserta alasan teknisnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Ekspor Kendaraan Utuh (CBU), Terurai (CKD), dan Komponen</em> (Bab 14B); prasyarat pada Bab 14A (Keunggulan Komparatif dan Kendala Daya Saing Basis Produksi RI), lanjutan pada Bab 14C (Adaptasi Spesifikasi Teknis untuk Pasar Ekspor Regional).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 14A (Keunggulan Komparatif dan Kendala Daya Saing Basis Produksi RI) → Bab 14B → Bab 14C (Adaptasi Spesifikasi Teknis untuk Pasar Ekspor Regional). Sumber: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Industri Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian (bag. 14.2).</p>
+<p>Bab 14A (Keunggulan Komparatif dan Kendala Daya Saing Basis Produksi RI) → Bab 14B → Bab 14C (Adaptasi Spesifikasi Teknis untuk Pasar Ekspor Regional). Sumber: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari memandang ekspor semata sebagai penyalur sisa stok domestik tanpa mengadaptasi spesifikasi pasar tujuan.</p>
@@ -2427,16 +2427,16 @@
 <p>Homologasi negara tujuan, standar emisi Euro 4/5, dan ketahanan korosi/debu iklim berbeda.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Validasi satuan dan definisi homologasi negara tujuan, standar emisi Euro 4/5, dan ketahanan korosi/debu iklim berbeda; 2) Kerjakan daftar periksa verifikasi perubahan <em>bill of materials</em> (BOM) antara varian domestik dan ekspor; 3) Tinjau ulang deviasi akibat mengekspor unit spesifikasi lokal tanpa memverifikasi perbedaan standar emisi dan suhu lingkungan ekstrem negara tujuan.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Adaptasi Spesifikasi Teknis untuk Pasar Ekspor Regional</em>; 2) Jalankan daftar periksa verifikasi perubahan <em>bill of materials</em> (BOM) antara varian domestik dan ekspor; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Pengembangan varian setir kiri (<em>left-hand drive</em>) untuk pasar Filipina atau Amerika Latin menuntut rekayasa ulang sistem kemudi, dasbor, dan tata letak kabel tanpa mengorbankan standar keselamatan. <strong>Latihan 14C:</strong> Identifikasi 1 anomali data dari homologasi negara tujuan dan hitung ulang indikator koreksinya.</p>
+<p>Pengembangan varian setir kiri (<em>left-hand drive</em>) untuk pasar Filipina atau Amerika Latin menuntut rekayasa ulang sistem kemudi, dasbor, dan tata letak kabel tanpa mengorbankan standar keselamatan. <strong>Latihan 14C:</strong> Susun satu skenario perbandingan kondisi normal versus kondisi kendala operasional untuk topik <em>Adaptasi Spesifikasi Teknis untuk Pasar Ekspor Regional</em> dan tentukan metrik pembandingnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Adaptasi Spesifikasi Teknis untuk Pasar Ekspor Regional</em> (Bab 14C); prasyarat pada Bab 14B (Ekspor Kendaraan Utuh (CBU), Terurai (CKD), dan Komponen), lanjutan pada Bab 14D (Infrastruktur Pelabuhan Ekspor dan Logistik Maritim Ro-Ro).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 14B (Ekspor Kendaraan Utuh (CBU), Terurai (CKD), dan Komponen) → Bab 14C → Bab 14D (Infrastruktur Pelabuhan Ekspor dan Logistik Maritim Ro-Ro). Sumber: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Industri Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian (bag. 14.3).</p>
+<p>Bab 14B (Ekspor Kendaraan Utuh (CBU), Terurai (CKD), dan Komponen) → Bab 14C → Bab 14D (Infrastruktur Pelabuhan Ekspor dan Logistik Maritim Ro-Ro). Sumber: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari mengekspor unit spesifikasi lokal tanpa memverifikasi perbedaan standar emisi dan suhu lingkungan ekstrem negara tujuan.</p>
@@ -2460,16 +2460,16 @@
 <p>Kapasitas parkir pelabuhan, tingkat kerusakan penanganan (<em>handling damage</em>), dan waktu sandar kapal.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Tetapkan parameter dasar (kapasitas parkir pelabuhan, tingkat kerusakan penanganan (<em>handling damage</em>), dan waktu sandar kapal); 2) Susun identifikasi titik tunda logistik dari gerbang pabrik hingga <em>bill of lading</em> pelabuhan; 3) Cek kesesuaian terhadap keandalan jadwal pengiriman ekspor bagi jaringan diler di luar negeri.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Infrastruktur Pelabuhan Ekspor dan Logistik Maritim Ro-Ro</em>; 2) Jalankan identifikasi titik tunda logistik dari gerbang pabrik hingga <em>bill of lading</em> pelabuhan; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Integrasi jalur tol khusus menuju pelabuhan kendaraan mengurangi risiko goresan transit darat serta menekan variasi waktu tempuh menuju jadwal keberangkatan kapal Ro-Ro. <strong>Latihan 14D:</strong> Uji sensitivitas +10% pada variabel <em>kapasitas parkir pelabuhan</em> untuk menilai dampaknya terhadap keandalan jadwal pengiriman ekspor bagi jaringan diler di luar negeri.</p>
+<p>Integrasi jalur tol khusus menuju pelabuhan kendaraan mengurangi risiko goresan transit darat serta menekan variasi waktu tempuh menuju jadwal keberangkatan kapal Ro-Ro. <strong>Latihan 14D:</strong> Identifikasi satu kesalahan penerapan umum pada <em>Infrastruktur Pelabuhan Ekspor dan Logistik Maritim Ro-Ro</em> dan rancang daftar periksa verifikasi singkat untuk mencegahnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Infrastruktur Pelabuhan Ekspor dan Logistik Maritim Ro-Ro</em> (Bab 14D); prasyarat pada Bab 14C (Adaptasi Spesifikasi Teknis untuk Pasar Ekspor Regional), lanjutan pada Bab 14E (Peluang Ekspor Jasa Rekayasa Karoseri dan Komponen Alat Berat).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 14C (Adaptasi Spesifikasi Teknis untuk Pasar Ekspor Regional) → Bab 14D → Bab 14E (Peluang Ekspor Jasa Rekayasa Karoseri dan Komponen Alat Berat). Sumber: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Industri Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian (bag. 14.4).</p>
+<p>Bab 14C (Adaptasi Spesifikasi Teknis untuk Pasar Ekspor Regional) → Bab 14D → Bab 14E (Peluang Ekspor Jasa Rekayasa Karoseri dan Komponen Alat Berat). Sumber: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari memfokuskan peningkatan efisiensi hanya di dalam lantai pabrik sambil membiarkan biaya logistik darat-laut membengkak.</p>
@@ -2493,16 +2493,16 @@
 <p>Bak truk tambang khusus, trailer modular, komponen <em>bucket</em>, dan ekspor tenaga ahli mekanik terampil.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Kumpulkan data lapangan terkait bak truk tambang khusus, trailer modular, komponen <em>bucket</em>, dan ekspor tenaga ahli mekanik terampil; 2) Jalankan analisis keunggulan biaya tenaga terampil fabrikasi Indonesia untuk pasar pertambangan regional; 3) Koreksi jika muncul risiko membatasi ambisi industri nasional hanya pada peran perakit komponen desain luar negeri.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Peluang Ekspor Jasa Rekayasa Karoseri dan Komponen Alat Berat</em>; 2) Jalankan analisis keunggulan biaya tenaga terampil fabrikasi Indonesia untuk pasar pertambangan regional; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Perusahaan fabrikasi lokal berpengalaman menyuplai tambang Kalimantan memiliki kompetensi struktural yang dapat ditawarkan ke proyek tambang di Australia atau Asia Tenggara lainnya. <strong>Latihan 14E:</strong> Bandingkan kondisi normal versus musim hujan/ekstrem terhadap batas target pada diversifikasi ekspor industri teknik mesin bernilai tambah tinggi.</p>
+<p>Perusahaan fabrikasi lokal berpengalaman menyuplai tambang Kalimantan memiliki kompetensi struktural yang dapat ditawarkan ke proyek tambang di Australia atau Asia Tenggara lainnya. <strong>Latihan 14E:</strong> Jelaskan satu parameter kunci pada <em>Peluang Ekspor Jasa Rekayasa Karoseri dan Komponen Alat Berat</em> yang paling sensitif mengubah kinerja operasional di lapangan beserta alasan teknisnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Peluang Ekspor Jasa Rekayasa Karoseri dan Komponen Alat Berat</em> (Bab 14E); prasyarat pada Bab 14D (Infrastruktur Pelabuhan Ekspor dan Logistik Maritim Ro-Ro), lanjutan pada Bab 15.</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 14D (Infrastruktur Pelabuhan Ekspor dan Logistik Maritim Ro-Ro) → Bab 14E → Bab 15. Sumber: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Industri Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian (bag. 14.5).</p>
+<p>Bab 14D (Infrastruktur Pelabuhan Ekspor dan Logistik Maritim Ro-Ro) → Bab 14E → Bab 15. Sumber: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari membatasi ambisi industri nasional hanya pada peran perakit komponen desain luar negeri.</p>
@@ -2514,7 +2514,7 @@
 <details>
 <summary><h2>Bab 15: Transisi Energi, Elektrifikasi, dan Standar Emisi Kendaraan</h2></summary>
 
-<p><strong>Catatan:</strong> Membahas implikasi teknis transisi menuju standar emisi lebih ketat, kendaraan listrik berbasis baterai (BEV), hibrida, dan alat berat rendah emisi di Indonesia. Rujukan utama bab ini: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Industri Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian.</p>
+<p><strong>Catatan:</strong> Membahas implikasi teknis transisi menuju standar emisi lebih ketat, kendaraan listrik berbasis baterai (BEV), hibrida, dan alat berat rendah emisi di Indonesia. Rujukan utama bab ini: Permen LHK No. P.20/MENLHK/SETJEN/KUM.1/3/2017 (Euro 4) & Perpres No. 55/2019 jo. Perpres No. 79/2023 (KBLBB).</p>
 
 <details>
 <summary><h3>A. Kesiapan Bahan Bakar dan Penerapan Standar Emisi Euro 4/5</h3></summary>
@@ -2533,16 +2533,16 @@
 <p>Kandungan sulfur (ppm), sistem <em>common rail</em>, <em>Diesel Particulate Filter</em> (DPF), dan <em>SCR/AdBlue</em>.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Tetapkan parameter dasar (kandungan sulfur (ppm), sistem <em>common rail</em>, <em>Diesel Particulate Filter</em> (DPF), dan <em>SCR/AdBlue</em>); 2) Susun penilaian risiko penyumbatan injektor dan degradasi katalis jika memakai solar kualitas rendah; 3) Cek kesesuaian terhadap keselarasan antara aturan emisi kendaraan dan distribusi bahan bakar nasional.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Kesiapan Bahan Bakar dan Penerapan Standar Emisi Euro 4/5</em>; 2) Jalankan penilaian risiko penyumbatan injektor dan degradasi katalis jika memakai solar kualitas rendah; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Mesin diesel berstandar Euro 4 ke atas membutuhkan solar rendah sulfur agar sistem <em>after-treatment</em> berfungsi optimal dan tidak memicu <em>downtime</em> akibat kerusakan sensor gas buang. <strong>Latihan 15A:</strong> Uji sensitivitas +10% pada variabel <em>kandungan sulfur (ppm)</em> untuk menilai dampaknya terhadap keselarasan antara aturan emisi kendaraan dan distribusi bahan bakar nasional.</p>
+<p>Mesin diesel berstandar Euro 4 ke atas membutuhkan solar rendah sulfur agar sistem <em>after-treatment</em> berfungsi optimal dan tidak memicu <em>downtime</em> akibat kerusakan sensor gas buang. <strong>Latihan 15A:</strong> Jelaskan satu parameter kunci pada <em>Kesiapan Bahan Bakar dan Penerapan Standar Emisi Euro 4/5</em> yang paling sensitif mengubah kinerja operasional di lapangan beserta alasan teknisnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Kesiapan Bahan Bakar dan Penerapan Standar Emisi Euro 4/5</em> (Bab 15A); prasyarat pada Bab 14, lanjutan pada Bab 15B (Elektrifikasi Kendaraan Niaga dan Bus Listrik Perkotaan).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 14 → Bab 15A → Bab 15B (Elektrifikasi Kendaraan Niaga dan Bus Listrik Perkotaan). Sumber: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Industri Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian (bag. 15.1).</p>
+<p>Bab 14 → Bab 15A → Bab 15B (Elektrifikasi Kendaraan Niaga dan Bus Listrik Perkotaan). Sumber: Permen LHK No. P.20/MENLHK/SETJEN/KUM.1/3/2017 (Euro 4) & Perpres No. 55/2019 jo. Perpres No. 79/2023 (KBLBB).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari mengimpor mesin berstandar emisi ketat ke lokasi tambang terpencil tanpa memastikan pasokan bahan bakar sesuai spesifikasi.</p>
@@ -2566,16 +2566,16 @@
 <p>Kapasitas baterai (kWh), konsumsi energi (kWh/km), waktu pengisian daya, dan berat baterai terhadap muatan.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Kumpulkan data lapangan terkait kapasitas baterai (kWh), konsumsi energi (kWh/km), waktu pengisian daya, dan berat baterai terhadap muatan; 2) Jalankan perhitungan kecukupan jangkauan harian bus kota dengan cadangan daya minimal 20%; 3) Koreksi jika muncul risiko mengonversi rute bus secara langsung 1:1 tanpa menyesuaikan jadwal jeda pengisian daya dan dampak berat baterai.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Elektrifikasi Kendaraan Niaga dan Bus Listrik Perkotaan</em>; 2) Jalankan perhitungan kecukupan jangkauan harian bus kota dengan cadangan daya minimal 20%; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk rute bus perkotaan tetap sepanjang 180 km/hari dengan konsumsi 1,2 kWh/km, dibutuhkan energi bersih 216 kWh sehingga baterai minimal sekitar 270 kWh agar menyisakan margin 20%. <strong>Latihan 15B:</strong> Bandingkan kondisi normal versus musim hujan/ekstrem terhadap batas target pada desain infrastruktur pengisian daya di depo armada perkotaan.</p>
+<p>Untuk rute bus perkotaan tetap sepanjang 180 km/hari dengan konsumsi 1,2 kWh/km, dibutuhkan energi bersih 216 kWh sehingga baterai minimal sekitar 270 kWh agar menyisakan margin 20%. <strong>Latihan 15B:</strong> Susun satu skenario perbandingan kondisi normal versus kondisi kendala operasional untuk topik <em>Elektrifikasi Kendaraan Niaga dan Bus Listrik Perkotaan</em> dan tentukan metrik pembandingnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Elektrifikasi Kendaraan Niaga dan Bus Listrik Perkotaan</em> (Bab 15B); prasyarat pada Bab 15A (Kesiapan Bahan Bakar dan Penerapan Standar Emisi Euro 4/5), lanjutan pada Bab 15C (Peluang dan Batasan Elektrifikasi Alat Berat Tambang).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 15A (Kesiapan Bahan Bakar dan Penerapan Standar Emisi Euro 4/5) → Bab 15B → Bab 15C (Peluang dan Batasan Elektrifikasi Alat Berat Tambang). Sumber: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Industri Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian (bag. 15.2).</p>
+<p>Bab 15A (Kesiapan Bahan Bakar dan Penerapan Standar Emisi Euro 4/5) → Bab 15B → Bab 15C (Peluang dan Batasan Elektrifikasi Alat Berat Tambang). Sumber: Permen LHK No. P.20/MENLHK/SETJEN/KUM.1/3/2017 (Euro 4) & Perpres No. 55/2019 jo. Perpres No. 79/2023 (KBLBB).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari mengonversi rute bus secara langsung 1:1 tanpa menyesuaikan jadwal jeda pengisian daya dan dampak berat baterai.</p>
@@ -2599,16 +2599,16 @@
 <p>Beban puncak daya tinggi, infrastruktur gardu listrik tambang, dan mobilitas di lokasi terpencil.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Petakan batasan teknis pada dekarbonisasi operasi pertambangan secara bertahap dan realistis; 2) Hitung/analisis lewat evaluasi kecocokan <em>electric excavator</em> statis atau <em>trolley-assist</em> di ramp tetap dibanding truk bebas baterai; 3) Dokumentasikan tindak lanjut Peluang dan Batasan Elektrifikasi Alat Berat Tambang.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Peluang dan Batasan Elektrifikasi Alat Berat Tambang</em>; 2) Jalankan evaluasi kecocokan <em>electric excavator</em> statis atau <em>trolley-assist</em> di ramp tetap dibanding truk bebas baterai; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Alat muat stasioner atau truk di jalur tanjakan permanen lebih realistis dielektrifikasi lebih awal ketimbang unit jarak jauh berpindah-pindah tanpa jaringan daya stabil. <strong>Latihan 15C:</strong> Rancang satu tindakan mitigasi prioritas pada kasus <em>Peluang dan Batasan Elektrifikasi Alat Berat Tambang</em> beserta kriteria keberhasilannya.</p>
+<p>Alat muat stasioner atau truk di jalur tanjakan permanen lebih realistis dielektrifikasi lebih awal ketimbang unit jarak jauh berpindah-pindah tanpa jaringan daya stabil. <strong>Latihan 15C:</strong> Identifikasi satu kesalahan penerapan umum pada <em>Peluang dan Batasan Elektrifikasi Alat Berat Tambang</em> dan rancang daftar periksa verifikasi singkat untuk mencegahnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Peluang dan Batasan Elektrifikasi Alat Berat Tambang</em> (Bab 15C); prasyarat pada Bab 15B (Elektrifikasi Kendaraan Niaga dan Bus Listrik Perkotaan), lanjutan pada Bab 15D (Kebutuhan Kompetensi Bengkel dan Keselamatan Tegangan Tinggi).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 15B (Elektrifikasi Kendaraan Niaga dan Bus Listrik Perkotaan) → Bab 15C → Bab 15D (Kebutuhan Kompetensi Bengkel dan Keselamatan Tegangan Tinggi). Sumber: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Industri Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian (bag. 15.3).</p>
+<p>Bab 15B (Elektrifikasi Kendaraan Niaga dan Bus Listrik Perkotaan) → Bab 15C → Bab 15D (Kebutuhan Kompetensi Bengkel dan Keselamatan Tegangan Tinggi). Sumber: Permen LHK No. P.20/MENLHK/SETJEN/KUM.1/3/2017 (Euro 4) & Perpres No. 55/2019 jo. Perpres No. 79/2023 (KBLBB).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari mengharapkan penggantian penuh seluruh armada truk tambang diesel dengan baterai dalam waktu singkat tanpa kesiapan daya.</p>
@@ -2632,16 +2632,16 @@
 <p>Isolasi daya <em>lockout/tagout</em> tegangan tinggi, APD berinsulasi, dan deteksi risiko <em>thermal runaway</em>.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Audit kondisi awal (isolasi daya <em>lockout/tagout</em> tegangan tinggi, APD berinsulasi, dan deteksi risiko <em>thermal runaway</em>); 2) Terapkan penyesuaian desain stall bengkel khusus kendaraan listrik serta ketersediaan alat pemadam sesuai standar; 3) Bandingkan keluaran dengan target kesiapan jaringan purnajual ATPM menghadapi populasi kendaraan elektrifikasi.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Kebutuhan Kompetensi Bengkel dan Keselamatan Tegangan Tinggi</em>; 2) Jalankan penyesuaian desain stall bengkel khusus kendaraan listrik serta ketersediaan alat pemadam sesuai standar; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Teknisi otomotif yang terbiasa dengan sistem 12/24 V wajib mendapatkan pelatihan dan sertifikasi kerja aman pada sistem 400–800 V DC sebelum melakukan servis baterai. <strong>Latihan 15D:</strong> Susun skenario beban puncak lapangan dan evaluasi perubahan metrik utama <em>Kebutuhan Kompetensi Bengkel dan Keselamatan Tegangan Tinggi</em>.</p>
+<p>Teknisi otomotif yang terbiasa dengan sistem 12/24 V wajib mendapatkan pelatihan dan sertifikasi kerja aman pada sistem 400–800 V DC sebelum melakukan servis baterai. <strong>Latihan 15D:</strong> Jelaskan satu parameter kunci pada <em>Kebutuhan Kompetensi Bengkel dan Keselamatan Tegangan Tinggi</em> yang paling sensitif mengubah kinerja operasional di lapangan beserta alasan teknisnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Kebutuhan Kompetensi Bengkel dan Keselamatan Tegangan Tinggi</em> (Bab 15D); prasyarat pada Bab 15C (Peluang dan Batasan Elektrifikasi Alat Berat Tambang), lanjutan pada Bab 15E (Dampak Penggunaan Biodiesel (B35/B40) terhadap Pemeliharaan Mesin).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 15C (Peluang dan Batasan Elektrifikasi Alat Berat Tambang) → Bab 15D → Bab 15E (Dampak Penggunaan Biodiesel (B35/B40) terhadap Pemeliharaan Mesin). Sumber: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Industri Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian (bag. 15.4).</p>
+<p>Bab 15C (Peluang dan Batasan Elektrifikasi Alat Berat Tambang) → Bab 15D → Bab 15E (Dampak Penggunaan Biodiesel (B35/B40) terhadap Pemeliharaan Mesin). Sumber: Permen LHK No. P.20/MENLHK/SETJEN/KUM.1/3/2017 (Euro 4) & Perpres No. 55/2019 jo. Perpres No. 79/2023 (KBLBB).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari memperlakukan prosedur perawatan baterai tegangan tinggi sama seperti aki konvensional tanpa prosedur isolasi.</p>
@@ -2665,16 +2665,16 @@
 <p>Sifat higroskopis FAME, potensi endapan filter, oksidasi jangka panjang, dan stabilitas penyimpanan tangki.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Validasi satuan dan definisi sifat higroskopis FAME, potensi endapan filter, oksidasi jangka panjang, dan stabilitas penyimpanan tangki; 2) Kerjakan jadwal pemendekan penggantian filter bahan bakar dan pengurasan air dari <em>water separator</em>; 3) Tinjau ulang deviasi akibat menyimpan cadangan biodiesel di tangki proyek terbuka dalam jangka waktu lama tanpa pengendalian kelembapan.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Dampak Penggunaan Biodiesel (B35/B40) terhadap Pemeliharaan Mesin</em>; 2) Jalankan jadwal pemendekan penggantian filter bahan bakar dan pengurasan air dari <em>water separator</em>; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Penggunaan bahan bakar biodiesel campuran tinggi menuntut disiplin pengurasan air harian pada <em>water separator</em> serta manajemen kebersihan tangki penyimpanan di lokasi proyek. <strong>Latihan 15E:</strong> Identifikasi 1 anomali data dari sifat higroskopis FAME dan hitung ulang indikator koreksinya.</p>
+<p>Penggunaan bahan bakar biodiesel campuran tinggi menuntut disiplin pengurasan air harian pada <em>water separator</em> serta manajemen kebersihan tangki penyimpanan di lokasi proyek. <strong>Latihan 15E:</strong> Susun satu skenario perbandingan kondisi normal versus kondisi kendala operasional untuk topik <em>Dampak Penggunaan Biodiesel (B35/B40) terhadap Pemeliharaan Mesin</em> dan tentukan metrik pembandingnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Dampak Penggunaan Biodiesel (B35/B40) terhadap Pemeliharaan Mesin</em> (Bab 15E); prasyarat pada Bab 15D (Kebutuhan Kompetensi Bengkel dan Keselamatan Tegangan Tinggi), lanjutan pada Bab 16.</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 15D (Kebutuhan Kompetensi Bengkel dan Keselamatan Tegangan Tinggi) → Bab 15E → Bab 16. Sumber: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Industri Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian (bag. 15.5).</p>
+<p>Bab 15D (Kebutuhan Kompetensi Bengkel dan Keselamatan Tegangan Tinggi) → Bab 15E → Bab 16. Sumber: Permen LHK No. P.20/MENLHK/SETJEN/KUM.1/3/2017 (Euro 4) & Perpres No. 55/2019 jo. Perpres No. 79/2023 (KBLBB).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari menyimpan cadangan biodiesel di tangki proyek terbuka dalam jangka waktu lama tanpa pengendalian kelembapan.</p>
@@ -2686,7 +2686,7 @@
 <details>
 <summary><h2>Bab 16: Digitalisasi Armada: Telematika, FMS, dan Pemeliharaan Berbasis Data</h2></summary>
 
-<p><strong>Catatan:</strong> Membahas pemanfaatan data real-time dari sensor kendaraan dan sistem manajemen armada (FMS) untuk mendongkrak efisiensi dan keselamatan operasi. Rujukan utama bab ini: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
+<p><strong>Catatan:</strong> Membahas pemanfaatan data real-time dari sensor kendaraan dan sistem manajemen armada (FMS) untuk mendongkrak efisiensi dan keselamatan operasi. Rujukan utama bab ini: ISO 15143-3 (AEMP 2.0, telematika armada) & Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
 
 <details>
 <summary><h3>A. Arsitektur Telematika Armada (CAN-Bus, GPS, dan Gerbang Data)</h3></summary>
@@ -2705,16 +2705,16 @@
 <p>Parameter CAN-Bus (RPM, suhu, kode gangguan), GPS, <em>payload sensor</em>, dan konektivitas seluler/satelit.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Audit kondisi awal (parameter CAN-Bus (RPM, suhu, kode gangguan), GPS, <em>payload sensor</em>, dan konektivitas seluler/satelit); 2) Terapkan evaluasi keandalan transmisi data <em>store-and-forward</em> di wilayah <em>blank spot</em> tambang atau hutan; 3) Bandingkan keluaran dengan target integrasi telematika pabrikan ke dalam sistem pemantauan lintas merek.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Arsitektur Telematika Armada (CAN-Bus, GPS, dan Gerbang Data)</em>; 2) Jalankan evaluasi keandalan transmisi data <em>store-and-forward</em> di wilayah <em>blank spot</em> tambang atau hutan; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Pada lokasi tambang di pedalaman tanpa sinyal seluler stabil, modul telematika wajib memiliki memori lokal untuk menyimpan log gangguan hingga unit melewati titik <em>hotspot</em>. <strong>Latihan 16A:</strong> Susun skenario beban puncak lapangan dan evaluasi perubahan metrik utama <em>Arsitektur Telematika Armada (CAN-Bus, GPS, dan Gerbang Data)</em>.</p>
+<p>Pada lokasi tambang di pedalaman tanpa sinyal seluler stabil, modul telematika wajib memiliki memori lokal untuk menyimpan log gangguan hingga unit melewati titik <em>hotspot</em>. <strong>Latihan 16A:</strong> Susun satu skenario perbandingan kondisi normal versus kondisi kendala operasional untuk topik <em>Arsitektur Telematika Armada (CAN-Bus, GPS, dan Gerbang Data)</em> dan tentukan metrik pembandingnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Arsitektur Telematika Armada (CAN-Bus, GPS, dan Gerbang Data)</em> (Bab 16A); prasyarat pada Bab 15, lanjutan pada Bab 16B (Fleet Management System (FMS) untuk Dispatch dan Pengurangan Antrean).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 15 → Bab 16A → Bab 16B (Fleet Management System (FMS) untuk Dispatch dan Pengurangan Antrean). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50) (bag. 16.1).</p>
+<p>Bab 15 → Bab 16A → Bab 16B (Fleet Management System (FMS) untuk Dispatch dan Pengurangan Antrean). Sumber: ISO 15143-3 (AEMP 2.0, telematika armada) & Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari memasang perangkat telematika mahal tanpa memastikan kompatibilitas konektivitas di area operasi terpencil.</p>
@@ -2738,16 +2738,16 @@
 <p>Penyeimbangan beban kerja dinamis, pelacakan <em>dumping point</em>, dan deteksi anomali waktu henti.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Validasi satuan dan definisi penyeimbangan beban kerja dinamis, pelacakan <em>dumping point</em>, dan deteksi anomali waktu henti; 2) Kerjakan pengukuran pengurangan waktu tunggu antrean sebelum dan sesudah penerapan <em>dispatch</em> otomatis; 3) Tinjau ulang deviasi akibat menganggap perangkat lunak FMS bekerja otomatis tanpa disiplin operator dalam menekan status aktivitas di kabin.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Fleet Management System (FMS) untuk Dispatch dan Pengurangan Antrean</em>; 2) Jalankan pengukuran pengurangan waktu tunggu antrean sebelum dan sesudah penerapan <em>dispatch</em> otomatis; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Pengalihan rute truk secara otomatis ke <em>excavator</em> yang tidak mengantre mampu meredam fluktuasi <em>bunching</em> sehingga jam kerja efektif per shift meningkat nyata. <strong>Latihan 16B:</strong> Identifikasi 1 anomali data dari penyeimbangan beban kerja dinamis dan hitung ulang indikator koreksinya.</p>
+<p>Pengalihan rute truk secara otomatis ke <em>excavator</em> yang tidak mengantre mampu meredam fluktuasi <em>bunching</em> sehingga jam kerja efektif per shift meningkat nyata. <strong>Latihan 16B:</strong> Identifikasi satu kesalahan penerapan umum pada <em>Fleet Management System (FMS) untuk Dispatch dan Pengurangan Antrean</em> dan rancang daftar periksa verifikasi singkat untuk mencegahnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Fleet Management System (FMS) untuk Dispatch dan Pengurangan Antrean</em> (Bab 16B); prasyarat pada Bab 16A (Arsitektur Telematika Armada (CAN-Bus, GPS, dan Gerbang Data)), lanjutan pada Bab 16C (Pemantauan Perilaku Pengemudi dan Pencegahan Kelelahan).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 16A (Arsitektur Telematika Armada (CAN-Bus, GPS, dan Gerbang Data)) → Bab 16B → Bab 16C (Pemantauan Perilaku Pengemudi dan Pencegahan Kelelahan). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50) (bag. 16.2).</p>
+<p>Bab 16A (Arsitektur Telematika Armada (CAN-Bus, GPS, dan Gerbang Data)) → Bab 16B → Bab 16C (Pemantauan Perilaku Pengemudi dan Pencegahan Kelelahan). Sumber: ISO 15143-3 (AEMP 2.0, telematika armada) & Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari menganggap perangkat lunak FMS bekerja otomatis tanpa disiplin operator dalam menekan status aktivitas di kabin.</p>
@@ -2771,16 +2771,16 @@
 <p>Deteksi pengereman mendadak, <em>over-speeding</em>, <em>idling</em> berlebihan, serta kamera pemantau kantuk.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Tetapkan parameter dasar (deteksi pengereman mendadak, <em>over-speeding</em>, <em>idling</em> berlebihan, serta kamera pemantau kantuk); 2) Susun perancangan umpan balik pembinaan operator berbasis data objektif harian; 3) Cek kesesuaian terhadap integrasi teknologi pemantau dengan budaya keselamatan operasional.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Pemantauan Perilaku Pengemudi dan Pencegahan Kelelahan</em>; 2) Jalankan perancangan umpan balik pembinaan operator berbasis data objektif harian; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Menekan waktu <em>idling</em> truk yang tidak produktif sebesar 10% melalui pemantauan dasbor telematika langsung memangkas konsumsi solar dan jam akumulasi keausan mesin. <strong>Latihan 16C:</strong> Uji sensitivitas +10% pada variabel <em>deteksi pengereman mendadak</em> untuk menilai dampaknya terhadap integrasi teknologi pemantau dengan budaya keselamatan operasional.</p>
+<p>Menekan waktu <em>idling</em> truk yang tidak produktif sebesar 10% melalui pemantauan dasbor telematika langsung memangkas konsumsi solar dan jam akumulasi keausan mesin. <strong>Latihan 16C:</strong> Jelaskan satu parameter kunci pada <em>Pemantauan Perilaku Pengemudi dan Pencegahan Kelelahan</em> yang paling sensitif mengubah kinerja operasional di lapangan beserta alasan teknisnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Pemantauan Perilaku Pengemudi dan Pencegahan Kelelahan</em> (Bab 16C); prasyarat pada Bab 16B (Fleet Management System (FMS) untuk Dispatch dan Pengurangan Antrean), lanjutan pada Bab 16D (Integrasi Kode Gangguan Real-Time dengan Perencanaan Bengkel).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 16B (Fleet Management System (FMS) untuk Dispatch dan Pengurangan Antrean) → Bab 16C → Bab 16D (Integrasi Kode Gangguan Real-Time dengan Perencanaan Bengkel). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50) (bag. 16.3).</p>
+<p>Bab 16B (Fleet Management System (FMS) untuk Dispatch dan Pengurangan Antrean) → Bab 16C → Bab 16D (Integrasi Kode Gangguan Real-Time dengan Perencanaan Bengkel). Sumber: ISO 15143-3 (AEMP 2.0, telematika armada) & Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari menggunakan data telematika semata untuk sanksi tanpa program pelatihan dan perbaikan rute kerja.</p>
@@ -2804,16 +2804,16 @@
 <p>Triase kode gangguan (<em>fault code</em>), tingkat keparahan merah/kuning, dan kesiapan teknisi sebelum unit masuk.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Kumpulkan data lapangan terkait triase kode gangguan (<em>fault code</em>), tingkat keparahan merah/kuning, dan kesiapan teknisi sebelum unit masuk; 2) Jalankan alur tanggap dari kemunculan kode peringatan hingga penjadwalan perbaikan di pit atau <em>workshop</em>; 3) Koreksi jika muncul risiko mengabaikan banjir peringatan (<em>alarm fatigue</em>) dari telematika tanpa penyaringan prioritas gangguan kritis.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Integrasi Kode Gangguan Real-Time dengan Perencanaan Bengkel</em>; 2) Jalankan alur tanggap dari kemunculan kode peringatan hingga penjadwalan perbaikan di pit atau <em>workshop</em>; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Ketika sensor suhu pendingin memicu peringatan kuning berulang, perencana bengkel dapat menyiapkan komponen termostat dan slot perbaikan pada pergantian shift sebelum terjadi <em>overheat</em>. <strong>Latihan 16D:</strong> Bandingkan kondisi normal versus musim hujan/ekstrem terhadap batas target pada pergeseran budaya pemeliharaan dari reaktif menuju berbasis kondisi.</p>
+<p>Ketika sensor suhu pendingin memicu peringatan kuning berulang, perencana bengkel dapat menyiapkan komponen termostat dan slot perbaikan pada pergantian shift sebelum terjadi <em>overheat</em>. <strong>Latihan 16D:</strong> Susun satu skenario perbandingan kondisi normal versus kondisi kendala operasional untuk topik <em>Integrasi Kode Gangguan Real-Time dengan Perencanaan Bengkel</em> dan tentukan metrik pembandingnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Integrasi Kode Gangguan Real-Time dengan Perencanaan Bengkel</em> (Bab 16D); prasyarat pada Bab 16C (Pemantauan Perilaku Pengemudi dan Pencegahan Kelelahan), lanjutan pada Bab 16E (Tata Kelola Data Lintas Merek (Multi-Brand Mixed Fleet)).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 16C (Pemantauan Perilaku Pengemudi dan Pencegahan Kelelahan) → Bab 16D → Bab 16E (Tata Kelola Data Lintas Merek (Multi-Brand Mixed Fleet)). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50) (bag. 16.4).</p>
+<p>Bab 16C (Pemantauan Perilaku Pengemudi dan Pencegahan Kelelahan) → Bab 16D → Bab 16E (Tata Kelola Data Lintas Merek (Multi-Brand Mixed Fleet)). Sumber: ISO 15143-3 (AEMP 2.0, telematika armada) & Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari mengabaikan banjir peringatan (<em>alarm fatigue</em>) dari telematika tanpa penyaringan prioritas gangguan kritis.</p>
@@ -2837,16 +2837,16 @@
 <p>Standar antarmuka API industri (mis. ISO 15143-3 / AEMP 2.0) dan konsolidasi satu dasbor.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Petakan batasan teknis pada pengambilan keputusan strategis armada berbasis data terverifikasi; 2) Hitung/analisis lewat pemetaan kesetaraan definisi jam kerja, konsumsi solar, dan kode lokasi antar-vendor telematika; 3) Dokumentasikan tindak lanjut Tata Kelola Data Lintas Merek (Multi-Brand Mixed Fleet).</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Tata Kelola Data Lintas Merek (Multi-Brand Mixed Fleet)</em>; 2) Jalankan pemetaan kesetaraan definisi jam kerja, konsumsi solar, dan kode lokasi antar-vendor telematika; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Menyatukan data konsumsi bahan bakar dan SMU dari tiga merek alat berbeda ke satu standar laporan memastikan perbandingan efisiensi antar-armada berjalan adil. <strong>Latihan 16E:</strong> Rancang satu tindakan mitigasi prioritas pada kasus <em>Tata Kelola Data Lintas Merek (Multi-Brand Mixed Fleet)</em> beserta kriteria keberhasilannya.</p>
+<p>Menyatukan data konsumsi bahan bakar dan SMU dari tiga merek alat berbeda ke satu standar laporan memastikan perbandingan efisiensi antar-armada berjalan adil. <strong>Latihan 16E:</strong> Identifikasi satu kesalahan penerapan umum pada <em>Tata Kelola Data Lintas Merek (Multi-Brand Mixed Fleet)</em> dan rancang daftar periksa verifikasi singkat untuk mencegahnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Tata Kelola Data Lintas Merek (Multi-Brand Mixed Fleet)</em> (Bab 16E); prasyarat pada Bab 16D (Integrasi Kode Gangguan Real-Time dengan Perencanaan Bengkel), lanjutan pada Bab 16F (Keamanan Siber dan Keandalan Jaringan Komunikasi Telematika).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 16D (Integrasi Kode Gangguan Real-Time dengan Perencanaan Bengkel) → Bab 16E → Bab 16F (Keamanan Siber dan Keandalan Jaringan Komunikasi Telematika). Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50) (bag. 16.5).</p>
+<p>Bab 16D (Integrasi Kode Gangguan Real-Time dengan Perencanaan Bengkel) → Bab 16E → Bab 16F (Keamanan Siber dan Keandalan Jaringan Komunikasi Telematika). Sumber: ISO 15143-3 (AEMP 2.0, telematika armada) & Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari menumpuk tiga portal web vendor terpisah sehingga manajer armada tidak memiliki gambaran total operasi.</p>
@@ -2870,16 +2870,16 @@
 <p>Enkripsi saluran data, segmentasi jaringan internal kendaraan, dan cadangan log lokal.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Audit kondisi awal (enkripsi saluran data, segmentasi jaringan internal kendaraan, dan cadangan log lokal); 2) Terapkan audit berkala hak akses portal manajemen armada dan pembaruan <em>firmware</em> perangkat telematika; 3) Bandingkan keluaran dengan target perlindungan integritas data produksi dan keselamatan operasi armada digital.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Keamanan Siber dan Keandalan Jaringan Komunikasi Telematika</em>; 2) Jalankan audit berkala hak akses portal manajemen armada dan pembaruan <em>firmware</em> perangkat telematika; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Pembatasan hak akses berbasis peran mencegah perubahan parameter batas kecepatan truk oleh pihak yang tidak berwenang di portal manajemen armada. <strong>Latihan 16F:</strong> Susun skenario beban puncak lapangan dan evaluasi perubahan metrik utama <em>Keamanan Siber dan Keandalan Jaringan Komunikasi Telematika</em>.</p>
+<p>Pembatasan hak akses berbasis peran mencegah perubahan parameter batas kecepatan truk oleh pihak yang tidak berwenang di portal manajemen armada. <strong>Latihan 16F:</strong> Jelaskan satu parameter kunci pada <em>Keamanan Siber dan Keandalan Jaringan Komunikasi Telematika</em> yang paling sensitif mengubah kinerja operasional di lapangan beserta alasan teknisnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Keamanan Siber dan Keandalan Jaringan Komunikasi Telematika</em> (Bab 16F); prasyarat pada Bab 16E (Tata Kelola Data Lintas Merek (Multi-Brand Mixed Fleet)), lanjutan pada Bab 17.</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 16E (Tata Kelola Data Lintas Merek (Multi-Brand Mixed Fleet)) → Bab 16F → Bab 17. Sumber: Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50) (bag. 16.6).</p>
+<p>Bab 16E (Tata Kelola Data Lintas Merek (Multi-Brand Mixed Fleet)) → Bab 16F → Bab 17. Sumber: ISO 15143-3 (AEMP 2.0, telematika armada) & Caterpillar Inc. (2022), Caterpillar Performance Handbook, ed. ke-50 (SEBD0351-50).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari menggunakan kata sandi bersama bawaan pabrik untuk seluruh perangkat telematika armada.</p>
@@ -2910,16 +2910,16 @@
 <p>Komposisi <em>excavator</em> kelas 120 ton dan truk angkut kelas 100 ton pada kondisi curah hujan tinggi.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Kumpulkan data lapangan terkait komposisi <em>excavator</em> kelas 120 ton dan truk angkut kelas 100 ton pada kondisi curah hujan tinggi; 2) Jalankan audit dasar indikator PA, UA, EU, MF, dan biaya solar per BCM sebelum intervensi; 3) Koreksi jika muncul risiko berupaya memperbaiki produksi hanya dengan menambah jam lembur operator tanpa mengurai akar masalah ketersediaan.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Profil Armada, Target Produksi, dan Tantangan Awal</em>; 2) Jalankan audit dasar indikator PA, UA, EU, MF, dan biaya solar per BCM sebelum intervensi; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Dalam skenario kasus referensi, armada menghadapi penurunan PA di bawah target kontrak akibat tingginya gangguan ban, keterlambatan suku cadang regional, dan tingginya <em>rolling resistance</em> jalan angkut. <strong>Latihan 17A:</strong> Bandingkan kondisi normal versus musim hujan/ekstrem terhadap batas target pada identifikasi simultan hambatan teknis, logistik, dan operasional.</p>
+<p>Dalam skenario kasus referensi, armada menghadapi penurunan PA di bawah target kontrak akibat tingginya gangguan ban, keterlambatan suku cadang regional, dan tingginya <em>rolling resistance</em> jalan angkut. <strong>Latihan 17A:</strong> Identifikasi satu kesalahan penerapan umum pada <em>Profil Armada, Target Produksi, dan Tantangan Awal</em> dan rancang daftar periksa verifikasi singkat untuk mencegahnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Profil Armada, Target Produksi, dan Tantangan Awal</em> (Bab 17A); prasyarat pada Bab 16, lanjutan pada Bab 17B (Diagnosis Akar Masalah: Kesenjangan PA versus UA dan Match Factor).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 16 → Bab 17A → Bab 17B (Diagnosis Akar Masalah: Kesenjangan PA versus UA dan Match Factor). Sumber: Kepmen ESDM No. 1827 K/30/MEM/2018 & Permen ESDM No. 26 Tahun 2018 (SMKP Minerba) (bag. 17.1).</p>
+<p>Bab 16 → Bab 17A → Bab 17B (Diagnosis Akar Masalah: Kesenjangan PA versus UA dan Match Factor). Sumber: Kepmen ESDM No. 1827 K/30/MEM/2018 & Permen ESDM No. 26 Tahun 2018 (SMKP Minerba).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari berupaya memperbaiki produksi hanya dengan menambah jam lembur operator tanpa mengurai akar masalah ketersediaan.</p>
@@ -2943,16 +2943,16 @@
 <p>Diagram <em>loss tree</em> jam kalender dari <em>planned downtime</em>, <em>unscheduled breakdown</em>, hingga <em>rain/slippery</em>.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Petakan batasan teknis pada pemfokusan sumber daya perbaikan pada 20% akar masalah terbesar; 2) Hitung/analisis lewat evaluasi kontribusi tiap kategori kerugian terhadap total defisit produksi bulanan; 3) Dokumentasikan tindak lanjut Diagnosis Akar Masalah: Kesenjangan PA versus UA dan Match Factor.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Diagnosis Akar Masalah: Kesenjangan PA versus UA dan Match Factor</em>; 2) Jalankan evaluasi kontribusi tiap kategori kerugian terhadap total defisit produksi bulanan; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Analisis data historis menunjukkan kombinasi <em>unscheduled breakdown</em> dan <em>rain delay</em> sebagai dua penyumbang kehilangan produksi terbesar yang membutuhkan dua paket solusi berbeda. <strong>Latihan 17B:</strong> Rancang satu tindakan mitigasi prioritas pada kasus <em>Diagnosis Akar Masalah: Kesenjangan PA versus UA dan Match Factor</em> beserta kriteria keberhasilannya.</p>
+<p>Analisis data historis menunjukkan kombinasi <em>unscheduled breakdown</em> dan <em>rain delay</em> sebagai dua penyumbang kehilangan produksi terbesar yang membutuhkan dua paket solusi berbeda. <strong>Latihan 17B:</strong> Jelaskan satu parameter kunci pada <em>Diagnosis Akar Masalah: Kesenjangan PA versus UA dan Match Factor</em> yang paling sensitif mengubah kinerja operasional di lapangan beserta alasan teknisnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Diagnosis Akar Masalah: Kesenjangan PA versus UA dan Match Factor</em> (Bab 17B); prasyarat pada Bab 17A (Profil Armada, Target Produksi, dan Tantangan Awal), lanjutan pada Bab 17C (Intervensi Terpadu: PM Staggering, Stok Konsinyasi, dan Perawatan Jalan).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 17A (Profil Armada, Target Produksi, dan Tantangan Awal) → Bab 17B → Bab 17C (Intervensi Terpadu: PM Staggering, Stok Konsinyasi, dan Perawatan Jalan). Sumber: Kepmen ESDM No. 1827 K/30/MEM/2018 & Permen ESDM No. 26 Tahun 2018 (SMKP Minerba) (bag. 17.2).</p>
+<p>Bab 17A (Profil Armada, Target Produksi, dan Tantangan Awal) → Bab 17B → Bab 17C (Intervensi Terpadu: PM Staggering, Stok Konsinyasi, dan Perawatan Jalan). Sumber: Kepmen ESDM No. 1827 K/30/MEM/2018 & Permen ESDM No. 26 Tahun 2018 (SMKP Minerba).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari menghamburkan anggaran perbaikan pada masalah minor sambil membiarkan hambatan terbesar jalan angkut tidak tersentuh.</p>
@@ -2976,16 +2976,16 @@
 <p>Penjadwalan PM merata, penempatan stok konsinyasi komponen <em>vital</em> di <em>site</em>, dan standar <em>grading</em> jalan.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Audit kondisi awal (penjadwalan PM merata, penempatan stok konsinyasi komponen <em>vital</em> di <em>site</em>, dan standar <em>grading</em> jalan); 2) Terapkan rencana implementasi bertahap 90 hari beserta penanggung jawab tiap metrik sasaran; 3) Bandingkan keluaran dengan target sinergi lintas fungsi antara pemilik tambang, kontraktor, dan ATPM.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Intervensi Terpadu: PM Staggering, Stok Konsinyasi, dan Perawatan Jalan</em>; 2) Jalankan rencana implementasi bertahap 90 hari beserta penanggung jawab tiap metrik sasaran; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Kombinasi stok konsinyasi filter/selang hidrolik di <em>site</em> dan perawatan rutin permukaan jalan menurunkan waktu tunggu suku cadang sekaligus memperpanjang umur komponen ban dan suspensi. <strong>Latihan 17C:</strong> Susun skenario beban puncak lapangan dan evaluasi perubahan metrik utama <em>Intervensi Terpadu: PM Staggering, Stok Konsinyasi, dan Perawatan Jalan</em>.</p>
+<p>Kombinasi stok konsinyasi filter/selang hidrolik di <em>site</em> dan perawatan rutin permukaan jalan menurunkan waktu tunggu suku cadang sekaligus memperpanjang umur komponen ban dan suspensi. <strong>Latihan 17C:</strong> Susun satu skenario perbandingan kondisi normal versus kondisi kendala operasional untuk topik <em>Intervensi Terpadu: PM Staggering, Stok Konsinyasi, dan Perawatan Jalan</em> dan tentukan metrik pembandingnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Intervensi Terpadu: PM Staggering, Stok Konsinyasi, dan Perawatan Jalan</em> (Bab 17C); prasyarat pada Bab 17B (Diagnosis Akar Masalah: Kesenjangan PA versus UA dan Match Factor), lanjutan pada Bab 17D (Evaluasi Hasil Kuantitatif dan Dampak Keselamatan Operasi).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 17B (Diagnosis Akar Masalah: Kesenjangan PA versus UA dan Match Factor) → Bab 17C → Bab 17D (Evaluasi Hasil Kuantitatif dan Dampak Keselamatan Operasi). Sumber: Kepmen ESDM No. 1827 K/30/MEM/2018 & Permen ESDM No. 26 Tahun 2018 (SMKP Minerba) (bag. 17.3).</p>
+<p>Bab 17B (Diagnosis Akar Masalah: Kesenjangan PA versus UA dan Match Factor) → Bab 17C → Bab 17D (Evaluasi Hasil Kuantitatif dan Dampak Keselamatan Operasi). Sumber: Kepmen ESDM No. 1827 K/30/MEM/2018 & Permen ESDM No. 26 Tahun 2018 (SMKP Minerba).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari menjalankan proyek perbaikan parsial di bengkel saja tanpa dukungan pengadaan suku cadang dan perawatan jalan.</p>
@@ -3009,16 +3009,16 @@
 <p>Perbandingan PA, UA, EU, MTBF, konsumsi solar/BCM, dan kepatuhan inspeksi keselamatan SMKP Minerba.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Validasi satuan dan definisi perbandingan PA, UA, EU, MTBF, konsumsi solar/BCM, dan kepatuhan inspeksi keselamatan SMKP Minerba; 2) Kerjakan verifikasi bahwa kenaikan produktivitas dicapai tanpa meningkatkan tingkat insiden atau pelanggaran rem; 3) Tinjau ulang deviasi akibat mengklaim keberhasilan hanya dari lonjakan tonase 1 minggu tanpa memverifikasi tren konsisten minimal 1 kuartal.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Evaluasi Hasil Kuantitatif dan Dampak Keselamatan Operasi</em>; 2) Jalankan verifikasi bahwa kenaikan produktivitas dicapai tanpa meningkatkan tingkat insiden atau pelanggaran rem; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Pada evaluasi pascaintervensi, peningkatan stabilitas jalan angkut, ketepatan PM, dan penyesuaian jumlah truk menaikkan efektivitas pemanfaatan armada dengan tetap mematuhi Lampiran III Kepmen ESDM 1827/2018. <strong>Latihan 17D:</strong> Identifikasi 1 anomali data dari perbandingan PA dan hitung ulang indikator koreksinya.</p>
+<p>Pada evaluasi pascaintervensi, peningkatan stabilitas jalan angkut, ketepatan PM, dan penyesuaian jumlah truk menaikkan efektivitas pemanfaatan armada dengan tetap mematuhi Lampiran III Kepmen ESDM 1827/2018. <strong>Latihan 17D:</strong> Identifikasi satu kesalahan penerapan umum pada <em>Evaluasi Hasil Kuantitatif dan Dampak Keselamatan Operasi</em> dan rancang daftar periksa verifikasi singkat untuk mencegahnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Evaluasi Hasil Kuantitatif dan Dampak Keselamatan Operasi</em> (Bab 17D); prasyarat pada Bab 17C (Intervensi Terpadu: PM Staggering, Stok Konsinyasi, dan Perawatan Jalan), lanjutan pada Bab 17E (Keberlanjutan Program dan Audit Berkala (SMKP Minerba)).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 17C (Intervensi Terpadu: PM Staggering, Stok Konsinyasi, dan Perawatan Jalan) → Bab 17D → Bab 17E (Keberlanjutan Program dan Audit Berkala (SMKP Minerba)). Sumber: Kepmen ESDM No. 1827 K/30/MEM/2018 & Permen ESDM No. 26 Tahun 2018 (SMKP Minerba) (bag. 17.4).</p>
+<p>Bab 17C (Intervensi Terpadu: PM Staggering, Stok Konsinyasi, dan Perawatan Jalan) → Bab 17D → Bab 17E (Keberlanjutan Program dan Audit Berkala (SMKP Minerba)). Sumber: Kepmen ESDM No. 1827 K/30/MEM/2018 & Permen ESDM No. 26 Tahun 2018 (SMKP Minerba).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari mengklaim keberhasilan hanya dari lonjakan tonase 1 minggu tanpa memverifikasi tren konsisten minimal 1 kuartal.</p>
@@ -3042,16 +3042,16 @@
 <p>Siklus tinjauan manajemen minimal setahun sekali sesuai Lampiran IV Kepmen ESDM 1827/2018 dan Kepdirjen 185/2019.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Tetapkan parameter dasar (siklus tinjauan manajemen minimal setahun sekali sesuai Lampiran IV Kepmen ESDM 1827/2018 dan Kepdirjen 185/2019); 2) Susun pelaporan indikator awal (<em>leading indicators</em>) seperti kepatuhan PM dan penutupan temuan inspeksi P2H; 3) Cek kesesuaian terhadap pelembagaan standar kerja terbaik di organisasi pertambangan.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Keberlanjutan Program dan Audit Berkala (SMKP Minerba)</em>; 2) Jalankan pelaporan indikator awal (<em>leading indicators</em>) seperti kepatuhan PM dan penutupan temuan inspeksi P2H; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Integrasi target pemeliharaan armada ke dalam tinjauan manajemen SMKP tahunan menjaga konsistensi keselamatan sarana dan mencegah degradasi disiplin perawatan saat terjadi pergantian pengawas. <strong>Latihan 17E:</strong> Uji sensitivitas +10% pada variabel <em>siklus tinjauan manajemen minimal setahun sekali sesuai Lampiran IV Kepmen ESDM 1827/2018 dan Kepdirjen 185/2019</em> untuk menilai dampaknya terhadap pelembagaan standar kerja terbaik di organisasi pertambangan.</p>
+<p>Integrasi target pemeliharaan armada ke dalam tinjauan manajemen SMKP tahunan menjaga konsistensi keselamatan sarana dan mencegah degradasi disiplin perawatan saat terjadi pergantian pengawas. <strong>Latihan 17E:</strong> Susun jadwal matriks audit internal SMKP Minerba selama 12 bulan yang mencakup minimal 3 <em>leading indicator</em> (misalnya kepatuhan PM dan penutupan temuan P2H).</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Keberlanjutan Program dan Audit Berkala (SMKP Minerba)</em> (Bab 17E); prasyarat pada Bab 17D (Evaluasi Hasil Kuantitatif dan Dampak Keselamatan Operasi), lanjutan pada Bab 18.</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 17D (Evaluasi Hasil Kuantitatif dan Dampak Keselamatan Operasi) → Bab 17E → Bab 18. Sumber: Kepmen ESDM No. 1827 K/30/MEM/2018 & Permen ESDM No. 26 Tahun 2018 (SMKP Minerba) (bag. 17.5).</p>
+<p>Bab 17D (Evaluasi Hasil Kuantitatif dan Dampak Keselamatan Operasi) → Bab 17E → Bab 18. Sumber: Kepmen ESDM No. 1827 K/30/MEM/2018 & Permen ESDM No. 26 Tahun 2018 (SMKP Minerba).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari memperlakukan program perbaikan sebagai proyek sementara yang dihentikan begitu target tercapai sekali.</p>
@@ -3063,12 +3063,12 @@
 <details>
 <summary><h2>Bab 18: Studi Kasus Terintegrasi: Ekosistem Jaringan Servis ATPM Nasional</h2></summary>
 
-<p><strong>Catatan:</strong> Menyajikan analisis kasus terintegrasi tentang bagaimana ATPM kendaraan niaga mengelola ketersediaan armada pelanggan di berbagai pulau Indonesia. Rujukan utama bab ini: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Industri Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian.</p>
+<p><strong>Catatan:</strong> Menyajikan analisis kasus terintegrasi tentang bagaimana ATPM kendaraan niaga mengelola ketersediaan armada pelanggan di berbagai pulau Indonesia. Rujukan utama bab ini: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian.</p>
 
 <details>
 <summary><h3>A. Tantangan Jangkauan Geografis dan Variasi Profil Pelanggan</h3></summary>
 
-<p><strong>Catatan:</strong> Fokus 18A: Tantangan Jangkauan Geografis dan Variasi Profil Pelanggan — transisi dari Bab 17 ke Bab 18B (Transformasi Bengkel: Jalur Cepat, Mobile Service, dan Booking Digital).</p>
+<p><strong>Catatan:</strong> Fokus 18A: Tantangan Jangkauan Geografis dan Variasi Profil Pelanggan — transisi dari Bab 17 ke Bab 18B (Evaluasi Transformasi Layanan Nasional dan Metrik Penurunan Downtime).</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -3082,16 +3082,16 @@
 <p>Perbedaan kebutuhan diler Jawa–Bali yang padat dibanding cabang Sumatra, Kalimantan, dan Sulawesi.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Validasi satuan dan definisi perbedaan kebutuhan diler Jawa–Bali yang padat dibanding cabang Sumatra, Kalimantan, dan Sulawesi; 2) Kerjakan segmentasi layanan berdasarkan jarak dari gudang suku cadang regional dan nilai kontrak armada; 3) Tinjau ulang deviasi akibat menyeragamkan jam layanan dan kedalaman stok seluruh cabang tanpa membedakan profil armada daerah.</p>
+<p>1) Kelompokkan cabang berdasarkan populasi unit aktif (<em>units in operation</em>) dan jarak dari gudang regional; 2) Hitung rasio beban armada per stall; 3) Tetapkan paket layanan purnajual per wilayah.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Pelanggan logistik lintas pulau membutuhkan respons darurat 24/7 dan jaminan ketersediaan suku cadang cepat di sepanjang jalur utama dibanding sekadar ruang tunggu nyaman. <strong>Latihan 18A:</strong> Identifikasi 1 anomali data dari perbedaan kebutuhan diler Jawa–Bali yang padat dibanding cabang Sumatra dan hitung ulang indikator koreksinya.</p>
+<p>Pelanggan logistik lintas pulau membutuhkan respons darurat 24/7 dan jaminan ketersediaan suku cadang cepat di sepanjang jalur utama dibanding sekadar ruang tunggu nyaman. <strong>Latihan 18A:</strong> Sebuah cabang luar Jawa melayani 480 unit aktif dengan 6 stall (radius layanan 150 km). Hitung rasio unit per stall dan evaluasi perlu tidaknya 1 unit <em>mobile service</em> tambahan.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Khusus <em>Tantangan Jangkauan Geografis dan Variasi Profil Pelanggan</em> (Bab 18A); prasyarat pada Bab 17, lanjutan pada Bab 18B (Transformasi Bengkel: Jalur Cepat, Mobile Service, dan Booking Digital).</p>
+<p>Khusus <em>Tantangan Jangkauan Geografis dan Variasi Profil Pelanggan</em> (Bab 18A); prasyarat pada Bab 17, lanjutan pada Bab 18B (Evaluasi Transformasi Layanan Nasional dan Metrik Penurunan Downtime).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 17 → Bab 18A → Bab 18B (Transformasi Bengkel: Jalur Cepat, Mobile Service, dan Booking Digital). Sumber: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Industri Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian (bag. 18.1).</p>
+<p>Bab 17 → Bab 18A → Bab 18B (Evaluasi Transformasi Layanan Nasional dan Metrik Penurunan Downtime). Sumber: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari menyeragamkan jam layanan dan kedalaman stok seluruh cabang tanpa membedakan profil armada daerah.</p>
@@ -3099,32 +3099,32 @@
 </details>
 
 <details>
-<summary><h3>B. Transformasi Bengkel: Jalur Cepat, Mobile Service, dan Booking Digital</h3></summary>
+<summary><h3>B. Evaluasi Transformasi Layanan Nasional dan Metrik Penurunan Downtime</h3></summary>
 
-<p><strong>Catatan:</strong> Fokus 18B: Transformasi Bengkel: Jalur Cepat, Mobile Service, dan Booking Digital — transisi dari Bab 18A (Tantangan Jangkauan Geografis dan Variasi Profil Pelanggan) ke Bab 18C (Koordinasi Suku Cadang Lintas Pulau dan Mitigasi Backorder).</p>
+<p><strong>Catatan:</strong> Fokus 18B: Evaluasi Transformasi Layanan Nasional dan Metrik Penurunan Downtime — transisi dari Bab 18A (Tantangan Jangkauan Geografis dan Variasi Profil Pelanggan) ke Bab 18C (Analisis KPI Distribusi Suku Cadang Lintas Pulau dan Biaya Darurat).</p>
 
 <p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
-<p>Pembaca mampu merancang inovasi layanan purnajual untuk memangkas <em>downtime</em> pelanggan dan mengoptimalkan kapasitas stall.</p>
+<p>Pembaca mampu mengevaluasi dampak integrasi layanan malam dan digitalisasi cabang terhadap <em>downtime</em> armada lintas pulau tanpa mengulang desain alur stall Bab 2C.</p>
 
 <h4>Poin bahasan</h4>
 <p>Cakupan: peningkatan retensi pelanggan dan utilisasi aset armada nasional.</p>
 
 <h4>Definisi &amp; notasi</h4>
-<p>Jalur perawatan cepat (<em>express service</em>), armada teknisi keliling, dan pemesanan suku cadang pra-kedatangan.</p>
+<p>Indikator rata-rata waktu respons darurat (<em>response time</em>), rasio pekerjaan selesai di kunjungan pertama, dan kepuasan armada nasional.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Tetapkan parameter dasar (jalur perawatan cepat (<em>express service</em>), armada teknisi keliling, dan pemesanan suku cadang pra-kedatangan); 2) Susun evaluasi perbandingan waktu penyelesaian servis sebelum dan sesudah pemisahan jalur kerja; 3) Cek kesesuaian terhadap peningkatan retensi pelanggan dan utilisasi aset armada nasional.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Evaluasi Transformasi Layanan Nasional dan Metrik Penurunan Downtime</em>; 2) Jalankan evaluasi perbandingan waktu penyelesaian servis sebelum dan sesudah pemisahan jalur kerja; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Pengiriman unit <em>mobile service</em> ke pool pelanggan armada besar pada malam hari memungkinkan perawatan rutin selesai tanpa mengambil jam operasional pengiriman siang hari. <strong>Latihan 18B:</strong> Uji sensitivitas +10% pada variabel <em>jalur perawatan cepat (<em>express service</em>)</em> untuk menilai dampaknya terhadap peningkatan retensi pelanggan dan utilisasi aset armada nasional.</p>
+<p>Pengiriman unit <em>mobile service</em> ke pool pelanggan armada besar pada malam hari memungkinkan perawatan rutin selesai tanpa mengambil jam operasional pengiriman siang hari. <strong>Latihan 18B:</strong> Susun satu skenario perbandingan kondisi normal versus kondisi kendala operasional untuk topik <em>Evaluasi Transformasi Layanan Nasional dan Metrik Penurunan Downtime</em> dan tentukan metrik pembandingnya.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Khusus <em>Transformasi Bengkel: Jalur Cepat, Mobile Service, dan Booking Digital</em> (Bab 18B); prasyarat pada Bab 18A (Tantangan Jangkauan Geografis dan Variasi Profil Pelanggan), lanjutan pada Bab 18C (Koordinasi Suku Cadang Lintas Pulau dan Mitigasi Backorder).</p>
+<p>Khusus <em>Evaluasi Transformasi Layanan Nasional dan Metrik Penurunan Downtime</em> (Bab 18B); prasyarat pada Bab 18A (Tantangan Jangkauan Geografis dan Variasi Profil Pelanggan), lanjutan pada Bab 18C (Analisis KPI Distribusi Suku Cadang Lintas Pulau dan Biaya Darurat).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 18A (Tantangan Jangkauan Geografis dan Variasi Profil Pelanggan) → Bab 18B → Bab 18C (Koordinasi Suku Cadang Lintas Pulau dan Mitigasi Backorder). Sumber: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Industri Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian (bag. 18.2).</p>
+<p>Bab 18A (Tantangan Jangkauan Geografis dan Variasi Profil Pelanggan) → Bab 18B → Bab 18C (Analisis KPI Distribusi Suku Cadang Lintas Pulau dan Biaya Darurat). Sumber: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari meluncurkan aplikasi <em>booking</em> digital tanpa menyiapkan kesiapan stok suku cadang sebelum unit tiba.</p>
@@ -3132,32 +3132,32 @@
 </details>
 
 <details>
-<summary><h3>C. Koordinasi Suku Cadang Lintas Pulau dan Mitigasi Backorder</h3></summary>
+<summary><h3>C. Analisis KPI Distribusi Suku Cadang Lintas Pulau dan Biaya Darurat</h3></summary>
 
-<p><strong>Catatan:</strong> Fokus 18C: Koordinasi Suku Cadang Lintas Pulau dan Mitigasi Backorder — transisi dari Bab 18B (Transformasi Bengkel: Jalur Cepat, Mobile Service, dan Booking Digital) ke Bab 18D (Umpan Balik Lapangan dari ATPM ke Rekayasa Prinsipal).</p>
+<p><strong>Catatan:</strong> Fokus 18C: Analisis KPI Distribusi Suku Cadang Lintas Pulau dan Biaya Darurat — transisi dari Bab 18B (Evaluasi Transformasi Layanan Nasional dan Metrik Penurunan Downtime) ke Bab 18D (Umpan Balik Lapangan dari ATPM ke Rekayasa Prinsipal).</p>
 
 <p><strong>Brief:</strong></p>
 
 <h4>Tujuan</h4>
-<p>Pembaca mampu mengevaluasi mekanisme transfer stok antar-diler (<em>dealer-to-dealer transfer</em>) dan pengiriman udara darurat.</p>
+<p>Pembaca mampu mengukur efektivitas transfer stok antar-diler terhadap penurunan rasio <em>emergency order</em> tanpa mengulang teori klasifikasi ABC-VED Bab 3.</p>
 
 <h4>Poin bahasan</h4>
 <p>Cakupan: pengendalian biaya ekspedisi darurat tanpa mengorbankan kepercayaan pelanggan.</p>
 
 <h4>Definisi &amp; notasi</h4>
-<p>Skema pengalokasian stok nasional, visibilitas inventori terintegrasi, dan waktu tunggu kargo antar-pulau.</p>
+<p>Rasio pesanan darurat (<em>emergency order ratio</em>), waktu tunggu kargo antar-pulau, dan biaya ekspedisi per baris pesanan.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Kumpulkan data lapangan terkait skema pengalokasian stok nasional, visibilitas inventori terintegrasi, dan waktu tunggu kargo antar-pulau; 2) Jalankan pengukuran tingkat penyelesaian pesanan darurat dalam 24 jam dan dampak penurunan <em>unit down</em>; 3) Koreksi jika muncul risiko membiarkan tiap diler menyimpan data stok secara tertutup sehingga memicu duplikasi stok mati dan <em>backorder</em>.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Analisis KPI Distribusi Suku Cadang Lintas Pulau dan Biaya Darurat</em>; 2) Jalankan pengukuran tingkat penyelesaian pesanan darurat dalam 24 jam dan dampak penurunan <em>unit down</em>; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Visibilitas stok <em>real-time</em> antar-diler regional memungkinkan pemenuhan komponen <em>vital</em> dari kota terdekat dalam hitungan jam dibanding menunggu kiriman dari gudang pusat. <strong>Latihan 18C:</strong> Bandingkan kondisi normal versus musim hujan/ekstrem terhadap batas target pada pengendalian biaya ekspedisi darurat tanpa mengorbankan kepercayaan pelanggan.</p>
+<p>Visibilitas stok <em>real-time</em> antar-diler regional memungkinkan pemenuhan komponen <em>vital</em> dari kota terdekat dalam hitungan jam dibanding menunggu kiriman dari gudang pusat. <strong>Latihan 18C:</strong> Identifikasi satu kesalahan penerapan umum pada <em>Analisis KPI Distribusi Suku Cadang Lintas Pulau dan Biaya Darurat</em> dan rancang daftar periksa verifikasi singkat untuk mencegahnya.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Khusus <em>Koordinasi Suku Cadang Lintas Pulau dan Mitigasi Backorder</em> (Bab 18C); prasyarat pada Bab 18B (Transformasi Bengkel: Jalur Cepat, Mobile Service, dan Booking Digital), lanjutan pada Bab 18D (Umpan Balik Lapangan dari ATPM ke Rekayasa Prinsipal).</p>
+<p>Khusus <em>Analisis KPI Distribusi Suku Cadang Lintas Pulau dan Biaya Darurat</em> (Bab 18C); prasyarat pada Bab 18B (Evaluasi Transformasi Layanan Nasional dan Metrik Penurunan Downtime), lanjutan pada Bab 18D (Umpan Balik Lapangan dari ATPM ke Rekayasa Prinsipal).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 18B (Transformasi Bengkel: Jalur Cepat, Mobile Service, dan Booking Digital) → Bab 18C → Bab 18D (Umpan Balik Lapangan dari ATPM ke Rekayasa Prinsipal). Sumber: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Industri Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian (bag. 18.3).</p>
+<p>Bab 18B (Evaluasi Transformasi Layanan Nasional dan Metrik Penurunan Downtime) → Bab 18C → Bab 18D (Umpan Balik Lapangan dari ATPM ke Rekayasa Prinsipal). Sumber: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari membiarkan tiap diler menyimpan data stok secara tertutup sehingga memicu duplikasi stok mati dan <em>backorder</em>.</p>
@@ -3167,7 +3167,7 @@
 <details>
 <summary><h3>D. Umpan Balik Lapangan dari ATPM ke Rekayasa Prinsipal</h3></summary>
 
-<p><strong>Catatan:</strong> Fokus 18D: Umpan Balik Lapangan dari ATPM ke Rekayasa Prinsipal — transisi dari Bab 18C (Koordinasi Suku Cadang Lintas Pulau dan Mitigasi Backorder) ke Bab 18E (Evaluasi Finansial Layanan Purnajual sebagai Penopang Bisnis ATPM).</p>
+<p><strong>Catatan:</strong> Fokus 18D: Umpan Balik Lapangan dari ATPM ke Rekayasa Prinsipal — transisi dari Bab 18C (Analisis KPI Distribusi Suku Cadang Lintas Pulau dan Biaya Darurat) ke Bab 18E (Evaluasi Finansial Layanan Purnajual sebagai Penopang Bisnis ATPM).</p>
 
 <p><strong>Brief:</strong></p>
 
@@ -3181,16 +3181,16 @@
 <p>Analisis tren klaim garansi, kondisi jalan/bahan bakar lokal, dan penerbitan buletin layanan teknis (<em>TSB</em>).</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Petakan batasan teknis pada peran strategis tim purnajual sebagai sensor kualitas bagi pabrikan; 2) Hitung/analisis lewat pemetaan dari lonjakan klaim satu komponen menuju modifikasi spesifikasi lokal (<em>tropicalization</em>); 3) Dokumentasikan tindak lanjut Umpan Balik Lapangan dari ATPM ke Rekayasa Prinsipal.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Umpan Balik Lapangan dari ATPM ke Rekayasa Prinsipal</em>; 2) Jalankan pemetaan dari lonjakan klaim satu komponen menuju modifikasi spesifikasi lokal (<em>tropicalization</em>); 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Temuan berulang kerusakan suspensi atau korosi kabel pada kondisi jalan basah pesisir menjadi dasar penerbitan buletin perbaikan teknis dan penyesuaian material pada generasi berikutnya. <strong>Latihan 18D:</strong> Rancang satu tindakan mitigasi prioritas pada kasus <em>Umpan Balik Lapangan dari ATPM ke Rekayasa Prinsipal</em> beserta kriteria keberhasilannya.</p>
+<p>Temuan berulang kerusakan suspensi atau korosi kabel pada kondisi jalan basah pesisir menjadi dasar penerbitan buletin perbaikan teknis dan penyesuaian material pada generasi berikutnya. <strong>Latihan 18D:</strong> Jelaskan satu parameter kunci pada <em>Umpan Balik Lapangan dari ATPM ke Rekayasa Prinsipal</em> yang paling sensitif mengubah kinerja operasional di lapangan beserta alasan teknisnya.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Khusus <em>Umpan Balik Lapangan dari ATPM ke Rekayasa Prinsipal</em> (Bab 18D); prasyarat pada Bab 18C (Koordinasi Suku Cadang Lintas Pulau dan Mitigasi Backorder), lanjutan pada Bab 18E (Evaluasi Finansial Layanan Purnajual sebagai Penopang Bisnis ATPM).</p>
+<p>Khusus <em>Umpan Balik Lapangan dari ATPM ke Rekayasa Prinsipal</em> (Bab 18D); prasyarat pada Bab 18C (Analisis KPI Distribusi Suku Cadang Lintas Pulau dan Biaya Darurat), lanjutan pada Bab 18E (Evaluasi Finansial Layanan Purnajual sebagai Penopang Bisnis ATPM).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 18C (Koordinasi Suku Cadang Lintas Pulau dan Mitigasi Backorder) → Bab 18D → Bab 18E (Evaluasi Finansial Layanan Purnajual sebagai Penopang Bisnis ATPM). Sumber: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Industri Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian (bag. 18.4).</p>
+<p>Bab 18C (Analisis KPI Distribusi Suku Cadang Lintas Pulau dan Biaya Darurat) → Bab 18D → Bab 18E (Evaluasi Finansial Layanan Purnajual sebagai Penopang Bisnis ATPM). Sumber: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari menangani klaim garansi sebagai urusan administrasi belaka tanpa menganalisis pola teknis kegagalan.</p>
@@ -3214,16 +3214,16 @@
 <p>Rasio penyerapan purnajual (<em>service absorption rate</em>) terhadap biaya operasional diler.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Audit kondisi awal (rasio penyerapan purnajual (<em>service absorption rate</em>) terhadap biaya operasional diler); 2) Terapkan perhitungan kontribusi pendapatan berulang dari kontrak servis armada jangka panjang; 3) Bandingkan keluaran dengan target keseimbangan bisnis antara penjualan unit, purnajual, dan kepuasan pelanggan.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Evaluasi Finansial Layanan Purnajual sebagai Penopang Bisnis ATPM</em>; 2) Jalankan perhitungan kontribusi pendapatan berulang dari kontrak servis armada jangka panjang; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Ketika penjualan unit kendaraan baru bersifat siklikal mengikuti kondisi ekonomi, pendapatan jasa servis dan suku cadang menjaga keberlanjutan arus kas jaringan diler. <strong>Latihan 18E:</strong> Susun skenario beban puncak lapangan dan evaluasi perubahan metrik utama <em>Evaluasi Finansial Layanan Purnajual sebagai Penopang Bisnis ATPM</em>.</p>
+<p>Ketika penjualan unit kendaraan baru bersifat siklikal mengikuti kondisi ekonomi, pendapatan jasa servis dan suku cadang menjaga keberlanjutan arus kas jaringan diler. <strong>Latihan 18E:</strong> Susun satu skenario perbandingan kondisi normal versus kondisi kendala operasional untuk topik <em>Evaluasi Finansial Layanan Purnajual sebagai Penopang Bisnis ATPM</em> dan tentukan metrik pembandingnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Evaluasi Finansial Layanan Purnajual sebagai Penopang Bisnis ATPM</em> (Bab 18E); prasyarat pada Bab 18D (Umpan Balik Lapangan dari ATPM ke Rekayasa Prinsipal), lanjutan pada Bab 19.</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 18D (Umpan Balik Lapangan dari ATPM ke Rekayasa Prinsipal) → Bab 18E → Bab 19. Sumber: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Industri Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian (bag. 18.5).</p>
+<p>Bab 18D (Umpan Balik Lapangan dari ATPM ke Rekayasa Prinsipal) → Bab 18E → Bab 19. Sumber: Kemenperin RI (Siaran Pers Kinerja Ekspor & TKDN Otomotif, 2026) & UU RI No. 3 Tahun 2014 tentang Perindustrian.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari memangkas investasi pelatihan teknisi dan stok suku cadang saat pasar penjualan unit sedang melemah.</p>
@@ -3254,16 +3254,16 @@
 <p>Keterkaitan indikator PA/MTBF dengan skema kontrak FMC/MARC, serta kepatuhan PP No. 55/2012 dan SMKP.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Petakan batasan teknis pada pengambilan keputusan sistemik bagi pemimpin operasi dan manajemen puncak; 2) Hitung/analisis lewat kerangka evaluasi keputusan armada tiga dimensi: keandalan teknis, keekonomian siklus hidup, dan kepatuhan keselamatan; 3) Dokumentasikan tindak lanjut Integrasi Rekayasa Operasi, Keuangan, dan Regulasi.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Integrasi Rekayasa Operasi, Keuangan, dan Regulasi</em>; 2) Jalankan kerangka evaluasi keputusan armada tiga dimensi: keandalan teknis, keekonomian siklus hidup, dan kepatuhan keselamatan; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Keputusan menambah bak muatan melampaui batas legal atau menunda PM demi target bulanan terbukti selalu menumpuk biaya tersembunyi yang jauh lebih mahal di kuartal berikutnya. <strong>Latihan 19A:</strong> Rancang satu tindakan mitigasi prioritas pada kasus <em>Integrasi Rekayasa Operasi, Keuangan, dan Regulasi</em> beserta kriteria keberhasilannya.</p>
+<p>Keputusan menambah bak muatan melampaui batas legal atau menunda PM demi target bulanan terbukti selalu menumpuk biaya tersembunyi yang jauh lebih mahal di kuartal berikutnya. <strong>Latihan 19A:</strong> Susun satu skenario perbandingan kondisi normal versus kondisi kendala operasional untuk topik <em>Integrasi Rekayasa Operasi, Keuangan, dan Regulasi</em> dan tentukan metrik pembandingnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Integrasi Rekayasa Operasi, Keuangan, dan Regulasi</em> (Bab 19A); prasyarat pada Bab 18, lanjutan pada Bab 19B (Pentingnya Standarisasi Data dan Definisi KPI Bersama).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 18 → Bab 19A → Bab 19B (Pentingnya Standarisasi Data dan Definisi KPI Bersama). Sumber: UU RI No. 22 Tahun 2009 tentang Lalu Lintas dan Angkutan Jalan (Pasal 49, 50, 52, 169, 277) (bag. 19.1).</p>
+<p>Bab 18 → Bab 19A → Bab 19B (Pentingnya Standarisasi Data dan Definisi KPI Bersama). Sumber: UU RI No. 22 Tahun 2009 tentang Lalu Lintas dan Angkutan Jalan (Pasal 49, 50, 52, 169, 277).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari mengambil keputusan pengadaan atau modifikasi armada dari satu indikator sempit seperti harga awal termurah.</p>
@@ -3287,16 +3287,16 @@
 <p>Kesamaan rumus PA, MA, UA, EU, fill rate, FIRFT, dan kriteria <em>excluded downtime</em>.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Audit kondisi awal (kesamaan rumus PA, MA, UA, EU, fill rate, FIRFT, dan kriteria <em>excluded downtime</em>); 2) Terapkan audit berkala kualitas pencatatan waktu dan kode kerusakan di lapangan; 3) Bandingkan keluaran dengan target transparansi kemitraan jangka panjang berbasis fakta terverifikasi.</p>
+<p>1) Tetapkan definisi baku PA, MA, UA, EU, fill rate, dan FIRFT di awal kontrak; 2) Sepakati daftar kategori <em>excluded downtime</em>; 3) Audit log waktu lapangan setiap akhir bulan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Perselisihan kontrak antara pemilik tambang dan kontraktor kerap bersumber dari perbedaan interpretasi kategori <em>standby</em> versus <em>breakdown</em> yang tidak dikunci sejak awal. <strong>Latihan 19B:</strong> Susun skenario beban puncak lapangan dan evaluasi perubahan metrik utama <em>Pentingnya Standarisasi Data dan Definisi KPI Bersama</em>.</p>
+<p>Perselisihan kontrak antara pemilik tambang dan kontraktor kerap bersumber dari perbedaan interpretasi kategori <em>standby</em> versus <em>breakdown</em> yang tidak dikunci sejak awal. <strong>Latihan 19B:</strong> Identifikasi satu kesalahan penerapan umum pada <em>Pentingnya Standarisasi Data dan Definisi KPI Bersama</em> dan rancang daftar periksa verifikasi singkat untuk mencegahnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Pentingnya Standarisasi Data dan Definisi KPI Bersama</em> (Bab 19B); prasyarat pada Bab 19A (Integrasi Rekayasa Operasi, Keuangan, dan Regulasi), lanjutan pada Bab 19C (Desain yang Menghormati Lingkungan Kerja Indonesia).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 19A (Integrasi Rekayasa Operasi, Keuangan, dan Regulasi) → Bab 19B → Bab 19C (Desain yang Menghormati Lingkungan Kerja Indonesia). Sumber: UU RI No. 22 Tahun 2009 tentang Lalu Lintas dan Angkutan Jalan (Pasal 49, 50, 52, 169, 277) (bag. 19.2).</p>
+<p>Bab 19A (Integrasi Rekayasa Operasi, Keuangan, dan Regulasi) → Bab 19B → Bab 19C (Desain yang Menghormati Lingkungan Kerja Indonesia). Sumber: UU RI No. 22 Tahun 2009 tentang Lalu Lintas dan Angkutan Jalan (Pasal 49, 50, 52, 169, 277).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari memulai proyek kolaborasi bernilai besar dengan definisi KPI yang multitafsir dan pencatatan manual.</p>
@@ -3320,16 +3320,16 @@
 <p>Ketahanan korosi, filtrasi udara dan bahan bakar biodiesel, serta kesiapan jalan angkut musim hujan.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Validasi satuan dan definisi ketahanan korosi, filtrasi udara dan bahan bakar biodiesel, serta kesiapan jalan angkut musim hujan; 2) Kerjakan daftar periksa <em>tropicalization</em> saat menyusun spesifikasi tender pembelian unit baru; 3) Tinjau ulang deviasi akibat menyalin mentah spesifikasi standar brosur luar negeri ke dalam dokumen pengadaan armada domestik.</p>
+<p>1) Identifikasi paparan lingkungan lokal (debu, kelembapan, biodiesel, kondisi jalan); 2) Tinjau penyesuaian filtrasi dan pendinginan unit; 3) Tuangkan syarat <em>tropicalization</em> ke dokumen pengadaan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Spesifikasi teknis yang berhasil di negara bermusim dingin tidak otomatis optimal di tambang batubara Kalimantan atau jalan lintas pulau tanpa penyesuaian pendinginan dan penyaringan. <strong>Latihan 19C:</strong> Identifikasi 1 anomali data dari ketahanan korosi dan hitung ulang indikator koreksinya.</p>
+<p>Spesifikasi teknis yang berhasil di negara bermusim dingin tidak otomatis optimal di tambang batubara Kalimantan atau jalan lintas pulau tanpa penyesuaian pendinginan dan penyaringan. <strong>Latihan 19C:</strong> Jelaskan satu parameter kunci pada <em>Desain yang Menghormati Lingkungan Kerja Indonesia</em> yang paling sensitif mengubah kinerja operasional di lapangan beserta alasan teknisnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Desain yang Menghormati Lingkungan Kerja Indonesia</em> (Bab 19C); prasyarat pada Bab 19B (Pentingnya Standarisasi Data dan Definisi KPI Bersama), lanjutan pada Bab 19D (Membangun Ekosistem SDM Teknis dan Budaya Keselamatan).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 19B (Pentingnya Standarisasi Data dan Definisi KPI Bersama) → Bab 19C → Bab 19D (Membangun Ekosistem SDM Teknis dan Budaya Keselamatan). Sumber: UU RI No. 22 Tahun 2009 tentang Lalu Lintas dan Angkutan Jalan (Pasal 49, 50, 52, 169, 277) (bag. 19.3).</p>
+<p>Bab 19B (Pentingnya Standarisasi Data dan Definisi KPI Bersama) → Bab 19C → Bab 19D (Membangun Ekosistem SDM Teknis dan Budaya Keselamatan). Sumber: UU RI No. 22 Tahun 2009 tentang Lalu Lintas dan Angkutan Jalan (Pasal 49, 50, 52, 169, 277).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari menyalin mentah spesifikasi standar brosur luar negeri ke dalam dokumen pengadaan armada domestik.</p>
@@ -3353,16 +3353,16 @@
 <p>Investasi pelatihan berkelanjutan, sertifikasi POP/POM/POU tambang, dan kepemimpinan keselamatan di lapangan.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Tetapkan parameter dasar (investasi pelatihan berkelanjutan, sertifikasi POP/POM/POU tambang, dan kepemimpinan keselamatan di lapangan); 2) Susun penilaian efektivitas program kompetensi melalui penurunan <em>comeback</em> bengkel dan insiden operasional; 3) Cek kesesuaian terhadap keberlanjutan keunggulan operasional industri otomotif dan alat berat nasional.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Membangun Ekosistem SDM Teknis dan Budaya Keselamatan</em>; 2) Jalankan penilaian efektivitas program kompetensi melalui penurunan <em>comeback</em> bengkel dan insiden operasional; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Pelaksanaan Kepmen ESDM 1827/2018 membuktikan bahwa kejelasan tanggung jawab pengawas operasional bersertifikat menjadi pilar utama mencegah kecelakaan fatal alat berat. <strong>Latihan 19D:</strong> Uji sensitivitas +10% pada variabel <em>investasi pelatihan berkelanjutan</em> untuk menilai dampaknya terhadap keberlanjutan keunggulan operasional industri otomotif dan alat berat nasional.</p>
+<p>Pelaksanaan Kepmen ESDM 1827/2018 membuktikan bahwa kejelasan tanggung jawab pengawas operasional bersertifikat menjadi pilar utama mencegah kecelakaan fatal alat berat. <strong>Latihan 19D:</strong> Susun satu skenario perbandingan kondisi normal versus kondisi kendala operasional untuk topik <em>Membangun Ekosistem SDM Teknis dan Budaya Keselamatan</em> dan tentukan metrik pembandingnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Membangun Ekosistem SDM Teknis dan Budaya Keselamatan</em> (Bab 19D); prasyarat pada Bab 19C (Desain yang Menghormati Lingkungan Kerja Indonesia), lanjutan pada Bab 19E (Rekomendasi Kebijakan Teknis untuk Daya Saing Nasional).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 19C (Desain yang Menghormati Lingkungan Kerja Indonesia) → Bab 19D → Bab 19E (Rekomendasi Kebijakan Teknis untuk Daya Saing Nasional). Sumber: UU RI No. 22 Tahun 2009 tentang Lalu Lintas dan Angkutan Jalan (Pasal 49, 50, 52, 169, 277) (bag. 19.4).</p>
+<p>Bab 19C (Desain yang Menghormati Lingkungan Kerja Indonesia) → Bab 19D → Bab 19E (Rekomendasi Kebijakan Teknis untuk Daya Saing Nasional). Sumber: UU RI No. 22 Tahun 2009 tentang Lalu Lintas dan Angkutan Jalan (Pasal 49, 50, 52, 169, 277).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari membeli perangkat digital dan alat berat mutakhir namun memotong anggaran pelatihan operator dan mekanik.</p>
@@ -3386,16 +3386,16 @@
 <p>Konsistensi penegakan <em>Zero ODOL</em>, percepatan ekosistem logistik/pelabuhan, dan insentif pendalaman TKDN bernilai tambah.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Kumpulkan data lapangan terkait konsistensi penegakan <em>Zero ODOL</em>, percepatan ekosistem logistik/pelabuhan, dan insentif pendalaman TKDN bernilai tambah; 2) Jalankan penyelarasan standar bahan bakar, regulasi keselamatan, dan peta jalan elektrifikasi bertahap; 3) Koreksi jika muncul risiko menetapkan target regulasi ambisius tanpa kesiapan infrastruktur bahan bakar, uji tipe, dan masa transisi industri.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Rekomendasi Kebijakan Teknis untuk Daya Saing Nasional</em>; 2) Jalankan penyelarasan standar bahan bakar, regulasi keselamatan, dan peta jalan elektrifikasi bertahap; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Pendalaman TKDN yang dibarengi efisiensi biaya logistik pelabuhan dan kepastian standar bahan bakar Euro 4/5 menciptakan iklim investasi yang sehat bagi prinsipal dan pemasok lokal. <strong>Latihan 19E:</strong> Bandingkan kondisi normal versus musim hujan/ekstrem terhadap batas target pada kontribusi disiplin teknik mesin terhadap perumusan kebijakan industri berbasis bukti.</p>
+<p>Pendalaman TKDN yang dibarengi efisiensi biaya logistik pelabuhan dan kepastian standar bahan bakar Euro 4/5 menciptakan iklim investasi yang sehat bagi prinsipal dan pemasok lokal. <strong>Latihan 19E:</strong> Evaluasi dampak kebijakan penegakan <em>Zero ODOL</em> terhadap estimasi biaya logistik per ton-km bila muatan truk diturunkan dari 12 ton menjadi 8 ton pada jarak tempuh 200 km.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Rekomendasi Kebijakan Teknis untuk Daya Saing Nasional</em> (Bab 19E); prasyarat pada Bab 19D (Membangun Ekosistem SDM Teknis dan Budaya Keselamatan), lanjutan pada Bab 20.</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 19D (Membangun Ekosistem SDM Teknis dan Budaya Keselamatan) → Bab 19E → Bab 20. Sumber: UU RI No. 22 Tahun 2009 tentang Lalu Lintas dan Angkutan Jalan (Pasal 49, 50, 52, 169, 277) (bag. 19.5).</p>
+<p>Bab 19D (Membangun Ekosistem SDM Teknis dan Budaya Keselamatan) → Bab 19E → Bab 20. Sumber: UU RI No. 22 Tahun 2009 tentang Lalu Lintas dan Angkutan Jalan (Pasal 49, 50, 52, 169, 277).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari menetapkan target regulasi ambisius tanpa kesiapan infrastruktur bahan bakar, uji tipe, dan masa transisi industri.</p>
@@ -3426,16 +3426,16 @@
 <p>Benang merah antara keandalan, produktivitas, biaya per satuan output, keselamatan, dan kepatuhan regulasi.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Tetapkan parameter dasar (benang merah antara keandalan, produktivitas, biaya per satuan output, keselamatan, dan kepatuhan regulasi); 2) Susun ringkasan hubungan input–proses–output untuk tiap segmen studi kasus dalam buku ini; 3) Cek kesesuaian terhadap evaluasi menyeluruh performa bisnis otomotif dan alat berat di Indonesia.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Matriks Sintesis Lintas Bab dan Keterpaduan Indikator</em>; 2) Jalankan ringkasan hubungan input–proses–output untuk tiap segmen studi kasus dalam buku ini; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Ketersediaan armada (PA) di Bab 4, <em>Match Factor</em> di Bab 6, produktivitas <em>excavator</em> di Bab 8, biaya O&O di Bab 10, dan batas beban gandar PP No. 55/2012 di Bab 11 membentuk satu kesatuan keputusan operasi. <strong>Latihan 20A:</strong> Uji sensitivitas +10% pada variabel <em>benang merah antara keandalan</em> untuk menilai dampaknya terhadap evaluasi menyeluruh performa bisnis otomotif dan alat berat di Indonesia.</p>
+<p>Ketersediaan armada (PA) di Bab 4, <em>Match Factor</em> di Bab 6, produktivitas <em>excavator</em> di Bab 8, biaya O&O di Bab 10, dan batas beban gandar PP No. 55/2012 di Bab 11 membentuk satu kesatuan keputusan operasi. <strong>Latihan 20A:</strong> Jika biaya O&O turun Rp50.000/jam dari Rp1.092.200/jam menjadi Rp1.042.200/jam pada produktivitas 97,2 BCM/jam, hitung penghematan biaya penggalian per BCM.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Matriks Sintesis Lintas Bab dan Keterpaduan Indikator</em> (Bab 20A); prasyarat pada Bab 19, lanjutan pada Bab 20B (Kompilasi Pustaka Primer, Standar, dan Regulasi Terverifikasi).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 19 → Bab 20A → Bab 20B (Kompilasi Pustaka Primer, Standar, dan Regulasi Terverifikasi). Sumber: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5 (bag. 20.1).</p>
+<p>Bab 19 → Bab 20A → Bab 20B (Kompilasi Pustaka Primer, Standar, dan Regulasi Terverifikasi). Sumber: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari mempelajari masing-masing topik sebagai silo terpisah tanpa melihat keterkaitan antar-indikator.</p>
@@ -3459,16 +3459,16 @@
 <p>Buku teks Peurifoy et al. (2024), Hartman & Mutmansky (2002), Caterpillar Performance Handbook (2022), serta regulasi RI.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Kumpulkan data lapangan terkait buku teks Peurifoy et al. (2024), Hartman & Mutmansky (2002), Caterpillar Performance Handbook (2022), serta regulasi RI; 2) Jalankan verifikasi silang kesesuaian edisi dan status keberlakuan tiap peraturan sebelum dikutip dalam dokumen kerja; 3) Koreksi jika muncul risiko mengutip regulasi yang telah dicabut atau menggunakan edisi buku teks lama tanpa memeriksa pembaruan.</p>
+<p>1) Inventarisasi pustaka primer, standar, dan regulasi RI yang dikutip; 2) Verifikasi edisi terbaru serta status pencabutan peraturan di JDIH resmi; 3) Petakan tiap rujukan ke bab yang relevan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Pustaka inti mencakup Peurifoy et al. (2024, ISBN 978-1-264-27872-5), Hartman & Mutmansky (2002, ISBN 978-0-471-34851-1), Caterpillar Performance Handbook ed. 50 (SEBD0351-50), UU No. 22/2009, PP No. 55/2012, Kepmen ESDM 1827 K/30/MEM/2018, dan Kepdirjen Minerba 185.K/37.04/DJB/2019. <strong>Latihan 20B:</strong> Bandingkan kondisi normal versus musim hujan/ekstrem terhadap batas target pada validitas akademik dan kepatuhan teknis seluruh isi buku.</p>
+<p>Pustaka inti mencakup Peurifoy et al. (2024, ISBN 978-1-264-27872-5), Hartman & Mutmansky (2002, ISBN 978-0-471-34851-1), Caterpillar Performance Handbook ed. 50 (SEBD0351-50), UU No. 22/2009, PP No. 55/2012, Kepmen ESDM 1827 K/30/MEM/2018, dan Kepdirjen Minerba 185.K/37.04/DJB/2019. <strong>Latihan 20B:</strong> Lakukan audit silang atas 3 regulasi utama buku ini (UU No. 22/2009, PP No. 55/2012, dan Kepmen ESDM 1827/2018) untuk memastikan nomor pasal dan status keberlakuannya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Kompilasi Pustaka Primer, Standar, dan Regulasi Terverifikasi</em> (Bab 20B); prasyarat pada Bab 20A (Matriks Sintesis Lintas Bab dan Keterpaduan Indikator), lanjutan pada Bab 20C (Keterbatasan Kajian dan Batas Disiplin Terkait).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 20A (Matriks Sintesis Lintas Bab dan Keterpaduan Indikator) → Bab 20B → Bab 20C (Keterbatasan Kajian dan Batas Disiplin Terkait). Sumber: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5 (bag. 20.2).</p>
+<p>Bab 20A (Matriks Sintesis Lintas Bab dan Keterpaduan Indikator) → Bab 20B → Bab 20C (Keterbatasan Kajian dan Batas Disiplin Terkait). Sumber: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari mengutip regulasi yang telah dicabut atau menggunakan edisi buku teks lama tanpa memeriksa pembaruan.</p>
@@ -3492,16 +3492,16 @@
 <p>Batas terhadap FMEA komponen mikro, homologasi hukum administratif penuh, dan teori ekonomi makro global.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Petakan batasan teknis pada menjaga fokus tajam buku pada operasi armada, purnajual, dan konteks industri Indonesia; 2) Hitung/analisis lewat arahan referensi lanjutan menuju rumpun Analisis Kegagalan Mesin, Manajemen Perawatan, dan Teknik Industri; 3) Dokumentasikan tindak lanjut Keterbatasan Kajian dan Batas Disiplin Terkait.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Keterbatasan Kajian dan Batas Disiplin Terkait</em>; 2) Jalankan arahan referensi lanjutan menuju rumpun Analisis Kegagalan Mesin, Manajemen Perawatan, dan Teknik Industri; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Perhitungan kelelahan logam rangka karoseri atau kegagalan <em>bearing</em> transmisi dibahas lebih dalam pada rumpun Analisis Kegagalan Mesin dan FMEA di cabang ini. <strong>Latihan 20C:</strong> Rancang satu tindakan mitigasi prioritas pada kasus <em>Keterbatasan Kajian dan Batas Disiplin Terkait</em> beserta kriteria keberhasilannya.</p>
+<p>Perhitungan kelelahan logam rangka karoseri atau kegagalan <em>bearing</em> transmisi dibahas lebih dalam pada rumpun Analisis Kegagalan Mesin dan FMEA di cabang ini. <strong>Latihan 20C:</strong> Susun satu skenario perbandingan kondisi normal versus kondisi kendala operasional untuk topik <em>Keterbatasan Kajian dan Batas Disiplin Terkait</em> dan tentukan metrik pembandingnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Keterbatasan Kajian dan Batas Disiplin Terkait</em> (Bab 20C); prasyarat pada Bab 20B (Kompilasi Pustaka Primer, Standar, dan Regulasi Terverifikasi), lanjutan pada Bab 20D (Daftar Periksa Audit Mandiri untuk Praktisi Armada dan ATPM).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 20B (Kompilasi Pustaka Primer, Standar, dan Regulasi Terverifikasi) → Bab 20C → Bab 20D (Daftar Periksa Audit Mandiri untuk Praktisi Armada dan ATPM). Sumber: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5 (bag. 20.3).</p>
+<p>Bab 20B (Kompilasi Pustaka Primer, Standar, dan Regulasi Terverifikasi) → Bab 20C → Bab 20D (Daftar Periksa Audit Mandiri untuk Praktisi Armada dan ATPM). Sumber: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari mengharapkan satu buku studi kasus operasi mencakup seluruh teori desain mesin dan hukum administrasi negara.</p>
@@ -3525,16 +3525,16 @@
 <p>Cek kesiapan kapasitas bengkel, stok suku cadang <em>vital</em>, KPI ketersediaan, perawatan jalan, dan kepatuhan karoseri.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Audit kondisi awal (cek kesiapan kapasitas bengkel, stok suku cadang <em>vital</em>, KPI ketersediaan, perawatan jalan, dan kepatuhan karoseri); 2) Terapkan penilaian cepat skor kepatuhan dalam skala prioritas tindakan jangka pendek (30 hari) dan menengah (90 hari); 3) Bandingkan keluaran dengan target penerapan langsung pembelajaran buku ke lingkungan kerja nyata.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Daftar Periksa Audit Mandiri untuk Praktisi Armada dan ATPM</em>; 2) Jalankan penilaian cepat skor kepatuhan dalam skala prioritas tindakan jangka pendek (30 hari) dan menengah (90 hari); 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Tim operasi dapat mengaudit lima titik kritis sekaligus: akurasi pencatatan SMU/waktu, kepatuhan PM, nilai MF lapangan, disiplin batas beban gandar, serta kesiapan keselamatan operasi SMKP. <strong>Latihan 20D:</strong> Susun skenario beban puncak lapangan dan evaluasi perubahan metrik utama <em>Daftar Periksa Audit Mandiri untuk Praktisi Armada dan ATPM</em>.</p>
+<p>Tim operasi dapat mengaudit lima titik kritis sekaligus: akurasi pencatatan SMU/waktu, kepatuhan PM, nilai MF lapangan, disiplin batas beban gandar, serta kesiapan keselamatan operasi SMKP. <strong>Latihan 20D:</strong> Identifikasi satu kesalahan penerapan umum pada <em>Daftar Periksa Audit Mandiri untuk Praktisi Armada dan ATPM</em> dan rancang daftar periksa verifikasi singkat untuk mencegahnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Daftar Periksa Audit Mandiri untuk Praktisi Armada dan ATPM</em> (Bab 20D); prasyarat pada Bab 20C (Keterbatasan Kajian dan Batas Disiplin Terkait), lanjutan pada Bab 20E (Arah Studi Kasus Lanjutan: Otonomi, Digital Twin, dan Ekonomi Sirkular).</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 20C (Keterbatasan Kajian dan Batas Disiplin Terkait) → Bab 20D → Bab 20E (Arah Studi Kasus Lanjutan: Otonomi, Digital Twin, dan Ekonomi Sirkular). Sumber: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5 (bag. 20.4).</p>
+<p>Bab 20C (Keterbatasan Kajian dan Batas Disiplin Terkait) → Bab 20D → Bab 20E (Arah Studi Kasus Lanjutan: Otonomi, Digital Twin, dan Ekonomi Sirkular). Sumber: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari membaca indikator kinerja secara pasif tanpa tindak lanjut jadwal perbaikan dan penanggung jawab jelas.</p>
@@ -3558,16 +3558,16 @@
 <p>Truk tambang otonom, <em>digital twin</em> armada, daur ulang baterai listrik, dan <em>remanufacturing</em> berskala besar.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>1) Validasi satuan dan definisi truk tambang otonom, <em>digital twin</em> armada, daur ulang baterai listrik, dan <em>remanufacturing</em> berskala besar; 2) Kerjakan pemetaan kesiapan infrastruktur dan kompetensi lokal yang perlu disiapkan sejak sekarang; 3) Tinjau ulang deviasi akibat menganggap arsitektur operasi armada hari ini bersifat statis tanpa menyiapkan strategi transisi teknologi.</p>
+<p>1) Siapkan data dan asumsi teknis untuk <em>Arah Studi Kasus Lanjutan: Otonomi, Digital Twin, dan Ekonomi Sirkular</em>; 2) Jalankan pemetaan kesiapan infrastruktur dan kompetensi lokal yang perlu disiapkan sejak sekarang; 3) Verifikasi hasil terhadap batas desain, efisiensi, atau kepatuhan yang ditargetkan.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Pengembangan <em>remanufacturing</em> komponen alat berat dan pengelolaan akhir masa pakai baterai kendaraan listrik membuka peluang studi kasus teknik mesin baru di Indonesia pada dekade mendatang. <strong>Latihan 20E:</strong> Identifikasi 1 anomali data dari truk tambang otonom dan hitung ulang indikator koreksinya.</p>
+<p>Pengembangan <em>remanufacturing</em> komponen alat berat dan pengelolaan akhir masa pakai baterai kendaraan listrik membuka peluang studi kasus teknik mesin baru di Indonesia pada dekade mendatang. <strong>Latihan 20E:</strong> Jelaskan satu parameter kunci pada <em>Arah Studi Kasus Lanjutan: Otonomi, Digital Twin, dan Ekonomi Sirkular</em> yang paling sensitif mengubah kinerja operasional di lapangan beserta alasan teknisnya.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Khusus <em>Arah Studi Kasus Lanjutan: Otonomi, Digital Twin, dan Ekonomi Sirkular</em> (Bab 20E); prasyarat pada Bab 20D (Daftar Periksa Audit Mandiri untuk Praktisi Armada dan ATPM), lanjutan pada implementasi lapangan dan buku lanjutan.</p>
 
 <h4>Keterkaitan</h4>
-<p>Bab 20D (Daftar Periksa Audit Mandiri untuk Praktisi Armada dan ATPM) → Bab 20E → implementasi lapangan dan buku lanjutan. Sumber: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5 (bag. 20.5).</p>
+<p>Bab 20D (Daftar Periksa Audit Mandiri untuk Praktisi Armada dan ATPM) → Bab 20E → implementasi lapangan dan buku lanjutan. Sumber: Peurifoy et al. (2024), Construction Planning, Equipment, and Methods, ed. ke-10, ISBN 978-1-264-27872-5.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hindari menganggap arsitektur operasi armada hari ini bersifat statis tanpa menyiapkan strategi transisi teknologi.</p>
