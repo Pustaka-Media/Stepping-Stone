@@ -430,6 +430,31 @@
 <h4>Batas Cakupan</h4><p>Rasio tidak mengukur seluruh nilai, tidak membuktikan sebab-akibat, dan tidak boleh menjadi satu-satunya dasar pemilihan proyek. Hindari membandingkan pengurangan risiko yang memakai skala berbeda; tampilkan ketidakpastian, risiko sisa, serta kewajiban keselamatan dan hukum secara terpisah.</p>
 <h4>Keterkaitan</h4><p>Pemeringkatan portofolio menerjemahkan risiko, peluang, kriteria kekritisan, dan SAMP menjadi calon keputusan investasi; penetapan akhir tetap mengikuti tata kelola serta kendala sumber daya. ISO 55002:2018 memberi panduan tentang pengambilan keputusan dan hubungan rencana dengan nilai [S3], sementara PAS 55-1:2008 dapat dipahami sebagai rujukan historis pendahulu, bukan dasar klaim kesesuaian ISO 55001:2024 [S4].</p>
 </details>
+
+<details>
+<summary><h3>F. Dokumentasi dan Tinjauan Efektivitas Rencana Perubahan Strategis (Klausul 6.3)</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini melengkapi Bab 6 dengan prosedur terdokumentasi untuk meninjau efektivitas rencana perubahan sebelum perubahan tersebut dikunci dalam SAMP maupun anggaran tahunan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Memastikan setiap perubahan pada sistem manajemen aset atau portofolio aset kritis memiliki bukti tinjauan risiko, alokasi sumber daya, dan verifikasi pascaimplementasi sesuai Klausul 6.3 [S2] [S3].</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Pemeriksaan keterlacakan tujuan perubahan terhadap risiko (6.1.2), peluang (6.1.3), dan sasaran SAMP (6.2.1).</li>
+<li>Verifikasi kesiapan dokumen, kompetensi personel, serta dampak sementara terhadap kinerja aset selama masa transisi.</li>
+<li>Evaluasi penutupan pascaperubahan untuk memastikan manfaat yang direncanakan benar-benar tercapai tanpa memicu risiko baru.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p><strong>Rasio efektivitas perubahan</strong> dinyatakan sebagai <em>E</em><sub>per</sub> = (<em>N</em><sub>tujuan tercapai</sub> / <em>N</em><sub>perubahan aktif</sub>) × 100%, dengan <em>N</em><sub>tujuan tercapai</sub> adalah jumlah perubahan terencana yang lulus evaluasi pascaimplementasi tanpa ketidaksesuaian baru.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Langkah tinjauan Klausul 6.3: (1) catat setiap perubahan signifikan pada log perubahan; (2) tetapkan kriteria keberhasilan dan tenggat verifikasi; (3) periksa kesesuaian pelaksanaan di lapangan; (4) hitung <em>E</em><sub>per</sub> per semester; dan (5) jadwalkan tindakan korektif bila <em>E</em><sub>per</sub> di bawah 85,0%.</p>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Sepanjang satu semester, unit manajemen aset melaksanakan 10 perubahan terencana pada prosedur pemeliharaan dan registri aset. Hasil tinjauan pascaimplementasi menunjukkan 9 perubahan memenuhi kriteria keberhasilan tanpa risiko baru, sedangkan 1 perubahan memerlukan revisi tambahan. Nilai <em>E</em><sub>per</sub> = (9 / 10) × 100% = 90,0%, melampaui target 85,0%.</p>
+<p><strong>Latihan:</strong> Pada semester berikutnya, 16 dari 20 perubahan terencana dinyatakan berhasil penuh pada tinjauan pascaimplementasi. Hitung <em>E</em><sub>per</sub> dan evaluasi terhadap target 85,0%. <strong>Kunci:</strong> <em>E</em><sub>per</sub> = (16 / 20) × 100% = 80,0%; belum mencapai target 85,0% (kurang 5,0 poin persentase).</p>
+<h4>Batas Cakupan</h4>
+<p>Membahas tata kelola tinjauan perubahan tingkat sistem ISO 55001:2024. Tidak membahas manajemen perubahan teknis rekayasa proses (<em>Management of Change</em>/MOC kimia) secara terperinci.</p>
+<h4>Keterkaitan</h4>
+<p>Melengkapi perencanaan risiko dan peluang pada Bab 6/A–E serta menjadi masukan langsung bagi pengendalian operasi dan perubahan pada Bab 11/F.</p>
+</details>
 </details>
 
 <details>
@@ -780,6 +805,31 @@
 <h4>Batas Cakupan</h4><p>Perhitungan pengembalian sederhana tidak menghitung nilai waktu uang, biaya siklus hidup menyeluruh, risiko, atau dampak nonfinansial, sehingga tidak cukup untuk memilih investasi atau menerima aset. Ketentuan lingkungan, keselamatan, pajak, kepemilikan, penghapusan data, dan pembuangan harus ditentukan berdasarkan hukum serta prosedur organisasi yang berlaku.</p>
 <h4>Keterkaitan</h4><p>Kriteria serah terima menerapkan perencanaan operasi dan kendali perubahan, serta memerlukan bukti dari pemasok, kontraktor, pengujian, data aset, dan kompetensi personel. Pelepasan memberikan masukan bagi portofolio, risiko, pembelajaran, sasaran, dan pembaruan SAMP; keputusan keduanya perlu konsisten dengan kebutuhan layanan dan kerangka pengambilan keputusan organisasi.</p>
 </details>
+
+<details>
+<summary><h3>F. Serah Terima Perubahan Operasional dan Pembaruan Instruksi Kerja (Klausul 8.2)</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini melengkapi Bab 11 dengan memastikan setiap perubahan di lapangan diikuti pembaruan instruksi kerja, data CMMS, dan pengarahan operator sebelum operasi normal dilanjutkan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Mengendalikan serah terima perubahan operasional agar tidak terjadi kesenjangan antara kondisi fisik aset aktual dan dokumentasi kerja yang berlaku sesuai Klausul 8.2 [S2] [S3].</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Daftar periksa wajib serah terima: pembaruan SOP/instruksi kerja, penyesuaian daftar suku cadang kritis, dan verifikasi gambar teknis terbaru.</li>
+<li>Pengarahan singkat (<em>toolbox briefing</em>) bagi operator dan teknisi lintas gilir kerja sebelum aset dioperasikan kembali.</li>
+<li>Pencegahan penggunaan dokumen kedaluwarsa di area kerja melalui pengendalian revisi terpusat.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p><strong>Tingkat kelengkapan serah terima</strong> dinyatakan sebagai <em>K</em><sub>st</sub> = (<em>I</em><sub>selesai</sub> / <em>I</em><sub>wajib</sub>) × 100%, dengan <em>I</em><sub>selesai</sub> adalah jumlah item wajib serah terima yang telah diverifikasi tuntas dan <em>I</em><sub>wajib</sub> adalah total item pada formulir perubahan operasional.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Prosedur serah terima: (1) tetapkan daftar item wajib <em>I</em><sub>wajib</sub> sesuai tingkat risiko perubahan; (2) periksa bukti pembaruan dokumen dan pelatihan operator; (3) hitung <em>K</em><sub>st</sub>; dan (4) beri izin operasi normal hanya bila <em>K</em><sub>st</sub> = 100,0% (atau disertai persetujuan mitigasi sementara tertulis dari pimpinan operasi).</p>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Setelah modifikasi jalur bypass pompa, terdapat 12 item wajib serah terima perubahan operasional. Sebelum uji jalan akhir, 11 item telah tuntas sedangkan 1 item (pembaruan label katup di lapangan) belum selesai. Kelengkapan serah terima adalah <em>K</em><sub>st</sub> = (11 / 12) × 100% = 91,7%, sehingga tim memasang label katup terlebih dahulu hingga mencapai 100,0%.</p>
+<p><strong>Latihan:</strong> Apabila pada perubahan lain terdapat 15 item wajib dan 12 item sudah terverifikasi tuntas, hitung <em>K</em><sub>st</sub> dan tentukan kelayakan serah terima penuh. <strong>Kunci:</strong> <em>K</em><sub>st</sub> = (12 / 15) × 100% = 80,0%; belum memenuhi syarat serah terima penuh 100,0% (kurang 3 item).</p>
+<h4>Batas Cakupan</h4>
+<p>Fokus pada pengendalian serah terima dokumen dan kesiapan operasi. Tidak mencakup prosedur keselamatan listrik <em>Lockout/Tagout</em> (LOTO) detail (cakupan seri K3).</p>
+<h4>Keterkaitan</h4>
+<p>Berpijak pada pengendalian perubahan strategis Bab 6/F dan memastikan akurasi rekaman untuk evaluasi kinerja serta audit internal pada Bab 13–14.</p>
+</details>
 </details>
 
 <details>
@@ -820,8 +870,8 @@
 <h4>Poin bahasan</h4><p>Kriteria dapat mencakup biaya siklus hidup, risiko keselamatan atau layanan, kinerja, kemampuan pelaksanaan, dan dampak lingkungan; pilih kriteria yang benar-benar membedakan opsi. Tetapkan bobot berdasarkan prioritas yang disepakati, gunakan skala skor dengan arah yang jelas, dan dokumentasikan dasar skor, sumber data, penilai, serta konflik kepentingan.</p>
 <h4>Definisi &amp; notasi</h4><p><em>w</em><sub>i</sub> adalah bobot kriteria ke-<em>i</em>, dengan jumlah bobot sama dengan 1; <em>s</em><sub>ij</sub> adalah skor opsi <em>j</em> pada kriteria <em>i</em>. Skor gabungan <em>S</em><sub>j</sub> merupakan nilai komparatif berbobot dan tidak boleh ditafsirkan sebagai probabilitas keberhasilan atau pengganti kendala wajib.</p>
 <h4>Rumus &amp; prosedur</h4><p>Gunakan <em>S</em><sub>j</sub> = ∑<sub>i</sub><em>w</em><sub>i</sub><em>s</em><sub>ij</sub>; samakan skala skor, lalu hitung tiap opsi. Terapkan terlebih dahulu persyaratan wajib seperti batas keselamatan, hukum, dan kinerja minimum; setelah itu lakukan uji kewajaran bobot dan skor, termasuk perubahan peringkat ketika asumsi penilaian berubah.</p>
-<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Bobot biaya, risiko, dan kinerja berturut-turut 0,40; 0,35; dan 0,25. Opsi perbaikan mendapat skor 4, 3, 5 sehingga nilainya 0,40×4 + 0,35×3 + 0,25×5 = 3,90; opsi penggantian mendapat 3, 5, 4 sehingga nilainya 0,40×3 + 0,35×5 + 0,25×4 = 3,95, maka penggantian unggul tipis pada model ini. <strong>Latihan:</strong> Dengan bobot sama, opsi X memiliki skor 2, 4, 3 dan opsi Y memiliki skor 3, 3, 4; mana yang unggul? <strong>Kunci:</strong> X = 9/3 = 3,00 dan Y = 10/3 = 3,33, sehingga Y unggul.</p>
-<h4>Batas Cakupan</h4><p>Penjumlahan berbobot mengasumsikan skor dan bobot dapat dibandingkan secara bermakna serta memungkinkan kompensasi antarkriteria. Jangan biarkan skor tinggi pada biaya mengimbangi pelanggaran persyaratan keselamatan atau kewajiban hukum; gunakan ambang wajib sebelum agregasi.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Bobot biaya, risiko, dan kinerja berturut-turut 0,40; 0,35; dan 0,25. Opsi perbaikan mendapat skor 4, 3, 5 sehingga nilainya 0,40×4 + 0,35×3 + 0,25×5 = 3,90; opsi penggantian mendapat 3, 5, 4 sehingga nilainya 0,40×3 + 0,35×5 + 0,25×4 = 3,95, maka penggantian unggul tipis pada model ini. <strong>Latihan:</strong> Dengan bobot ketiga kriteria sama rata (masing-masing 1/3), opsi X memiliki skor 2, 4, 3 dan opsi Y memiliki skor 3, 3, 4; mana yang unggul? <strong>Kunci:</strong> X = 9/3 = 3,00 dan Y = 10/3 = 3,33, sehingga Y unggul.</p>
+<h4>Batas Cakupan</h4><p>Penjumlahan berbobot mengasumsikan skor dan bobot dapat dibandingkan secara bermakna serta memungkinkan kompensasi antarkriteria. Jangan biarkan skor tinggi pada biaya mengimbangi pelanggaran persyaratan keselamatan atau kewajiban hukum; gunakan ambang wajib sebelum agregasi. Untuk pemodelan <em>Life Cycle Cost</em> (LCC) dan optimasi umur ekonomis secara penuh, rujuk Buku 43.</p>
 <h4>Keterkaitan</h4><p>Biaya dapat bersumber dari NPV Subbab B, sedangkan rentang ketidakpastian bobot dan skor diuji melalui sensitivitas Subbab D. Kerangka keputusan dan risiko dalam ISO 55001:2024 [S2] membantu organisasi mendokumentasikan dasar pilihan dan tata kelolanya.</p>
 </details>
 
@@ -1062,7 +1112,7 @@
 <li>Penyelarasan ambang peringatan dini dengan anggaran pemeliharaan dan kerangka pengambilan keputusan (Klausul 4.5).</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p><strong>Tindakan prediktif</strong> adalah proses proaktif untuk mengidentifikasi potensi kegagalan pada aset atau sistem manajemen aset dan melakukan intervensi sebelum kegagalan fungsional terjadi [S2]. Laju degradasi linier sederhana dihitung sebagai <em>v</em><sub>d</sub> = (<em>X</em><sub>2</sub> − <em>X</em><sub>1</sub>) / Δ<em>t</em>, sehingga estimasi sisa waktu menuju ambang kritis <em>X</em><sub>kritis</sub> adalah <em>t</em><sub>sisa</sub> = (<em>X</em><sub>kritis</sub> − <em>X</em><sub>2</sub>) / <em>v</em><sub>d</sub>.</p>
+<p><strong>Tindakan prediktif</strong> adalah proses proaktif untuk mengidentifikasi potensi kegagalan pada aset atau sistem manajemen aset dan melakukan intervensi sebelum kegagalan fungsional terjadi [S2]. Laju degradasi linier sederhana dihitung sebagai <em>v</em><sub>d</sub> = |<em>X</em><sub>2</sub> − <em>X</em><sub>1</sub>| / Δ<em>t</em> (untuk parameter yang menurun seperti ketebalan dinding digunakan <em>X</em><sub>1</sub> − <em>X</em><sub>2</sub>), sehingga estimasi sisa waktu menuju ambang kritis <em>X</em><sub>kritis</sub> adalah <em>t</em><sub>sisa</sub> = |<em>X</em><sub>kritis</sub> − <em>X</em><sub>2</sub>| / <em>v</em><sub>d</sub>.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Prosedur implementasi Klausul 10.3: (1) tetapkan parameter kinerja atau kondisi kritis beserta batas <em>X</em><sub>kritis</sub>; (2) pantau nilai aktual pada selang waktu Δ<em>t</em>; (3) hitung laju degradasi <em>v</em><sub>d</sub> dan estimasi <em>t</em><sub>sisa</sub>; (4) jadwalkan intervensi terencana sebelum <em>t</em><sub>sisa</sub> habis dengan menyertakan margin waktu pengadaan; dan (5) tinjau efektivitas proses prediktif secara berkala.</p>
 <h4>Contoh &amp; latihan</h4>
