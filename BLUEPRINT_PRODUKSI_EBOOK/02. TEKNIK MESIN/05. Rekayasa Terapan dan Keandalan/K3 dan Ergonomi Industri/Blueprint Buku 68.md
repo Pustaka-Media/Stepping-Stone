@@ -7,10 +7,12 @@
 <details>
 <summary><h2>Bab 1: Peta Konsep Ergonomi Kognitif dan Sistem Sosioteknis Industri</h2></summary>
 
-<p><em>Konteks bab:</em> Bab pembuka ini memetakan peran manusia sebagai pengolah informasi di lantai pabrik dan ruang kendali, serta menempatkan buku ini di cabang K3 dan Ergonomi Industri.</p>
+<p><strong>Catatan:</strong> Bab pembuka ini memetakan peran manusia sebagai pengolah informasi di lantai pabrik dan ruang kendali, serta menempatkan buku ini di cabang K3 dan Ergonomi Industri.</p>
 
   <details>
   <summary><h3>A. Ruang lingkup ergonomi kognitif dibanding ergonomi fisik</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 1A berfokus pada ruang lingkup ergonomi kognitif dibanding ergonomi fisik sebagai bagian operasional dari kerangka Bab 1, menghubungkan konsep prasyarat fisika dan statistika dasar menuju penerapan pada Bab 1B (Model pengolahan informasi manusia dalam ruang kendali).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -30,7 +32,7 @@
   <p>Contoh: operator mesin CNC mengeluhkan kesalahan pemasukan nilai offset pada giliran malam. Meski tombol nyaman dijangkau secara fisik, akar masalah mencakup kontras layar rendah dan tekanan waktu pergantian perkakas. Latihan: klasifikasikan lima insiden ruang kendali ke domain fisik, kognitif, atau gabungan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 1A membatasi bahasan secara khusus pada <em>Ruang lingkup ergonomi kognitif dibanding ergonomi fisik</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada prasyarat fisika dan statistika dasar, sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 1B (Model pengolahan informasi manusia dalam ruang kendali); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjadi fondasi seluruh bab berikutnya; merujuk pada ISO 10075-1:2017 (prinsip umum &amp; definisi beban kerja mental), ISO 10075-2 (prinsip desain), dan ISO 10075-3 (pengukuran) dan Wickens, Helton, Hollands, &amp; Banbury (2022), <em>Engineering Psychology and Human Performance</em>, ed. ke-5, Routledge, ISBN 978-1-032-01173-8.</p>
@@ -42,6 +44,8 @@
 
   <details>
   <summary><h3>B. Model pengolahan informasi manusia dalam ruang kendali</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 1B berfokus pada model pengolahan informasi manusia dalam ruang kendali sebagai bagian operasional dari kerangka Bab 1, menghubungkan konsep Bab 1A (Ruang lingkup ergonomi kognitif dibanding ergonomi fisik) menuju penerapan pada Bab 1C (Perspektif sistem sosioteknis dan interaksi manusia-mesin).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -61,7 +65,7 @@
   <p>Contoh: saat suhu reaktor melonjak, operator membutuhkan 0,4 s untuk melihat alarm, 1,8 s untuk membaca grafik tren dan memutuskan membuka katup pendingin, serta 0,8 s untuk mengklik kontrol; total waktu respons awal $T_r = 3{,}0\,\mathrm{s}$. Latihan: petakan alur informasi pada prosedur penghentian darurat pompa sentrifugal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 1B membatasi bahasan secara khusus pada <em>Model pengolahan informasi manusia dalam ruang kendali</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 1A (Ruang lingkup ergonomi kognitif dibanding ergonomi fisik), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 1C (Perspektif sistem sosioteknis dan interaksi manusia-mesin); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Dasar bagi Bab 2 (perhatian &amp; memori), Bab 6 (deteksi sinyal), dan Bab 12 (keputusan); rujukan Wickens, Helton, Hollands, &amp; Banbury (2022), <em>Engineering Psychology and Human Performance</em>, ed. ke-5, Routledge, ISBN 978-1-032-01173-8.</p>
@@ -73,6 +77,8 @@
 
   <details>
   <summary><h3>C. Perspektif sistem sosioteknis dan interaksi manusia-mesin</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 1C berfokus pada perspektif sistem sosioteknis dan interaksi manusia-mesin sebagai bagian operasional dari kerangka Bab 1, menghubungkan konsep Bab 1B (Model pengolahan informasi manusia dalam ruang kendali) menuju penerapan pada Bab 1D (Peran buku dalam ekosistem K3 dan rekayasa keandalan).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -92,7 +98,7 @@
   <p>Contoh: kesalahan pencatatan batch kimia terulang pada tiga operator berbeda di akhir shift. Evaluasi sistem menemukan formulir manual ganda dan pencahayaan ruang kendali redup. Latihan: susun diagram empat lapis untuk satu kasus keterlambatan respons alarm di instalasi utilitas.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 1C membatasi bahasan secara khusus pada <em>Perspektif sistem sosioteknis dan interaksi manusia-mesin</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 1B (Model pengolahan informasi manusia dalam ruang kendali), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 1D (Peran buku dalam ekosistem K3 dan rekayasa keandalan); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Berhubungan langsung dengan model Reason di Bab 4–5 dan ergonomi antarmuka di Bab 11; rujukan Reason (1990), <em>Human Error</em>, Cambridge University Press, ISBN 978-0-521-31419-0.</p>
@@ -104,6 +110,8 @@
 
   <details>
   <summary><h3>D. Peran buku dalam ekosistem K3 dan rekayasa keandalan</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 1D berfokus pada peran buku dalam ekosistem k3 dan rekayasa keandalan sebagai bagian operasional dari kerangka Bab 1, menghubungkan konsep Bab 1C (Perspektif sistem sosioteknis dan interaksi manusia-mesin) menuju penerapan pada Bab 1E (Konsep dasar kinerja optimal dan kurva beban-performa).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -123,7 +131,7 @@
   <p>Contoh: pada analisis risiko penggantian filter bertekanan, tinjauan ergonomi kognitif menemukan prosedur mengandalkan hafalan urutan penutupan lima katup. Penambahan penandaan urutan fisik menurunkan risiko salah langkah. Latihan: hubungkan dua tugas pemeliharaan kritis di pabrik dengan risiko kognitif dominan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 1D membatasi bahasan secara khusus pada <em>Peran buku dalam ekosistem K3 dan rekayasa keandalan</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 1C (Perspektif sistem sosioteknis dan interaksi manusia-mesin), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 1E (Konsep dasar kinerja optimal dan kurva beban-performa); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Menyambung cabang Analisis Kegagalan Mesin dan FMEA pada rumpun yang sama; merujuk pada Wickens, Helton, Hollands, &amp; Banbury (2022), <em>Engineering Psychology and Human Performance</em>, ed. ke-5, Routledge, ISBN 978-1-032-01173-8 dan ISO 11064 seri (desain ergonomi pusat kendali, Bagian 1–7, termasuk Bagian 4:2013).</p>
@@ -135,6 +143,8 @@
 
   <details>
   <summary><h3>E. Konsep dasar kinerja optimal dan kurva beban-performa</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 1E berfokus pada konsep dasar kinerja optimal dan kurva beban-performa sebagai bagian operasional dari kerangka Bab 1, menghubungkan konsep Bab 1D (Peran buku dalam ekosistem K3 dan rekayasa keandalan) menuju penerapan pada Bab 2.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -154,10 +164,10 @@
   <p>Contoh: pada operasi kilang normal, operator hanya menghadapi sedikit sinyal selama berjam-jam sehingga rawan kantuk (<em>underload</em>). Saat gangguan pasokan uap terjadi, 40 alarm muncul serentak sehingga memicu <em>overload</em>. Latihan: petakan tiga fase produksi yang masing-masing rawan <em>underload</em> atau <em>overload</em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 1E membatasi bahasan secara khusus pada <em>Konsep dasar kinerja optimal dan kurva beban-performa</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 1D (Peran buku dalam ekosistem K3 dan rekayasa keandalan), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 2; analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Membuka pembahasan beban kerja mental pada Bab 2–3 serta penurunan kewaspadaan di Bab 7; rujukan ISO 10075-1:2017 (prinsip umum &amp; definisi beban kerja mental), ISO 10075-2 (prinsip desain), dan ISO 10075-3 (pengukuran).</p>
+  <p>Membuka pembahasan beban kerja mental pada Bab 2–3 serta penurunan kewaspadaan di Bab 7; rujukan ISO 10075-1:2017 (prinsip umum &amp; definisi beban kerja mental), ISO 10075-2 (prinsip desain), dan ISO 10075-3 (pengukuran). Sumber: Wickens et al. (2022), ISBN 978-1-032-01173-8, Bab 1–2; ISO 10075-1:2017.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Berfokus hanya pada pengurangan beban puncak saat darurat sambil mengabaikan risiko penurunan kewaspadaan pada operasi monoton.</p>
@@ -169,10 +179,12 @@
 <details>
 <summary><h2>Bab 2: Perhatian, Memori Kerja, dan Kesadaran Situasional</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini menguraikan mekanisme kognitif inti yang membatasi kemampuan operator memantau banyak variabel proses secara bersamaan.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan mekanisme kognitif inti yang membatasi kemampuan operator memantau banyak variabel proses secara bersamaan.</p>
 
   <details>
   <summary><h3>A. Perhatian selektif dan pemindaian visual instrumen</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 2A berfokus pada perhatian selektif dan pemindaian visual instrumen sebagai bagian operasional dari kerangka Bab 2, menghubungkan konsep Bab 1 menuju penerapan pada Bab 2B (Perhatian terbagi dan teori sumber daya ganda).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -192,7 +204,7 @@
   <p>Contoh: indikator level tangki cadangan berada di submenu ketiga sehingga terlambat disadari saat katup bocor. Menampilkannya sebagai grafik ringkas di layar utama memangkas waktu deteksi. Latihan: hitung berapa klik yang dibutuhkan untuk memantau lima parameter kritis pada satu proses produksi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 2A membatasi bahasan secara khusus pada <em>Perhatian selektif dan pemindaian visual instrumen</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 1, sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 2B (Perhatian terbagi dan teori sumber daya ganda); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Mendukung ergonomi layar ruang kendali pada Bab 11 dan ISO 11064 seri (desain ergonomi pusat kendali, Bagian 1–7, termasuk Bagian 4:2013); sumber Wickens, Helton, Hollands, &amp; Banbury (2022), <em>Engineering Psychology and Human Performance</em>, ed. ke-5, Routledge, ISBN 978-1-032-01173-8.</p>
@@ -204,6 +216,8 @@
 
   <details>
   <summary><h3>B. Perhatian terbagi dan teori sumber daya ganda</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 2B berfokus pada perhatian terbagi dan teori sumber daya ganda sebagai bagian operasional dari kerangka Bab 2, menghubungkan konsep Bab 2A (Perhatian selektif dan pemindaian visual instrumen) menuju penerapan pada Bab 2C (Kapasitas memori kerja dan risiko interupsi tugas).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -223,7 +237,7 @@
   <p>Contoh: operator yang membaca instruksi teks perbaikan sambil menerima laporan lisan di radio mengalami kesalahan pencatatan angka lebih tinggi karena keduanya memakai kode verbal. Latihan: beri saran perbaikan untuk dua tugas paralel di jalur inspeksi kualitas.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 2B membatasi bahasan secara khusus pada <em>Perhatian terbagi dan teori sumber daya ganda</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 2A (Perhatian selektif dan pemindaian visual instrumen), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 2C (Kapasitas memori kerja dan risiko interupsi tugas); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Terkait beban kerja mental (Bab 3) dan perancangan alarm auditori-visual (Bab 8); rujukan Wickens, Helton, Hollands, &amp; Banbury (2022), <em>Engineering Psychology and Human Performance</em>, ed. ke-5, Routledge, ISBN 978-1-032-01173-8.</p>
@@ -235,6 +249,8 @@
 
   <details>
   <summary><h3>C. Kapasitas memori kerja dan risiko interupsi tugas</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 2C berfokus pada kapasitas memori kerja dan risiko interupsi tugas sebagai bagian operasional dari kerangka Bab 2, menghubungkan konsep Bab 2B (Perhatian terbagi dan teori sumber daya ganda) menuju penerapan pada Bab 2D (Memori jangka panjang, model mental, dan chunking).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -254,7 +270,7 @@
   <p>Contoh: teknisi sedang menguji kebocoran jalur pipa lalu diminta menjawab pesan radio; sekembalinya, ia mengira baut flensa terakhir sudah dikencangkan. Penanda visual pada setiap langkah mencegah pelompatan tahapan. Latihan: rancang mekanisme penanda progres untuk prosedur penggantian katup.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 2C membatasi bahasan secara khusus pada <em>Kapasitas memori kerja dan risiko interupsi tugas</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 2B (Perhatian terbagi dan teori sumber daya ganda), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 2D (Memori jangka panjang, model mental, dan chunking); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Berhubungan langsung dengan klasifikasi galat <em>lapse</em> James Reason pada Bab 4; rujukan Reason (1990), <em>Human Error</em>, Cambridge University Press, ISBN 978-0-521-31419-0 dan Wickens, Helton, Hollands, &amp; Banbury (2022), <em>Engineering Psychology and Human Performance</em>, ed. ke-5, Routledge, ISBN 978-1-032-01173-8.</p>
@@ -266,6 +282,8 @@
 
   <details>
   <summary><h3>D. Memori jangka panjang, model mental, dan chunking</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 2D berfokus pada memori jangka panjang, model mental, dan chunking sebagai bagian operasional dari kerangka Bab 2, menghubungkan konsep Bab 2C (Kapasitas memori kerja dan risiko interupsi tugas) menuju penerapan pada Bab 2E (Kesadaran situasional tiga tingkat (SA Level 1–3)).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -285,7 +303,7 @@
   <p>Contoh: setelah arah aliran bypass diubah dalam pemeliharaan tahunan, operator lama tetap memutar katup sesuai peta mental lama. Pembaruan diagram P&amp;ID dan simulasi transisi mencegah kekeliruan. Latihan: identifikasi dua situasi perubahan alat yang memerlukan pembaruan model mental.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 2D membatasi bahasan secara khusus pada <em>Memori jangka panjang, model mental, dan chunking</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 2C (Kapasitas memori kerja dan risiko interupsi tugas), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 2E (Kesadaran situasional tiga tingkat (SA Level 1–3)); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Terkait kesalahan berbasis pengetahuan (Bab 4) dan keputusan naturalistik (Bab 12); rujukan Wickens, Helton, Hollands, &amp; Banbury (2022), <em>Engineering Psychology and Human Performance</em>, ed. ke-5, Routledge, ISBN 978-1-032-01173-8.</p>
@@ -297,6 +315,8 @@
 
   <details>
   <summary><h3>E. Kesadaran situasional tiga tingkat (SA Level 1–3)</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 2E berfokus pada kesadaran situasional tiga tingkat (sa level 1–3) sebagai bagian operasional dari kerangka Bab 2, menghubungkan konsep Bab 2D (Memori jangka panjang, model mental, dan chunking) menuju penerapan pada Bab 3.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -316,7 +336,7 @@
   <p>Contoh: operator melihat tekanan pompa turun ($SA_1$ berhasil), tetapi gagal mengaitkannya dengan getaran bantalan ($SA_2$ gagal), sehingga tidak memperkirakan trip otomatis dalam 5 menit ($SA_3$ gagal). Latihan: buat tiga pertanyaan evaluasi $SA_1$–$SA_3$ untuk sistem pendingin kompresor.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 2E membatasi bahasan secara khusus pada <em>Kesadaran situasional tiga tingkat (SA Level 1–3)</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 2D (Memori jangka panjang, model mental, dan chunking), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 3; analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjadi kerangka diagnosis bagi pengambilan keputusan di bawah tekanan (Bab 12) dan evaluasi antarmuka (Bab 11); rujukan Wickens, Helton, Hollands, &amp; Banbury (2022), <em>Engineering Psychology and Human Performance</em>, ed. ke-5, Routledge, ISBN 978-1-032-01173-8.</p>
@@ -331,10 +351,12 @@
 <details>
 <summary><h2>Bab 3: Konsep dan Pengukuran Beban Kerja Mental (Mental Workload)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini membahas konsep beban kerja mental menurut ISO 10075 serta tiga keluarga metode pengukuran: subjektif, kinerja tugas, dan fisiologis.</p>
+<p><strong>Catatan:</strong> Bab ini membahas konsep beban kerja mental menurut ISO 10075 serta tiga keluarga metode pengukuran: subjektif, kinerja tugas, dan fisiologis.</p>
 
   <details>
   <summary><h3>A. Pembedaan mental stress dan mental strain menurut ISO 10075</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 3A berfokus pada pembedaan mental stress dan mental strain menurut iso 10075 sebagai bagian operasional dari kerangka Bab 3, menghubungkan konsep Bab 2 menuju penerapan pada Bab 3B (Metode penilaian subjektif: NASA-TLX, SWAT, dan Rating Scale Mental Effort).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -354,10 +376,10 @@
   <p>Contoh: dua operator menghadapi laju 25 perintah inspeksi per jam ($S_m$ sama). Operator baru mengalami kelelahan jauh lebih cepat ($R_m$ lebih tinggi) karena belum menguasai pola cacat. Latihan: uraikan lima pemicu $S_m$ dan tiga indikator $R_m$ di stasiun pengemasan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 3A membatasi bahasan secara khusus pada <em>Pembedaan mental stress dan mental strain menurut ISO 10075</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 2, sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 3B (Metode penilaian subjektif: NASA-TLX, SWAT, dan Rating Scale Mental Effort); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Merujuk langsung pada ISO 10075-1:2017 (prinsip umum &amp; definisi beban kerja mental), ISO 10075-2 (prinsip desain), dan ISO 10075-3 (pengukuran) serta terhubung dengan Bab 1E dan Bab 9.</p>
+  <p>Merujuk langsung pada ISO 10075-1:2017 (prinsip umum &amp; definisi beban kerja mental), ISO 10075-2 (prinsip desain), dan ISO 10075-3 (pengukuran) serta terhubung dengan Bab 1E dan Bab 9. Sumber: ISO 10075-1:2017; ISO/FDIS 10075-2; ISO 10075-3; Hart & Staveland (1988) / Hart (2006) NASA-TLX.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyamakan beban tugas objektif dengan tingkat stres psikologis klinis yang berbeda ruang lingkupnya.</p>
@@ -366,6 +388,8 @@
 
   <details>
   <summary><h3>B. Metode penilaian subjektif: NASA-TLX, SWAT, dan Rating Scale Mental Effort</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 3B berfokus pada metode penilaian subjektif: nasa-tlx, swat, dan rating scale mental effort sebagai bagian operasional dari kerangka Bab 3, menghubungkan konsep Bab 3A (Pembedaan mental stress dan mental strain menurut ISO 10075) menuju penerapan pada Bab 3C (Perhitungan skor NASA-TLX berbobot dan Raw TLX).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -385,7 +409,7 @@
   <p>Contoh: pada pengujian prosedur baru ruang kendali, skor NASA-TLX mengungkap beban tinggi pada <em>Temporal Demand</em> tetapi rendah pada <em>Physical Demand</em>, sehingga perbaikan difokuskan pada penyederhanaan urutan konfirmasi. Latihan: bandingkan kelebihan RSME dan NASA-TLX untuk evaluasi tugas inspeksi singkat.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 3B membatasi bahasan secara khusus pada <em>Metode penilaian subjektif: NASA-TLX, SWAT, dan Rating Scale Mental Effort</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 3A (Pembedaan mental stress dan mental strain menurut ISO 10075), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 3C (Perhitungan skor NASA-TLX berbobot dan Raw TLX); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Rujukan primer Hart &amp; Staveland (1988) dan Hart (2006) mengenai metode penilaian beban kerja mental NASA-TLX dan ISO 10075-1:2017 (prinsip umum &amp; definisi beban kerja mental), ISO 10075-2 (prinsip desain), dan ISO 10075-3 (pengukuran); menjadi input bagi subbab 3C.</p>
@@ -397,6 +421,8 @@
 
   <details>
   <summary><h3>C. Perhitungan skor NASA-TLX berbobot dan Raw TLX</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 3C berfokus pada perhitungan skor nasa-tlx berbobot dan raw tlx sebagai bagian operasional dari kerangka Bab 3, menghubungkan konsep Bab 3B (Metode penilaian subjektif: NASA-TLX, SWAT, dan Rating Scale Mental Effort) menuju penerapan pada Bab 3D (Pengukuran kinerja tugas primer dan tugas sekunder).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -416,7 +442,7 @@
   <p>Contoh terhitung: diketahui rating $MD=80$, $PD=20$, $TD=75$, $OP=30$, $EF=70$, $FR=50$ dengan bobot $w_{MD}=4$, $w_{PD}=1$, $w_{TD}=4$, $w_{OP}=2$, $w_{EF}=3$, $w_{FR}=1$ (jumlah bobot $15$). Total $\sum r_i w_i = 320 + 20 + 300 + 60 + 210 + 50 = 960$, sehingga $WWL = 960/15 = 64.0$. Sementara $\mathrm{Raw\,TLX} = (80+20+75+30+70+50)/6 = 325/6 \approx 54.17$. Latihan: hitung ulang $WWL$ jika $FR$ naik menjadi 80.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 3C membatasi bahasan secara khusus pada <em>Perhitungan skor NASA-TLX berbobot dan Raw TLX</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 3B (Metode penilaian subjektif: NASA-TLX, SWAT, dan Rating Scale Mental Effort), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 3D (Pengukuran kinerja tugas primer dan tugas sekunder); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Menyambung Bab 3B dan Bab 3F; merujuk pada Hart &amp; Staveland (1988) dan Hart (2006) mengenai metode penilaian beban kerja mental NASA-TLX.</p>
@@ -428,6 +454,8 @@
 
   <details>
   <summary><h3>D. Pengukuran kinerja tugas primer dan tugas sekunder</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 3D berfokus pada pengukuran kinerja tugas primer dan tugas sekunder sebagai bagian operasional dari kerangka Bab 3, menghubungkan konsep Bab 3C (Perhitungan skor NASA-TLX berbobot dan Raw TLX) menuju penerapan pada Bab 3E (Indikator fisiologis beban mental dan keterbatasannya).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -447,7 +475,7 @@
   <p>Contoh: di simulator ruang kendali, laju klik peringatan audio uji melambat dari 0,55 s menjadi 0,92 s saat dua gangguan berlangsung serentak, meski variabel proses masih terkendali. Itu menandakan kapasitas cadangan hampir habis. Latihan: pilih satu tugas sekunder non-invasif untuk simulasi perakitan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 3D membatasi bahasan secara khusus pada <em>Pengukuran kinerja tugas primer dan tugas sekunder</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 3C (Perhitungan skor NASA-TLX berbobot dan Raw TLX), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 3E (Indikator fisiologis beban mental dan keterbatasannya); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Mendukung deteksi risiko overload pada Bab 1E dan Bab 12; rujukan Wickens, Helton, Hollands, &amp; Banbury (2022), <em>Engineering Psychology and Human Performance</em>, ed. ke-5, Routledge, ISBN 978-1-032-01173-8.</p>
@@ -459,6 +487,8 @@
 
   <details>
   <summary><h3>E. Indikator fisiologis beban mental dan keterbatasannya</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 3E berfokus pada indikator fisiologis beban mental dan keterbatasannya sebagai bagian operasional dari kerangka Bab 3, menghubungkan konsep Bab 3D (Pengukuran kinerja tugas primer dan tugas sekunder) menuju penerapan pada Bab 3F (Triangulasi indikator dan kriteria validitas pengukuran).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -478,7 +508,7 @@
   <p>Contoh: pupil operator melebar saat melihat layar terang lalu redup—bukan semata akibat lonjakan beban mental, melainkan refleks cahaya lingkungan. Latihan: jelaskan dua faktor perancu utama bila memakai denyut jantung untuk mengukur beban mental mekanik.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 3E membatasi bahasan secara khusus pada <em>Indikator fisiologis beban mental dan keterbatasannya</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 3D (Pengukuran kinerja tugas primer dan tugas sekunder), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 3F (Triangulasi indikator dan kriteria validitas pengukuran); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Berhubungan dengan pengukuran kelelahan objektif di Bab 9; rujukan ISO 10075-1:2017 (prinsip umum &amp; definisi beban kerja mental), ISO 10075-2 (prinsip desain), dan ISO 10075-3 (pengukuran) dan Wickens, Helton, Hollands, &amp; Banbury (2022), <em>Engineering Psychology and Human Performance</em>, ed. ke-5, Routledge, ISBN 978-1-032-01173-8.</p>
@@ -490,6 +520,8 @@
 
   <details>
   <summary><h3>F. Triangulasi indikator dan kriteria validitas pengukuran</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 3F berfokus pada triangulasi indikator dan kriteria validitas pengukuran sebagai bagian operasional dari kerangka Bab 3, menghubungkan konsep Bab 3E (Indikator fisiologis beban mental dan keterbatasannya) menuju penerapan pada Bab 4.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -509,10 +541,10 @@
   <p>Contoh: skor NASA-TLX naik dari 42 menjadi 68 saat skenario dua alarm berbarengan, tetapi waktu tanggap tetap stabil karena operator menambah usaha. Tanpa triangulasi, sistem tampak aman padahal cadangan mental menipis. Latihan: interpretasikan situasi ketika kinerja turun namun skor subjektif rendah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 3F membatasi bahasan secara khusus pada <em>Triangulasi indikator dan kriteria validitas pengukuran</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 3E (Indikator fisiologis beban mental dan keterbatasannya), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 4; analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 3 dan menjadi panduan evaluasi bagi Bab 8 dan Bab 15; rujukan ISO 10075-1:2017 (prinsip umum &amp; definisi beban kerja mental), ISO 10075-2 (prinsip desain), dan ISO 10075-3 (pengukuran).</p>
+  <p>Menutup Bab 3 dan menjadi panduan evaluasi bagi Bab 8 dan Bab 15; rujukan ISO 10075-1:2017 (prinsip umum &amp; definisi beban kerja mental), ISO 10075-2 (prinsip desain), dan ISO 10075-3 (pengukuran). Sumber: ISO 10075-1:2017; ISO/FDIS 10075-2; ISO 10075-3; Hart & Staveland (1988) / Hart (2006) NASA-TLX.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengandalkan satu angka tunggal (misalnya rata-rata skor kuesioner) tanpa memeriksa profil kinerja nyata maupun sebaran antar-operator.</p>
@@ -524,10 +556,12 @@
 <details>
 <summary><h2>Bab 4: Klasifikasi Galat Manusia (Human Error Modes)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini membedah taksonomi kesalahan manusia menurut James Reason dan kerangka perilaku berbasis keterampilan, aturan, dan pengetahuan (SRK) Rasmussen.</p>
+<p><strong>Catatan:</strong> Bab ini membedah taksonomi kesalahan manusia menurut James Reason dan kerangka perilaku berbasis keterampilan, aturan, dan pengetahuan (SRK) Rasmussen.</p>
 
   <details>
   <summary><h3>A. Slip, lapse, mistake, dan pelanggaran (violation)</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 4A berfokus pada slip, lapse, mistake, dan pelanggaran (violation) sebagai bagian operasional dari kerangka Bab 4, menghubungkan konsep Bab 3 menuju penerapan pada Bab 4B (Tingkat kendali SRK: Skill-Based, Rule-Based, Knowledge-Based).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -547,7 +581,7 @@
   <p>Contoh: operator berniat mematikan Pompa A namun menekan saklar Pompa B di sebelahnya karena label serupa (<em>slip</em>). Sebaliknya, melewati langkah verifikasi ganda karena dianggap menghambat target shift adalah <em>violation</em> rutin. Latihan: klasifikasikan empat contoh kejadian industri ke empat kategori Reason.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 4A membatasi bahasan secara khusus pada <em>Slip, lapse, mistake, dan pelanggaran (violation)</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 3, sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 4B (Tingkat kendali SRK: Skill-Based, Rule-Based, Knowledge-Based); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Rujukan primer Reason (1990), <em>Human Error</em>, Cambridge University Press, ISBN 978-0-521-31419-0; mendasari Bab 5 (model Swiss Cheese).</p>
@@ -559,6 +593,8 @@
 
   <details>
   <summary><h3>B. Tingkat kendali SRK: Skill-Based, Rule-Based, Knowledge-Based</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 4B berfokus pada tingkat kendali srk: skill-based, rule-based, knowledge-based sebagai bagian operasional dari kerangka Bab 4, menghubungkan konsep Bab 4A (Slip, lapse, mistake, dan pelanggaran (violation)) menuju penerapan pada Bab 4C (Pelanggaran rutin, situasional, dan luar biasa).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -578,7 +614,7 @@
   <p>Contoh: mengganti posisi saklar rutin bekerja di tingkat $SB$; merespons alarm suhu tinggi mengikuti panduan SOP berada di tingkat $RB$; mendiagnosis dua kerusakan sensor simultan yang belum pernah terjadi menuntut mode $KB$. Latihan: tentukan mode SRK dominan untuk tiga situasi di lini manufaktur.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 4B membatasi bahasan secara khusus pada <em>Tingkat kendali SRK: Skill-Based, Rule-Based, Knowledge-Based</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 4A (Slip, lapse, mistake, dan pelanggaran (violation)), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 4C (Pelanggaran rutin, situasional, dan luar biasa); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Melengkapi Bab 4A dan mengantar Bab 12 (keputusan di bawah tekanan); rujukan Reason (1990), <em>Human Error</em>, Cambridge University Press, ISBN 978-0-521-31419-0.</p>
@@ -590,6 +626,8 @@
 
   <details>
   <summary><h3>C. Pelanggaran rutin, situasional, dan luar biasa</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 4C berfokus pada pelanggaran rutin, situasional, dan luar biasa sebagai bagian operasional dari kerangka Bab 4, menghubungkan konsep Bab 4B (Tingkat kendali SRK: Skill-Based, Rule-Based, Knowledge-Based) menuju penerapan pada Bab 4D (Bias kognitif pemicu kesalahan diagnosis).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -609,7 +647,7 @@
   <p>Contoh: operator mematikan bunyi alarm batas bawah secara permanen karena alarm itu berbunyi setiap pergantian produk normal. Alih-alih menghukum operator, solusi tepat adalah menyetel logika mode operasi. Latihan: identifikasi penyebab sistemik satu pelanggaran rutin di area bengkel.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 4C membatasi bahasan secara khusus pada <em>Pelanggaran rutin, situasional, dan luar biasa</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 4B (Tingkat kendali SRK: Skill-Based, Rule-Based, Knowledge-Based), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 4D (Bias kognitif pemicu kesalahan diagnosis); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Menghubungkan Bab 4A dengan kondisi laten organisasi pada Bab 5; rujukan Reason (1990), <em>Human Error</em>, Cambridge University Press, ISBN 978-0-521-31419-0.</p>
@@ -621,6 +659,8 @@
 
   <details>
   <summary><h3>D. Bias kognitif pemicu kesalahan diagnosis</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 4D berfokus pada bias kognitif pemicu kesalahan diagnosis sebagai bagian operasional dari kerangka Bab 4, menghubungkan konsep Bab 4C (Pelanggaran rutin, situasional, dan luar biasa) menuju penerapan pada Bab 4E (Perbedaan error recovery dan desain tahan salah (error tolerance)).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -640,7 +680,7 @@
   <p>Contoh: setelah mendengar dua kegagalan pompa minggu lalu, operator menganggap penurunan tekanan baru juga akibat pompa rusak dan mengabaikan katup isap yang masih tertutup. Latihan: buat daftar tiga pertanyaan pemeriksa tandingan untuk gangguan kompresor.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 4D membatasi bahasan secara khusus pada <em>Bias kognitif pemicu kesalahan diagnosis</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 4C (Pelanggaran rutin, situasional, dan luar biasa), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 4E (Perbedaan error recovery dan desain tahan salah (error tolerance)); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Mendasari strategi pengambilan keputusan di bawah tekanan pada Bab 12; rujukan Wickens, Helton, Hollands, &amp; Banbury (2022), <em>Engineering Psychology and Human Performance</em>, ed. ke-5, Routledge, ISBN 978-1-032-01173-8.</p>
@@ -652,6 +692,8 @@
 
   <details>
   <summary><h3>E. Perbedaan error recovery dan desain tahan salah (error tolerance)</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 4E berfokus pada perbedaan error recovery dan desain tahan salah (error tolerance) sebagai bagian operasional dari kerangka Bab 4, menghubungkan konsep Bab 4D (Bias kognitif pemicu kesalahan diagnosis) menuju penerapan pada Bab 5.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -671,10 +713,10 @@
   <p>Contoh: pemasangan konektor berbeda ukuran untuk saluran gas oksigen dan nitrogen adalah <em>forcing function</em> yang mencegah kesalahan sambung fatal akibat <em>slip</em>. Latihan: rancang satu fitur <em>error tolerance</em> untuk mencegah pengisian tangki dengan bahan kimia yang salah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 4E membatasi bahasan secara khusus pada <em>Perbedaan error recovery dan desain tahan salah (error tolerance)</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 4D (Bias kognitif pemicu kesalahan diagnosis), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 5; analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyambung Bab 4A–D dengan prinsip ketahanan terhadap kesalahan di ISO 9241-110 (Bab 11); rujukan ISO 9241-110:2020 (7 prinsip interaksi ergonomi manusia-sistem).</p>
+  <p>Menyambung Bab 4A–D dengan prinsip ketahanan terhadap kesalahan di ISO 9241-110 (Bab 11); rujukan ISO 9241-110:2020 (7 prinsip interaksi ergonomi manusia-sistem). Sumber: Reason (1990), Human Error, ISBN 978-0-521-31419-0, Bab 1–3; Wickens et al. (2022).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengandalkan perintah 'hati-hati' di papan pengumuman sebagai pengganti pembatas fisik atau konfirmasi sistem.</p>
@@ -686,10 +728,12 @@
 <details>
 <summary><h2>Bab 5: Model Keju Swiss dan Kondisi Laten (Reason Pengantar)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini menjelaskan bagaimana kelemahan tersembunyi di organisasi sejajar dengan kesalahan aktif di lapangan hingga menembus pertahanan berlapis.</p>
+<p><strong>Catatan:</strong> Bab ini menjelaskan bagaimana kelemahan tersembunyi di organisasi sejajar dengan kesalahan aktif di lapangan hingga menembus pertahanan berlapis.</p>
 
   <details>
   <summary><h3>A. Kegagalan aktif vs kondisi laten dalam pertahanan berlapis</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 5A berfokus pada kegagalan aktif vs kondisi laten dalam pertahanan berlapis sebagai bagian operasional dari kerangka Bab 5, menghubungkan konsep Bab 4 menuju penerapan pada Bab 5B (Faktor pembentuk galat (Error-Promoting Conditions)).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -709,7 +753,7 @@
   <p>Contoh: operator salah membuka katup pembuangan (kegagalan aktif). Lubang laten yang menyertainya meliputi tidak adanya kunci pengaman katup, label pudar selama dua tahun, dan prosedur yang tidak diperbarui. Latihan: petakan minimal tiga lubang laten dari satu kejadian nyaris celaka.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 5A membatasi bahasan secara khusus pada <em>Kegagalan aktif vs kondisi laten dalam pertahanan berlapis</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 4, sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 5B (Faktor pembentuk galat (Error-Promoting Conditions)); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Rujukan utama Reason (1990), <em>Human Error</em>, Cambridge University Press, ISBN 978-0-521-31419-0; menjembatani Bab 4 ke analisis sistemik dan keandalan.</p>
@@ -721,6 +765,8 @@
 
   <details>
   <summary><h3>B. Faktor pembentuk galat (Error-Promoting Conditions)</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 5B berfokus pada faktor pembentuk galat (error-promoting conditions) sebagai bagian operasional dari kerangka Bab 5, menghubungkan konsep Bab 5A (Kegagalan aktif vs kondisi laten dalam pertahanan berlapis) menuju penerapan pada Bab 5C (Perhitungan dasar probabilitas galat manusia seri dan paralel).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -740,7 +786,7 @@
   <p>Contoh: inspeksi pengelasan malam hari di ruang pengap dengan penerangan rendah dan tenggat ketat memiliki kombinasi tiga EPC sekaligus. Latihan: beri skor prioritas perbaikan pada lima EPC yang paling sering muncul di area produksi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 5B membatasi bahasan secara khusus pada <em>Faktor pembentuk galat (Error-Promoting Conditions)</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 5A (Kegagalan aktif vs kondisi laten dalam pertahanan berlapis), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 5C (Perhitungan dasar probabilitas galat manusia seri dan paralel); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Menghubungkan Bab 5A dengan rotasi shift dan fatigue di Bab 9–10; rujukan Reason (1990), <em>Human Error</em>, Cambridge University Press, ISBN 978-0-521-31419-0.</p>
@@ -752,6 +798,8 @@
 
   <details>
   <summary><h3>C. Perhitungan dasar probabilitas galat manusia seri dan paralel</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 5C berfokus pada perhitungan dasar probabilitas galat manusia seri dan paralel sebagai bagian operasional dari kerangka Bab 5, menghubungkan konsep Bab 5B (Faktor pembentuk galat (Error-Promoting Conditions)) menuju penerapan pada Bab 5D (Budaya pelaporan dan just culture sebagai penguat pertahanan).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -771,7 +819,7 @@
   <p>Contoh terhitung: langkah pertama memiliki $HEP_1 = 0{,}02$ dan pemeriksaan kedua independen memiliki $HEP_2 = 0{,}05$. Jika dipasang sebagai dua syarat seri tanpa pengulangan, peluang gagal salah satu tahap $P_{\text{seri}} = 1 - (0{,}98)(0{,}95) = 0.0690$ (6.90%). Jika langkah kedua adalah verifikasi paralel independen sehingga keduanya harus gagal agar insiden terjadi, $P_{\text{paralel}} = 0{,}02 \times 0{,}05 = 0.0010$ (0.10%). Latihan: hitung ulang jika pemeriksa kedua hanya mengangguk karena kelelahan (ketergantungan tinggi).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 5C membatasi bahasan secara khusus pada <em>Perhitungan dasar probabilitas galat manusia seri dan paralel</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 5B (Faktor pembentuk galat (Error-Promoting Conditions)), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 5D (Budaya pelaporan dan just culture sebagai penguat pertahanan); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Mendukung integrasi ergonomi kognitif dengan analisis keandalan; rujukan Reason (1990), <em>Human Error</em>, Cambridge University Press, ISBN 978-0-521-31419-0.</p>
@@ -783,6 +831,8 @@
 
   <details>
   <summary><h3>D. Budaya pelaporan dan just culture sebagai penguat pertahanan</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 5D berfokus pada budaya pelaporan dan just culture sebagai penguat pertahanan sebagai bagian operasional dari kerangka Bab 5, menghubungkan konsep Bab 5C (Perhitungan dasar probabilitas galat manusia seri dan paralel) menuju penerapan pada Bab 5E (Prinsip penguatan pertahanan berlapis di lantai pabrik).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -802,7 +852,7 @@
   <p>Contoh: seorang operator melaporkan dua label katup mirip yang hampir memicu salah buka. Manajemen segera mengganti warna dan ukuran label lalu memuji keterbukaan pelapor sehingga pelaporan serupa meningkat. Latihan: klasifikasikan tiga kasus penyimpangan kerja ke dalam kategori belajar, pembinaan, atau disiplin.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 5D membatasi bahasan secara khusus pada <em>Budaya pelaporan dan just culture sebagai penguat pertahanan</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 5C (Perhitungan dasar probabilitas galat manusia seri dan paralel), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 5E (Prinsip penguatan pertahanan berlapis di lantai pabrik); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Melengkapi Bab 4C dan menutup lingkar perbaikan kondisi laten; rujukan Reason (1990), <em>Human Error</em>, Cambridge University Press, ISBN 978-0-521-31419-0.</p>
@@ -814,6 +864,8 @@
 
   <details>
   <summary><h3>E. Prinsip penguatan pertahanan berlapis di lantai pabrik</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 5E berfokus pada prinsip penguatan pertahanan berlapis di lantai pabrik sebagai bagian operasional dari kerangka Bab 5, menghubungkan konsep Bab 5D (Budaya pelaporan dan just culture sebagai penguat pertahanan) menuju penerapan pada Bab 6.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -833,7 +885,7 @@
   <p>Contoh: perlindungan terhadap luapan tangki kimia memadukan saklar level tinggi otomatis (teknis independen), alarm prioritas jelas di layar (kognitif), serta tanggul penampung sekunder (mitigasi fisik). Latihan: rancang tiga lapis pertahanan untuk mencegah start-up mesin saat teknisi masih di dalam.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 5E membatasi bahasan secara khusus pada <em>Prinsip penguatan pertahanan berlapis di lantai pabrik</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 5D (Budaya pelaporan dan just culture sebagai penguat pertahanan), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 6; analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Menyambung materi Bab 5A–D menuju studi kasus alarm (Bab 8) dan ergonomi HMI (Bab 11); rujukan Reason (1990), <em>Human Error</em>, Cambridge University Press, ISBN 978-0-521-31419-0 dan IEC 62682:2022 ed. 2.0 (ISBN 978-2-8322-6270-2), selaras ANSI/ISA-18.2 tentang manajemen sistem alarm industri proses.</p>
@@ -848,10 +900,12 @@
 <details>
 <summary><h2>Bab 6: Teori Deteksi Sinyal dan Sensitivitas Operator</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini menghadirkan pendekatan kuantitatif teori deteksi sinyal (SDT) untuk mengevaluasi ketajaman operator membedakan sinyal bahaya dari derau latar belakang.</p>
+<p><strong>Catatan:</strong> Bab ini menghadirkan pendekatan kuantitatif teori deteksi sinyal (SDT) untuk mengevaluasi ketajaman operator membedakan sinyal bahaya dari derau latar belakang.</p>
 
   <details>
   <summary><h3>A. Empat kemungkinan hasil deteksi: Hit, Miss, False Alarm, Correct Rejection</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 6A berfokus pada empat kemungkinan hasil deteksi: hit, miss, false alarm, correct rejection sebagai bagian operasional dari kerangka Bab 6, menghubungkan konsep Bab 5 menuju penerapan pada Bab 6B (Pemisahan sensitivitas (d') dan kriteria keputusan (beta)).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -871,7 +925,7 @@
   <p>Contoh: pada inspeksi 200 komponen (20 cacat, 180 baik), operator mendeteksi 18 cacat ($H = 0{,}90$) dan menolak salah 18 komponen baik ($FA = 0{,}10$). Latihan: susun matriks 2x2 untuk 150 jam pengawasan getaran bearing dengan 10 gangguan nyata.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 6A membatasi bahasan secara khusus pada <em>Empat kemungkinan hasil deteksi: Hit, Miss, False Alarm, Correct Rejection</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 5, sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 6B (Pemisahan sensitivitas (d') dan kriteria keputusan (beta)); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Dasar kuantitatif bagi Bab 7 (vigilance) dan Bab 8 (alarm fatigue); rujukan Wickens, Helton, Hollands, &amp; Banbury (2022), <em>Engineering Psychology and Human Performance</em>, ed. ke-5, Routledge, ISBN 978-1-032-01173-8.</p>
@@ -883,6 +937,8 @@
 
   <details>
   <summary><h3>B. Pemisahan sensitivitas (d') dan kriteria keputusan (beta)</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 6B berfokus pada pemisahan sensitivitas (d') dan kriteria keputusan (beta) sebagai bagian operasional dari kerangka Bab 6, menghubungkan konsep Bab 6A (Empat kemungkinan hasil deteksi: Hit, Miss, False Alarm, Correct Rejection) menuju penerapan pada Bab 6C (Kurva ROC dan pertukaran antara keselamatan serta efisiensi).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -902,7 +958,7 @@
   <p>Contoh terhitung: jika $H = 0{,}90$ ($z(H) \approx 1.2815$) dan $FA = 0{,}10$ ($z(FA) \approx -1.2815$), maka sensitivitas operator adalah $d' = 1.2815 - (-1.2815) = 2.5631 \approx 2{,}56$, dan kriteria keputusan $\beta = \phi(1.2815)/\phi(-1.2815) = 1.00$ (netral). Latihan: jelaskan makna operasional jika $H$ turun ke 0,70 dan $FA$ juga turun ke 0,02.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 6B membatasi bahasan secara khusus pada <em>Pemisahan sensitivitas (d') dan kriteria keputusan (beta)</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 6A (Empat kemungkinan hasil deteksi: Hit, Miss, False Alarm, Correct Rejection), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 6C (Kurva ROC dan pertukaran antara keselamatan serta efisiensi); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Langsung dipakai untuk menafsirkan efek cry-wolf di Bab 8; rujukan Wickens, Helton, Hollands, &amp; Banbury (2022), <em>Engineering Psychology and Human Performance</em>, ed. ke-5, Routledge, ISBN 978-1-032-01173-8.</p>
@@ -914,6 +970,8 @@
 
   <details>
   <summary><h3>C. Kurva ROC dan pertukaran antara keselamatan serta efisiensi</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 6C berfokus pada kurva roc dan pertukaran antara keselamatan serta efisiensi sebagai bagian operasional dari kerangka Bab 6, menghubungkan konsep Bab 6B (Pemisahan sensitivitas (d') dan kriteria keputusan (beta)) menuju penerapan pada Bab 6D (Pengaruh biaya konsekuensi dan probabilitas awal (base rate)).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -933,7 +991,7 @@
   <p>Contoh: sensor asap yang terlalu sensitif berada di kanan atas kurva ROC ($H = 0{,}99$, $FA = 0{,}35$) sehingga uap pengelasan memicu evakuasi palsu. Penyesuaian titik ambang dikombinasikan detektor ganda menggeser kinerja lebih dekat ke kiri atas. Latihan: sketsa perbandingan dua kurva ROC ($d' = 1{,}0$ dan $d' = 2{,}5$).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 6C membatasi bahasan secara khusus pada <em>Kurva ROC dan pertukaran antara keselamatan serta efisiensi</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 6B (Pemisahan sensitivitas (d') dan kriteria keputusan (beta)), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 6D (Pengaruh biaya konsekuensi dan probabilitas awal (base rate)); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Mendukung penyetelan ambang peringatan di Bab 8 dan evaluasi sistem inspeksi; rujukan Wickens, Helton, Hollands, &amp; Banbury (2022), <em>Engineering Psychology and Human Performance</em>, ed. ke-5, Routledge, ISBN 978-1-032-01173-8.</p>
@@ -945,6 +1003,8 @@
 
   <details>
   <summary><h3>D. Pengaruh biaya konsekuensi dan probabilitas awal (base rate)</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 6D berfokus pada pengaruh biaya konsekuensi dan probabilitas awal (base rate) sebagai bagian operasional dari kerangka Bab 6, menghubungkan konsep Bab 6C (Kurva ROC dan pertukaran antara keselamatan serta efisiensi) menuju penerapan pada Bab 6E (Dampak alarm palsu berulang (efek cry-wolf)).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -964,7 +1024,7 @@
   <p>Contoh: pada reaktor kimia, $C_M$ jauh melampaui $C_{FA}$ sehingga $\beta_{\text{opt}}$ harus dibuat rendah (lebih memilih pemeriksaan ekstra daripada mengabaikan potensi bahaya). Latihan: bandingkan posisi $\beta_{\text{opt}}$ antara alarm kebakaran gedung dan alarm pengingat isi ulang kertas printer.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 6D membatasi bahasan secara khusus pada <em>Pengaruh biaya konsekuensi dan probabilitas awal (base rate)</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 6C (Kurva ROC dan pertukaran antara keselamatan serta efisiensi), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 6E (Dampak alarm palsu berulang (efek cry-wolf)); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Sangat relevan bagi pemahaman fenomena alarm fatigue di Bab 8; rujukan Wickens, Helton, Hollands, &amp; Banbury (2022), <em>Engineering Psychology and Human Performance</em>, ed. ke-5, Routledge, ISBN 978-1-032-01173-8.</p>
@@ -976,6 +1036,8 @@
 
   <details>
   <summary><h3>E. Dampak alarm palsu berulang (efek cry-wolf)</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 6E berfokus pada dampak alarm palsu berulang (efek cry-wolf) sebagai bagian operasional dari kerangka Bab 6, menghubungkan konsep Bab 6D (Pengaruh biaya konsekuensi dan probabilitas awal (base rate)) menuju penerapan pada Bab 6F (Aplikasi SDT pada inspeksi visual mutu produk).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -995,7 +1057,7 @@
   <p>Contoh: bila peluang gangguan nyata hanya $P(S)=0{,}05$, $H=0{,}95$, dan $FA=0{,}20$, maka $\mathrm{PPV} = (0{,}05 \times 0{,}95) / (0{,}0475 + 0{,}95 \times 0{,}20) \approx 0{,}20$ (hanya 20% alarm benar!). Latihan: hitung kenaikan PPV jika $FA$ ditekan menjadi 0,02.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 6E membatasi bahasan secara khusus pada <em>Dampak alarm palsu berulang (efek cry-wolf)</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 6D (Pengaruh biaya konsekuensi dan probabilitas awal (base rate)), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 6F (Aplikasi SDT pada inspeksi visual mutu produk); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Langsung mengantar Bab 8 tentang manajemen alarm IEC 62682; rujukan Wickens, Helton, Hollands, &amp; Banbury (2022), <em>Engineering Psychology and Human Performance</em>, ed. ke-5, Routledge, ISBN 978-1-032-01173-8 dan IEC 62682:2022 ed. 2.0 (ISBN 978-2-8322-6270-2), selaras ANSI/ISA-18.2 tentang manajemen sistem alarm industri proses.</p>
@@ -1007,6 +1069,8 @@
 
   <details>
   <summary><h3>F. Aplikasi SDT pada inspeksi visual mutu produk</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 6F berfokus pada aplikasi sdt pada inspeksi visual mutu produk sebagai bagian operasional dari kerangka Bab 6, menghubungkan konsep Bab 6E (Dampak alarm palsu berulang (efek cry-wolf)) menuju penerapan pada Bab 7.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1026,7 +1090,7 @@
   <p>Contoh: mengubah pencahayaan inspeksi permukaan logam dari lampu menyebar menjadi pencahayaan miring (<em>low-angle lighting</em>) menonjolkan goresan halus sehingga $d'$ naik tanpa melambatnya laju kerja. Latihan: usulkan tiga perbaikan untuk meningkatkan $d'$ inspeksi kemasan farmasi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 6F membatasi bahasan secara khusus pada <em>Aplikasi SDT pada inspeksi visual mutu produk</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 6E (Dampak alarm palsu berulang (efek cry-wolf)), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 7; analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Menyambung Bab 7 mengenai penurunan kewaspadaan (vigilance decrement); rujukan Wickens, Helton, Hollands, &amp; Banbury (2022), <em>Engineering Psychology and Human Performance</em>, ed. ke-5, Routledge, ISBN 978-1-032-01173-8.</p>
@@ -1041,10 +1105,12 @@
 <details>
 <summary><h2>Bab 7: Vigilance dan Penurunan Kewaspadaan (Vigilance Decrement)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini membahas tantangan tugas pemantauan jangka panjang yang monoton dan cara merancang rotasi serta stimulasi kerja untuk menjaga deteksi.</p>
+<p><strong>Catatan:</strong> Bab ini membahas tantangan tugas pemantauan jangka panjang yang monoton dan cara merancang rotasi serta stimulasi kerja untuk menjaga deteksi.</p>
 
   <details>
   <summary><h3>A. Karakteristik tugas vigilancia di industri modern</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 7A berfokus pada karakteristik tugas vigilancia di industri modern sebagai bagian operasional dari kerangka Bab 7, menghubungkan konsep Bab 6 menuju penerapan pada Bab 7B (Kurva vigilance decrement dan faktor waktu di layar).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1064,7 +1130,7 @@
   <p>Contoh: operator pemantau layar kamera keamanan pabrik atau pengawas panel turbin uap pada beban tetap sering mengalami penurunan kesiagaan setelah 25–30 menit. Latihan: identifikasi dua pekerjaan di industri manufaktur yang memiliki risiko <em>reduced vigilance</em> tinggi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 7A membatasi bahasan secara khusus pada <em>Karakteristik tugas vigilancia di industri modern</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 6, sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 7B (Kurva vigilance decrement dan faktor waktu di layar); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Merujuk langsung pada ISO 10075-1:2017 (prinsip umum &amp; definisi beban kerja mental), ISO 10075-2 (prinsip desain), dan ISO 10075-3 (pengukuran) dan Wickens, Helton, Hollands, &amp; Banbury (2022), <em>Engineering Psychology and Human Performance</em>, ed. ke-5, Routledge, ISBN 978-1-032-01173-8.</p>
@@ -1076,6 +1142,8 @@
 
   <details>
   <summary><h3>B. Kurva vigilance decrement dan faktor waktu di layar</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 7B berfokus pada kurva vigilance decrement dan faktor waktu di layar sebagai bagian operasional dari kerangka Bab 7, menghubungkan konsep Bab 7A (Karakteristik tugas vigilancia di industri modern) menuju penerapan pada Bab 7C (Perbedaan reduced vigilance, monotoni, dan mental fatigue).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1095,7 +1163,7 @@
   <p>Contoh terhitung: pada sesi uji deteksi 2 jam, operator mendeteksi 18 dari 20 sinyal pada 30 menit pertama (90%) namun hanya 13 dari 20 sinyal pada 30 menit terakhir (65%) — terjadi penurunan sebesar 25 poin persentase. Latihan: usulkan batas waktu blok pemantauan bila target deteksi minimum adalah 85%.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 7B membatasi bahasan secara khusus pada <em>Kurva vigilance decrement dan faktor waktu di layar</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 7A (Karakteristik tugas vigilancia di industri modern), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 7C (Perbedaan reduced vigilance, monotoni, dan mental fatigue); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Menyambung Bab 6 (SDT) ke strategi rotasi tugas pada Bab 7D; rujukan Wickens, Helton, Hollands, &amp; Banbury (2022), <em>Engineering Psychology and Human Performance</em>, ed. ke-5, Routledge, ISBN 978-1-032-01173-8.</p>
@@ -1107,6 +1175,8 @@
 
   <details>
   <summary><h3>C. Perbedaan reduced vigilance, monotoni, dan mental fatigue</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 7C berfokus pada perbedaan reduced vigilance, monotoni, dan mental fatigue sebagai bagian operasional dari kerangka Bab 7, menghubungkan konsep Bab 7B (Kurva vigilance decrement dan faktor waktu di layar) menuju penerapan pada Bab 7D (Strategi menjaga kewaspadaan: rotasi, umpan balik, dan sinyal buatan).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1126,10 +1196,10 @@
   <p>Contoh: memindahkan operator layar kendali untuk melakukan pengecekan logsheet keliling selama 15 menit menyegarkan kembali kewaspadaan bila penyebabnya adalah monotoni. Namun pada pekerja kurang tidur berat, rotasi tetap tidak memulihkan akurasi. Latihan: bedakan gejala dan solusi untuk tiga kasus karyawan lesu.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 7C membatasi bahasan secara khusus pada <em>Perbedaan reduced vigilance, monotoni, dan mental fatigue</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 7B (Kurva vigilance decrement dan faktor waktu di layar), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 7D (Strategi menjaga kewaspadaan: rotasi, umpan balik, dan sinyal buatan); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Dasar bagi sistem manajemen kelelahan (FRMS) di Bab 10; rujukan ISO 10075-1:2017 (prinsip umum &amp; definisi beban kerja mental), ISO 10075-2 (prinsip desain), dan ISO 10075-3 (pengukuran).</p>
+  <p>Dasar bagi sistem manajemen kelelahan (FRMS) di Bab 10; rujukan ISO 10075-1:2017 (prinsip umum &amp; definisi beban kerja mental), ISO 10075-2 (prinsip desain), dan ISO 10075-3 (pengukuran). Sumber: Wickens et al. (2022), ISBN 978-1-032-01173-8, Bab 3 (Vigilance); ISO 10075-1:2017.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mencoba mengatasi kelelahan akibat kurang tidur kronis hanya dengan mengganti variasi tugas atau menambah hiburan di ruang kerja.</p>
@@ -1138,6 +1208,8 @@
 
   <details>
   <summary><h3>D. Strategi menjaga kewaspadaan: rotasi, umpan balik, dan sinyal buatan</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 7D berfokus pada strategi menjaga kewaspadaan: rotasi, umpan balik, dan sinyal buatan sebagai bagian operasional dari kerangka Bab 7, menghubungkan konsep Bab 7C (Perbedaan reduced vigilance, monotoni, dan mental fatigue) menuju penerapan pada Bab 7E (Peran suhu, kebisingan, dan pencahayaan terhadap kewaspadaan).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1157,7 +1229,7 @@
   <p>Contoh: rotasi dua orang petugas inspeksi setiap 45 menit antara pengamatan layar X-ray dan pemeriksaan fisik mengurangi kelelahan mata sekaligus menjaga laju deteksi tetap tinggi sepanjang shift. Latihan: susun jadwal rotasi 4 jam untuk dua pekerja pemantau kualitas.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 7D membatasi bahasan secara khusus pada <em>Strategi menjaga kewaspadaan: rotasi, umpan balik, dan sinyal buatan</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 7C (Perbedaan reduced vigilance, monotoni, dan mental fatigue), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 7E (Peran suhu, kebisingan, dan pencahayaan terhadap kewaspadaan); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Terkait tata ruang kendali ISO 11064 dan pencahayaan; rujukan Wickens, Helton, Hollands, &amp; Banbury (2022), <em>Engineering Psychology and Human Performance</em>, ed. ke-5, Routledge, ISBN 978-1-032-01173-8 dan ISO 11064 seri (desain ergonomi pusat kendali, Bagian 1–7, termasuk Bagian 4:2013).</p>
@@ -1169,6 +1241,8 @@
 
   <details>
   <summary><h3>E. Peran suhu, kebisingan, dan pencahayaan terhadap kewaspadaan</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 7E berfokus pada peran suhu, kebisingan, dan pencahayaan terhadap kewaspadaan sebagai bagian operasional dari kerangka Bab 7, menghubungkan konsep Bab 7D (Strategi menjaga kewaspadaan: rotasi, umpan balik, dan sinyal buatan) menuju penerapan pada Bab 8.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1188,7 +1262,7 @@
   <p>Contoh: menurunkan suhu ruang kendali malam hari dari $26\,^\circ\mathrm{C}$ menjadi $22\,^\circ\mathrm{C}$ serta menghilangkan pantulan lampu pada monitor memangkas keluhan mata lelah dan kantuk operator. Latihan: buat daftar periksa lingkungan 5 butir untuk satu ruang kendali lokal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 7E membatasi bahasan secara khusus pada <em>Peran suhu, kebisingan, dan pencahayaan terhadap kewaspadaan</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 7D (Strategi menjaga kewaspadaan: rotasi, umpan balik, dan sinyal buatan), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 8; analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Selaras dengan prinsip lingkungan pusat kendali ISO 11064 seri (desain ergonomi pusat kendali, Bagian 1–7, termasuk Bagian 4:2013).</p>
@@ -1203,10 +1277,12 @@
 <details>
 <summary><h2>Bab 8: Alarm Fatigue dan Prinsip Manajemen Alarm (IEC 62682 Pengantar)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini membahas batas kognitif operator dalam menangani alarm serta kerangka siklus hidup manajemen alarm industri tanpa masuk ke pemrograman PLC/SCADA.</p>
+<p><strong>Catatan:</strong> Bab ini membahas batas kognitif operator dalam menangani alarm serta kerangka siklus hidup manajemen alarm industri tanpa masuk ke pemrograman PLC/SCADA.</p>
 
   <details>
   <summary><h3>A. Pengertian alarm fatigue dan dampaknya bagi keselamatan proses</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 8A berfokus pada pengertian alarm fatigue dan dampaknya bagi keselamatan proses sebagai bagian operasional dari kerangka Bab 8, menghubungkan konsep Bab 7 menuju penerapan pada Bab 8B (Ambang laju alarm terkelola menurut IEC 62682 / ISA-18.2).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1226,7 +1302,7 @@
   <p>Contoh: peringatan 'pompa sedang berjalan normal' tidak memerlukan tindakan korektif sehingga harus dihapus dari daftar alarm aktif. Latihan: pilah lima notifikasi di pabrik ke kategori alarm sah, status informasi, atau alarm pengganggu.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 8A membatasi bahasan secara khusus pada <em>Pengertian alarm fatigue dan dampaknya bagi keselamatan proses</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 7, sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 8B (Ambang laju alarm terkelola menurut IEC 62682 / ISA-18.2); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Rujukan primer IEC 62682:2022 ed. 2.0 (ISBN 978-2-8322-6270-2), selaras ANSI/ISA-18.2 tentang manajemen sistem alarm industri proses; melengkapi pembahasan efek cry-wolf di Bab 6E.</p>
@@ -1238,6 +1314,8 @@
 
   <details>
   <summary><h3>B. Ambang laju alarm terkelola menurut IEC 62682 / ISA-18.2</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 8B berfokus pada ambang laju alarm terkelola menurut iec 62682 / isa-18.2 sebagai bagian operasional dari kerangka Bab 8, menghubungkan konsep Bab 8A (Pengertian alarm fatigue dan dampaknya bagi keselamatan proses) menuju penerapan pada Bab 8C (Badai alarm (alarm flood) dan penanda gangguan berulang).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1257,7 +1335,7 @@
   <p>Contoh terhitung: satu operator menerima 480 alarm dalam satu shift 12 jam. Laju alarm adalah $\lambda_{\text{jam}} = 480/12 = 40\,\text{alarm/jam}$, setara $\lambda_{\text{10m}} = 6.67\,\text{alarm/10 menit}$, atau proyeksi harian $\lambda_{\text{24j}} = 960\,\text{alarm/hari}$ — lebih dari tiga kali batas maksimum terkelola (300 alarm/hari). Latihan: hitung berapa persentase pengurangan alarm yang dibutuhkan agar mencapai zona sangat dapat diterima.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 8B membatasi bahasan secara khusus pada <em>Ambang laju alarm terkelola menurut IEC 62682 / ISA-18.2</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 8A (Pengertian alarm fatigue dan dampaknya bagi keselamatan proses), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 8C (Badai alarm (alarm flood) dan penanda gangguan berulang); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Rujukan resmi IEC 62682:2022 ed. 2.0 (ISBN 978-2-8322-6270-2), selaras ANSI/ISA-18.2 tentang manajemen sistem alarm industri proses; tidak membahas pengodean logika alarm di PLC/SCADA.</p>
@@ -1269,6 +1347,8 @@
 
   <details>
   <summary><h3>C. Badai alarm (alarm flood) dan penanda gangguan berulang</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 8C berfokus pada badai alarm (alarm flood) dan penanda gangguan berulang sebagai bagian operasional dari kerangka Bab 8, menghubungkan konsep Bab 8B (Ambang laju alarm terkelola menurut IEC 62682 / ISA-18.2) menuju penerapan pada Bab 8D (Prioritas alarm dan pengodean bentuk-warna yang ergonomis).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1288,7 +1368,7 @@
   <p>Contoh: dalam 10 menit setelah pompa umpan trip, muncul 14 alarm berturut-turut sehingga melebihi ambang 10 alarm/10 menit. Pengelompokan prioritas membuat operator langsung melihat penyebab induk. Latihan: usulkan langkah penelaahan untuk 10 alarm teratas pada catatan mingguan ruang kendali.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 8C membatasi bahasan secara khusus pada <em>Badai alarm (alarm flood) dan penanda gangguan berulang</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 8B (Ambang laju alarm terkelola menurut IEC 62682 / ISA-18.2), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 8D (Prioritas alarm dan pengodean bentuk-warna yang ergonomis); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Terkait erat dengan konsep overload (Bab 1E) dan IEC 62682:2022 ed. 2.0 (ISBN 978-2-8322-6270-2), selaras ANSI/ISA-18.2 tentang manajemen sistem alarm industri proses.</p>
@@ -1300,6 +1380,8 @@
 
   <details>
   <summary><h3>D. Prioritas alarm dan pengodean bentuk-warna yang ergonomis</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 8D berfokus pada prioritas alarm dan pengodean bentuk-warna yang ergonomis sebagai bagian operasional dari kerangka Bab 8, menghubungkan konsep Bab 8C (Badai alarm (alarm flood) dan penanda gangguan berulang) menuju penerapan pada Bab 8E (Sepuluh tahap siklus hidup manajemen alarm secara ringkas).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1319,7 +1401,7 @@
   <p>Contoh: alarm darurat kebocoran gas diberi warna merah dengan segitiga dan bunyi terputus cepat, sedangkan alarm pengingat pemeliharaan berwarna biru-abu dengan kotak dan bunyi lembut singkat. Latihan: tinjau ulang apakah satu alarm yang waktunya masih 4 jam layak berstatus prioritas tinggi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 8D membatasi bahasan secara khusus pada <em>Prioritas alarm dan pengodean bentuk-warna yang ergonomis</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 8C (Badai alarm (alarm flood) dan penanda gangguan berulang), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 8E (Sepuluh tahap siklus hidup manajemen alarm secara ringkas); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Berhubungan langsung dengan ergonomi antarmuka HMI pada Bab 11; rujukan IEC 62682:2022 ed. 2.0 (ISBN 978-2-8322-6270-2), selaras ANSI/ISA-18.2 tentang manajemen sistem alarm industri proses dan ISO 9241-110:2020 (7 prinsip interaksi ergonomi manusia-sistem).</p>
@@ -1331,6 +1413,8 @@
 
   <details>
   <summary><h3>E. Sepuluh tahap siklus hidup manajemen alarm secara ringkas</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 8E berfokus pada sepuluh tahap siklus hidup manajemen alarm secara ringkas sebagai bagian operasional dari kerangka Bab 8, menghubungkan konsep Bab 8D (Prioritas alarm dan pengodean bentuk-warna yang ergonomis) menuju penerapan pada Bab 9.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1350,7 +1434,7 @@
   <p>Contoh: saat proyek penambahan tangki baru selesai, tim mencegah munculnya 60 alarm duplikat dengan menjalankan rasionalisasi sebelum komisioning. Latihan: jelaskan dua peran utama operator ruang kendali pada tahap rasionalisasi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 8E membatasi bahasan secara khusus pada <em>Sepuluh tahap siklus hidup manajemen alarm secara ringkas</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 8D (Prioritas alarm dan pengodean bentuk-warna yang ergonomis), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 9; analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Rujukan primer IEC 62682:2022 ed. 2.0 (ISBN 978-2-8322-6270-2), selaras ANSI/ISA-18.2 tentang manajemen sistem alarm industri proses; tidak membahas detail teknis perangkat lunak konfigurasi.</p>
@@ -1365,10 +1449,12 @@
 <details>
 <summary><h2>Bab 9: Ritme Sirkadian, Utang Tidur, dan Fisiologi Fatigue</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini menjelaskan dasar biologis rasa kantuk, bagaimana utang tidur menumpuk pada pekerja shift, dan dampaknya terhadap akurasi kognitif.</p>
+<p><strong>Catatan:</strong> Bab ini menjelaskan dasar biologis rasa kantuk, bagaimana utang tidur menumpuk pada pekerja shift, dan dampaknya terhadap akurasi kognitif.</p>
 
   <details>
   <summary><h3>A. Ritme sirkadian dan jendela kerentanan malam hari</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 9A berfokus pada ritme sirkadian dan jendela kerentanan malam hari sebagai bagian operasional dari kerangka Bab 9, menghubungkan konsep Bab 8 menuju penerapan pada Bab 9B (Model Dua Proses pengaturan kantuk (Proses S dan Proses C)).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1388,7 +1474,7 @@
   <p>Contoh: pemeliharaan penggantian katup berisiko tinggi yang seharusnya bisa dilakukan pukul 09.00 dipaksakan pukul 03.00 pagi untuk menghemat waktu henti. Risiko salah pasang meningkat tajam. Latihan: identifikasi tiga tugas berisiko tinggi di fasilitas kerja yang berlangsung dalam WOCL.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 9A membatasi bahasan secara khusus pada <em>Ritme sirkadian dan jendela kerentanan malam hari</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 8, sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 9B (Model Dua Proses pengaturan kantuk (Proses S dan Proses C)); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Dasar biologis bagi perancangan rotasi shift di Bab 10; rujukan Wickens, Helton, Hollands, &amp; Banbury (2022), <em>Engineering Psychology and Human Performance</em>, ed. ke-5, Routledge, ISBN 978-1-032-01173-8.</p>
@@ -1400,6 +1486,8 @@
 
   <details>
   <summary><h3>B. Model Dua Proses pengaturan kantuk (Proses S dan Proses C)</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 9B berfokus pada model dua proses pengaturan kantuk (proses s dan proses c) sebagai bagian operasional dari kerangka Bab 9, menghubungkan konsep Bab 9A (Ritme sirkadian dan jendela kerentanan malam hari) menuju penerapan pada Bab 9C (Akumulasi utang tidur dan penurunan kinerja kumulatif).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1419,10 +1507,10 @@
   <p>Contoh: operator yang bangun pukul 06.00 pagi lalu bekerja lembur hingga pukul 04.00 dini hari sudah terjaga 22 jam (Proses S tinggi) tepat pada WOCL (Proses C rendah), menghasilkan penurunan kinerja drastis. Latihan: bandingkan risiko kantuk antara shift malam pertama dan shift pagi yang dimulai pukul 05.00.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 9B membatasi bahasan secara khusus pada <em>Model Dua Proses pengaturan kantuk (Proses S dan Proses C)</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 9A (Ritme sirkadian dan jendela kerentanan malam hari), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 9C (Akumulasi utang tidur dan penurunan kinerja kumulatif); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyambung Bab 9A dan menjadi landasan penjadwalan aman di Bab 10.</p>
+<p>Menyambung Bab 9A dan menjadi landasan penjadwalan aman di Bab 10. Rujukan primer: ISO 10075-1:2017 (kelelahan mental); Wickens et al. (2022), Bab 11 (stres dan tidur); prinsip model dua proses Borbély (1982).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengizinkan operator langsung mengoperasikan alat berbahaya dalam beberapa menit setelah terbangun dari tidur siang singkat tanpa memperhitungkan <em>sleep inertia</em>.</p>
@@ -1431,6 +1519,8 @@
 
   <details>
   <summary><h3>C. Akumulasi utang tidur dan penurunan kinerja kumulatif</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 9C berfokus pada akumulasi utang tidur dan penurunan kinerja kumulatif sebagai bagian operasional dari kerangka Bab 9, menghubungkan konsep Bab 9B (Model Dua Proses pengaturan kantuk (Proses S dan Proses C)) menuju penerapan pada Bab 9D (Gejala kognitif kelelahan: microsleep, tunnel vision, dan pengambilan risiko).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1450,10 +1540,10 @@
   <p>Contoh terhitung: seorang pekerja membutuhkan 8,0 jam tidur per hari tetapi hanya memperoleh 5,5 jam selama 5 shift malam berturut-turut. Defisit harian adalah 2.5 jam, sehingga total utang tidur mencapai $D_5 = 5 \times 2.5 = 12.5\,\text{jam}$ — lebih dari satu malam penuh kehilangan tidur. Latihan: hitung utang tidur jika durasi tidur meningkat menjadi 6,5 jam per hari selama 4 hari.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 9C membatasi bahasan secara khusus pada <em>Akumulasi utang tidur dan penurunan kinerja kumulatif</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 9B (Model Dua Proses pengaturan kantuk (Proses S dan Proses C)), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 9D (Gejala kognitif kelelahan: microsleep, tunnel vision, dan pengambilan risiko); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Terhubung langsung dengan batasan jumlah shift malam berurutan pada Bab 10; rujukan ISO 10075-1:2017 (prinsip umum &amp; definisi beban kerja mental), ISO 10075-2 (prinsip desain), dan ISO 10075-3 (pengukuran).</p>
+  <p>Terhubung langsung dengan batasan jumlah shift malam berurutan pada Bab 10; rujukan ISO 10075-1:2017 (prinsip umum &amp; definisi beban kerja mental), ISO 10075-2 (prinsip desain), dan ISO 10075-3 (pengukuran). Sumber: ISO 10075-1:2017 (kelelahan mental); Wickens et al. (2022), Bab 11 (stres dan tidur); prinsip model dua proses Borbély (1982).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira satu kali tidur panjang selama 9 jam sudah cukup melunasi utang tidur yang menumpuk selama seminggu penuh.</p>
@@ -1462,6 +1552,8 @@
 
   <details>
   <summary><h3>D. Gejala kognitif kelelahan: microsleep, tunnel vision, dan pengambilan risiko</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 9D berfokus pada gejala kognitif kelelahan: microsleep, tunnel vision, dan pengambilan risiko sebagai bagian operasional dari kerangka Bab 9, menghubungkan konsep Bab 9C (Akumulasi utang tidur dan penurunan kinerja kumulatif) menuju penerapan pada Bab 9E (Pengaruh faktor non-kerja: perjalanan pulang-pergi dan kualitas lingkungan tidur).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1481,10 +1573,10 @@
   <p>Contoh: operator mengemudi forklift di area gudang tidak menyadari pejalan kaki di sisi samping selama 3 detik (<em>microsleep</em> + <em>tunnel vision</em>). Latihan: buat tiga langkah tindakan aman bila rekan kerja menunjukkan gejala kelelahan berat di tengah shift malam.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 9D membatasi bahasan secara khusus pada <em>Gejala kognitif kelelahan: microsleep, tunnel vision, dan pengambilan risiko</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 9C (Akumulasi utang tidur dan penurunan kinerja kumulatif), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 9E (Pengaruh faktor non-kerja: perjalanan pulang-pergi dan kualitas lingkungan tidur); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mendukung intervensi pengawasan silang dan sistem pelaporan FRMS pada Bab 10.</p>
+<p>Mendukung intervensi pengawasan silang dan sistem pelaporan FRMS pada Bab 10. Rujukan primer: ISO 10075-1:2017 (kelelahan mental); Wickens et al. (2022), Bab 11 (stres dan tidur); prinsip model dua proses Borbély (1982).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memercayai klaim subjektif pekerja yang lelah bahwa ia 'masih kuat', karena kelelahan justru merusak kemampuan menilai kinerja diri sendiri.</p>
@@ -1493,6 +1585,8 @@
 
   <details>
   <summary><h3>E. Pengaruh faktor non-kerja: perjalanan pulang-pergi dan kualitas lingkungan tidur</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 9E berfokus pada pengaruh faktor non-kerja: perjalanan pulang-pergi dan kualitas lingkungan tidur sebagai bagian operasional dari kerangka Bab 9, menghubungkan konsep Bab 9D (Gejala kognitif kelelahan: microsleep, tunnel vision, dan pengambilan risiko) menuju penerapan pada Bab 10.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1509,13 +1603,13 @@
   <p>Hitung peluang tidur bersih: $T_{\text{peluang}} = 24 - T_{\text{shift}} - T_{\text{perjalanan}} - T_{\text{pribadi}}$. Jika shift 12 jam disertai perjalanan total 3 jam dan aktivitas pribadi 2 jam, peluang tidur maksimal tinggal 7 jam (sering kali tidur nyata jauh di bawah itu).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: shift malam 12 jam terlihat hanya menyisakan 12 jam libur, namun setelah dikurangi perjalanan 2 jam dan rutinitas pribadi 2,5 jam, waktu tidur ideal sulit tercapai. Latihan: hitung $T_{\text{peluang}}$ untuk jadwal shift 8 jam vs 12 jam dengan jarak tempuh masing-masing.</p>
+<p>Contoh: shift malam 12 jam terlihat hanya menyisakan 12 jam libur, namun setelah dikurangi perjalanan 2 jam dan rutinitas pribadi 2,5 jam, waktu tidur ideal sulit tercapai. Latihan: hitung $T_{\text{peluang}}$ untuk jadwal shift 8 jam vs 12 jam dengan jarak tempuh masing-masing. Perhitungan eksplisit peluang tidur: $T_{\text{peluang}} = 24 - 12 - 2 - 2{,}5 = 7{,}5\,\text{jam}$, sehingga terhadap target tidur 8,0 jam sudah terjadi defisit minimal 0,5 jam per hari bahkan sebelum memperhitungkan latensi tidur.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 9E membatasi bahasan secara khusus pada <em>Pengaruh faktor non-kerja: perjalanan pulang-pergi dan kualitas lingkungan tidur</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 9D (Gejala kognitif kelelahan: microsleep, tunnel vision, dan pengambilan risiko), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 10; analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyambung Bab 10 mengenai desain jadwal dan pengendalian risiko perjalanan pekerja shift.</p>
+<p>Menyambung Bab 10 mengenai desain jadwal dan pengendalian risiko perjalanan pekerja shift. Rujukan primer: ISO 10075-1:2017 (kelelahan mental); Wickens et al. (2022), Bab 11 (stres dan tidur); prinsip model dua proses Borbély (1982).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menghitung masa istirahat antar-shift hanya dari jam keluar sampai jam masuk pabrik tanpa memperhitungkan waktu perjalanan.</p>
@@ -1527,10 +1621,12 @@
 <details>
 <summary><h2>Bab 10: Rotasi Shift dan Manajemen Fatigue (FRMS Pengantar)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini membahas prinsip ergonomis penjadwalan shift serta pengantar Sistem Manajemen Risiko Kelelahan (FRMS) sebagai pendekatan berlapis berbasis risiko.</p>
+<p><strong>Catatan:</strong> Bab ini membahas prinsip ergonomis penjadwalan shift serta pengantar Sistem Manajemen Risiko Kelelahan (FRMS) sebagai pendekatan berlapis berbasis risiko.</p>
 
   <details>
   <summary><h3>A. Prinsip arah rotasi maju (forward rotation)</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 10A berfokus pada prinsip arah rotasi maju (forward rotation) sebagai bagian operasional dari kerangka Bab 10, menghubungkan konsep Bab 9 menuju penerapan pada Bab 10B (Perbandingan rotasi cepat vs rotasi lambat dan shift 8 vs 12 jam).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1550,10 +1646,10 @@
   <p>Contoh: pekerja berpindah dari Sore (15.00–23.00) ke Pagi (07.00–15.00) hanya memiliki jeda 8 jam di luar pabrik (<em>quick return</em>), memangkas waktu tidur menjadi kurang dari 5 jam. Latihan: ubah satu jadwal rotasi mundur menjadi rotasi maju dan hitung selisih jeda antar-shift.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 10A membatasi bahasan secara khusus pada <em>Prinsip arah rotasi maju (forward rotation)</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 9, sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 10B (Perbandingan rotasi cepat vs rotasi lambat dan shift 8 vs 12 jam); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menindaklanjuti fisiologi ritme sirkadian di Bab 9; rujukan ISO 10075-1:2017 (prinsip umum &amp; definisi beban kerja mental), ISO 10075-2 (prinsip desain), dan ISO 10075-3 (pengukuran).</p>
+  <p>Menindaklanjuti fisiologi ritme sirkadian di Bab 9; rujukan ISO 10075-1:2017 (prinsip umum &amp; definisi beban kerja mental), ISO 10075-2 (prinsip desain), dan ISO 10075-3 (pengukuran). Sumber: ISO/FDIS 10075-2; ISO 10075-1:2017; prinsip Fatigue Risk Management System (FRMS) industri dan Wickens et al. (2022).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memaksakan perubahan mendadak dari shift malam ke shift pagi hanya karena kebutuhan pengisian absen sementara tanpa jeda istirahat cukup.</p>
@@ -1562,6 +1658,8 @@
 
   <details>
   <summary><h3>B. Perbandingan rotasi cepat vs rotasi lambat dan shift 8 vs 12 jam</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 10B berfokus pada perbandingan rotasi cepat vs rotasi lambat dan shift 8 vs 12 jam sebagai bagian operasional dari kerangka Bab 10, menghubungkan konsep Bab 10A (Prinsip arah rotasi maju (forward rotation)) menuju penerapan pada Bab 10C (Serah terima shift (shift handover) yang aman dari galat kognitif).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1581,10 +1679,10 @@
   <p>Contoh: ruang kendali kilang yang memakai shift 12 jam dengan 2 malam lalu 3 hari libur menjaga utang tidur jauh lebih rendah daripada pola 6 malam berturut-turut. Latihan: susun tabel kelebihan-kekurangan jadwal 8 jam dan 12 jam untuk lini manufaktur presisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 10B membatasi bahasan secara khusus pada <em>Perbandingan rotasi cepat vs rotasi lambat dan shift 8 vs 12 jam</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 10A (Prinsip arah rotasi maju (forward rotation)), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 10C (Serah terima shift (shift handover) yang aman dari galat kognitif); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Selaras dengan prinsip perancangan kondisi kerja ISO 10075-1:2017 (prinsip umum &amp; definisi beban kerja mental), ISO 10075-2 (prinsip desain), dan ISO 10075-3 (pengukuran) dan perhitungan utang tidur Bab 9C.</p>
+  <p>Selaras dengan prinsip perancangan kondisi kerja ISO 10075-1:2017 (prinsip umum &amp; definisi beban kerja mental), ISO 10075-2 (prinsip desain), dan ISO 10075-3 (pengukuran) dan perhitungan utang tidur Bab 9C. Sumber: ISO/FDIS 10075-2; ISO 10075-1:2017; prinsip Fatigue Risk Management System (FRMS) industri dan Wickens et al. (2022).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menerapkan shift 12 jam pada pekerjaan inspeksi visual monoton tanpa menambah jadwal rotasi tugas maupun pengawasan malam hari.</p>
@@ -1593,6 +1691,8 @@
 
   <details>
   <summary><h3>C. Serah terima shift (shift handover) yang aman dari galat kognitif</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 10C berfokus pada serah terima shift (shift handover) yang aman dari galat kognitif sebagai bagian operasional dari kerangka Bab 10, menghubungkan konsep Bab 10B (Perbandingan rotasi cepat vs rotasi lambat dan shift 8 vs 12 jam) menuju penerapan pada Bab 10D (Kerangka dasar FRMS: pendekatan berlapis berbasis risiko).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1612,10 +1712,10 @@
   <p>Contoh: tim malam tidak mencatat bahwa satu katup pengaman sedang di-bypass untuk pemeliharaan; tim pagi langsung menaikkan tekanan sistem. Penggunaan formulir handover wajib mencegah celaka ini. Latihan: buat kerangka catatan handover 5 poin untuk satu stasiun utilitas.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 10C membatasi bahasan secara khusus pada <em>Serah terima shift (shift handover) yang aman dari galat kognitif</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 10B (Perbandingan rotasi cepat vs rotasi lambat dan shift 8 vs 12 jam), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 10D (Kerangka dasar FRMS: pendekatan berlapis berbasis risiko); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyambung kesadaran situasional (Bab 2E) dan pencegahan kondisi laten (Bab 5A).</p>
+<p>Menyambung kesadaran situasional (Bab 2E) dan pencegahan kondisi laten (Bab 5A). Rujukan primer: ISO/FDIS 10075-2; ISO 10075-1:2017; prinsip Fatigue Risk Management System (FRMS) industri dan Wickens et al. (2022).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengandalkan obrolan cepat sambil berjalan keluar gerbang atau sekadar membiarkan catatan tempel tak bertanggal di monitor.</p>
@@ -1624,6 +1724,8 @@
 
   <details>
   <summary><h3>D. Kerangka dasar FRMS: pendekatan berlapis berbasis risiko</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 10D berfokus pada kerangka dasar frms: pendekatan berlapis berbasis risiko sebagai bagian operasional dari kerangka Bab 10, menghubungkan konsep Bab 10C (Serah terima shift (shift handover) yang aman dari galat kognitif) menuju penerapan pada Bab 10E (Higiene tidur praktis dan strategi tidur singkat terkendali (power nap)).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1643,10 +1745,10 @@
   <p>Contoh: ketika pekerja gagal mencapai tidur cukup akibat urusan keluarga darurat (Lapis 2 bocor), kebijakan <em>fit-for-duty</em> memperbolehkannya melapor tanpa takut sanksi untuk dialihkan ke tugas non-kritis (Lapis 3 menahan risiko). Latihan: petakan satu program perusahaan Anda ke empat lapis FRMS.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 10D membatasi bahasan secara khusus pada <em>Kerangka dasar FRMS: pendekatan berlapis berbasis risiko</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 10C (Serah terima shift (shift handover) yang aman dari galat kognitif), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 10E (Higiene tidur praktis dan strategi tidur singkat terkendali (power nap)); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi prinsip pertahanan berlapis (Bab 5E) dan fisiologi tidur (Bab 9).</p>
+<p>Melengkapi prinsip pertahanan berlapis (Bab 5E) dan fisiologi tidur (Bab 9). Rujukan primer: ISO/FDIS 10075-2; ISO 10075-1:2017; prinsip Fatigue Risk Management System (FRMS) industri dan Wickens et al. (2022).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyangka FRMS cukup berupa peraturan tertulis batas lembur maksimal tanpa memeriksa apakah pekerja benar-benar sempat tidur dan aman melapor.</p>
@@ -1655,6 +1757,8 @@
 
   <details>
   <summary><h3>E. Higiene tidur praktis dan strategi tidur singkat terkendali (power nap)</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 10E berfokus pada higiene tidur praktis dan strategi tidur singkat terkendali (power nap) sebagai bagian operasional dari kerangka Bab 10, menghubungkan konsep Bab 10D (Kerangka dasar FRMS: pendekatan berlapis berbasis risiko) menuju penerapan pada Bab 10F (Pengendalian risiko lembur mendadak dan indeks kelelahan jadwal).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1674,10 +1778,10 @@
   <p>Contoh: pekerja yang tidur siang 20 menit pada pukul 02.30 saat jeda resmi menunjukkan penurunan kesalahan deteksi selama sisa shift dibanding rekan tanpa jeda. Latihan: susun satu kartu panduan higiene tidur ringkas untuk pekerja shift malam baru.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 10E membatasi bahasan secara khusus pada <em>Higiene tidur praktis dan strategi tidur singkat terkendali (power nap)</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 10D (Kerangka dasar FRMS: pendekatan berlapis berbasis risiko), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 10F (Pengendalian risiko lembur mendadak dan indeks kelelahan jadwal); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyambung Bab 9B mengenai <em>sleep inertia</em> dan Bab 10D (FRMS).</p>
+<p>Menyambung Bab 9B mengenai <em>sleep inertia</em> dan Bab 10D (FRMS). Rujukan primer: ISO/FDIS 10075-2; ISO 10075-1:2017; prinsip Fatigue Risk Management System (FRMS) industri dan Wickens et al. (2022).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Tidur lebih dari 45–60 menit pada jeda shift malam sehingga terjaga dalam keadaan grogi berat (<em>sleep inertia</em>) tepat saat menangani alarm penting.</p>
@@ -1686,6 +1790,8 @@
 
   <details>
   <summary><h3>F. Pengendalian risiko lembur mendadak dan indeks kelelahan jadwal</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 10F berfokus pada pengendalian risiko lembur mendadak dan indeks kelelahan jadwal sebagai bagian operasional dari kerangka Bab 10, menghubungkan konsep Bab 10E (Higiene tidur praktis dan strategi tidur singkat terkendali (power nap)) menuju penerapan pada Bab 11.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1705,10 +1811,10 @@
   <p>Contoh: seorang teknisi senior selalu dipanggil setiap akhir pekan untuk mengatasi gangguan mesin sehingga bekerja 14 hari berturut-turut. Penjadwalan rotasi piket meratakan beban ke empat teknisi. Latihan: evaluasi satu contoh rekap jam kerja dua minggu untuk menemukan tiga titik rawan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 10F membatasi bahasan secara khusus pada <em>Pengendalian risiko lembur mendadak dan indeks kelelahan jadwal</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 10E (Higiene tidur praktis dan strategi tidur singkat terkendali (power nap)), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 11; analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 10 dan merangkum penerapan FRMS tingkat pengantar.</p>
+<p>Menutup Bab 10 dan merangkum penerapan FRMS tingkat pengantar. Rujukan primer: ISO/FDIS 10075-2; ISO 10075-1:2017; prinsip Fatigue Risk Management System (FRMS) industri dan Wickens et al. (2022).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Hanya mengaudit jadwal kerja rencana tanpa membandingkannya dengan jam kerja aktual setelah ditambah lembur darurat.</p>
@@ -1720,10 +1826,12 @@
 <details>
 <summary><h2>Bab 11: Ergonomi Antarmuka HMI (Prinsip Kognitif Pengantar)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini membahas prinsip penyajian informasi dan interaksi manusia-sistem agar operator cepat memahami status proses tanpa tersesat dalam layar yang rumit.</p>
+<p><strong>Catatan:</strong> Bab ini membahas prinsip penyajian informasi dan interaksi manusia-sistem agar operator cepat memahami status proses tanpa tersesat dalam layar yang rumit.</p>
 
   <details>
   <summary><h3>A. Tujuh prinsip interaksi ISO 9241-110:2020</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 11A berfokus pada tujuh prinsip interaksi iso 9241-110:2020 sebagai bagian operasional dari kerangka Bab 11, menghubungkan konsep Bab 10 menuju penerapan pada Bab 11B (Hierarki informasi dan desain HMI berkinerja tinggi (gambaran umum)).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1743,10 +1851,10 @@
   <p>Contoh: kolom masukan suhu yang langsung menampilkan rentang sah (mis. 50–120 °C) dan meminta konfirmasi bila operator mengetik 150 menerapkan prinsip ketahanan terhadap kesalahan. Latihan: nilai satu layar mesin di pabrik menggunakan minimal empat prinsip ISO 9241-110.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 11A membatasi bahasan secara khusus pada <em>Tujuh prinsip interaksi ISO 9241-110:2020</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 10, sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 11B (Hierarki informasi dan desain HMI berkinerja tinggi (gambaran umum)); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Rujukan resmi ISO 9241-110:2020 (7 prinsip interaksi ergonomi manusia-sistem); tidak membahas detail pengodean maupun desain teknis grafis SCADA.</p>
+  <p>Rujukan resmi ISO 9241-110:2020 (7 prinsip interaksi ergonomi manusia-sistem); tidak membahas detail pengodean maupun desain teknis grafis SCADA. Sumber: ISO 9241-110:2020 (7 prinsip interaksi); ISO 11064-4:2013 (pusat kendali); IEC 62682:2022.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menganggap layar yang penuh efek visual menarik otomatis baik secara ergonomis meski menyembunyikan informasi tugas penting.</p>
@@ -1755,6 +1863,8 @@
 
   <details>
   <summary><h3>B. Hierarki informasi dan desain HMI berkinerja tinggi (gambaran umum)</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 11B berfokus pada hierarki informasi dan desain hmi berkinerja tinggi (gambaran umum) sebagai bagian operasional dari kerangka Bab 11, menghubungkan konsep Bab 11A (Tujuh prinsip interaksi ISO 9241-110:2020) menuju penerapan pada Bab 11C (Kesesuaian stimulus-respons dan tata letak kontrol fisik).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1774,7 +1884,7 @@
   <p>Contoh: ketika lima puluh pompa berstatus normal ditampilkan abu-abu tenang, satu pompa yang mengalami alarm suhu tinggi berwarna kuning-oranye langsung terlihat dalam kurang dari 1 detik. Latihan: jelaskan informasi apa yang seharusnya ada di layar gambaran umum Level 1.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 11B membatasi bahasan secara khusus pada <em>Hierarki informasi dan desain HMI berkinerja tinggi (gambaran umum)</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 11A (Tujuh prinsip interaksi ISO 9241-110:2020), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 11C (Kesesuaian stimulus-respons dan tata letak kontrol fisik); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Selaras dengan prinsip alarm Bab 8D dan ISO 11064 seri (desain ergonomi pusat kendali, Bagian 1–7, termasuk Bagian 4:2013).</p>
@@ -1786,6 +1896,8 @@
 
   <details>
   <summary><h3>C. Kesesuaian stimulus-respons dan tata letak kontrol fisik</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 11C berfokus pada kesesuaian stimulus-respons dan tata letak kontrol fisik sebagai bagian operasional dari kerangka Bab 11, menghubungkan konsep Bab 11B (Hierarki informasi dan desain HMI berkinerja tinggi (gambaran umum)) menuju penerapan pada Bab 11D (Penyajian grafik tren, rentang operasi, dan indikator analog vs digital).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1805,7 +1917,7 @@
   <p>Contoh: panel lama menempatkan saklar Pompa 1–2–3 di bawah indikator Pompa 3–2–1; menukar pelabelan dan kabel ke urutan seragam memangkas insiden salah matikan pompa. Latihan: periksa satu panel mesin lokal untuk menemukan ketidaksesuaian spasial.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 11C membatasi bahasan secara khusus pada <em>Kesesuaian stimulus-respons dan tata letak kontrol fisik</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 11B (Hierarki informasi dan desain HMI berkinerja tinggi (gambaran umum)), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 11D (Penyajian grafik tren, rentang operasi, dan indikator analog vs digital); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Menyambung Bab 4A (pencegahan slip) dan Bab 13 (kontrol motorik); rujukan Wickens, Helton, Hollands, &amp; Banbury (2022), <em>Engineering Psychology and Human Performance</em>, ed. ke-5, Routledge, ISBN 978-1-032-01173-8.</p>
@@ -1817,6 +1929,8 @@
 
   <details>
   <summary><h3>D. Penyajian grafik tren, rentang operasi, dan indikator analog vs digital</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 11D berfokus pada penyajian grafik tren, rentang operasi, dan indikator analog vs digital sebagai bagian operasional dari kerangka Bab 11, menghubungkan konsep Bab 11C (Kesesuaian stimulus-respons dan tata letak kontrol fisik) menuju penerapan pada Bab 11E (Prinsip ergonomi tata letak konsol dan jarak pandang (ISO 11064 pengantar)).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1836,7 +1950,7 @@
   <p>Contoh: melihat angka suhu '87,4 °C' saja tidak memberitahukan apakah suhu sedang stabil atau melesat naik. Menambah grafik tren 15 menit terakhir langsung memperjelas urgensi tindakan. Latihan: tentukan format tampilan terbaik untuk tekanan uap, penghitung produksi, dan kecepatan motor.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 11D membatasi bahasan secara khusus pada <em>Penyajian grafik tren, rentang operasi, dan indikator analog vs digital</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 11C (Kesesuaian stimulus-respons dan tata letak kontrol fisik), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 11E (Prinsip ergonomi tata letak konsol dan jarak pandang (ISO 11064 pengantar)); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Mendukung kesadaran situasional Bab 2E; rujukan ISO 11064 seri (desain ergonomi pusat kendali, Bagian 1–7, termasuk Bagian 4:2013) dan Wickens, Helton, Hollands, &amp; Banbury (2022), <em>Engineering Psychology and Human Performance</em>, ed. ke-5, Routledge, ISBN 978-1-032-01173-8.</p>
@@ -1848,6 +1962,8 @@
 
   <details>
   <summary><h3>E. Prinsip ergonomi tata letak konsol dan jarak pandang (ISO 11064 pengantar)</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 11E berfokus pada prinsip ergonomi tata letak konsol dan jarak pandang (iso 11064 pengantar) sebagai bagian operasional dari kerangka Bab 11, menghubungkan konsep Bab 11D (Penyajian grafik tren, rentang operasi, dan indikator analog vs digital) menuju penerapan pada Bab 12.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1867,7 +1983,7 @@
   <p>Contoh: layar dinding informasi umum dipasang terlalu tinggi sehingga operator yang sering meliriknya mengalami nyeri leher dan mengurangi frekuensi pantauan. Latihan: ukur perkiraan sudut pandang layar utama dari posisi duduk nyaman di tempat kerja.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 11E membatasi bahasan secara khusus pada <em>Prinsip ergonomi tata letak konsol dan jarak pandang (ISO 11064 pengantar)</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 11D (Penyajian grafik tren, rentang operasi, dan indikator analog vs digital), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 12; analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Rujukan primer ISO 11064 seri (desain ergonomi pusat kendali, Bagian 1–7, termasuk Bagian 4:2013); menghubungkan ergonomi fisik dan kognitif.</p>
@@ -1882,10 +1998,12 @@
 <details>
 <summary><h2>Bab 12: Pengambilan Keputusan di Bawah Tekanan Waktu</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini membahas bagaimana operator menilai situasi darurat yang cepat berubah, hukum waktu reaksi pilihan, dan pelatihan ketahanan keputusan.</p>
+<p><strong>Catatan:</strong> Bab ini membahas bagaimana operator menilai situasi darurat yang cepat berubah, hukum waktu reaksi pilihan, dan pelatihan ketahanan keputusan.</p>
 
   <details>
   <summary><h3>A. Keputusan analitis vs keputusan naturalistik (RPD)</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 12A berfokus pada keputusan analitis vs keputusan naturalistik (rpd) sebagai bagian operasional dari kerangka Bab 12, menghubungkan konsep Bab 11 menuju penerapan pada Bab 12B (Hukum Hick-Hyman dan penyederhanaan jumlah pilihan aksi).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1905,7 +2023,7 @@
   <p>Contoh: saat alarm kebocoran gas utama berbunyi, operator berpengalaman segera menutup katup isolasi berdasarkan pola latihan darurat (RPD), lalu memverifikasi pembacaan tekanan turun. Latihan: jelaskan kapan perusahaan harus memakai analisis multi-opsi formal dibanding RPD.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 12A membatasi bahasan secara khusus pada <em>Keputusan analitis vs keputusan naturalistik (RPD)</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 11, sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 12B (Hukum Hick-Hyman dan penyederhanaan jumlah pilihan aksi); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Menyambung Bab 2D (model mental) dan Bab 4B (SRK); rujukan Wickens, Helton, Hollands, &amp; Banbury (2022), <em>Engineering Psychology and Human Performance</em>, ed. ke-5, Routledge, ISBN 978-1-032-01173-8.</p>
@@ -1917,6 +2035,8 @@
 
   <details>
   <summary><h3>B. Hukum Hick-Hyman dan penyederhanaan jumlah pilihan aksi</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 12B berfokus pada hukum hick-hyman dan penyederhanaan jumlah pilihan aksi sebagai bagian operasional dari kerangka Bab 12, menghubungkan konsep Bab 12A (Keputusan analitis vs keputusan naturalistik (RPD)) menuju penerapan pada Bab 12C (Efek stres waktu terhadap penyempitan perhatian (stress narrowing)).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1936,7 +2056,7 @@
   <p>Contoh terhitung: jika $a = 0{,}20\,\mathrm{s}$ dan $b = 0{,}15\,\mathrm{s/bit}$, menu berisi $n=3$ pilihan menghasilkan $RT = 0{,}20 + 0{,}15\log_2(4) = 0.50\,\mathrm{s}$. Jika menu diperluas menjadi $n=7$ pilihan setara, $RT = 0{,}20 + 0{,}15\log_2(8) = 0.65\,\mathrm{s}$ (bertambah 0.15 s). Latihan: hitung $RT$ bila jumlah pilihan menjadi 15.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 12B membatasi bahasan secara khusus pada <em>Hukum Hick-Hyman dan penyederhanaan jumlah pilihan aksi</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 12A (Keputusan analitis vs keputusan naturalistik (RPD)), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 12C (Efek stres waktu terhadap penyempitan perhatian (stress narrowing)); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Menghubungkan Bab 11 (antarmuka) dan kecepatan respons darurat; rujukan Wickens, Helton, Hollands, &amp; Banbury (2022), <em>Engineering Psychology and Human Performance</em>, ed. ke-5, Routledge, ISBN 978-1-032-01173-8.</p>
@@ -1948,6 +2068,8 @@
 
   <details>
   <summary><h3>C. Efek stres waktu terhadap penyempitan perhatian (stress narrowing)</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 12C berfokus pada efek stres waktu terhadap penyempitan perhatian (stress narrowing) sebagai bagian operasional dari kerangka Bab 12, menghubungkan konsep Bab 12B (Hukum Hick-Hyman dan penyederhanaan jumlah pilihan aksi) menuju penerapan pada Bab 12D (Komunikasi tim darurat dan closed-loop communication).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1967,7 +2089,7 @@
   <p>Contoh: dalam simulasi kegagalan pompa, operator terpaku menatap grafik arus motor dan tidak menyadari indikator tekanan saluran buang sudah melampaui batas. Latihan: tinjau satu SOP darurat dan pangkas kalimat bertele-tele menjadi instruksi pendek.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 12C membatasi bahasan secara khusus pada <em>Efek stres waktu terhadap penyempitan perhatian (stress narrowing)</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 12B (Hukum Hick-Hyman dan penyederhanaan jumlah pilihan aksi), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 12D (Komunikasi tim darurat dan closed-loop communication); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Terkait Bab 2E (kesadaran situasional) dan Bab 1E (overload); rujukan Wickens, Helton, Hollands, &amp; Banbury (2022), <em>Engineering Psychology and Human Performance</em>, ed. ke-5, Routledge, ISBN 978-1-032-01173-8.</p>
@@ -1979,6 +2101,8 @@
 
   <details>
   <summary><h3>D. Komunikasi tim darurat dan closed-loop communication</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 12D berfokus pada komunikasi tim darurat dan closed-loop communication sebagai bagian operasional dari kerangka Bab 12, menghubungkan konsep Bab 12C (Efek stres waktu terhadap penyempitan perhatian (stress narrowing)) menuju penerapan pada Bab 12E (Peran simulasi dan debriefing untuk ketahanan keputusan).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1998,10 +2122,10 @@
   <p>Contoh: 'Teknisi Budi, tutup katup isolasi V-104.' → 'Dimengerti, menutup katup isolasi V-104.' → 'Benar, V-104.' Latihan: perbaiki dua contoh instruksi lapangan yang rawan salah tafsir menjadi format <em>closed-loop</em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 12D membatasi bahasan secara khusus pada <em>Komunikasi tim darurat dan closed-loop communication</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 12C (Efek stres waktu terhadap penyempitan perhatian (stress narrowing)), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 12E (Peran simulasi dan debriefing untuk ketahanan keputusan); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi serah terima shift pada Bab 10C dan mitigasi active failure di Bab 5.</p>
+<p>Melengkapi serah terima shift pada Bab 10C dan mitigasi active failure di Bab 5. Rujukan primer: Wickens et al. (2022), ISBN 978-1-032-01173-8, Bab 8–9 (pengambilan keputusan naturalistik dan komunikasi); Reason (1990).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menganggap anggukan kepala atau jawaban singkat 'oke' sudah cukup memastikan penerima memahami nomor katup yang tepat.</p>
@@ -2010,6 +2134,8 @@
 
   <details>
   <summary><h3>E. Peran simulasi dan debriefing untuk ketahanan keputusan</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 12E berfokus pada peran simulasi dan debriefing untuk ketahanan keputusan sebagai bagian operasional dari kerangka Bab 12, menghubungkan konsep Bab 12D (Komunikasi tim darurat dan closed-loop communication) menuju penerapan pada Bab 13.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2029,7 +2155,7 @@
   <p>Contoh: setelah simulasi padam listrik total, tim menyadari letak buku prosedur darurat sulit dicari dalam penerangan cadangan. Lampu senter dan salinan terbungkus langsung dipasang di laci konsol. Latihan: rancang satu skenario <em>table-top exercise</em> 30 menit.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 12E membatasi bahasan secara khusus pada <em>Peran simulasi dan debriefing untuk ketahanan keputusan</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 12D (Komunikasi tim darurat dan closed-loop communication), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 13; analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Menyambung model mental Bab 2D dan just culture Bab 5D; rujukan Wickens, Helton, Hollands, &amp; Banbury (2022), <em>Engineering Psychology and Human Performance</em>, ed. ke-5, Routledge, ISBN 978-1-032-01173-8.</p>
@@ -2044,10 +2170,12 @@
 <details>
 <summary><h2>Bab 13: Hukum Interaksi Motorik dan Waktu Respons Dasar</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini membahas batasan kecepatan dan ketepatan gerak tangan saat mengoperasikan tombol, layar sentuh, maupun panel kontrol di industri.</p>
+<p><strong>Catatan:</strong> Bab ini membahas batasan kecepatan dan ketepatan gerak tangan saat mengoperasikan tombol, layar sentuh, maupun panel kontrol di industri.</p>
 
   <details>
   <summary><h3>A. Batas kecepatan gerak tangan dan akurasi penunjukan</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 13A berfokus pada batas kecepatan gerak tangan dan akurasi penunjukan sebagai bagian operasional dari kerangka Bab 13, menghubungkan konsep Bab 12 menuju penerapan pada Bab 13B (Penggunaan sarung tangan dan lingkungan getaran pada kontrol).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2067,7 +2195,7 @@
   <p>Contoh: tombol 'Hentikan' kecil di sebelah tombol 'Setel Ulang' di layar sentuh berisiko salah tekan bila operator memakai sarung tangan kerja. Memperbesar target dan memberi jarak meminimalkan galat. Latihan: ukur diameter tombol fisik pada satu panel mesin dan evaluasi kenyamanannya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 13A membatasi bahasan secara khusus pada <em>Batas kecepatan gerak tangan dan akurasi penunjukan</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 12, sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 13B (Penggunaan sarung tangan dan lingkungan getaran pada kontrol); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Menyambung ergonomi antarmuka Bab 11; rujukan Wickens, Helton, Hollands, &amp; Banbury (2022), <em>Engineering Psychology and Human Performance</em>, ed. ke-5, Routledge, ISBN 978-1-032-01173-8.</p>
@@ -2079,6 +2207,8 @@
 
   <details>
   <summary><h3>B. Penggunaan sarung tangan dan lingkungan getaran pada kontrol</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 13B berfokus pada penggunaan sarung tangan dan lingkungan getaran pada kontrol sebagai bagian operasional dari kerangka Bab 13, menghubungkan konsep Bab 13A (Batas kecepatan gerak tangan dan akurasi penunjukan) menuju penerapan pada Bab 13C (Perhitungan Hukum Fitts untuk target kontrol dan layar sentuh).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2098,10 +2228,10 @@
   <p>Contoh: operator mesin pres kesulitan menekan layar sentuh kapasitif tipis memakai sarung tangan tahan potong. Menambah saklar tekan fisik berlampu memulihkan kecepatan dan keandalan. Latihan: uji tiga tugas kendali sambil mengenakan APD standar area kerja.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 13B membatasi bahasan secara khusus pada <em>Penggunaan sarung tangan dan lingkungan getaran pada kontrol</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 13A (Batas kecepatan gerak tangan dan akurasi penunjukan), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 13C (Perhitungan Hukum Fitts untuk target kontrol dan layar sentuh); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Berhubungan dengan aspek error tolerance di Bab 4E.</p>
+<p>Berhubungan dengan aspek error tolerance di Bab 4E. Rujukan primer: Wickens et al. (2022), ISBN 978-1-032-01173-8, Bab 6 & 10 (waktu reaksi dan hukum interaksi motorik); ISO 9241-110:2020.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Merancang tombol sentuh rapat hanya berdasarkan pengujian jari telanjang di ruang perancang yang tenang.</p>
@@ -2110,6 +2240,8 @@
 
   <details>
   <summary><h3>C. Perhitungan Hukum Fitts untuk target kontrol dan layar sentuh</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 13C berfokus pada perhitungan hukum fitts untuk target kontrol dan layar sentuh sebagai bagian operasional dari kerangka Bab 13, menghubungkan konsep Bab 13B (Penggunaan sarung tangan dan lingkungan getaran pada kontrol) menuju penerapan pada Bab 13D (Pengelompokan tombol darurat dan pencegahan salah aktivasi).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2129,7 +2261,7 @@
   <p>Contoh terhitung: diketahui $a = 0{,}10\,\mathrm{s}$, $b = 0{,}12\,\mathrm{s/bit}$, dan jarak gerak $D = 0{,}30\,\mathrm{m}$. Untuk target sempit $W_1 = 0{,}015\,\mathrm{m}$, $ID_1 = \log_2(0{,}60/0{,}015) = 5.32\,\mathrm{bit}$, sehingga $MT_1 = 0{,}10 + 0{,}12 \times 5.32 = 0.74\,\mathrm{s}$. Bila lebar target digandakan menjadi $W_2 = 0{,}030\,\mathrm{m}$, $ID_2 = 4.32\,\mathrm{bit}$ dan $MT_2 = 0.62\,\mathrm{s}$ (lebih cepat 0.12 s). Latihan: hitung $MT$ jika jarak $D$ dipangkas menjadi 0,15 m.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 13C membatasi bahasan secara khusus pada <em>Perhitungan Hukum Fitts untuk target kontrol dan layar sentuh</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 13B (Penggunaan sarung tangan dan lingkungan getaran pada kontrol), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 13D (Pengelompokan tombol darurat dan pencegahan salah aktivasi); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Melengkapi Hukum Hick-Hyman (Bab 12B); rujukan Wickens, Helton, Hollands, &amp; Banbury (2022), <em>Engineering Psychology and Human Performance</em>, ed. ke-5, Routledge, ISBN 978-1-032-01173-8.</p>
@@ -2141,6 +2273,8 @@
 
   <details>
   <summary><h3>D. Pengelompokan tombol darurat dan pencegahan salah aktivasi</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 13D berfokus pada pengelompokan tombol darurat dan pencegahan salah aktivasi sebagai bagian operasional dari kerangka Bab 13, menghubungkan konsep Bab 13C (Perhitungan Hukum Fitts untuk target kontrol dan layar sentuh) menuju penerapan pada Bab 13E (Efek kelelahan otot ringan terhadap ketepatan kontrol kognitif).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2160,10 +2294,10 @@
   <p>Contoh: tombol pelepas sistem pemadam ruang panel dilindungi kotak kaca atau penutup angkat, sedangkan tombol <em>E-Stop</em> mesin berupa jamur merah menonjol yang mudah ditekan telapak tangan. Latihan: tinjau tata letak tombol bahaya di satu stasiun kerja.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 13D membatasi bahasan secara khusus pada <em>Pengelompokan tombol darurat dan pencegahan salah aktivasi</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 13C (Perhitungan Hukum Fitts untuk target kontrol dan layar sentuh), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 13E (Efek kelelahan otot ringan terhadap ketepatan kontrol kognitif); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Selaras dengan prinsip error tolerance (Bab 4E) dan standar K3 permesinan.</p>
+<p>Selaras dengan prinsip error tolerance (Bab 4E) dan standar K3 permesinan. Rujukan primer: Wickens et al. (2022), ISBN 978-1-032-01173-8, Bab 6 & 10 (waktu reaksi dan hukum interaksi motorik); ISO 9241-110:2020.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memasang tombol penghentian total pabrik terlalu rendah dan tanpa penghalang tepat di dekat jalur lalu lintas sempit.</p>
@@ -2172,6 +2306,8 @@
 
   <details>
   <summary><h3>E. Efek kelelahan otot ringan terhadap ketepatan kontrol kognitif</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 13E berfokus pada efek kelelahan otot ringan terhadap ketepatan kontrol kognitif sebagai bagian operasional dari kerangka Bab 13, menghubungkan konsep Bab 13D (Pengelompokan tombol darurat dan pencegahan salah aktivasi) menuju penerapan pada Bab 14.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2191,7 +2327,7 @@
   <p>Contoh: memindahkan papan ketik dari rak setinggi bahu ke rak miring setinggi siku memangkas keluhan pegal dan menurunkan kesalahan ketik parameter produksi. Latihan: identifikasi satu tugas input manual yang berpotensi memicu kelelahan lengan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 13E membatasi bahasan secara khusus pada <em>Efek kelelahan otot ringan terhadap ketepatan kontrol kognitif</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 13D (Pengelompokan tombol darurat dan pencegahan salah aktivasi), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 14; analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Terkait tata letak konsol ISO 11064 seri (desain ergonomi pusat kendali, Bagian 1–7, termasuk Bagian 4:2013) dan interaksi fisik-kognitif Bab 1A.</p>
@@ -2206,10 +2342,12 @@
 <details>
 <summary><h2>Bab 14: Otomasi, Kepercayaan Operator, dan Masalah Out-of-the-Loop</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini membahas tantangan interaksi manusia-otomasi: hilangnya kesadaran situasional saat sistem mengambil alih kontrol dan penyesuaian tingkat kepercayaan.</p>
+<p><strong>Catatan:</strong> Bab ini membahas tantangan interaksi manusia-otomasi: hilangnya kesadaran situasional saat sistem mengambil alih kontrol dan penyesuaian tingkat kepercayaan.</p>
 
   <details>
   <summary><h3>A. Tingkat otomasi (Levels of Automation) dari manual hingga otonom</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 14A berfokus pada tingkat otomasi (levels of automation) dari manual hingga otonom sebagai bagian operasional dari kerangka Bab 14, menghubungkan konsep Bab 13 menuju penerapan pada Bab 14B (Sindrom out-of-the-loop (OOTL) dan waktu pemulihan ambil alih).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2229,7 +2367,7 @@
   <p>Contoh: sistem otomatis memberi rekomendasi perubahan rasio campuran dan alasan teknisnya, namun menunggu persetujuan operator sebelum membuka katup utama. Latihan: petakan tiga tugas ruang kendali ke empat tahap LOA.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 14A membatasi bahasan secara khusus pada <em>Tingkat otomasi (Levels of Automation) dari manual hingga otonom</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 13, sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 14B (Sindrom out-of-the-loop (OOTL) dan waktu pemulihan ambil alih); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Rujukan utama Wickens, Helton, Hollands, &amp; Banbury (2022), <em>Engineering Psychology and Human Performance</em>, ed. ke-5, Routledge, ISBN 978-1-032-01173-8; tidak membahas implementasi algoritma kontrol PLC/SCADA.</p>
@@ -2241,6 +2379,8 @@
 
   <details>
   <summary><h3>B. Sindrom out-of-the-loop (OOTL) dan waktu pemulihan ambil alih</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 14B berfokus pada sindrom out-of-the-loop (ootl) dan waktu pemulihan ambil alih sebagai bagian operasional dari kerangka Bab 14, menghubungkan konsep Bab 14A (Tingkat otomasi (Levels of Automation) dari manual hingga otonom) menuju penerapan pada Bab 14C (Kalibrasi kepercayaan: complacency vs distrust).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2260,7 +2400,7 @@
   <p>Contoh: saat kontrol suhu otomatis macet akibat sensor beku, operator baru menyadarinya setelah alarm batas tinggi berbunyi dan membutuhkan beberapa menit untuk menebak posisi bukaan katup manual yang aman. Latihan: rancang satu penanda status agar operator tetap sadar apa yang dilakukan otomasi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 14B membatasi bahasan secara khusus pada <em>Sindrom out-of-the-loop (OOTL) dan waktu pemulihan ambil alih</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 14A (Tingkat otomasi (Levels of Automation) dari manual hingga otonom), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 14C (Kalibrasi kepercayaan: complacency vs distrust); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Menyambung kesadaran situasional Bab 2E dan vigilance Bab 7; rujukan Wickens, Helton, Hollands, &amp; Banbury (2022), <em>Engineering Psychology and Human Performance</em>, ed. ke-5, Routledge, ISBN 978-1-032-01173-8.</p>
@@ -2272,6 +2412,8 @@
 
   <details>
   <summary><h3>C. Kalibrasi kepercayaan: complacency vs distrust</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 14C berfokus pada kalibrasi kepercayaan: complacency vs distrust sebagai bagian operasional dari kerangka Bab 14, menghubungkan konsep Bab 14B (Sindrom out-of-the-loop (OOTL) dan waktu pemulihan ambil alih) menuju penerapan pada Bab 14D (Mode confusion dan bahaya transisi mode tidak transparan).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2291,7 +2433,7 @@
   <p>Contoh: operator mematikan sistem peringatan penghalang otomatis karena terlalu sering salah baca debu (<em>disuse</em>), sehingga kehilangan perlindungan saat bahaya nyata muncul. Latihan: identifikasi satu contoh <em>automation bias</em> dan satu contoh <em>disuse</em> di tempat kerja.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 14C membatasi bahasan secara khusus pada <em>Kalibrasi kepercayaan: complacency vs distrust</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 14B (Sindrom out-of-the-loop (OOTL) dan waktu pemulihan ambil alih), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 14D (Mode confusion dan bahaya transisi mode tidak transparan); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Terkait efek cry-wolf (Bab 6E) dan bias kognitif (Bab 4D); rujukan Wickens, Helton, Hollands, &amp; Banbury (2022), <em>Engineering Psychology and Human Performance</em>, ed. ke-5, Routledge, ISBN 978-1-032-01173-8.</p>
@@ -2303,6 +2445,8 @@
 
   <details>
   <summary><h3>D. Mode confusion dan bahaya transisi mode tidak transparan</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 14D berfokus pada mode confusion dan bahaya transisi mode tidak transparan sebagai bagian operasional dari kerangka Bab 14, menghubungkan konsep Bab 14C (Kalibrasi kepercayaan: complacency vs distrust) menuju penerapan pada Bab 14E (Erosi keterampilan manual (skill decay) akibat otomasi panjang).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2322,7 +2466,7 @@
   <p>Contoh: operator menaikkan tuas daya namun tidak terjadi perubahan karena kontrol masih berada di mode 'Uji Lokal'. Penanda mode terang di sisi atas layar mencegah kebingungan. Latihan: periksa satu peralatan bermode ganda untuk memastikan kejelasan status mode aktifnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 14D membatasi bahasan secara khusus pada <em>Mode confusion dan bahaya transisi mode tidak transparan</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 14C (Kalibrasi kepercayaan: complacency vs distrust), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 14E (Erosi keterampilan manual (skill decay) akibat otomasi panjang); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Berhubungan langsung dengan self-descriptiveness pada ISO 9241-110 (Bab 11A); rujukan Wickens, Helton, Hollands, &amp; Banbury (2022), <em>Engineering Psychology and Human Performance</em>, ed. ke-5, Routledge, ISBN 978-1-032-01173-8.</p>
@@ -2334,6 +2478,8 @@
 
   <details>
   <summary><h3>E. Erosi keterampilan manual (skill decay) akibat otomasi panjang</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 14E berfokus pada erosi keterampilan manual (skill decay) akibat otomasi panjang sebagai bagian operasional dari kerangka Bab 14, menghubungkan konsep Bab 14D (Mode confusion dan bahaya transisi mode tidak transparan) menuju penerapan pada Bab 14F (Prinsip desain adaptif dan transparansi sistem pengambil keputusan).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2353,10 +2499,10 @@
   <p>Contoh: operator ruang kendali baru tidak pernah mempraktikkan penghentian manual boiler secara penuh. Pelatihan simulator berkala memulihkan kepercayaan diri dan ketepatan urutan langkah. Latihan: tentukan tiga keterampilan manual kritis yang paling cepat mengalami <em>skill decay</em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 14E membatasi bahasan secara khusus pada <em>Erosi keterampilan manual (skill decay) akibat otomasi panjang</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 14D (Mode confusion dan bahaya transisi mode tidak transparan), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 14F (Prinsip desain adaptif dan transparansi sistem pengambil keputusan); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi Bab 12E (simulasi keputusan) dan pencegahan kondisi laten Bab 5.</p>
+<p>Melengkapi Bab 12E (simulasi keputusan) dan pencegahan kondisi laten Bab 5. Rujukan primer: Wickens et al. (2022), ISBN 978-1-032-01173-8, Bab 12 (otomasi dan kepercayaan); ISO 9241-110:2020.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menganggap keberhasilan uji kompetensi saat penerimaan pegawai berlaku selamanya meski operator bertahun-tahun hanya menekan tombol otomatis.</p>
@@ -2365,6 +2511,8 @@
 
   <details>
   <summary><h3>F. Prinsip desain adaptif dan transparansi sistem pengambil keputusan</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 14F berfokus pada prinsip desain adaptif dan transparansi sistem pengambil keputusan sebagai bagian operasional dari kerangka Bab 14, menghubungkan konsep Bab 14E (Erosi keterampilan manual (skill decay) akibat otomasi panjang) menuju penerapan pada Bab 15.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2384,7 +2532,7 @@
   <p>Contoh: dibanding menulis 'Peringatan Kritis #402', tampilan yang lebih aman menampilkan 'Suhu bantalan pompa P-12 naik 12 °C dalam 5 menit — periksa aliran pelumas'. Latihan: ubah dua kode peringatan singkat menjadi pesan transparan yang mendukung keputusan cepat.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 14F membatasi bahasan secara khusus pada <em>Prinsip desain adaptif dan transparansi sistem pengambil keputusan</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 14E (Erosi keterampilan manual (skill decay) akibat otomasi panjang), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 15; analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Menutup Bab 14 dan memperkuat integrasi dengan prinsip antarmuka Bab 11; rujukan Wickens, Helton, Hollands, &amp; Banbury (2022), <em>Engineering Psychology and Human Performance</em>, ed. ke-5, Routledge, ISBN 978-1-032-01173-8 dan ISO 9241-110:2020 (7 prinsip interaksi ergonomi manusia-sistem).</p>
@@ -2399,10 +2547,12 @@
 <details>
 <summary><h2>Bab 15: Metode Audit Ergonomi Kognitif dan Penilaian Cepat Lapangan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merangkum perangkat praktis yang dapat langsung dipakai oleh praktisi K3 dan insinyur operasi untuk mengaudit risiko kognitif di tempat kerja.</p>
+<p><strong>Catatan:</strong> Bab ini merangkum perangkat praktis yang dapat langsung dipakai oleh praktisi K3 dan insinyur operasi untuk mengaudit risiko kognitif di tempat kerja.</p>
 
   <details>
   <summary><h3>A. Hierarchical Task Analysis (HTA) untuk membedah tugas kritis</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 15A berfokus pada hierarchical task analysis (hta) untuk membedah tugas kritis sebagai bagian operasional dari kerangka Bab 15, menghubungkan konsep Bab 14 menuju penerapan pada Bab 15B (Daftar periksa ergonomi kognitif untuk stasiun kerja dan ruang kendali).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2422,7 +2572,7 @@
   <p>Contoh: tugas 'Mulai Ulang Kompresor' dipecah menjadi: verifikasi kondisi aman, buka katup siap, nyalakan pelumas, tunggu tekanan stabil, lalu hidupkan motor utama—dengan catatan urutan wajib. Latihan: buat kerangka HTA dua tingkat untuk prosedur pergantian rol mesin cetak.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 15A membatasi bahasan secara khusus pada <em>Hierarchical Task Analysis (HTA) untuk membedah tugas kritis</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 14, sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 15B (Daftar periksa ergonomi kognitif untuk stasiun kerja dan ruang kendali); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjadi langkah awal wajib bagi evaluasi beban mental (Bab 3) dan analisis galat (Bab 4); rujukan Wickens, Helton, Hollands, &amp; Banbury (2022), <em>Engineering Psychology and Human Performance</em>, ed. ke-5, Routledge, ISBN 978-1-032-01173-8.</p>
@@ -2434,6 +2584,8 @@
 
   <details>
   <summary><h3>B. Daftar periksa ergonomi kognitif untuk stasiun kerja dan ruang kendali</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 15B berfokus pada daftar periksa ergonomi kognitif untuk stasiun kerja dan ruang kendali sebagai bagian operasional dari kerangka Bab 15, menghubungkan konsep Bab 15A (Hierarchical Task Analysis (HTA) untuk membedah tugas kritis) menuju penerapan pada Bab 15C (Wawancara terstruktur dan metode Critical Decision Method (CDM)).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2453,7 +2605,7 @@
   <p>Contoh: hasil penyaringan menemukan stasiun pencampuran bahan kimia gagal di domain interupsi (telepon sering berbunyi saat penimbangan) dan penandaan wadah. Stasiun tersebut langsung diprioritaskan untuk perbaikan. Latihan: susun lima butir pertanyaan penyaringan untuk stasiun pengemasan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 15B membatasi bahasan secara khusus pada <em>Daftar periksa ergonomi kognitif untuk stasiun kerja dan ruang kendali</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 15A (Hierarchical Task Analysis (HTA) untuk membedah tugas kritis), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 15C (Wawancara terstruktur dan metode Critical Decision Method (CDM)); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Merangkum standar ISO 10075-1:2017 (prinsip umum &amp; definisi beban kerja mental), ISO 10075-2 (prinsip desain), dan ISO 10075-3 (pengukuran), ISO 9241-110:2020 (7 prinsip interaksi ergonomi manusia-sistem), dan ISO 11064 seri (desain ergonomi pusat kendali, Bagian 1–7, termasuk Bagian 4:2013) ke instrumen cepat lapangan.</p>
@@ -2465,6 +2617,8 @@
 
   <details>
   <summary><h3>C. Wawancara terstruktur dan metode Critical Decision Method (CDM)</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 15C berfokus pada wawancara terstruktur dan metode critical decision method (cdm) sebagai bagian operasional dari kerangka Bab 15, menghubungkan konsep Bab 15B (Daftar periksa ergonomi kognitif untuk stasiun kerja dan ruang kendali) menuju penerapan pada Bab 15D (Pengumpulan data KPI ergonomi kognitif dan indikator dini).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2484,10 +2638,10 @@
   <p>Contoh: lewat wawancara CDM, operator mengungkapkan ia selalu mendengar perubahan halus bunyi katup jauh sebelum alarm tekanan muncul—pengetahuan ini lalu dimasukkan ke panduan inspeksi bagi operator baru. Latihan: siapkan tiga pertanyaan CDM untuk menggali insiden nyaris celaka.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 15C membatasi bahasan secara khusus pada <em>Wawancara terstruktur dan metode Critical Decision Method (CDM)</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 15B (Daftar periksa ergonomi kognitif untuk stasiun kerja dan ruang kendali), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 15D (Pengumpulan data KPI ergonomi kognitif dan indikator dini); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mendukung pengembangan model mental (Bab 2D) dan pembelajaran RPD (Bab 12A).</p>
+<p>Mendukung pengembangan model mental (Bab 2D) dan pembelajaran RPD (Bab 12A). Rujukan primer: ISO 10075-3 (pengukuran beban kerja mental); Hart (2006) NASA-TLX; Wickens et al. (2022).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengarahkan wawancara menjadi sidang pencarian kesalahan sehingga narasumber bersikap defensif dan menyembunyikan informasi berharga.</p>
@@ -2496,6 +2650,8 @@
 
   <details>
   <summary><h3>D. Pengumpulan data KPI ergonomi kognitif dan indikator dini</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 15D berfokus pada pengumpulan data kpi ergonomi kognitif dan indikator dini sebagai bagian operasional dari kerangka Bab 15, menghubungkan konsep Bab 15C (Wawancara terstruktur dan metode Critical Decision Method (CDM)) menuju penerapan pada Bab 15E (Prioritas intervensi berdasarkan efektivitas dan biaya).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2515,10 +2671,10 @@
   <p>Contoh: naiknya persentase lembur malam dari 8% menjadi 22% selama dua bulan berturut-turut menjadi peringatan dini risiko kelelahan sebelum angka kesalahan produksi meningkat. Latihan: pilih dua <em>leading</em> dan dua <em>lagging indicator</em> untuk area ruang kendali.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 15D membatasi bahasan secara khusus pada <em>Pengumpulan data KPI ergonomi kognitif dan indikator dini</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 15C (Wawancara terstruktur dan metode Critical Decision Method (CDM)), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 15E (Prioritas intervensi berdasarkan efektivitas dan biaya); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyambung Bab 8B (KPI alarm) dan Bab 10F (indikator jadwal).</p>
+<p>Menyambung Bab 8B (KPI alarm) dan Bab 10F (indikator jadwal). Rujukan primer: ISO 10075-3 (pengukuran beban kerja mental); Hart (2006) NASA-TLX; Wickens et al. (2022).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengumpulkan terlalu banyak metrik hingga tidak ada yang benar-benar ditinjau atau ditindaklanjuti secara berkala.</p>
@@ -2527,6 +2683,8 @@
 
   <details>
   <summary><h3>E. Prioritas intervensi berdasarkan efektivitas dan biaya</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 15E berfokus pada prioritas intervensi berdasarkan efektivitas dan biaya sebagai bagian operasional dari kerangka Bab 15, menghubungkan konsep Bab 15D (Pengumpulan data KPI ergonomi kognitif dan indikator dini) menuju penerapan pada Bab 16.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2546,10 +2704,10 @@
   <p>Contoh: menghapus 15 alarm pengganggu yang selalu aktif adalah <em>quick win</em> berdampak besar dibanding langsung merenovasi seluruh ruang kendali. Latihan: kelompokkan empat temuan audit ke kategori <em>quick win</em> atau proyek struktural.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 15E membatasi bahasan secara khusus pada <em>Prioritas intervensi berdasarkan efektivitas dan biaya</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 15D (Pengumpulan data KPI ergonomi kognitif dan indikator dini), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 16; analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjembatani hasil audit Bab 15 ke studi kasus terpadu di Bab 16–18.</p>
+<p>Menjembatani hasil audit Bab 15 ke studi kasus terpadu di Bab 16–18. Rujukan primer: ISO 10075-3 (pengukuran beban kerja mental); Hart (2006) NASA-TLX; Wickens et al. (2022).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Membuat daftar panjang rekomendasi tanpa penanggung jawab, tenggat waktu, maupun urutan prioritas risiko.</p>
@@ -2561,10 +2719,12 @@
 <details>
 <summary><h2>Bab 16: Studi Kasus: Ruang Kendali Proses dan Alarm Flood</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini mengintegrasikan konsep beban kerja mental, teori deteksi sinyal, alarm IEC 62682, dan interaksi otomasi dalam skenario ruang kendali.</p>
+<p><strong>Catatan:</strong> Bab ini mengintegrasikan konsep beban kerja mental, teori deteksi sinyal, alarm IEC 62682, dan interaksi otomasi dalam skenario ruang kendali.</p>
 
   <details>
   <summary><h3>A. Profil kasus dan analisis data log alarm pra-intervensi</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 16A berfokus pada profil kasus dan analisis data log alarm pra-intervensi sebagai bagian operasional dari kerangka Bab 16, menghubungkan konsep Bab 15 menuju penerapan pada Bab 16B (Identifikasi active failures dan latent conditions pada insiden trip).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2584,7 +2744,7 @@
   <p>Contoh: karena 62% alarm tidak memerlukan tindakan (sekitar 372 alarm/hari), penghapusan dan penyetelan ulang 12 sumber utama saja berpotensi memangkas beban harian dari 600 menjadi sekitar 228 alarm/hari (turun ke bawah batas maksimum 300/hari). Latihan: hitung berapa alarm lagi yang perlu dirasionalisasi untuk mencapai target 150 alarm/hari.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 16A membatasi bahasan secara khusus pada <em>Profil kasus dan analisis data log alarm pra-intervensi</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Definisi dasar alarm flood, ambang laju alarm, dan filosofi alarm diserahkan kembali ke Bab 8 (IEC 62682:2022) tanpa diulang di sini. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 15, sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 16B (Identifikasi active failures dan latent conditions pada insiden trip); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Menerapkan metode Bab 8B–C dan Bab 6E berdasarkan IEC 62682:2022 ed. 2.0 (ISBN 978-2-8322-6270-2), selaras ANSI/ISA-18.2 tentang manajemen sistem alarm industri proses.</p>
@@ -2596,6 +2756,8 @@
 
   <details>
   <summary><h3>B. Identifikasi active failures dan latent conditions pada insiden trip</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 16B berfokus pada identifikasi active failures dan latent conditions pada insiden trip sebagai bagian operasional dari kerangka Bab 16, menghubungkan konsep Bab 16A (Profil kasus dan analisis data log alarm pra-intervensi) menuju penerapan pada Bab 16C (Intervensi rasionalisasi alarm dan pembaruan tampilan tren).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2615,7 +2777,7 @@
   <p>Contoh: tindakan operator mematikan bunyi alarm tanpa membaca penyebab induk adalah kegagalan aktif, sedangkan tidak adanya hierarki warna dan tata letak jendela tertutup adalah lubang laten rancangan. Latihan: sebutkan dua perbaikan teknis dan dua perbaikan administratif untuk mencegah pengulangan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 16B membatasi bahasan secara khusus pada <em>Identifikasi active failures dan latent conditions pada insiden trip</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Definisi dasar alarm flood, ambang laju alarm, dan filosofi alarm diserahkan kembali ke Bab 8 (IEC 62682:2022) tanpa diulang di sini. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 16A (Profil kasus dan analisis data log alarm pra-intervensi), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 16C (Intervensi rasionalisasi alarm dan pembaruan tampilan tren); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Menerapkan model Reason dari Bab 5 pada konteks ruang kendali nyata.</p>
@@ -2627,6 +2789,8 @@
 
   <details>
   <summary><h3>C. Intervensi rasionalisasi alarm dan pembaruan tampilan tren</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 16C berfokus pada intervensi rasionalisasi alarm dan pembaruan tampilan tren sebagai bagian operasional dari kerangka Bab 16, menghubungkan konsep Bab 16B (Identifikasi active failures dan latent conditions pada insiden trip) menuju penerapan pada Bab 16D (Evaluasi pasca-intervensi: laju alarm, NASA-TLX, dan waktu respons).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2646,10 +2810,10 @@
   <p>Contoh: setelah rasionalisasi, alarm 'tekanan rendah saat pompa mati untuk perawatan' tidak lagi membombardir layar sehingga operator dapat memfokuskan perhatian pada parameter unit yang benar-benar beroperasi. Latihan: usulkan cara menyusun layar ganda agar tren dan daftar alarm tidak saling menutupi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 16C membatasi bahasan secara khusus pada <em>Intervensi rasionalisasi alarm dan pembaruan tampilan tren</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 16B (Identifikasi active failures dan latent conditions pada insiden trip), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 16D (Evaluasi pasca-intervensi: laju alarm, NASA-TLX, dan waktu respons); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memadukan Bab 8E, Bab 11B, dan Bab 11D.</p>
+<p>Memadukan Bab 8E, Bab 11B, dan Bab 11D. Rujukan primer: IEC 62682:2022 ed. 2.0 (ISBN 978-2-8322-6270-2); ANSI/ISA-18.2; Reason (1990); Hart (2006) NASA-TLX.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mematikan alarm keselamatan penting tanpa persetujuan analisis risiko hanya demi menurunkan angka KPI bulanan.</p>
@@ -2658,6 +2822,8 @@
 
   <details>
   <summary><h3>D. Evaluasi pasca-intervensi: laju alarm, NASA-TLX, dan waktu respons</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 16D berfokus pada evaluasi pasca-intervensi: laju alarm, nasa-tlx, dan waktu respons sebagai bagian operasional dari kerangka Bab 16, menghubungkan konsep Bab 16C (Intervensi rasionalisasi alarm dan pembaruan tampilan tren) menuju penerapan pada Bab 16E (Pelajaran lintas industri bagi ruang operasi selain proses kimia).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2677,10 +2843,10 @@
   <p>Contoh: meskipun terjadi satu gangguan listrik singkat, jumlah alarm selama 10 menit turun dari 19 menjadi 6 berkat peredaman alarm pengganggu dan kejelasan prioritas. Latihan: sebutkan satu risiko yang mungkin muncul 6 bulan kemudian jika audit rutin dihentikan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 16D membatasi bahasan secara khusus pada <em>Evaluasi pasca-intervensi: laju alarm, NASA-TLX, dan waktu respons</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 16C (Intervensi rasionalisasi alarm dan pembaruan tampilan tren), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 16E (Pelajaran lintas industri bagi ruang operasi selain proses kimia); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menerapkan triangulasi Bab 3F dan indikator Bab 15D.</p>
+<p>Menerapkan triangulasi Bab 3F dan indikator Bab 15D. Rujukan primer: IEC 62682:2022 ed. 2.0 (ISBN 978-2-8322-6270-2); ANSI/ISA-18.2; Reason (1990); Hart (2006) NASA-TLX.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menganggap proyek selesai setelah hari peluncuran tanpa menjadwalkan pemantauan laju alarm agar tidak kembali membengkak.</p>
@@ -2689,6 +2855,8 @@
 
   <details>
   <summary><h3>E. Pelajaran lintas industri bagi ruang operasi selain proses kimia</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 16E berfokus pada pelajaran lintas industri bagi ruang operasi selain proses kimia sebagai bagian operasional dari kerangka Bab 16, menghubungkan konsep Bab 16D (Evaluasi pasca-intervensi: laju alarm, NASA-TLX, dan waktu respons) menuju penerapan pada Bab 17.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2708,7 +2876,7 @@
   <p>Contoh: pusat data yang mengarahkan ribuan notifikasi status server ke satu kotak masuk utama membuat peringatan suhu kritis ruang pendingin terlewat. Pemisahan kanal prioritas menyelesaikan akar masalah. Latihan: terapkan prinsip ini ke satu sistem peringatan di luar industri kimia.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 16E membatasi bahasan secara khusus pada <em>Pelajaran lintas industri bagi ruang operasi selain proses kimia</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 16D (Evaluasi pasca-intervensi: laju alarm, NASA-TLX, dan waktu respons), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 17; analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Menegaskan transferabilitas standar IEC 62682:2022 ed. 2.0 (ISBN 978-2-8322-6270-2), selaras ANSI/ISA-18.2 tentang manajemen sistem alarm industri proses dan ISO 11064 seri (desain ergonomi pusat kendali, Bagian 1–7, termasuk Bagian 4:2013).</p>
@@ -2723,10 +2891,12 @@
 <details>
 <summary><h2>Bab 17: Studi Kasus: Manajemen Shift dan Pencegahan Fatigue Manufaktur</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini memperlihatkan penerapan fisiologi sirkadian, perhitungan utang tidur, serah terima shift, dan FRMS pada lini manufaktur berkecepatan tinggi.</p>
+<p><strong>Catatan:</strong> Bab ini memperlihatkan penerapan fisiologi sirkadian, perhitungan utang tidur, serah terima shift, dan FRMS pada lini manufaktur berkecepatan tinggi.</p>
 
   <details>
   <summary><h3>A. Profil kasus jadwal lama dan tren kesalahan shift malam</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 17A berfokus pada profil kasus jadwal lama dan tren kesalahan shift malam sebagai bagian operasional dari kerangka Bab 17, menghubungkan konsep Bab 16 menuju penerapan pada Bab 17B (Perancangan ulang jadwal ke rotasi maju cepat).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2746,10 +2916,10 @@
   <p>Contoh: lonjakan kesalahan tajam pada malam ke-4 hingga malam ke-6 mengindikasikan akumulasi utang tidur berperan besar di atas efek jam biologis semata. Latihan: jelaskan mengapa laju kesalahan harus dinormalisasi terhadap jumlah staf bertugas tiap shift.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 17A membatasi bahasan secara khusus pada <em>Profil kasus jadwal lama dan tren kesalahan shift malam</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 16, sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 17B (Perancangan ulang jadwal ke rotasi maju cepat); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menerapkan konsep Bab 9A, Bab 9C, dan Bab 10A.</p>
+<p>Menerapkan konsep Bab 9A, Bab 9C, dan Bab 10A. Rujukan primer: ISO 10075-1:2017; ISO/FDIS 10075-2; prinsip FRMS dan Wickens et al. (2022).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyalahkan kedisiplinan pekerja shift malam tanpa melihat bahwa puncak kesalahan hampir selalu jatuh di WOCL dan hari malam terakhir.</p>
@@ -2758,6 +2928,8 @@
 
   <details>
   <summary><h3>B. Perancangan ulang jadwal ke rotasi maju cepat</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 17B berfokus pada perancangan ulang jadwal ke rotasi maju cepat sebagai bagian operasional dari kerangka Bab 17, menghubungkan konsep Bab 17A (Profil kasus jadwal lama dan tren kesalahan shift malam) menuju penerapan pada Bab 17C (Pembaruan prosedur handover dan penjadwalan tugas kritis).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2774,13 +2946,13 @@
   <p>Tahap transisi perubahan jadwal: (1) libatkan perwakilan pekerja untuk menilai dampak keluarga dan transportasi; (2) uji coba selama 3 bulan; (3) pantau kepuasan pekerja bersamaan dengan metrik kesalahan kualitas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dengan hanya 2 shift malam berturut-turut (defisit tidur ~2,5 jam/hari), total utang tidur maksimal sebelum masa libur panjang turun drastis dari ~15 jam menjadi ~5 jam. Latihan: hitung selisih waktu tidur pemulihan yang dibutuhkan antara blok 6 malam vs 2 malam.</p>
+<p>Contoh: dengan hanya 2 shift malam berturut-turut (defisit tidur ~2,5 jam/hari), total utang tidur maksimal sebelum masa libur panjang turun drastis dari ~15 jam menjadi ~5 jam. Latihan: hitung selisih waktu tidur pemulihan yang dibutuhkan antara blok 6 malam vs 2 malam. Dengan notasi defisit kumulatif Bab 9C: $D_6 = 6 \times 2{,}5 = 15{,}0\,\text{jam}$ dibanding $D_2 = 2 \times 2{,}5 = 5{,}0\,\text{jam}$ (penurunan utang tidur puncak sebesar 10,0 jam).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 17B membatasi bahasan secara khusus pada <em>Perancangan ulang jadwal ke rotasi maju cepat</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 17A (Profil kasus jadwal lama dan tren kesalahan shift malam), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 17C (Pembaruan prosedur handover dan penjadwalan tugas kritis); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyambung Bab 10A–B dan perhitungan utang tidur Bab 9C.</p>
+<p>Menyambung Bab 10A–B dan perhitungan utang tidur Bab 9C. Rujukan primer: ISO 10075-1:2017; ISO/FDIS 10075-2; prinsip FRMS dan Wickens et al. (2022).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menerapkan jadwal baru secara sepihak tanpa mendiskusikan kesiapan transportasi dan penyesuaian jam istirahat makan.</p>
@@ -2789,6 +2961,8 @@
 
   <details>
   <summary><h3>C. Pembaruan prosedur handover dan penjadwalan tugas kritis</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 17C berfokus pada pembaruan prosedur handover dan penjadwalan tugas kritis sebagai bagian operasional dari kerangka Bab 17, menghubungkan konsep Bab 17B (Perancangan ulang jadwal ke rotasi maju cepat) menuju penerapan pada Bab 17D (Pengawasan kesehatan tidur dan kebijakan lapor kelelahan tanpa sanksi).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2808,10 +2982,10 @@
   <p>Contoh: memindahkan penggantian mata pisau presisi dari pukul 03.30 ke pukul 09.00 menurunkan jumlah kesalahan pemasangan sekaligus mempercepat waktu henti karena pekerja lebih segar. Latihan: tentukan dua aktivitas di shift malam yang sebaiknya digeser ke shift siang.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 17C membatasi bahasan secara khusus pada <em>Pembaruan prosedur handover dan penjadwalan tugas kritis</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 17B (Perancangan ulang jadwal ke rotasi maju cepat), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 17D (Pengawasan kesehatan tidur dan kebijakan lapor kelelahan tanpa sanksi); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mengintegrasikan Bab 10C dan Bab 12D.</p>
+<p>Mengintegrasikan Bab 10C dan Bab 12D. Rujukan primer: ISO 10075-1:2017; ISO/FDIS 10075-2; prinsip FRMS dan Wickens et al. (2022).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menghilangkan waktu tumpang tindih serah terima shift demi penghematan menit upah hingga memicu celah miskomunikasi mahal.</p>
@@ -2820,6 +2994,8 @@
 
   <details>
   <summary><h3>D. Pengawasan kesehatan tidur dan kebijakan lapor kelelahan tanpa sanksi</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 17D berfokus pada pengawasan kesehatan tidur dan kebijakan lapor kelelahan tanpa sanksi sebagai bagian operasional dari kerangka Bab 17, menghubungkan konsep Bab 17C (Pembaruan prosedur handover dan penjadwalan tugas kritis) menuju penerapan pada Bab 17E (Evaluasi dampak 6 bulan dan penyesuaian berkelanjutan).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2839,10 +3015,10 @@
   <p>Contoh: seorang operator melapor hanya tidur 2 jam karena anaknya dirawat; ia dipindahkan dari mesin press ke tugas pengemasan ringan hari itu. Latihan: jelaskan potensi risiko jika pekerja merasa takut melapor kurang tidur.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 17D membatasi bahasan secara khusus pada <em>Pengawasan kesehatan tidur dan kebijakan lapor kelelahan tanpa sanksi</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 17C (Pembaruan prosedur handover dan penjadwalan tugas kritis), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 17E (Evaluasi dampak 6 bulan dan penyesuaian berkelanjutan); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyambung Bab 5D (just culture) dan Bab 10D (FRMS).</p>
+<p>Menyambung Bab 5D (just culture) dan Bab 10D (FRMS). Rujukan primer: ISO 10075-1:2017; ISO/FDIS 10075-2; prinsip FRMS dan Wickens et al. (2022).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menjadikan pelaporan kelelahan sebagai alasan pemotongan kinerja sehingga pekerja memilih menyembunyikan rasa kantuknya.</p>
@@ -2851,6 +3027,8 @@
 
   <details>
   <summary><h3>E. Evaluasi dampak 6 bulan dan penyesuaian berkelanjutan</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 17E berfokus pada evaluasi dampak 6 bulan dan penyesuaian berkelanjutan sebagai bagian operasional dari kerangka Bab 17, menghubungkan konsep Bab 17D (Pengawasan kesehatan tidur dan kebijakan lapor kelelahan tanpa sanksi) menuju penerapan pada Bab 18.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2870,10 +3048,10 @@
   <p>Contoh: ketika permintaan pesanan naik 20%, manajemen memilih menambah pekerja sementara terlatih alih-alih memangkas libur pemulihan tim tetap. Latihan: rancang indikator evaluasi 3 bulan untuk uji coba jadwal baru.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 17E membatasi bahasan secara khusus pada <em>Evaluasi dampak 6 bulan dan penyesuaian berkelanjutan</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 17D (Pengawasan kesehatan tidur dan kebijakan lapor kelelahan tanpa sanksi), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 18; analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup studi kasus Bab 17 dan menghubungkan Bab 15D.</p>
+<p>Menutup studi kasus Bab 17 dan menghubungkan Bab 15D. Rujukan primer: ISO 10075-1:2017; ISO/FDIS 10075-2; prinsip FRMS dan Wickens et al. (2022).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menilai keberhasilan jadwal hanya dari penghematan biaya lembur tanpa memantau angka cacat produk dan keselamatan kerja.</p>
@@ -2885,10 +3063,12 @@
 <details>
 <summary><h2>Bab 18: Studi Kasus: Ergonomi Kognitif dalam Pemeliharaan dan LOTO</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini menerapkan konsep memori kerja, pencegahan lupa prospektif, komunikasi tertutup, dan error tolerance pada kegiatan pemeliharaan berisiko tinggi.</p>
+<p><strong>Catatan:</strong> Bab ini menerapkan konsep memori kerja, pencegahan lupa prospektif, komunikasi tertutup, dan error tolerance pada kegiatan pemeliharaan berisiko tinggi.</p>
 
   <details>
   <summary><h3>A. Risiko kognitif saat prosedur Lockout/Tagout (LOTO) multi-sumber</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 18A berfokus pada risiko kognitif saat prosedur lockout/tagout (loto) multi-sumber sebagai bagian operasional dari kerangka Bab 18, menghubungkan konsep Bab 17 menuju penerapan pada Bab 18B (Daftar periksa eksekusi dan pencegahan lupa akibat interupsi).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2908,7 +3088,7 @@
   <p>Contoh: pada pompa paralel A dan B, label kedua pipa tertutup debu tebal sehingga teknisi mengunci katup A sementara ia membuka flensa B. Latihan: sebutkan dua pemicu <em>slip</em> dan dua pemicu <em>lapse</em> pada LOTO.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 18A membatasi bahasan secara khusus pada <em>Risiko kognitif saat prosedur Lockout/Tagout (LOTO) multi-sumber</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 17, sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 18B (Daftar periksa eksekusi dan pencegahan lupa akibat interupsi); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Menyambung Bab 2C (interupsi) dan Bab 4A (slip/lapse); rujukan Reason (1990), <em>Human Error</em>, Cambridge University Press, ISBN 978-0-521-31419-0.</p>
@@ -2920,6 +3100,8 @@
 
   <details>
   <summary><h3>B. Daftar periksa eksekusi dan pencegahan lupa akibat interupsi</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 18B berfokus pada daftar periksa eksekusi dan pencegahan lupa akibat interupsi sebagai bagian operasional dari kerangka Bab 18, menghubungkan konsep Bab 18A (Risiko kognitif saat prosedur Lockout/Tagout (LOTO) multi-sumber) menuju penerapan pada Bab 18C (Verifikasi independen dan komunikasi tim pemeliharaan-operasi).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2939,10 +3121,10 @@
   <p>Contoh: teknisi yang dipanggil menjawab telepon di tengah urutan isolasi tetap dapat melanjutkan tepat dari kotak centang terakhir tanpa mengandalkan ingatan sementara. Latihan: ubah tiga kalimat prosedur LOTO naratif menjadi format <em>read-do checklist</em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 18B membatasi bahasan secara khusus pada <em>Daftar periksa eksekusi dan pencegahan lupa akibat interupsi</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 18A (Risiko kognitif saat prosedur Lockout/Tagout (LOTO) multi-sumber), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 18C (Verifikasi independen dan komunikasi tim pemeliharaan-operasi); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menerapkan mitigasi keterbatasan memori kerja di Bab 2C.</p>
+<p>Menerapkan mitigasi keterbatasan memori kerja di Bab 2C. Rujukan primer: Reason (1990), Human Error, ISBN 978-0-521-31419-0; ISO 11064-4:2013; Wickens et al. (2022).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengisi seluruh kolom centang daftar periksa di kantor sebelum atau sesudah pekerjaan selesai demi formalitas administrasi.</p>
@@ -2951,6 +3133,8 @@
 
   <details>
   <summary><h3>C. Verifikasi independen dan komunikasi tim pemeliharaan-operasi</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 18C berfokus pada verifikasi independen dan komunikasi tim pemeliharaan-operasi sebagai bagian operasional dari kerangka Bab 18, menghubungkan konsep Bab 18B (Daftar periksa eksekusi dan pencegahan lupa akibat interupsi) menuju penerapan pada Bab 18D (Penandaan visual lapangan dan kesesuaian label dengan P&ID).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2970,10 +3154,10 @@
   <p>Contoh: satu tim instrumen masih memeriksa sensor saat operator mengira seluruh pekerjaan mekanik telah selesai. Gembok pribadi di <em>group lock box</em> menjadi penghalang fisik mutlak terhadap penyalaan dini. Latihan: tuliskan alur dialog <em>closed-loop</em> sebelum menyalakan kembali motor kompresor.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 18C membatasi bahasan secara khusus pada <em>Verifikasi independen dan komunikasi tim pemeliharaan-operasi</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Definisi konseptual closed-loop communication dan mekanisme kesalahan komunikasi dasar diserahkan kembali ke Bab 12D tanpa diulang di sini. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 18B (Daftar periksa eksekusi dan pencegahan lupa akibat interupsi), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 18D (Penandaan visual lapangan dan kesesuaian label dengan P&ID); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyambung Bab 5E (defense in depth) dan Bab 12D (closed-loop communication).</p>
+<p>Menyambung Bab 5E (defense in depth) dan Bab 12D (closed-loop communication). Rujukan primer: Reason (1990), Human Error, ISBN 978-0-521-31419-0; ISO 11064-4:2013; Wickens et al. (2022).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memercayai pemberitahuan lisan singkat 'area sudah aman' tanpa pengecekan visual gembok pribadi dan daftar nama pekerja.</p>
@@ -2982,6 +3166,8 @@
 
   <details>
   <summary><h3>D. Penandaan visual lapangan dan kesesuaian label dengan P&ID</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 18D berfokus pada penandaan visual lapangan dan kesesuaian label dengan p&id sebagai bagian operasional dari kerangka Bab 18, menghubungkan konsep Bab 18C (Verifikasi independen dan komunikasi tim pemeliharaan-operasi) menuju penerapan pada Bab 18E (Sintesis pencegahan galat manusia pada pemeliharaan kritis).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3001,10 +3187,10 @@
   <p>Contoh: menambahkan foto kecil titik katup berwarna kontras pada lembar izin kerja memangkas waktu pencarian dan menurunkan risiko salah kunci pada teknisi baru. Latihan: periksa apakah ada ketidakcocokan kode antara gambar diagram dan lapangan di area kerja Anda.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 18D membatasi bahasan secara khusus pada <em>Penandaan visual lapangan dan kesesuaian label dengan P&ID</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 18C (Verifikasi independen dan komunikasi tim pemeliharaan-operasi), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 18E (Sintesis pencegahan galat manusia pada pemeliharaan kritis); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Selaras dengan prinsip spatial compatibility Bab 11C.</p>
+<p>Selaras dengan prinsip spatial compatibility Bab 11C. Rujukan primer: Reason (1990), Human Error, ISBN 978-0-521-31419-0; ISO 11064-4:2013; Wickens et al. (2022).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memakai sebutan lokal informal (mis. 'katup pojok dekat tangga lama') di prosedur tertulis resmi.</p>
@@ -3013,6 +3199,8 @@
 
   <details>
   <summary><h3>E. Sintesis pencegahan galat manusia pada pemeliharaan kritis</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 18E berfokus pada sintesis pencegahan galat manusia pada pemeliharaan kritis sebagai bagian operasional dari kerangka Bab 18, menghubungkan konsep Bab 18D (Penandaan visual lapangan dan kesesuaian label dengan P&ID) menuju penerapan pada Bab 19.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3032,10 +3220,10 @@
   <p>Contoh: membatasi lembur teknisi pengunci isolasi selama <em>turnaround</em> menjaga fokus verifikasi dan mencegah kecelakaan fatal akibat tergesa-gesa. Latihan: susun tiga aturan wajib perlindungan kognitif untuk pekerjaan pemeliharaan akhir pekan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 18E membatasi bahasan secara khusus pada <em>Sintesis pencegahan galat manusia pada pemeliharaan kritis</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 18D (Penandaan visual lapangan dan kesesuaian label dengan P&ID), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 19; analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menggabungkan Bab 5, Bab 10, Bab 12, dan Bab 15.</p>
+<p>Menggabungkan Bab 5, Bab 10, Bab 12, dan Bab 15. Rujukan primer: Reason (1990), Human Error, ISBN 978-0-521-31419-0; ISO 11064-4:2013; Wickens et al. (2022).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Melonggarkan standar LOTO dan batasan jam kerja hanya karena tekanan target waktu menghidupkan kembali pabrik.</p>
@@ -3047,10 +3235,12 @@
 <details>
 <summary><h2>Bab 19: Sintesis, Rujukan Standar Aktif, dan Peta Pengembangan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab penutup ini merangkum keterpaduan ergonomi kognitif dengan kelelahan kerja, menyajikan daftar rujukan primer terverifikasi, serta memberi panduan batas lanjut.</p>
+<p><strong>Catatan:</strong> Bab penutup ini merangkum keterpaduan ergonomi kognitif dengan kelelahan kerja, menyajikan daftar rujukan primer terverifikasi, serta memberi panduan batas lanjut.</p>
 
   <details>
   <summary><h3>A. Peta keterpaduan beban mental, galat, alarm, fatigue, dan HMI</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 19A berfokus pada peta keterpaduan beban mental, galat, alarm, fatigue, dan hmi sebagai bagian operasional dari kerangka Bab 19, menghubungkan konsep Bab 18 menuju penerapan pada Bab 19B (Daftar pustaka primer dan standar internasional terverifikasi).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3070,10 +3260,10 @@
   <p>Contoh: pabrik yang memperbaiki layar HMI tetapi tetap membiarkan rotasi shift 6 malam berturut-turut masih menghadapi laju kesalahan tinggi pada WOCL. Latihan: buat peta hubungan sebab-akibat sederhana antara lima pilar tersebut pada satu unit kerja pilihan Anda.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 19A membatasi bahasan secara khusus pada <em>Peta keterpaduan beban mental, galat, alarm, fatigue, dan HMI</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 18, sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 19B (Daftar pustaka primer dan standar internasional terverifikasi); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyatukan seluruh Bab 1 hingga Bab 18 menjadi satu kerangka operasional utuh.</p>
+<p>Menyatukan seluruh Bab 1 hingga Bab 18 menjadi satu kerangka operasional utuh. Rujukan primer: IEC 62682:2022; ISO 10075-1:2017; ISO/FDIS 10075-2; ISO 9241-110:2020; ISO 11064-4:2013; Wickens et al. (2022); Reason (1990); Hart (2006).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menjalankan proyek ergonomi HMI, manajemen alarm, dan K3 shift secara terpisah tanpa saling berbagi temuan risiko.</p>
@@ -3082,6 +3272,8 @@
 
   <details>
   <summary><h3>B. Daftar pustaka primer dan standar internasional terverifikasi</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 19B berfokus pada daftar pustaka primer dan standar internasional terverifikasi sebagai bagian operasional dari kerangka Bab 19, menghubungkan konsep Bab 19A (Peta keterpaduan beban mental, galat, alarm, fatigue, dan HMI) menuju penerapan pada Bab 19C (Batas disiplin dan rujukan lanjutan ke buku serta bidang terkait).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3101,10 +3293,10 @@
   <p>Contoh: saat menyusun filosofi alarm pabrik, tim merujuk langsung pada dokumen IEC 62682:2022 agar angka tolok ukur laju alarm dan istilah prioritas selaras dengan praktik global. Latihan: cocokkan setiap standar di atas dengan dua bab buku ini yang paling banyak menggunakannya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 19B membatasi bahasan secara khusus pada <em>Daftar pustaka primer dan standar internasional terverifikasi</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Subbab ini hanya menyajikan sintesis pustaka primer terverifikasi; pembahasan konsep teknis tetap berada di Bab 1 hingga Bab 18. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 19A (Peta keterpaduan beban mental, galat, alarm, fatigue, dan HMI), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 19C (Batas disiplin dan rujukan lanjutan ke buku serta bidang terkait); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi acuan validasi bagi seluruh rujukan di Bab 1–18.</p>
+<p>Menjadi acuan validasi bagi seluruh rujukan di Bab 1–18. Rujukan primer: IEC 62682:2022; ISO 10075-1:2017; ISO/FDIS 10075-2; ISO 9241-110:2020; ISO 11064-4:2013; Wickens et al. (2022); Reason (1990); Hart (2006). Model dua proses tidur mengacu pada prinsip klasik Borbély (1982) untuk Bab 9B, serta pedoman manajemen risiko kelelahan (FRMS) industri untuk Bab 10D dan Bab 17.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengutip standar usang (mis. ISO 9241-110 edisi 2006) tanpa memeriksa revisi terbaru ISO 9241-110:2020.</p>
@@ -3113,6 +3305,8 @@
 
   <details>
   <summary><h3>C. Batas disiplin dan rujukan lanjutan ke buku serta bidang terkait</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 19C berfokus pada batas disiplin dan rujukan lanjutan ke buku serta bidang terkait sebagai bagian operasional dari kerangka Bab 19, menghubungkan konsep Bab 19B (Daftar pustaka primer dan standar internasional terverifikasi) menuju penerapan pada Bab 19D (Tantangan masa depan: AI pendamping operator dan kerja jarak jauh).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3132,10 +3326,10 @@
   <p>Contoh: setelah menemukan alarm pengganggu di tahap rasionalisasi, tim K3 menyerahkan spesifikasi teknis <em>deadband</em> dan logika penyaringan kepada insinyur otomasi untuk diimplementasikan. Latihan: tentukan batas peran tim K3 dan tim otomasi pada satu proyek perbaikan ruang kendali.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 19C membatasi bahasan secara khusus pada <em>Batas disiplin dan rujukan lanjutan ke buku serta bidang terkait</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 19B (Daftar pustaka primer dan standar internasional terverifikasi), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 19D (Tantangan masa depan: AI pendamping operator dan kerja jarak jauh); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjaga keselarasan batas cakupan seluruh repositori buku.</p>
+<p>Menjaga keselarasan batas cakupan seluruh repositori buku. Rujukan primer: IEC 62682:2022; ISO 10075-1:2017; ISO/FDIS 10075-2; ISO 9241-110:2020; ISO 11064-4:2013; Wickens et al. (2022); Reason (1990); Hart (2006).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mencoba menyelesaikan gangguan tidur klinis pekerja dengan jadwal shift semata tanpa rujukan medis yang sesuai.</p>
@@ -3144,6 +3338,8 @@
 
   <details>
   <summary><h3>D. Tantangan masa depan: AI pendamping operator dan kerja jarak jauh</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 19D berfokus pada tantangan masa depan: ai pendamping operator dan kerja jarak jauh sebagai bagian operasional dari kerangka Bab 19, menghubungkan konsep Bab 19C (Batas disiplin dan rujukan lanjutan ke buku serta bidang terkait) menuju penerapan pada Bab 19E (Rencana aksi 90 hari penerapan ergonomi kognitif dan FRMS dasar).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3163,7 +3359,7 @@
   <p>Contoh: pengawasan tiga pabrik kecil dari satu ruang kendali pusat menuntut pembatasan tegas laju alarm gabungan agar satu operator tidak mengalami <em>overload</em> dari kejadian serentak di lokasi berbeda. Latihan: identifikasi dua tantangan ergonomi kognitif pada pemantauan drone atau robot inspeksi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 19D membatasi bahasan secara khusus pada <em>Tantangan masa depan: AI pendamping operator dan kerja jarak jauh</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 19C (Batas disiplin dan rujukan lanjutan ke buku serta bidang terkait), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke Bab 19E (Rencana aksi 90 hari penerapan ergonomi kognitif dan FRMS dasar); analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Memperluas diskusi otomasi dan transparansi dari Bab 14; rujukan Wickens, Helton, Hollands, &amp; Banbury (2022), <em>Engineering Psychology and Human Performance</em>, ed. ke-5, Routledge, ISBN 978-1-032-01173-8.</p>
@@ -3175,6 +3371,8 @@
 
   <details>
   <summary><h3>E. Rencana aksi 90 hari penerapan ergonomi kognitif dan FRMS dasar</h3></summary>
+
+<p><strong>Catatan:</strong> Subbab 19E berfokus pada rencana aksi 90 hari penerapan ergonomi kognitif dan frms dasar sebagai bagian operasional dari kerangka Bab 19, menghubungkan konsep Bab 19D (Tantangan masa depan: AI pendamping operator dan kerja jarak jauh) menuju penerapan pada implementasi lapangan dan buku lanjutan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3194,10 +3392,10 @@
   <p>Contoh: pada akhir hari ke-90, pabrik kecil berhasil memotong alarm pengganggu hingga separuhnya, memperbarui lima label katup membingungkan, dan menerapkan jeda istirahat minimal 11 jam antar-shift. Latihan: tuliskan tiga target konkret 90 hari untuk unit kerja Anda.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uraian dibatasi pada prinsip ergonomi kognitif, beban kerja mental, keandalan manusia pengantar, kewaspadaan, manajemen kelelahan, serta ergonomi antarmuka untuk keselamatan kerja industri. Tidak membahas desain teknis rinci HMI maupun pemrograman logika alarm di sistem kendali (milik rumpun PLC, SCADA, dan Otomasi Pabrik), serta tidak membahas psikologi kerja klinis atau konseling penuh (milik bidang 12 PSIKOLOGI).</p>
+<p>Subbab Bab 19E membatasi bahasan secara khusus pada <em>Rencana aksi 90 hari penerapan ergonomi kognitif dan FRMS dasar</em> dalam konteks rekayasa kognitif dan keselamatan kerja. Pembahasan fondasi sebelumnya telah dituntaskan pada Bab 19D (Tantangan masa depan: AI pendamping operator dan kerja jarak jauh), sedangkan kelanjutan prosedur atau evaluasi lanjutannya diserahkan ke implementasi lapangan dan buku lanjutan; analisis fisiologis klinis maupun perancangan ergonomi antropometri fisik murni tetap berada di luar cakupan subbab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup buku dengan jembatan langsung menuju praktik lapangan berkelanjutan.</p>
+<p>Menutup buku dengan jembatan langsung menuju praktik lapangan berkelanjutan. Rujukan primer: IEC 62682:2022; ISO 10075-1:2017; ISO/FDIS 10075-2; ISO 9241-110:2020; ISO 11064-4:2013; Wickens et al. (2022); Reason (1990); Hart (2006).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyusun rencana besar berjangka tahunan tanpa satu pun aksi kecil terukur yang selesai pada 30 hari pertama.</p>
