@@ -2462,7 +2462,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>P(data ekstrem | H₀ benar) ≠ P(H₀ benar | data). Selain itu, dua CI 95% terpisah masih dapat sedikit tumpang tindih meski uji dua sampel menolak H₀ pada α = 0,05 — rujukan utama: (Wasserstein &amp; Lazar, 2016).</p>
+  <p>P(data ekstrem | H₀ benar) ≠ P(H₀ benar | data). Di samping itu, dua CI 95% terpisah masih dapat sedikit tumpang tindih meski uji dua sampel menolak H₀ pada α = 0,05 — rujukan utama: (Wasserstein &amp; Lazar, 2016).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Audit apakah arah uji sudah dinyatakan sebelum melihat rata-rata sampel. 2. Ganti kalimat salah tafsir nilai-p dengan formulasi ketidakcocokan data terhadap H₀. 3. Jangan pernah menggunakan tumpang tindih dua selang 95% individu sebagai pengganti uji beda dua rerata.</p>
