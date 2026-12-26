@@ -374,7 +374,7 @@
   <h4>Batas Cakupan</h4><p>Tidak mencakup metode interpretasi pita gelombang bilangan ($\text{cm}^{-1}$) untuk ahli kimia spektroskopi.</p>
   <h4>Keterkaitan</h4><p>Mendukung analisis tren masa pakai oli di Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Melihat satu angka FT-IR absolut tanpa membandingkan dengan spektrum oli baru merek yang sama.</p>
-  <p><em>Sumber: ISO 18436-4:2014, Condition monitoring and diagnostics of machines — Requirements for qualification and assessment of personnel — Part 4: Field lubricant analysis.</em></p>
+  <p><em>Sumber: ASTM E2412 / D7414, Condition Monitoring of In-Service Lubricants by Trend Analysis Using FT-IR Spectrometry.</em></p>
   </details>
   <details>
   <summary><h3>E. Pemantauan penipisan aditif (additive depletion) lewat ICP</h3></summary>
@@ -906,7 +906,7 @@
   <h4>Batas Cakupan</h4><p>Tidak menggantikan tabel kompatibilitas kimia pengental penuh (rumpun Tribologi).</p>
   <h4>Keterkaitan</h4><p>Melengkapi evaluasi kesehatan pelumas (Bab 4–5) untuk versi semi-padat.</p>
   <h4>Kesalahan umum</h4><p>Mencampur sembarang merek gemuk baru ke dalam bantalan tanpa memeriksa jenis pengentalnya.</p>
-  <p><em>Sumber: ASTM D217, Standard Test Method for Cone Penetration of Lubricating Grease.</em></p>
+  <p><em>Sumber: ASTM D217, Standard Test Method for Cone Penetration of Lubricating Grease; ASTM D566 / D2265, Standard Test Method for Dropping Point of Lubricating Grease.</em></p>
   </details>
   <details>
   <summary><h3>D. Deteksi keausan besi (ferrous density / PQ) dan elemen pada grease</h3></summary>
@@ -920,7 +920,7 @@
   <h4>Batas Cakupan</h4><p>Detail metode pelarutan sampel laboratorium mengikuti SOP lab mitra.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan Bab 9 (PQ) dan Bab 13 (bantalan).</p>
   <h4>Kesalahan umum</h4><p>Mengira bantalan berpelumas gemuk tidak dapat dipantau keausannya sebelum rusak.</p>
-  <p><em>Sumber: ASTM D566 / D2265, Standard Test Method for Dropping Point of Lubricating Grease.</em></p>
+  <p><em>Sumber: ASTM D5185, Standard Test Method for Multielement Determination of Used and Unused Lubricating Oils and Base Oils by Inductively Coupled Plasma Atomic Emission Spectrometry (ICP-AES).</em></p>
   </details>
   <details>
   <summary><h3>E. Uji pemisahan minyak (oil bleed), antioksidan (RULER), dan air pada grease</h3></summary>
