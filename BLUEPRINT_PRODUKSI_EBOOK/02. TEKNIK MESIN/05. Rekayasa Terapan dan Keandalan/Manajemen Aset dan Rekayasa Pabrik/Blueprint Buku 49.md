@@ -702,7 +702,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>(1) Laksanakan simulasi evakuasi terjadwal. (2) Ukur waktu dari alarm berbunyi hingga seluruh pekerja terkumpul. (3) Ubah setiap temuan menjadi <em>work order</em> prioritas tinggi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada latihan evakuasi pertama, waktu kosong gedung tercatat <code>5 menit 30 detik</code> karena 1 pintu samping macet. Setelah perbaikan <em>panic bar</em> (<code>Rp2,5 juta</code>), latihan berikutnya turun menjadi <code>3 menit 20 detik</code> (<code>210 detik</code> vs <code>330 detik</code>, lebih cepat <code>36,4%</code>). Latihan: Berapa detik yang dihemat? Jawaban: <code>330 - 210 = 120 detik</code> (<code>2 menit</code>).</p>
+  <p>Pada latihan evakuasi pertama, waktu kosong gedung tercatat <code>5 menit 30 detik</code> karena 1 pintu samping macet. Setelah perbaikan <em>panic bar</em> (<code>Rp2,5 juta</code>), latihan berikutnya turun menjadi <code>3 menit 20 detik</code> (<code>200 detik</code> vs <code>330 detik</code>, lebih cepat <code>39,4%</code>). Latihan: Berapa detik yang dihemat? Jawaban: <code>330 - 200 = 130 detik</code> (<code>2 menit 10 detik</code>).</p>
   <h4>Batas Cakupan</h4>
   <p>Evaluasi kesiapsiagaan darurat fasilitas.</p>
   <h4>Keterkaitan</h4>
