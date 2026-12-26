@@ -2711,7 +2711,7 @@
   <p>Melanjutkan pembahasan <em>Membangun budaya pelaporan terbuka tanpa saling menyalahkan</em>, subbab ini menjadi fondasi langsung untuk <em>Mengabaikan efek ukuran sampel kecil (tanpa selang kepercayaan)</em>. <em>Sumber:</em> Ebeling, C. E. (2019). <em>An Introduction to Reliability and Maintainability Engineering</em> (3rd ed.). Waveland Press.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>0</p>
+  <p>Memakai rumus eksponensial pada bantalan atau segel wear-out dengan kemiringan Weibull jauh di atas 1.</p>
 
   </details>
 
@@ -2743,7 +2743,7 @@
   <p>Melanjutkan pembahasan <em>Kekeliruan mengasumsikan semua data berdistribusi eksponensial</em>, subbab ini menjadi fondasi langsung untuk <em>Survivorship bias akibat membuang unit yang belum gagal</em>. <em>Sumber:</em> Ebeling, C. E. (2019). <em>An Introduction to Reliability and Maintainability Engineering</em> (3rd ed.). Waveland Press.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>0</p>
+  <p>Melaporkan angka MTBF tunggal dari satu atau dua kegagalan tanpa mencantumkan batas kepercayaan bawah.</p>
 
   </details>
 
@@ -2775,7 +2775,7 @@
   <p>Melanjutkan pembahasan <em>Mengabaikan efek ukuran sampel kecil (tanpa selang kepercayaan)</em>, subbab ini menjadi fondasi langsung untuk <em>Mencampur dua mode kegagalan berbeda ke satu kumpulan data</em>. <em>Sumber:</em> Ebeling, C. E. (2019). <em>An Introduction to Reliability and Maintainability Engineering</em> (3rd ed.). Waveland Press.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>0</p>
+  <p>Membuang ratusan unit yang masih sehat sehingga estimasi umur produk tampak jauh lebih pendek dari kenyataan.</p>
 
   </details>
 
@@ -2807,7 +2807,7 @@
   <p>Melanjutkan pembahasan <em>Survivorship bias akibat membuang unit yang belum gagal</em>, subbab ini menjadi fondasi langsung untuk <em>Korelasi palsu antara usia kalender dan beban operasi</em>. <em>Sumber:</em> ISO 14224 &amp; IEC 61508 (<em>Collection of Reliability Data &amp; Functional Safety</em>).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>3</p>
+  <p>Menggabungkan gagal dini akibat salah rakit dengan gagal keausan akhir dalam satu perhitungan tanpa pemisahan mode.</p>
 
   </details>
 
@@ -2839,7 +2839,7 @@
   <p>Melanjutkan pembahasan <em>Mencampur dua mode kegagalan berbeda ke satu kumpulan data</em>, subbab ini menjadi fondasi langsung untuk <em>Audit cepat keandalan lini pengemasan dari log 12 bulan</em>. <em>Sumber:</em> Ebeling, C. E. (2019). <em>An Introduction to Reliability and Maintainability Engineering</em> (3rd ed.). Waveland Press.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>0</p>
+  <p>Membandingkan dua mesin identik berdasarkan umur kalender pembelian padahal jam jalan aktualnya berbeda jauh.</p>
 
   </details>
 
