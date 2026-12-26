@@ -575,7 +575,7 @@
   <summary><h3>A. Merumuskan persyaratan keandalan yang dapat diverifikasi</h3></summary>
   <p><strong>Catatan:</strong> Mengganti kalimat kabur dengan target angka, batas lingkungan, dan cara uji tegas.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menyusun pernyataan persyaratan lengkap: metrik, nilai target, keyakinan, profil beban, dan durasi (MIL-STD-785B, 1980, §101).</p>
+  <h4>Tujuan</h4><p>Menyusun pernyataan persyaratan lengkap: metrik, nilai target, keyakinan, profil beban, dan durasi (MIL-STD-785B, 1980, Task 202).</p>
   <h4>Poin bahasan</h4><p>Target 'mesin harus tahan lama' mustahil diuji saat serah terima; target 'MTBF ≥ 1.200 jam pada beban 80% suhu 40 °C, diverifikasi pada uji penerimaan 500 jam' langsung jelas bagi semua pihak.</p>
   <h4>Definisi &amp; notasi</h4><p>Persyaratan terukur; metrik MTBF/B₁₀; kondisi referensi.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pilih metrik sesuai sifat produk (MTBF untuk mesin terperbaiki, B₁₀ atau R untuk komponen). 2. Tetapkan kondisi suhu, beban, dan jam kerja referensi. 3. Tulis metode verifikasi resmi (analisis, inspeksi, atau uji).</p>
@@ -594,7 +594,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Wajibkan ringkasan DFMEA berstatus 'semua AP=High teratasi/berencana jelas' sebelum CDR lulus. 2. Tinjau kesesuaian komponen vendor kritis terhadap profil beban. 3. Kunci daftar tindakan terbuka dengan tenggat jelas sebelum rilis gambar.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada rapat CDR, tinjauan keandalan mengungkap braket pengikat motor belum punya perhitungan fatik dan langsung menahan pelepasan gambar hingga revisi selesai 4 hari kemudian. Latihan: Mengapa lebih murah menemukan cacat di CDR daripada saat uji FAT?</p>
   <h4>Batas Cakupan</h4><p>Tidak menguraikan tata kelola proyek perangkat lunak sistem.</p>
-  <h4>Keterkaitan</h4><p>Berlanjut ke gerbang uji penerimaan pabrik (9C) (MIL-STD-785B, 1980, §101).</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke gerbang uji penerimaan pabrik (9C) (MIL-STD-785B, 1980, Task 103).</p>
   <h4>Kesalahan umum</h4><p>Meloloskan CDR meski daftar temuan kritis keandalan belum memiliki jadwal penyelesaian.</p>
   </details>
   <details>
@@ -607,7 +607,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Susun protokol uji langkah demi langkah dengan angka lulus/gagal jelas. 2. Catat seluruh penyimpangan kecil maupun besar ke dalam <em>punch list</em> yang terhubung ke nomor FR. 3. Jangan menandatangani serah terima sebelum seluruh item kritis tertutup.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada FAT pompa, getaran awal 6,2 mm/s terdeteksi melebihi batas kontrak 4,5 mm/s sehingga segera diperbaiki lewat penyelarasan poros sebelum unit dikirim ke lokasi pelanggan. Latihan: Apa perbedaan tujuan FAT dan SAT?</p>
   <h4>Batas Cakupan</h4><p>Pengujian pertumbuhan prototipe RGT berada pada Blueprint Buku 08.</p>
-  <h4>Keterkaitan</h4><p>Menutup keterlacakan persyaratan hingga serah terima operasional (MIL-STD-785B, 1980, §101).</p>
+  <h4>Keterkaitan</h4><p>Menutup keterlacakan persyaratan hingga serah terima operasional (MIL-STD-785B, 1980, Task 301/302).</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan item <em>punch list</em> kecil saat serah terima karena dianggap akan beres sendiri nanti.</p>
   </details>
   <details>
@@ -620,7 +620,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Beri nomor unik setiap persyaratan keandalan di dokumen spesifikasi. 2. Cantumkan di sampingnya nomor laporan analisis/FAT/RGT yang membuktikannya. 3. Tandai merah setiap baris yang belum memiliki bukti uji.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Dari 24 persyaratan keandalan kontrak, RTM langsung menyoroti 2 syarat suhu dingin −10 °C belum memiliki laporan bukti sehingga jadwal uji dingin segera diatur sebelum pengiriman. Latihan: Mengapa RTM berguna saat terjadi perubahan desain di tengah proyek?</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas perangkat lunak manajemen persyaratan DOORS penuh.</p>
-  <h4>Keterkaitan</h4><p>Mendukung kesiapan audit pelanggan pada Bab 16 (MIL-STD-785B, 1980, §101).</p>
+  <h4>Keterkaitan</h4><p>Mendukung kesiapan audit pelanggan pada Bab 16 (MIL-STD-785B, 1980, Task 202).</p>
   <h4>Kesalahan umum</h4><p>Membuat daftar persyaratan panjang namun terpisah sama sekali dari daftar laporan pengujian.</p>
   </details>
   <details>
@@ -633,7 +633,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Tetapkan kriteria objektif pemisah ketiga status gerbang sebelum rapat dimulai. 2. Wajibkan tanda tangan manajemen teknis tinggi bila ada permintaan dispensasi (<em>waiver</em>). 3. Pasang tenggat ketat penutupan syarat pada setiap <em>Conditional Go</em>.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Gerbang CDR memberi status <em>Conditional Go</em> — tim boleh memesan bahan baja rangka tetapi belum boleh mencetak rumah sensor hingga revisi segel tahan air terverifikasi. Latihan: Risiko apa yang muncul jika seluruh kegagalan selalu diberi status <em>Conditional Go</em> tanpa tenggat?</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas manajemen krisis komersial.</p>
-  <h4>Keterkaitan</h4><p>Menutup pembahasan gerbang verifikasi sebelum beralih ke peran organisasi Bab 10 (MIL-STD-785B, 1980, §101).</p>
+  <h4>Keterkaitan</h4><p>Menutup pembahasan gerbang verifikasi sebelum beralih ke peran organisasi Bab 10 (MIL-STD-785B, 1980, Task 103).</p>
   <h4>Kesalahan umum</h4><p>Meluluskan gerbang secara lisan tanpa catatan tertulis risiko sisa.</p>
   </details>
 </details>
@@ -1191,7 +1191,7 @@
   <h4>Poin bahasan</h4><p>Pemimpin selalu melindungi aktivitas yang terbukti memangkas biaya besar dan melindungi reputasi pelanggan.</p>
   <h4>Definisi &amp; notasi</h4><p>Sponsor manajemen; komunikasi nilai; ritme tinjauan kuartalan.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Kirim ringkasan setengah halaman berisi 3 kemenangan biaya/keamanan terbesar setiap kuartal. 2. Ajak sponsor manajemen menghadiri 15 menit rapat FRB setahun dua kali untuk melihat disiplin tim. 3. Tandai risiko besar yang butuh dukungan anggaran secara jelas.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Laporan penghematan klaim USD 92.000/tahun dari 4 perbaikan FRACAS membuat manajemen secara resmi mewajibkan 1 jam/minggu bebas gangguan khusus untuk rapat FRB. Latihan: Sebutkan 1 kesalahan komunikasi yang membuat manajemen menganggap FRB membuang waktu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Saat rotasi manajer pabrik baru dan beban produksi puncak, laporan tren tahunan yang menunjukkan 18 jam henti tak terencana berhasil dicegah langsung mempertahankan alokasi wajib 1 jam/minggu untuk rapat FRB. Latihan: Sebutkan 1 kesalahan komunikasi yang membuat manajemen menganggap FRB membuang waktu.</p>
   <h4>Batas Cakupan</h4><p>Tidak menguraikan strategi lobi organisasi.</p>
   <h4>Keterkaitan</h4><p>Menutup pembahasan keberlanjutan sebelum bab sintesis akhir (Bab 18) (O'Connor &amp; Kleyner, 2012, Bab 17).</p>
   <h4>Kesalahan umum</h4><p>Menghentikan laporan pencapaian ke manajemen begitu sistem dianggap 'sudah berjalan otomatis'.</p>
@@ -1259,7 +1259,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyajikan definisi operasional singkat istilah utama FRACAS.</p>
   <h4>Poin bahasan</h4><p>Glosarium ringkas menghindari salah pengertian saat rapat gabungan FRB atau saat membaca laporan pemasok internasional.</p>
-  <h4>Definisi &amp; notasi</h4><p>FR, FRB, ECO, SCAR, NFF, CND, Containment, SLA, Read-across, FEF.</p>
+  <h4>Definisi &amp; notasi</h4><p>FR, FRB, ECO, SCAR, NFF, CND, Containment, SLA, Read-across, WIP, RTM.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Gunakan istilah standar yang sama di formulir, SOP, dan notulen rapat. 2. Jelaskan singkatan asing pada pelatihan pertama operator baru. 3. Simpan glosarium satu halaman di halaman pembuka panduan internal.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Menyamakan arti 'NFF' (diuji ulang normal tanpa ditemukan cacat fisik) vs 'CND' (gejala langka tak berhasil direproduksi) menghapus kebingungan statistik pada rapat kuartalan. Latihan: Jelaskan perbedaan singkat antara <em>Containment</em> dan <em>Corrective Action</em>.</p>
   <h4>Batas Cakupan</h4><p>Definisi lengkap istilah keandalan internasional dirujuk ke IEC 60050-191.</p>
@@ -1283,7 +1283,7 @@
 
 <h2>Daftar Pustaka Utama</h2>
 <ol>
-  <li><strong>U.S. Department of Defense. (1995).</strong> <em>MIL-HDBK-2155: Failure Reporting, Analysis and Corrective Action Taken</em> (Notice 2 Validation, 2019). <a href="https://quicksearch.dla.mil/qsDocDetails.aspx?ident_number=207200">https://quicksearch.dla.mil/qsDocDetails.aspx?ident_number=207200</a></li>
+  <li><strong>U.S. Department of Defense. (1995).</strong> <em>MIL-HDBK-2155: Failure Reporting, Analysis and Corrective Action System</em> (Notice 2 Validation, 2019). <a href="https://quicksearch.dla.mil/qsDocDetails.aspx?ident_number=207200">https://quicksearch.dla.mil/qsDocDetails.aspx?ident_number=207200</a></li>
   <li><strong>IEC. (2004).</strong> <em>IEC 60300-3-2:2004 — Dependability management — Part 3-2: Application guide — Collection of dependability data from the field</em>. Geneva: International Electrotechnical Commission. <a href="https://webstore.iec.ch/en/publication/1301">https://webstore.iec.ch/en/publication/1301</a></li>
   <li><strong>U.S. Department of Defense. (1980).</strong> <em>MIL-STD-785B: Reliability Program for Systems and Equipment Development and Production</em>. <a href="https://www.dsiintl.com/wp-content/uploads/2017/04/MIL-STD-785B-15-Sept-1980.pdf">https://www.dsiintl.com/wp-content/uploads/2017/04/MIL-STD-785B-15-Sept-1980.pdf</a></li>
   <li><strong>O'Connor, P. D. T., &amp; Kleyner, A. V. (2012).</strong> <em>Practical Reliability Engineering</em> (5th ed.). Chichester: John Wiley &amp; Sons. ISBN <code>978-1-119-96409-4</code>. <a href="https://www.wiley.com/en-us/shop/general-introductory-industrial-engineering/practical-reliability-engineering-5th-edition-p-9781119964094">https://www.wiley.com/en-us/shop/general-introductory-industrial-engineering/practical-reliability-engineering-5th-edition-p-9781119964094</a></li>
