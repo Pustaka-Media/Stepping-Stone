@@ -1,5506 +1,1202 @@
 <h1>Perawatan Berbasis Kondisi: Menutup Loop dengan PDM</h1>
 
+<p><strong>Bidang:</strong> 02. TEKNIK MESIN<br>
+<strong>Cabang:</strong> 05. Rekayasa Terapan dan Keandalan<br>
+<strong>Rumpun:</strong> Manajemen Perawatan dan RCM<br>
+<strong>Buku:</strong> 27</p>
+
 <h2>Daftar Bab Buku 27</h2>
 
-<p><strong>Batas Cakupan:</strong> Condition-based maintenance (CBM): arsitektur (deteksi → data → trigger → analisis → WO → aksi); integrasi output teknologi PDM (getaran, oli, termografi, ultrasonik → rumpun Perawatan Prediktif dan Condition Monitoring); penentuan trigger level dan alarm; follow-through dan verifikasi; kapan on-condition versus scheduled. TIDAK membahas teknologi pemantauan per teknologi (milik Buku 32–41 (Rekayasa Terapan dan Keandalan)), tidak membahas alarm management di sistem kontrol (milik rumpun PLC, SCADA, dan Otomasi Pabrik di Kontrol Mekatronika dan Robotika), dan tidak membahas statistik alarm (milik bidang 01 MATEMATIKA)</p>
+<p><strong>Batas Cakupan:</strong> Condition-based maintenance (CBM): arsitektur (deteksi -> data -> trigger -> analisis -> WO -> aksi); integrasi output teknologi PDM (getaran, oli, termografi, ultrasonik -> rumpun Perawatan Prediktif dan Condition Monitoring); penentuan trigger level dan alarm; follow-through dan verifikasi; kapan on-condition versus scheduled. <strong>TIDAK</strong> membahas teknologi pemantauan per teknologi secara mendalam (milik Buku 32-41 Rekayasa Terapan dan Keandalan), tidak membahas alarm management di sistem kontrol (milik rumpun PLC, SCADA, dan Otomasi Pabrik), dan tidak membahas statistik alarm (milik bidang 01 MATEMATIKA).</p>
 
+<p><strong>Rujukan Utama:</strong><br>
+1. International Organization for Standardization. (2018). <em>ISO 17359:2018: Condition monitoring and diagnostics of machines - General guidelines</em>.<br>
+2. Gulati, R. (2020). <em>Maintenance and Reliability Best Practices</em> (ed. ke-3). Industrial Press. ISBN 978-0-8311-3647-5.</p>
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: perawatan Berbasis Kondisi: Menutup Loop dengan PDM</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Perawatan Berbasis Kondisi: Menutup Loop dengan PDM" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah; Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini; Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata; Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: perawatan Berbasis Kondisi: Menutup Loop dengan PDM sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 1: Arsitektur Condition-Based Maintenance (CBM)</h2></summary>
+<p><strong>Catatan:</strong> Menghubungkan pemantauan kondisi ke keputusan dan eksekusi perawatan nyata.</p>
   <details>
-  <summary><h3>A. Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Pengertian Loop Tertutup CBM</h3></summary>
+  <p><strong>Catatan:</strong> CBM hanya bernilai bila temuan berubah menjadi WO dan perbaikan tuntas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: perawatan Berbasis Kondisi: Menutup Loop dengan PDM. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme peta dalam peta dan kedudukan bahasan: perawatan Berbasis Kondisi: Menutup Loop dengan PDM</li>
-    <li>Pokok kedudukan bahasan buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; dimensi hitung terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: perawatan intrusif berlebih justru dapat memicu cacat baru. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: perawatan Berbasis Kondisi: Menutup Loop dengan PDM. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem tujuh pertanyaan Moubray menuntun analisis RCM pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: perawatan Berbasis Kondisi: Menutup Loop dengan PDM. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: perawatan Berbasis Kondisi: Menutup Loop dengan PDM. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem run-to-failure sah untuk mode tanpa konsekuensi serius; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: perawatan Berbasis Kondisi: Menutup Loop dengan PDM. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memetakan tujuh mata rantai CBM dari deteksi hingga verifikasi.</p>
+  <h4>Poin bahasan</h4><p>Deteksi -> Data -> Trigger -> Analisis -> WO -> Aksi -> Verifikasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio penutupan loop = (WO CBM selesai tepat waktu / alarm valid) x 100%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Kumpulkan data kondisi aset. (2) Bandingkan dengan trigger. (3) Terbitkan WO bila terlampaui dan verifikasi pasca aksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari 20 alarm valid, 18 ditindaklanjuti tepat waktu memberi penutupan loop 90%. Latihan: hitung rasio bila hanya 12 selesai (kunci: 60%).</p>
+  <h4>Batas Cakupan</h4><p>Teknologi sensor rinci di Buku 32-41.</p>
+  <h4>Keterkaitan</h4><p>Membuka Buku 27. Sumber: ISO 17359:2018, Klausul 4.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>B. Konsep Kurva P-F dalam CBM</h3></summary>
+  <p><strong>Catatan:</strong> Jarak waktu antara gejala pertama terdeteksi (P) dan gagal fungsi (F).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: perawatan Berbasis Kondisi: Menutup Loop dengan PDM. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: perawatan Berbasis Kondisi: Menutup Loop dengan PDM.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam peta dan kedudukan bahasan: perawatan Berbasis Kondisi: Menutup Loop dengan PDM</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung peta pada subbab ini</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; kerangka kerja terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: perawatan intrusif berlebih justru dapat memicu cacat baru. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: perawatan Berbasis Kondisi: Menutup Loop dengan PDM, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: run-to-failure sah untuk mode tanpa konsekuensi serius. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem RCM mulai dari fungsi, bukan dari komponen pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: perawatan Berbasis Kondisi: Menutup Loop dengan PDM dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") dan subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem tujuh pertanyaan Moubray menuntun analisis RCM; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menentukan frekuensi inspeksi minimum agar kerusakan tak terlewat.</p>
+  <h4>Poin bahasan</h4><p>P = potential failure; F = functional failure; P-F interval.</p>
+  <h4>Definisi &amp; notasi</h4><p>Interval inspeksi <= 0,5 x interval P-F.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Estimasi P-F mode gagal dominan. (2) Bagi dua untuk interval pantau. (3) Sesuaikan menurut kekritisan aset.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika P-F bantalan sekitar 4 bulan (16 minggu), interval pantau getaran maks 8 minggu (sebaiknya 4 minggu). Latihan: interval pantau untuk P-F 6 bulan (kunci: <= 3 bulan).</p>
+  <h4>Batas Cakupan</h4><p>Distribusi statistik P-F ada di Teknik Keandalan.</p>
+  <h4>Keterkaitan</h4><p>Dasar penjadwalan rute PdM. Sumber: Gulati (2020), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Mengapa Banyak Program PdM Gagal Menghasilkan Nilai</h3></summary>
+  <p><strong>Catatan:</strong> Mengumpulkan grafik bagus tanpa pernah menutup WO di CMMS.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: perawatan Berbasis Kondisi: Menutup Loop dengan PDM. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan peta dalam peta dan kedudukan bahasan: perawatan Berbasis Kondisi: Menutup Loop dengan PDM</li>
-    <li>Pokok kedudukan bahasan buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; kerangka kerja terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: perawatan intrusif berlebih justru dapat memicu cacat baru. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: perawatan Berbasis Kondisi: Menutup Loop dengan PDM, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem tujuh pertanyaan Moubray menuntun analisis RCM pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: perawatan Berbasis Kondisi: Menutup Loop dengan PDM. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: perawatan Berbasis Kondisi: Menutup Loop dengan PDM. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mengidentifikasi titik putus paling umum antara analis dan lapangan.</p>
+  <h4>Poin bahasan</h4><p>Data terpisah dari CMMS; tak ada pemilik alarm; laporan terlalu lambat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Lead time alarm ke WO = t_WO - t_alarm (hari).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tetapkan SLA respons per tingkat keparahan. (2) Integrasikan notifikasi ke planner. (3) Audit alarm menggantung tiap minggu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Menurunkan jeda alarm-ke-WO dari 14 hari ke 2 hari menyelamatkan banyak aset sebelum macet. Latihan: penyebab utama PdM tanpa ROI (kunci: loop tidak ditutup menjadi aksi WO).</p>
+  <h4>Batas Cakupan</h4><p>Organisasi aset penuh di Manajemen Aset.</p>
+  <h4>Keterkaitan</h4><p>Mencegah pemborosan data. Sumber: ISO 17359:2018, Klausul 4.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>D. Menyelaraskan CBM dengan ISO 17359:2018</h3></summary>
+  <p><strong>Catatan:</strong> Kerangka standar internasional memilih teknik berbasis mode gagal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: perawatan Berbasis Kondisi: Menutup Loop dengan PDM. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai peta dalam peta dan kedudukan bahasan: perawatan Berbasis Kondisi: Menutup Loop dengan PDM</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; kerangka kerja terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — perawatan intrusif berlebih justru dapat memicu cacat baru. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: perawatan Berbasis Kondisi: Menutup Loop dengan PDM umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: RCM mulai dari fungsi, bukan dari komponen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: perawatan Berbasis Kondisi: Menutup Loop dengan PDM diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: perawatan Berbasis Kondisi: Menutup Loop dengan PDM. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: perawatan Berbasis Kondisi: Menutup Loop dengan PDM dengan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mengikuti alur audit aset sebelum membeli sensor.</p>
+  <h4>Poin bahasan</h4><p>Fungsi aset -> mode gagal -> teknik sesuai -> baseline -> alarm -> aksi.</p>
+  <h4>Definisi &amp; notasi</h4><p>ISO 17359 menekankan fokus pada mode kegagalan dominan, bukan sensor tersedia.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Identifikasi aset bottleneck. (2) Petakan mode gagal. (3) Pilih teknik paling awal mendeteksi mode tersebut.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk poros VFD, pilih uji arus poros atau getaran frekuensi tinggi bukan hanya suhu. Latihan: dasar utama pemilihan teknik CBM ISO 17359 (kunci: mode kegagalan dan konsekuensi aset).</p>
+  <h4>Batas Cakupan</h4><p>Algoritma sinyal rinci di Buku 32-41.</p>
+  <h4>Keterkaitan</h4><p>Standar acuan utama Buku 27. Sumber: ISO 17359:2018, Klausul 5-6.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>E. Perbedaan CBM, PdM, dan PM Berbasis Waktu</h3></summary>
+  <p><strong>Catatan:</strong> Memilih strategi tepat untuk tiap pola kegagalan mesin.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: perawatan Berbasis Kondisi: Menutup Loop dengan PDM. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait peta dalam peta dan kedudukan bahasan: perawatan Berbasis Kondisi: Menutup Loop dengan PDM</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; dimensi hitung terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: perawatan intrusif berlebih justru dapat memicu cacat baru. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: perawatan Berbasis Kondisi: Menutup Loop dengan PDM. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: perawatan Berbasis Kondisi: Menutup Loop dengan PDM yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: perawatan Berbasis Kondisi: Menutup Loop dengan PDM. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menempatkan CBM pada tempatnya dibanding jadwal ganti berkala.</p>
+  <h4>Poin bahasan</h4><p>PM (berdasar jam/waktu), CBM (berdasar kondisi nyata), RTF (jalan sampai gagal).</p>
+  <h4>Definisi &amp; notasi</h4><p>CBM unggul bila umur acak dan P-F dapat diukur.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Cek apakah ada P-F jelas. (2) Cek biaya pantau vs biaya ganti rutin. (3) Tetapkan strategi per aset.</p>
+  <h4>Contoh &amp; latihan</h4><p>Mengganti oli berdasar uji viskositas/TAN (CBM) menghemat hingga 30% dibanding ganti kaku tiap 6 bulan. Latihan: strategi untuk aset murah tak berisiko (kunci: RTF).</p>
+  <h4>Batas Cakupan</h4><p>Optimasi RCM awal di buku awal rumpun.</p>
+  <h4>Keterkaitan</h4><p>Kejelasan terminologi seri. Sumber: Gulati (2020), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>F. Batas Buku 27 terhadap Buku 32-41 dan SCADA</h3></summary>
+  <p><strong>Catatan:</strong> Pemisahan orkestrasi loop CBM dari detail fisik sensor dan sistem kontrol.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: perawatan Berbasis Kondisi: Menutup Loop dengan PDM. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: perawatan Berbasis Kondisi: Menutup Loop dengan PDM.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang peta dalam peta dan kedudukan bahasan: perawatan Berbasis Kondisi: Menutup Loop dengan PDM</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; dimensi hitung terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: perawatan intrusif berlebih justru dapat memicu cacat baru. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: perawatan Berbasis Kondisi: Menutup Loop dengan PDM umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: perawatan Berbasis Kondisi: Menutup Loop dengan PDM yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: perawatan Berbasis Kondisi: Menutup Loop dengan PDM. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sintesis sementara mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem tujuh pertanyaan Moubray menuntun analisis RCM dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengetahui rujukan tepat untuk pembahasan mendalam.</p>
+  <h4>Poin bahasan</h4><p>Buku 27: loop & keputusan; Buku 32-41: teknologi PdM; SCADA: alarm kontrol proses.</p>
+  <h4>Definisi &amp; notasi</h4><p>Alarm CBM untuk perencanaan perawatan, bukan trip keselamatan otomatis PLC.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Rancang logika trip di tim kontrol/SCADA. (2) Rancang logika WO di Buku 27. (3) Pelajari fisika sensor di Buku 32-41.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sinyal suhu bantalan 90 C di SCADA memberi peringatan proses, lalu CBM menerbitkan WO terencana di CMMS. Latihan: rumpun pembahas alarm management kontrol (kunci: PLC, SCADA, dan Otomasi Pabrik).</p>
+  <h4>Batas Cakupan</h4><p>Sesuai Batas Cakupan resmi.</p>
+  <h4>Keterkaitan</h4><p>Kerapian lintas bidang. Sumber: ISO 17359:2018, Klausul 1.</p>
   </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: perawatan Berbasis Kondisi: Menutup Loop dengan PDM. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai peta dalam peta dan kedudukan bahasan: perawatan Berbasis Kondisi: Menutup Loop dengan PDM</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; kerangka kerja terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: perawatan intrusif berlebih justru dapat memicu cacat baru. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: perawatan Berbasis Kondisi: Menutup Loop dengan PDM, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: perawatan Berbasis Kondisi: Menutup Loop dengan PDM yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: perawatan Berbasis Kondisi: Menutup Loop dengan PDM. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: perawatan Berbasis Kondisi: Menutup Loop dengan PDM untuk dipakai pada bab berikutnya, "Bukti dan data mengenai kapan on-condition versus scheduled". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem run-to-failure sah untuk mode tanpa konsekuensi serius dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 2: Bukti dan data mengenai kapan on-condition versus scheduled</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Perawatan Berbasis Kondisi: Menutup Loop dengan PDM" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui pengertian kapan on-condition versus scheduled dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar kapan on-condition versus scheduled; Bukti, data, dan contoh pendukung kapan on-condition versus scheduled; Penerapan kapan on-condition versus scheduled pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai kapan on-condition versus scheduled sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 2: Audit Aset dan Pemilihan Mode Gagal untuk CBM</h2></summary>
+<p><strong>Catatan:</strong> Memilih aset mana yang pantas dipantau agar investasi efisien.</p>
   <details>
-  <summary><h3>A. Pengertian kapan on-condition versus scheduled dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Menyaring Aset Berdasarkan Kekritisan</h3></summary>
+  <p><strong>Catatan:</strong> Memfokuskan pemantauan pada mesin bottleneck dan berisiko K3 tinggi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapan on-condition versus scheduled secara tepat dalam rangkaian bukti dan data mengenai kapan on-condition versus scheduled. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kapan on-condition versus scheduled — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian kapan on-condition versus scheduled dalam bukti dan data mengenai kapan on-condition versus scheduled</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; dimensi hitung terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kapan on-condition versus scheduled sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Unsur istilah yang menyusunnya (kapan on-condition versus scheduled) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai kapan on-condition versus scheduled umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kapan on-condition versus scheduled diringkas oleh pakem kelompok berikut: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kapan on-condition versus scheduled pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kapan on-condition versus scheduled dari awal sampai akhir: rumusan soal, penerapan pakem run-to-failure sah untuk mode tanpa konsekuensi serius pada kapan on-condition versus scheduled, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kapan on-condition versus scheduled yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kapan on-condition versus scheduled dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai kapan on-condition versus scheduled dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar kapan on-condition versus scheduled") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kapan on-condition versus scheduled meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai kapan on-condition versus scheduled. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar kapan on-condition versus scheduled", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kapan on-condition versus scheduled sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memilah pabrik menjadi aset Tier 1, 2, dan 3.</p>
+  <h4>Poin bahasan</h4><p>Tier 1 (online/bulanan), Tier 2 (triwulanan), Tier 3 (RTF/visual).</p>
+  <h4>Definisi &amp; notasi</h4><p>Umumnya 15-25% aset mewakili mayoritas risiko downtime.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tarik daftar kekritisan Buku 17. (2) Tetapkan tier pantau. (3) Alokasikan anggaran sensor ke Tier 1.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari 100 pompa, 20 pompa bottleneck dipantau getaran bulanan sementara 80 lainnya cukup inspeksi visual. Latihan: porsi aset kritis tipikal (kunci: ~15-25%).</p>
+  <h4>Batas Cakupan</h4><p>Metode matriks di Buku 17.</p>
+  <h4>Keterkaitan</h4><p>Mencegah over-monitoring. Sumber: ISO 17359:2018, Klausul 6.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar kapan on-condition versus scheduled</h3></summary>
-
+  <summary><h3>B. Matriks Mode Gagal vs Gejala Dini</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan teknologi tepat untuk tiap gejala fisik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapan on-condition versus scheduled secara tepat dalam rangkaian bukti dan data mengenai kapan on-condition versus scheduled. Pada akhir subbab, pembaca sanggup membedakan kapan on-condition versus scheduled dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai kapan on-condition versus scheduled.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam bukti dan data mengenai kapan on-condition versus scheduled</li>
-    <li>Pokok hubungan dasar kapan on-condition versus scheduled pada subbab ini</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; kerangka kerja terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kapan on-condition versus scheduled sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Unsur istilah yang menyusunnya (kapan on-condition versus scheduled) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai kapan on-condition versus scheduled umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kapan on-condition versus scheduled diringkas oleh pakem kelompok berikut: tujuh pertanyaan Moubray menuntun analisis RCM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kapan on-condition versus scheduled pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kapan on-condition versus scheduled dari awal sampai akhir: rumusan soal, penerapan pakem run-to-failure sah untuk mode tanpa konsekuensi serius pada kapan on-condition versus scheduled, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kapan on-condition versus scheduled yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kapan on-condition versus scheduled dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai kapan on-condition versus scheduled. Ruang subbab sebelumnya ("Pengertian kapan on-condition versus scheduled dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung kapan on-condition versus scheduled") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian kapan on-condition versus scheduled dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, kapan on-condition versus scheduled kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung kapan on-condition versus scheduled", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem perawatan intrusif berlebih justru dapat memicu cacat baru; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kapan on-condition versus scheduled sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kapan on-condition versus scheduled rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai kapan on-condition versus scheduled. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tujuh pertanyaan Moubray menuntun analisis RCM, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memilih kombinasi teknik yang saling melengkapi.</p>
+  <h4>Poin bahasan</h4><p>Getaran (unbalance, spalling), oli (aus logam/air), termografi (panas listrik), ultrasonik (bocor udara).</p>
+  <h4>Definisi &amp; notasi</h4><p>Satu teknologi jarang menangkap seluruh mode gagal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Daftarkan 3-5 mode utama aset. (2) Pilih teknologi ber-P-F terpanjang. (3) Hindari duplikasi alat tak perlu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk trafo listrik, pilih termografi + uji oli DGA; untuk motor VFD pilih getaran + ultrasonik. Latihan: teknik terbaik mendeteksi kebocoran udara tekan (kunci: ultrasonik).</p>
+  <h4>Batas Cakupan</h4><p>Fisika pengukuran di Buku 32-41.</p>
+  <h4>Keterkaitan</h4><p>Optimalisasi biaya pantau. Sumber: Gulati (2020), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung kapan on-condition versus scheduled</h3></summary>
-
+  <summary><h3>C. Analisis Biaya-Manfaat Program CBM</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan biaya sensor/jasa terhadap downtime yang dicegah.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapan on-condition versus scheduled secara tepat dalam rangkaian bukti dan data mengenai kapan on-condition versus scheduled. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kapan on-condition versus scheduled tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam bukti dan data mengenai kapan on-condition versus scheduled</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung kapan on-condition versus scheduled pada subbab ini</li>
-    <li>Kerangka: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; kerangka kerja terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kapan on-condition versus scheduled, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Unsur istilah yang menyusunnya (kapan on-condition versus scheduled) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai kapan on-condition versus scheduled umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kapan on-condition versus scheduled.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kapan on-condition versus scheduled, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai kapan on-condition versus scheduled yang memuat kapan on-condition versus scheduled: diketahui dan ditanyakan ditulis lebih dulu, pakem RCM mulai dari fungsi, bukan dari komponen diterapkan pada kapan on-condition versus scheduled baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kapan on-condition versus scheduled diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kapan on-condition versus scheduled, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai kapan on-condition versus scheduled. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar kapan on-condition versus scheduled") dan subbab berikutnya ("Penerapan kapan on-condition versus scheduled pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar kapan on-condition versus scheduled" sebagai bekal masuk; tanpa bekal itu, kapan on-condition versus scheduled kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan kapan on-condition versus scheduled pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem run-to-failure sah untuk mode tanpa konsekuensi serius dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menjustifikasi anggaran pemantauan kondisi ke manajemen.</p>
+  <h4>Poin bahasan</h4><p>ROI = (Rugi_dicegah - Biaya_CBM) / Biaya_CBM x 100%.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pastikan hanya menghitung downtime riil aset bottleneck.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Hitung biaya tahunan rute/sensor. (2) Estimasi risiko gagal tertangkap dini. (3) Hitung rasio manfaat/biaya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Program Rp 40 jt/th mencegah 1 henti Rp 160 jt memberi BCR = 4,0 (ROI 300%). Latihan: hitung BCR bila rugi dicegah Rp 100 jt dan biaya Rp 25 jt (kunci: 4,0).</p>
+  <h4>Batas Cakupan</h4><p>Rumus ekonomi dasar di Buku 17.</p>
+  <h4>Keterkaitan</h4><p>Sesuai ISO 17359 Klausul 5. Sumber: ISO 17359:2018, Klausul 5.</p>
   </details>
-
   <details>
-  <summary><h3>D. Penerapan kapan on-condition versus scheduled pada kasus nyata</h3></summary>
-
+  <summary><h3>D. Menetapkan Kondisi Operasi Pengukuran yang Seragam</h3></summary>
+  <p><strong>Catatan:</strong> Pengukuran harus diambil di beban dan putaran sebanding agar tren jujur.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapan on-condition versus scheduled secara tepat dalam rangkaian bukti dan data mengenai kapan on-condition versus scheduled. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kapan on-condition versus scheduled tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan kapan on-condition versus scheduled pada kasus nyata dalam bukti dan data mengenai kapan on-condition versus scheduled</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; kerangka kerja terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kapan on-condition versus scheduled sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Istilah penyusunnya — kapan on-condition versus scheduled — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai kapan on-condition versus scheduled. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kapan on-condition versus scheduled diringkas oleh pakem kelompok berikut: run-to-failure sah untuk mode tanpa konsekuensi serius. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kapan on-condition versus scheduled pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kapan on-condition versus scheduled dari awal sampai akhir: rumusan soal, penerapan pakem tujuh pertanyaan Moubray menuntun analisis RCM pada kapan on-condition versus scheduled, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kapan on-condition versus scheduled yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kapan on-condition versus scheduled dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai kapan on-condition versus scheduled. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung kapan on-condition versus scheduled") dan subbab berikutnya ("Sejarah singkat pemahaman tentang kapan on-condition versus scheduled") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung kapan on-condition versus scheduled" sebagai bekal masuk; tanpa bekal itu, kapan on-condition versus scheduled kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang kapan on-condition versus scheduled", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem perawatan intrusif berlebih justru dapat memicu cacat baru; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kapan on-condition versus scheduled sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kapan on-condition versus scheduled rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai kapan on-condition versus scheduled. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem run-to-failure sah untuk mode tanpa konsekuensi serius, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menghindari alarm palsu akibat variasi beban produksi.</p>
+  <h4>Poin bahasan</h4><p>Catat rpm, ampere, suhu ruang, dan tekanan saat ukur.</p>
+  <h4>Definisi &amp; notasi</h4><p>Variasi beban >20% dapat menggeser nilai getaran/suhu secara alami.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tetapkan kondisi standar (mis. >=80% beban normal). (2) Tandai titik ukur permanen. (3) Catat anomali operasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Membaca getaran pompa saat katup tertutup memberi angka jauh berbeda dibanding saat debit penuh. Latihan: syarat utama agar dua pengukuran dapat dibandingkan (kunci: beban/putaran sebanding dan titik sama).</p>
+  <h4>Batas Cakupan</h4><p>Detail titik sensor di Buku 32-41.</p>
+  <h4>Keterkaitan</h4><p>Menjaga kualitas data. Sumber: ISO 17359:2018, Klausul 6.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang kapan on-condition versus scheduled</h3></summary>
-
+  <summary><h3>E. Daftar Periksa Kesiapan Aset Sebelum CBM</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan label tag, akses aman, dan titik ukur terpasang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapan on-condition versus scheduled secara tepat dalam rangkaian bukti dan data mengenai kapan on-condition versus scheduled. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kapan on-condition versus scheduled — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang kapan on-condition versus scheduled dalam bukti dan data mengenai kapan on-condition versus scheduled</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; dimensi hitung terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kapan on-condition versus scheduled, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Pembaca dikenalkan pada kosakata pokoknya — kapan on-condition versus scheduled — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai kapan on-condition versus scheduled, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kapan on-condition versus scheduled.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kapan on-condition versus scheduled, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai kapan on-condition versus scheduled yang memuat kapan on-condition versus scheduled: diketahui dan ditanyakan ditulis lebih dulu, pakem tujuh pertanyaan Moubray menuntun analisis RCM diterapkan pada kapan on-condition versus scheduled baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kapan on-condition versus scheduled diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kapan on-condition versus scheduled, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai kapan on-condition versus scheduled. Ruang subbab sebelumnya ("Penerapan kapan on-condition versus scheduled pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam kapan on-condition versus scheduled") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan kapan on-condition versus scheduled pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, kapan on-condition versus scheduled kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam kapan on-condition versus scheduled", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem perawatan intrusif berlebih justru dapat memicu cacat baru dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menjamin rute teknisi berjalan cepat dan konsisten.</p>
+  <h4>Poin bahasan</h4><p>Tag aset, stiker titik ukur, pelindung terbuka aman, izin area.</p>
+  <h4>Definisi &amp; notasi</h4><p>Target waktu ukur efisien per aset <= 10 menit.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Beri cat titik tempel sensor. (2) Sediakan bukaan inspeksi aman. (3) Verifikasi rute di CMMS.</p>
+  <h4>Contoh &amp; latihan</h4><p>Penandaan titik tetap meningkatkan pengulangan data dan mempercepat rute harian hingga 35%. Latihan: manfaat utama titik ukur bertanda permanen (kunci: konsistensi lokasi dan kecepatan ukur).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 2.</p>
+  <h4>Keterkaitan</h4><p>Fondasi pengumpulan data Bab 3. Sumber: ISO 17359:2018, Klausul 6.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam kapan on-condition versus scheduled</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapan on-condition versus scheduled secara tepat dalam rangkaian bukti dan data mengenai kapan on-condition versus scheduled. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kapan on-condition versus scheduled tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam kapan on-condition versus scheduled dalam bukti dan data mengenai kapan on-condition versus scheduled</li>
-    <li>Kerangka: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; dimensi hitung terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kapan on-condition versus scheduled, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Pembaca dikenalkan pada kosakata pokoknya — kapan on-condition versus scheduled — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai kapan on-condition versus scheduled, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kapan on-condition versus scheduled.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kapan on-condition versus scheduled, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai kapan on-condition versus scheduled yang memuat kapan on-condition versus scheduled: diketahui dan ditanyakan ditulis lebih dulu, pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus diterapkan pada kapan on-condition versus scheduled baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kapan on-condition versus scheduled diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kapan on-condition versus scheduled, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai kapan on-condition versus scheduled. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang kapan on-condition versus scheduled") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang kapan on-condition versus scheduled" sebagai bekal masuk; tanpa bekal itu, kapan on-condition versus scheduled kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai kapan on-condition versus scheduled untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami integrasi output teknologi PDM (getaran, oli, termografi". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem tujuh pertanyaan Moubray menuntun analisis RCM dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 3: Perbandingan pendekatan dalam memahami integrasi output teknologi PDM (getaran, oli, termografi</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Perawatan Berbasis Kondisi: Menutup Loop dengan PDM" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui besaran penentu dan hubungan dasar integrasi output teknologi PDM (getaran, oli, termografi; Mekanisme integrasi output teknologi PDM (getaran, oli, termografi langkah demi langkah; Batas keabsahan dan kegagalan model integrasi output teknologi PDM (getaran, oli, termografi; Sejarah singkat pemahaman tentang integrasi output teknologi PDM (getaran, oli, termografi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami integrasi output teknologi PDM (getaran, oli, termografi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 3: Integrasi Output Teknologi PdM ke Satu Sistem</h2></summary>
+<p><strong>Catatan:</strong> Menyatukan laporan getaran, oli, termografi, dan ultrasonik dalam satu pandangan.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar integrasi output teknologi PDM (getaran, oli, termografi</h3></summary>
-
+  <summary><h3>A. Arsitektur Pusat Data Kondisi Aset</h3></summary>
+  <p><strong>Catatan:</strong> Menghindari laporan terpecah di empat folder email berbeda.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi output teknologi PDM (getaran, oli, termografi secara tepat dalam rangkaian perbandingan pendekatan dalam memahami integrasi output teknologi PDM (getaran, oli, termografi. Pada akhir subbab, pembaca sanggup membedakan integrasi output teknologi PDM (getaran dari termografi dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami integrasi output teknologi PDM (getaran, oli, termografi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami integrasi output teknologi PDM (getaran, oli, termografi</li>
-    <li>Pokok hubungan dasar integrasi output teknologi PDM (getaran pada subbab ini</li>
-    <li>Pokok termografi pada subbab ini</li>
-    <li>Kerangka: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; dimensi hitung terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti integrasi output teknologi PDM (getaran, oli, termografi sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Istilah penyusunnya — integrasi output teknologi PDM (getaran; termografi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami integrasi output teknologi PDM (getaran, oli, termografi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur integrasi output teknologi PDM (getaran, oli, termografi diringkas oleh pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi integrasi output teknologi PDM (getaran, oli, termografi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus integrasi output teknologi PDM (getaran dari awal sampai akhir: rumusan soal, penerapan pakem run-to-failure sah untuk mode tanpa konsekuensi serius pada integrasi output teknologi PDM (getaran, oli, termografi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data integrasi output teknologi PDM (getaran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang integrasi output teknologi PDM (getaran, oli, termografi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami integrasi output teknologi PDM (getaran, oli, termografi. Ruang subbab berikutnya ("Mekanisme integrasi output teknologi PDM (getaran, oli, termografi langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, integrasi output teknologi PDM (getaran, oli, termografi meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami integrasi output teknologi PDM (getaran, oli, termografi. Ke depan, hasilnya diteruskan ke "Mekanisme integrasi output teknologi PDM (getaran, oli, termografi langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil integrasi output teknologi PDM (getaran, oli, termografi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada integrasi output teknologi PDM (getaran, oli, termografi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami integrasi output teknologi PDM (getaran, oli, termografi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem RCM mulai dari fungsi, bukan dari komponen, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Membangun satu status kesehatan tunggal per aset.</p>
+  <h4>Poin bahasan</h4><p>Integrasi manual terstandar (CMMS) atau dashboard terpadu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Status tunggal menggunakan kode lampu: Hijau, Kuning, Merah.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Kumpulkan hasil seluruh vendor PdM ke satu format. (2) Perbarui status lampu di CMMS. (3) Tinjau aset Kuning/Merah saja di rapat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Satu tabel kesehatan 50 aset jauh lebih mudah dibaca daripada 4 PDF terpisah masing-masing 30 halaman. Latihan: arti kode lampu kuning (kunci: peringatan dini perlu perhatian/rencana).</p>
+  <h4>Batas Cakupan</h4><p>Pengembangan software dashboard di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Menutup celah silo data. Sumber: Gulati (2020), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme integrasi output teknologi PDM (getaran, oli, termografi langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Koroborasi Lintas Teknologi (Multi-Tech Confirmation)</h3></summary>
+  <p><strong>Catatan:</strong> Mengonfirmasi dugaan satu sensor dengan bukti sensor kedua.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi output teknologi PDM (getaran, oli, termografi secara tepat dalam rangkaian perbandingan pendekatan dalam memahami integrasi output teknologi PDM (getaran, oli, termografi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok integrasi output teknologi PDM (getaran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme integrasi output teknologi PDM (getaran dalam perbandingan pendekatan dalam memahami integrasi output teknologi PDM (getaran, oli, termografi</li>
-    <li>Pokok termografi langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; kerangka kerja terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti integrasi output teknologi PDM (getaran, oli, termografi sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: RCM mulai dari fungsi, bukan dari komponen. Istilah penyusunnya — integrasi output teknologi PDM (getaran; termografi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami integrasi output teknologi PDM (getaran, oli, termografi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur integrasi output teknologi PDM (getaran, oli, termografi diringkas oleh pakem kelompok berikut: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi integrasi output teknologi PDM (getaran, oli, termografi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus integrasi output teknologi PDM (getaran dari awal sampai akhir: rumusan soal, penerapan pakem run-to-failure sah untuk mode tanpa konsekuensi serius pada integrasi output teknologi PDM (getaran, oli, termografi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data integrasi output teknologi PDM (getaran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang integrasi output teknologi PDM (getaran, oli, termografi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami integrasi output teknologi PDM (getaran, oli, termografi. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar integrasi output teknologi PDM (getaran, oli, termografi") dan subbab berikutnya ("Batas keabsahan dan kegagalan model integrasi output teknologi PDM (getaran, oli, termografi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar integrasi output teknologi PDM (getaran, oli, termografi" sebagai bekal masuk; tanpa bekal itu, integrasi output teknologi PDM (getaran, oli, termografi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model integrasi output teknologi PDM (getaran, oli, termografi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem perawatan intrusif berlebih justru dapat memicu cacat baru; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil integrasi output teknologi PDM (getaran, oli, termografi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada integrasi output teknologi PDM (getaran, oli, termografi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami integrasi output teknologi PDM (getaran, oli, termografi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menekan alarm palsu dan meningkatkan keyakinan diagnosis.</p>
+  <h4>Poin bahasan</h4><p>Getaran + oli (bantalan/gigi); termografi + arus (listrik); ultrasonik + getaran (pelumasan).</p>
+  <h4>Definisi &amp; notasi</h4><p>Keyakinan diagnosis naik tajam bila >= 2 sinyal selaras.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Saat getaran naik, cek unsur Fe/Cr oli. (2) Bila selaras, naikkan prioritas WO. (3) Bila bertentangan, ulangi ukur.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kenaikan getaran frekuensi tinggi yang dikonfirmasi oleh lonjakan Fe dan Cr oli memastikan spalling aktif pada bantalan. Latihan: teknologi kedua penguat indikasi panas terminal listrik (kunci: pengukuran beban arus).</p>
+  <h4>Batas Cakupan</h4><p>Analisis fisika tiap alat di Buku 32-41.</p>
+  <h4>Keterkaitan</h4><p>Mencegah bongkar mesin sehat. Sumber: ISO 17359:2018, Klausul 7.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model integrasi output teknologi PDM (getaran, oli, termografi</h3></summary>
-
+  <summary><h3>C. Format Laporan Ringkas Satu Halaman dari Vendor PdM</h3></summary>
+  <p><strong>Catatan:</strong> Mengharuskan laporan luar memuat rekomendasi jelas dan batas waktu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi output teknologi PDM (getaran, oli, termografi secara tepat dalam rangkaian perbandingan pendekatan dalam memahami integrasi output teknologi PDM (getaran, oli, termografi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai integrasi output teknologi PDM (getaran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam perbandingan pendekatan dalam memahami integrasi output teknologi PDM (getaran, oli, termografi</li>
-    <li>Pokok kegagalan model integrasi output teknologi PDM (getaran pada subbab ini</li>
-    <li>Pokok termografi pada subbab ini</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; dimensi hitung terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: integrasi output teknologi PDM (getaran, oli, termografi dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — perawatan intrusif berlebih justru dapat memicu cacat baru. Istilah penyusunnya — integrasi output teknologi PDM (getaran; termografi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami integrasi output teknologi PDM (getaran, oli, termografi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada integrasi output teknologi PDM (getaran, oli, termografi bertumpu pada pakem kelompok ini: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal integrasi output teknologi PDM (getaran, oli, termografi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami integrasi output teknologi PDM (getaran, oli, termografi diambil kasus yang memuat integrasi output teknologi PDM (getaran, lalu integrasi output teknologi PDM (getaran, oli, termografi dikerjakan mengikuti pakem run-to-failure sah untuk mode tanpa konsekuensi serius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data integrasi output teknologi PDM (getaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga integrasi output teknologi PDM (getaran, oli, termografi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami integrasi output teknologi PDM (getaran, oli, termografi. Ruang subbab sebelumnya ("Mekanisme integrasi output teknologi PDM (getaran, oli, termografi langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang integrasi output teknologi PDM (getaran, oli, termografi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme integrasi output teknologi PDM (getaran, oli, termografi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, integrasi output teknologi PDM (getaran, oli, termografi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang integrasi output teknologi PDM (getaran, oli, termografi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami integrasi output teknologi PDM (getaran, oli, termografi dengan pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghindari tumpukan grafik mentah tanpa kesimpulan aksi.</p>
+  <h4>Poin bahasan</h4><p>Nama aset, kode keparahan, bukti kunci, dugaan sebab, rekomendasi aksi, tenggat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Lampiran spektrum lengkap ditaruh di belakang.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Wajibkan halaman ringkasan eksekutif. (2) Minta kode keparahan baku. (3) Tolak laporan tanpa rekomendasi waktu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Mewajibkan tenggat waktu (mis. 'perbaiki dalam 30 hari') langsung membantu planner memilih jadwal W+1 vs W+3. Latihan: 3 elemen wajib halaman pertama laporan vendor (kunci: keparahan, rekomendasi aksi, tenggat).</p>
+  <h4>Batas Cakupan</h4><p>Kontrak jasa vendor di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Mempercepat penerbitan WO. Sumber: Gulati (2020), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang integrasi output teknologi PDM (getaran, oli, termografi</h3></summary>
-
+  <summary><h3>D. Menjaga Kualitas dan Validasi Data Masuk</h3></summary>
+  <p><strong>Catatan:</strong> Menyaring lonjakan data akibat sensor miring atau kabel longgar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi output teknologi PDM (getaran, oli, termografi secara tepat dalam rangkaian perbandingan pendekatan dalam memahami integrasi output teknologi PDM (getaran, oli, termografi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil integrasi output teknologi PDM (getaran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang integrasi output teknologi PDM (getaran dalam perbandingan pendekatan dalam memahami integrasi output teknologi PDM (getaran, oli, termografi</li>
-    <li>Pokok termografi pada subbab ini</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; dimensi hitung terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: integrasi output teknologi PDM (getaran, oli, termografi dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — perawatan intrusif berlebih justru dapat memicu cacat baru. Pembaca dikenalkan pada kosakata pokoknya — integrasi output teknologi PDM (getaran; termografi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami integrasi output teknologi PDM (getaran, oli, termografi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada integrasi output teknologi PDM (getaran, oli, termografi bertumpu pada pakem kelompok ini: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal integrasi output teknologi PDM (getaran, oli, termografi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami integrasi output teknologi PDM (getaran, oli, termografi diambil kasus yang memuat integrasi output teknologi PDM (getaran, lalu integrasi output teknologi PDM (getaran, oli, termografi dikerjakan mengikuti pakem RCM mulai dari fungsi, bukan dari komponen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data integrasi output teknologi PDM (getaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga integrasi output teknologi PDM (getaran, oli, termografi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami integrasi output teknologi PDM (getaran, oli, termografi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model integrasi output teknologi PDM (getaran, oli, termografi") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan integrasi output teknologi PDM (getaran, oli, termografi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model integrasi output teknologi PDM (getaran, oli, termografi" sebagai bekal masuk; tanpa bekal itu, integrasi output teknologi PDM (getaran, oli, termografi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan integrasi output teknologi PDM (getaran, oli, termografi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami integrasi output teknologi PDM (getaran, oli, termografi dengan pakem run-to-failure sah untuk mode tanpa konsekuensi serius; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mencegah keputusan salah berbasis data rusak.</p>
+  <h4>Poin bahasan</h4><p>Cek noise, kontak magnet sensor, nilai melompat tak masuk akal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tandai 'BAD DATA' dan jadwalkan ukur ulang sebelum terbit WO.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Periksa lonjakan tunggal ekstrem. (2) Verifikasi kondisi fisik pemasangan sensor. (3) Konfirmasi dengan operator apakah ada gangguan sesaat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Angka suhu 250 C sesaat pada termografi ternyata hanya pantulan cahaya matahari pada permukaan baja mengilap. Latihan: langkah pertama saat muncul 1 lonjakan ekstrem (kunci: validasi kondisi ukur/ambil ulang).</p>
+  <h4>Batas Cakupan</h4><p>Kalibrasi instrumen di Buku 32-41.</p>
+  <h4>Keterkaitan</h4><p>Disiplin saringan data. Sumber: ISO 17359:2018, Klausul 7.</p>
   </details>
-
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan integrasi output teknologi PDM (getaran, oli, termografi</h3></summary>
-
+  <summary><h3>E. Jadwal Sinkronisasi Pengumpulan Data Bulanan</h3></summary>
+  <p><strong>Catatan:</strong> Menyelaraskan tanggal ambil data dengan rapat penjadwalan mingguan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi output teknologi PDM (getaran, oli, termografi secara tepat dalam rangkaian perbandingan pendekatan dalam memahami integrasi output teknologi PDM (getaran, oli, termografi. Pada akhir subbab, pembaca sanggup membedakan integrasi output teknologi PDM (getaran dari termografi dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami integrasi output teknologi PDM (getaran, oli, termografi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan integrasi output teknologi PDM (getaran dalam perbandingan pendekatan dalam memahami integrasi output teknologi PDM (getaran, oli, termografi</li>
-    <li>Pokok termografi pada subbab ini</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; kerangka kerja terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti integrasi output teknologi PDM (getaran, oli, termografi sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: run-to-failure sah untuk mode tanpa konsekuensi serius. Pembaca dikenalkan pada kosakata pokoknya — integrasi output teknologi PDM (getaran; termografi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami integrasi output teknologi PDM (getaran, oli, termografi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur integrasi output teknologi PDM (getaran, oli, termografi diringkas oleh pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi integrasi output teknologi PDM (getaran, oli, termografi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus integrasi output teknologi PDM (getaran dari awal sampai akhir: rumusan soal, penerapan pakem perawatan intrusif berlebih justru dapat memicu cacat baru pada integrasi output teknologi PDM (getaran, oli, termografi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data integrasi output teknologi PDM (getaran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang integrasi output teknologi PDM (getaran, oli, termografi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami integrasi output teknologi PDM (getaran, oli, termografi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang integrasi output teknologi PDM (getaran, oli, termografi") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam integrasi output teknologi PDM (getaran, oli, termografi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang integrasi output teknologi PDM (getaran, oli, termografi" sebagai bekal masuk; tanpa bekal itu, integrasi output teknologi PDM (getaran, oli, termografi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam integrasi output teknologi PDM (getaran, oli, termografi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil integrasi output teknologi PDM (getaran, oli, termografi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada integrasi output teknologi PDM (getaran, oli, termografi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami integrasi output teknologi PDM (getaran, oli, termografi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem RCM mulai dari fungsi, bukan dari komponen, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memastikan hasil inspeksi tiba tepat sebelum schedule freeze.</p>
+  <h4>Poin bahasan</h4><p>Ambil data minggu 1 -> analisis minggu 2 -> masuk rapat W+1.</p>
+  <h4>Definisi &amp; notasi</h4><p>SLA penerbitan laporan vendor maks 3-5 hari kerja (1 hari untuk kritis).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tetapkan tanggal tetap rute tiap bulan. (2) Minta laporan cepat untuk kondisi Merah. (3) Masukkan ke backlog RTS planner.</p>
+  <h4>Contoh &amp; latihan</h4><p>Laporan darurat dalam < 24 jam memberi cukup waktu memesan bantalan sebelum jadwal akhir pekan. Latihan: SLA ideal laporan kondisi kritis Merah (kunci: <= 24 jam/segera).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 3.</p>
+  <h4>Keterkaitan</h4><p>Jembatan ke penentuan alarm Bab 4. Sumber: Gulati (2020), Bab 6.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam integrasi output teknologi PDM (getaran, oli, termografi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi output teknologi PDM (getaran, oli, termografi secara tepat dalam rangkaian perbandingan pendekatan dalam memahami integrasi output teknologi PDM (getaran, oli, termografi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil integrasi output teknologi PDM (getaran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam integrasi output teknologi PDM (getaran dalam perbandingan pendekatan dalam memahami integrasi output teknologi PDM (getaran, oli, termografi</li>
-    <li>Pokok termografi pada subbab ini</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; dimensi hitung terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah integrasi output teknologi PDM (getaran, oli, termografi, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Pembaca dikenalkan pada kosakata pokoknya — integrasi output teknologi PDM (getaran; termografi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami integrasi output teknologi PDM (getaran, oli, termografi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks integrasi output teknologi PDM (getaran, oli, termografi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada integrasi output teknologi PDM (getaran, oli, termografi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami integrasi output teknologi PDM (getaran, oli, termografi yang memuat integrasi output teknologi PDM (getaran: diketahui dan ditanyakan ditulis lebih dulu, pakem perawatan intrusif berlebih justru dapat memicu cacat baru diterapkan pada integrasi output teknologi PDM (getaran, oli, termografi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada integrasi output teknologi PDM (getaran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada integrasi output teknologi PDM (getaran, oli, termografi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami integrasi output teknologi PDM (getaran, oli, termografi. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan integrasi output teknologi PDM (getaran, oli, termografi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan integrasi output teknologi PDM (getaran, oli, termografi" sebagai bekal masuk; tanpa bekal itu, integrasi output teknologi PDM (getaran, oli, termografi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami integrasi output teknologi PDM (getaran, oli, termografi untuk dipakai pada bab berikutnya, "Teknik analisis terkait integrasi output teknologi PDM (getaran, oli, termografi". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 4: Teknik analisis terkait integrasi output teknologi PDM (getaran, oli, termografi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Perawatan Berbasis Kondisi: Menutup Loop dengan PDM" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui pengertian integrasi output teknologi PDM (getaran, oli, termografi dan kedudukannya dalam bab ini; Penerapan integrasi output teknologi PDM (getaran, oli, termografi pada kasus nyata; Salah tafsir yang lazim mengenai integrasi output teknologi PDM (getaran, oli, termografi; Perbandingan dengan pendekatan lain dalam integrasi output teknologi PDM (getaran, oli, termografi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait integrasi output teknologi PDM (getaran, oli, termografi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 4: Penentuan Trigger Level dan Alarm</h2></summary>
+<p><strong>Catatan:</strong> Menetapkan ambang batas objektif untuk memicu tindakan tepat waktu.</p>
   <details>
-  <summary><h3>A. Pengertian integrasi output teknologi PDM (getaran, oli, termografi dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Baseline, Alert, dan Alarm (Tiga Tingkat Ambang)</h3></summary>
+  <p><strong>Catatan:</strong> Membangun batas bertingkat dari kondisi sehat menuju bahaya.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi output teknologi PDM (getaran, oli, termografi secara tepat dalam rangkaian teknik analisis terkait integrasi output teknologi PDM (getaran, oli, termografi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai integrasi output teknologi PDM (getaran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian integrasi output teknologi PDM (getaran dalam teknik analisis terkait integrasi output teknologi PDM (getaran, oli, termografi</li>
-    <li>Pokok termografi pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; kerangka kerja terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: integrasi output teknologi PDM (getaran, oli, termografi dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tujuh pertanyaan Moubray menuntun analisis RCM. Istilah penyusunnya — integrasi output teknologi PDM (getaran; termografi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait integrasi output teknologi PDM (getaran, oli, termografi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada integrasi output teknologi PDM (getaran, oli, termografi bertumpu pada pakem kelompok ini: RCM mulai dari fungsi, bukan dari komponen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal integrasi output teknologi PDM (getaran, oli, termografi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait integrasi output teknologi PDM (getaran, oli, termografi diambil kasus yang memuat integrasi output teknologi PDM (getaran, lalu integrasi output teknologi PDM (getaran, oli, termografi dikerjakan mengikuti pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data integrasi output teknologi PDM (getaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga integrasi output teknologi PDM (getaran, oli, termografi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait integrasi output teknologi PDM (getaran, oli, termografi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan integrasi output teknologi PDM (getaran, oli, termografi pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, integrasi output teknologi PDM (getaran, oli, termografi meletakkan bekal bagi seluruh rangkaian teknik analisis terkait integrasi output teknologi PDM (getaran, oli, termografi. Ke depan, hasilnya diteruskan ke "Penerapan integrasi output teknologi PDM (getaran, oli, termografi pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan teknik analisis terkait integrasi output teknologi PDM (getaran, oli, termografi dengan pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Membedakan variasi normal dari kerusakan berkembang.</p>
+  <h4>Poin bahasan</h4><p>Baseline (sehat), Alert/Warning (waspada/rencana), Alarm/Action (tindakan segera).</p>
+  <h4>Definisi &amp; notasi</h4><p>Batas praktis awal: Alert ≈ 2x baseline; Alarm ≈ 3-4x baseline (bila standar tak ada).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Ambil 3-5 pengukuran mesin sehat sebagai baseline. (2) Tetapkan Alert dan Alarm. (3) Kalibrasi ulang pasca 6 bulan data.</p>
+  <h4>Contoh &amp; latihan</h4><p>Mesin sehat getaran 1,5 mm/s -> Alert di 3,0 mm/s, Alarm di 5,0-6,0 mm/s (periksa juga standar mesin). Latihan: estimasi awal Alert bila baseline 2,0 mm/s (kunci: ~4,0 mm/s).</p>
+  <h4>Batas Cakupan</h4><p>Statistik alarm lanjut di Bidang 01.</p>
+  <h4>Keterkaitan</h4><p>Dasar pengambilan keputusan CBM. Sumber: ISO 17359:2018, Klausul 7.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan integrasi output teknologi PDM (getaran, oli, termografi pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Ambang Absolut vs Ambang Tren (Rate of Change)</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa kenaikan cepat 50% dalam seminggu bahaya meski masih di bawah batas absolut.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi output teknologi PDM (getaran, oli, termografi secara tepat dalam rangkaian teknik analisis terkait integrasi output teknologi PDM (getaran, oli, termografi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai integrasi output teknologi PDM (getaran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan integrasi output teknologi PDM (getaran dalam teknik analisis terkait integrasi output teknologi PDM (getaran, oli, termografi</li>
-    <li>Pokok termografi pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; dimensi hitung terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: integrasi output teknologi PDM (getaran, oli, termografi dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tujuh pertanyaan Moubray menuntun analisis RCM. Unsur istilah yang menyusunnya (integrasi output teknologi PDM (getaran; termografi) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait integrasi output teknologi PDM (getaran, oli, termografi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada integrasi output teknologi PDM (getaran, oli, termografi bertumpu pada pakem kelompok ini: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal integrasi output teknologi PDM (getaran, oli, termografi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait integrasi output teknologi PDM (getaran, oli, termografi diambil kasus yang memuat integrasi output teknologi PDM (getaran, lalu integrasi output teknologi PDM (getaran, oli, termografi dikerjakan mengikuti pakem RCM mulai dari fungsi, bukan dari komponen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data integrasi output teknologi PDM (getaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga integrasi output teknologi PDM (getaran, oli, termografi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait integrasi output teknologi PDM (getaran, oli, termografi. Ruang subbab sebelumnya ("Pengertian integrasi output teknologi PDM (getaran, oli, termografi dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai integrasi output teknologi PDM (getaran, oli, termografi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian integrasi output teknologi PDM (getaran, oli, termografi dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, integrasi output teknologi PDM (getaran, oli, termografi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai integrasi output teknologi PDM (getaran, oli, termografi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan teknik analisis terkait integrasi output teknologi PDM (getaran, oli, termografi dengan pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada integrasi output teknologi PDM (getaran, oli, termografi, kekeliruan khas pembaca adalah tertukar antara integrasi output teknologi PDM (getaran dan termografi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menangkap kerusakan agresif lebih awal.</p>
+  <h4>Poin bahasan</h4><p>Absolut (nilai tetap) vs Tren (laju perubahan Delta_x / Delta_t).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rate of change r = (nilai_2 - nilai_1) / selang_waktu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Pantau baik nilai absolut maupun kemiringan grafik. (2) Picu investigasi bila naik >25-50% per siklus ukur.</p>
+  <h4>Contoh &amp; latihan</h4><p>Getaran naik dari 1,2 ke 2,4 mm/s dalam 2 minggu (+100%) meski masih di bawah Alarm 4,5 mm/s tetap wajib diwaspadai. Latihan: hitung laju naik bila suhu naik 60 ke 78 C dalam 3 hari (kunci: 6 C/hari).</p>
+  <h4>Batas Cakupan</h4><p>Batas getaran mesin spesifik ada di Buku 32-41.</p>
+  <h4>Keterkaitan</h4><p>Deteksi kerusakan akseleratif. Sumber: ISO 17359:2018, Klausul 7.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai integrasi output teknologi PDM (getaran, oli, termografi</h3></summary>
-
+  <summary><h3>C. Mengaitkan Tiap Tingkat Alarm dengan Tindakan Konkret</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan setiap alarm memiliki jawaban tegas siapa berbuat apa.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi output teknologi PDM (getaran, oli, termografi secara tepat dalam rangkaian teknik analisis terkait integrasi output teknologi PDM (getaran, oli, termografi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok integrasi output teknologi PDM (getaran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai integrasi output teknologi PDM (getaran dalam teknik analisis terkait integrasi output teknologi PDM (getaran, oli, termografi</li>
-    <li>Pokok termografi pada subbab ini</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; kerangka kerja terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah integrasi output teknologi PDM (getaran, oli, termografi, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Unsur istilah yang menyusunnya (integrasi output teknologi PDM (getaran; termografi) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait integrasi output teknologi PDM (getaran, oli, termografi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: run-to-failure sah untuk mode tanpa konsekuensi serius. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks integrasi output teknologi PDM (getaran, oli, termografi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada integrasi output teknologi PDM (getaran, oli, termografi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait integrasi output teknologi PDM (getaran, oli, termografi yang memuat integrasi output teknologi PDM (getaran: diketahui dan ditanyakan ditulis lebih dulu, pakem perawatan intrusif berlebih justru dapat memicu cacat baru diterapkan pada integrasi output teknologi PDM (getaran, oli, termografi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada integrasi output teknologi PDM (getaran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada integrasi output teknologi PDM (getaran, oli, termografi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait integrasi output teknologi PDM (getaran, oli, termografi. Ruang subbab sebelumnya ("Penerapan integrasi output teknologi PDM (getaran, oli, termografi pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam integrasi output teknologi PDM (getaran, oli, termografi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan integrasi output teknologi PDM (getaran, oli, termografi pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, integrasi output teknologi PDM (getaran, oli, termografi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam integrasi output teknologi PDM (getaran, oli, termografi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada integrasi output teknologi PDM (getaran, oli, termografi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (run-to-failure sah untuk mode tanpa konsekuensi serius); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menghindari kebingungan dan penundaan saat alarm berbunyi.</p>
+  <h4>Poin bahasan</h4><p>Hijau (rutin), Kuning/Alert (perketat pantau + buat WO terencana), Merah/Alarm (aksi segera/jadwal darurat).</p>
+  <h4>Definisi &amp; notasi</h4><p>Tanpa daftar aksi, alarm hanya menjadi kebisingan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tulis tabel respons di samping tiap trigger. (2) Tetapkan tenggat eksekusi WO (mis. Kuning 30 hari, Merah 7 hari). (3) Distribusikan ke planner dan operasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Alarm suhu oli kuning memicu cek pendingin dalam 14 hari; alarm merah memicu periksa segera hari itu juga. Latihan: risiko alarm tanpa daftar aksi tertulis (kunci: diabaikan atau reaksi panik).</p>
+  <h4>Batas Cakupan</h4><p>Bukan alarm management SCADA.</p>
+  <h4>Keterkaitan</h4><p>Jembatan alarm ke WO. Sumber: Gulati (2020), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam integrasi output teknologi PDM (getaran, oli, termografi</h3></summary>
-
+  <summary><h3>D. Menghindari Alarm Fatigue (Terlalu Banyak Alarm Palsu)</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga kepekaan tim dengan meninjau alarm yang sering berbunyi sia-sia.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi output teknologi PDM (getaran, oli, termografi secara tepat dalam rangkaian teknik analisis terkait integrasi output teknologi PDM (getaran, oli, termografi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai integrasi output teknologi PDM (getaran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam integrasi output teknologi PDM (getaran dalam teknik analisis terkait integrasi output teknologi PDM (getaran, oli, termografi</li>
-    <li>Pokok termografi pada subbab ini</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; dimensi hitung terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: integrasi output teknologi PDM (getaran, oli, termografi dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tujuh pertanyaan Moubray menuntun analisis RCM. Pembaca dikenalkan pada kosakata pokoknya — integrasi output teknologi PDM (getaran; termografi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait integrasi output teknologi PDM (getaran, oli, termografi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada integrasi output teknologi PDM (getaran, oli, termografi bertumpu pada pakem kelompok ini: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal integrasi output teknologi PDM (getaran, oli, termografi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait integrasi output teknologi PDM (getaran, oli, termografi diambil kasus yang memuat integrasi output teknologi PDM (getaran, lalu integrasi output teknologi PDM (getaran, oli, termografi dikerjakan mengikuti pakem RCM mulai dari fungsi, bukan dari komponen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data integrasi output teknologi PDM (getaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga integrasi output teknologi PDM (getaran, oli, termografi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait integrasi output teknologi PDM (getaran, oli, termografi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai integrasi output teknologi PDM (getaran, oli, termografi") dan subbab berikutnya ("Sintesis sementara mengenai integrasi output teknologi PDM (getaran, oli, termografi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai integrasi output teknologi PDM (getaran, oli, termografi" sebagai bekal masuk; tanpa bekal itu, integrasi output teknologi PDM (getaran, oli, termografi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai integrasi output teknologi PDM (getaran, oli, termografi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan teknik analisis terkait integrasi output teknologi PDM (getaran, oli, termografi dengan pakem perawatan intrusif berlebih justru dapat memicu cacat baru; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Meningkatkan kepercayaan operator pada sistem CBM.</p>
+  <h4>Poin bahasan</h4><p>Rasio false alarm = (alarm palsu / total alarm) x 100%.</p>
+  <h4>Definisi &amp; notasi</h4><p>Target rasio alarm palsu < 10-15%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Hitung ulang alarm yang ternyata mesin sehat. (2) Sesuaikan trigger terlalu sensitif. (3) Hentikan alarm tanpa nilai keputusan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari 20 alarm, 8 ternyata palsu (40%) akibat beban fluktuatif; naikkan batas sedikit atau kunci kondisi beban. Latihan: hitung rasio bila 2 dari 20 alarm palsu (kunci: 10%).</p>
+  <h4>Batas Cakupan</h4><p>Alarm SCADA dibahas di Kontrol Mekatronika.</p>
+  <h4>Keterkaitan</h4><p>Kredibilitas jangka panjang program. Sumber: ISO 17359:2018, Klausul 7.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai integrasi output teknologi PDM (getaran, oli, termografi</h3></summary>
-
+  <summary><h3>E. Kalibrasi Ulang Trigger Setelah Perbaikan</h3></summary>
+  <p><strong>Catatan:</strong> Membuat baseline baru setelah komponen diganti atau diselaraskan ulang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi output teknologi PDM (getaran, oli, termografi secara tepat dalam rangkaian teknik analisis terkait integrasi output teknologi PDM (getaran, oli, termografi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok integrasi output teknologi PDM (getaran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai integrasi output teknologi PDM (getaran dalam teknik analisis terkait integrasi output teknologi PDM (getaran, oli, termografi</li>
-    <li>Pokok termografi pada subbab ini</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; dimensi hitung terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah integrasi output teknologi PDM (getaran, oli, termografi, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Pembaca dikenalkan pada kosakata pokoknya — integrasi output teknologi PDM (getaran; termografi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait integrasi output teknologi PDM (getaran, oli, termografi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: perawatan intrusif berlebih justru dapat memicu cacat baru. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks integrasi output teknologi PDM (getaran, oli, termografi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada integrasi output teknologi PDM (getaran, oli, termografi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait integrasi output teknologi PDM (getaran, oli, termografi yang memuat integrasi output teknologi PDM (getaran: diketahui dan ditanyakan ditulis lebih dulu, pakem RCM mulai dari fungsi, bukan dari komponen diterapkan pada integrasi output teknologi PDM (getaran, oli, termografi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada integrasi output teknologi PDM (getaran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada integrasi output teknologi PDM (getaran, oli, termografi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait integrasi output teknologi PDM (getaran, oli, termografi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam integrasi output teknologi PDM (getaran, oli, termografi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam integrasi output teknologi PDM (getaran, oli, termografi" sebagai bekal masuk; tanpa bekal itu, integrasi output teknologi PDM (getaran, oli, termografi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait integrasi output teknologi PDM (getaran, oli, termografi untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada kapan on-condition versus scheduled". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memastikan kondisi pasca perbaikan dibandingkan pada acuan segar.</p>
+  <h4>Poin bahasan</h4><p>Ambil pengukuran awal (post-repair baseline) dalam <= 7 hari operasi stabil.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bila nilai pasca perbaikan masih tinggi, tandai dugaan pekerjaan belum tuntas.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Rekam nilai baru pasca start ulang. (2) Simpan sebagai awal kurva baru. (3) Arsipkan kurva lama untuk studi P-F.</p>
+  <h4>Contoh &amp; latihan</h4><p>Setelah bantalan diganti, getaran turun dari 6,2 ke 1,1 mm/s; nilai 1,1 mm/s menjadi baseline baru. Latihan: waktu terbaik ambil baseline pasca perbaikan (kunci: dalam 1-7 hari beban stabil).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 4.</p>
+  <h4>Keterkaitan</h4><p>Jembatan ke alur WO Bab 5. Sumber: ISO 17359:2018, Klausul 7.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 5: Parameter penentu dan sensitivitasnya pada kapan on-condition versus scheduled</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Perawatan Berbasis Kondisi: Menutup Loop dengan PDM" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui besaran penentu dan hubungan dasar kapan on-condition versus scheduled; Mekanisme kapan on-condition versus scheduled langkah demi langkah; Penerapan kapan on-condition versus scheduled pada kasus nyata; Batas keabsahan dan kegagalan model kapan on-condition versus scheduled. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada kapan on-condition versus scheduled sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 5: Mengubah Alarm menjadi Work Order Terencana</h2></summary>
+<p><strong>Catatan:</strong> Mekanisme serah terima mulus dari temuan analis ke planning Buku 26.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar kapan on-condition versus scheduled</h3></summary>
-
+  <summary><h3>A. Aturan Penerbitan WO Otomatis vs Manual</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan kapan alarm langsung menjadi WO di CMMS.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapan on-condition versus scheduled secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada kapan on-condition versus scheduled. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kapan on-condition versus scheduled — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam parameter penentu dan sensitivitasnya pada kapan on-condition versus scheduled</li>
-    <li>Pokok hubungan dasar kapan on-condition versus scheduled pada subbab ini</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; kerangka kerja terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kapan on-condition versus scheduled dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Pembaca dikenalkan pada kosakata pokoknya — kapan on-condition versus scheduled — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada kapan on-condition versus scheduled, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kapan on-condition versus scheduled bertumpu pada pakem kelompok ini: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kapan on-condition versus scheduled dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada kapan on-condition versus scheduled diambil kasus yang memuat kapan on-condition versus scheduled, lalu kapan on-condition versus scheduled dikerjakan mengikuti pakem tujuh pertanyaan Moubray menuntun analisis RCM sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kapan on-condition versus scheduled dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kapan on-condition versus scheduled harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada kapan on-condition versus scheduled. Ruang subbab berikutnya ("Mekanisme kapan on-condition versus scheduled langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kapan on-condition versus scheduled meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada kapan on-condition versus scheduled. Ke depan, hasilnya diteruskan ke "Mekanisme kapan on-condition versus scheduled langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada kapan on-condition versus scheduled dengan pakem perawatan intrusif berlebih justru dapat memicu cacat baru; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kapan on-condition versus scheduled, kekeliruan khas pembaca adalah tertukar antara kapan on-condition versus scheduled dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mempercepat tanggapan tanpa membanjiri backlog dengan duplikat.</p>
+  <h4>Poin bahasan</h4><p>Alert terverifikasi -> WO prioritas tinggi; Alarm bahaya -> WO darurat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Cek dulu apakah sudah ada WO terbuka di aset sama.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Analis memverifikasi data. (2) Cek CMMS dari duplikat. (3) Terbitkan WO berkode sumber 'CBM/PdM'.</p>
+  <h4>Contoh &amp; latihan</h4><p>Verifikasi manual singkat mencegah 3 alert getaran berurutan menerbitkan 3 WO perbaikan bantalan identik. Latihan: kode sumber wajib pada WO hasil temuan (kunci: CBM/PdM).</p>
+  <h4>Batas Cakupan</h4><p>Alur CMMS dasar di Buku 26.</p>
+  <h4>Keterkaitan</h4><p>Menutup celah paling rawan. Sumber: Gulati (2020), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme kapan on-condition versus scheduled langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Menulis Deskripsi Temuan yang Jelas bagi Planner</h3></summary>
+  <p><strong>Catatan:</strong> Menyertakan lokasi tepat, jenis komponen tersangka, dan batas waktu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapan on-condition versus scheduled secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada kapan on-condition versus scheduled. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kapan on-condition versus scheduled — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme kapan on-condition versus scheduled langkah demi langkah dalam parameter penentu dan sensitivitasnya pada kapan on-condition versus scheduled</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; kerangka kerja terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kapan on-condition versus scheduled sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Istilah penyusunnya — kapan on-condition versus scheduled — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada kapan on-condition versus scheduled. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kapan on-condition versus scheduled diringkas oleh pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kapan on-condition versus scheduled pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kapan on-condition versus scheduled dari awal sampai akhir: rumusan soal, penerapan pakem run-to-failure sah untuk mode tanpa konsekuensi serius pada kapan on-condition versus scheduled, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kapan on-condition versus scheduled yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kapan on-condition versus scheduled dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada kapan on-condition versus scheduled. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar kapan on-condition versus scheduled") dan subbab berikutnya ("Penerapan kapan on-condition versus scheduled pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar kapan on-condition versus scheduled" sebagai bekal masuk; tanpa bekal itu, kapan on-condition versus scheduled kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan kapan on-condition versus scheduled pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kapan on-condition versus scheduled sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kapan on-condition versus scheduled rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada kapan on-condition versus scheduled. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem RCM mulai dari fungsi, bukan dari komponen, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memudahkan planner memesan suku cadang tepat sejak hari pertama.</p>
+  <h4>Poin bahasan</h4><p>Sertakan tag aset, gejala utama, komponen diduga, urgensi, dan lampiran foto/ringkasan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Hindari pesan kabur seperti 'getaran agak tinggi, mohon cek'.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tulis posisi bantalan (DE/NDE motor/pompa). (2) Cantumkan tenggat waktu rekomendasi. (3) Lampirkan ringkasan 1 halaman.</p>
+  <h4>Contoh &amp; latihan</h4><p>Deskripsi 'motor P-102 bantalan DE terindikasi spalling awal, ganti dalam 30 hari' membuat planner langsung memesan bantalan tepat. Latihan: 3 informasi wajib di WO CBM (kunci: lokasi tepat, dugaan komponen, tenggat).</p>
+  <h4>Batas Cakupan</h4><p>Job plan lengkap di Buku 26.</p>
+  <h4>Keterkaitan</h4><p>Efisiensi waktu planner. Sumber: Palmer (2019), Bab 10.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan kapan on-condition versus scheduled pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Menentukan Prioritas WO CBM terhadap Backlog Reguler</h3></summary>
+  <p><strong>Catatan:</strong> Menyelaraskan tenggat P-F dengan antrian jadwal W+1.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapan on-condition versus scheduled secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada kapan on-condition versus scheduled. Pada akhir subbab, pembaca sanggup membedakan kapan on-condition versus scheduled dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada kapan on-condition versus scheduled.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan kapan on-condition versus scheduled pada kasus nyata dalam parameter penentu dan sensitivitasnya pada kapan on-condition versus scheduled</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; kerangka kerja terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kapan on-condition versus scheduled sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Istilah penyusunnya — kapan on-condition versus scheduled — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada kapan on-condition versus scheduled. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kapan on-condition versus scheduled diringkas oleh pakem kelompok berikut: tujuh pertanyaan Moubray menuntun analisis RCM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kapan on-condition versus scheduled pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kapan on-condition versus scheduled dari awal sampai akhir: rumusan soal, penerapan pakem RCM mulai dari fungsi, bukan dari komponen pada kapan on-condition versus scheduled, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kapan on-condition versus scheduled yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kapan on-condition versus scheduled dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada kapan on-condition versus scheduled dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme kapan on-condition versus scheduled langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model kapan on-condition versus scheduled") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme kapan on-condition versus scheduled langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, kapan on-condition versus scheduled kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model kapan on-condition versus scheduled", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem run-to-failure sah untuk mode tanpa konsekuensi serius; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kapan on-condition versus scheduled sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kapan on-condition versus scheduled rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada kapan on-condition versus scheduled. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tujuh pertanyaan Moubray menuntun analisis RCM, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menjamin temuan dini tidak tertimbun di bawah WO kosmetik.</p>
+  <h4>Poin bahasan</h4><p>P-F pendek (<2 minggu) -> W+1; P-F sedang (1-2 bulan) -> outage/W+3.</p>
+  <h4>Definisi &amp; notasi</h4><p>Selalu tandai batas tanggal akhir aman (latest finish date).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Bandingkan sisa umur P-F terhadap waktu kirim part. (2) Masukkan ke rapat W+1. (3) Eskalasi bila part lebih lambat dari P-F.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika sisa P-F 3 minggu dan kirim bantalan 2 minggu, WO wajib diprioritaskan paling atas minggu ke-3. Latihan: tindakan bila lead time part > sisa P-F (kunci: percepat kirim/eskalasi atau kurangi beban operasi).</p>
+  <h4>Batas Cakupan</h4><p>Rapat jadwal mingguan di Buku 26.</p>
+  <h4>Keterkaitan</h4><p>Kunci mencegah gagal mendadak. Sumber: Palmer (2019), Bab 10.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model kapan on-condition versus scheduled</h3></summary>
-
+  <summary><h3>D. Menjaga Komunikasi Analis dan Supervisor Eksekusi</h3></summary>
+  <p><strong>Catatan:</strong> Memberi teknisi konteks singkat saat mereka membongkar mesin.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapan on-condition versus scheduled secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada kapan on-condition versus scheduled. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kapan on-condition versus scheduled tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada kapan on-condition versus scheduled</li>
-    <li>Pokok kegagalan model kapan on-condition versus scheduled pada subbab ini</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; kerangka kerja terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kapan on-condition versus scheduled, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Pembaca dikenalkan pada kosakata pokoknya — kapan on-condition versus scheduled — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada kapan on-condition versus scheduled, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kapan on-condition versus scheduled.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kapan on-condition versus scheduled, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada kapan on-condition versus scheduled yang memuat kapan on-condition versus scheduled: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional diterapkan pada kapan on-condition versus scheduled baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kapan on-condition versus scheduled diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kapan on-condition versus scheduled, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada kapan on-condition versus scheduled. Ruang subbab sebelumnya ("Penerapan kapan on-condition versus scheduled pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan kapan on-condition versus scheduled") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan kapan on-condition versus scheduled pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, kapan on-condition versus scheduled kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan kapan on-condition versus scheduled", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem run-to-failure sah untuk mode tanpa konsekuensi serius dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memastikan teknisi tahu apa yang harus dicari dan difoto saat perbaikan.</p>
+  <h4>Poin bahasan</h4><p>Lampirkan 1 baris instruksi 'konfirmasi tanda fisik di komponen'.</p>
+  <h4>Definisi &amp; notasi</h4><p>Hasil temuan fisik menjadi umpan balik emas bagi analis.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Sorot dugaan di briefing pagi. (2) Minta teknisi menyisihkan part rusak. (3) Amati bersama bila perlu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Meminta teknisi menyimpan bantalan lama memungkinkan analis memvalidasi apakah diagnosis spalling awal memang benar. Latihan: mengapa part rusak hasil CBM perlu disisihkan (kunci: validasi akurasi diagnosis).</p>
+  <h4>Batas Cakupan</h4><p>Perlindungan bukti di Buku 15-16.</p>
+  <h4>Keterkaitan</h4><p>Lingkaran umpan balik teknis. Sumber: Gulati (2020), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan kapan on-condition versus scheduled</h3></summary>
-
+  <summary><h3>E. Memantau WO CBM yang Tertunda (Overdue)</h3></summary>
+  <p><strong>Catatan:</strong> Laporan pengingat khusus agar tidak ada alarm kritis yang terlupakan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapan on-condition versus scheduled secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada kapan on-condition versus scheduled. Pada akhir subbab, pembaca sanggup membedakan kapan on-condition versus scheduled dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada kapan on-condition versus scheduled.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan kapan on-condition versus scheduled dalam parameter penentu dan sensitivitasnya pada kapan on-condition versus scheduled</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dimensi hitung terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kapan on-condition versus scheduled dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Pembaca dikenalkan pada kosakata pokoknya — kapan on-condition versus scheduled — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada kapan on-condition versus scheduled, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kapan on-condition versus scheduled bertumpu pada pakem kelompok ini: RCM mulai dari fungsi, bukan dari komponen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kapan on-condition versus scheduled dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada kapan on-condition versus scheduled diambil kasus yang memuat kapan on-condition versus scheduled, lalu kapan on-condition versus scheduled dikerjakan mengikuti pakem run-to-failure sah untuk mode tanpa konsekuensi serius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kapan on-condition versus scheduled dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kapan on-condition versus scheduled harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada kapan on-condition versus scheduled. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model kapan on-condition versus scheduled") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam kapan on-condition versus scheduled") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model kapan on-condition versus scheduled" sebagai bekal masuk; tanpa bekal itu, kapan on-condition versus scheduled kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam kapan on-condition versus scheduled", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada kapan on-condition versus scheduled dengan pakem tujuh pertanyaan Moubray menuntun analisis RCM; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kapan on-condition versus scheduled, kekeliruan khas pembaca adalah tertukar antara kapan on-condition versus scheduled dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mencegah kerusakan besar terjadi tepat saat WO masih menunggu.</p>
+  <h4>Poin bahasan</h4><p>Daftar semua WO berkode CBM berstatus belum tutup lewat tenggat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Target 0 WO Merah melewati batas waktu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tinjau daftar overdue tiap rapat mingguan. (2) Cari penghambat utama (part/izin). (3) Tingkatkan pemantauan sementara jika tertunda.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila satu WO Merah tertunda karena menunggu part, tingkatkan frekuensi ukur getaran menjadi harian untuk menjaga keamanan. Latihan: tindakan wajib bila WO kritis CBM terpaksa tertunda (kunci: perketat pantau sementara & eskalasi risiko).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 5.</p>
+  <h4>Keterkaitan</h4><p>Jembatan ke verifikasi Bab 6. Sumber: Gulati (2020), Bab 6.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam kapan on-condition versus scheduled</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapan on-condition versus scheduled secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada kapan on-condition versus scheduled. Pada akhir subbab, pembaca sanggup membedakan kapan on-condition versus scheduled dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada kapan on-condition versus scheduled.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam kapan on-condition versus scheduled dalam parameter penentu dan sensitivitasnya pada kapan on-condition versus scheduled</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; kerangka kerja terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kapan on-condition versus scheduled, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Istilah penyusunnya — kapan on-condition versus scheduled — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada kapan on-condition versus scheduled. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kapan on-condition versus scheduled.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kapan on-condition versus scheduled, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada kapan on-condition versus scheduled yang memuat kapan on-condition versus scheduled: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional diterapkan pada kapan on-condition versus scheduled baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kapan on-condition versus scheduled diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kapan on-condition versus scheduled, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada kapan on-condition versus scheduled. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan kapan on-condition versus scheduled") dan subbab berikutnya ("Sintesis sementara mengenai kapan on-condition versus scheduled") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan kapan on-condition versus scheduled" sebagai bekal masuk; tanpa bekal itu, kapan on-condition versus scheduled kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai kapan on-condition versus scheduled", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem tujuh pertanyaan Moubray menuntun analisis RCM dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai kapan on-condition versus scheduled</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapan on-condition versus scheduled secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada kapan on-condition versus scheduled. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kapan on-condition versus scheduled tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai kapan on-condition versus scheduled dalam parameter penentu dan sensitivitasnya pada kapan on-condition versus scheduled</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; dimensi hitung terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kapan on-condition versus scheduled, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Istilah penyusunnya — kapan on-condition versus scheduled — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada kapan on-condition versus scheduled. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tujuh pertanyaan Moubray menuntun analisis RCM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kapan on-condition versus scheduled.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kapan on-condition versus scheduled, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada kapan on-condition versus scheduled yang memuat kapan on-condition versus scheduled: diketahui dan ditanyakan ditulis lebih dulu, pakem perawatan intrusif berlebih justru dapat memicu cacat baru diterapkan pada kapan on-condition versus scheduled baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kapan on-condition versus scheduled diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kapan on-condition versus scheduled, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada kapan on-condition versus scheduled. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam kapan on-condition versus scheduled") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam kapan on-condition versus scheduled" sebagai bekal masuk; tanpa bekal itu, kapan on-condition versus scheduled kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada kapan on-condition versus scheduled untuk dipakai pada bab berikutnya, "Pendalaman: follow-through dan verifikasi". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 6: Pendalaman: follow-through dan verifikasi</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Perawatan Berbasis Kondisi: Menutup Loop dengan PDM" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui mekanisme follow-through dan verifikasi langkah demi langkah; Batas keabsahan dan kegagalan model follow-through dan verifikasi; Pertanyaan terbuka terkait follow-through dan verifikasi; Sejarah singkat pemahaman tentang follow-through dan verifikasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: follow-through dan verifikasi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 6: Follow-Through dan Verifikasi Pasca-Aksi</h2></summary>
+<p><strong>Catatan:</strong> Membuktikan perbaikan benar-benar menghilangkan masalah awal.</p>
   <details>
-  <summary><h3>A. Mekanisme follow-through dan verifikasi langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Pengukuran Verifikasi Pasca Perbaikan</h3></summary>
+  <p><strong>Catatan:</strong> Mengambil data kondisi baru segera setelah mesin berjalan stabil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan follow-through dan verifikasi secara tepat dalam rangkaian pendalaman: follow-through dan verifikasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai follow-through — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme follow-through dalam pendalaman: follow-through dan verifikasi</li>
-    <li>Pokok verifikasi langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; kerangka kerja terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti follow-through dan verifikasi sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Istilah penyusunnya — follow-through; verifikasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: follow-through dan verifikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur follow-through dan verifikasi diringkas oleh pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi follow-through dan verifikasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus follow-through dari awal sampai akhir: rumusan soal, penerapan pakem run-to-failure sah untuk mode tanpa konsekuensi serius pada follow-through dan verifikasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data follow-through yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang follow-through dan verifikasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: follow-through dan verifikasi. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model follow-through dan verifikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, follow-through dan verifikasi meletakkan bekal bagi seluruh rangkaian pendalaman: follow-through dan verifikasi. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model follow-through dan verifikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem perawatan intrusif berlebih justru dapat memicu cacat baru; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil follow-through dan verifikasi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada follow-through dan verifikasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: follow-through dan verifikasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem RCM mulai dari fungsi, bukan dari komponen, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memastikan akar masalah telah hilang dan tidak ada salah pasang baru.</p>
+  <h4>Poin bahasan</h4><p>Ukur ulang memakai alat yang sama seperti saat alarm muncul.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bandingkan nilai baru terhadap baseline sehat.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Jalankan mesin hingga suhu stabil. (2) Ambil ukur verifikasi. (3) Nyatakan lulus hanya jika kembali zona Hijau.</p>
+  <h4>Contoh &amp; latihan</h4><p>Uji getaran pasca ganti bantalan menemukan nilai masih tinggi (5,5 mm/s) akibat salah alignment yang langsung diperbaiki saat itu juga. Latihan: risiko menutup WO CBM tanpa ukur verifikasi (kunci: gagal dini akibat salah pasang/masalah tersisa).</p>
+  <h4>Batas Cakupan</h4><p>Terkait baseline baru Bab 4E.</p>
+  <h4>Keterkaitan</h4><p>Penutup sah loop CBM. Sumber: ISO 17359:2018, Klausul 4 & 8.</p>
   </details>
-
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model follow-through dan verifikasi</h3></summary>
-
+  <summary><h3>B. Konfirmasi Temuan Fisik (As-Found Condition)</h3></summary>
+  <p><strong>Catatan:</strong> Mencocokkan dugaan awal sensor terhadap bukti nyata komponen bekas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan follow-through dan verifikasi secara tepat dalam rangkaian pendalaman: follow-through dan verifikasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil follow-through dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pendalaman: follow-through dan verifikasi</li>
-    <li>Pokok kegagalan model follow-through pada subbab ini</li>
-    <li>Pokok verifikasi pada subbab ini</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; kerangka kerja terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti follow-through dan verifikasi sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Istilah penyusunnya — follow-through; verifikasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: follow-through dan verifikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur follow-through dan verifikasi diringkas oleh pakem kelompok berikut: perawatan intrusif berlebih justru dapat memicu cacat baru. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi follow-through dan verifikasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus follow-through dari awal sampai akhir: rumusan soal, penerapan pakem tujuh pertanyaan Moubray menuntun analisis RCM pada follow-through dan verifikasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data follow-through yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang follow-through dan verifikasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: follow-through dan verifikasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme follow-through dan verifikasi langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait follow-through dan verifikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme follow-through dan verifikasi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, follow-through dan verifikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait follow-through dan verifikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil follow-through dan verifikasi sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengukur akurasi diagnosis tim analis dari waktu ke waktu.</p>
+  <h4>Poin bahasan</h4><p>Akurasi = (dugaan benar / total temuan dibuka) x 100%.</p>
+  <h4>Definisi &amp; notasi</h4><p>Target kematangan diagnosis >= 80-85%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Periksa part bekas bersama teknisi (panduan Buku 16). (2) Catat cocok atau meleset. (3) Gunakan selisih untuk kalibrasi alarm.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari 10 bantalan diganti berdasar alarm spalling, 9 terbukti spalling (akurasi 90%). Latihan: hitung akurasi bila 6 dari 8 dugaan cocok (kunci: 75%).</p>
+  <h4>Batas Cakupan</h4><p>Diagnosis fisik ada di Buku 16.</p>
+  <h4>Keterkaitan</h4><p>Peningkatan kualitas analisis. Sumber: ISO 17359:2018, Klausul 8.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait follow-through dan verifikasi</h3></summary>
-
+  <summary><h3>C. Merekam Penghematan Kejadian yang Tertangkap Dini</h3></summary>
+  <p><strong>Catatan:</strong> Mendokumentasikan rupiah downtime dan kerusakan sekunder yang dihindari.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan follow-through dan verifikasi secara tepat dalam rangkaian pendalaman: follow-through dan verifikasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai follow-through — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait follow-through dalam pendalaman: follow-through dan verifikasi</li>
-    <li>Pokok verifikasi pada subbab ini</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; kerangka kerja terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah follow-through dan verifikasi, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: perawatan intrusif berlebih justru dapat memicu cacat baru. Istilah penyusunnya — follow-through; verifikasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: follow-through dan verifikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks follow-through dan verifikasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada follow-through dan verifikasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: follow-through dan verifikasi yang memuat follow-through: diketahui dan ditanyakan ditulis lebih dulu, pakem run-to-failure sah untuk mode tanpa konsekuensi serius diterapkan pada follow-through dan verifikasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada follow-through diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada follow-through dan verifikasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: follow-through dan verifikasi. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model follow-through dan verifikasi") dan subbab berikutnya ("Sejarah singkat pemahaman tentang follow-through dan verifikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model follow-through dan verifikasi" sebagai bekal masuk; tanpa bekal itu, follow-through dan verifikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang follow-through dan verifikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Membuktikan ROI nyata program CBM kepada manajemen.</p>
+  <h4>Poin bahasan</h4><p>Penghematan = estimasi C_gagal_darurat - biaya perbaikan terencana.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pakai perhitungan jujur sesuai metode Buku 17.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Simpan foto bukti cacat awal. (2) Catat selisih biaya terencana vs darurat. (3) Laporkan ringkasan tiap kuartal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Satu penangkapan spalling dini menyelamatkan Rp 50 jt downtime dengan biaya perbaikan terencana Rp 8 jt (hemat bersih Rp 42 jt). Latihan: sumber metode hitung biaya darurat (kunci: Buku 17).</p>
+  <h4>Batas Cakupan</h4><p>Integrasi ekonomi Buku 17.</p>
+  <h4>Keterkaitan</h4><p>Menjamin kelanjutan dana program. Sumber: Gulati (2020), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang follow-through dan verifikasi</h3></summary>
-
+  <summary><h3>D. Menutup Tiket di CMMS dengan Catatan Lengkap</h3></summary>
+  <p><strong>Catatan:</strong> Menyimpan riwayat alarm, bukti fisik, dan hasil verifikasi pada tag aset.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan follow-through dan verifikasi secara tepat dalam rangkaian pendalaman: follow-through dan verifikasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai follow-through — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang follow-through dalam pendalaman: follow-through dan verifikasi</li>
-    <li>Pokok verifikasi pada subbab ini</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; dimensi hitung terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah follow-through dan verifikasi, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: run-to-failure sah untuk mode tanpa konsekuensi serius. Unsur istilah yang menyusunnya (follow-through; verifikasi) diurai lebih dulu, sebab kekeliruan pada pendalaman: follow-through dan verifikasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: perawatan intrusif berlebih justru dapat memicu cacat baru. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks follow-through dan verifikasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada follow-through dan verifikasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: follow-through dan verifikasi yang memuat follow-through: diketahui dan ditanyakan ditulis lebih dulu, pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus diterapkan pada follow-through dan verifikasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada follow-through diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada follow-through dan verifikasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: follow-through dan verifikasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait follow-through dan verifikasi") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam follow-through dan verifikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait follow-through dan verifikasi" sebagai bekal masuk; tanpa bekal itu, follow-through dan verifikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam follow-through dan verifikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memperkaya Equipment History File untuk referensi tahun mendatang.</p>
+  <h4>Poin bahasan</h4><p>Kode penyebab ISO, foto singkat, nilai sebelum & sesudah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tutup WO hanya setelah verifikasi Hijau terlampir.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Unggah hasil ukur verifikasi. (2) Catat mode gagal aktual. (3) Tutup status menjadi CLOSE.</p>
+  <h4>Contoh &amp; latihan</h4><p>Riwayat lengkap membantu tim mengenali pola P-F aktual pabrik sendiri. Latihan: syarat terakhir sebelum menutup WO CBM (kunci: hasil verifikasi kembali normal).</p>
+  <h4>Batas Cakupan</h4><p>Terhubung file aset Buku 26.</p>
+  <h4>Keterkaitan</h4><p>Disiplin penutupan data. Sumber: Palmer (2019), Bab 10.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam follow-through dan verifikasi</h3></summary>
-
+  <summary><h3>E. Evaluasi Efektivitas Program CBM Tahunan</h3></summary>
+  <p><strong>Catatan:</strong> Tinjauan menyeluruh atas tangkapan dini, alarm palsu, dan missed failure.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan follow-through dan verifikasi secara tepat dalam rangkaian pendalaman: follow-through dan verifikasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil follow-through dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam follow-through dalam pendalaman: follow-through dan verifikasi</li>
-    <li>Pokok verifikasi pada subbab ini</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; kerangka kerja terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah follow-through dan verifikasi, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: run-to-failure sah untuk mode tanpa konsekuensi serius. Istilah penyusunnya — follow-through; verifikasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: follow-through dan verifikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks follow-through dan verifikasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada follow-through dan verifikasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: follow-through dan verifikasi yang memuat follow-through: diketahui dan ditanyakan ditulis lebih dulu, pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus diterapkan pada follow-through dan verifikasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada follow-through diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada follow-through dan verifikasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: follow-through dan verifikasi. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang follow-through dan verifikasi") dan subbab berikutnya ("Sintesis sementara mengenai follow-through dan verifikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang follow-through dan verifikasi" sebagai bekal masuk; tanpa bekal itu, follow-through dan verifikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai follow-through dan verifikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menyempurnakan rute dan teknologi untuk tahun depan.</p>
+  <h4>Poin bahasan</h4><p>Missed failure = kegagalan mendadak pada aset yang seharusnya dipantau CBM.</p>
+  <h4>Definisi &amp; notasi</h4><p>Target missed failure mendekati nol pada aset Tier 1.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Hitung jumlah tangkapan dini vs missed failure. (2) Evaluasi alasan jika ada yang lolos. (3) Revisi rute/interval.</p>
+  <h4>Contoh &amp; latihan</h4><p>Satu missed failure pada pompa Tier 1 mengungkap interval pantau terlalu jarang (3 bulan) sehingga diperketat menjadi 1 bulan. Latihan: arti missed failure (kunci: rusak mendadak lolos dari pantauan CBM).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 6.</p>
+  <h4>Keterkaitan</h4><p>Jembatan ke keputusan Bab 7. Sumber: ISO 17359:2018, Klausul 8.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai follow-through dan verifikasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan follow-through dan verifikasi secara tepat dalam rangkaian pendalaman: follow-through dan verifikasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai follow-through — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai follow-through dalam pendalaman: follow-through dan verifikasi</li>
-    <li>Pokok verifikasi pada subbab ini</li>
-    <li>Kerangka: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; kerangka kerja terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: follow-through dan verifikasi dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — perawatan intrusif berlebih justru dapat memicu cacat baru. Pembaca dikenalkan pada kosakata pokoknya — follow-through; verifikasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: follow-through dan verifikasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada follow-through dan verifikasi bertumpu pada pakem kelompok ini: tujuh pertanyaan Moubray menuntun analisis RCM. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal follow-through dan verifikasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: follow-through dan verifikasi diambil kasus yang memuat follow-through, lalu follow-through dan verifikasi dikerjakan mengikuti pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data follow-through dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga follow-through dan verifikasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: follow-through dan verifikasi. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam follow-through dan verifikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam follow-through dan verifikasi" sebagai bekal masuk; tanpa bekal itu, follow-through dan verifikasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: follow-through dan verifikasi untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada integrasi output teknologi PDM (getaran, oli, termografi". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pendalaman: follow-through dan verifikasi dengan pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 7: Besaran dan hubungan kunci pada integrasi output teknologi PDM (getaran, oli, termografi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Perawatan Berbasis Kondisi: Menutup Loop dengan PDM" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui pengertian integrasi output teknologi PDM (getaran, oli, termografi dan kedudukannya dalam bab ini; Mekanisme integrasi output teknologi PDM (getaran, oli, termografi langkah demi langkah; Penerapan integrasi output teknologi PDM (getaran, oli, termografi pada kasus nyata; Pertanyaan terbuka terkait integrasi output teknologi PDM (getaran, oli, termografi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada integrasi output teknologi PDM (getaran, oli, termografi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 7: Keputusan On-Condition vs Scheduled Maintenance</h2></summary>
+<p><strong>Catatan:</strong> Kapan memantau kondisi dan kapan mengganti terjadwal sesuai pola gagal.</p>
   <details>
-  <summary><h3>A. Pengertian integrasi output teknologi PDM (getaran, oli, termografi dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Empat Prasyarat Teknis Tugas On-Condition (CBM)</h3></summary>
+  <p><strong>Catatan:</strong> Tidak semua kerusakan dapat dipantau; cek kelayakan sebelum memilih CBM.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi output teknologi PDM (getaran, oli, termografi secara tepat dalam rangkaian besaran dan hubungan kunci pada integrasi output teknologi PDM (getaran, oli, termografi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok integrasi output teknologi PDM (getaran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian integrasi output teknologi PDM (getaran dalam besaran dan hubungan kunci pada integrasi output teknologi PDM (getaran, oli, termografi</li>
-    <li>Pokok termografi pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; kerangka kerja terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: integrasi output teknologi PDM (getaran, oli, termografi dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Unsur istilah yang menyusunnya (integrasi output teknologi PDM (getaran; termografi) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada integrasi output teknologi PDM (getaran, oli, termografi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada integrasi output teknologi PDM (getaran, oli, termografi bertumpu pada pakem kelompok ini: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal integrasi output teknologi PDM (getaran, oli, termografi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada integrasi output teknologi PDM (getaran, oli, termografi diambil kasus yang memuat integrasi output teknologi PDM (getaran, lalu integrasi output teknologi PDM (getaran, oli, termografi dikerjakan mengikuti pakem RCM mulai dari fungsi, bukan dari komponen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data integrasi output teknologi PDM (getaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga integrasi output teknologi PDM (getaran, oli, termografi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada integrasi output teknologi PDM (getaran, oli, termografi. Ruang subbab berikutnya ("Mekanisme integrasi output teknologi PDM (getaran, oli, termografi langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, integrasi output teknologi PDM (getaran, oli, termografi meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada integrasi output teknologi PDM (getaran, oli, termografi. Ke depan, hasilnya diteruskan ke "Mekanisme integrasi output teknologi PDM (getaran, oli, termografi langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada integrasi output teknologi PDM (getaran, oli, termografi dengan pakem perawatan intrusif berlebih justru dapat memicu cacat baru; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghindari memaksakan CBM pada mode gagal tanpa gejala awal.</p>
+  <h4>Poin bahasan</h4><p>1) P-F jelas & konsisten; 2) Cukup waktu bertindak; 3) Biaya pantau layak; 4) Alat deteksi tersedia.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bila satu syarat utama gagal, pertimbangkan opsi lain.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Uji keberadaan gejala dini fisik. (2) Bandingkan P-F vs lead time perbaikan. (3) Hitung kelayakan biaya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Patah kejut akibat benda asing tak punya P-F panjang sehingga lebih cocok dicegah dengan saringan/magnet daripada CBM. Latihan: syarat waktu terpenting bagi CBM (kunci: P-F cukup panjang untuk tindakan).</p>
+  <h4>Batas Cakupan</h4><p>Analisis RCM penuh di buku awal rumpun.</p>
+  <h4>Keterkaitan</h4><p>Dasar pemilihan strategi. Sumber: Gulati (2020), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme integrasi output teknologi PDM (getaran, oli, termografi langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Kapan Scheduled Restoration/Discard Lebih Baik</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan jadwal ganti/overhaul tetap untuk pola aus terprediksi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi output teknologi PDM (getaran, oli, termografi secara tepat dalam rangkaian besaran dan hubungan kunci pada integrasi output teknologi PDM (getaran, oli, termografi. Pada akhir subbab, pembaca sanggup membedakan integrasi output teknologi PDM (getaran dari termografi dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada integrasi output teknologi PDM (getaran, oli, termografi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme integrasi output teknologi PDM (getaran dalam besaran dan hubungan kunci pada integrasi output teknologi PDM (getaran, oli, termografi</li>
-    <li>Pokok termografi langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; dimensi hitung terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah integrasi output teknologi PDM (getaran, oli, termografi, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Pembaca dikenalkan pada kosakata pokoknya — integrasi output teknologi PDM (getaran; termografi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada integrasi output teknologi PDM (getaran, oli, termografi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks integrasi output teknologi PDM (getaran, oli, termografi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada integrasi output teknologi PDM (getaran, oli, termografi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada integrasi output teknologi PDM (getaran, oli, termografi yang memuat integrasi output teknologi PDM (getaran: diketahui dan ditanyakan ditulis lebih dulu, pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding diterapkan pada integrasi output teknologi PDM (getaran, oli, termografi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada integrasi output teknologi PDM (getaran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada integrasi output teknologi PDM (getaran, oli, termografi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada integrasi output teknologi PDM (getaran, oli, termografi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian integrasi output teknologi PDM (getaran, oli, termografi dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan integrasi output teknologi PDM (getaran, oli, termografi pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian integrasi output teknologi PDM (getaran, oli, termografi dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, integrasi output teknologi PDM (getaran, oli, termografi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan integrasi output teknologi PDM (getaran, oli, termografi pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem RCM mulai dari fungsi, bukan dari komponen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada integrasi output teknologi PDM (getaran, oli, termografi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kurva P-F memberi jendela deteksi sebelum gagal fungsional); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memilih ganti berkala saat umur aus sangat seragam.</p>
+  <h4>Poin bahasan</h4><p>Saringan udara, oli tertentu, seal elastomer berumur terbatas, selang hidrolik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Scheduled discard layak bila ada batas umur aus pasti dan biaya murah.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Verifikasi pola kegagalan terkait umur. (2) Bandingkan biaya ganti rutin vs gagal. (3) Tetapkan interval konservatif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Mengganti filter debu murah tiap 3 bulan jauh lebih ekonomis daripada memasang sensor tekanan diferensial mahal. Latihan: contoh komponen ideal scheduled discard (kunci: filter murah/selang berumur pasti).</p>
+  <h4>Batas Cakupan</h4><p>Statistik pola umur di Teknik Keandalan.</p>
+  <h4>Keterkaitan</h4><p>Keseimbangan CBM dan PM. Sumber: Gulati (2020), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan integrasi output teknologi PDM (getaran, oli, termografi pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Menggabungkan CBM dan PM dalam Satu Paket Aset</h3></summary>
+  <p><strong>Catatan:</strong> Strategi hibrida yang paling umum dan realistis di pabrik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi output teknologi PDM (getaran, oli, termografi secara tepat dalam rangkaian besaran dan hubungan kunci pada integrasi output teknologi PDM (getaran, oli, termografi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok integrasi output teknologi PDM (getaran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan integrasi output teknologi PDM (getaran dalam besaran dan hubungan kunci pada integrasi output teknologi PDM (getaran, oli, termografi</li>
-    <li>Pokok termografi pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; dimensi hitung terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: integrasi output teknologi PDM (getaran, oli, termografi dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — run-to-failure sah untuk mode tanpa konsekuensi serius. Pembaca dikenalkan pada kosakata pokoknya — integrasi output teknologi PDM (getaran; termografi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada integrasi output teknologi PDM (getaran, oli, termografi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada integrasi output teknologi PDM (getaran, oli, termografi bertumpu pada pakem kelompok ini: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal integrasi output teknologi PDM (getaran, oli, termografi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada integrasi output teknologi PDM (getaran, oli, termografi diambil kasus yang memuat integrasi output teknologi PDM (getaran, lalu integrasi output teknologi PDM (getaran, oli, termografi dikerjakan mengikuti pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data integrasi output teknologi PDM (getaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga integrasi output teknologi PDM (getaran, oli, termografi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada integrasi output teknologi PDM (getaran, oli, termografi. Ruang subbab sebelumnya ("Mekanisme integrasi output teknologi PDM (getaran, oli, termografi langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait integrasi output teknologi PDM (getaran, oli, termografi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme integrasi output teknologi PDM (getaran, oli, termografi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, integrasi output teknologi PDM (getaran, oli, termografi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait integrasi output teknologi PDM (getaran, oli, termografi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada integrasi output teknologi PDM (getaran, oli, termografi dengan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada integrasi output teknologi PDM (getaran, oli, termografi, kekeliruan khas pembaca adalah tertukar antara integrasi output teknologi PDM (getaran dan termografi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menentukan porsi tugas pemantauan vs perawatan berkala.</p>
+  <h4>Poin bahasan</h4><p>CBM untuk bantalan/gigi; PM untuk lumas, bersihkan, dan kencangkan baut.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tinjau keseimbangan tiap tahun berdasar data rusak.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Serahkan tugas penentuan ganti mahal ke CBM. (2) Pertahankan tugas dasar perawatan (cleaning/lube) di PM. (3) Gabungkan temuan di planner.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor listrik besar mendapat pelumasan terjadwal (PM) dan pantau getaran bulanan (CBM). Latihan: apakah CBM menggantikan pembersihan dan pelumasan dasar (kunci: tidak).</p>
+  <h4>Batas Cakupan</h4><p>Sinergi praktis pabrik.</p>
+  <h4>Keterkaitan</h4><p>Penerapan seimbang di lapangan. Sumber: ISO 17359:2018, Klausul 4.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait integrasi output teknologi PDM (getaran, oli, termografi</h3></summary>
-
+  <summary><h3>D. Keputusan untuk Kegagalan Tersembunyi (Hidden Failures)</h3></summary>
+  <p><strong>Catatan:</strong> Peran Failure-Finding Task (uji fungsi) pada alat pengaman dan unit standby.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi output teknologi PDM (getaran, oli, termografi secara tepat dalam rangkaian besaran dan hubungan kunci pada integrasi output teknologi PDM (getaran, oli, termografi. Pada akhir subbab, pembaca sanggup membedakan integrasi output teknologi PDM (getaran dari termografi dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada integrasi output teknologi PDM (getaran, oli, termografi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait integrasi output teknologi PDM (getaran dalam besaran dan hubungan kunci pada integrasi output teknologi PDM (getaran, oli, termografi</li>
-    <li>Pokok termografi pada subbab ini</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; kerangka kerja terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti integrasi output teknologi PDM (getaran, oli, termografi sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: perawatan intrusif berlebih justru dapat memicu cacat baru. Pembaca dikenalkan pada kosakata pokoknya — integrasi output teknologi PDM (getaran; termografi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada integrasi output teknologi PDM (getaran, oli, termografi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur integrasi output teknologi PDM (getaran, oli, termografi diringkas oleh pakem kelompok berikut: run-to-failure sah untuk mode tanpa konsekuensi serius. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi integrasi output teknologi PDM (getaran, oli, termografi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus integrasi output teknologi PDM (getaran dari awal sampai akhir: rumusan soal, penerapan pakem RCM mulai dari fungsi, bukan dari komponen pada integrasi output teknologi PDM (getaran, oli, termografi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data integrasi output teknologi PDM (getaran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang integrasi output teknologi PDM (getaran, oli, termografi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada integrasi output teknologi PDM (getaran, oli, termografi. Ruang subbab sebelumnya ("Penerapan integrasi output teknologi PDM (getaran, oli, termografi pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan integrasi output teknologi PDM (getaran, oli, termografi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan integrasi output teknologi PDM (getaran, oli, termografi pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, integrasi output teknologi PDM (getaran, oli, termografi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan integrasi output teknologi PDM (getaran, oli, termografi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil integrasi output teknologi PDM (getaran, oli, termografi sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menyadari komponen siaga tak bisa dinilai bila tak pernah diuji.</p>
+  <h4>Poin bahasan</h4><p>Katup pelepas tekanan (PSV), alarm level tinggi, pompa cadangan otomatis.</p>
+  <h4>Definisi &amp; notasi</h4><p>CBM pasif tidak mendeteksi kerusakan alat yang diam.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Daftarkan seluruh alat proteksi. (2) Jadwalkan uji fungsi berkala. (3) Catat lulus/gagal di CMMS.</p>
+  <h4>Contoh &amp; latihan</h4><p>Menguji start otomatis pompa cadangan sebulan sekali memastikan unit siap saat pompa utama gagal. Latihan: jenis tugas untuk mendeteksi hidden failure (kunci: failure-finding / uji fungsi).</p>
+  <h4>Batas Cakupan</h4><p>Pengantar penting di cabang Keandalan.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi peta strategi. Sumber: Gulati (2020), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan integrasi output teknologi PDM (getaran, oli, termografi</h3></summary>
-
+  <summary><h3>E. Tabel Keputusan Cepat: CBM vs PM vs RTF</h3></summary>
+  <p><strong>Catatan:</strong> Matriks lima pertanyaan sederhana menentukan strategi aset.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi output teknologi PDM (getaran, oli, termografi secara tepat dalam rangkaian besaran dan hubungan kunci pada integrasi output teknologi PDM (getaran, oli, termografi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok integrasi output teknologi PDM (getaran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan integrasi output teknologi PDM (getaran dalam besaran dan hubungan kunci pada integrasi output teknologi PDM (getaran, oli, termografi</li>
-    <li>Pokok termografi pada subbab ini</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dimensi hitung terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti integrasi output teknologi PDM (getaran, oli, termografi sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Pembaca dikenalkan pada kosakata pokoknya — integrasi output teknologi PDM (getaran; termografi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada integrasi output teknologi PDM (getaran, oli, termografi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur integrasi output teknologi PDM (getaran, oli, termografi diringkas oleh pakem kelompok berikut: perawatan intrusif berlebih justru dapat memicu cacat baru. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi integrasi output teknologi PDM (getaran, oli, termografi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus integrasi output teknologi PDM (getaran dari awal sampai akhir: rumusan soal, penerapan pakem RCM mulai dari fungsi, bukan dari komponen pada integrasi output teknologi PDM (getaran, oli, termografi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data integrasi output teknologi PDM (getaran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang integrasi output teknologi PDM (getaran, oli, termografi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada integrasi output teknologi PDM (getaran, oli, termografi. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait integrasi output teknologi PDM (getaran, oli, termografi") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam integrasi output teknologi PDM (getaran, oli, termografi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait integrasi output teknologi PDM (getaran, oli, termografi" sebagai bekal masuk; tanpa bekal itu, integrasi output teknologi PDM (getaran, oli, termografi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam integrasi output teknologi PDM (getaran, oli, termografi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem tujuh pertanyaan Moubray menuntun analisis RCM; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil integrasi output teknologi PDM (getaran, oli, termografi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada integrasi output teknologi PDM (getaran, oli, termografi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada integrasi output teknologi PDM (getaran, oli, termografi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem perawatan intrusif berlebih justru dapat memicu cacat baru, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mempercepat diskusi strategi saat meninjau aset baru.</p>
+  <h4>Poin bahasan</h4><p>Ada P-F? Umur pasti? Risiko K3? Biaya gagal tinggi? Murah diganti?</p>
+  <h4>Definisi &amp; notasi</h4><p>Ikuti jawaban dominan untuk memilih strategi awal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Cek K3 lebih dulu. (2) Cek pola P-F. (3) Pilih opsi termurah yang aman.</p>
+  <h4>Contoh &amp; latihan</h4><p>Aset mahal ber-P-F panjang -> CBM; aset murah berumur pasti -> PM; aset murah tak berisiko -> RTF. Latihan: strategi aset mahal dengan P-F jelas (kunci: CBM / on-condition).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Persiapan masuk Bab 8-18. Sumber: Gulati (2020), Bab 6.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam integrasi output teknologi PDM (getaran, oli, termografi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi output teknologi PDM (getaran, oli, termografi secara tepat dalam rangkaian besaran dan hubungan kunci pada integrasi output teknologi PDM (getaran, oli, termografi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil integrasi output teknologi PDM (getaran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam integrasi output teknologi PDM (getaran dalam besaran dan hubungan kunci pada integrasi output teknologi PDM (getaran, oli, termografi</li>
-    <li>Pokok termografi pada subbab ini</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; kerangka kerja terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah integrasi output teknologi PDM (getaran, oli, termografi, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Istilah penyusunnya — integrasi output teknologi PDM (getaran; termografi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada integrasi output teknologi PDM (getaran, oli, termografi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: perawatan intrusif berlebih justru dapat memicu cacat baru. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks integrasi output teknologi PDM (getaran, oli, termografi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada integrasi output teknologi PDM (getaran, oli, termografi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada integrasi output teknologi PDM (getaran, oli, termografi yang memuat integrasi output teknologi PDM (getaran: diketahui dan ditanyakan ditulis lebih dulu, pakem RCM mulai dari fungsi, bukan dari komponen diterapkan pada integrasi output teknologi PDM (getaran, oli, termografi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada integrasi output teknologi PDM (getaran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada integrasi output teknologi PDM (getaran, oli, termografi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada integrasi output teknologi PDM (getaran, oli, termografi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan integrasi output teknologi PDM (getaran, oli, termografi") dan subbab berikutnya ("Sintesis sementara mengenai integrasi output teknologi PDM (getaran, oli, termografi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan integrasi output teknologi PDM (getaran, oli, termografi" sebagai bekal masuk; tanpa bekal itu, integrasi output teknologi PDM (getaran, oli, termografi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai integrasi output teknologi PDM (getaran, oli, termografi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai integrasi output teknologi PDM (getaran, oli, termografi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi output teknologi PDM (getaran, oli, termografi secara tepat dalam rangkaian besaran dan hubungan kunci pada integrasi output teknologi PDM (getaran, oli, termografi. Pada akhir subbab, pembaca sanggup membedakan integrasi output teknologi PDM (getaran dari termografi dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada integrasi output teknologi PDM (getaran, oli, termografi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai integrasi output teknologi PDM (getaran dalam besaran dan hubungan kunci pada integrasi output teknologi PDM (getaran, oli, termografi</li>
-    <li>Pokok termografi pada subbab ini</li>
-    <li>Kerangka: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; dimensi hitung terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: integrasi output teknologi PDM (getaran, oli, termografi dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tujuh pertanyaan Moubray menuntun analisis RCM. Unsur istilah yang menyusunnya (integrasi output teknologi PDM (getaran; termografi) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada integrasi output teknologi PDM (getaran, oli, termografi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada integrasi output teknologi PDM (getaran, oli, termografi bertumpu pada pakem kelompok ini: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal integrasi output teknologi PDM (getaran, oli, termografi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada integrasi output teknologi PDM (getaran, oli, termografi diambil kasus yang memuat integrasi output teknologi PDM (getaran, lalu integrasi output teknologi PDM (getaran, oli, termografi dikerjakan mengikuti pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data integrasi output teknologi PDM (getaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga integrasi output teknologi PDM (getaran, oli, termografi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada integrasi output teknologi PDM (getaran, oli, termografi. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam integrasi output teknologi PDM (getaran, oli, termografi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam integrasi output teknologi PDM (getaran, oli, termografi" sebagai bekal masuk; tanpa bekal itu, integrasi output teknologi PDM (getaran, oli, termografi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada integrasi output teknologi PDM (getaran, oli, termografi untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang condition-based maintenance (CBM): arsitektur (deteksi → data →". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada integrasi output teknologi PDM (getaran, oli, termografi dengan pakem run-to-failure sah untuk mode tanpa konsekuensi serius; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 8: Salah tafsir yang lazim tentang condition-based maintenance (CBM): arsitektur (deteksi → data →</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Perawatan Berbasis Kondisi: Menutup Loop dengan PDM" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui mekanisme condition-based maintenance (CBM): arsitektur (deteksi → data → langkah demi langkah; Pertanyaan terbuka terkait condition-based maintenance (CBM): arsitektur (deteksi → data →; Sejarah singkat pemahaman tentang condition-based maintenance (CBM): arsitektur (deteksi → data →; Teknik pengukuran yang terkait dengan condition-based maintenance (CBM): arsitektur (deteksi → data →. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang condition-based maintenance (CBM): arsitektur (deteksi → data → sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 8: Studi Kasus Penutupan Loop CBM</h2></summary>
+<p><strong>Catatan:</strong> Dua skenario lengkap dari alarm hingga verifikasi hijau.</p>
   <details>
-  <summary><h3>A. Mekanisme condition-based maintenance (CBM): arsitektur (deteksi → data → langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Kasus 1: Alarm Getaran Pompa Air Pendingin</h3></summary>
+  <p><strong>Catatan:</strong> Dari deteksi awal hingga perbaikan terencana dan verifikasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan condition-based maintenance (CBM): arsitektur (deteksi → data → secara tepat dalam rangkaian salah tafsir yang lazim tentang condition-based maintenance (CBM): arsitektur (deteksi → data →. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil condition-based maintenance (CBM): arsitektur (deteksi → data → dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme condition-based maintenance (CBM): arsitektur (deteksi → data → langkah demi langkah dalam salah tafsir yang lazim tentang condition-based maintenance (CBM): arsitektur (deteksi → data →</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; kerangka kerja terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah condition-based maintenance (CBM): arsitektur (deteksi → data →, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Unsur istilah yang menyusunnya (condition-based maintenance (CBM): arsitektur (deteksi → data →) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang condition-based maintenance (CBM): arsitektur (deteksi → data → umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks condition-based maintenance (CBM): arsitektur (deteksi → data →.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada condition-based maintenance (CBM): arsitektur (deteksi → data →, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang condition-based maintenance (CBM): arsitektur (deteksi → data → yang memuat condition-based maintenance (CBM): arsitektur (deteksi → data →: diketahui dan ditanyakan ditulis lebih dulu, pakem perawatan intrusif berlebih justru dapat memicu cacat baru diterapkan pada condition-based maintenance (CBM): arsitektur (deteksi → data → baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada condition-based maintenance (CBM): arsitektur (deteksi → data → diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada condition-based maintenance (CBM): arsitektur (deteksi → data →, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang condition-based maintenance (CBM): arsitektur (deteksi → data →. Ruang subbab berikutnya ("Pertanyaan terbuka terkait condition-based maintenance (CBM): arsitektur (deteksi → data →") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, condition-based maintenance (CBM): arsitektur (deteksi → data → meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang condition-based maintenance (CBM): arsitektur (deteksi → data →. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait condition-based maintenance (CBM): arsitektur (deteksi → data →", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem tujuh pertanyaan Moubray menuntun analisis RCM dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada condition-based maintenance (CBM): arsitektur (deteksi → data → ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (RCM mulai dari fungsi, bukan dari komponen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menerapkan seluruh 7 langkah loop Bab 1A.</p>
+  <h4>Poin bahasan</h4><p>Baseline 1,4 mm/s -> naik 3,6 mm/s (Alert) -> indikasi bantalan DE.</p>
+  <h4>Definisi &amp; notasi</h4><p>Konfirmasi oli menunjukkan Fe naik 2x dan Cr muncul.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Terbitkan WO CBM tenggat 21 hari. (2) Plan & kit bantalan. (3) Ganti di window changeover. (4) Ukur ulang -> 1,2 mm/s.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kerusakan selesai tanpa lembur darurat dan hemat Rp 45 jt downtime. Latihan: bukti koroborasi lintas teknologi pada kasus ini (kunci: Fe dan Cr naik di uji oli).</p>
+  <h4>Batas Cakupan</h4><p>Integrasi Bab 1-6 dan Buku 26.</p>
+  <h4>Keterkaitan</h4><p>Contoh ideal loop tertutup. Sumber: ISO 17359:2018; Gulati (2020).</p>
   </details>
-
   <details>
-  <summary><h3>B. Pertanyaan terbuka terkait condition-based maintenance (CBM): arsitektur (deteksi → data →</h3></summary>
-
+  <summary><h3>B. Kasus 2: Termografi Panel Listrik Utama</h3></summary>
+  <p><strong>Catatan:</strong> Penangkapan titik panas sambungan kabel sebelum kebakaran.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan condition-based maintenance (CBM): arsitektur (deteksi → data → secara tepat dalam rangkaian salah tafsir yang lazim tentang condition-based maintenance (CBM): arsitektur (deteksi → data →. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok condition-based maintenance (CBM): arsitektur (deteksi → data → tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait condition-based maintenance (CBM): arsitektur (deteksi → data → dalam salah tafsir yang lazim tentang condition-based maintenance (CBM): arsitektur (deteksi → data →</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; dimensi hitung terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti condition-based maintenance (CBM): arsitektur (deteksi → data → sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Unsur istilah yang menyusunnya (condition-based maintenance (CBM): arsitektur (deteksi → data →) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang condition-based maintenance (CBM): arsitektur (deteksi → data → umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur condition-based maintenance (CBM): arsitektur (deteksi → data → diringkas oleh pakem kelompok berikut: perawatan intrusif berlebih justru dapat memicu cacat baru. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi condition-based maintenance (CBM): arsitektur (deteksi → data → pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus condition-based maintenance (CBM): arsitektur (deteksi → data → dari awal sampai akhir: rumusan soal, penerapan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus pada condition-based maintenance (CBM): arsitektur (deteksi → data →, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data condition-based maintenance (CBM): arsitektur (deteksi → data → yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang condition-based maintenance (CBM): arsitektur (deteksi → data → dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang condition-based maintenance (CBM): arsitektur (deteksi → data →. Ruang subbab sebelumnya ("Mekanisme condition-based maintenance (CBM): arsitektur (deteksi → data → langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang condition-based maintenance (CBM): arsitektur (deteksi → data →") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme condition-based maintenance (CBM): arsitektur (deteksi → data → langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, condition-based maintenance (CBM): arsitektur (deteksi → data → kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang condition-based maintenance (CBM): arsitektur (deteksi → data →", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem run-to-failure sah untuk mode tanpa konsekuensi serius; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil condition-based maintenance (CBM): arsitektur (deteksi → data → sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menerapkan alarm delta suhu dan verifikasi beban.</p>
+  <h4>Poin bahasan</h4><p>Beda suhu (Delta_T) koneksi fasa R terhadap fasa S mencapai 35 C (Alarm).</p>
+  <h4>Definisi &amp; notasi</h4><p>Verifikasi arus ketiga fasa seimbang (bukan overload satu fasa).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Terbitkan WO segera tenggat 3 hari. (2) Jadwalkan outage singkat. (3) Bersihkan & torsi ulang. (4) Foto IR ulang -> Delta_T 2 C.</p>
+  <h4>Contoh &amp; latihan</h4><p>Intervensi Rp 2 jt mencegah potensi kebakaran panel ratusan juta. Latihan: cek penting sebelum menyimpulkan panas akibat sambungan longgar (kunci: pastikan arus antar fasa seimbang).</p>
+  <h4>Batas Cakupan</h4><p>Fisika termografi di Buku 32-41.</p>
+  <h4>Keterkaitan</h4><p>Kasus K3 berdampak besar. Sumber: Gulati (2020), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang condition-based maintenance (CBM): arsitektur (deteksi → data →</h3></summary>
-
+  <summary><h3>C. Kasus 3: Program PdM yang Gagal Menutup Loop</h3></summary>
+  <p><strong>Catatan:</strong> Pelajaran dari pabrik yang rutin bayar vendor namun mesin tetap rusak.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan condition-based maintenance (CBM): arsitektur (deteksi → data → secara tepat dalam rangkaian salah tafsir yang lazim tentang condition-based maintenance (CBM): arsitektur (deteksi → data →. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok condition-based maintenance (CBM): arsitektur (deteksi → data → tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang condition-based maintenance (CBM): arsitektur (deteksi → data → dalam salah tafsir yang lazim tentang condition-based maintenance (CBM): arsitektur (deteksi → data →</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; dimensi hitung terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: condition-based maintenance (CBM): arsitektur (deteksi → data → dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — kurva P-F memberi jendela deteksi sebelum gagal fungsional. Pembaca dikenalkan pada kosakata pokoknya — condition-based maintenance (CBM): arsitektur (deteksi → data → — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang condition-based maintenance (CBM): arsitektur (deteksi → data →, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada condition-based maintenance (CBM): arsitektur (deteksi → data → bertumpu pada pakem kelompok ini: perawatan intrusif berlebih justru dapat memicu cacat baru. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal condition-based maintenance (CBM): arsitektur (deteksi → data → dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang condition-based maintenance (CBM): arsitektur (deteksi → data → diambil kasus yang memuat condition-based maintenance (CBM): arsitektur (deteksi → data →, lalu condition-based maintenance (CBM): arsitektur (deteksi → data → dikerjakan mengikuti pakem run-to-failure sah untuk mode tanpa konsekuensi serius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data condition-based maintenance (CBM): arsitektur (deteksi → data → dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga condition-based maintenance (CBM): arsitektur (deteksi → data → harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang condition-based maintenance (CBM): arsitektur (deteksi → data →. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait condition-based maintenance (CBM): arsitektur (deteksi → data →") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan condition-based maintenance (CBM): arsitektur (deteksi → data →") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait condition-based maintenance (CBM): arsitektur (deteksi → data →" sebagai bekal masuk; tanpa bekal itu, condition-based maintenance (CBM): arsitektur (deteksi → data → kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan condition-based maintenance (CBM): arsitektur (deteksi → data →", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang condition-based maintenance (CBM): arsitektur (deteksi → data → dengan pakem tujuh pertanyaan Moubray menuntun analisis RCM; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengidentifikasi titik putus organisasi.</p>
+  <h4>Poin bahasan</h4><p>Laporan PDF menumpuk di email tanpa kode WO CMMS.</p>
+  <h4>Definisi &amp; notasi</h4><p>0 WO terbit dari 6 alarm kuning -> berakhir macet total.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tetapkan satu pemilik alarm. (2) Wajibkan tenggat tegas di laporan. (3) Pantau WO overdue mingguan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Setelah loop CMMS ditutup, jumlah henti tak terencana turun 60% dalam 6 bulan tanpa ganti vendor. Latihan: akar masalah kegagalan kasus tersebut (kunci: tak ada integrasi ke WO/tindak lanjut).</p>
+  <h4>Batas Cakupan</h4><p>Terkait Bab 1C dan 5E.</p>
+  <h4>Keterkaitan</h4><p>Peringatan nyata di industri. Sumber: ISO 17359:2018, Klausul 4.</p>
   </details>
-
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan condition-based maintenance (CBM): arsitektur (deteksi → data →</h3></summary>
-
+  <summary><h3>D. Menghitung Penghematan Tahunan Ketiga Kasus</h3></summary>
+  <p><strong>Catatan:</strong> Rekap sederhana bukti finansial program CBM.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan condition-based maintenance (CBM): arsitektur (deteksi → data → secara tepat dalam rangkaian salah tafsir yang lazim tentang condition-based maintenance (CBM): arsitektur (deteksi → data →. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai condition-based maintenance (CBM): arsitektur (deteksi → data → — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan condition-based maintenance (CBM): arsitektur (deteksi → data → dalam salah tafsir yang lazim tentang condition-based maintenance (CBM): arsitektur (deteksi → data →</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dimensi hitung terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti condition-based maintenance (CBM): arsitektur (deteksi → data → sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Pembaca dikenalkan pada kosakata pokoknya — condition-based maintenance (CBM): arsitektur (deteksi → data → — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang condition-based maintenance (CBM): arsitektur (deteksi → data →, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur condition-based maintenance (CBM): arsitektur (deteksi → data → diringkas oleh pakem kelompok berikut: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi condition-based maintenance (CBM): arsitektur (deteksi → data → pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus condition-based maintenance (CBM): arsitektur (deteksi → data → dari awal sampai akhir: rumusan soal, penerapan pakem perawatan intrusif berlebih justru dapat memicu cacat baru pada condition-based maintenance (CBM): arsitektur (deteksi → data →, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data condition-based maintenance (CBM): arsitektur (deteksi → data → yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang condition-based maintenance (CBM): arsitektur (deteksi → data → dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang condition-based maintenance (CBM): arsitektur (deteksi → data →. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang condition-based maintenance (CBM): arsitektur (deteksi → data →") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam condition-based maintenance (CBM): arsitektur (deteksi → data →") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang condition-based maintenance (CBM): arsitektur (deteksi → data →" sebagai bekal masuk; tanpa bekal itu, condition-based maintenance (CBM): arsitektur (deteksi → data → kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam condition-based maintenance (CBM): arsitektur (deteksi → data →", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem tujuh pertanyaan Moubray menuntun analisis RCM; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil condition-based maintenance (CBM): arsitektur (deteksi → data → sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada condition-based maintenance (CBM): arsitektur (deteksi → data → rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang condition-based maintenance (CBM): arsitektur (deteksi → data →. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menyusun angka ROI satu halaman bagi manajemen.</p>
+  <h4>Poin bahasan</h4><p>Total rugi dicegah Rp 220 jt - biaya CBM Rp 50 jt = hemat bersih Rp 170 jt.</p>
+  <h4>Definisi &amp; notasi</h4><p>ROI = (170 / 50) x 100% = 340%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Rekap semua tangkapan dini 1 tahun. (2) Bandingkan biaya sensor/jasa. (3) Sajikan transparan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Rasio manfaat-biaya 4,4x memperkuat dukungan perluasan CBM ke lini kedua. Latihan: hitung BCR pada angka kasus tersebut (kunci: 220/50 = 4,4).</p>
+  <h4>Batas Cakupan</h4><p>Rumus ekonomi Buku 17.</p>
+  <h4>Keterkaitan</h4><p>Bukti nilai bisnis CBM. Sumber: Gulati (2020), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam condition-based maintenance (CBM): arsitektur (deteksi → data →</h3></summary>
-
+  <summary><h3>E. Ringkasan Pelajaran Utama</h3></summary>
+  <p><strong>Catatan:</strong> Tiga faktor penentu sukses loop tertutup CBM.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan condition-based maintenance (CBM): arsitektur (deteksi → data → secara tepat dalam rangkaian salah tafsir yang lazim tentang condition-based maintenance (CBM): arsitektur (deteksi → data →. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai condition-based maintenance (CBM): arsitektur (deteksi → data → — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam condition-based maintenance (CBM): arsitektur (deteksi → data → dalam salah tafsir yang lazim tentang condition-based maintenance (CBM): arsitektur (deteksi → data →</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; kerangka kerja terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah condition-based maintenance (CBM): arsitektur (deteksi → data →, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Istilah penyusunnya — condition-based maintenance (CBM): arsitektur (deteksi → data → — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang condition-based maintenance (CBM): arsitektur (deteksi → data →. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks condition-based maintenance (CBM): arsitektur (deteksi → data →.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada condition-based maintenance (CBM): arsitektur (deteksi → data →, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang condition-based maintenance (CBM): arsitektur (deteksi → data → yang memuat condition-based maintenance (CBM): arsitektur (deteksi → data →: diketahui dan ditanyakan ditulis lebih dulu, pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus diterapkan pada condition-based maintenance (CBM): arsitektur (deteksi → data → baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada condition-based maintenance (CBM): arsitektur (deteksi → data → diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada condition-based maintenance (CBM): arsitektur (deteksi → data →, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang condition-based maintenance (CBM): arsitektur (deteksi → data → dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan condition-based maintenance (CBM): arsitektur (deteksi → data →") dan subbab berikutnya ("Sintesis sementara mengenai condition-based maintenance (CBM): arsitektur (deteksi → data →") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan condition-based maintenance (CBM): arsitektur (deteksi → data →" sebagai bekal masuk; tanpa bekal itu, condition-based maintenance (CBM): arsitektur (deteksi → data → kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai condition-based maintenance (CBM): arsitektur (deteksi → data →", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem run-to-failure sah untuk mode tanpa konsekuensi serius dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Merangkum inti dari ketiga studi kasus.</p>
+  <h4>Poin bahasan</h4><p>1) Pemilik jelas, 2) SLA cepat, 3) Verifikasi wajib pasca aksi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tanpa verifikasi, perbaikan belum selesai.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tunjuk pemilik alarm. (2) Kunci tenggat sesuai P-F. (3) Tutup dengan ukur ulang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Disiplin tiga hal ini lebih menentukan sukses daripada harga alat ukur. Latihan: 3 faktor penentu sukses loop CBM (kunci: pemilik jelas, SLA cepat, verifikasi wajib).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 8.</p>
+  <h4>Keterkaitan</h4><p>Transisi ke Bab 9-18. Sumber: ISO 17359:2018.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai condition-based maintenance (CBM): arsitektur (deteksi → data →</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan condition-based maintenance (CBM): arsitektur (deteksi → data → secara tepat dalam rangkaian salah tafsir yang lazim tentang condition-based maintenance (CBM): arsitektur (deteksi → data →. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok condition-based maintenance (CBM): arsitektur (deteksi → data → tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai condition-based maintenance (CBM): arsitektur (deteksi → data → dalam salah tafsir yang lazim tentang condition-based maintenance (CBM): arsitektur (deteksi → data →</li>
-    <li>Kerangka: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; kerangka kerja terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah condition-based maintenance (CBM): arsitektur (deteksi → data →, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Istilah penyusunnya — condition-based maintenance (CBM): arsitektur (deteksi → data → — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang condition-based maintenance (CBM): arsitektur (deteksi → data →. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks condition-based maintenance (CBM): arsitektur (deteksi → data →.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada condition-based maintenance (CBM): arsitektur (deteksi → data →, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang condition-based maintenance (CBM): arsitektur (deteksi → data → yang memuat condition-based maintenance (CBM): arsitektur (deteksi → data →: diketahui dan ditanyakan ditulis lebih dulu, pakem run-to-failure sah untuk mode tanpa konsekuensi serius diterapkan pada condition-based maintenance (CBM): arsitektur (deteksi → data → baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada condition-based maintenance (CBM): arsitektur (deteksi → data → diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada condition-based maintenance (CBM): arsitektur (deteksi → data →, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang condition-based maintenance (CBM): arsitektur (deteksi → data →. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam condition-based maintenance (CBM): arsitektur (deteksi → data →") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam condition-based maintenance (CBM): arsitektur (deteksi → data →" sebagai bekal masuk; tanpa bekal itu, condition-based maintenance (CBM): arsitektur (deteksi → data → kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang condition-based maintenance (CBM): arsitektur (deteksi → data → untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang penentuan trigger level dan alarm". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 9: Sejarah perkembangan pemahaman tentang penentuan trigger level dan alarm</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Perawatan Berbasis Kondisi: Menutup Loop dengan PDM" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui pengertian penentuan trigger level dan alarm dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar penentuan trigger level dan alarm; Mekanisme penentuan trigger level dan alarm langkah demi langkah; Batas keabsahan dan kegagalan model penentuan trigger level dan alarm. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang penentuan trigger level dan alarm sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 9: Pemantauan Online vs Rute Portabel</h2></summary>
+<p><strong>Catatan:</strong> Memilih metode akuisisi data yang sepadan dengan risiko dan P-F.</p>
   <details>
-  <summary><h3>A. Pengertian penentuan trigger level dan alarm dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Karakteristik Rute Portabel Berkala</h3></summary>
+  <p><strong>Catatan:</strong> Biaya awal rendah, fleksibel banyak mesin, butuh tenaga ukur.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penentuan trigger level dan alarm secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang penentuan trigger level dan alarm. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penentuan trigger level tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian penentuan trigger level dalam sejarah perkembangan pemahaman tentang penentuan trigger level dan alarm</li>
-    <li>Pokok alarm pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; kerangka kerja terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penentuan trigger level dan alarm dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tujuh pertanyaan Moubray menuntun analisis RCM. Pembaca dikenalkan pada kosakata pokoknya — penentuan trigger level; alarm — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang penentuan trigger level dan alarm, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penentuan trigger level dan alarm bertumpu pada pakem kelompok ini: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penentuan trigger level dan alarm dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang penentuan trigger level dan alarm diambil kasus yang memuat penentuan trigger level, lalu penentuan trigger level dan alarm dikerjakan mengikuti pakem RCM mulai dari fungsi, bukan dari komponen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penentuan trigger level dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penentuan trigger level dan alarm harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang penentuan trigger level dan alarm. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar penentuan trigger level dan alarm") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penentuan trigger level dan alarm meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang penentuan trigger level dan alarm. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar penentuan trigger level dan alarm", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang penentuan trigger level dan alarm dengan pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menilai kecocokan rute bulanan/triwulanan.</p>
+  <h4>Poin bahasan</h4><p>Ideal untuk P-F panjang (>= 1-2 bulan) dan aset Tier 2.</p>
+  <h4>Definisi &amp; notasi</h4><p>Satu alat portabel dapat melayani puluhan hingga ratusan mesin.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Susun rute geografis agar hemat jalan. (2) Tetapkan jadwal tetap. (3) Sinkronkan data ke sistem.</p>
+  <h4>Contoh &amp; latihan</h4><p>Rute portabel melayani 60 pompa dengan biaya jauh lebih rendah dari sensor permanen. Latihan: syarat P-F agar rute bulanan aman (kunci: P-F minimal >= 2 bulan).</p>
+  <h4>Batas Cakupan</h4><p>Sesuai prinsip Bab 1B.</p>
+  <h4>Keterkaitan</h4><p>Opsi paling umum tahap awal. Sumber: ISO 17359:2018, Klausul 6.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar penentuan trigger level dan alarm</h3></summary>
-
+  <summary><h3>B. Karakteristik Sensor Online Permanen</h3></summary>
+  <p><strong>Catatan:</strong> Pengukuran kontinu, cocok untuk aset bahaya, sulit diakses, atau P-F pendek.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penentuan trigger level dan alarm secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang penentuan trigger level dan alarm. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penentuan trigger level dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang penentuan trigger level dan alarm</li>
-    <li>Pokok hubungan dasar penentuan trigger level pada subbab ini</li>
-    <li>Pokok alarm pada subbab ini</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; dimensi hitung terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penentuan trigger level dan alarm sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Istilah penyusunnya — penentuan trigger level; alarm — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang penentuan trigger level dan alarm. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penentuan trigger level dan alarm diringkas oleh pakem kelompok berikut: tujuh pertanyaan Moubray menuntun analisis RCM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penentuan trigger level dan alarm pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penentuan trigger level dari awal sampai akhir: rumusan soal, penerapan pakem RCM mulai dari fungsi, bukan dari komponen pada penentuan trigger level dan alarm, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penentuan trigger level yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penentuan trigger level dan alarm dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang penentuan trigger level dan alarm. Ruang subbab sebelumnya ("Pengertian penentuan trigger level dan alarm dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme penentuan trigger level dan alarm langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian penentuan trigger level dan alarm dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, penentuan trigger level dan alarm kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme penentuan trigger level dan alarm langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem perawatan intrusif berlebih justru dapat memicu cacat baru; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penentuan trigger level dan alarm sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada penentuan trigger level dan alarm rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang penentuan trigger level dan alarm. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tujuh pertanyaan Moubray menuntun analisis RCM, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menentukan kapan sensor permanen layak dibeli.</p>
+  <h4>Poin bahasan</h4><p>Biaya awal tinggi; tangkap lonjakan mendadak tanpa risiko paparan teknisi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ideal untuk turbin, kompresor utama, dan aset tertutup.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Hitung downtime per jam aset. (2) Cek risiko akses K3. (3) Pastikan infrastruktur data dan alarm siap.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor di atas menara tinggi 20 m sangat tepat memakai sensor nirkabel kontinu demi keselamatan kru. Latihan: 2 alasan utama memilih sensor online (kunci: P-F sangat pendek/akses bahaya K3).</p>
+  <h4>Batas Cakupan</h4><p>Teknologi IIoT di luar cakupan rinci.</p>
+  <h4>Keterkaitan</h4><p>Efisiensi investasi sensor. Sumber: Gulati (2020), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>C. Mekanisme penentuan trigger level dan alarm langkah demi langkah</h3></summary>
-
+  <summary><h3>C. Pendekatan Hibrida (Portabel + Online Terpilih)</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan keunggulan biaya rendah dan perlindungan aset kritis.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penentuan trigger level dan alarm secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang penentuan trigger level dan alarm. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penentuan trigger level — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme penentuan trigger level dalam sejarah perkembangan pemahaman tentang penentuan trigger level dan alarm</li>
-    <li>Pokok alarm langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; kerangka kerja terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penentuan trigger level dan alarm dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tujuh pertanyaan Moubray menuntun analisis RCM. Pembaca dikenalkan pada kosakata pokoknya — penentuan trigger level; alarm — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang penentuan trigger level dan alarm, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penentuan trigger level dan alarm bertumpu pada pakem kelompok ini: RCM mulai dari fungsi, bukan dari komponen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penentuan trigger level dan alarm dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang penentuan trigger level dan alarm diambil kasus yang memuat penentuan trigger level, lalu penentuan trigger level dan alarm dikerjakan mengikuti pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penentuan trigger level dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penentuan trigger level dan alarm harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang penentuan trigger level dan alarm. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar penentuan trigger level dan alarm") dan subbab berikutnya ("Batas keabsahan dan kegagalan model penentuan trigger level dan alarm") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar penentuan trigger level dan alarm" sebagai bekal masuk; tanpa bekal itu, penentuan trigger level dan alarm kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model penentuan trigger level dan alarm", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang penentuan trigger level dan alarm dengan pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada penentuan trigger level dan alarm, kekeliruan khas pembaca adalah tertukar antara penentuan trigger level dan alarm, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mendesain portofolio pemantauan pabrik yang seimbang.</p>
+  <h4>Poin bahasan</h4><p>10-20% aset sangat kritis pakai online; sisanya rute portabel.</p>
+  <h4>Definisi &amp; notasi</h4><p>Fokuskan dana online pada aset bottleneck tunggal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Petakan aset Tier 1A (online) dan Tier 1B (portabel). (2) Evaluasi ulang tahunan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pendekatan hibrida menghemat biaya modal hingga 60% dibanding memasang online di seluruh pabrik. Latihan: aset yang masuk prioritas online (kunci: bottleneck kritis tanpa cadangan).</p>
+  <h4>Batas Cakupan</h4><p>Optimalisasi anggaran CBM.</p>
+  <h4>Keterkaitan</h4><p>Standar praktik industri modern. Sumber: ISO 17359:2018, Klausul 5.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model penentuan trigger level dan alarm</h3></summary>
-
+  <summary><h3>D. Mengelola Volume Data Berlebih dari Sensor Online</h3></summary>
+  <p><strong>Catatan:</strong> Menghindari tenggelam dalam jutaan titik data tanpa keputusan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penentuan trigger level dan alarm secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang penentuan trigger level dan alarm. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penentuan trigger level — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sejarah perkembangan pemahaman tentang penentuan trigger level dan alarm</li>
-    <li>Pokok kegagalan model penentuan trigger level pada subbab ini</li>
-    <li>Pokok alarm pada subbab ini</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; kerangka kerja terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penentuan trigger level dan alarm sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: perawatan intrusif berlebih justru dapat memicu cacat baru. Istilah penyusunnya — penentuan trigger level; alarm — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang penentuan trigger level dan alarm. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penentuan trigger level dan alarm diringkas oleh pakem kelompok berikut: run-to-failure sah untuk mode tanpa konsekuensi serius. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penentuan trigger level dan alarm pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penentuan trigger level dari awal sampai akhir: rumusan soal, penerapan pakem RCM mulai dari fungsi, bukan dari komponen pada penentuan trigger level dan alarm, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penentuan trigger level yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penentuan trigger level dan alarm dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang penentuan trigger level dan alarm. Ruang subbab sebelumnya ("Mekanisme penentuan trigger level dan alarm langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait penentuan trigger level dan alarm") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme penentuan trigger level dan alarm langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, penentuan trigger level dan alarm kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait penentuan trigger level dan alarm", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penentuan trigger level dan alarm sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menetapkan ringkasan otomatis harian dan filter alarm.</p>
+  <h4>Poin bahasan</h4><p>Pantau pengecualian (exception reporting) bukan seluruh grafik normal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tinjau hanya aset yang melewati Alert/Alarm.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Atur laporan pengecualian otomatis. (2) Simpan data tren jangka panjang. (3) Hapus alarm duplikat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Satu ringkasan exception tiap pagi cukup 5 menit dibaca ketimbang membuka 200 grafik hijau. Latihan: arti exception reporting (kunci: hanya menampilkan aset menyimpang/bermasalah).</p>
+  <h4>Batas Cakupan</h4><p>Arsitektur big data di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Menjaga fokus tim keandalan. Sumber: Gulati (2020), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait penentuan trigger level dan alarm</h3></summary>
-
+  <summary><h3>E. Daftar Periksa Pemilihan Online vs Portabel</h3></summary>
+  <p><strong>Catatan:</strong> Lima pertanyaan cepat menentukan metode akuisisi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penentuan trigger level dan alarm secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang penentuan trigger level dan alarm. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penentuan trigger level — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait penentuan trigger level dalam sejarah perkembangan pemahaman tentang penentuan trigger level dan alarm</li>
-    <li>Pokok alarm pada subbab ini</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; kerangka kerja terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penentuan trigger level dan alarm sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: RCM mulai dari fungsi, bukan dari komponen. Istilah penyusunnya — penentuan trigger level; alarm — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang penentuan trigger level dan alarm. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penentuan trigger level dan alarm diringkas oleh pakem kelompok berikut: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penentuan trigger level dan alarm pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penentuan trigger level dari awal sampai akhir: rumusan soal, penerapan pakem tujuh pertanyaan Moubray menuntun analisis RCM pada penentuan trigger level dan alarm, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penentuan trigger level yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penentuan trigger level dan alarm dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang penentuan trigger level dan alarm. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model penentuan trigger level dan alarm") dan subbab berikutnya ("Sintesis sementara mengenai penentuan trigger level dan alarm") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model penentuan trigger level dan alarm" sebagai bekal masuk; tanpa bekal itu, penentuan trigger level dan alarm kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai penentuan trigger level dan alarm", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem run-to-failure sah untuk mode tanpa konsekuensi serius; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penentuan trigger level dan alarm sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Keputusan objektif saat pengadaan alat baru.</p>
+  <h4>Poin bahasan</h4><p>P-F pendek? Akses bahaya? Downtime tinggi? Beban berubah cepat? Budget tersedia?</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika >= 2 jawaban ya pada 3 poin awal, pertimbangkan online.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Nilai kelima poin. (2) Bandingkan biaya tahunan total. (3) Putuskan per aset.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pompa air bersih lantai dasar ber-P-F 4 bulan cukup dipantau rute portabel bulanan. Latihan: sebutkan 2 faktor pembenaran biaya sensor online (kunci: downtime tinggi dan akses bahaya).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 9.</p>
+  <h4>Keterkaitan</h4><p>Persiapan masuk Bab 10-18. Sumber: ISO 17359:2018.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai penentuan trigger level dan alarm</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penentuan trigger level dan alarm secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang penentuan trigger level dan alarm. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penentuan trigger level — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai penentuan trigger level dalam sejarah perkembangan pemahaman tentang penentuan trigger level dan alarm</li>
-    <li>Pokok alarm pada subbab ini</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; dimensi hitung terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penentuan trigger level dan alarm dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tujuh pertanyaan Moubray menuntun analisis RCM. Unsur istilah yang menyusunnya (penentuan trigger level; alarm) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang penentuan trigger level dan alarm umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penentuan trigger level dan alarm bertumpu pada pakem kelompok ini: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penentuan trigger level dan alarm dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang penentuan trigger level dan alarm diambil kasus yang memuat penentuan trigger level, lalu penentuan trigger level dan alarm dikerjakan mengikuti pakem run-to-failure sah untuk mode tanpa konsekuensi serius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penentuan trigger level dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penentuan trigger level dan alarm harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang penentuan trigger level dan alarm dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait penentuan trigger level dan alarm") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait penentuan trigger level dan alarm" sebagai bekal masuk; tanpa bekal itu, penentuan trigger level dan alarm kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang penentuan trigger level dan alarm untuk dipakai pada bab berikutnya, "Bukti dan data mengenai condition-based maintenance (CBM): arsitektur (deteksi → data →". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang penentuan trigger level dan alarm dengan pakem perawatan intrusif berlebih justru dapat memicu cacat baru; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 10: Bukti dan data mengenai condition-based maintenance (CBM): arsitektur (deteksi → data →</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Perawatan Berbasis Kondisi: Menutup Loop dengan PDM" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui penerapan condition-based maintenance (CBM): arsitektur (deteksi → data → pada kasus nyata; Batas keabsahan dan kegagalan model condition-based maintenance (CBM): arsitektur (deteksi → data →; Salah tafsir yang lazim mengenai condition-based maintenance (CBM): arsitektur (deteksi → data →; Sejarah singkat pemahaman tentang condition-based maintenance (CBM): arsitektur (deteksi → data →. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai condition-based maintenance (CBM): arsitektur (deteksi → data → sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 10: Tata Kelola, Peran, dan KPI Loop CBM</h2></summary>
+<p><strong>Catatan:</strong> Memastikan setiap peran memahami tanggung jawab agar loop tidak putus.</p>
   <details>
-  <summary><h3>A. Penerapan condition-based maintenance (CBM): arsitektur (deteksi → data → pada kasus nyata</h3></summary>
-
+  <summary><h3>A. Matriks Peran RACI Loop CBM</h3></summary>
+  <p><strong>Catatan:</strong> Pembagian jelas analis, planner, supervisor, dan operasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan condition-based maintenance (CBM): arsitektur (deteksi → data → secara tepat dalam rangkaian bukti dan data mengenai condition-based maintenance (CBM): arsitektur (deteksi → data →. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai condition-based maintenance (CBM): arsitektur (deteksi → data → — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan condition-based maintenance (CBM): arsitektur (deteksi → data → pada kasus nyata dalam bukti dan data mengenai condition-based maintenance (CBM): arsitektur (deteksi → data →</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; dimensi hitung terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti condition-based maintenance (CBM): arsitektur (deteksi → data → sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Unsur istilah yang menyusunnya (condition-based maintenance (CBM): arsitektur (deteksi → data →) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai condition-based maintenance (CBM): arsitektur (deteksi → data → umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur condition-based maintenance (CBM): arsitektur (deteksi → data → diringkas oleh pakem kelompok berikut: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi condition-based maintenance (CBM): arsitektur (deteksi → data → pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus condition-based maintenance (CBM): arsitektur (deteksi → data → dari awal sampai akhir: rumusan soal, penerapan pakem run-to-failure sah untuk mode tanpa konsekuensi serius pada condition-based maintenance (CBM): arsitektur (deteksi → data →, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data condition-based maintenance (CBM): arsitektur (deteksi → data → yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang condition-based maintenance (CBM): arsitektur (deteksi → data → dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai condition-based maintenance (CBM): arsitektur (deteksi → data →. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model condition-based maintenance (CBM): arsitektur (deteksi → data →") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, condition-based maintenance (CBM): arsitektur (deteksi → data → meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai condition-based maintenance (CBM): arsitektur (deteksi → data →. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model condition-based maintenance (CBM): arsitektur (deteksi → data →", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem RCM mulai dari fungsi, bukan dari komponen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil condition-based maintenance (CBM): arsitektur (deteksi → data → sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada condition-based maintenance (CBM): arsitektur (deteksi → data → rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai condition-based maintenance (CBM): arsitektur (deteksi → data →. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menghindari tumpang tindih atau lempar tanggung jawab.</p>
+  <h4>Poin bahasan</h4><p>Analis (deteksi/diagnosa), Planner (WO/kit), Supervisor (eksekusi), Operasi (akses).</p>
+  <h4>Definisi &amp; notasi</h4><p>Tepat 1 pihak Accountable (A) di tiap tahap.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Petakan 7 tahap CBM. (2) Tetapkan 1 pemilik A per tahap. (3) Sosialisasikan ke semua shift.</p>
+  <h4>Contoh &amp; latihan</h4><p>Menetapkan Planner sebagai pemilik tunggal perubahan alarm menjadi WO RTS menghilangkan kasus alarm terlantar. Latihan: peran utama analis dalam matriks RACI (kunci: deteksi, analisis, dan verifikasi).</p>
+  <h4>Batas Cakupan</h4><p>Organisasi aset penuh di Manajemen Aset.</p>
+  <h4>Keterkaitan</h4><p>Disiplin operasional tim. Sumber: Gulati (2020), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model condition-based maintenance (CBM): arsitektur (deteksi → data →</h3></summary>
-
+  <summary><h3>B. Empat KPI Sederhana Kesehatan Loop CBM</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur efektivitas sistem tanpa tumpukan metrik rumit.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan condition-based maintenance (CBM): arsitektur (deteksi → data → secara tepat dalam rangkaian bukti dan data mengenai condition-based maintenance (CBM): arsitektur (deteksi → data →. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil condition-based maintenance (CBM): arsitektur (deteksi → data → dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam bukti dan data mengenai condition-based maintenance (CBM): arsitektur (deteksi → data →</li>
-    <li>Pokok kegagalan model condition-based maintenance (CBM): arsitektur (deteksi → data → pada subbab ini</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; dimensi hitung terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti condition-based maintenance (CBM): arsitektur (deteksi → data → sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Istilah penyusunnya — condition-based maintenance (CBM): arsitektur (deteksi → data → — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai condition-based maintenance (CBM): arsitektur (deteksi → data →. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur condition-based maintenance (CBM): arsitektur (deteksi → data → diringkas oleh pakem kelompok berikut: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi condition-based maintenance (CBM): arsitektur (deteksi → data → pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus condition-based maintenance (CBM): arsitektur (deteksi → data → dari awal sampai akhir: rumusan soal, penerapan pakem tujuh pertanyaan Moubray menuntun analisis RCM pada condition-based maintenance (CBM): arsitektur (deteksi → data →, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data condition-based maintenance (CBM): arsitektur (deteksi → data → yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang condition-based maintenance (CBM): arsitektur (deteksi → data → dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai condition-based maintenance (CBM): arsitektur (deteksi → data → dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan condition-based maintenance (CBM): arsitektur (deteksi → data → pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai condition-based maintenance (CBM): arsitektur (deteksi → data →") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan condition-based maintenance (CBM): arsitektur (deteksi → data → pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, condition-based maintenance (CBM): arsitektur (deteksi → data → kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai condition-based maintenance (CBM): arsitektur (deteksi → data →", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem run-to-failure sah untuk mode tanpa konsekuensi serius; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil condition-based maintenance (CBM): arsitektur (deteksi → data → sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memantau kinerja bulanan di papan manajemen.</p>
+  <h4>Poin bahasan</h4><p>1) % Kepatuhan rute, 2) % Penutupan WO tepat waktu, 3) Akurasi diagnosis, 4) Jumlah tangkapan dini.</p>
+  <h4>Definisi &amp; notasi</h4><p>Target awal: rute >=95%, penutupan >=90%, akurasi >=80%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Hitung keempat KPI tiap akhir bulan. (2) Cari angka terlemah. (3) Fokuskan 1 perbaikan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kepatuhan rute 98% namun penutupan WO 50% langsung mengungkap masalah bukan di alat ukur melainkan di eksekusi. Latihan: indikator bukti loop benar-benar ditutup (kunci: % penutupan WO tepat waktu).</p>
+  <h4>Batas Cakupan</h4><p>Pelaporan KPI jadwal lengkap di Buku 25.</p>
+  <h4>Keterkaitan</h4><p>Pengendali mutu program CBM. Sumber: ISO 17359:2018, Klausul 8.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai condition-based maintenance (CBM): arsitektur (deteksi → data →</h3></summary>
-
+  <summary><h3>C. Rapat Tinjauan CBM Singkat Bulanan</h3></summary>
+  <p><strong>Catatan:</strong> Agenda 30 menit menyelaraskan seluruh temuan lintas fungsi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan condition-based maintenance (CBM): arsitektur (deteksi → data → secara tepat dalam rangkaian bukti dan data mengenai condition-based maintenance (CBM): arsitektur (deteksi → data →. Pada akhir subbab, pembaca sanggup membedakan condition-based maintenance (CBM): arsitektur (deteksi → data → dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai condition-based maintenance (CBM): arsitektur (deteksi → data →.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai condition-based maintenance (CBM): arsitektur (deteksi → data → dalam bukti dan data mengenai condition-based maintenance (CBM): arsitektur (deteksi → data →</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; dimensi hitung terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: condition-based maintenance (CBM): arsitektur (deteksi → data → dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — kurva P-F memberi jendela deteksi sebelum gagal fungsional. Istilah penyusunnya — condition-based maintenance (CBM): arsitektur (deteksi → data → — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai condition-based maintenance (CBM): arsitektur (deteksi → data →. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada condition-based maintenance (CBM): arsitektur (deteksi → data → bertumpu pada pakem kelompok ini: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal condition-based maintenance (CBM): arsitektur (deteksi → data → dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai condition-based maintenance (CBM): arsitektur (deteksi → data → diambil kasus yang memuat condition-based maintenance (CBM): arsitektur (deteksi → data →, lalu condition-based maintenance (CBM): arsitektur (deteksi → data → dikerjakan mengikuti pakem tujuh pertanyaan Moubray menuntun analisis RCM sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data condition-based maintenance (CBM): arsitektur (deteksi → data → dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga condition-based maintenance (CBM): arsitektur (deteksi → data → harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai condition-based maintenance (CBM): arsitektur (deteksi → data →. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model condition-based maintenance (CBM): arsitektur (deteksi → data →") dan subbab berikutnya ("Sejarah singkat pemahaman tentang condition-based maintenance (CBM): arsitektur (deteksi → data →") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model condition-based maintenance (CBM): arsitektur (deteksi → data →" sebagai bekal masuk; tanpa bekal itu, condition-based maintenance (CBM): arsitektur (deteksi → data → kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang condition-based maintenance (CBM): arsitektur (deteksi → data →", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai condition-based maintenance (CBM): arsitektur (deteksi → data → dengan pakem RCM mulai dari fungsi, bukan dari komponen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada condition-based maintenance (CBM): arsitektur (deteksi → data →, kekeliruan khas pembaca adalah tertukar antara condition-based maintenance (CBM): arsitektur (deteksi → data → dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memastikan proyek perbaikan besar mendapat dukungan jadwal.</p>
+  <h4>Poin bahasan</h4><p>Tinjau 4 KPI (5 mnt), bahas aset Merah/Kuning (15 mnt), verifikasi penghematan (10 mnt).</p>
+  <h4>Definisi &amp; notasi</h4><p>Peserta inti: analis, planner, supervisor, perwakilan operasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Bagikan tabel lampu lalu lintas H-1. (2) Kunci jadwal aset Merah. (3) Catat aksi tindak lanjut.</p>
+  <h4>Contoh &amp; latihan</h4><p>Rapat bulanan rutin menjaga perhatian manajemen pada pencegahan bukan hanya kebakaran harian. Latihan: bahan utama yang dibawa ke rapat bulanan CBM (kunci: status lampu aset dan KPI loop).</p>
+  <h4>Batas Cakupan</h4><p>Koordinasi mingguan di Buku 26.</p>
+  <h4>Keterkaitan</h4><p>Tata kelola ramping efektif. Sumber: Gulati (2020), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang condition-based maintenance (CBM): arsitektur (deteksi → data →</h3></summary>
-
+  <summary><h3>D. Pelatihan Dasar untuk Operator dan Teknisi</h3></summary>
+  <p><strong>Catatan:</strong> Melibatkan mata dan telinga lini depan sebagai sensor paling awal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan condition-based maintenance (CBM): arsitektur (deteksi → data → secara tepat dalam rangkaian bukti dan data mengenai condition-based maintenance (CBM): arsitektur (deteksi → data →. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok condition-based maintenance (CBM): arsitektur (deteksi → data → tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang condition-based maintenance (CBM): arsitektur (deteksi → data → dalam bukti dan data mengenai condition-based maintenance (CBM): arsitektur (deteksi → data →</li>
-    <li>Kerangka: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; kerangka kerja terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: condition-based maintenance (CBM): arsitektur (deteksi → data → dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — kurva P-F memberi jendela deteksi sebelum gagal fungsional. Istilah penyusunnya — condition-based maintenance (CBM): arsitektur (deteksi → data → — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai condition-based maintenance (CBM): arsitektur (deteksi → data →. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada condition-based maintenance (CBM): arsitektur (deteksi → data → bertumpu pada pakem kelompok ini: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal condition-based maintenance (CBM): arsitektur (deteksi → data → dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai condition-based maintenance (CBM): arsitektur (deteksi → data → diambil kasus yang memuat condition-based maintenance (CBM): arsitektur (deteksi → data →, lalu condition-based maintenance (CBM): arsitektur (deteksi → data → dikerjakan mengikuti pakem tujuh pertanyaan Moubray menuntun analisis RCM sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data condition-based maintenance (CBM): arsitektur (deteksi → data → dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga condition-based maintenance (CBM): arsitektur (deteksi → data → harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai condition-based maintenance (CBM): arsitektur (deteksi → data → dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai condition-based maintenance (CBM): arsitektur (deteksi → data →") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam condition-based maintenance (CBM): arsitektur (deteksi → data →") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai condition-based maintenance (CBM): arsitektur (deteksi → data →" sebagai bekal masuk; tanpa bekal itu, condition-based maintenance (CBM): arsitektur (deteksi → data → kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam condition-based maintenance (CBM): arsitektur (deteksi → data →", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai condition-based maintenance (CBM): arsitektur (deteksi → data → dengan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memperluas jangkauan deteksi di luar jadwal rute analis.</p>
+  <h4>Poin bahasan</h4><p>Operator mengenali bunyi aneh, bau hangus, rembesan oli, dan panas tak wajar.</p>
+  <h4>Definisi &amp; notasi</h4><p>Laporan operator masuk jalur Gatekeeper (Buku 26).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Ajari 4 tanda bahaya indera. (2) Sediakan cara lapor cepat. (3) Apresiasi laporan tepat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Operator yang cepat melapor bau gosong motor menyelamatkan lilitan stator sebelum terbakar penuh. Latihan: 4 tanda bahaya indera paling praktis bagi operator (kunci: bunyi, bau, panas, dan kebocoran/getar).</p>
+  <h4>Batas Cakupan</h4><p>Program TPM penuh di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Memperkuat jaring pengaman pabrik. Sumber: Gulati (2020), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam condition-based maintenance (CBM): arsitektur (deteksi → data →</h3></summary>
-
+  <summary><h3>E. Daftar Periksa Audit Tahunan Program CBM</h3></summary>
+  <p><strong>Catatan:</strong> Memeriksa apakah program makin matang atau stagnan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan condition-based maintenance (CBM): arsitektur (deteksi → data → secara tepat dalam rangkaian bukti dan data mengenai condition-based maintenance (CBM): arsitektur (deteksi → data →. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai condition-based maintenance (CBM): arsitektur (deteksi → data → — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam condition-based maintenance (CBM): arsitektur (deteksi → data → dalam bukti dan data mengenai condition-based maintenance (CBM): arsitektur (deteksi → data →</li>
-    <li>Kerangka: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; kerangka kerja terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: condition-based maintenance (CBM): arsitektur (deteksi → data → dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — kurva P-F memberi jendela deteksi sebelum gagal fungsional. Istilah penyusunnya — condition-based maintenance (CBM): arsitektur (deteksi → data → — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai condition-based maintenance (CBM): arsitektur (deteksi → data →. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada condition-based maintenance (CBM): arsitektur (deteksi → data → bertumpu pada pakem kelompok ini: perawatan intrusif berlebih justru dapat memicu cacat baru. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal condition-based maintenance (CBM): arsitektur (deteksi → data → dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai condition-based maintenance (CBM): arsitektur (deteksi → data → diambil kasus yang memuat condition-based maintenance (CBM): arsitektur (deteksi → data →, lalu condition-based maintenance (CBM): arsitektur (deteksi → data → dikerjakan mengikuti pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data condition-based maintenance (CBM): arsitektur (deteksi → data → dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga condition-based maintenance (CBM): arsitektur (deteksi → data → harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai condition-based maintenance (CBM): arsitektur (deteksi → data →. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang condition-based maintenance (CBM): arsitektur (deteksi → data →") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang condition-based maintenance (CBM): arsitektur (deteksi → data →" sebagai bekal masuk; tanpa bekal itu, condition-based maintenance (CBM): arsitektur (deteksi → data → kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai condition-based maintenance (CBM): arsitektur (deteksi → data → untuk dipakai pada bab berikutnya, "Model teoretis untuk integrasi output teknologi PDM (getaran, oli, termografi". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai condition-based maintenance (CBM): arsitektur (deteksi → data → dengan pakem tujuh pertanyaan Moubray menuntun analisis RCM; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Evaluasi jujur terhadap manfaat nyata dan disiplin.</p>
+  <h4>Poin bahasan</h4><p>Cek akurasi daftar aset, kalibrasi alat, SLA alarm, tingkat missed failure, dan ROI.</p>
+  <h4>Definisi &amp; notasi</h4><p>Targetkan peningkatan nyata tiap tahun.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Audit sendiri atau rekan lintas pabrik. (2) Identifikasi 2 celah terbesar. (3) Masukkan ke rencana tahunan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Menghapus aset non-kritis dari rute dan memindahkannya ke aset baru menjaga biaya tetap ramping. Latihan: indikator kegagalan yang wajib dievaluasi tajam saat audit (kunci: missed failure pada aset kritis).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 10.</p>
+  <h4>Keterkaitan</h4><p>Transisi ke Bab 11-18. Sumber: ISO 17359:2018, Klausul 8.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 11: Model teoretis untuk integrasi output teknologi PDM (getaran, oli, termografi</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Perawatan Berbasis Kondisi: Menutup Loop dengan PDM" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui besaran penentu dan hubungan dasar integrasi output teknologi PDM (getaran, oli, termografi; Bukti, data, dan contoh pendukung integrasi output teknologi PDM (getaran, oli, termografi; Salah tafsir yang lazim mengenai integrasi output teknologi PDM (getaran, oli, termografi; Pertanyaan terbuka terkait integrasi output teknologi PDM (getaran, oli, termografi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk integrasi output teknologi PDM (getaran, oli, termografi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 11: Kesalahan Umum dalam Eksekusi CBM</h2></summary>
+<p><strong>Catatan:</strong> Tujuh jebakan umum yang sering memadamkan program pemantauan kondisi.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar integrasi output teknologi PDM (getaran, oli, termografi</h3></summary>
-
+  <summary><h3>A. Membeli Sensor Mahal Tanpa Menentukan Mode Gagal</h3></summary>
+  <p><strong>Catatan:</strong> Teknologi tidak menjawab penyebab kerusakan nyata di pabrik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi output teknologi PDM (getaran, oli, termografi secara tepat dalam rangkaian model teoretis untuk integrasi output teknologi PDM (getaran, oli, termografi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil integrasi output teknologi PDM (getaran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam model teoretis untuk integrasi output teknologi PDM (getaran, oli, termografi</li>
-    <li>Pokok hubungan dasar integrasi output teknologi PDM (getaran pada subbab ini</li>
-    <li>Pokok termografi pada subbab ini</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; dimensi hitung terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: integrasi output teknologi PDM (getaran, oli, termografi dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — perawatan intrusif berlebih justru dapat memicu cacat baru. Unsur istilah yang menyusunnya (integrasi output teknologi PDM (getaran; termografi) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk integrasi output teknologi PDM (getaran, oli, termografi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada integrasi output teknologi PDM (getaran, oli, termografi bertumpu pada pakem kelompok ini: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal integrasi output teknologi PDM (getaran, oli, termografi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk integrasi output teknologi PDM (getaran, oli, termografi diambil kasus yang memuat integrasi output teknologi PDM (getaran, lalu integrasi output teknologi PDM (getaran, oli, termografi dikerjakan mengikuti pakem run-to-failure sah untuk mode tanpa konsekuensi serius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data integrasi output teknologi PDM (getaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga integrasi output teknologi PDM (getaran, oli, termografi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk integrasi output teknologi PDM (getaran, oli, termografi. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung integrasi output teknologi PDM (getaran, oli, termografi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, integrasi output teknologi PDM (getaran, oli, termografi meletakkan bekal bagi seluruh rangkaian model teoretis untuk integrasi output teknologi PDM (getaran, oli, termografi. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung integrasi output teknologi PDM (getaran, oli, termografi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan model teoretis untuk integrasi output teknologi PDM (getaran, oli, termografi dengan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada integrasi output teknologi PDM (getaran, oli, termografi, kekeliruan khas pembaca adalah tertukar antara integrasi output teknologi PDM (getaran dan termografi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mencegah pemborosan belanja modal alat.</p>
+  <h4>Poin bahasan</h4><p>Sensor canggih hanya berguna bila selaras dengan mode gagal dominan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Selalu mulai dari audit aset ISO 17359.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Petakan mode gagal. (2) Pilih teknik sesuai. (3) Uji coba kecil sebelum beli massal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Membeli kamera termografi mahal tidak akan mendeteksi spalling awal bantalan pelan. Latihan: urutan benar sebelum membeli sensor (kunci: tentukan aset kritis dan mode gagal dominan dulu).</p>
+  <h4>Batas Cakupan</h4><p>Koreksi Bab 1D dan 2B.</p>
+  <h4>Keterkaitan</h4><p>Disiplin investasi alat. Sumber: ISO 17359:2018, Klausul 6.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung integrasi output teknologi PDM (getaran, oli, termografi</h3></summary>
-
+  <summary><h3>B. Mengabaikan Alarm Kuning hingga Menjadi Merah</h3></summary>
+  <p><strong>Catatan:</strong> Menunda perbaikan dini sampai tidak ada waktu memesan part.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi output teknologi PDM (getaran, oli, termografi secara tepat dalam rangkaian model teoretis untuk integrasi output teknologi PDM (getaran, oli, termografi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil integrasi output teknologi PDM (getaran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam model teoretis untuk integrasi output teknologi PDM (getaran, oli, termografi</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung integrasi output teknologi PDM (getaran pada subbab ini</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; kerangka kerja terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: integrasi output teknologi PDM (getaran, oli, termografi dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — perawatan intrusif berlebih justru dapat memicu cacat baru. Istilah penyusunnya — integrasi output teknologi PDM (getaran; termografi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk integrasi output teknologi PDM (getaran, oli, termografi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada integrasi output teknologi PDM (getaran, oli, termografi bertumpu pada pakem kelompok ini: RCM mulai dari fungsi, bukan dari komponen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal integrasi output teknologi PDM (getaran, oli, termografi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk integrasi output teknologi PDM (getaran, oli, termografi diambil kasus yang memuat integrasi output teknologi PDM (getaran, lalu integrasi output teknologi PDM (getaran, oli, termografi dikerjakan mengikuti pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data integrasi output teknologi PDM (getaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga integrasi output teknologi PDM (getaran, oli, termografi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk integrasi output teknologi PDM (getaran, oli, termografi. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar integrasi output teknologi PDM (getaran, oli, termografi") dan subbab berikutnya ("Salah tafsir yang lazim mengenai integrasi output teknologi PDM (getaran, oli, termografi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar integrasi output teknologi PDM (getaran, oli, termografi" sebagai bekal masuk; tanpa bekal itu, integrasi output teknologi PDM (getaran, oli, termografi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai integrasi output teknologi PDM (getaran, oli, termografi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan model teoretis untuk integrasi output teknologi PDM (getaran, oli, termografi dengan pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memanfaatkan penuh nilai waktu P-F.</p>
+  <h4>Poin bahasan</h4><p>Tindakan pada Alert jauh lebih murah dan tenang dibanding darurat Merah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tenggat Alert wajib masuk rapat W+1/W+2.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Perlakukan Alert sebagai peluang rencana hemat. (2) Pesan suku cadang segera. (3) Jadwalkan aman.</p>
+  <h4>Contoh &amp; latihan</h4><p>Menunda bantalan Alert selama 2 bulan berakhir dengan macet tengah malam di akhir pekan. Latihan: keuntungan utama bertindak di tahap Alert (kunci: cukup waktu memesan part dan merencanakan jadwal tenang).</p>
+  <h4>Batas Cakupan</h4><p>Koreksi Bab 4C.</p>
+  <h4>Keterkaitan</h4><p>Menjaga nilai waktu P-F. Sumber: Gulati (2020), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai integrasi output teknologi PDM (getaran, oli, termografi</h3></summary>
-
+  <summary><h3>C. Tidak Pernah Mengukur Ulang Pasca Perbaikan</h3></summary>
+  <p><strong>Catatan:</strong> Menganggap mesin otomatis sehat begitu baut selesai dipasang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi output teknologi PDM (getaran, oli, termografi secara tepat dalam rangkaian model teoretis untuk integrasi output teknologi PDM (getaran, oli, termografi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil integrasi output teknologi PDM (getaran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai integrasi output teknologi PDM (getaran dalam model teoretis untuk integrasi output teknologi PDM (getaran, oli, termografi</li>
-    <li>Pokok termografi pada subbab ini</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dimensi hitung terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: integrasi output teknologi PDM (getaran, oli, termografi dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — perawatan intrusif berlebih justru dapat memicu cacat baru. Istilah penyusunnya — integrasi output teknologi PDM (getaran; termografi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk integrasi output teknologi PDM (getaran, oli, termografi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada integrasi output teknologi PDM (getaran, oli, termografi bertumpu pada pakem kelompok ini: tujuh pertanyaan Moubray menuntun analisis RCM. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal integrasi output teknologi PDM (getaran, oli, termografi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk integrasi output teknologi PDM (getaran, oli, termografi diambil kasus yang memuat integrasi output teknologi PDM (getaran, lalu integrasi output teknologi PDM (getaran, oli, termografi dikerjakan mengikuti pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data integrasi output teknologi PDM (getaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga integrasi output teknologi PDM (getaran, oli, termografi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk integrasi output teknologi PDM (getaran, oli, termografi. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung integrasi output teknologi PDM (getaran, oli, termografi") dan subbab berikutnya ("Pertanyaan terbuka terkait integrasi output teknologi PDM (getaran, oli, termografi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung integrasi output teknologi PDM (getaran, oli, termografi" sebagai bekal masuk; tanpa bekal itu, integrasi output teknologi PDM (getaran, oli, termografi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait integrasi output teknologi PDM (getaran, oli, termografi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan model teoretis untuk integrasi output teknologi PDM (getaran, oli, termografi dengan pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada integrasi output teknologi PDM (getaran, oli, termografi, kekeliruan khas pembaca adalah tertukar antara integrasi output teknologi PDM (getaran dan termografi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mewajibkan verifikasi penutupan loop.</p>
+  <h4>Poin bahasan</h4><p>Kesalahan perakitan baru sering lolos tanpa ukur ulang.</p>
+  <h4>Definisi &amp; notasi</h4><p>Lampirkan nilai verifikasi sebelum status CLOSE.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Ukur ulang begitu stabil. (2) Bandingkan baseline. (3) Koreksi bila belum hijau.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pengukuran ulang mengungkap baut pondasi motor kendor pasca-overhaul. Latihan: status yang dilarang sebelum verifikasi hijau (kunci: CLOSE).</p>
+  <h4>Batas Cakupan</h4><p>Koreksi Bab 6A.</p>
+  <h4>Keterkaitan</h4><p>Mencegah gagal ulang dini. Sumber: ISO 17359:2018, Klausul 8.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait integrasi output teknologi PDM (getaran, oli, termografi</h3></summary>
-
+  <summary><h3>D. Membandingkan Pengukuran pada Beban Berbeda</h3></summary>
+  <p><strong>Catatan:</strong> Menarik kesimpulan tren dari data pompa kosong vs penuh.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi output teknologi PDM (getaran, oli, termografi secara tepat dalam rangkaian model teoretis untuk integrasi output teknologi PDM (getaran, oli, termografi. Pada akhir subbab, pembaca sanggup membedakan integrasi output teknologi PDM (getaran dari termografi dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk integrasi output teknologi PDM (getaran, oli, termografi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait integrasi output teknologi PDM (getaran dalam model teoretis untuk integrasi output teknologi PDM (getaran, oli, termografi</li>
-    <li>Pokok termografi pada subbab ini</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dimensi hitung terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: integrasi output teknologi PDM (getaran, oli, termografi dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Istilah penyusunnya — integrasi output teknologi PDM (getaran; termografi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk integrasi output teknologi PDM (getaran, oli, termografi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada integrasi output teknologi PDM (getaran, oli, termografi bertumpu pada pakem kelompok ini: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal integrasi output teknologi PDM (getaran, oli, termografi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk integrasi output teknologi PDM (getaran, oli, termografi diambil kasus yang memuat integrasi output teknologi PDM (getaran, lalu integrasi output teknologi PDM (getaran, oli, termografi dikerjakan mengikuti pakem run-to-failure sah untuk mode tanpa konsekuensi serius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data integrasi output teknologi PDM (getaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga integrasi output teknologi PDM (getaran, oli, termografi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk integrasi output teknologi PDM (getaran, oli, termografi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai integrasi output teknologi PDM (getaran, oli, termografi") dan subbab berikutnya ("Sejarah singkat pemahaman tentang integrasi output teknologi PDM (getaran, oli, termografi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai integrasi output teknologi PDM (getaran, oli, termografi" sebagai bekal masuk; tanpa bekal itu, integrasi output teknologi PDM (getaran, oli, termografi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang integrasi output teknologi PDM (getaran, oli, termografi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan model teoretis untuk integrasi output teknologi PDM (getaran, oli, termografi dengan pakem tujuh pertanyaan Moubray menuntun analisis RCM; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menjaga konsistensi kondisi operasi pengukuran.</p>
+  <h4>Poin bahasan</h4><p>Catat rpm dan beban di tiap pengambilan data.</p>
+  <h4>Definisi &amp; notasi</h4><p>Saring data anomali beban sebelum analisis.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tetapkan beban standar. (2) Tandai kondisi tidak normal. (3) Ambil ulang bila perlu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tren palsu akibat beban turun memicu keputusan salah mencabut sensor. Latihan: data wajib selain nilai getaran/suhu (kunci: kondisi beban dan putaran mesin).</p>
+  <h4>Batas Cakupan</h4><p>Koreksi Bab 2D.</p>
+  <h4>Keterkaitan</h4><p>Keandalan tren data. Sumber: ISO 17359:2018, Klausul 6.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang integrasi output teknologi PDM (getaran, oli, termografi</h3></summary>
-
+  <summary><h3>E. Laporan Vendor Berhenti di Kotak Masuk Email</h3></summary>
+  <p><strong>Catatan:</strong> Tak ada jembatan resmi ke planner dan CMMS.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi output teknologi PDM (getaran, oli, termografi secara tepat dalam rangkaian model teoretis untuk integrasi output teknologi PDM (getaran, oli, termografi. Pada akhir subbab, pembaca sanggup membedakan integrasi output teknologi PDM (getaran dari termografi dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk integrasi output teknologi PDM (getaran, oli, termografi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang integrasi output teknologi PDM (getaran dalam model teoretis untuk integrasi output teknologi PDM (getaran, oli, termografi</li>
-    <li>Pokok termografi pada subbab ini</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; kerangka kerja terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: integrasi output teknologi PDM (getaran, oli, termografi dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Unsur istilah yang menyusunnya (integrasi output teknologi PDM (getaran; termografi) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk integrasi output teknologi PDM (getaran, oli, termografi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada integrasi output teknologi PDM (getaran, oli, termografi bertumpu pada pakem kelompok ini: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal integrasi output teknologi PDM (getaran, oli, termografi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk integrasi output teknologi PDM (getaran, oli, termografi diambil kasus yang memuat integrasi output teknologi PDM (getaran, lalu integrasi output teknologi PDM (getaran, oli, termografi dikerjakan mengikuti pakem run-to-failure sah untuk mode tanpa konsekuensi serius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data integrasi output teknologi PDM (getaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga integrasi output teknologi PDM (getaran, oli, termografi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk integrasi output teknologi PDM (getaran, oli, termografi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait integrasi output teknologi PDM (getaran, oli, termografi") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam integrasi output teknologi PDM (getaran, oli, termografi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait integrasi output teknologi PDM (getaran, oli, termografi" sebagai bekal masuk; tanpa bekal itu, integrasi output teknologi PDM (getaran, oli, termografi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam integrasi output teknologi PDM (getaran, oli, termografi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan model teoretis untuk integrasi output teknologi PDM (getaran, oli, termografi dengan pakem RCM mulai dari fungsi, bukan dari komponen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memastikan semua temuan masuk satu antrian kerja.</p>
+  <h4>Poin bahasan</h4><p>Terbitkan kode WO CBM untuk setiap alarm valid.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tinjau daftar WO CBM tiap rapat mingguan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Arahkan seluruh laporan ke satu pintu. (2) Input WO segera. (3) Lacak sampai tutup.</p>
+  <h4>Contoh &amp; latihan</h4><p>Satu aturan sederhana 'semua alarm valid wajib punya nomor WO' langsung mengubah budaya pabrik. Latihan: tempat resmi menyimpan tindak lanjut alarm (kunci: WO berkode CBM di CMMS).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 11.</p>
+  <h4>Keterkaitan</h4><p>Koreksi Bab 1C dan 5A. Sumber: Gulati (2020), Bab 6.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam integrasi output teknologi PDM (getaran, oli, termografi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan integrasi output teknologi PDM (getaran, oli, termografi secara tepat dalam rangkaian model teoretis untuk integrasi output teknologi PDM (getaran, oli, termografi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai integrasi output teknologi PDM (getaran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam integrasi output teknologi PDM (getaran dalam model teoretis untuk integrasi output teknologi PDM (getaran, oli, termografi</li>
-    <li>Pokok termografi pada subbab ini</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; dimensi hitung terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: integrasi output teknologi PDM (getaran, oli, termografi dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — perawatan intrusif berlebih justru dapat memicu cacat baru. Unsur istilah yang menyusunnya (integrasi output teknologi PDM (getaran; termografi) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk integrasi output teknologi PDM (getaran, oli, termografi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada integrasi output teknologi PDM (getaran, oli, termografi bertumpu pada pakem kelompok ini: RCM mulai dari fungsi, bukan dari komponen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal integrasi output teknologi PDM (getaran, oli, termografi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk integrasi output teknologi PDM (getaran, oli, termografi diambil kasus yang memuat integrasi output teknologi PDM (getaran, lalu integrasi output teknologi PDM (getaran, oli, termografi dikerjakan mengikuti pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data integrasi output teknologi PDM (getaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga integrasi output teknologi PDM (getaran, oli, termografi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk integrasi output teknologi PDM (getaran, oli, termografi. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang integrasi output teknologi PDM (getaran, oli, termografi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang integrasi output teknologi PDM (getaran, oli, termografi" sebagai bekal masuk; tanpa bekal itu, integrasi output teknologi PDM (getaran, oli, termografi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk integrasi output teknologi PDM (getaran, oli, termografi untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada condition-based maintenance (CBM): arsitektur (deteksi → data →". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan model teoretis untuk integrasi output teknologi PDM (getaran, oli, termografi dengan pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 12: Parameter penentu dan sensitivitasnya pada condition-based maintenance (CBM): arsitektur (deteksi → data →</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Perawatan Berbasis Kondisi: Menutup Loop dengan PDM" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui pengertian condition-based maintenance (CBM): arsitektur (deteksi → data → dan kedudukannya dalam bab ini; Mekanisme condition-based maintenance (CBM): arsitektur (deteksi → data → langkah demi langkah; Bukti, data, dan contoh pendukung condition-based maintenance (CBM): arsitektur (deteksi → data →; Penerapan condition-based maintenance (CBM): arsitektur (deteksi → data → pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada condition-based maintenance (CBM): arsitektur (deteksi → data → sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 12: Latihan Evaluasi Loop CBM</h2></summary>
+<p><strong>Catatan:</strong> Lima latihan kuantitatif menguji penguasaan Bab 1-11.</p>
   <details>
-  <summary><h3>A. Pengertian condition-based maintenance (CBM): arsitektur (deteksi → data → dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Latihan 1: Menentukan Interval Inspeksi dari P-F</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung frekuensi pantau aman.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan condition-based maintenance (CBM): arsitektur (deteksi → data → secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada condition-based maintenance (CBM): arsitektur (deteksi → data →. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai condition-based maintenance (CBM): arsitektur (deteksi → data → — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian condition-based maintenance (CBM): arsitektur (deteksi → data → dalam parameter penentu dan sensitivitasnya pada condition-based maintenance (CBM): arsitektur (deteksi → data →</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; kerangka kerja terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: condition-based maintenance (CBM): arsitektur (deteksi → data → dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — kurva P-F memberi jendela deteksi sebelum gagal fungsional. Istilah penyusunnya — condition-based maintenance (CBM): arsitektur (deteksi → data → — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada condition-based maintenance (CBM): arsitektur (deteksi → data →. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada condition-based maintenance (CBM): arsitektur (deteksi → data → bertumpu pada pakem kelompok ini: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal condition-based maintenance (CBM): arsitektur (deteksi → data → dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada condition-based maintenance (CBM): arsitektur (deteksi → data → diambil kasus yang memuat condition-based maintenance (CBM): arsitektur (deteksi → data →, lalu condition-based maintenance (CBM): arsitektur (deteksi → data → dikerjakan mengikuti pakem perawatan intrusif berlebih justru dapat memicu cacat baru sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data condition-based maintenance (CBM): arsitektur (deteksi → data → dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga condition-based maintenance (CBM): arsitektur (deteksi → data → harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada condition-based maintenance (CBM): arsitektur (deteksi → data →. Ruang subbab berikutnya ("Mekanisme condition-based maintenance (CBM): arsitektur (deteksi → data → langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, condition-based maintenance (CBM): arsitektur (deteksi → data → meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada condition-based maintenance (CBM): arsitektur (deteksi → data →. Ke depan, hasilnya diteruskan ke "Mekanisme condition-based maintenance (CBM): arsitektur (deteksi → data → langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada condition-based maintenance (CBM): arsitektur (deteksi → data → dengan pakem run-to-failure sah untuk mode tanpa konsekuensi serius; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menerapkan aturan <= 0,5 x P-F.</p>
+  <h4>Poin bahasan</h4><p>P-F = 12 minggu (bantalan pompa).</p>
+  <h4>Definisi &amp; notasi</h4><p>Interval <= 0,5 x 12 = 6 minggu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Cek P-F. (2) Bagi 2. (3) Pilih jadwal praktis <= 6 mgg (mis. bulanan).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jadwal bulanan (4 minggu) memberi 3 kali peluang deteksi sebelum gagal. Latihan: P-F 8 bulan (kunci: <= 4 bulan).</p>
+  <h4>Batas Cakupan</h4><p>Menguji Bab 1B.</p>
+  <h4>Keterkaitan</h4><p>Dasar penjadwalan rute. Sumber: Gulati (2020), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme condition-based maintenance (CBM): arsitektur (deteksi → data → langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Latihan 2: Rasio Penutupan Loop CBM</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur kedisiplinan tindak lanjut.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan condition-based maintenance (CBM): arsitektur (deteksi → data → secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada condition-based maintenance (CBM): arsitektur (deteksi → data →. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai condition-based maintenance (CBM): arsitektur (deteksi → data → — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme condition-based maintenance (CBM): arsitektur (deteksi → data → langkah demi langkah dalam parameter penentu dan sensitivitasnya pada condition-based maintenance (CBM): arsitektur (deteksi → data →</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; kerangka kerja terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: condition-based maintenance (CBM): arsitektur (deteksi → data → dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — kurva P-F memberi jendela deteksi sebelum gagal fungsional. Pembaca dikenalkan pada kosakata pokoknya — condition-based maintenance (CBM): arsitektur (deteksi → data → — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada condition-based maintenance (CBM): arsitektur (deteksi → data →, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada condition-based maintenance (CBM): arsitektur (deteksi → data → bertumpu pada pakem kelompok ini: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal condition-based maintenance (CBM): arsitektur (deteksi → data → dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada condition-based maintenance (CBM): arsitektur (deteksi → data → diambil kasus yang memuat condition-based maintenance (CBM): arsitektur (deteksi → data →, lalu condition-based maintenance (CBM): arsitektur (deteksi → data → dikerjakan mengikuti pakem tujuh pertanyaan Moubray menuntun analisis RCM sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data condition-based maintenance (CBM): arsitektur (deteksi → data → dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga condition-based maintenance (CBM): arsitektur (deteksi → data → harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada condition-based maintenance (CBM): arsitektur (deteksi → data → dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian condition-based maintenance (CBM): arsitektur (deteksi → data → dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung condition-based maintenance (CBM): arsitektur (deteksi → data →") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian condition-based maintenance (CBM): arsitektur (deteksi → data → dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, condition-based maintenance (CBM): arsitektur (deteksi → data → kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung condition-based maintenance (CBM): arsitektur (deteksi → data →", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada condition-based maintenance (CBM): arsitektur (deteksi → data → dengan pakem perawatan intrusif berlebih justru dapat memicu cacat baru; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada condition-based maintenance (CBM): arsitektur (deteksi → data →, kekeliruan khas pembaca adalah tertukar antara condition-based maintenance (CBM): arsitektur (deteksi → data → dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung % alarm valid yang selesai tepat waktu.</p>
+  <h4>Poin bahasan</h4><p>25 alarm valid, 20 selesai tepat waktu, 5 overdue.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio = 20 / 25 x 100% = 80%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Bagi selesai tepat waktu dengan total. (2) Bandingkan target >=90%.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kekurangan 10% dari target menjadi fokus perbaikan rapat bulanan. Latihan: hitung rasio bila 22 selesai (kunci: 88%).</p>
+  <h4>Batas Cakupan</h4><p>Menguji Bab 1A & 10B.</p>
+  <h4>Keterkaitan</h4><p>KPI inti CBM. Sumber: ISO 17359:2018.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung condition-based maintenance (CBM): arsitektur (deteksi → data →</h3></summary>
-
+  <summary><h3>C. Latihan 3: Menetapkan Ambang Alert & Alarm Awal</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung batas sementara dari baseline sehat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan condition-based maintenance (CBM): arsitektur (deteksi → data → secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada condition-based maintenance (CBM): arsitektur (deteksi → data →. Pada akhir subbab, pembaca sanggup membedakan condition-based maintenance (CBM): arsitektur (deteksi → data → dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada condition-based maintenance (CBM): arsitektur (deteksi → data →.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam parameter penentu dan sensitivitasnya pada condition-based maintenance (CBM): arsitektur (deteksi → data →</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung condition-based maintenance (CBM): arsitektur (deteksi → data → pada subbab ini</li>
-    <li>Kerangka: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; dimensi hitung terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti condition-based maintenance (CBM): arsitektur (deteksi → data → sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Istilah penyusunnya — condition-based maintenance (CBM): arsitektur (deteksi → data → — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada condition-based maintenance (CBM): arsitektur (deteksi → data →. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur condition-based maintenance (CBM): arsitektur (deteksi → data → diringkas oleh pakem kelompok berikut: perawatan intrusif berlebih justru dapat memicu cacat baru. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi condition-based maintenance (CBM): arsitektur (deteksi → data → pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus condition-based maintenance (CBM): arsitektur (deteksi → data → dari awal sampai akhir: rumusan soal, penerapan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus pada condition-based maintenance (CBM): arsitektur (deteksi → data →, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data condition-based maintenance (CBM): arsitektur (deteksi → data → yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang condition-based maintenance (CBM): arsitektur (deteksi → data → dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada condition-based maintenance (CBM): arsitektur (deteksi → data →. Ruang subbab sebelumnya ("Mekanisme condition-based maintenance (CBM): arsitektur (deteksi → data → langkah demi langkah") dan subbab berikutnya ("Penerapan condition-based maintenance (CBM): arsitektur (deteksi → data → pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme condition-based maintenance (CBM): arsitektur (deteksi → data → langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, condition-based maintenance (CBM): arsitektur (deteksi → data → kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan condition-based maintenance (CBM): arsitektur (deteksi → data → pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem RCM mulai dari fungsi, bukan dari komponen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil condition-based maintenance (CBM): arsitektur (deteksi → data → sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memakai panduan 2x dan 3-4x baseline.</p>
+  <h4>Poin bahasan</h4><p>Baseline getaran sehat = 1,8 mm/s.</p>
+  <h4>Definisi &amp; notasi</h4><p>Alert ≈ 3,6 mm/s; Alarm ≈ 5,4-7,2 mm/s.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Kali 2 untuk Alert. (2) Kali 3-4 untuk Alarm. (3) Cek standar mesin.</p>
+  <h4>Contoh &amp; latihan</h4><p>Batas awal dipakai sambil menunggu 6 bulan tren aktual. Latihan: Alert untuk baseline 2,5 mm/s (kunci: ~5,0 mm/s).</p>
+  <h4>Batas Cakupan</h4><p>Menguji Bab 4A.</p>
+  <h4>Keterkaitan</h4><p>Pengaturan ambang praktis. Sumber: ISO 17359:2018, Klausul 7.</p>
   </details>
-
   <details>
-  <summary><h3>D. Penerapan condition-based maintenance (CBM): arsitektur (deteksi → data → pada kasus nyata</h3></summary>
-
+  <summary><h3>D. Latihan 4: Menghitung Rasio Alarm Palsu</h3></summary>
+  <p><strong>Catatan:</strong> Mengevaluasi kepekaan trigger.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan condition-based maintenance (CBM): arsitektur (deteksi → data → secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada condition-based maintenance (CBM): arsitektur (deteksi → data →. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil condition-based maintenance (CBM): arsitektur (deteksi → data → dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan condition-based maintenance (CBM): arsitektur (deteksi → data → pada kasus nyata dalam parameter penentu dan sensitivitasnya pada condition-based maintenance (CBM): arsitektur (deteksi → data →</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; kerangka kerja terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah condition-based maintenance (CBM): arsitektur (deteksi → data →, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Pembaca dikenalkan pada kosakata pokoknya — condition-based maintenance (CBM): arsitektur (deteksi → data → — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada condition-based maintenance (CBM): arsitektur (deteksi → data →, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: perawatan intrusif berlebih justru dapat memicu cacat baru. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks condition-based maintenance (CBM): arsitektur (deteksi → data →.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada condition-based maintenance (CBM): arsitektur (deteksi → data →, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada condition-based maintenance (CBM): arsitektur (deteksi → data → yang memuat condition-based maintenance (CBM): arsitektur (deteksi → data →: diketahui dan ditanyakan ditulis lebih dulu, pakem tujuh pertanyaan Moubray menuntun analisis RCM diterapkan pada condition-based maintenance (CBM): arsitektur (deteksi → data → baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada condition-based maintenance (CBM): arsitektur (deteksi → data → diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada condition-based maintenance (CBM): arsitektur (deteksi → data →, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada condition-based maintenance (CBM): arsitektur (deteksi → data →. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung condition-based maintenance (CBM): arsitektur (deteksi → data →") dan subbab berikutnya ("Batas keabsahan dan kegagalan model condition-based maintenance (CBM): arsitektur (deteksi → data →") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung condition-based maintenance (CBM): arsitektur (deteksi → data →" sebagai bekal masuk; tanpa bekal itu, condition-based maintenance (CBM): arsitektur (deteksi → data → kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model condition-based maintenance (CBM): arsitektur (deteksi → data →", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada condition-based maintenance (CBM): arsitektur (deteksi → data → ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (perawatan intrusif berlebih justru dapat memicu cacat baru); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mengidentifikasi alarm fatigue.</p>
+  <h4>Poin bahasan</h4><p>30 alarm total, 6 terbukti mesin sehat tanpa cacat.</p>
+  <h4>Definisi &amp; notasi</h4><p>False alarm = 6 / 30 x 100% = 20%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Bagi palsu dengan total. (2) Bandingkan target <15%.</p>
+  <h4>Contoh &amp; latihan</h4><p>Perlu tinjauan ulang batas trigger atau keseragaman beban. Latihan: batas maks alarm palsu jika target <=10% dari 30 alarm (kunci: maks 3 alarm).</p>
+  <h4>Batas Cakupan</h4><p>Menguji Bab 4D.</p>
+  <h4>Keterkaitan</h4><p>Menjaga kredibilitas tim. Sumber: ISO 17359:2018, Klausul 7.</p>
   </details>
-
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model condition-based maintenance (CBM): arsitektur (deteksi → data →</h3></summary>
-
+  <summary><h3>E. Latihan 5: ROI Program CBM Tahunan</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan rugi dicegah vs biaya program.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan condition-based maintenance (CBM): arsitektur (deteksi → data → secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada condition-based maintenance (CBM): arsitektur (deteksi → data →. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok condition-based maintenance (CBM): arsitektur (deteksi → data → tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada condition-based maintenance (CBM): arsitektur (deteksi → data →</li>
-    <li>Pokok kegagalan model condition-based maintenance (CBM): arsitektur (deteksi → data → pada subbab ini</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; kerangka kerja terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: condition-based maintenance (CBM): arsitektur (deteksi → data → dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — kurva P-F memberi jendela deteksi sebelum gagal fungsional. Pembaca dikenalkan pada kosakata pokoknya — condition-based maintenance (CBM): arsitektur (deteksi → data → — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada condition-based maintenance (CBM): arsitektur (deteksi → data →, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada condition-based maintenance (CBM): arsitektur (deteksi → data → bertumpu pada pakem kelompok ini: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal condition-based maintenance (CBM): arsitektur (deteksi → data → dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada condition-based maintenance (CBM): arsitektur (deteksi → data → diambil kasus yang memuat condition-based maintenance (CBM): arsitektur (deteksi → data →, lalu condition-based maintenance (CBM): arsitektur (deteksi → data → dikerjakan mengikuti pakem RCM mulai dari fungsi, bukan dari komponen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data condition-based maintenance (CBM): arsitektur (deteksi → data → dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga condition-based maintenance (CBM): arsitektur (deteksi → data → harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada condition-based maintenance (CBM): arsitektur (deteksi → data → dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan condition-based maintenance (CBM): arsitektur (deteksi → data → pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan condition-based maintenance (CBM): arsitektur (deteksi → data →") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan condition-based maintenance (CBM): arsitektur (deteksi → data → pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, condition-based maintenance (CBM): arsitektur (deteksi → data → kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan condition-based maintenance (CBM): arsitektur (deteksi → data →", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada condition-based maintenance (CBM): arsitektur (deteksi → data → dengan pakem tujuh pertanyaan Moubray menuntun analisis RCM; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menilai efisiensi investasi pemantauan.</p>
+  <h4>Poin bahasan</h4><p>Rugi dicegah Rp 180 jt; biaya CBM Rp 45 jt.</p>
+  <h4>Definisi &amp; notasi</h4><p>ROI = (180 - 45) / 45 x 100% = 300% (BCR = 4,0).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Kurangi biaya. (2) Bagi biaya. (3) Kali 100%.</p>
+  <h4>Contoh &amp; latihan</h4><p>Setiap Rp 1 biaya CBM mengembalikan Rp 4 penghematan. Latihan: BCR jika biaya naik jadi Rp 60 jt (kunci: 3,0).</p>
+  <h4>Batas Cakupan</h4><p>Menguji Bab 2C & 8D.</p>
+  <h4>Keterkaitan</h4><p>Menutup blok latihan. Sumber: Gulati (2020), Bab 6.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan condition-based maintenance (CBM): arsitektur (deteksi → data →</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan condition-based maintenance (CBM): arsitektur (deteksi → data → secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada condition-based maintenance (CBM): arsitektur (deteksi → data →. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil condition-based maintenance (CBM): arsitektur (deteksi → data → dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan condition-based maintenance (CBM): arsitektur (deteksi → data → dalam parameter penentu dan sensitivitasnya pada condition-based maintenance (CBM): arsitektur (deteksi → data →</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; kerangka kerja terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti condition-based maintenance (CBM): arsitektur (deteksi → data → sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Pembaca dikenalkan pada kosakata pokoknya — condition-based maintenance (CBM): arsitektur (deteksi → data → — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada condition-based maintenance (CBM): arsitektur (deteksi → data →, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur condition-based maintenance (CBM): arsitektur (deteksi → data → diringkas oleh pakem kelompok berikut: run-to-failure sah untuk mode tanpa konsekuensi serius. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi condition-based maintenance (CBM): arsitektur (deteksi → data → pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus condition-based maintenance (CBM): arsitektur (deteksi → data → dari awal sampai akhir: rumusan soal, penerapan pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding pada condition-based maintenance (CBM): arsitektur (deteksi → data →, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data condition-based maintenance (CBM): arsitektur (deteksi → data → yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang condition-based maintenance (CBM): arsitektur (deteksi → data → dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada condition-based maintenance (CBM): arsitektur (deteksi → data →. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model condition-based maintenance (CBM): arsitektur (deteksi → data →") dan subbab berikutnya ("Sintesis sementara mengenai condition-based maintenance (CBM): arsitektur (deteksi → data →") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model condition-based maintenance (CBM): arsitektur (deteksi → data →" sebagai bekal masuk; tanpa bekal itu, condition-based maintenance (CBM): arsitektur (deteksi → data → kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai condition-based maintenance (CBM): arsitektur (deteksi → data →", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil condition-based maintenance (CBM): arsitektur (deteksi → data → sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada condition-based maintenance (CBM): arsitektur (deteksi → data → rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada condition-based maintenance (CBM): arsitektur (deteksi → data →. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem run-to-failure sah untuk mode tanpa konsekuensi serius, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai condition-based maintenance (CBM): arsitektur (deteksi → data →</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan condition-based maintenance (CBM): arsitektur (deteksi → data → secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada condition-based maintenance (CBM): arsitektur (deteksi → data →. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok condition-based maintenance (CBM): arsitektur (deteksi → data → tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai condition-based maintenance (CBM): arsitektur (deteksi → data → dalam parameter penentu dan sensitivitasnya pada condition-based maintenance (CBM): arsitektur (deteksi → data →</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; dimensi hitung terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti condition-based maintenance (CBM): arsitektur (deteksi → data → sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Unsur istilah yang menyusunnya (condition-based maintenance (CBM): arsitektur (deteksi → data →) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada condition-based maintenance (CBM): arsitektur (deteksi → data → umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur condition-based maintenance (CBM): arsitektur (deteksi → data → diringkas oleh pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi condition-based maintenance (CBM): arsitektur (deteksi → data → pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus condition-based maintenance (CBM): arsitektur (deteksi → data → dari awal sampai akhir: rumusan soal, penerapan pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding pada condition-based maintenance (CBM): arsitektur (deteksi → data →, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data condition-based maintenance (CBM): arsitektur (deteksi → data → yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang condition-based maintenance (CBM): arsitektur (deteksi → data → dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada condition-based maintenance (CBM): arsitektur (deteksi → data → dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan condition-based maintenance (CBM): arsitektur (deteksi → data →") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan condition-based maintenance (CBM): arsitektur (deteksi → data →" sebagai bekal masuk; tanpa bekal itu, condition-based maintenance (CBM): arsitektur (deteksi → data → kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada condition-based maintenance (CBM): arsitektur (deteksi → data → untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan condition-based maintenance (CBM): arsitektur (deteksi → data →". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem perawatan intrusif berlebih justru dapat memicu cacat baru; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil condition-based maintenance (CBM): arsitektur (deteksi → data → sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 13: Contoh penerapan gagasan condition-based maintenance (CBM): arsitektur (deteksi → data →</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Perawatan Berbasis Kondisi: Menutup Loop dengan PDM" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui pengertian condition-based maintenance (CBM): arsitektur (deteksi → data → dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung condition-based maintenance (CBM): arsitektur (deteksi → data →; Penerapan condition-based maintenance (CBM): arsitektur (deteksi → data → pada kasus nyata; Salah tafsir yang lazim mengenai condition-based maintenance (CBM): arsitektur (deteksi → data →. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan condition-based maintenance (CBM): arsitektur (deteksi → data → sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 13: Integrasi CBM dengan Gudang Suku Cadang</h2></summary>
+<p><strong>Catatan:</strong> Memanfaatkan peringatan dini untuk menghemat modal kerja gudang.</p>
   <details>
-  <summary><h3>A. Pengertian condition-based maintenance (CBM): arsitektur (deteksi → data → dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Pengadaan Tepat Waktu (Just-in-Time) Berbasis Alarm</h3></summary>
+  <p><strong>Catatan:</strong> Memesan suku cadang langka saat Alert muncul, bukan menimbun bertahun-tahun.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan condition-based maintenance (CBM): arsitektur (deteksi → data → secara tepat dalam rangkaian contoh penerapan gagasan condition-based maintenance (CBM): arsitektur (deteksi → data →. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil condition-based maintenance (CBM): arsitektur (deteksi → data → dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian condition-based maintenance (CBM): arsitektur (deteksi → data → dalam contoh penerapan gagasan condition-based maintenance (CBM): arsitektur (deteksi → data →</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; kerangka kerja terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti condition-based maintenance (CBM): arsitektur (deteksi → data → sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Istilah penyusunnya — condition-based maintenance (CBM): arsitektur (deteksi → data → — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan condition-based maintenance (CBM): arsitektur (deteksi → data →. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur condition-based maintenance (CBM): arsitektur (deteksi → data → diringkas oleh pakem kelompok berikut: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi condition-based maintenance (CBM): arsitektur (deteksi → data → pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus condition-based maintenance (CBM): arsitektur (deteksi → data → dari awal sampai akhir: rumusan soal, penerapan pakem RCM mulai dari fungsi, bukan dari komponen pada condition-based maintenance (CBM): arsitektur (deteksi → data →, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data condition-based maintenance (CBM): arsitektur (deteksi → data → yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang condition-based maintenance (CBM): arsitektur (deteksi → data → dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan condition-based maintenance (CBM): arsitektur (deteksi → data →. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung condition-based maintenance (CBM): arsitektur (deteksi → data →") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, condition-based maintenance (CBM): arsitektur (deteksi → data → meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan condition-based maintenance (CBM): arsitektur (deteksi → data →. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung condition-based maintenance (CBM): arsitektur (deteksi → data →", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem tujuh pertanyaan Moubray menuntun analisis RCM; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil condition-based maintenance (CBM): arsitektur (deteksi → data → sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan sisa P-F terhadap lead time pembelian.</p>
+  <h4>Poin bahasan</h4><p>Syarat aman: sisa P-F > lead time pembelian + margin pasang.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bila sisa P-F 8 minggu dan lead time 3 minggu, stok tak harus selalu menumpuk.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Cek status Alert. (2) Terbitkan PR langsung. (3) Verifikasi tiba sebelum jadwal W+1.</p>
+  <h4>Contoh &amp; latihan</h4><p>Menghemat modal jutaan rupiah pada bantalan besar yang hanya butuh dipesan ketika gejala awal terdeteksi. Latihan: syarat agar pesan pasca-alert aman (kunci: sisa P-F lebih panjang dari lead time).</p>
+  <h4>Batas Cakupan</h4><p>Optimasi stok penuh di Manajemen Aset.</p>
+  <h4>Keterkaitan</h4><p>Manfaat finansial tersembunyi CBM. Sumber: Gulati (2020), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung condition-based maintenance (CBM): arsitektur (deteksi → data →</h3></summary>
-
+  <summary><h3>B. Menyesuaikan Prioritas Kitting untuk WO CBM</h3></summary>
+  <p><strong>Catatan:</strong> Memberi jalur cepat staging pada suku cadang temuan alarm.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan condition-based maintenance (CBM): arsitektur (deteksi → data → secara tepat dalam rangkaian contoh penerapan gagasan condition-based maintenance (CBM): arsitektur (deteksi → data →. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil condition-based maintenance (CBM): arsitektur (deteksi → data → dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan condition-based maintenance (CBM): arsitektur (deteksi → data →</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung condition-based maintenance (CBM): arsitektur (deteksi → data → pada subbab ini</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; kerangka kerja terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti condition-based maintenance (CBM): arsitektur (deteksi → data → sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Unsur istilah yang menyusunnya (condition-based maintenance (CBM): arsitektur (deteksi → data →) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan condition-based maintenance (CBM): arsitektur (deteksi → data → umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur condition-based maintenance (CBM): arsitektur (deteksi → data → diringkas oleh pakem kelompok berikut: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi condition-based maintenance (CBM): arsitektur (deteksi → data → pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus condition-based maintenance (CBM): arsitektur (deteksi → data → dari awal sampai akhir: rumusan soal, penerapan pakem tujuh pertanyaan Moubray menuntun analisis RCM pada condition-based maintenance (CBM): arsitektur (deteksi → data →, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data condition-based maintenance (CBM): arsitektur (deteksi → data → yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang condition-based maintenance (CBM): arsitektur (deteksi → data → dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan condition-based maintenance (CBM): arsitektur (deteksi → data →. Ruang subbab sebelumnya ("Pengertian condition-based maintenance (CBM): arsitektur (deteksi → data → dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan condition-based maintenance (CBM): arsitektur (deteksi → data → pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian condition-based maintenance (CBM): arsitektur (deteksi → data → dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, condition-based maintenance (CBM): arsitektur (deteksi → data → kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan condition-based maintenance (CBM): arsitektur (deteksi → data → pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem run-to-failure sah untuk mode tanpa konsekuensi serius; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil condition-based maintenance (CBM): arsitektur (deteksi → data → sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memastikan part alarm Merah tak tercampur antrian reguler.</p>
+  <h4>Poin bahasan</h4><p>Tandai kotak kit CBM dengan label khusus.</p>
+  <h4>Definisi &amp; notasi</h4><p>Target kit siap <= 48 jam untuk alarm mendesak.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Gudang cek pick-list CBM harian. (2) Prioritaskan penerimaan barang. (3) Beritahu planner segera saat tiba.</p>
+  <h4>Contoh &amp; latihan</h4><p>Menandai kotak CBM menjaga waktu respons tetap di bawah sisa P-F. Latihan: tenggat target kit untuk alarm mendesak (kunci: <= 48 jam).</p>
+  <h4>Batas Cakupan</h4><p>Proses kitting di Buku 26.</p>
+  <h4>Keterkaitan</h4><p>Sinergi gudang dan keandalan. Sumber: Palmer (2019), Bab 8.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan condition-based maintenance (CBM): arsitektur (deteksi → data → pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Mengurangi Pembelian Darurat dan Kirim Udara</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah kebutuhan ekspres menjadi pembelian normal terjadwal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan condition-based maintenance (CBM): arsitektur (deteksi → data → secara tepat dalam rangkaian contoh penerapan gagasan condition-based maintenance (CBM): arsitektur (deteksi → data →. Pada akhir subbab, pembaca sanggup membedakan condition-based maintenance (CBM): arsitektur (deteksi → data → dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan condition-based maintenance (CBM): arsitektur (deteksi → data →.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan condition-based maintenance (CBM): arsitektur (deteksi → data → pada kasus nyata dalam contoh penerapan gagasan condition-based maintenance (CBM): arsitektur (deteksi → data →</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; dimensi hitung terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: condition-based maintenance (CBM): arsitektur (deteksi → data → dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — kurva P-F memberi jendela deteksi sebelum gagal fungsional. Pembaca dikenalkan pada kosakata pokoknya — condition-based maintenance (CBM): arsitektur (deteksi → data → — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan condition-based maintenance (CBM): arsitektur (deteksi → data →, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada condition-based maintenance (CBM): arsitektur (deteksi → data → bertumpu pada pakem kelompok ini: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal condition-based maintenance (CBM): arsitektur (deteksi → data → dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan condition-based maintenance (CBM): arsitektur (deteksi → data → diambil kasus yang memuat condition-based maintenance (CBM): arsitektur (deteksi → data →, lalu condition-based maintenance (CBM): arsitektur (deteksi → data → dikerjakan mengikuti pakem run-to-failure sah untuk mode tanpa konsekuensi serius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data condition-based maintenance (CBM): arsitektur (deteksi → data → dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga condition-based maintenance (CBM): arsitektur (deteksi → data → harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan condition-based maintenance (CBM): arsitektur (deteksi → data → dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung condition-based maintenance (CBM): arsitektur (deteksi → data →") dan subbab berikutnya ("Salah tafsir yang lazim mengenai condition-based maintenance (CBM): arsitektur (deteksi → data →") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung condition-based maintenance (CBM): arsitektur (deteksi → data →" sebagai bekal masuk; tanpa bekal itu, condition-based maintenance (CBM): arsitektur (deteksi → data → kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai condition-based maintenance (CBM): arsitektur (deteksi → data →", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan condition-based maintenance (CBM): arsitektur (deteksi → data → dengan pakem perawatan intrusif berlebih justru dapat memicu cacat baru; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada condition-based maintenance (CBM): arsitektur (deteksi → data →, kekeliruan khas pembaca adalah tertukar antara condition-based maintenance (CBM): arsitektur (deteksi → data → dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung selisih biaya kirim normal vs darurat.</p>
+  <h4>Poin bahasan</h4><p>Hemat = ongkos ekspres - ongkos reguler.</p>
+  <h4>Definisi &amp; notasi</h4><p>Alert dini memberi waktu negosiasi vendor lebih baik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Pantau rasio pembelian darurat bulanan. (2) Hubungkan dengan peringatan CBM. (3) Lacak penghematan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Deteksi dini 30 hari sebelumnya memangkas ongkos kirim udara bantalan besar sebesar Rp 12 jt. Latihan: bagaimana CBM menekan ongkos kirim (kunci: memberi waktu cukup untuk kirim reguler).</p>
+  <h4>Batas Cakupan</h4><p>Terkait biaya Buku 17.</p>
+  <h4>Keterkaitan</h4><p>Nilai tambah logistik. Sumber: Gulati (2020), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai condition-based maintenance (CBM): arsitektur (deteksi → data →</h3></summary>
-
+  <summary><h3>D. Menyimpan Part Bekas Kritis untuk Validasi</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga komponen hasil alarm selama 7 hari untuk diperiksa analis.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan condition-based maintenance (CBM): arsitektur (deteksi → data → secara tepat dalam rangkaian contoh penerapan gagasan condition-based maintenance (CBM): arsitektur (deteksi → data →. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai condition-based maintenance (CBM): arsitektur (deteksi → data → — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai condition-based maintenance (CBM): arsitektur (deteksi → data → dalam contoh penerapan gagasan condition-based maintenance (CBM): arsitektur (deteksi → data →</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; kerangka kerja terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah condition-based maintenance (CBM): arsitektur (deteksi → data →, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Istilah penyusunnya — condition-based maintenance (CBM): arsitektur (deteksi → data → — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan condition-based maintenance (CBM): arsitektur (deteksi → data →. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: perawatan intrusif berlebih justru dapat memicu cacat baru. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks condition-based maintenance (CBM): arsitektur (deteksi → data →.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada condition-based maintenance (CBM): arsitektur (deteksi → data →, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan condition-based maintenance (CBM): arsitektur (deteksi → data → yang memuat condition-based maintenance (CBM): arsitektur (deteksi → data →: diketahui dan ditanyakan ditulis lebih dulu, pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus diterapkan pada condition-based maintenance (CBM): arsitektur (deteksi → data → baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada condition-based maintenance (CBM): arsitektur (deteksi → data → diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada condition-based maintenance (CBM): arsitektur (deteksi → data →, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan condition-based maintenance (CBM): arsitektur (deteksi → data → dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan condition-based maintenance (CBM): arsitektur (deteksi → data → pada kasus nyata") dan subbab berikutnya ("Sintesis sementara mengenai condition-based maintenance (CBM): arsitektur (deteksi → data →") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan condition-based maintenance (CBM): arsitektur (deteksi → data → pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, condition-based maintenance (CBM): arsitektur (deteksi → data → kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai condition-based maintenance (CBM): arsitektur (deteksi → data →", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem run-to-failure sah untuk mode tanpa konsekuensi serius dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada condition-based maintenance (CBM): arsitektur (deteksi → data → ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (perawatan intrusif berlebih justru dapat memicu cacat baru); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menghindari pembuangan bukti sebelum akurasi diagnosis dinilai.</p>
+  <h4>Poin bahasan</h4><p>Simpan kering berlabel nomor WO dan tanggal lepas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ikuti prosedur lindungi permukaan Buku 15-16.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Pisahkan di rak inspeksi bekas. (2) Periksa bersama analis. (3) Catat as-found di CMMS.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pemeriksaan rutin membuktikan apakah alarm dini tepat sasaran atau terlalu sensitif. Latihan: durasi simpan praktis komponen bekas CBM (kunci: ~7 hari hingga ditinjau).</p>
+  <h4>Batas Cakupan</h4><p>Terkait Buku 15-16.</p>
+  <h4>Keterkaitan</h4><p>Menjaga umpan balik teknis. Sumber: ISO 17359:2018, Klausul 8.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai condition-based maintenance (CBM): arsitektur (deteksi → data →</h3></summary>
-
+  <summary><h3>E. Daftar Periksa Sinergi CBM dan Gudang</h3></summary>
+  <p><strong>Catatan:</strong> Empat koordinasi utama agar part selalu tiba tepat waktu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan condition-based maintenance (CBM): arsitektur (deteksi → data → secara tepat dalam rangkaian contoh penerapan gagasan condition-based maintenance (CBM): arsitektur (deteksi → data →. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok condition-based maintenance (CBM): arsitektur (deteksi → data → tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai condition-based maintenance (CBM): arsitektur (deteksi → data → dalam contoh penerapan gagasan condition-based maintenance (CBM): arsitektur (deteksi → data →</li>
-    <li>Kerangka: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; kerangka kerja terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah condition-based maintenance (CBM): arsitektur (deteksi → data →, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Istilah penyusunnya — condition-based maintenance (CBM): arsitektur (deteksi → data → — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan condition-based maintenance (CBM): arsitektur (deteksi → data →. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: perawatan intrusif berlebih justru dapat memicu cacat baru. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks condition-based maintenance (CBM): arsitektur (deteksi → data →.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada condition-based maintenance (CBM): arsitektur (deteksi → data →, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan condition-based maintenance (CBM): arsitektur (deteksi → data → yang memuat condition-based maintenance (CBM): arsitektur (deteksi → data →: diketahui dan ditanyakan ditulis lebih dulu, pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus diterapkan pada condition-based maintenance (CBM): arsitektur (deteksi → data → baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada condition-based maintenance (CBM): arsitektur (deteksi → data → diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada condition-based maintenance (CBM): arsitektur (deteksi → data →, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan condition-based maintenance (CBM): arsitektur (deteksi → data →. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai condition-based maintenance (CBM): arsitektur (deteksi → data →") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai condition-based maintenance (CBM): arsitektur (deteksi → data →" sebagai bekal masuk; tanpa bekal itu, condition-based maintenance (CBM): arsitektur (deteksi → data → kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan condition-based maintenance (CBM): arsitektur (deteksi → data → untuk dipakai pada bab berikutnya, "Teknik analisis terkait condition-based maintenance (CBM): arsitektur (deteksi → data →". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mencegah celah komunikasi antara analis dan gudang.</p>
+  <h4>Poin bahasan</h4><p>Peringatan dini, jalur cepat kit, verifikasi stok kritis, dan tinjau lead time.</p>
+  <h4>Definisi &amp; notasi</h4><p>Lakukan cek berkala tiap kuartal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Bagikan jadwal rute besar ke gudang. (2) Cocokkan lead time vs P-F. (3) Perbarui batas stok bila perlu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Koordinasi sederhana ini menurunkan kasus WO CBM tertunda karena part habis. Latihan: dua angka yang dibandingkan untuk stok kritis (kunci: lead time pembelian vs sisa P-F).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 13.</p>
+  <h4>Keterkaitan</h4><p>Kesiapan rantai pasok. Sumber: Gulati (2020), Bab 6.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 14: Teknik analisis terkait condition-based maintenance (CBM): arsitektur (deteksi → data →</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Perawatan Berbasis Kondisi: Menutup Loop dengan PDM" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui pengertian condition-based maintenance (CBM): arsitektur (deteksi → data → dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung condition-based maintenance (CBM): arsitektur (deteksi → data →; Penerapan condition-based maintenance (CBM): arsitektur (deteksi → data → pada kasus nyata; Sejarah singkat pemahaman tentang condition-based maintenance (CBM): arsitektur (deteksi → data →. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait condition-based maintenance (CBM): arsitektur (deteksi → data → sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 14: Mengelola CBM Saat Perubahan Operasi Pabrik</h2></summary>
+<p><strong>Catatan:</strong> Menyesuaikan pemantauan ketika beban produksi naik, musiman, atau mesin baru masuk.</p>
   <details>
-  <summary><h3>A. Pengertian condition-based maintenance (CBM): arsitektur (deteksi → data → dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Pemantauan Lebih Ketat Saat Beban Puncak</h3></summary>
+  <p><strong>Catatan:</strong> Beban lebih tinggi mempercepat laju keausan dan memperpendek P-F.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan condition-based maintenance (CBM): arsitektur (deteksi → data → secara tepat dalam rangkaian teknik analisis terkait condition-based maintenance (CBM): arsitektur (deteksi → data →. Pada akhir subbab, pembaca sanggup membedakan condition-based maintenance (CBM): arsitektur (deteksi → data → dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait condition-based maintenance (CBM): arsitektur (deteksi → data →.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian condition-based maintenance (CBM): arsitektur (deteksi → data → dalam teknik analisis terkait condition-based maintenance (CBM): arsitektur (deteksi → data →</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; kerangka kerja terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: condition-based maintenance (CBM): arsitektur (deteksi → data → dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tujuh pertanyaan Moubray menuntun analisis RCM. Pembaca dikenalkan pada kosakata pokoknya — condition-based maintenance (CBM): arsitektur (deteksi → data → — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait condition-based maintenance (CBM): arsitektur (deteksi → data →, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada condition-based maintenance (CBM): arsitektur (deteksi → data → bertumpu pada pakem kelompok ini: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal condition-based maintenance (CBM): arsitektur (deteksi → data → dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait condition-based maintenance (CBM): arsitektur (deteksi → data → diambil kasus yang memuat condition-based maintenance (CBM): arsitektur (deteksi → data →, lalu condition-based maintenance (CBM): arsitektur (deteksi → data → dikerjakan mengikuti pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data condition-based maintenance (CBM): arsitektur (deteksi → data → dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga condition-based maintenance (CBM): arsitektur (deteksi → data → harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait condition-based maintenance (CBM): arsitektur (deteksi → data → dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung condition-based maintenance (CBM): arsitektur (deteksi → data →") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, condition-based maintenance (CBM): arsitektur (deteksi → data → meletakkan bekal bagi seluruh rangkaian teknik analisis terkait condition-based maintenance (CBM): arsitektur (deteksi → data →. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung condition-based maintenance (CBM): arsitektur (deteksi → data →", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan teknik analisis terkait condition-based maintenance (CBM): arsitektur (deteksi → data → dengan pakem RCM mulai dari fungsi, bukan dari komponen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menyesuaikan interval inspeksi saat target produksi naik.</p>
+  <h4>Poin bahasan</h4><p>Perpendek interval rute pada aset bottleneck saat musim sibuk.</p>
+  <h4>Definisi &amp; notasi</h4><p>P-F dapat menyusut 20-40% saat mesin dipaksa di dekat kapasitas maks.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Identifikasi aset paling terbebani. (2) Percepat pantau sementara. (3) Kembalikan normal pasca puncak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Saat produksi naik 25%, pompa utama dipantau tiap 2 minggu alih-alih bulanan. Latihan: dampak beban berlebih pada interval P-F (kunci: memperpendek P-F).</p>
+  <h4>Batas Cakupan</h4><p>Adaptasi dinamis risiko.</p>
+  <h4>Keterkaitan</h4><p>Perlindungan musim sibuk. Sumber: ISO 17359:2018, Klausul 6.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung condition-based maintenance (CBM): arsitektur (deteksi → data →</h3></summary>
-
+  <summary><h3>B. Menangani Mesin Baru atau Baru Selesai Overhaul</h3></summary>
+  <p><strong>Catatan:</strong> Fase awal operasi (commissioning) rawan cacat pemasangan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan condition-based maintenance (CBM): arsitektur (deteksi → data → secara tepat dalam rangkaian teknik analisis terkait condition-based maintenance (CBM): arsitektur (deteksi → data →. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai condition-based maintenance (CBM): arsitektur (deteksi → data → — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam teknik analisis terkait condition-based maintenance (CBM): arsitektur (deteksi → data →</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung condition-based maintenance (CBM): arsitektur (deteksi → data → pada subbab ini</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; kerangka kerja terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: condition-based maintenance (CBM): arsitektur (deteksi → data → dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — kurva P-F memberi jendela deteksi sebelum gagal fungsional. Unsur istilah yang menyusunnya (condition-based maintenance (CBM): arsitektur (deteksi → data →) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait condition-based maintenance (CBM): arsitektur (deteksi → data → umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada condition-based maintenance (CBM): arsitektur (deteksi → data → bertumpu pada pakem kelompok ini: tujuh pertanyaan Moubray menuntun analisis RCM. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal condition-based maintenance (CBM): arsitektur (deteksi → data → dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait condition-based maintenance (CBM): arsitektur (deteksi → data → diambil kasus yang memuat condition-based maintenance (CBM): arsitektur (deteksi → data →, lalu condition-based maintenance (CBM): arsitektur (deteksi → data → dikerjakan mengikuti pakem perawatan intrusif berlebih justru dapat memicu cacat baru sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data condition-based maintenance (CBM): arsitektur (deteksi → data → dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga condition-based maintenance (CBM): arsitektur (deteksi → data → harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait condition-based maintenance (CBM): arsitektur (deteksi → data →. Ruang subbab sebelumnya ("Pengertian condition-based maintenance (CBM): arsitektur (deteksi → data → dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan condition-based maintenance (CBM): arsitektur (deteksi → data → pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian condition-based maintenance (CBM): arsitektur (deteksi → data → dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, condition-based maintenance (CBM): arsitektur (deteksi → data → kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan condition-based maintenance (CBM): arsitektur (deteksi → data → pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan teknik analisis terkait condition-based maintenance (CBM): arsitektur (deteksi → data → dengan pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengambil baseline baru dan memantau lebih rapat di 30 hari pertama.</p>
+  <h4>Poin bahasan</h4><p>Cek di jam ke-2, hari ke-3, minggu ke-2, lalu masuk rute normal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Deteksi misalignment dan fit sesak lebih cepat sebelum rusak.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Ambil baseline awal. (2) Periksa tren suhu dan getaran rapat. (3) Kunci masuk rute reguler setelah stabil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pemantauan rapat pasca-overhaul menangkap kendor baut pondasi di minggu pertama. Latihan: alasan memantau rapat 30 hari pertama (kunci: menangkap cacat pasang dini).</p>
+  <h4>Batas Cakupan</h4><p>Uji terima di Buku 26.</p>
+  <h4>Keterkaitan</h4><p>Mencegah kegagalan bayi. Sumber: Gulati (2020), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan condition-based maintenance (CBM): arsitektur (deteksi → data → pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Pemantauan Mesin Cadangan (Standby)</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga unit siaga siap hidup saat darurat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan condition-based maintenance (CBM): arsitektur (deteksi → data → secara tepat dalam rangkaian teknik analisis terkait condition-based maintenance (CBM): arsitektur (deteksi → data →. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai condition-based maintenance (CBM): arsitektur (deteksi → data → — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan condition-based maintenance (CBM): arsitektur (deteksi → data → pada kasus nyata dalam teknik analisis terkait condition-based maintenance (CBM): arsitektur (deteksi → data →</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; dimensi hitung terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti condition-based maintenance (CBM): arsitektur (deteksi → data → sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Istilah penyusunnya — condition-based maintenance (CBM): arsitektur (deteksi → data → — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait condition-based maintenance (CBM): arsitektur (deteksi → data →. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur condition-based maintenance (CBM): arsitektur (deteksi → data → diringkas oleh pakem kelompok berikut: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi condition-based maintenance (CBM): arsitektur (deteksi → data → pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus condition-based maintenance (CBM): arsitektur (deteksi → data → dari awal sampai akhir: rumusan soal, penerapan pakem perawatan intrusif berlebih justru dapat memicu cacat baru pada condition-based maintenance (CBM): arsitektur (deteksi → data →, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data condition-based maintenance (CBM): arsitektur (deteksi → data → yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang condition-based maintenance (CBM): arsitektur (deteksi → data → dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait condition-based maintenance (CBM): arsitektur (deteksi → data →. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung condition-based maintenance (CBM): arsitektur (deteksi → data →") dan subbab berikutnya ("Sejarah singkat pemahaman tentang condition-based maintenance (CBM): arsitektur (deteksi → data →") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung condition-based maintenance (CBM): arsitektur (deteksi → data →" sebagai bekal masuk; tanpa bekal itu, condition-based maintenance (CBM): arsitektur (deteksi → data → kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang condition-based maintenance (CBM): arsitektur (deteksi → data →", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem RCM mulai dari fungsi, bukan dari komponen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil condition-based maintenance (CBM): arsitektur (deteksi → data → sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada condition-based maintenance (CBM): arsitektur (deteksi → data → rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait condition-based maintenance (CBM): arsitektur (deteksi → data →. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menggabungkan uji jalan berkala dengan pengukuran singkat.</p>
+  <h4>Poin bahasan</h4><p>Lakukan rotasi uji dan ukur getaran/suhu singkat tiap bulan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Cegah false brinelling (Buku 16) dengan rotasi rutin.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Jadwalkan switch-over berkala. (2) Ukur kondisi saat jalan. (3) Catat kesiapan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Rotasi pompa bulanan memastikan tidak ada bantalan macet saat pompa utama gagal. Latihan: kerusakan khas bantalan diam bergetar (kunci: false brinelling).</p>
+  <h4>Batas Cakupan</h4><p>Kaitan ke Buku 16 Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Kesiapan aset standby. Sumber: ISO 17359:2018, Klausul 6.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang condition-based maintenance (CBM): arsitektur (deteksi → data →</h3></summary>
-
+  <summary><h3>D. Mengubah Daftar Aset Rute Saat Mesin Dimodifikasi</h3></summary>
+  <p><strong>Catatan:</strong> Menambah atau menghapus titik ukur ketika jalur pabrik berubah.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan condition-based maintenance (CBM): arsitektur (deteksi → data → secara tepat dalam rangkaian teknik analisis terkait condition-based maintenance (CBM): arsitektur (deteksi → data →. Pada akhir subbab, pembaca sanggup membedakan condition-based maintenance (CBM): arsitektur (deteksi → data → dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait condition-based maintenance (CBM): arsitektur (deteksi → data →.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang condition-based maintenance (CBM): arsitektur (deteksi → data → dalam teknik analisis terkait condition-based maintenance (CBM): arsitektur (deteksi → data →</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; kerangka kerja terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah condition-based maintenance (CBM): arsitektur (deteksi → data →, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Unsur istilah yang menyusunnya (condition-based maintenance (CBM): arsitektur (deteksi → data →) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait condition-based maintenance (CBM): arsitektur (deteksi → data → umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks condition-based maintenance (CBM): arsitektur (deteksi → data →.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada condition-based maintenance (CBM): arsitektur (deteksi → data →, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait condition-based maintenance (CBM): arsitektur (deteksi → data → yang memuat condition-based maintenance (CBM): arsitektur (deteksi → data →: diketahui dan ditanyakan ditulis lebih dulu, pakem run-to-failure sah untuk mode tanpa konsekuensi serius diterapkan pada condition-based maintenance (CBM): arsitektur (deteksi → data → baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada condition-based maintenance (CBM): arsitektur (deteksi → data → diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada condition-based maintenance (CBM): arsitektur (deteksi → data →, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait condition-based maintenance (CBM): arsitektur (deteksi → data →. Ruang subbab sebelumnya ("Penerapan condition-based maintenance (CBM): arsitektur (deteksi → data → pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan condition-based maintenance (CBM): arsitektur (deteksi → data →") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan condition-based maintenance (CBM): arsitektur (deteksi → data → pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, condition-based maintenance (CBM): arsitektur (deteksi → data → kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan condition-based maintenance (CBM): arsitektur (deteksi → data →", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem perawatan intrusif berlebih justru dapat memicu cacat baru dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menjaga daftar rute CMMS tetap selaras kondisi nyata.</p>
+  <h4>Poin bahasan</h4><p>Tinjau perubahan (MOC) pabrik tiap kuartal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Hapus mesin pensiun agar tak membuang jam rute.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Terima notifikasi modifikasi. (2) Tambah titik & baseline baru. (3) Arsipkan mesin lama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Rute yang bersih menghemat 1-2 jam per minggu bagi teknisi pengukur. Latihan: manfaat menghapus aset pensiun dari rute (kunci: hemat jam kerja & akurasi KPI).</p>
+  <h4>Batas Cakupan</h4><p>Manajemen perubahan MOC.</p>
+  <h4>Keterkaitan</h4><p>Kebersihan data rute. Sumber: ISO 17359:2018, Klausul 6.</p>
   </details>
-
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan condition-based maintenance (CBM): arsitektur (deteksi → data →</h3></summary>
-
+  <summary><h3>E. Ringkasan Adaptasi Dinamis Program CBM</h3></summary>
+  <p><strong>Catatan:</strong> CBM bukan daftar statis, melainkan program hidup mengikuti pabrik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan condition-based maintenance (CBM): arsitektur (deteksi → data → secara tepat dalam rangkaian teknik analisis terkait condition-based maintenance (CBM): arsitektur (deteksi → data →. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil condition-based maintenance (CBM): arsitektur (deteksi → data → dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan condition-based maintenance (CBM): arsitektur (deteksi → data → dalam teknik analisis terkait condition-based maintenance (CBM): arsitektur (deteksi → data →</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; dimensi hitung terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti condition-based maintenance (CBM): arsitektur (deteksi → data → sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Istilah penyusunnya — condition-based maintenance (CBM): arsitektur (deteksi → data → — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait condition-based maintenance (CBM): arsitektur (deteksi → data →. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur condition-based maintenance (CBM): arsitektur (deteksi → data → diringkas oleh pakem kelompok berikut: tujuh pertanyaan Moubray menuntun analisis RCM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi condition-based maintenance (CBM): arsitektur (deteksi → data → pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus condition-based maintenance (CBM): arsitektur (deteksi → data → dari awal sampai akhir: rumusan soal, penerapan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus pada condition-based maintenance (CBM): arsitektur (deteksi → data →, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data condition-based maintenance (CBM): arsitektur (deteksi → data → yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang condition-based maintenance (CBM): arsitektur (deteksi → data → dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait condition-based maintenance (CBM): arsitektur (deteksi → data →. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang condition-based maintenance (CBM): arsitektur (deteksi → data →") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang condition-based maintenance (CBM): arsitektur (deteksi → data →" sebagai bekal masuk; tanpa bekal itu, condition-based maintenance (CBM): arsitektur (deteksi → data → kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait condition-based maintenance (CBM): arsitektur (deteksi → data → untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar condition-based maintenance (CBM): arsitektur (deteksi → data →". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem perawatan intrusif berlebih justru dapat memicu cacat baru; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil condition-based maintenance (CBM): arsitektur (deteksi → data → sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada condition-based maintenance (CBM): arsitektur (deteksi → data → rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait condition-based maintenance (CBM): arsitektur (deteksi → data →. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tujuh pertanyaan Moubray menuntun analisis RCM, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Membiasakan evaluasi triwulanan sederhana.</p>
+  <h4>Poin bahasan</h4><p>Ubah interval, aset, dan batas trigger sesuai risiko terkini.</p>
+  <h4>Definisi &amp; notasi</h4><p>Catat seluruh perubahan agar riwayat tren tetap jelas.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tinjau aset musiman. (2) Perbarui baseline pascamodifikasi. (3) Komunikasi ke analis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Fleksibilitas terukur menjaga CBM tetap relevan dan hemat biaya sepanjang tahun. Latihan: seberapa sering rute sebaiknya ditinjau terhadap perubahan pabrik (kunci: tiap triwulan/ada modifikasi).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 14.</p>
+  <h4>Keterkaitan</h4><p>Persiapan masuk Bab 15-18. Sumber: ISO 17359:2018.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 15: Pertanyaan terbuka seputar condition-based maintenance (CBM): arsitektur (deteksi → data →</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Perawatan Berbasis Kondisi: Menutup Loop dengan PDM" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui besaran penentu dan hubungan dasar condition-based maintenance (CBM): arsitektur (deteksi → data →; Mekanisme condition-based maintenance (CBM): arsitektur (deteksi → data → langkah demi langkah; Pertanyaan terbuka terkait condition-based maintenance (CBM): arsitektur (deteksi → data →; Teknik pengukuran yang terkait dengan condition-based maintenance (CBM): arsitektur (deteksi → data →. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar condition-based maintenance (CBM): arsitektur (deteksi → data → sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 15: Memilih dan Mengelola Vendor Jasa PdM</h2></summary>
+<p><strong>Catatan:</strong> Panduan praktis saat sebagian pemantauan dikerjakan pihak ketiga.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar condition-based maintenance (CBM): arsitektur (deteksi → data →</h3></summary>
-
+  <summary><h3>A. Kapan Memakai In-House vs Vendor Luar</h3></summary>
+  <p><strong>Catatan:</strong> Menimbang frekuensi kebutuhan, biaya alat, dan keahlian analis.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan condition-based maintenance (CBM): arsitektur (deteksi → data → secara tepat dalam rangkaian pertanyaan terbuka seputar condition-based maintenance (CBM): arsitektur (deteksi → data →. Pada akhir subbab, pembaca sanggup membedakan condition-based maintenance (CBM): arsitektur (deteksi → data → dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar condition-based maintenance (CBM): arsitektur (deteksi → data →.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pertanyaan terbuka seputar condition-based maintenance (CBM): arsitektur (deteksi → data →</li>
-    <li>Pokok hubungan dasar condition-based maintenance (CBM): arsitektur (deteksi → data → pada subbab ini</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; kerangka kerja terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: condition-based maintenance (CBM): arsitektur (deteksi → data → dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tujuh pertanyaan Moubray menuntun analisis RCM. Istilah penyusunnya — condition-based maintenance (CBM): arsitektur (deteksi → data → — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar condition-based maintenance (CBM): arsitektur (deteksi → data →. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada condition-based maintenance (CBM): arsitektur (deteksi → data → bertumpu pada pakem kelompok ini: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal condition-based maintenance (CBM): arsitektur (deteksi → data → dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar condition-based maintenance (CBM): arsitektur (deteksi → data → diambil kasus yang memuat condition-based maintenance (CBM): arsitektur (deteksi → data →, lalu condition-based maintenance (CBM): arsitektur (deteksi → data → dikerjakan mengikuti pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data condition-based maintenance (CBM): arsitektur (deteksi → data → dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga condition-based maintenance (CBM): arsitektur (deteksi → data → harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar condition-based maintenance (CBM): arsitektur (deteksi → data →. Ruang subbab berikutnya ("Mekanisme condition-based maintenance (CBM): arsitektur (deteksi → data → langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, condition-based maintenance (CBM): arsitektur (deteksi → data → meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar condition-based maintenance (CBM): arsitektur (deteksi → data →. Ke depan, hasilnya diteruskan ke "Mekanisme condition-based maintenance (CBM): arsitektur (deteksi → data → langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar condition-based maintenance (CBM): arsitektur (deteksi → data → dengan pakem RCM mulai dari fungsi, bukan dari komponen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada condition-based maintenance (CBM): arsitektur (deteksi → data →, kekeliruan khas pembaca adalah tertukar antara condition-based maintenance (CBM): arsitektur (deteksi → data → dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memilih model sumber daya paling hemat dan handal.</p>
+  <h4>Poin bahasan</h4><p>In-house (rutin tiap minggu, aset banyak) vs Vendor (triwulanan/alat mahal seperti DGA/IR).</p>
+  <h4>Definisi &amp; notasi</h4><p>Bandingkan biaya tahunan total kedua opsi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Daftar kebutuhan alat. (2) Hitung biaya tahunan internal vs kontrak. (3) Pertimbangkan model hibrida.</p>
+  <h4>Contoh &amp; latihan</h4><p>Perusahaan menengah sering melakukan getaran internal bulanan namun memakai vendor luar untuk uji oli lab. Latihan: alasan utama mengontrak uji oli lab (kunci: biaya instrumen dan keahlian analis tinggi).</p>
+  <h4>Batas Cakupan</h4><p>Keputusan buat vs beli.</p>
+  <h4>Keterkaitan</h4><p>Efisiensi anggaran CBM. Sumber: Gulati (2020), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme condition-based maintenance (CBM): arsitektur (deteksi → data → langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Menetapkan Ruang Lingkup dan SLA Kontrak PdM</h3></summary>
+  <p><strong>Catatan:</strong> Menjamin laporan cepat, akurat, dan terformat rapi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan condition-based maintenance (CBM): arsitektur (deteksi → data → secara tepat dalam rangkaian pertanyaan terbuka seputar condition-based maintenance (CBM): arsitektur (deteksi → data →. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil condition-based maintenance (CBM): arsitektur (deteksi → data → dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme condition-based maintenance (CBM): arsitektur (deteksi → data → langkah demi langkah dalam pertanyaan terbuka seputar condition-based maintenance (CBM): arsitektur (deteksi → data →</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; kerangka kerja terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: condition-based maintenance (CBM): arsitektur (deteksi → data → dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — kurva P-F memberi jendela deteksi sebelum gagal fungsional. Unsur istilah yang menyusunnya (condition-based maintenance (CBM): arsitektur (deteksi → data →) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar condition-based maintenance (CBM): arsitektur (deteksi → data → umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada condition-based maintenance (CBM): arsitektur (deteksi → data → bertumpu pada pakem kelompok ini: tujuh pertanyaan Moubray menuntun analisis RCM. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal condition-based maintenance (CBM): arsitektur (deteksi → data → dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar condition-based maintenance (CBM): arsitektur (deteksi → data → diambil kasus yang memuat condition-based maintenance (CBM): arsitektur (deteksi → data →, lalu condition-based maintenance (CBM): arsitektur (deteksi → data → dikerjakan mengikuti pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data condition-based maintenance (CBM): arsitektur (deteksi → data → dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga condition-based maintenance (CBM): arsitektur (deteksi → data → harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar condition-based maintenance (CBM): arsitektur (deteksi → data →. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar condition-based maintenance (CBM): arsitektur (deteksi → data →") dan subbab berikutnya ("Pertanyaan terbuka terkait condition-based maintenance (CBM): arsitektur (deteksi → data →") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar condition-based maintenance (CBM): arsitektur (deteksi → data →" sebagai bekal masuk; tanpa bekal itu, condition-based maintenance (CBM): arsitektur (deteksi → data → kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait condition-based maintenance (CBM): arsitektur (deteksi → data →", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar condition-based maintenance (CBM): arsitektur (deteksi → data → dengan pakem run-to-failure sah untuk mode tanpa konsekuensi serius; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada condition-based maintenance (CBM): arsitektur (deteksi → data →, kekeliruan khas pembaca adalah tertukar antara condition-based maintenance (CBM): arsitektur (deteksi → data → dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menghindari kontrak yang hanya menjual 'kunjungan' tanpa hasil.</p>
+  <h4>Poin bahasan</h4><p>Cakupan aset, frekuensi, format 1 halaman, SLA 3-5 hari (24 jam kritis), kepemilikan data.</p>
+  <h4>Definisi &amp; notasi</h4><p>Data mentah pengukuran wajib menjadi milik pemilik pabrik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tuliskan spesifikasi output di kontrak. (2) Kunci SLA kritis. (3) Minta akses data mentah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Klausal kepemilikan data memastikan riwayat tren tidak hilang saat pabrik mengganti vendor. Latihan: siapa pemilik sah data mentah pengukuran (kunci: pemilik pabrik/klien).</p>
+  <h4>Batas Cakupan</h4><p>Kontrak EPC besar di Buku 46.</p>
+  <h4>Keterkaitan</h4><p>Perlindungan jangka panjang. Sumber: Gulati (2020), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait condition-based maintenance (CBM): arsitektur (deteksi → data →</h3></summary>
-
+  <summary><h3>C. Mengawasi Kualitas Kunjungan Vendor</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan vendor benar-benar mengukur pada kondisi operasi tepat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan condition-based maintenance (CBM): arsitektur (deteksi → data → secara tepat dalam rangkaian pertanyaan terbuka seputar condition-based maintenance (CBM): arsitektur (deteksi → data →. Pada akhir subbab, pembaca sanggup membedakan condition-based maintenance (CBM): arsitektur (deteksi → data → dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar condition-based maintenance (CBM): arsitektur (deteksi → data →.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait condition-based maintenance (CBM): arsitektur (deteksi → data → dalam pertanyaan terbuka seputar condition-based maintenance (CBM): arsitektur (deteksi → data →</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; kerangka kerja terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah condition-based maintenance (CBM): arsitektur (deteksi → data →, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Pembaca dikenalkan pada kosakata pokoknya — condition-based maintenance (CBM): arsitektur (deteksi → data → — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar condition-based maintenance (CBM): arsitektur (deteksi → data →, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tujuh pertanyaan Moubray menuntun analisis RCM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks condition-based maintenance (CBM): arsitektur (deteksi → data →.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada condition-based maintenance (CBM): arsitektur (deteksi → data →, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar condition-based maintenance (CBM): arsitektur (deteksi → data → yang memuat condition-based maintenance (CBM): arsitektur (deteksi → data →: diketahui dan ditanyakan ditulis lebih dulu, pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding diterapkan pada condition-based maintenance (CBM): arsitektur (deteksi → data → baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada condition-based maintenance (CBM): arsitektur (deteksi → data → diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada condition-based maintenance (CBM): arsitektur (deteksi → data →, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar condition-based maintenance (CBM): arsitektur (deteksi → data → dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme condition-based maintenance (CBM): arsitektur (deteksi → data → langkah demi langkah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan condition-based maintenance (CBM): arsitektur (deteksi → data →") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme condition-based maintenance (CBM): arsitektur (deteksi → data → langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, condition-based maintenance (CBM): arsitektur (deteksi → data → kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan condition-based maintenance (CBM): arsitektur (deteksi → data →", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem run-to-failure sah untuk mode tanpa konsekuensi serius dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mencegah laporan copy-paste atau pengukuran terburu-buru.</p>
+  <h4>Poin bahasan</h4><p>Pendamping internal singkat; cek timestamp foto; verifikasi titik ukur.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tinjau minimal 1 laporan sampel acak tiap kunjungan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Temani vendor di kunjungan awal. (2) Cek konsistensi nomor tag. (3) Bahas temuan langsung sebelum vendor pulang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Diskusi 15 menit bersama vendor sebelum pulang mempercepat penerbitan WO Merah di hari sama. Latihan: waktu terbaik membahas temuan darurat vendor (kunci: sebelum vendor meninggalkan lokasi).</p>
+  <h4>Batas Cakupan</h4><p>Disiplin pengawasan lapangan.</p>
+  <h4>Keterkaitan</h4><p>Menjaga mutu layanan luar. Sumber: ISO 17359:2018.</p>
   </details>
-
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan condition-based maintenance (CBM): arsitektur (deteksi → data →</h3></summary>
-
+  <summary><h3>D. Menilai Kinerja Vendor Secara Objektif</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan tiga metrik sederhana saat perpanjangan kontrak.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan condition-based maintenance (CBM): arsitektur (deteksi → data → secara tepat dalam rangkaian pertanyaan terbuka seputar condition-based maintenance (CBM): arsitektur (deteksi → data →. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil condition-based maintenance (CBM): arsitektur (deteksi → data → dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan condition-based maintenance (CBM): arsitektur (deteksi → data → dalam pertanyaan terbuka seputar condition-based maintenance (CBM): arsitektur (deteksi → data →</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; dimensi hitung terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti condition-based maintenance (CBM): arsitektur (deteksi → data → sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Unsur istilah yang menyusunnya (condition-based maintenance (CBM): arsitektur (deteksi → data →) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar condition-based maintenance (CBM): arsitektur (deteksi → data → umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur condition-based maintenance (CBM): arsitektur (deteksi → data → diringkas oleh pakem kelompok berikut: tujuh pertanyaan Moubray menuntun analisis RCM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi condition-based maintenance (CBM): arsitektur (deteksi → data → pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus condition-based maintenance (CBM): arsitektur (deteksi → data → dari awal sampai akhir: rumusan soal, penerapan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus pada condition-based maintenance (CBM): arsitektur (deteksi → data →, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data condition-based maintenance (CBM): arsitektur (deteksi → data → yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang condition-based maintenance (CBM): arsitektur (deteksi → data → dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar condition-based maintenance (CBM): arsitektur (deteksi → data →. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait condition-based maintenance (CBM): arsitektur (deteksi → data →") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam condition-based maintenance (CBM): arsitektur (deteksi → data →") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait condition-based maintenance (CBM): arsitektur (deteksi → data →" sebagai bekal masuk; tanpa bekal itu, condition-based maintenance (CBM): arsitektur (deteksi → data → kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam condition-based maintenance (CBM): arsitektur (deteksi → data →", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem run-to-failure sah untuk mode tanpa konsekuensi serius; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil condition-based maintenance (CBM): arsitektur (deteksi → data → sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada condition-based maintenance (CBM): arsitektur (deteksi → data → rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar condition-based maintenance (CBM): arsitektur (deteksi → data →. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tujuh pertanyaan Moubray menuntun analisis RCM, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Membedakan vendor bernilai tinggi dari sekadar murah.</p>
+  <h4>Poin bahasan</h4><p>1) Ketepatan jadwal & SLA, 2) Akurasi diagnosis (as-found), 3) Jumlah missed failure.</p>
+  <h4>Definisi &amp; notasi</h4><p>Evaluasi tahunan berdasar bukti CMMS.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tarik rekap 12 bulan. (2) Nilai ketiga metrik. (3) Bahas perbaikan atau tender ulang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Vendor sedikit lebih mahal namun berakurasi 92% jauh lebih hemat daripada vendor murah berakurasi 55%. Latihan: 2 metrik mutu terpenting vendor PdM (kunci: akurasi diagnosis dan ketepatan SLA).</p>
+  <h4>Batas Cakupan</h4><p>Terhubung Bab 6B.</p>
+  <h4>Keterkaitan</h4><p>Objektivitas kontrak. Sumber: Gulati (2020), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam condition-based maintenance (CBM): arsitektur (deteksi → data →</h3></summary>
-
+  <summary><h3>E. Transisi Pengetahuan ke Tim Internal</h3></summary>
+  <p><strong>Catatan:</strong> Mendorong vendor menjelaskan kasus menarik untuk belajar bersama.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan condition-based maintenance (CBM): arsitektur (deteksi → data → secara tepat dalam rangkaian pertanyaan terbuka seputar condition-based maintenance (CBM): arsitektur (deteksi → data →. Pada akhir subbab, pembaca sanggup membedakan condition-based maintenance (CBM): arsitektur (deteksi → data → dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar condition-based maintenance (CBM): arsitektur (deteksi → data →.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam condition-based maintenance (CBM): arsitektur (deteksi → data → dalam pertanyaan terbuka seputar condition-based maintenance (CBM): arsitektur (deteksi → data →</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; kerangka kerja terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti condition-based maintenance (CBM): arsitektur (deteksi → data → sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Unsur istilah yang menyusunnya (condition-based maintenance (CBM): arsitektur (deteksi → data →) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar condition-based maintenance (CBM): arsitektur (deteksi → data → umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur condition-based maintenance (CBM): arsitektur (deteksi → data → diringkas oleh pakem kelompok berikut: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi condition-based maintenance (CBM): arsitektur (deteksi → data → pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus condition-based maintenance (CBM): arsitektur (deteksi → data → dari awal sampai akhir: rumusan soal, penerapan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus pada condition-based maintenance (CBM): arsitektur (deteksi → data →, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data condition-based maintenance (CBM): arsitektur (deteksi → data → yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang condition-based maintenance (CBM): arsitektur (deteksi → data → dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar condition-based maintenance (CBM): arsitektur (deteksi → data →. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan condition-based maintenance (CBM): arsitektur (deteksi → data →") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan condition-based maintenance (CBM): arsitektur (deteksi → data →" sebagai bekal masuk; tanpa bekal itu, condition-based maintenance (CBM): arsitektur (deteksi → data → kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar condition-based maintenance (CBM): arsitektur (deteksi → data → untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar follow-through dan verifikasi". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem run-to-failure sah untuk mode tanpa konsekuensi serius; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil condition-based maintenance (CBM): arsitektur (deteksi → data → sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Meningkatkan kompetensi tim pabrik secara bertahap.</p>
+  <h4>Poin bahasan</h4><p>Sesi bedah kasus 30 menit tiap kuartal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dokumentasikan pelajaran di arsip aset.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Pilih 1 kasus unik kuartal ini. (2) Minta vendor menjelaskan mekanismenya. (3) Catat ke panduan internal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Transfer pengetahuan membuat tim internal makin tajam membaca laporan dan mengambil keputusan cepat. Latihan: durasi praktis bedah kasus triwulanan (kunci: ~30 menit).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Penguatan kompetensi internal. Sumber: Gulati (2020), Bab 6.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 16: Pertanyaan terbuka seputar follow-through dan verifikasi</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Perawatan Berbasis Kondisi: Menutup Loop dengan PDM" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui besaran penentu dan hubungan dasar follow-through dan verifikasi; Penerapan follow-through dan verifikasi pada kasus nyata; Salah tafsir yang lazim mengenai follow-through dan verifikasi; Pertanyaan terbuka terkait follow-through dan verifikasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar follow-through dan verifikasi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 16: Template Praktis Loop CBM</h2></summary>
+<p><strong>Catatan:</strong> Empat lembar kerja ringkas siap digunakan di pabrik.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar follow-through dan verifikasi</h3></summary>
-
+  <summary><h3>A. Template 1: Tabel Kesehatan Aset (Lampu Lalu Lintas)</h3></summary>
+  <p><strong>Catatan:</strong> Daftar aset kritis berisi status warna getaran, oli, suhu, dan aksi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan follow-through dan verifikasi secara tepat dalam rangkaian pertanyaan terbuka seputar follow-through dan verifikasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil follow-through dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pertanyaan terbuka seputar follow-through dan verifikasi</li>
-    <li>Pokok hubungan dasar follow-through pada subbab ini</li>
-    <li>Pokok verifikasi pada subbab ini</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; kerangka kerja terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah follow-through dan verifikasi, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Istilah penyusunnya — follow-through; verifikasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar follow-through dan verifikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks follow-through dan verifikasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada follow-through dan verifikasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar follow-through dan verifikasi yang memuat follow-through: diketahui dan ditanyakan ditulis lebih dulu, pakem run-to-failure sah untuk mode tanpa konsekuensi serius diterapkan pada follow-through dan verifikasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada follow-through diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada follow-through dan verifikasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar follow-through dan verifikasi. Ruang subbab berikutnya ("Penerapan follow-through dan verifikasi pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, follow-through dan verifikasi meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar follow-through dan verifikasi. Ke depan, hasilnya diteruskan ke "Penerapan follow-through dan verifikasi pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem perawatan intrusif berlebih justru dapat memicu cacat baru dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada follow-through dan verifikasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kurva P-F memberi jendela deteksi sebelum gagal fungsional); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Melihat kesehatan seluruh pabrik dalam satu layar.</p>
+  <h4>Poin bahasan</h4><p>Aset, Tier, Getaran, Oli, IR, Ultrasonik, Status Akhir, No. WO, Tenggat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Urutkan baris Merah di paling atas.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Perbarui tiap laporan masuk. (2) Tampilkan di rapat mingguan. (3) Arsipkan riwayat bulanan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Satu lembar memudahkan manajer memfokuskan perhatian dalam 2 menit pertama rapat. Latihan: urutan tampilan terbaik (kunci: aset Merah paling atas).</p>
+  <h4>Batas Cakupan</h4><p>Alat bantu praktis.</p>
+  <h4>Keterkaitan</h4><p>Terhubung Bab 3A. Sumber: Gulati (2020), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan follow-through dan verifikasi pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Template 2: Form Notifikasi Alarm ke Planner</h3></summary>
+  <p><strong>Catatan:</strong> Jembatan standar dari analis menuju penerbitan WO CMMS.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan follow-through dan verifikasi secara tepat dalam rangkaian pertanyaan terbuka seputar follow-through dan verifikasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok follow-through tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan follow-through dalam pertanyaan terbuka seputar follow-through dan verifikasi</li>
-    <li>Pokok verifikasi pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; kerangka kerja terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: follow-through dan verifikasi dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tujuh pertanyaan Moubray menuntun analisis RCM. Istilah penyusunnya — follow-through; verifikasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar follow-through dan verifikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada follow-through dan verifikasi bertumpu pada pakem kelompok ini: run-to-failure sah untuk mode tanpa konsekuensi serius. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal follow-through dan verifikasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar follow-through dan verifikasi diambil kasus yang memuat follow-through, lalu follow-through dan verifikasi dikerjakan mengikuti pakem perawatan intrusif berlebih justru dapat memicu cacat baru sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data follow-through dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga follow-through dan verifikasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar follow-through dan verifikasi. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar follow-through dan verifikasi") dan subbab berikutnya ("Salah tafsir yang lazim mengenai follow-through dan verifikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar follow-through dan verifikasi" sebagai bekal masuk; tanpa bekal itu, follow-through dan verifikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai follow-through dan verifikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar follow-through dan verifikasi dengan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada follow-through dan verifikasi, kekeliruan khas pembaca adalah tertukar antara follow-through dan verifikasi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memastikan tak ada detail lokasi atau tenggat terlewat.</p>
+  <h4>Poin bahasan</h4><p>Tag aset, kode mode diduga, nilai ukur vs alarm, rekomendasi aksi, tenggat P-F.</p>
+  <h4>Definisi &amp; notasi</h4><p>Isi ringkas maks setengah halaman.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Analis isi saat verifikasi valid. (2) Kirim ke planner. (3) Planner balas dengan nomor WO.</p>
+  <h4>Contoh &amp; latihan</h4><p>Nomor WO balasan menjadi tanda resmi bahwa bola sudah berpindah ke jalur perencanaan. Latihan: bukti resmi alarm sudah diterima planner (kunci: terbit nomor WO).</p>
+  <h4>Batas Cakupan</h4><p>Terhubung Bab 5B.</p>
+  <h4>Keterkaitan</h4><p>Penutup celah komunikasi. Sumber: Palmer (2019), Bab 10.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai follow-through dan verifikasi</h3></summary>
-
+  <summary><h3>C. Template 3: Lembar Verifikasi & As-Found</h3></summary>
+  <p><strong>Catatan:</strong> Rekaman gabungan hasil ukur ulang dan kondisi fisik komponen bekas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan follow-through dan verifikasi secara tepat dalam rangkaian pertanyaan terbuka seputar follow-through dan verifikasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok follow-through tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai follow-through dalam pertanyaan terbuka seputar follow-through dan verifikasi</li>
-    <li>Pokok verifikasi pada subbab ini</li>
-    <li>Kerangka: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; dimensi hitung terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti follow-through dan verifikasi sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Istilah penyusunnya — follow-through; verifikasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar follow-through dan verifikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur follow-through dan verifikasi diringkas oleh pakem kelompok berikut: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi follow-through dan verifikasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus follow-through dari awal sampai akhir: rumusan soal, penerapan pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional pada follow-through dan verifikasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data follow-through yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang follow-through dan verifikasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar follow-through dan verifikasi. Ruang subbab sebelumnya ("Penerapan follow-through dan verifikasi pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait follow-through dan verifikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan follow-through dan verifikasi pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, follow-through dan verifikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait follow-through dan verifikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem run-to-failure sah untuk mode tanpa konsekuensi serius; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil follow-through dan verifikasi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada follow-through dan verifikasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar follow-through dan verifikasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mengumpulkan bukti akurasi diagnosis dan ROI.</p>
+  <h4>Poin bahasan</h4><p>No. WO, nilai sebelum, nilai sesudah, kondisi fisik, cocok (Y/T), estimasi hemat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Isi dalam 7 hari pasca perbaikan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Masukkan data ukur ulang. (2) Centang kecocokan dugaan. (3) Hitung estimasi penghematan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kumpulan lembar ini menjadi bukti kuat saat meminta perpanjangan anggaran alat PdM. Latihan: dua komponen utama verifikasi (kunci: ukur ulang normal dan kondisi as-found).</p>
+  <h4>Batas Cakupan</h4><p>Terhubung Bab 6A-C.</p>
+  <h4>Keterkaitan</h4><p>Arsip ROI terpercaya. Sumber: ISO 17359:2018, Klausul 8.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait follow-through dan verifikasi</h3></summary>
-
+  <summary><h3>D. Template 4: Jadwal Rute dan Matriks SLA</h3></summary>
+  <p><strong>Catatan:</strong> Peta kapan tiap aset diukur dan berapa hari laporan harus terbit.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan follow-through dan verifikasi secara tepat dalam rangkaian pertanyaan terbuka seputar follow-through dan verifikasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil follow-through dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait follow-through dalam pertanyaan terbuka seputar follow-through dan verifikasi</li>
-    <li>Pokok verifikasi pada subbab ini</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; kerangka kerja terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: follow-through dan verifikasi dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tujuh pertanyaan Moubray menuntun analisis RCM. Unsur istilah yang menyusunnya (follow-through; verifikasi) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar follow-through dan verifikasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada follow-through dan verifikasi bertumpu pada pakem kelompok ini: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal follow-through dan verifikasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar follow-through dan verifikasi diambil kasus yang memuat follow-through, lalu follow-through dan verifikasi dikerjakan mengikuti pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data follow-through dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga follow-through dan verifikasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar follow-through dan verifikasi. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai follow-through dan verifikasi") dan subbab berikutnya ("Sejarah singkat pemahaman tentang follow-through dan verifikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai follow-through dan verifikasi" sebagai bekal masuk; tanpa bekal itu, follow-through dan verifikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang follow-through dan verifikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar follow-through dan verifikasi dengan pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menjamin konsistensi waktu antar siklus ukur.</p>
+  <h4>Poin bahasan</h4><p>Area, jumlah aset, teknik, frekuensi, penanggung jawab, SLA laporan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tempel di papan kerja tim keandalan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tetapkan minggu ukur tetap. (2) Kunci SLA kritis 24 jam. (3) Tinjau beban tiap kuartal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jadwal jelas mencegah penumpukan tugas analisis di akhir bulan. Latihan: SLA standar temuan kritis Merah (kunci: <= 24 jam).</p>
+  <h4>Batas Cakupan</h4><p>Terhubung Bab 3E.</p>
+  <h4>Keterkaitan</h4><p>Disiplin waktu rutin. Sumber: Gulati (2020), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang follow-through dan verifikasi</h3></summary>
-
+  <summary><h3>E. Panduan Menjaga Template Tetap Ramping</h3></summary>
+  <p><strong>Catatan:</strong> Hindari menambah kolom yang tak dipakai mengambil keputusan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan follow-through dan verifikasi secara tepat dalam rangkaian pertanyaan terbuka seputar follow-through dan verifikasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil follow-through dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang follow-through dalam pertanyaan terbuka seputar follow-through dan verifikasi</li>
-    <li>Pokok verifikasi pada subbab ini</li>
-    <li>Kerangka: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; dimensi hitung terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: follow-through dan verifikasi dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tujuh pertanyaan Moubray menuntun analisis RCM. Istilah penyusunnya — follow-through; verifikasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar follow-through dan verifikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada follow-through dan verifikasi bertumpu pada pakem kelompok ini: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal follow-through dan verifikasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar follow-through dan verifikasi diambil kasus yang memuat follow-through, lalu follow-through dan verifikasi dikerjakan mengikuti pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data follow-through dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga follow-through dan verifikasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar follow-through dan verifikasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait follow-through dan verifikasi") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam follow-through dan verifikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait follow-through dan verifikasi" sebagai bekal masuk; tanpa bekal itu, follow-through dan verifikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam follow-through dan verifikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar follow-through dan verifikasi dengan pakem RCM mulai dari fungsi, bukan dari komponen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memastikan kru tetap rajin memperbarui data.</p>
+  <h4>Poin bahasan</h4><p>Tinjau tiap 6 bulan; hapus kolom kosong berulang.</p>
+  <h4>Definisi &amp; notasi</h4><p>Target waktu pembaruan mingguan < 30 menit.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Cek kolom mana yang memicu aksi. (2) Ringkas selebihnya. (3) Gunakan otomasi sederhana bila tersedia.</p>
+  <h4>Contoh &amp; latihan</h4><p>Template ramping jauh lebih berumur panjang daripada sistem rumit yang ditinggalkan tim. Latihan: prinsip utama merancang template kerja (kunci: setiap kolom harus mendukung keputusan).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 16.</p>
+  <h4>Keterkaitan</h4><p>Disiplin kesederhanaan. Sumber: Gulati (2020), Bab 6.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam follow-through dan verifikasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan follow-through dan verifikasi secara tepat dalam rangkaian pertanyaan terbuka seputar follow-through dan verifikasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil follow-through dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam follow-through dalam pertanyaan terbuka seputar follow-through dan verifikasi</li>
-    <li>Pokok verifikasi pada subbab ini</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dimensi hitung terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: follow-through dan verifikasi dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tujuh pertanyaan Moubray menuntun analisis RCM. Istilah penyusunnya — follow-through; verifikasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar follow-through dan verifikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada follow-through dan verifikasi bertumpu pada pakem kelompok ini: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal follow-through dan verifikasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar follow-through dan verifikasi diambil kasus yang memuat follow-through, lalu follow-through dan verifikasi dikerjakan mengikuti pakem perawatan intrusif berlebih justru dapat memicu cacat baru sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data follow-through dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga follow-through dan verifikasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar follow-through dan verifikasi. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang follow-through dan verifikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang follow-through dan verifikasi" sebagai bekal masuk; tanpa bekal itu, follow-through dan verifikasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar follow-through dan verifikasi untuk dipakai pada bab berikutnya, "Kapan on-condition versus scheduled". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar follow-through dan verifikasi dengan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 17: Kapan on-condition versus scheduled</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Perawatan Berbasis Kondisi: Menutup Loop dengan PDM" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui besaran penentu dan hubungan dasar kapan on-condition versus scheduled; Bukti, data, dan contoh pendukung kapan on-condition versus scheduled; Penerapan kapan on-condition versus scheduled pada kasus nyata; Salah tafsir yang lazim mengenai kapan on-condition versus scheduled. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kapan on-condition versus scheduled sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 17: Tahapan Kematangan Program CBM</h2></summary>
+<p><strong>Catatan:</strong> Peta jalan bertahap dari nol hingga sistem terintegrasi penuh.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar kapan on-condition versus scheduled</h3></summary>
-
+  <summary><h3>A. Tahap 1: Pilot Terfokus (Bulan 1-6)</h3></summary>
+  <p><strong>Catatan:</strong> Mulai kecil di 15-25 aset paling kritis dengan 1-2 teknik utama.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapan on-condition versus scheduled secara tepat dalam rangkaian kapan on-condition versus scheduled. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kapan on-condition versus scheduled — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam kapan on-condition versus scheduled</li>
-    <li>Pokok hubungan dasar kapan on-condition versus scheduled pada subbab ini</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; kerangka kerja terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kapan on-condition versus scheduled, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Pembaca dikenalkan pada kosakata pokoknya — kapan on-condition versus scheduled — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kapan on-condition versus scheduled, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kapan on-condition versus scheduled.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kapan on-condition versus scheduled, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kapan on-condition versus scheduled yang memuat kapan on-condition versus scheduled: diketahui dan ditanyakan ditulis lebih dulu, pakem tujuh pertanyaan Moubray menuntun analisis RCM diterapkan pada kapan on-condition versus scheduled baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kapan on-condition versus scheduled diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kapan on-condition versus scheduled, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kapan on-condition versus scheduled dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung kapan on-condition versus scheduled") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kapan on-condition versus scheduled meletakkan bekal bagi seluruh rangkaian kapan on-condition versus scheduled. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung kapan on-condition versus scheduled", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem perawatan intrusif berlebih justru dapat memicu cacat baru dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kapan on-condition versus scheduled ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (RCM mulai dari fungsi, bukan dari komponen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Meraih keberhasilan awal cepat untuk membangun dukungan.</p>
+  <h4>Poin bahasan</h4><p>Audit aset -> pilih getaran/IR -> bentuk loop WO -> catat 3 tangkapan dini.</p>
+  <h4>Definisi &amp; notasi</h4><p>Hindari langsung membeli alat untuk seluruh pabrik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Pilih 1 lini bottleneck. (2) Jalankan loop penuh sampai verifikasi. (3) Publikasikan penghematan awal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sukses cepat di satu lini membuka pintu persetujuan anggaran tahap berikutnya. Latihan: jumlah aset ideal fase pilot (kunci: ~15-25 aset paling kritis).</p>
+  <h4>Batas Cakupan</h4><p>Pola adopsi praktis.</p>
+  <h4>Keterkaitan</h4><p>Titik mulai realistis. Sumber: ISO 17359:2018, Klausul 4.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung kapan on-condition versus scheduled</h3></summary>
-
+  <summary><h3>B. Tahap 2: Perluasan & Integrasi CMMS (Bulan 7-18)</h3></summary>
+  <p><strong>Catatan:</strong> Menambah analisis oli/ultrasonik dan merapikan KPI bulanan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapan on-condition versus scheduled secara tepat dalam rangkaian kapan on-condition versus scheduled. Pada akhir subbab, pembaca sanggup membedakan kapan on-condition versus scheduled dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kapan on-condition versus scheduled.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam kapan on-condition versus scheduled</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung kapan on-condition versus scheduled pada subbab ini</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; dimensi hitung terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kapan on-condition versus scheduled sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Istilah penyusunnya — kapan on-condition versus scheduled — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kapan on-condition versus scheduled. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kapan on-condition versus scheduled diringkas oleh pakem kelompok berikut: perawatan intrusif berlebih justru dapat memicu cacat baru. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kapan on-condition versus scheduled pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kapan on-condition versus scheduled dari awal sampai akhir: rumusan soal, penerapan pakem RCM mulai dari fungsi, bukan dari komponen pada kapan on-condition versus scheduled, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kapan on-condition versus scheduled yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kapan on-condition versus scheduled dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kapan on-condition versus scheduled. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar kapan on-condition versus scheduled") dan subbab berikutnya ("Penerapan kapan on-condition versus scheduled pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar kapan on-condition versus scheduled" sebagai bekal masuk; tanpa bekal itu, kapan on-condition versus scheduled kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan kapan on-condition versus scheduled pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kapan on-condition versus scheduled sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengubah proyek pilot menjadi standar operasional pabrik.</p>
+  <h4>Poin bahasan</h4><p>Status lampu terpadu, SLA tegas, pelatihan operator, evaluasi vendor.</p>
+  <h4>Definisi &amp; notasi</h4><p>Target penutupan WO >= 85%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Integrasikan seluruh rute ke jadwal W+1. (2) Mulai rapat tinjauan bulanan. (3) Kalibrasi baseline.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sistem tidak lagi bergantung pada satu orang juara melainkan berjalan lewat prosedur tetap. Latihan: tanda masuk tahap 2 (kunci: integrasi rutin ke CMMS dan rapat bulanan).</p>
+  <h4>Batas Cakupan</h4><p>Pendewasaan organisasi.</p>
+  <h4>Keterkaitan</h4><p>Konsolidasi proses. Sumber: Gulati (2020), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan kapan on-condition versus scheduled pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Tahap 3: Optimasi Berbasis Risiko (Tahun 2+)</h3></summary>
+  <p><strong>Catatan:</strong> Menyesuaikan interval dinamis, sensor online terpilih, dan studi P-F lokal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapan on-condition versus scheduled secara tepat dalam rangkaian kapan on-condition versus scheduled. Pada akhir subbab, pembaca sanggup membedakan kapan on-condition versus scheduled dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kapan on-condition versus scheduled.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan kapan on-condition versus scheduled pada kasus nyata dalam kapan on-condition versus scheduled</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; dimensi hitung terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kapan on-condition versus scheduled dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Istilah penyusunnya — kapan on-condition versus scheduled — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kapan on-condition versus scheduled. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kapan on-condition versus scheduled bertumpu pada pakem kelompok ini: tujuh pertanyaan Moubray menuntun analisis RCM. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kapan on-condition versus scheduled dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kapan on-condition versus scheduled diambil kasus yang memuat kapan on-condition versus scheduled, lalu kapan on-condition versus scheduled dikerjakan mengikuti pakem RCM mulai dari fungsi, bukan dari komponen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kapan on-condition versus scheduled dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kapan on-condition versus scheduled harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kapan on-condition versus scheduled dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung kapan on-condition versus scheduled") dan subbab berikutnya ("Salah tafsir yang lazim mengenai kapan on-condition versus scheduled") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung kapan on-condition versus scheduled" sebagai bekal masuk; tanpa bekal itu, kapan on-condition versus scheduled kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai kapan on-condition versus scheduled", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan kapan on-condition versus scheduled dengan pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kapan on-condition versus scheduled, kekeliruan khas pembaca adalah tertukar antara kapan on-condition versus scheduled dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memaksimalkan ROI dengan menekan alarm palsu dan missed failure.</p>
+  <h4>Poin bahasan</h4><p>Integrasi penuh ke strategi RCM dan anggaran gudang suku cadang.</p>
+  <h4>Definisi &amp; notasi</h4><p>Target penutupan WO >= 95% dan akurasi >= 85%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Pakai data historis pabrik memperbarui P-F. (2) Pertimbangkan sensor online pada bottleneck ekstrem. (3) Hubungkan ke LCC.</p>
+  <h4>Contoh &amp; latihan</h4><p>Di tahap matang, mayoritas pekerjaan besar berasal dari temuan dini terencana bukan darurat. Latihan: sumber data utama optimasi tahap 3 (kunci: data historis P-F dan as-found pabrik sendiri).</p>
+  <h4>Batas Cakupan</h4><p>Menuju kelas dunia.</p>
+  <h4>Keterkaitan</h4><p>Integrasi jangka panjang. Sumber: ISO 17359:2018, Klausul 8.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai kapan on-condition versus scheduled</h3></summary>
-
+  <summary><h3>D. Menjaga Momentum Saat Pergantian Personel</h3></summary>
+  <p><strong>Catatan:</strong> Mendokumentasikan prosedur rute, trigger, dan template di satu panduan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapan on-condition versus scheduled secara tepat dalam rangkaian kapan on-condition versus scheduled. Pada akhir subbab, pembaca sanggup membedakan kapan on-condition versus scheduled dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kapan on-condition versus scheduled.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai kapan on-condition versus scheduled dalam kapan on-condition versus scheduled</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; dimensi hitung terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kapan on-condition versus scheduled dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Unsur istilah yang menyusunnya (kapan on-condition versus scheduled) diurai lebih dulu, sebab kekeliruan pada kapan on-condition versus scheduled umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kapan on-condition versus scheduled bertumpu pada pakem kelompok ini: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kapan on-condition versus scheduled dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kapan on-condition versus scheduled diambil kasus yang memuat kapan on-condition versus scheduled, lalu kapan on-condition versus scheduled dikerjakan mengikuti pakem run-to-failure sah untuk mode tanpa konsekuensi serius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kapan on-condition versus scheduled dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kapan on-condition versus scheduled harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kapan on-condition versus scheduled. Ruang subbab sebelumnya ("Penerapan kapan on-condition versus scheduled pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait kapan on-condition versus scheduled") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan kapan on-condition versus scheduled pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, kapan on-condition versus scheduled kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait kapan on-condition versus scheduled", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan kapan on-condition versus scheduled dengan pakem perawatan intrusif berlebih justru dapat memicu cacat baru; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kapan on-condition versus scheduled, kekeliruan khas pembaca adalah tertukar antara kapan on-condition versus scheduled dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mencegah program CBM mati saat analis utama pindah.</p>
+  <h4>Poin bahasan</h4><p>Standard Operating Procedure (SOP) singkat dan cadangan teknisi terlatih.</p>
+  <h4>Definisi &amp; notasi</h4><p>Lakukan rotasi belajar silang antar staf.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Simpan seluruh SOP di folder bersama. (2) Latih minimal 1 orang cadangan. (3) Tinjau saat audit tahunan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pendampingan silang menjaga jadwal ukur tetap 100% jalan meski analis cuti atau pindah. Latihan: cara terbaik mencegah ketergantungan satu orang (kunci: dokumentasi SOP & pelatihan cadangan).</p>
+  <h4>Batas Cakupan</h4><p>Ketahanan organisasi.</p>
+  <h4>Keterkaitan</h4><p>Keberlanjutan jangka panjang. Sumber: Gulati (2020), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait kapan on-condition versus scheduled</h3></summary>
-
+  <summary><h3>E. Ringkasan Langkah Awal Minggu Pertama</h3></summary>
+  <p><strong>Catatan:</strong> Tiga tindakan konkret membangun pondasi loop CBM segera.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapan on-condition versus scheduled secara tepat dalam rangkaian kapan on-condition versus scheduled. Pada akhir subbab, pembaca sanggup membedakan kapan on-condition versus scheduled dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kapan on-condition versus scheduled.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait kapan on-condition versus scheduled dalam kapan on-condition versus scheduled</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; dimensi hitung terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kapan on-condition versus scheduled, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Unsur istilah yang menyusunnya (kapan on-condition versus scheduled) diurai lebih dulu, sebab kekeliruan pada kapan on-condition versus scheduled umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kapan on-condition versus scheduled.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kapan on-condition versus scheduled, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kapan on-condition versus scheduled yang memuat kapan on-condition versus scheduled: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional diterapkan pada kapan on-condition versus scheduled baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kapan on-condition versus scheduled diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kapan on-condition versus scheduled, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kapan on-condition versus scheduled. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai kapan on-condition versus scheduled") dan subbab berikutnya ("Sejarah singkat pemahaman tentang kapan on-condition versus scheduled") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai kapan on-condition versus scheduled" sebagai bekal masuk; tanpa bekal itu, kapan on-condition versus scheduled kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang kapan on-condition versus scheduled", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem perawatan intrusif berlebih justru dapat memicu cacat baru dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mendorong aksi nyata selesai membaca Buku 27.</p>
+  <h4>Poin bahasan</h4><p>1) Pilih 10 aset kritis; 2) Tulis tabel respons Alert/Alarm; 3) Pastikan kode WO CBM aktif di CMMS.</p>
+  <h4>Definisi &amp; notasi</h4><p>Fokus menutup loop lebih dulu dibanding menambah alat.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Diskusikan bersama planner dan operasi. (2) Uji pada 1 alarm pertama sampai tuntas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Satu loop tertutup sempurna jauh lebih bernilai daripada seratus laporan menumpuk. Latihan: langkah paling prioritas minggu pertama (kunci: pilih aset kritis & aktifkan jalur WO CBM).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 17.</p>
+  <h4>Keterkaitan</h4><p>Persiapan sintesis Bab 18. Sumber: ISO 17359:2018; Gulati (2020).</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang kapan on-condition versus scheduled</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapan on-condition versus scheduled secara tepat dalam rangkaian kapan on-condition versus scheduled. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kapan on-condition versus scheduled dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang kapan on-condition versus scheduled dalam kapan on-condition versus scheduled</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; kerangka kerja terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kapan on-condition versus scheduled, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Pembaca dikenalkan pada kosakata pokoknya — kapan on-condition versus scheduled — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kapan on-condition versus scheduled, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kapan on-condition versus scheduled.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kapan on-condition versus scheduled, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kapan on-condition versus scheduled yang memuat kapan on-condition versus scheduled: diketahui dan ditanyakan ditulis lebih dulu, pakem run-to-failure sah untuk mode tanpa konsekuensi serius diterapkan pada kapan on-condition versus scheduled baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kapan on-condition versus scheduled diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kapan on-condition versus scheduled, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kapan on-condition versus scheduled. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait kapan on-condition versus scheduled") dan subbab berikutnya ("Sintesis sementara mengenai kapan on-condition versus scheduled") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait kapan on-condition versus scheduled" sebagai bekal masuk; tanpa bekal itu, kapan on-condition versus scheduled kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai kapan on-condition versus scheduled", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem RCM mulai dari fungsi, bukan dari komponen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai kapan on-condition versus scheduled</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapan on-condition versus scheduled secara tepat dalam rangkaian kapan on-condition versus scheduled. Pada akhir subbab, pembaca sanggup membedakan kapan on-condition versus scheduled dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kapan on-condition versus scheduled.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai kapan on-condition versus scheduled dalam kapan on-condition versus scheduled</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; dimensi hitung terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kapan on-condition versus scheduled, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Istilah penyusunnya — kapan on-condition versus scheduled — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kapan on-condition versus scheduled. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: run-to-failure sah untuk mode tanpa konsekuensi serius. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kapan on-condition versus scheduled.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kapan on-condition versus scheduled, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kapan on-condition versus scheduled yang memuat kapan on-condition versus scheduled: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional diterapkan pada kapan on-condition versus scheduled baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kapan on-condition versus scheduled diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kapan on-condition versus scheduled, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kapan on-condition versus scheduled. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang kapan on-condition versus scheduled") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang kapan on-condition versus scheduled" sebagai bekal masuk; tanpa bekal itu, kapan on-condition versus scheduled kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kapan on-condition versus scheduled untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang kapan on-condition versus scheduled". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 18: Sejarah perkembangan pemahaman tentang kapan on-condition versus scheduled</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Perawatan Berbasis Kondisi: Menutup Loop dengan PDM" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui mekanisme kapan on-condition versus scheduled langkah demi langkah; Bukti, data, dan contoh pendukung kapan on-condition versus scheduled; Penerapan kapan on-condition versus scheduled pada kasus nyata; Batas keabsahan dan kegagalan model kapan on-condition versus scheduled. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang kapan on-condition versus scheduled sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 18: Sintesis dan Transisi ke Buku 28</h2></summary>
+<p><strong>Catatan:</strong> Merangkum seluruh rangkaian Buku 27 dan menuju turnaround pabrik besar.</p>
   <details>
-  <summary><h3>A. Mekanisme kapan on-condition versus scheduled langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Peta Konsep Terpadu Loop CBM</h3></summary>
+  <p><strong>Catatan:</strong> Alur lengkap deteksi -> data -> trigger -> analisis -> WO -> aksi -> verifikasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapan on-condition versus scheduled secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang kapan on-condition versus scheduled. Pada akhir subbab, pembaca sanggup membedakan kapan on-condition versus scheduled dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang kapan on-condition versus scheduled.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme kapan on-condition versus scheduled langkah demi langkah dalam sejarah perkembangan pemahaman tentang kapan on-condition versus scheduled</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; dimensi hitung terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kapan on-condition versus scheduled, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Unsur istilah yang menyusunnya (kapan on-condition versus scheduled) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang kapan on-condition versus scheduled umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: perawatan intrusif berlebih justru dapat memicu cacat baru. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kapan on-condition versus scheduled.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kapan on-condition versus scheduled, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang kapan on-condition versus scheduled yang memuat kapan on-condition versus scheduled: diketahui dan ditanyakan ditulis lebih dulu, pakem RCM mulai dari fungsi, bukan dari komponen diterapkan pada kapan on-condition versus scheduled baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kapan on-condition versus scheduled diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kapan on-condition versus scheduled, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang kapan on-condition versus scheduled. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung kapan on-condition versus scheduled") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kapan on-condition versus scheduled meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang kapan on-condition versus scheduled. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung kapan on-condition versus scheduled", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kapan on-condition versus scheduled ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (perawatan intrusif berlebih justru dapat memicu cacat baru); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Melihat kesatuan Bab 1 sampai Bab 17 dalam satu gambar besar.</p>
+  <h4>Poin bahasan</h4><p>Kunci nilai CBM bukan pada canggihnya grafik melainkan disiplin menutup loop.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rute disiplin + trigger jujur + SLA cepat + verifikasi hijau.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Audit aset ISO 17359. (2) Integrasi ke planning Buku 26. (3) Evaluasi ROI berkala.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan menutup loop, pabrik memanen penurunan drastis downtime mendadak. Latihan: dua rujukan utama Buku 27 (kunci: ISO 17359:2018 dan Gulati 2020).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menambah teori baru.</p>
+  <h4>Keterkaitan</h4><p>Sintesis menyeluruh Buku 27. Sumber: ISO 17359:2018; Gulati (2020).</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung kapan on-condition versus scheduled</h3></summary>
-
+  <summary><h3>B. Kaitan Balik ke Buku 26 (Planning & Scheduling)</h3></summary>
+  <p><strong>Catatan:</strong> Menegaskan bagaimana WO CBM dieksekusi oleh mesin planning.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapan on-condition versus scheduled secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang kapan on-condition versus scheduled. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kapan on-condition versus scheduled tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang kapan on-condition versus scheduled</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung kapan on-condition versus scheduled pada subbab ini</li>
-    <li>Kerangka: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; kerangka kerja terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kapan on-condition versus scheduled dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Istilah penyusunnya — kapan on-condition versus scheduled — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang kapan on-condition versus scheduled. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kapan on-condition versus scheduled bertumpu pada pakem kelompok ini: tujuh pertanyaan Moubray menuntun analisis RCM. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kapan on-condition versus scheduled dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang kapan on-condition versus scheduled diambil kasus yang memuat kapan on-condition versus scheduled, lalu kapan on-condition versus scheduled dikerjakan mengikuti pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kapan on-condition versus scheduled dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kapan on-condition versus scheduled harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang kapan on-condition versus scheduled dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme kapan on-condition versus scheduled langkah demi langkah") dan subbab berikutnya ("Penerapan kapan on-condition versus scheduled pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme kapan on-condition versus scheduled langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, kapan on-condition versus scheduled kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan kapan on-condition versus scheduled pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang kapan on-condition versus scheduled dengan pakem run-to-failure sah untuk mode tanpa konsekuensi serius; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menjaga konsistensi alur kerja antar buku satu rumpun.</p>
+  <h4>Poin bahasan</h4><p>Buku 27 memicu WO berkualitas; Buku 26 menyiapkan kit dan menjadwalkan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dua buku berjalan berpasangan tanpa saling menggantikan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Kirim notifikasi lengkap dari CBM. (2) Eksekusi lewat gerbang RTS Buku 26. (3) Kembalikan bukti verifikasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sinergi CBM-Planning mengubah temuan awal menjadi jam kerja terencana ber-Wrench Time tinggi. Latihan: di buku mana kitting dan jadwal W+1 dibahas (kunci: Buku 26).</p>
+  <h4>Batas Cakupan</h4><p>Sesuai Batas Cakupan.</p>
+  <h4>Keterkaitan</h4><p>Integrasi satu rumpun. Sumber: Palmer (2019), Bab 10.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan kapan on-condition versus scheduled pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Kaitan ke Buku 32-41 (Teknologi PdM Rinci)</h3></summary>
+  <p><strong>Catatan:</strong> Peta jalan memperdalam fisika getaran, oli, termografi, dan ultrasonik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapan on-condition versus scheduled secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang kapan on-condition versus scheduled. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kapan on-condition versus scheduled dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan kapan on-condition versus scheduled pada kasus nyata dalam sejarah perkembangan pemahaman tentang kapan on-condition versus scheduled</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; kerangka kerja terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kapan on-condition versus scheduled sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Istilah penyusunnya — kapan on-condition versus scheduled — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang kapan on-condition versus scheduled. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kapan on-condition versus scheduled diringkas oleh pakem kelompok berikut: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kapan on-condition versus scheduled pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kapan on-condition versus scheduled dari awal sampai akhir: rumusan soal, penerapan pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional pada kapan on-condition versus scheduled, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kapan on-condition versus scheduled yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kapan on-condition versus scheduled dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang kapan on-condition versus scheduled. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung kapan on-condition versus scheduled") dan subbab berikutnya ("Batas keabsahan dan kegagalan model kapan on-condition versus scheduled") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung kapan on-condition versus scheduled" sebagai bekal masuk; tanpa bekal itu, kapan on-condition versus scheduled kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model kapan on-condition versus scheduled", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem perawatan intrusif berlebih justru dapat memicu cacat baru; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kapan on-condition versus scheduled sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kapan on-condition versus scheduled rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang kapan on-condition versus scheduled. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mengetahui ke mana belajar teknis alat ukur lebih dalam.</p>
+  <h4>Poin bahasan</h4><p>Buku 27 mengatur arsitektur keputusan; Buku 32-41 mengupas spektrum dan metode ukur.</p>
+  <h4>Definisi &amp; notasi</h4><p>Gunakan kedua kelompok sesuai peran kerja di pabrik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Kuasai dulu alur penutupan loop. (2) Lanjutkan ke Buku 32-41 sesuai alat pabrik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Analis mendalam membaca Buku 32-41; manajer dan planner wajib menguasai Buku 27. Latihan: buku rujukan untuk teknologi pemantauan per teknologi (kunci: Buku 32-41).</p>
+  <h4>Batas Cakupan</h4><p>Sesuai Batas Cakupan.</p>
+  <h4>Keterkaitan</h4><p>Transisi belajar lintas rumpun. Sumber: ISO 17359:2018.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model kapan on-condition versus scheduled</h3></summary>
-
+  <summary><h3>D. Jembatan ke Buku 28: Shutdown dan Turnaround Plant</h3></summary>
+  <p><strong>Catatan:</strong> Bagaimana temuan CBM menjadi masukan lingkup pekerjaan TA besar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapan on-condition versus scheduled secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang kapan on-condition versus scheduled. Pada akhir subbab, pembaca sanggup membedakan kapan on-condition versus scheduled dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang kapan on-condition versus scheduled.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sejarah perkembangan pemahaman tentang kapan on-condition versus scheduled</li>
-    <li>Pokok kegagalan model kapan on-condition versus scheduled pada subbab ini</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; dimensi hitung terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kapan on-condition versus scheduled, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Unsur istilah yang menyusunnya (kapan on-condition versus scheduled) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang kapan on-condition versus scheduled umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: perawatan intrusif berlebih justru dapat memicu cacat baru. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kapan on-condition versus scheduled.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kapan on-condition versus scheduled, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang kapan on-condition versus scheduled yang memuat kapan on-condition versus scheduled: diketahui dan ditanyakan ditulis lebih dulu, pakem tujuh pertanyaan Moubray menuntun analisis RCM diterapkan pada kapan on-condition versus scheduled baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kapan on-condition versus scheduled diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kapan on-condition versus scheduled, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang kapan on-condition versus scheduled. Ruang subbab sebelumnya ("Penerapan kapan on-condition versus scheduled pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai kapan on-condition versus scheduled") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan kapan on-condition versus scheduled pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, kapan on-condition versus scheduled kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai kapan on-condition versus scheduled", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem run-to-failure sah untuk mode tanpa konsekuensi serius dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memanfaatkan data kondisi untuk menyaring lingkup turnaround.</p>
+  <h4>Poin bahasan</h4><p>Aset Kuning/Merah berdurasi panjang dimasukkan ke daftar scope TA sebelum freeze.</p>
+  <h4>Definisi &amp; notasi</h4><p>Data CBM membantu mencegah membuka mesin yang masih sangat sehat.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Kumpulkan temuan CBM 6 bulan sebelum TA. (2) Prioritaskan aset kritis bermasalah. (3) Bekukan lingkup TA tepat waktu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Menghindari pembongkaran mesin sehat berdasar data CBM memangkas biaya dan durasi TA secara signifikan. Latihan: manfaat CBM bagi perencanaan TA Buku 28 (kunci: menyaring lingkup kerja tepat sasaran).</p>
+  <h4>Batas Cakupan</h4><p>Kelanjutan langsung satu rumpun.</p>
+  <h4>Keterkaitan</h4><p>Transisi ke Putaran 3 (Buku 28). Sumber: Gulati (2020), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai kapan on-condition versus scheduled</h3></summary>
-
+  <summary><h3>E. Daftar Periksa Kesiapan Pembaca Buku 27</h3></summary>
+  <p><strong>Catatan:</strong> Verifikasi akhir penguasaan arsitektur Condition-Based Maintenance.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapan on-condition versus scheduled secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang kapan on-condition versus scheduled. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kapan on-condition versus scheduled — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai kapan on-condition versus scheduled dalam sejarah perkembangan pemahaman tentang kapan on-condition versus scheduled</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; kerangka kerja terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kapan on-condition versus scheduled sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Unsur istilah yang menyusunnya (kapan on-condition versus scheduled) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang kapan on-condition versus scheduled umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kapan on-condition versus scheduled diringkas oleh pakem kelompok berikut: tujuh pertanyaan Moubray menuntun analisis RCM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kapan on-condition versus scheduled pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kapan on-condition versus scheduled dari awal sampai akhir: rumusan soal, penerapan pakem run-to-failure sah untuk mode tanpa konsekuensi serius pada kapan on-condition versus scheduled, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kapan on-condition versus scheduled yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kapan on-condition versus scheduled dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang kapan on-condition versus scheduled dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model kapan on-condition versus scheduled") dan subbab berikutnya ("Pertanyaan terbuka terkait kapan on-condition versus scheduled") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model kapan on-condition versus scheduled" sebagai bekal masuk; tanpa bekal itu, kapan on-condition versus scheduled kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait kapan on-condition versus scheduled", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kapan on-condition versus scheduled sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kapan on-condition versus scheduled rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang kapan on-condition versus scheduled. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tujuh pertanyaan Moubray menuntun analisis RCM, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memastikan siap merancang dan mengelola loop CBM tertutup.</p>
+  <h4>Poin bahasan</h4><p>Hitung P-F/interval, atur baseline/alert/alarm, terbitkan WO jelas, verifikasi pasca aksi, lapor KPI & ROI.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kunci sukses: deteksi cepat, keputusan tegas, tutup loop.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Terapkan pada satu lini percontohan. (2) Ukur KPI bulanan. (3) Perluas bertahap.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pembaca mampu memastikan setiap alarm berubah menjadi tindakan tepat waktu dan terukur. Latihan: 2 metrik utama menilai kualitas loop CBM (kunci: % penutupan WO tepat waktu dan akurasi diagnosis).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Buku 27 secara tuntas.</p>
+  <h4>Keterkaitan</h4><p>Penutup resmi Buku 27. Sumber: ISO 17359:2018; Gulati (2020).</p>
   </details>
-
-  <details>
-  <summary><h3>F. Pertanyaan terbuka terkait kapan on-condition versus scheduled</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapan on-condition versus scheduled secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang kapan on-condition versus scheduled. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kapan on-condition versus scheduled tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait kapan on-condition versus scheduled dalam sejarah perkembangan pemahaman tentang kapan on-condition versus scheduled</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; dimensi hitung terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kapan on-condition versus scheduled, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Istilah penyusunnya — kapan on-condition versus scheduled — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang kapan on-condition versus scheduled. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kapan on-condition versus scheduled.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kapan on-condition versus scheduled, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang kapan on-condition versus scheduled yang memuat kapan on-condition versus scheduled: diketahui dan ditanyakan ditulis lebih dulu, pakem tujuh pertanyaan Moubray menuntun analisis RCM diterapkan pada kapan on-condition versus scheduled baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kapan on-condition versus scheduled diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kapan on-condition versus scheduled, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang kapan on-condition versus scheduled dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai kapan on-condition versus scheduled") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai kapan on-condition versus scheduled" sebagai bekal masuk; tanpa bekal itu, kapan on-condition versus scheduled kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang kapan on-condition versus scheduled untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang kapan on-condition versus scheduled". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem RCM mulai dari fungsi, bukan dari komponen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
-<details>
-<summary><h2>Bab 19: Batas keabsahan uraian tentang kapan on-condition versus scheduled</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Perawatan Berbasis Kondisi: Menutup Loop dengan PDM" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui mekanisme kapan on-condition versus scheduled langkah demi langkah; Batas keabsahan dan kegagalan model kapan on-condition versus scheduled; Sejarah singkat pemahaman tentang kapan on-condition versus scheduled; Teknik pengukuran yang terkait dengan kapan on-condition versus scheduled. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang kapan on-condition versus scheduled sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mekanisme kapan on-condition versus scheduled langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapan on-condition versus scheduled secara tepat dalam rangkaian batas keabsahan uraian tentang kapan on-condition versus scheduled. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kapan on-condition versus scheduled — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme kapan on-condition versus scheduled langkah demi langkah dalam batas keabsahan uraian tentang kapan on-condition versus scheduled</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dimensi hitung terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kapan on-condition versus scheduled sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Unsur istilah yang menyusunnya (kapan on-condition versus scheduled) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang kapan on-condition versus scheduled umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kapan on-condition versus scheduled diringkas oleh pakem kelompok berikut: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kapan on-condition versus scheduled pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kapan on-condition versus scheduled dari awal sampai akhir: rumusan soal, penerapan pakem RCM mulai dari fungsi, bukan dari komponen pada kapan on-condition versus scheduled, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kapan on-condition versus scheduled yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kapan on-condition versus scheduled dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang kapan on-condition versus scheduled. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model kapan on-condition versus scheduled") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kapan on-condition versus scheduled meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang kapan on-condition versus scheduled. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model kapan on-condition versus scheduled", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem tujuh pertanyaan Moubray menuntun analisis RCM; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kapan on-condition versus scheduled sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kapan on-condition versus scheduled rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang kapan on-condition versus scheduled. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model kapan on-condition versus scheduled</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapan on-condition versus scheduled secara tepat dalam rangkaian batas keabsahan uraian tentang kapan on-condition versus scheduled. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kapan on-condition versus scheduled dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam batas keabsahan uraian tentang kapan on-condition versus scheduled</li>
-    <li>Pokok kegagalan model kapan on-condition versus scheduled pada subbab ini</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; kerangka kerja terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kapan on-condition versus scheduled sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Istilah penyusunnya — kapan on-condition versus scheduled — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang kapan on-condition versus scheduled. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kapan on-condition versus scheduled diringkas oleh pakem kelompok berikut: run-to-failure sah untuk mode tanpa konsekuensi serius. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kapan on-condition versus scheduled pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kapan on-condition versus scheduled dari awal sampai akhir: rumusan soal, penerapan pakem RCM mulai dari fungsi, bukan dari komponen pada kapan on-condition versus scheduled, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kapan on-condition versus scheduled yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kapan on-condition versus scheduled dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang kapan on-condition versus scheduled. Ruang subbab sebelumnya ("Mekanisme kapan on-condition versus scheduled langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang kapan on-condition versus scheduled") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme kapan on-condition versus scheduled langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, kapan on-condition versus scheduled kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang kapan on-condition versus scheduled", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kapan on-condition versus scheduled sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang kapan on-condition versus scheduled</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapan on-condition versus scheduled secara tepat dalam rangkaian batas keabsahan uraian tentang kapan on-condition versus scheduled. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kapan on-condition versus scheduled tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang kapan on-condition versus scheduled dalam batas keabsahan uraian tentang kapan on-condition versus scheduled</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; dimensi hitung terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kapan on-condition versus scheduled dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Istilah penyusunnya — kapan on-condition versus scheduled — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang kapan on-condition versus scheduled. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kapan on-condition versus scheduled bertumpu pada pakem kelompok ini: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kapan on-condition versus scheduled dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang kapan on-condition versus scheduled diambil kasus yang memuat kapan on-condition versus scheduled, lalu kapan on-condition versus scheduled dikerjakan mengikuti pakem tujuh pertanyaan Moubray menuntun analisis RCM sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kapan on-condition versus scheduled dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kapan on-condition versus scheduled harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang kapan on-condition versus scheduled. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model kapan on-condition versus scheduled") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan kapan on-condition versus scheduled") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model kapan on-condition versus scheduled" sebagai bekal masuk; tanpa bekal itu, kapan on-condition versus scheduled kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan kapan on-condition versus scheduled", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang kapan on-condition versus scheduled dengan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan kapan on-condition versus scheduled</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapan on-condition versus scheduled secara tepat dalam rangkaian batas keabsahan uraian tentang kapan on-condition versus scheduled. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kapan on-condition versus scheduled tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan kapan on-condition versus scheduled dalam batas keabsahan uraian tentang kapan on-condition versus scheduled</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; dimensi hitung terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kapan on-condition versus scheduled dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Pembaca dikenalkan pada kosakata pokoknya — kapan on-condition versus scheduled — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang kapan on-condition versus scheduled, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kapan on-condition versus scheduled bertumpu pada pakem kelompok ini: perawatan intrusif berlebih justru dapat memicu cacat baru. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kapan on-condition versus scheduled dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang kapan on-condition versus scheduled diambil kasus yang memuat kapan on-condition versus scheduled, lalu kapan on-condition versus scheduled dikerjakan mengikuti pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kapan on-condition versus scheduled dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kapan on-condition versus scheduled harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang kapan on-condition versus scheduled dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang kapan on-condition versus scheduled") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam kapan on-condition versus scheduled") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang kapan on-condition versus scheduled" sebagai bekal masuk; tanpa bekal itu, kapan on-condition versus scheduled kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam kapan on-condition versus scheduled", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang kapan on-condition versus scheduled dengan pakem run-to-failure sah untuk mode tanpa konsekuensi serius; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kapan on-condition versus scheduled, kekeliruan khas pembaca adalah tertukar antara kapan on-condition versus scheduled dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam kapan on-condition versus scheduled</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapan on-condition versus scheduled secara tepat dalam rangkaian batas keabsahan uraian tentang kapan on-condition versus scheduled. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kapan on-condition versus scheduled tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam kapan on-condition versus scheduled dalam batas keabsahan uraian tentang kapan on-condition versus scheduled</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; kerangka kerja terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kapan on-condition versus scheduled dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Istilah penyusunnya — kapan on-condition versus scheduled — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang kapan on-condition versus scheduled. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kapan on-condition versus scheduled bertumpu pada pakem kelompok ini: tujuh pertanyaan Moubray menuntun analisis RCM. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kapan on-condition versus scheduled dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang kapan on-condition versus scheduled diambil kasus yang memuat kapan on-condition versus scheduled, lalu kapan on-condition versus scheduled dikerjakan mengikuti pakem run-to-failure sah untuk mode tanpa konsekuensi serius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kapan on-condition versus scheduled dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kapan on-condition versus scheduled harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang kapan on-condition versus scheduled. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan kapan on-condition versus scheduled") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan kapan on-condition versus scheduled" sebagai bekal masuk; tanpa bekal itu, kapan on-condition versus scheduled kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang kapan on-condition versus scheduled untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: perawatan Berbasis Kondisi: Menutup Loop dengan PDM". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang kapan on-condition versus scheduled dengan pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 20: Sintesis dan pertanyaan terbuka: perawatan Berbasis Kondisi: Menutup Loop dengan PDM</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Perawatan Berbasis Kondisi: Menutup Loop dengan PDM" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini; Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah; Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini; Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: perawatan Berbasis Kondisi: Menutup Loop dengan PDM sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: perawatan Berbasis Kondisi: Menutup Loop dengan PDM. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian sintesis dalam sintesis dan pertanyaan terbuka: perawatan Berbasis Kondisi: Menutup Loop dengan PDM</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; dimensi hitung terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tujuh pertanyaan Moubray menuntun analisis RCM. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: perawatan Berbasis Kondisi: Menutup Loop dengan PDM. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: perawatan intrusif berlebih justru dapat memicu cacat baru. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: perawatan Berbasis Kondisi: Menutup Loop dengan PDM diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem run-to-failure sah untuk mode tanpa konsekuensi serius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: perawatan Berbasis Kondisi: Menutup Loop dengan PDM. Ruang subbab berikutnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: perawatan Berbasis Kondisi: Menutup Loop dengan PDM. Ke depan, hasilnya diteruskan ke "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: perawatan Berbasis Kondisi: Menutup Loop dengan PDM dengan pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: perawatan Berbasis Kondisi: Menutup Loop dengan PDM. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme sintesis dalam sintesis dan pertanyaan terbuka: perawatan Berbasis Kondisi: Menutup Loop dengan PDM</li>
-    <li>Pokok pertanyaan terbuka buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; dimensi hitung terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — perawatan intrusif berlebih justru dapat memicu cacat baru. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: perawatan Berbasis Kondisi: Menutup Loop dengan PDM umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: tujuh pertanyaan Moubray menuntun analisis RCM. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: perawatan Berbasis Kondisi: Menutup Loop dengan PDM diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: perawatan Berbasis Kondisi: Menutup Loop dengan PDM. Ruang subbab sebelumnya ("Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: perawatan Berbasis Kondisi: Menutup Loop dengan PDM dengan pakem RCM mulai dari fungsi, bukan dari komponen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: perawatan Berbasis Kondisi: Menutup Loop dengan PDM. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sintesis dan pertanyaan terbuka: perawatan Berbasis Kondisi: Menutup Loop dengan PDM</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sintesis pada subbab ini</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; dimensi hitung terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — perawatan intrusif berlebih justru dapat memicu cacat baru. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: perawatan Berbasis Kondisi: Menutup Loop dengan PDM umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: tujuh pertanyaan Moubray menuntun analisis RCM. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: perawatan Berbasis Kondisi: Menutup Loop dengan PDM diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: perawatan Berbasis Kondisi: Menutup Loop dengan PDM. Ruang subbab sebelumnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: perawatan Berbasis Kondisi: Menutup Loop dengan PDM dengan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: perawatan Berbasis Kondisi: Menutup Loop dengan PDM. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai sintesis dalam sintesis dan pertanyaan terbuka: perawatan Berbasis Kondisi: Menutup Loop dengan PDM</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; dimensi hitung terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: perawatan Berbasis Kondisi: Menutup Loop dengan PDM umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: perawatan intrusif berlebih justru dapat memicu cacat baru. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: perawatan Berbasis Kondisi: Menutup Loop dengan PDM yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem RCM mulai dari fungsi, bukan dari komponen diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: perawatan Berbasis Kondisi: Menutup Loop dengan PDM dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (perawatan intrusif berlebih justru dapat memicu cacat baru); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: perawatan Berbasis Kondisi: Menutup Loop dengan PDM. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: perawatan Berbasis Kondisi: Menutup Loop dengan PDM.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan sintesis dalam sintesis dan pertanyaan terbuka: perawatan Berbasis Kondisi: Menutup Loop dengan PDM</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; kerangka kerja terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — perawatan intrusif berlebih justru dapat memicu cacat baru. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: perawatan Berbasis Kondisi: Menutup Loop dengan PDM umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: tujuh pertanyaan Moubray menuntun analisis RCM. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: perawatan Berbasis Kondisi: Menutup Loop dengan PDM diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: perawatan Berbasis Kondisi: Menutup Loop dengan PDM. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: perawatan Berbasis Kondisi: Menutup Loop dengan PDM dengan pakem run-to-failure sah untuk mode tanpa konsekuensi serius; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: perawatan Berbasis Kondisi: Menutup Loop dengan PDM. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai sintesis dalam sintesis dan pertanyaan terbuka: perawatan Berbasis Kondisi: Menutup Loop dengan PDM</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; kerangka kerja terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: perawatan Berbasis Kondisi: Menutup Loop dengan PDM. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: perawatan intrusif berlebih justru dapat memicu cacat baru. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem RCM mulai dari fungsi, bukan dari komponen pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: perawatan Berbasis Kondisi: Menutup Loop dengan PDM. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Manajemen Perawatan dan RCM. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-</details>
+<h2>Daftar Pustaka Utama</h2>
+<ol>
+  <li><strong>International Organization for Standardization. (2018).</strong> <em>ISO 17359:2018: Condition monitoring and diagnostics of machines - General guidelines</em>. Geneva: ISO. <a href="https://cdn.standards.iteh.ai/samples/71194/c551f4c170654bb19be2ee017d144969/ISO-17359-2018.pdf">https://cdn.standards.iteh.ai/samples/71194/c551f4c170654bb19be2ee017d144969/ISO-17359-2018.pdf</a></li>
+  <li><strong>Gulati, R. (2020).</strong> <em>Maintenance and Reliability Best Practices</em> (3rd ed.). South Norwalk, CT: Industrial Press. ISBN <code>978-0-8311-3647-5</code>. <a href="https://books.google.com/books/about/Maintenance_and_Reliability_Best_Practic.html?id=Uqw0yAEACAAJ">https://books.google.com/books/about/Maintenance_and_Reliability_Best_Practic.html?id=Uqw0yAEACAAJ</a></li>
+</ol>
