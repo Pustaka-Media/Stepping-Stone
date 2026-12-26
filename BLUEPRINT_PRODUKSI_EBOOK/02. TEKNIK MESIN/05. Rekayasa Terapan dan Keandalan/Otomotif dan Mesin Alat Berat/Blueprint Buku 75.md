@@ -218,9 +218,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung batas gerak bebas setir yang aman serta jari-jari putar minimum kendaraan.</p>
   <h4>Poin bahasan</h4><p>Kelonggaran bebas setir berlebih menyebabkan mobil melayang (wander) dan memperlambat reaksi menghindar darurat. (Halderman, 2020)</p>
-  <h4>Definisi &amp; notasi</h4><p>Free play tipikal kurang dari ~10-15 mm di lingkar setir; R_put = L / sin(delta_max) + overhang.</p>
+  <h4>Definisi &amp; notasi</h4><p>Free play tipikal kurang dari ~10-15 mm di lingkar setir; R_depan = L / sin(delta_max) + overhang (lintasan roda depan luar); R_belakang = L / tan(delta_max) (pusat sumbu belakang).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Ukur jarak gerak lingkar setir sebelum roda mulai bergerak. 2. Periksa semua sendi bila free play melebihi batas.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: kendaraan dengan jarak sumbu roda (wheelbase) L = 2,60 m dan sudut belok roda depan rata-rata 32° (sin 32° ≈ 0,530) memiliki radius putar sumbu belakang sekitar 2,60 / 0,530 = 4,91 m. Hitung estimasi radius putar bila L = 3,00 m pada sudut belok yang sama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: kendaraan dengan jarak sumbu roda (wheelbase) L = 2,60 m dan sudut belok roda depan rata-rata 32° (sin 32° ≈ 0,530) memiliki radius putar pusat sumbu depan sekitar 2,60 / 0,530 = 4,91 m, sedangkan radius putar pusat sumbu belakang sebesar L / tan(32°) = 2,60 / 0,625 = 4,16 m. Hitung estimasi R_depan dan R_belakang bila L = 3,00 m pada sudut belok yang sama.</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 3 dan membuka bantuan daya kemudi Bab 4.</p>
   <h4>Keterkaitan</h4><p>Penghubung praktis geometri belok.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan kelonggaran ringan di kecepatan kota yang terasa sangat liar saat melaju di jalan tol.</p>
@@ -795,7 +795,7 @@
   <p><strong>Catatan:</strong> Menjelaskan sistem kemudi tanpa sambungan poros mekanik langsung memakai katup orbitrol dan silinder ganda.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan sistem kemudi tanpa sambungan poros mekanik langsung memakai katup orbitrol dan silinder ganda.</p>
-  <h4>Poin bahasan</h4><p>Alat berat yang beroperasi lambat membutuhkan gaya putar besar dan sudut belok tajam sehingga mengandalkan tekanan oli penuh dari pompa hidrolik. (Halderman, 2020)</p>
+  <h4>Poin bahasan</h4><p>Alat berat yang beroperasi lambat membutuhkan gaya putar besar dan sudut belok tajam sehingga mengandalkan tekanan oli penuh dari pompa hidrolik. (Esposito, 2009; Wong, 2024)</p>
   <h4>Definisi &amp; notasi</h4><p>Orbitrol metering unit; silinder hidrolik; relief valve.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Periksa kebocoran selang tekanan tinggi dan kelonggaran pin silinder. 2. Pastikan filter oli hidrolik bersih agar katup orbitrol tidak macet.</p>
   <h4>Contoh &amp; latihan</h4><p>Forklift gudang mampu memutar roda belakang hampir 90° untuk bermanuver di lorong sempit berkat sistem kemudi hidrostatis. Mengapa sistem kemudi tanpa sambungan mekanik penuh dilarang pada mobil penumpang kecepatan tinggi biasa?</p>
@@ -808,7 +808,7 @@
   <p><strong>Catatan:</strong> Memahami bagaimana seluruh bagian depan sasis berputar pada engsel tengah untuk mengarahkan alat berat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami bagaimana seluruh bagian depan sasis berputar pada engsel tengah untuk mengarahkan alat berat.</p>
-  <h4>Poin bahasan</h4><p>Engsel tengah (articulation joint) memungkinkan roda depan dan belakang selalu mengikuti satu jejak (true tracking) saat bermanuver di ruang sempit. (Halderman, 2020)</p>
+  <h4>Poin bahasan</h4><p>Engsel tengah (articulation joint) memungkinkan roda depan dan belakang selalu mengikuti satu jejak (true tracking) saat bermanuver di ruang sempit. (Esposito, 2009; Wong, 2024)</p>
   <h4>Definisi &amp; notasi</h4><p>Center pivot pin; dual steering cylinders; locking bar.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Selalu pasang batang pengunci artikulasi (safety locking bar) sebelum bekerja di sekitar engsel tengah. 2. Periksa kelonggaran pin dan pelumasan harian.</p>
   <h4>Contoh &amp; latihan</h4><p>Saat wheel loader beroperasi di area tambang berlumpur, kemudi artikulasi mengurangi geser lateral ban sehingga traksi lebih baik dan keausan berkurang. Mengapa bekerja di area engsel tengah tanpa locking bar sangat fatal?</p>
@@ -821,7 +821,7 @@
   <p><strong>Catatan:</strong> Menjelaskan bagaimana balok ayun membagi beban rata ke dua sumbu belakang (tandem axle) di jalan tidak rata.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana balok ayun membagi beban rata ke dua sumbu belakang (tandem axle) di jalan tidak rata.</p>
-  <h4>Poin bahasan</h4><p>Walking beam menjaga kedua as roda belakang tetap menapak kuat di tanah berbatu tanpa mengangkat salah satu roda. (Reimpell et al., 2001)</p>
+  <h4>Poin bahasan</h4><p>Walking beam menjaga kedua as roda belakang tetap menapak kuat di tanah berbatu tanpa mengangkat salah satu roda. (Wong, 2024; Esposito, 2009)</p>
   <h4>Definisi &amp; notasi</h4><p>Tandem axle; walking beam; rubber equalizer cushion.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Periksa keausan bushing poros tengah trunnion. 2. Pastikan ban pada poros tandem memiliki ukuran diameter serupa agar gardan tidak bekerja keras.</p>
   <h4>Contoh &amp; latihan</h4><p>Truk pengangkut tanah di jalan konstruksi bergelombang memilih suspensi walking beam karena mampu melewati gundukan tinggi tanpa cepat mematahkan pegas daun. Sebutkan satu kekurangan suspensi ini saat truk melaju kosong di jalan aspal cepat.</p>
@@ -834,7 +834,7 @@
   <p><strong>Catatan:</strong> Menguraikan peredam oli bertekanan gas nitrogen yang menggantikan pegas baja besar pada haul truck raksasa.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguraikan peredam oli bertekanan gas nitrogen yang menggantikan pegas baja besar pada haul truck raksasa.</p>
-  <h4>Poin bahasan</h4><p>Silinder hidropneumatik menahan beban ratusan ton sekaligus bertindak sebagai pegas dan damper dalam satu tabung kompak. (Reimpell et al., 2001)</p>
+  <h4>Poin bahasan</h4><p>Silinder hidropneumatik menahan beban ratusan ton sekaligus bertindak sebagai pegas dan damper dalam satu tabung kompak. (Wong, 2024; Esposito, 2009)</p>
   <h4>Definisi &amp; notasi</h4><p>Nitrogen strut; tekanan muatan; sensor berat muatan (payload).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Ukur ketinggian langkah batang silinder secara rutin. 2. Hanya teknisi terlatih dengan alat isi gas khusus yang boleh menyetel tekanan nitrogen.</p>
   <h4>Contoh &amp; latihan</h4><p>Perbedaan tekanan nitrogen di keempat silinder dump truck raksasa dapat digunakan oleh komputer alat berat untuk menghitung berat muatan batu secara otomatis. Mengapa menggunakan oksigen bertekanan sebagai pengganti nitrogen sangat berbahaya di dalam strut?</p>
@@ -1069,7 +1069,7 @@
 
 <details>
 <summary><h2>Bab 16: Studi Kasus Diagnosis Terpadu Kemudi dan Suspensi</h2></summary>
-<p><strong>Catatan:</strong> Melatih pemecahan masalah menyeluruh dari keluhan pengemudi hingga verifikasi perbaikan jalan (test drive).</p>
+<p><strong>Catatan:</strong> Bab ini menyajikan alur keputusan terpadu multi-gejala tanpa mengulang penurunan konsep dasar dari Bab 1 hingga Bab 11. Melatih pemecahan masalah menyeluruh dari keluhan pengemudi hingga verifikasi perbaikan jalan (test drive).</p>
   <details>
   <summary><h3>A. Kasus 1: Sedan FWD menarik kanan setelah menabrak trotoar</h3></summary>
   <p><strong>Catatan:</strong> Menyusun langkah diagnosis sistematis mulai dari inspeksi visual, uji tukar ban, hingga bacaan print-out spooring.</p>
@@ -1139,7 +1139,7 @@
 
 <details>
 <summary><h2>Bab 17: Ringkasan Konsep Kunci Kemudi dan Suspensi</h2></summary>
-<p><strong>Catatan:</strong> Menyatukan kembali rumus, istilah geometri, dan alur diagnosis cepat menjadi referensi padat.</p>
+<p><strong>Catatan:</strong> Bab ini berfungsi sebagai tabel komparasi cepat lintas konsep tanpa mengulang derivasi rumus dari bab sebelumnya. Menyatukan kembali rumus, istilah geometri, dan alur diagnosis cepat menjadi referensi padat.</p>
   <details>
   <summary><h3>A. Peta hubungan geometri roda terhadap gejala jalan</h3></summary>
   <p><strong>Catatan:</strong> Merangkum efek langsung camber, caster, toe, SAI, scrub radius, dan thrust angle dalam satu tabel keputusan.</p>
@@ -1283,4 +1283,6 @@
 <li>Reimpell, J., Stoll, H., &amp; Betzler, J. W. (2001). The Automotive Chassis: Engineering Principles (2nd ed.). Butterworth-Heinemann. ISBN 0-7506-5054-0.</li>
 <li>Halderman, J. D. (2020). Automotive Technology: Principles, Diagnosis, and Service (6th ed.). Pearson. ISBN 978-0-13-525727-2.</li>
 <li>Pacejka, H. B. (2012). Tire and Vehicle Dynamics (3rd ed.). Butterworth-Heinemann/Elsevier. ISBN 978-0-08-097016-5.</li>
+<li>Wong, J. Y. (2024). Terramechanics and Off-Road Vehicle Engineering: Terrain Behaviour and Off-Road Mobility (3rd ed.). Butterworth-Heinemann. ISBN 978-0-443-15614-4.</li>
+<li>Esposito, A. (2009). Fluid Power with Applications (7th ed.). Pearson. ISBN 978-0-13-513690-4.</li>
 </ul>
