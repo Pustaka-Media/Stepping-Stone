@@ -220,7 +220,7 @@
   <h4>Poin bahasan</h4><p>Kelonggaran bebas setir berlebih menyebabkan mobil melayang (wander) dan memperlambat reaksi menghindar darurat. (Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>Free play tipikal kurang dari ~10-15 mm di lingkar setir; R_depan = L / sin(delta_max) + overhang (lintasan roda depan luar); R_belakang = L / tan(delta_max) (pusat sumbu belakang).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Ukur jarak gerak lingkar setir sebelum roda mulai bergerak. 2. Periksa semua sendi bila free play melebihi batas.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: kendaraan dengan jarak sumbu roda (wheelbase) L = 2,60 m dan sudut belok roda depan rata-rata 32° (sin 32° ≈ 0,530) memiliki radius putar pusat sumbu depan sekitar 2,60 / 0,530 = 4,91 m, sedangkan radius putar pusat sumbu belakang sebesar L / tan(32°) = 2,60 / 0,625 = 4,16 m. Hitung estimasi R_depan dan R_belakang bila L = 3,00 m pada sudut belok yang sama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: kendaraan dengan jarak sumbu roda (wheelbase) L = 2,60 m dan sudut belok roda depan rata-rata 32° (sin 32° ≈ 0,530) memiliki radius putar pusat sumbu depan 2,60 / 0,530 = 4,91 m (atau 4,91 + 0,75 = 5,66 m dengan asumsi overhang depan 0,75 m), sedangkan radius putar pusat sumbu belakang sebesar L / tan(32°) = 2,60 / 0,625 = 4,16 m. Hitung estimasi R_depan dan R_belakang bila L = 3,00 m pada sudut belok yang sama.</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 3 dan membuka bantuan daya kemudi Bab 4.</p>
   <h4>Keterkaitan</h4><p>Penghubung praktis geometri belok.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan kelonggaran ringan di kecepatan kota yang terasa sangat liar saat melaju di jalan tol.</p>
@@ -1018,7 +1018,7 @@
   <p><strong>Catatan:</strong> Memahami prinsip penggantian poros kemudi dengan sensor ganda, motor penggerak roda, dan motor umpan balik setir.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami prinsip penggantian poros kemudi dengan sensor ganda, motor penggerak roda, dan motor umpan balik setir.</p>
-  <h4>Poin bahasan</h4><p>Steer-by-wire memungkinkan rasio kemudi berubah sangat drastis dari parkir hingga tol sekaligus membebaskan desain ruang kaki dan keamanan tabrakan. (Reimpell et al., 2001)</p>
+  <h4>Poin bahasan</h4><p>Steer-by-wire memungkinkan rasio kemudi berubah sangat drastis dari parkir hingga tol sekaligus membebaskan desain ruang kaki dan keamanan tabrakan. (Gillespie, 2021; Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>Redundancy (sistem cadangan ganda); haptic feedback motor.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pelajari pentingnya daya listrik dan komputer cadangan ganda demi keamanan mutlak. 2. Evaluasi cara motor kecil meniru rasa umpan balik jalan ke tangan pengemudi.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada kecepatan rendah, mobil ber-steer-by-wire hanya butuh setengah putaran setir untuk belok penuh sehingga parkir menjadi sangat praktis. Mengapa standar keselamatan melarang sistem steer-by-wire beroperasi tanpa arsitektur cadangan listrik ganda?</p>
@@ -1031,7 +1031,7 @@
   <p><strong>Catatan:</strong> Menjelaskan bagaimana membelokkan roda belakang beberapa derajat memperpendek radius putar dan menstabilkan laju tinggi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana membelokkan roda belakang beberapa derajat memperpendek radius putar dan menstabilkan laju tinggi.</p>
-  <h4>Poin bahasan</h4><p>Di kecepatan rendah, roda belakang berbelok berlawanan arah depan (mempersempit radius putar); di kecepatan tinggi, berbelok searah depan (meningkatkan stabilitas pindah jalur). (Reimpell et al., 2001)</p>
+  <h4>Poin bahasan</h4><p>Di kecepatan rendah, roda belakang berbelok berlawanan arah depan (mempersempit radius putar); di kecepatan tinggi, berbelok searah depan (meningkatkan stabilitas pindah jalur). (Gillespie, 2021; Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>4WS = Four-Wheel Steering; sudut belok belakang umumnya 2° hingga 10°.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi fase berlawanan (out-of-phase) vs searah (in-phase). 2. Perhatikan keharusan kalibrasi khusus saat spooring 4 roda.</p>
   <h4>Contoh &amp; latihan</h4><p>SUV besar berpanjang lebih dari 5 meter dapat berputar balik semulus hatchback kompak berkat sudut belok roda belakang aktif hingga 10°. Mengapa mode searah di jalan tol mengurangi gejala goyang ekor mobil?</p>
@@ -1044,7 +1044,7 @@
   <p><strong>Catatan:</strong> Mengulas pemindaian kontur lubang dan polisi tidur di depan mobil untuk menyiapkan kekerasan peredam sebelum ban menyentuhnya.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengulas pemindaian kontur lubang dan polisi tidur di depan mobil untuk menyiapkan kekerasan peredam sebelum ban menyentuhnya.</p>
-  <h4>Poin bahasan</h4><p>Kamera depan dan sensor LiDAR membaca profil jalan beberapa meter di muka agar katup suspensi berubah tepat sepersekian detik sebelum benturan terjadi. (Reimpell et al., 2001)</p>
+  <h4>Poin bahasan</h4><p>Kamera depan dan sensor LiDAR membaca profil jalan beberapa meter di muka agar katup suspensi berubah tepat sepersekian detik sebelum benturan terjadi. (Gillespie, 2021; Halderman, 2020)</p>
   <h4>Definisi &amp; notasi</h4><p>Predictive active suspension; road surface scan.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Evaluasi manfaat kenyamanan saat melewati polisi tidur malam hari. 2. Pahami keterbatasan kamera saat hujan lebat atau jalan tergenang air.</p>
   <h4>Contoh &amp; latihan</h4><p>Mobil mewah tertentu menggunakan aktuator hidromekanis 48 V yang sanggup menaikkan satu roda sesaat untuk 'melompati' lubang jalan dengan guncangan kabin sangat minim. Sebutkan satu kendala utama adopsi sistem ini pada mobil kelas ekonomis.</p>
@@ -1161,7 +1161,7 @@
   <h4>Poin bahasan</h4><p>Perhitungan dasar membantu insinyur dan teknisi menilai secara kuantitatif dampak modifikasi pelek, pegas, tinggi bodi, dan ketidakseimbangan roda. (Gillespie, 2021)</p>
   <h4>Definisi &amp; notasi</h4><p>Ringkasan: Delta F_z; SR; f_n; c_c; zeta; SSF = t/(2h); E = 0,5kx^2.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Periksa satuan SI (kg, m, N, s, rad) sebelum menghitung. 2. Bandingkan hasil modifikasi terhadap rentang aman tipikal kendaraan penumpang.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: untuk mobil dengan t = 1,50 m dan h = 0,60 m, nilai SSF = 1,50 / (2×0,60) = 1,25 (jauh lebih stabil terhadap guling dibanding SUV tinggi dengan SSF ~0,95). Hitung kembali frekuensi alami f_n bila k_w = 20.000 N/m dan m_s = 320 kg.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: untuk mobil dengan t = 1,50 m dan h = 0,60 m, nilai SSF = 1,50 / (2×0,60) = 1,25 (jauh lebih stabil terhadap guling dibanding SUV tinggi dengan SSF ~0,95). Hitung kembali frekuensi alami f_n bila k_w = 20.000 N/m dan m_s = 320 kg. Kasus terpadu: hitung sekaligus perpindahan beban lateral delta F_z dan frekuensi alami f_n ketika kekakuan pegas dinaikkan dari 25 N/mm menjadi 32 N/mm.</p>
   <h4>Batas Cakupan</h4><p>Lembar rumus siap pakai.</p>
   <h4>Keterkaitan</h4><p>Merangkum perhitungan Bab 1, Bab 3, Bab 6, Bab 7, dan Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Memasukkan satuan cm atau gram langsung ke dalam rumus SI tanpa konversi.</p>
