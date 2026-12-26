@@ -494,7 +494,7 @@
   <h4>Tujuan</h4><p>Menurunkan P_rad dan R_rad dipole λ/2 dari integral cosinus C_in(2π).</p>
   <h4>Poin bahasan</h4><p>P_rad = ∬ ⟨S_r⟩ r² sinθ dθ dφ; substitusi u = cosθ; kemunculan integral cosinus termodifikasi C_in(2π) ≈ 2,4377; hubungan eksak R_rad = (η₀/4π) C_in(2π).</p>
   <h4>Definisi &amp; notasi</h4><p>C_in(x) = ∫₀^x (1 − cos t)/t dt integral cosinus termodifikasi; C_in(2π) ≈ 2,43765.</p>
-  <h4>Rumus &amp; prosedur</h4><p>P_rad = (η₀ |I₀|² / 8π) C_in(2π); R_rad = 2P_rad/|I₀|² = (η₀/4π) C_in(2π) = 73,129 Ω.</p>
+  <h4>Rumus &amp; prosedur</h4><p>P_rad = (η₀ |I₀|² / 8π) C_in(2π); R_rad = 2P_rad/|I₀|² = (η₀/4π) C_in(2π) = 73,079 Ω (dengan η₀ eksak = 376,7303 Ω) atau ≈ 73,130 Ω (pendekatan standar literatur η₀ ≈ 120π Ω = 376,991 Ω; dipakai seragam 73,13 Ω pada buku ini agar selaras dengan Balanis dan Stutzman &amp; Thiele).</p>
   <h4>Contoh &amp; latihan</h4><p>Pada pemancar FM P_rad = 1.000 W dengan R_rad = 73,13 Ω, arus puncak di titik catu I₀ = √(2×1.000/73,13) = 5,230 A (setara I_rms = 3,698 A). Latihan: hitung arus puncak dan arus RMS untuk pemancar HF P_rad = 100 W.</p>
   <h4>Batas Cakupan</h4><p>Nilai 73,13 Ω berlaku untuk kawat sangat tipis (a → 0) sepanjang tepat L = λ/2 di ruang bebas.</p>
   <h4>Keterkaitan</h4><p>Memperluas analisis daya Bab 2E ke kasus dipole resonan nyata. <em>Sumber:</em> Balanis (2016, Bab 4); Jackson (1999, Bab 9).</p>
@@ -1037,7 +1037,7 @@
   <h4>Poin bahasan</h4><p>Nilai tipikal tanah rata-rata (ε_r ≈ 13, σ ≈ 0,005 S/m) vs tanah basah (σ ≈ 0,02 S/m) vs air laut (ε_r ≈ 81, σ ≈ 4 S/m); berkurangnya kedalaman null interferensi; peran sudut pseudo-Brewster pada gelombang vertikal.</p>
   <h4>Definisi &amp; notasi</h4><p>ε_c = ε_r − j σ/(ωε₀) permitivitas kompleks relatif tanah.</p>
   <h4>Rumus &amp; prosedur</h4><p>Γ_⊥ = [sinψ − √(ε_c − cos²ψ)] / [sinψ + √(ε_c − cos²ψ)].</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada f = 14,1 MHz di atas tanah rata-rata (ε_r = 13, σ = 0,005 S/m), suku imajiner σ/(ωε₀) = 0,005/(2π×14,1×10⁶×8,854×10⁻¹²) = 6,38 sehingga ε_c = 13 − j6,38; pada sudut elevasi ψ = 30° diperoleh |Γ_⊥| ≈ 0,68 (bukan 1,0 seperti PEC!). Latihan: hitung suku imajiner σ/(ωε₀) pada f = 100 MHz untuk tanah yang sama dan jelaskan mengapa tanah lebih bersifat dielektrik di VHF.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada f = 14,1 MHz di atas tanah rata-rata (ε_r = 13, σ = 0,005 S/m), suku imajiner σ/(ωε₀) = 0,005/(2π×14,1×10⁶×8,854×10⁻¹²) = 6,38 sehingga ε_c = 13 − j6,38; pada sudut elevasi ψ = 30° diperoleh |Γ_⊥| ≈ 0,77 (0,769; fasa 176,3°, bukan 1,0 seperti PEC!). Latihan: hitung suku imajiner σ/(ωε₀) pada f = 100 MHz untuk tanah yang sama dan jelaskan mengapa tanah lebih bersifat dielektrik di VHF.</p>
   <h4>Batas Cakupan</h4><p>Dihitung untuk permukaan tanah rata tanpa kontur bukit atau vegetasi rapat.</p>
   <h4>Keterkaitan</h4><p>Menghasilkan estimasi gain realistis pada studi kasus HF Bab 17. <em>Sumber:</em> Balanis (2016, Bab 4); Jackson (1999, Bab 7).</p>
   <h4>Kesalahan umum</h4><p>Menganggap konduktivitas tanah bernilai sama dominannya pada frekuensi VHF (100 MHz) seperti pada MF/HF.</p>
@@ -1247,7 +1247,7 @@
   <h4>Poin bahasan</h4><p>Pada h = 5,3 m (λ/4), puncak radiasi mengarah hampir tegak lurus ke atas (NVIS, sudut elevasi tinggi ~70–90°, cocok jangkauan 0–500 km); pada h = 10,6 m (λ/2), puncak berkas turun ke sudut elevasi ψ = 30° (ideal pantulan ionosfer jarak jauh &gt; 1.500 km!).</p>
   <h4>Definisi &amp; notasi</h4><p>NVIS (Near Vertical Incidence Skywave) vs DX sudut rendah.</p>
   <h4>Rumus &amp; prosedur</h4><p>sinψ_maks = λ/(4h): h = λ/2 → ψ_maks = 30°; h = λ/4 → ψ_maks = 90° (zenith).</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk tanah rata-rata (ε_r = 13, σ = 0,005 S/m, |Γ_⊥| ≈ 0,68 di ψ = 30°), menaikkan dipole 14,1 MHz dari 5 m ke 10,6 m menurunkan sudut elevasi puncak secara drastis sekaligus memangkas rugi tanah medan dekat sehingga menaikkan efisiensi radiasi praktis mendekati 95%+. Latihan: tentukan sudut elevasi puncak bila tiang hanya sanggup setinggi 7,1 m (h = λ/3).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk tanah rata-rata (ε_r = 13, σ = 0,005 S/m, |Γ_⊥| ≈ 0,77 di ψ = 30°), menaikkan dipole 14,1 MHz dari 5 m ke 10,6 m menurunkan sudut elevasi puncak secara drastis sekaligus memangkas rugi tanah medan dekat sehingga menaikkan efisiensi radiasi praktis mendekati 95%+. Latihan: tentukan sudut elevasi puncak bila tiang hanya sanggup setinggi 7,1 m (h = λ/3).</p>
   <h4>Batas Cakupan</h4><p>Sudut lompatan optimum aktual juga bergantung pada ketinggian lapisan ionosfer F2 (musim &amp; aktivitas matahari).</p>
   <h4>Keterkaitan</h4><p>Integrasi Bab 14A, 14C, dan 14E. <em>Sumber:</em> Balanis (2016, Bab 4); Stutzman &amp; Thiele (2012, Bab 4).</p>
   <h4>Kesalahan umum</h4><p>Mengeluhkan dipole HF 20 m &#x27;tuli untuk DX&#x27; padahal kawatnya hanya digantung setinggi 3 meter di atas tanah.</p>
