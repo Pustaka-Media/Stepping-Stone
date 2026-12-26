@@ -19,7 +19,7 @@
   <h4>Poin bahasan</h4><p>Gejala adalah dampak terlihat (mesin mati, produk bocor); penyebab langsung adalah kondisi fisik terdekat (seal robek); akar masalah adalah celah sistem yang memungkinkan kondisi itu muncul berulang kali.</p>
   <h4>Definisi &amp; notasi</h4><p>Gejala (<em>symptom</em>); penyebab langsung (<em>direct cause</em>); akar masalah (<em>root cause</em>).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Catat masalah terukur yang menghentikan operasi. 2. Identifikasi kondisi fisik pemicu sesaat. 3. Uji apakah perubahan yang diusulkan sanggup memutus kemunculan ulang masalah yang sama di unit kembar.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Kebocoran oli pompa adalah gejala; O-ring gosong adalah penyebab langsung; tidak adanya spesifikasi suhu material FKM di katalog suku cadang adalah akar masalah sistem. Latihan: Kelompokkan tiga pernyataan insiden ban pecah ke gejala, penyebab langsung, dan akar sistem.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Kebocoran oli pompa 2 L/jam adalah gejala; O-ring NBR (batas 110 °C) hangus pada suhu kerja 140 °C adalah penyebab langsung; tidak adanya spesifikasi suhu FKM (batas 200 °C) di katalog suku cadang adalah akar masalah sistem. Latihan: Kelompokkan tiga pernyataan insiden ban pecah ke gejala, penyebab langsung, dan akar sistem.</p>
   <h4>Batas Cakupan</h4><p>Tidak mengulang teori mekanika patah logam yang sudah dibahas di Blueprint Buku 11.</p>
   <h4>Keterkaitan</h4><p>Menjadi landasan berpikir seluruh teknik RCA pada Bab 2 sampai Bab 17 (Andersen &amp; Fagerhaug, 2006, Bab 1–2).</p>
   <h4>Kesalahan umum</h4><p>Menutup tiket insiden segera setelah suku cadang rusak diganti baru.</p>
@@ -244,7 +244,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Gunakan 6M untuk kerusakan mesin, perakitan, atau cacat produk fisik. 2. Gunakan 4P/4S untuk proses layanan atau alur administrasi. 3. Hapus atau ganti cabang kosong jika benar-benar tidak relevan dengan kasus.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada kasus kegagalan sensor optik di pabrik tepung (14 alarm palsu per 8 jam shift), cabang <em>Mother Nature/Environment</em> menyoroti konsentrasi debu halus &gt; 10 mg/m³ yang menempel di lensa. Latihan: Tentukan kategori 6M paling tepat untuk 'nilai baca suhu selalu lebih rendah 12 °C dari aktual'.</p>
   <h4>Batas Cakupan</h4><p>Tidak menguraikan integrasi software diagram komersial.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi pencabangan sebab di dalam analisis FMEA AIAG &amp; VDA (2019).</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pencabangan sebab di dalam analisis FMEA (AIAG &amp; VDA, 2019, Langkah 4).</p>
   <h4>Kesalahan umum</h4><p>Memaksakan seluruh enam cabang terisi rata meskipun sebagian hanya berisi dugaan mengada-ada.</p>
   </details>
   <details>
@@ -255,7 +255,7 @@
   <h4>Poin bahasan</h4><p>Kata tunggal seperti 'baut', 'oli', atau 'teknisi' tidak memberi informasi apa pun; tuliskan kondisi yang menyimpang seperti 'viskositas oli turun di bawah spesifikasi' atau 'urutan torsi baut tidak menyilang'.</p>
   <h4>Definisi &amp; notasi</h4><p>Penyebab primer; sekunder; tersier; kejelasan arah kausal.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Ganti setiap kata benda tunggal dengan kombinasi objek + kondisi menyimpang. 2. Pastikan panah tulang kecil benar-benar mendorong tulang induknya. 3. Batasi kedalaman cabang di tulang ikan hingga 2–3 level lalu lanjutkan dengan 5-Why.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Cabang <em>Material</em> yang semula bertuliskan 'oli' diperbaiki menjadi 'viskositas oli kotak roda gigi turun 40% → salah pesan ISO VG 46 alih-alih ISO VG 100'. Latihan: Perbaiki label kabur 'pahat' dan 'kabel' menjadi kalimat penyebab spesifik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Cabang <em>Material</em> yang semula bertuliskan 'oli' diperbaiki menjadi 'viskositas oli kotak roda gigi turun 54% (46 vs 100 cSt) → salah pesan ISO VG 46 alih-alih ISO VG 100'. Latihan: Perbaiki label kabur 'pahat' dan 'kabel' menjadi kalimat penyebab spesifik.</p>
   <h4>Batas Cakupan</h4><p>Pendalaman rantai kausal 5 langkah dibahas penuh pada Bab 5.</p>
   <h4>Keterkaitan</h4><p>Mempersiapkan daftar hipotesis terstruktur untuk tahap penyaringan (4D) (Andersen &amp; Fagerhaug, 2006, Bab 3).</p>
   <h4>Kesalahan umum</h4><p>Menulis puluhan kata benda acak yang membuat diagram tidak bisa dibaca kembali esok hari.</p>
@@ -299,7 +299,7 @@
   <h4>Poin bahasan</h4><p>Angka lima bukan dogma kaku; kadang akar masalah sudah ditemukan di Mengapa ke-3, dan kadang baru tercapai di Mengapa ke-7; syarat mutlaknya ialah hubungan tiap tingkat tetap logis saat dibaca terbalik.</p>
   <h4>Definisi &amp; notasi</h4><p>Rantai kausal vertikal; <em>Therefore Test</em>; akar sistemik terkendali.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Mulai dari pernyataan masalah atau cabang terpilih tulang ikan. 2. Ajukan pertanyaan 'Mengapa kondisi itu terjadi?' berbasis fakta fisik. 3. Baca balik dari bawah ke atas memakai 'oleh karena itu'; jika lompatan terasa aneh, selipkan langkah perantara.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Mengapa pompa berhenti? → sekring putus. Mengapa sekring putus? → arus lebih. Mengapa arus lebih? → bantalan macet. Mengapa macet? → kurang pelumas. Uji balik: kurang pelumas, <em>oleh karena itu</em> bantalan macet, <em>oleh karena itu</em> arus lebih. Latihan: Cari celah lompatan pada rantai 'mesin bocor → karena tidak ada SOP'.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Mengapa pompa berhenti? → sekring 16 A putus. Mengapa sekring putus? → arus motor melonjak dari 12 A ke 19 A. Mengapa arus lebih? → bantalan macet. Mengapa macet? → kurang pelumas. Uji balik: kurang pelumas, <em>oleh karena itu</em> bantalan macet, <em>oleh karena itu</em> arus lebih. Latihan: Cari celah lompatan pada rantai 'mesin bocor → karena tidak ada SOP'.</p>
   <h4>Batas Cakupan</h4><p>Tidak menguraikan pohon kesalahan matematis (dibahas di Bab 6).</p>
   <h4>Keterkaitan</h4><p>Menyambung langsung cabang tulang ikan terpilih dari Bab 4D (Andersen &amp; Fagerhaug, 2006, Bab 3).</p>
   <h4>Kesalahan umum</h4><p>Berhenti kaku tepat di pertanyaan ke-5 meski penyebab masih di permukaan.</p>
@@ -370,7 +370,7 @@
   <h4>Definisi &amp; notasi</h4><p><em>Top Event</em>; gerbang logika AND/OR; analisis deduktif (atas ke bawah).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Gunakan Fishbone saat tim belum tahu area penyebab. 2. Gunakan 5-Why untuk 1 masalah fokus di lini. 3. Gunakan FTA bila kejadian puncak baru terjadi saat beberapa kegagalan bertemu bersamaan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Kegagalan sistem pendingin darurat reaktor yang memiliki dua pompa paralel dan satu generator cadangan jauh lebih jernih dianalisis memakai pohon FTA daripada diagram tulang ikan biasa. Latihan: Pilih alat paling tepat untuk kasus 'cat bodi kendaraan bergelembung'.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan probabilitas perangkat lunak FTA komersial; pembahasan di sini hanya mencakup FTA tingkat pengantar praktis lapangan, sedangkan aljabar Boolean reduksi, cut set sistem kompleks, dan analisis probabilitas laju gagal λ(t) dibahas pada Blueprint Buku 04.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan probabilitas perangkat lunak FTA komersial; terbatas pada panduan memilih alat di lapangan (aljabar Boolean lanjutan dibahas pada Blueprint Buku 04).</p>
   <h4>Keterkaitan</h4><p>Menambah kedalaman logika bagi cabang 5-Why ganda Bab 5B (Andersen &amp; Fagerhaug, 2006, Bab 3).</p>
   <h4>Kesalahan umum</h4><p>Menggambar FTA rumit berhalaman-halaman untuk kerusakan sederhana seperti baut kendur.</p>
   </details>
@@ -383,7 +383,7 @@
   <h4>Definisi &amp; notasi</h4><p><em>AND gate</em> (serentak); <em>OR gate</em> (salah satu); <em>basic event</em> (lingkaran).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Letakkan kejadian puncak (<em>Top Event</em>) di kotak paling atas. 2. Tentukan apakah kejadian bawahnya perlu terjadi bersamaan (AND) atau cukup salah satu (OR). 3. Turunkan hingga mencapai <em>basic event</em> yang tidak bisa dipecah lagi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: 'Lampu darurat mati total saat listrik PLN padam' terjadi jika baterai rusak (OR) sambungan kabel putus — sedangkan kegagalan dua generator paralel membutuhkan generator 1 gagal (AND) generator 2 gagal. Latihan: Gambar logika gerbang AND/OR untuk sistem rem ganda kendaraan.</p>
-  <h4>Batas Cakupan</h4><p>Tidak menguraikan gerbang khusus seperti <em>voting gate k-out-of-n</em>; pembahasan di sini hanya mencakup FTA tingkat pengantar praktis lapangan, sedangkan aljabar Boolean reduksi, cut set sistem kompleks, dan analisis probabilitas laju gagal λ(t) dibahas pada Blueprint Buku 04.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menguraikan gerbang khusus seperti <em>voting gate k-out-of-n</em>; hanya mencakup simbol gerbang dasar AND/OR untuk investigasi praktis (notasi lanjutan dirujuk ke Blueprint Buku 04).</p>
   <h4>Keterkaitan</h4><p>Menyiapkan perhitungan jalur gagal kritis pada subbab 6C (Andersen &amp; Fagerhaug, 2006, Bab 3).</p>
   <h4>Kesalahan umum</h4><p>Menukar gerbang AND menjadi OR sehingga analisis proteksi menjadi keliru total.</p>
   </details>
@@ -396,7 +396,7 @@
   <h4>Definisi &amp; notasi</h4><p><em>Cut set</em>; <em>single-point of failure</em> (SPOF); ketahanan sistem.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Telusuri setiap kombinasi <em>basic event</em> yang sanggup menembus hingga <em>Top Event</em>. 2. Tandai seluruh jalur yang hanya berisi satu komponen (SPOF). 3. Prioritaskan pemasangan proteksi atau cadangan pada SPOF tersebut.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Dua pompa air pendingin cadangan yang dipasang paralel tampak aman, tetapi FTA mengungkap keduanya memakai satu pipa hisap utama yang sama — satu katup pipa hisap tersumbat langsung menjadi SPOF. Latihan: Sebutkan 2 contoh SPOF umum pada panel kontrol mesin industri.</p>
-  <h4>Batas Cakupan</h4><p>Tidak menurunkan aljabar Boolean reduksi otomatis untuk pohon raksasa; pembahasan di sini hanya mencakup FTA tingkat pengantar praktis lapangan, sedangkan aljabar Boolean reduksi, cut set sistem kompleks, dan analisis probabilitas laju gagal λ(t) dibahas pada Blueprint Buku 04.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menurunkan aljabar Boolean reduksi otomatis untuk pohon raksasa; fokus pada pengenalan jalur gagal tunggal praktis (reduksi aljabar Boolean cut set kompleks berada di Blueprint Buku 04).</p>
   <h4>Keterkaitan</h4><p>Menghubungkan desain cadangan ke strategi pencegahan Bab 12 (Andersen &amp; Fagerhaug, 2006, Bab 3).</p>
   <h4>Kesalahan umum</h4><p>Menambah pompa cadangan mahal tanpa memeriksa apakah sumber listrik atau pipanya masih berbagi satu titik.</p>
   </details>
@@ -409,7 +409,7 @@
   <h4>Definisi &amp; notasi</h4><p>Probabilitas gerbang AND/OR; <em>common cause failure</em> (CCF).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Ambil perkiraan peluang gagal per tahun untuk tiap <em>basic event</em>. 2. Kalikan nilai pada gerbang AND atau gunakan komplemen pada gerbang OR. 3. Periksa ulang apakah satu gangguan bersama (banjir/listrik padam) bisa menjatuhkan keduanya sekaligus.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Jika peluang satu sensor level gagal per tahun P = 0,02, dua sensor independen (gerbang AND) memberi P_gagal = 0,02 × 0,02 = 0,0004 (50× lebih aman). Latihan: Hitung peluang gagal dua jalur seri (gerbang OR) yang masing-masing bernilai P = 0,05.</p>
-  <h4>Batas Cakupan</h4><p>Tidak menguraikan kegagalan transien laju eksponensial λ(t) bergantung waktu; pembahasan di sini hanya mencakup FTA tingkat pengantar praktis lapangan, sedangkan aljabar Boolean reduksi, cut set sistem kompleks, dan analisis probabilitas laju gagal λ(t) dibahas pada Blueprint Buku 04.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menguraikan kegagalan transien laju eksponensial λ(t) bergantung waktu; hanya memuat perkiraan probabilitas dasar tanpa fungsi waktu (analisis laju gagal λ(t) dibahas pada Blueprint Buku 04).</p>
   <h4>Keterkaitan</h4><p>Berhubungan dengan penilaian skor Occurrence pada FMEA Blueprint Buku 11 (Andersen &amp; Fagerhaug, 2006, Bab 3).</p>
   <h4>Kesalahan umum</h4><p>Mengalikan dua peluang gagal padahal keduanya memakai sumber tegangan listrik yang sama.</p>
   </details>
@@ -422,7 +422,7 @@
   <h4>Definisi &amp; notasi</h4><p>Strategi pemotongan jalur; prioritas SPOF; integrasi Rencana Kontrol.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Lingkari seluruh jalur gagal tunggal (SPOF) dan jalur ganda berpeluang tinggi. 2. Usulkan eliminasi SPOF, penambahan sensor independen, atau inspeksi rutin pada titik tersebut. 3. Verifikasi kembali pohon logika setelah perbaikan direncanakan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Setelah FTA menemukan katup utama sebagai SPOF pasokan air darurat, tim memasang pipa pintas (<em>bypass</em>) terpisah plus jadwal uji buka-tutup bulanan untuk memutus jalur gagal tunggal tersebut. Latihan: Tentukan cara paling murah untuk mengurangi risiko pada sebuah gerbang AND.</p>
-  <h4>Batas Cakupan</h4><p>Tidak menggantikan studi HAZOP lengkap pabrik kimia; pembahasan di sini hanya mencakup FTA tingkat pengantar praktis lapangan, sedangkan aljabar Boolean reduksi, cut set sistem kompleks, dan analisis probabilitas laju gagal λ(t) dibahas pada Blueprint Buku 04.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menggantikan studi HAZOP lengkap pabrik kimia; ditujukan sebagai peta aksi lapangan ringkas (integrasi keandalan sistem besar skala pabrik dibahas pada Blueprint Buku 04).</p>
   <h4>Keterkaitan</h4><p>Menutup rangkaian alat pemetaan logika sebelum membahas Barrier dan Change Analysis (Bab 7–8) (Andersen &amp; Fagerhaug, 2006, Bab 3).</p>
   <h4>Kesalahan umum</h4><p>Menyimpan gambar FTA rapi sebagai lampiran tanpa pernah memutus SPOF yang ditemukan.</p>
   </details>
@@ -675,7 +675,7 @@
   <h4>Poin bahasan</h4><p>Teori benar tidak takut diuji; jika teori 'bantalan rusak karena panas ekstrem' benar, maka warna temper cincin dalam pasti berubah dan gemuk pasti hangus — bila keduanya normal, teori harus langsung dibuang.</p>
   <h4>Definisi &amp; notasi</h4><p>Falsifikasi; prediksi wajib; <em>disconfirming evidence</em>.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Tulis 2–3 prediksi fisik yang pasti terjadi apabila hipotesis A benar. 2. Periksa lapangan atau data sensor untuk membuktikan ada tidaknya prediksi tersebut. 3. Gugurkan hipotesis segera bila prediksi wajibnya tidak ditemukan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Hipotesis 'korsleting kabel luar merusak motor' langsung gugur setelah uji tahanan isolasi (megger) kabel menunjukkan nilai sehat &gt; 500 MΩ. Latihan: Tulis dua prediksi wajib untuk hipotesis 'kebocoran pompa disebabkan kavitasi'.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Hipotesis 'panas ekstrem merusak bantalan' langsung gugur bila suhu warna temper cincin dalam (&gt; 250 °C biru keunguan) tidak tampak; demikian pula hipotesis korsleting gugur saat uji megger kabel menunjukkan &gt; 500 MΩ. Latihan: Tulis dua prediksi wajib untuk hipotesis 'kebocoran pompa disebabkan kavitasi'.</p>
   <h4>Batas Cakupan</h4><p>Tidak menguraikan teori filsafat ilmu Karl Popper secara akademik.</p>
   <h4>Keterkaitan</h4><p>Menangkal bias konfirmasi yang dibahas pada subbab 10D (Kepner &amp; Tregoe, 1997, Bab 3).</p>
   <h4>Kesalahan umum</h4><p>Menyingkirkan atau mengabaikan data sensor yang tidak cocok dengan teori ketua rapat.</p>
@@ -734,7 +734,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Beri skor kekuatan tiap ide perbaikan berdasarkan posisinya di tangga efektivitas. 2. Pastikan minimal satu solusi berada di tingkat eliminasi, substitusi, atau rekayasa fisik untuk risiko tinggi. 3. Pakai SOP dan pelatihan sebagai pelengkap, bukan satu-satunya pengaman.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk mencegah selang hidrolik tertukar, mengganti ukuran/bentuk kopling berbeda (rekayasa fisik) berada jauh di atas menempel label warna (peringatan) atau menyuruh operator berhati-hati (pelatihan). Latihan: Urutkan empat ide perbaikan kebocoran tangga licin dari terkuat hingga terlemah.</p>
   <h4>Batas Cakupan</h4><p>Penerapan detail <em>poka-yoke</em> dibahas penuh pada Bab 12.</p>
-  <h4>Keterkaitan</h4><p>Sejalan dengan hirarki optimasi FMEA AIAG &amp; VDA (2019).</p>
+  <h4>Keterkaitan</h4><p>Sejalan dengan hirarki optimasi FMEA (AIAG &amp; VDA, 2019, Langkah 6).</p>
   <h4>Kesalahan umum</h4><p>Mengisi 100% rencana aksi RCA hanya dengan 'sosialisasi ulang SOP dan peneguran'.</p>
   </details>
   <details>
