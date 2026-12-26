@@ -46,7 +46,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu mengurutkan kedudukan hukum UU No. 1/1970, PP No. 50/2012, dan Permenaker terkait P2K3 serta penilaian SMK3 [S1, S2, S4, S5].</p>
   <h4>Poin bahasan</h4>
-  <p>Di Indonesia, kewajiban hukum K3 tersusun hierarkis: <strong>UU No. 1 Tahun 1970</strong> tentang Keselamatan Kerja sebagai payung utama [S1]; <strong>PP No. 50 Tahun 2012</strong> yang menjabarkan penerapan dan penilaian SMK3 [S2]; serta peraturan teknis menteri seperti <strong>Permenaker No. 26 Tahun 2014</strong> (penyelenggaraan penilaian penerapan SMK3) dan <strong>Permenaker No. 13 Tahun 2025</strong> tentang P2K3 yang mencabut PER.04/MEN/1987 [S5].</p>
+  <p>Di Indonesia, kewajiban hukum K3 tersusun hierarkis: <strong>UU No. 1 Tahun 1970</strong> tentang Keselamatan Kerja sebagai payung utama [S1]; <strong>PP No. 50 Tahun 2012</strong> yang menjabarkan penerapan dan penilaian SMK3 [S2]; serta peraturan teknis menteri seperti <strong>Permenaker No. 26 Tahun 2014</strong> (penyelenggaraan penilaian penerapan SMK3) dan <strong>Permenaker No. 13 Tahun 2025</strong> tentang P2K3 yang mencabut PER.04/MEN/1987 [S4, S5].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Regulasi wajib (<em>mandatory</em>): aturan hukum pemerintah yang wajib dipatuhi dan memiliki sanksi hukum; Standar sukarela (<em>voluntary</em>): standar internasional seperti ISO 45001:2018 yang diadopsi secara bisnis.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -240,7 +240,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menjelaskan mengapa perusahaan modern tetap membutuhkan peraturan turunan seperti PP No. 50/2012 dan Permenaker terbaru di atas UU No. 1/1970 [S1, S2, S4, S5].</p>
   <h4>Poin bahasan</h4>
-  <p>Meski diterbitkan tahun 1970, prinsip pencegahan dan hak pekerja dalam UU No. 1/1970 tetap menjadi fondasi hukum kokoh [S1]. Namun perkembangan otomasi, bahan kimia baru, kesehatan mental kerja, dan pola kerja fleksibel membuat perusahaan wajib memadukannya dengan regulasi turunan modern serta ISO 45001:2018 [S2–S4].</p>
+  <p>Meski diterbitkan tahun 1970, prinsip pencegahan dan hak pekerja dalam UU No. 1/1970 tetap menjadi fondasi hukum kokoh [S1]. Namun perkembangan otomasi, bahan kimia baru, kesehatan mental kerja, dan pola kerja fleksibel membuat perusahaan wajib memadukannya dengan regulasi turunan modern serta ISO 45001:2018 [S2–S5].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Regulasi turunan: PP dan Permenaker yang menjabarkan detail teknis terkini atas prinsip umum undang-undang.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -596,7 +596,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu memberikan masing-masing dua contoh isu internal, isu eksternal, dan kebutuhan pihak berkepentingan yang relevan bagi K3 [S3].</p>
   <h4>Poin bahasan</h4>
-  <p>Sebelum merencanakan prosedur, organisasi wajib mengenali isu eksternal (cuaca ekstrem, regulasi baru seperti Permenaker 13/2025, rantai pasok), isu internal (usia mesin, kompetensi shift, budaya kerja), serta harapan pihak berkepentingan (pekerja, pemerintah, kontraktor, warga sekitar) [S3, S4].</p>
+  <p>Sebelum merencanakan prosedur, organisasi wajib mengenali isu eksternal (cuaca ekstrem, regulasi baru seperti Permenaker 13/2025, rantai pasok), isu internal (usia mesin, kompetensi shift, budaya kerja), serta harapan pihak berkepentingan (pekerja, pemerintah, kontraktor, warga sekitar) [S3, S5].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Scope SMK3: batas fisik, unit, dan aktivitas yang dicakup oleh sistem manajemen K3 (tidak boleh dipakai untuk mengecualikan area berisiko tinggi secara tidak jujur).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -680,7 +680,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menjelaskan bagaimana rapat P2K3 yang aktif langsung memenuhi sebagian besar bukti Klausul 5.4 ISO 45001 [S3, S5].</p>
   <h4>Poin bahasan</h4>
-  <p>Di Indonesia, <strong>Panitia Pembina K3 (P2K3)</strong> yang memadukan unsur pengusaha/pengurus dan perwakilan pekerja (kini diatur oleh Permenaker No. 13/2025) adalah wadah ideal untuk menyalurkan konsultasi, partisipasi pekerja, serta pemantauan rekomendasi perbaikan secara resmi [S3, S4].</p>
+  <p>Di Indonesia, <strong>Panitia Pembina K3 (P2K3)</strong> yang memadukan unsur pengusaha/pengurus dan perwakilan pekerja (kini diatur oleh Permenaker No. 13/2025) adalah wadah ideal untuk menyalurkan konsultasi, partisipasi pekerja, serta pemantauan rekomendasi perbaikan secara resmi [S3, S5].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>P2K3: badan pembantu di tempat kerja sebagai wadah kerja sama antara pengusaha dan pekerja untuk mengembangkan kerja sama saling pengertian dan partisipasi efektif di bidang K3 [S5].</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -798,7 +798,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Sebagian besar kecelakaan berat di pabrik justru menimpa pekerja kontraktor proyek karena pengawasan izin kerja panas atau kerja ketinggian yang lebih longgar dibanding pekerja tetap [S3]. Latihan: mengapa hasil latihan evakuasi kebakaran (<em>fire drill</em>) wajib dicatat waktu tempuh dan temuan kendalanya?</p>
   <h4>Batas Cakupan</h4>
-  <p>Inti operasional Klausul 8 ISO 45001:2018.</p>
+  <p>Inti operasional Klausul 8 ISO 45001:2018. Rincian manajemen kontraktor (CSMS) dibahas pada Bab 14 dan sarana tanggap darurat pada Bab 13.E.</p>
   <h4>Keterkaitan</h4>
   <p>Menutup fase Plan–Do dan membuka Bab 8 (Check &amp; Act: Klausul 9–10).</p>
   <h4>Kesalahan umum</h4>
@@ -947,7 +947,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu mencocokkan persyaratan kunci PP No. 50/2012 (P2K3, 12 elemen, sertifikasi Kemnaker) ke klausul padanan ISO 45001:2018 [S2–S5].</p>
   <h4>Poin bahasan</h4>
-  <p>Gunakan matriks persilangan tunggal: Kebijakan K3 (Elemen 1 PP 50 ↔ K5.2 ISO), Perencanaan/HIRARC (Prinsip 2 ↔ K6.1), Partisipasi/P2K3 (PP 50 &amp; Permenaker 13/2025 ↔ K5.4), Pengendalian Dokumen (Elemen 4 ↔ K7.5), Pembelian/Kontraktor (Elemen 5 ↔ K8.1.4), Audit Internal (Elemen 11 ↔ K9.2), dan Tinjauan Manajemen (Prinsip 5 ↔ K9.3) [S2–S4].</p>
+  <p>Gunakan matriks persilangan tunggal: Kebijakan K3 (Elemen 1 PP 50 ↔ K5.2 ISO), Perencanaan/HIRARC (Prinsip 2 ↔ K6.1), Partisipasi/P2K3 (PP 50 &amp; Permenaker 13/2025 ↔ K5.4), Pengendalian Dokumen (Elemen 4 ↔ K7.5), Pembelian/Kontraktor (Elemen 5 ↔ K8.1.4), Audit Internal (Elemen 11 ↔ K9.2), dan Tinjauan Manajemen (Prinsip 5 ↔ K9.3) [S2–S5].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Cross-reference matrix: tabel pemetaan satu-ke-satu atau satu-ke-banyak agar setiap bukti cukup disimpan di satu tempat.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1057,7 +1057,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menyebutkan susunan inti P2K3 (ketua, sekretaris, anggota) serta peran unsur pengusaha dan pekerja [S5].</p>
   <h4>Poin bahasan</h4>
-  <p>Sesuai ketentuan terbaru, P2K3 terdiri atas unsur <strong>pengusaha/pengurus</strong> dan unsur <strong>pekerja/buruh</strong> dengan susunan pengurus mencakup <strong>ketua</strong>, <strong>sekretaris</strong>, dan <strong>anggota</strong> [S5]. Secara praktik baik, ketua berasal dari pimpinan puncak/manajer tertinggi di tempat kerja dan sekretaris diemban oleh Ahli K3 Umum yang kompeten [S2, S4].</p>
+  <p>Sesuai ketentuan terbaru, P2K3 terdiri atas unsur <strong>pengusaha/pengurus</strong> dan unsur <strong>pekerja/buruh</strong> dengan susunan pengurus mencakup <strong>ketua</strong>, <strong>sekretaris</strong>, dan <strong>anggota</strong> [S5]. Secara praktik baik, ketua berasal dari pimpinan puncak/manajer tertinggi di tempat kerja dan sekretaris diemban oleh Ahli K3 Umum yang kompeten [S2, S5].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Ahli K3 Umum: tenaga teknis berkeahlian khusus dari luar atau dalam perusahaan yang ditunjuk untuk membantu penyelenggaraan K3.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1078,7 +1078,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun lima agenda tetap rapat P2K3 bulanan berdurasi 60 menit [S2, S5].</p>
   <h4>Poin bahasan</h4>
-  <p>Agenda efektif: (1) tinjauan tindak lanjut notulen bulan lalu, (2) statistik insiden/near-miss dan laporan bahaya pekerja, (3) hasil inspeksi area &amp; temuan pengujian lingkungan kerja, (4) status izin alat/kompetensi/rencana K3, dan (5) saran perbaikan dari wakil pekerja [S2, S4].</p>
+  <p>Agenda efektif: (1) tinjauan tindak lanjut notulen bulan lalu, (2) statistik insiden/near-miss dan laporan bahaya pekerja, (3) hasil inspeksi area &amp; temuan pengujian lingkungan kerja, (4) status izin alat/kompetensi/rencana K3, dan (5) saran perbaikan dari wakil pekerja [S2, S5].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Action tracker P2K3: daftar ber-PIC dan tenggat yang memantau penyelesaian setiap isu dari bulan ke bulan.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1099,7 +1099,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menyebutkan empat bukti dokumenter P2K3 yang paling sering diperiksa saat audit SMK3 [S2, S5].</p>
   <h4>Poin bahasan</h4>
-  <p>Bukti kunci yang lazim diperiksa auditor: (1) SK pembentukan dan pengesahan P2K3 aktif, (2) sertifikat penunjukan Ahli K3 Umum yang masih berlaku, (3) notulen rapat bulanan lengkap dengan daftar hadir dan status tindak lanjut, serta (4) bukti penyampaian laporan kegiatan P2K3 berkala (triwulanan) ke dinas ketenagakerjaan setempat [S2, S4].</p>
+  <p>Bukti kunci yang lazim diperiksa auditor: (1) SK pembentukan dan pengesahan P2K3 aktif, (2) sertifikat penunjukan Ahli K3 Umum yang masih berlaku, (3) notulen rapat bulanan lengkap dengan daftar hadir dan status tindak lanjut, serta (4) bukti penyampaian laporan kegiatan P2K3 berkala (triwulanan) ke dinas ketenagakerjaan setempat [S2, S5].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Pelaporan berkala P2K3: laporan tertulis pencapaian program dan kecelakaan kerja yang dikirim sesuai ketentuan regulasi daerah.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1696,7 +1696,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu merinci empat capaian wajib Kuartal 1 pada proyek penerapan SMK3 dan ISO 45001 [S2–S5].</p>
   <h4>Poin bahasan</h4>
-  <p>Langkah awal 3 bulan pertama: (1) lakukan <strong>Initial Review / Gap Analysis</strong> terhadap PP No. 50/2012 (kategori 64/122/166) dan ISO 45001:2018, (2) tetapkan &amp; tandatangani Kebijakan K3 bersama puncak manajemen, (3) bentuk atau perbarui SK <strong>P2K3</strong> sesuai Permenaker No. 13/2025, dan (4) susun <em>Legal Register</em> aktif [S2–S4].</p>
+  <p>Langkah awal 3 bulan pertama: (1) lakukan <strong>Initial Review / Gap Analysis</strong> terhadap PP No. 50/2012 (kategori 64/122/166) dan ISO 45001:2018, (2) tetapkan &amp; tandatangani Kebijakan K3 bersama puncak manajemen, (3) bentuk atau perbarui SK <strong>P2K3</strong> sesuai Permenaker No. 13/2025, dan (4) susun <em>Legal Register</em> aktif [S2–S5].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Gap analysis: perbandingan jujur kondisi K3 aktual perusahaan hari ini terhadap setiap persyaratan regulasi dan standar.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1738,7 +1738,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menyebutkan empat bukti operasional penting yang wajib terkumpul selama Kuartal 3 [S2–S5].</p>
   <h4>Poin bahasan</h4>
-  <p>Di Kuartal 3, fokus beralih ke <strong>pembuktian lapangan nyata</strong>: jalankan riksa uji alat wajib &amp; uji lingkungan kerja (bising/debu/cahaya), lengkapi jadwal MCU pekerja, adakan rapat P2K3 rutin beraksi nyata, lakukan simulasi tanggap darurat (<em>fire/evacuation drill</em>), dan kumpulkan rekaman PTW/inspeksi aktif [S2–S4].</p>
+  <p>Di Kuartal 3, fokus beralih ke <strong>pembuktian lapangan nyata</strong>: jalankan riksa uji alat wajib &amp; uji lingkungan kerja (bising/debu/cahaya), lengkapi jadwal MCU pekerja, adakan rapat P2K3 rutin beraksi nyata, lakukan simulasi tanggap darurat (<em>fire/evacuation drill</em>), dan kumpulkan rekaman PTW/inspeksi aktif [S2–S5].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Running evidence: catatan pelaksanaan rutin yang membuktikan sistem benar-benar berjalan di hari biasa, bukan hanya dokumen kosong.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1759,7 +1759,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu mengurutkan empat langkah penutup Kuartal 4 sebelum mengundang lembaga audit eksternal [S2–S5].</p>
   <h4>Poin bahasan</h4>
-  <p>Urutan akhir: (1) laksanakan <strong>Audit Internal</strong> penuh oleh tim independen, (2) tutup seluruh temuan mayor/kritis internal dan verifikasi di lapangan, (3) gelar rapat <strong>Tinjauan Manajemen Puncak</strong> berbasis data 9–12 bulan, dan (4) jalani <strong>Audit Eksternal Sertifikasi</strong> SMK3 dan/atau ISO 45001 [S2–S4].</p>
+  <p>Urutan akhir: (1) laksanakan <strong>Audit Internal</strong> penuh oleh tim independen, (2) tutup seluruh temuan mayor/kritis internal dan verifikasi di lapangan, (3) gelar rapat <strong>Tinjauan Manajemen Puncak</strong> berbasis data 9–12 bulan, dan (4) jalani <strong>Audit Eksternal Sertifikasi</strong> SMK3 dan/atau ISO 45001 [S2–S5].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Mock audit / Pre-assessment: simulasi audit internal ketat guna memastikan kesiapan mental dan kelengkapan bukti seluruh lini.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1890,7 +1890,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu memverifikasi 6 pos kesiapan utama perusahaan menjelang audit SMK3 atau ISO 45001 [S2–S5].</p>
   <h4>Poin bahasan</h4>
-  <p>Enam pos cek cepat: (1) Kebijakan K3 bertanda tangan puncak &amp; dipahami pekerja, (2) SK P2K3 aktif sesuai Permenaker 13/2025 + bukti rapat &amp; laporan, (3) HIRARC mutakhir melibatkan operator, (4) izin riksa uji &amp; SIO masih berlaku + SDS berbahasa Indonesia, (5) jalur evakuasi, APAR, P3K, PTW &amp; LOTO siap pakai, dan (6) audit internal + tinjauan manajemen telah terlaksana [S2–S4].</p>
+  <p>Enam pos cek cepat: (1) Kebijakan K3 bertanda tangan puncak &amp; dipahami pekerja, (2) SK P2K3 aktif sesuai Permenaker 13/2025 + bukti rapat &amp; laporan, (3) HIRARC mutakhir melibatkan operator, (4) izin riksa uji &amp; SIO masih berlaku + SDS berbahasa Indonesia, (5) jalur evakuasi, APAR, P3K, PTW &amp; LOTO siap pakai, dan (6) audit internal + tinjauan manajemen telah terlaksana [S2–S5].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Pre-audit checklist: jaring pengaman terakhir sebelum audit sertifikasi resmi.</p>
   <h4>Rumus &amp; prosedur</h4>
