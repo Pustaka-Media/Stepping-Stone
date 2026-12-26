@@ -177,7 +177,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu membedakan pasangan kode Problem (gejala), Mechanism (fisika kerusakan), dan Cause (akar pemicu) [S1, S5].</p>
   <h4>Poin bahasan</h4>
-  <p>Data histori CMMS hanya bernilai bagi FMEA/RCM bila teknisi memilih kode terstruktur dari menu drop-down terbatas: <strong>Failure Mode</strong> (apa yang gagal: bocor, macet, patah), <strong>Mechanism</strong> (fisika: kelelahan, abrasi, korosi), dan <strong>Cause</strong> (pemicu: misalignment, salah pelumas, kontaminasi air) [S1, S3].</p>
+  <p>Data histori CMMS hanya bernilai bagi FMEA/RCM bila teknisi memilih kode terstruktur dari menu drop-down terbatas: <strong>Failure Mode</strong> (apa yang gagal: bocor, macet, patah), <strong>Mechanism</strong> (fisika: kelelahan, abrasi, korosi), dan <strong>Cause</strong> (pemicu: misalignment, salah pelumas, kontaminasi air) [S1, S5].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Drop-down failure code: pilihan kode baku terbatas pada layar penutupan work order CMMS.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -287,11 +287,11 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menjelaskan alasan dua baris dengan skor RPN sama dapat memiliki tingkat bahaya yang sangat berbeda [S3].</p>
   <h4>Poin bahasan</h4>
-  <p>Pada metode klasik, <strong>RPN</strong> $= S \times O \times D$ (skala 1–10 tiap faktor) sering menyembunyikan risiko keselamatan tinggi: kasus $S=10, O=2, D=2$ menghasilkan RPN 40 (tampak kecil!), padahal dampaknya fatal [S3]. Panduan <em>AIAG &amp; VDA FMEA (2019)</em> menggantinya dengan <strong>Action Priority (AP: High, Medium, Low)</strong> yang mengutamakan Severity terlebih dahulu [S2].</p>
+  <p>Pada metode klasik, <strong>RPN</strong> $= S \times O \times D$ (skala 1–10 tiap faktor) sering menyembunyikan risiko keselamatan tinggi: kasus $S=10, O=2, D=2$ menghasilkan RPN 40 (tampak kecil!), padahal dampaknya fatal [S3]. Panduan <em>AIAG &amp; VDA FMEA (2019)</em> menggantinya dengan <strong>Action Priority (AP: High, Medium, Low)</strong> yang mengutamakan Severity terlebih dahulu [S3].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Severity ($S$): tingkat keparahan dampak; Occurrence ($O$): peluang kemunculan; Detection ($D$): kemampuan kontrol saat ini mendeteksi sebelum berdampak; AP: prioritas tindakan berbasis kombinasi logis.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Uji banding contoh: Kasus A ($S=10, O=2, D=2 \rightarrow \text{RPN}=40$) vs Kasus B ($S=4, O=5, D=2 \rightarrow \text{RPN}=40$). Meski RPN identik, Kasus A wajib diprioritaskan tinggi (High AP) karena menyangkut keselamatan [S2].</p>
+  <p>Uji banding contoh: Kasus A ($S=10, O=2, D=2 \rightarrow \text{RPN}=40$) vs Kasus B ($S=4, O=5, D=2 \rightarrow \text{RPN}=40$). Meski RPN identik, Kasus A wajib diprioritaskan tinggi (High AP) karena menyangkut keselamatan [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Menerapkan prinsip prioritas berbasis Severity menjamin kegagalan berkonsekuensi K3/lingkungan (seperti katup pelepas tekanan macet) tidak pernah tersingkir di bawah gangguan minor bernilai RPN serupa [S1, S3]. Latihan: hitung RPN untuk $S=8, O=3, D=5$ (120) dan jelaskan mengapa kita tetap wajib membaca nilai $S$-nya secara terpisah.</p>
   <h4>Batas Cakupan</h4>
@@ -648,7 +648,7 @@
   <h4>Batas Cakupan</h4>
   <p>Penentuan prioritas integrasi RCA–CMMS.</p>
   <h4>Keterkaitan</h4>
-  <p>Mendukung kerja planner saat menyusun jadwal mingguan (Bab 13).</p>
+  <p>Mendukung kerja planner saat menyusun jadwal mingguan (Bab 11).</p>
   <h4>Kesalahan umum</h4>
   <p>Menentukan urutan tiket perbaikan hanya berdasarkan departemen mana yang paling sering menelepon.</p>
   </details>
@@ -725,15 +725,15 @@
   <p><strong>Catatan:</strong> Menjamin saat tiket dijadwalkan, teknisi tidak membuang waktu menunggu barang atau dokumen keselamatan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyebutkan empat syarat status <em>Ready-to-Schedule</em> bagi sebuah work order hasil RCA [S1].</p>
+  <p>Pembaca mampu menyebutkan empat syarat status <em>Ready-to-Schedule</em> bagi sebuah work order hasil RCA [S1, S6].</p>
   <h4>Poin bahasan</h4>
-  <p>Sebuah work order baru boleh masuk jadwal minggu depan (<em>Ready-to-Schedule</em>) bila: (1) instruksi kerja jelas, (2) seluruh suku cadang sudah tersedia secara fisik di gudang (<em>kitted</em>), (3) alat khusus/crane siap, dan (4) kebutuhan izin kerja panas/LOTO/ruang terbatas sudah diidentifikasi [S1].</p>
+  <p>Sebuah work order baru boleh masuk jadwal minggu depan (<em>Ready-to-Schedule</em>) bila: (1) instruksi kerja jelas, (2) seluruh suku cadang sudah tersedia secara fisik di gudang (<em>kitted</em>), (3) alat khusus/crane siap, dan (4) kebutuhan izin kerja panas/LOTO/ruang terbatas sudah diidentifikasi [S1, S6].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Kitting: pengumpulan dan pengemasan terlebih dahulu seluruh suku cadang satu work order di kotak khusus sebelum hari eksekusi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Checklist Ready-to-Schedule: Lingkup Jelas + Part Tersedia (Kitted) + Alat Siap + Izin Kerja/LOTO Jelas [S1].</p>
+  <p>Checklist Ready-to-Schedule: Lingkup Jelas + Part Tersedia (Kitted) + Alat Siap + Izin Kerja/LOTO Jelas [S1, S6].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Tim perawatan yang menerapkan disiplin kitting sebelum menjadwalkan tiket RCA secara signifikan meningkatkan <em>wrench time</em> (waktu kerja produktif teknisi di aset) dibanding tim yang baru mencari baut saat mesin sudah dibongkar [S1]. Latihan: sebutkan dampak jadwal jika tiket penggantian bantalan dipaksa jalan padahal segel barunya masih di jalan.</p>
+  <p>Tim perawatan yang menerapkan disiplin kitting sebelum menjadwalkan tiket RCA secara signifikan meningkatkan <em>wrench time</em> (waktu kerja produktif teknisi di aset) dibanding tim yang baru mencari baut saat mesin sudah dibongkar [S1, S6]. Latihan: sebutkan dampak jadwal jika tiket penggantian bantalan dipaksa jalan padahal segel barunya masih di jalan.</p>
   <h4>Batas Cakupan</h4>
   <p>Standar perencanaan kerja perawatan terpadu.</p>
   <h4>Keterkaitan</h4>
@@ -1146,11 +1146,11 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu membedakan fokus waktu (<em>time horizon</em>) dan ukuran sukses utama antara <em>Reliability Engineer</em> dan <em>Maintenance Planner</em> [S1].</p>
   <h4>Poin bahasan</h4>
-  <p><strong>Planner</strong> fokus pada <strong>efisiensi eksekusi jangka pendek</strong> (menyiapkan kerja minggu depan: lingkup, alat, suku cadang, estimasi jam kerja, kitting) [S1]. <strong>Reliability Engineer</strong> fokus pada <strong>penghapusan sumber masalah jangka menengah–panjang</strong> (menganalisis FMEA, memimpin RCA, membaca tren Bad Actors, merancang perubahan desain, memverifikasi MTBF) [S1].</p>
+  <p><strong>Planner</strong> fokus pada <strong>efisiensi eksekusi jangka pendek</strong> (menyiapkan kerja minggu depan: lingkup, alat, suku cadang, estimasi jam kerja, kitting) [S1, S6]. <strong>Reliability Engineer</strong> fokus pada <strong>penghapusan sumber masalah jangka menengah–panjang</strong> (menganalisis FMEA, memimpin RCA, membaca tren Bad Actors, merancang perubahan desain, memverifikasi MTBF) [S1].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Reliability Engineer (RE): peran strategis fokus <em>'pekerjaan apa yang paling tepat mencegah gagal?'</em>; Maintenance Planner: peran taktis fokus <em>'bagaimana pekerjaan tersebut dieksekusi mulus?'</em>.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pembeda cepat: RE menjawab <strong>APA &amp; MENGAPA</strong> (aset kritis, mode gagal, strategi RCM, RCA); Planner menjawab <strong>BAGAIMANA &amp; KAPAN SIAP</strong> (langkah kerja, suku cadang, alat, izin, jadwal) [S1].</p>
+  <p>Pembeda cepat: RE menjawab <strong>APA &amp; MENGAPA</strong> (aset kritis, mode gagal, strategi RCM, RCA); Planner menjawab <strong>BAGAIMANA &amp; KAPAN SIAP</strong> (langkah kerja, suku cadang, alat, izin, jadwal) [S1, S6].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Saat satu orang merangkap kedua peran sekaligus, pekerjaan darurat 'menyiapkan suku cadang besok pagi' selalu mengalahkan tugas 'memimpin RCA minggu ini' — sehingga pabrik terjebak dalam lingkaran pemadaman kebakaran selamanya [S1]. Latihan: sebutkan satu risiko utama jika Planner terus disuruh menggantikan tugas harian RE.</p>
   <h4>Batas Cakupan</h4>
@@ -1188,11 +1188,11 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menjelaskan dua pertemuan sinkronisasi singkat (mingguan &amp; bulanan) yang menjaga RE dan Planner tetap selaras [S1].</p>
   <h4>Poin bahasan</h4>
-  <p>Kolaborasi RE dan Planner tidak butuh rapat panjang. Cukup sediakan: (1) <strong>Screening backlog mingguan</strong> (30–45 menit: memeriksa prioritas tiket baru &amp; tindakan RCA jatuh tempo), serta (2) <strong>Review keandalan bulanan</strong> (60 menit: membahas Top 5 Bad Actors, temuan PdM, dan usulan perubahan PM Master) [S1].</p>
+  <p>Kolaborasi RE dan Planner tidak butuh rapat panjang. Cukup sediakan: (1) <strong>Screening backlog mingguan</strong> (30–45 menit: memeriksa prioritas tiket baru &amp; tindakan RCA jatuh tempo), serta (2) <strong>Review keandalan bulanan</strong> (60 menit: membahas Top 5 Bad Actors, temuan PdM, dan usulan perubahan PM Master) [S1, S6].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Weekly scheduling meeting: penyusunan komitmen jadwal kerja minggu depan bersama Operasi dan Supervisor.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan serah terima RE → Planner: RE mengirim kebutuhan <em>apa yang harus dilakukan &amp; mengapa (ID FMEA/RCA)</em> → Planner mengonversinya menjadi <em>Job Plan siap eksekusi dengan suku cadang lengkap</em> [S1].</p>
+  <p>Aturan serah terima RE → Planner: RE mengirim kebutuhan <em>apa yang harus dilakukan &amp; mengapa (ID FMEA/RCA)</em> → Planner mengonversinya menjadi <em>Job Plan siap eksekusi dengan suku cadang lengkap</em> [S1, S6].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Ketika RE langsung menyerahkan spesifikasi lengkap (misal nomor katalog bantalan `22220 E/C3 W33` dan syarat uji celah) saat mengajukan tiket RCA, Planner dapat menyelesaikan proses kitting dalam hitungan jam tanpa bolak-balik bertanya [S1]. Latihan: sebutkan satu kerugian waktu bila RE hanya menulis 'ganti bantalan fan sesuai standar'.</p>
   <h4>Batas Cakupan</h4>
@@ -1890,11 +1890,11 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menyebutkan tiga cek harian utama <em>Planner</em> dan tiga fokus mingguan <em>Reliability Engineer</em> [S1].</p>
   <h4>Poin bahasan</h4>
-  <p><strong>Planner (harian):</strong> (1) saring notifikasi/tiket RCA baru, (2) verifikasi ketersediaan suku cadang/kitting tiket minggu depan, (3) pastikan catatan as-found/kode gagal terisi saat WO ditutup. <strong>Reliability Engineer (mingguan):</strong> (1) pantau eskalasi temuan PdM &amp; tiket RCA overdue, (2) tinjau satu mode gagal/Bad Actor, (3) verifikasi hasil 1 tindakan yang jatuh tempo uji efektivitas [S1].</p>
+  <p><strong>Planner (harian):</strong> (1) saring notifikasi/tiket RCA baru, (2) verifikasi ketersediaan suku cadang/kitting tiket minggu depan, (3) pastikan catatan as-found/kode gagal terisi saat WO ditutup. <strong>Reliability Engineer (mingguan):</strong> (1) pantau eskalasi temuan PdM &amp; tiket RCA overdue, (2) tinjau satu mode gagal/Bad Actor, (3) verifikasi hasil 1 tindakan yang jatuh tempo uji efektivitas [S1, S6].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Quick card: panduan saku pengingat kebiasaan kunci harian/mingguan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ritme ringan konsisten jauh lebih unggul dibanding proyek gebrakan besar setahun sekali yang segera dilupakan [S1].</p>
+  <p>Ritme ringan konsisten jauh lebih unggul dibanding proyek gebrakan besar setahun sekali yang segera dilupakan [S1, S6].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Meluangkan tepat 10 menit setiap pagi untuk memeriksa kualitas kode gagal pada WO yang ditutup kemarin langsung menjaga akurasi grafik Pareto kuartalan [S1]. Latihan: pilih satu kebiasaan harian dari daftar di atas untuk langsung diterapkan minggu ini.</p>
   <h4>Batas Cakupan</h4>
