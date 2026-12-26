@@ -370,7 +370,7 @@
 <li>Ketentuan instalasi nasional menjadi rujukan untuk desain dan pelaksanaan di Indonesia. (Sumber: SNI 0225:2020 (PUIL 2020)).</li>
 </ul>
 <h4>Definisi &amp; notasi</h4><p>TN-S memiliki N dan PE terpisah sepanjang jalur yang dibandingkan; TN-C-S memakai PEN pada bagian suplai lalu memisahkan N dan PE. Studi berikut hanya menghitung massa tembaga penghantar utama ilustratif, bukan seluruh gedung.</p>
-<h4>Rumus &amp; prosedur</h4><p>Asumsi: jalur utama satu arah 60 m, tembaga dengan resistivitas massa 8.960 kg/m³, dan luas total penghantar TN-S 120 mm² (N 70 mm² ditambah PE 50 mm²), sedangkan PEN TN-C-S 70 mm². Massa = panjang × luas × massa jenis. TN-S: 60 × 120×10⁻⁶ × 8.960 = 64,512 kg. TN-C-S: 60 × 70×10⁻⁶ × 8.960 = 37,632 kg. Selisih 26,88 kg; biaya = massa × harga per kg.</p>
+<h4>Rumus &amp; prosedur</h4><p>Asumsi: jalur utama satu arah 60 m, tembaga dengan massa jenis 8.960 kg/m³, dan luas total penghantar TN-S 120 mm² (N 70 mm² ditambah PE 50 mm²), sedangkan PEN TN-C-S 70 mm². Massa = panjang × luas × massa jenis. TN-S: 60 × 120×10⁻⁶ × 8.960 = 64,512 kg. TN-C-S: 60 × 70×10⁻⁶ × 8.960 = 37,632 kg. Selisih 26,88 kg; biaya = massa × harga per kg.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: pada harga asumsi Rp150.000/kg, selisih biaya material jalur tersebut Rp4.032.000. Latihan 4.6: Hitung ulang selisih jika panjang jalur 90 m dan harga tetap, dengan asumsi luas tidak berubah.</p>
 <h4>Batas Cakupan</h4><p>Angka luas dan panjang adalah asumsi studi, bukan rekomendasi desain. Tidak mencakup cabang, rugi pemotongan, terminasi, pemasangan, atau kebutuhan operator.</p>
 <h4>Keterkaitan</h4><p>Keputusan sistem harus mempertimbangkan keselamatan, kontinuitas PEN, kondisi suplai, dan biaya total, bukan massa tembaga saja.</p>
@@ -915,7 +915,7 @@
 <p><strong>Catatan:</strong> Bab ini membahas pemilihan, verifikasi termal, dan penggunaan konduktor proteksi PE sesuai prinsip IEC 60364.</p>
 
 <details><summary><h3>A. Tabel penampang minimum PE berdasarkan luas penampang fasa (S)</h3></summary>
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menetapkan ukuran minimum konduktor proteksi PE berdasarkan metode tabel IEC 60364-5-54.</p>
   <h4>Tujuan</h4><p>Menentukan luas penampang PE awal berdasarkan luas penampang konduktor fasa, dengan asumsi bahan PE dan fasa sama.</p>
   <h4>Poin bahasan</h4><ul>
     <li>Untuk fasa berpenampang sampai 16 mm², PE sekurang-kurangnya sama dengan fasa. (Sumber: IEC 60364-5-54).</li>
@@ -931,7 +931,7 @@
 </details>
 
 <details><summary><h3>B. Persamaan adiabatik S = √(I²·t) / k untuk verifikasi termal</h3></summary>
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menghitung penampang minimum PE terhadap beban termal hubung singkat memakai persamaan adiabatik.</p>
   <h4>Tujuan</h4><p>Memeriksa apakah PE mampu menahan pemanasan akibat arus gangguan selama waktu pemutusan tanpa melampaui batas suhu yang diizinkan.</p>
   <h4>Poin bahasan</h4><ul>
     <li>Persamaan adiabatik IEC ditulis S = √(I²·t) / k, setara dengan S = I√t / k untuk I dan t positif. (Sumber: IEC 60364-5-54).</li>
@@ -947,7 +947,7 @@
 </details>
 
 <details><summary><h3>C. Nilai konstanta k untuk tembaga, aluminium, dan baja berinsulasi PVC/XLPE</h3></summary>
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Memilih konstanta k berdasarkan jenis bahan konduktor, isolasi, serta batas suhu awal dan akhir.</p>
   <h4>Tujuan</h4><p>Memilih konstanta k yang sesuai agar hasil perhitungan adiabatik mewakili bahan konduktor dan batas suhu instalasi.</p>
   <h4>Poin bahasan</h4><ul>
     <li>Nilai acuan umum untuk tembaga berinsulasi PVC adalah k = 115 dan XLPE adalah k = 143. (Sumber: IEC 60364-5-54).</li>
@@ -956,14 +956,14 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>k adalah konstanta termal dalam persamaan adiabatik, dengan satuan A√s/mm². Angka di atas merupakan nilai acuan untuk kondisi tabel tertentu, bukan nilai universal bagi semua konstruksi kabel atau suhu.</p>
   <h4>Rumus &amp; prosedur</h4><p>Identifikasi bahan konduktor, jenis isolasi, suhu awal dan suhu akhir yang diizinkan. Ambil k dari tabel yang cocok pada IEC 60364-5-54, bukan hanya dari nama bahan. Masukkan nilai itu ke S = I√t/k dan dokumentasikan asumsi suhu.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: kabel tembaga XLPE dengan asumsi tabel yang sesuai memakai k = 143; untuk I = 5.000 A dan t = 0,2 s, S = 15,64 mm². Latihan 11.3: dengan I = 2.000 A dan t = 0,25 s, hitung S untuk aluminium PVC memakai k = 76.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk arus gangguan $I = 4.000\text{ A}$ dan waktu pemutusan $t = 0{,}15\text{ s}$, penghantar tembaga berisolasi PVC ($k = 115$) memerlukan $S = 4.000\sqrt{0{,}15}/115 \approx 13{,}47\text{ mm}^2$ (minimum standar $16\text{ mm}^2$), sedangkan XLPE ($k = 143$) memerlukan $S = 4.000\sqrt{0{,}15}/143 \approx 10{,}83\text{ mm}^2$. Latihan 11.3: dengan I = 2.000 A dan t = 0,25 s, hitung S untuk aluminium PVC memakai k = 76.</p>
   <h4>Batas Cakupan</h4><p>Nilai acuan tidak menggantikan tabel lengkap IEC untuk suhu dan susunan spesifik, termasuk konduktor tanpa isolasi atau kondisi pemasangan khusus.</p>
   <h4>Keterkaitan</h4><p>Pemilihan k menentukan hasil subbab B dan bergantung pada karakter kabel serta batas suhu yang diperiksa pada subbab D.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan k tembaga untuk aluminium, menganggap XLPE dan PVC memiliki k sama, atau memilih k tanpa memeriksa suhu awal dan akhir.</p>
 </details>
 
 <details><summary><h3>D. Koreksi arus gangguan dan waktu pemutusan gawai proteksi</h3></summary>
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Memverifikasi kecukupan koordinasi energi let-through pengaman dengan ketahanan termal konduktor PE.</p>
   <h4>Tujuan</h4><p>Menetapkan nilai arus dan durasi yang benar untuk verifikasi termal PE pada kondisi gangguan yang relevan.</p>
   <h4>Poin bahasan</h4><ul>
     <li>Gunakan arus gangguan yang mengalir pada jalur PE, bukan arus beban atau arus hubung singkat di titik lain tanpa analisis jalur. (Sumber: IEC 60364-5-54).</li>
@@ -979,7 +979,7 @@
 </details>
 
 <details><summary><h3>E. Pemakaian jalur selubung/konduit logam sebagai konduktor PE sah</h3></summary>
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menilai syarat kelayakan konduktor PE terpisah versus jalur konduktif ekstraneus atau selungkup logam.</p>
   <h4>Tujuan</h4><p>Menilai kapan selubung atau konduit logam dapat berfungsi sebagai jalur konduktor proteksi, tanpa menganggap setiap bagian logam otomatis memenuhi syarat.</p>
   <h4>Poin bahasan</h4><ul>
     <li>Bagian logam yang digunakan sebagai PE harus memiliki kontinuitas listrik yang andal sepanjang jalur dan sambungan yang sesuai. (Sumber: IEC 60364-5-54).</li>
@@ -1025,7 +1025,7 @@
 </ul>
 <h4>Definisi &amp; notasi</h4><p>$\rho$ adalah resistivitas tanah, biasanya dinyatakan dalam $\Omega\cdot\mathrm{m}$. Nilainya merupakan sifat efektif sampel atau volume tanah pada kondisi pengukuran, bukan resistans elektrode. Resistans elektrode, dinyatakan dalam $\Omega$, juga dipengaruhi geometri, kedalaman, dan kontak elektrode-tanah.</p>
 <h4>Rumus &amp; prosedur</h4><p>Untuk model sederhana batang vertikal tunggal dalam tanah homogen, rumus pendekatan dapat ditulis $R \approx \frac{\rho}{2\pi L}\left[\ln\left(\frac{4L}{d}\right)-1\right]$, dengan $L$ panjang batang dan $d$ diameternya. Ini bukan pengganti metode desain yang sesuai untuk tanah berlapis atau geometri kompleks. Ukur resistivitas dengan metode yang sesuai, lakukan pengukuran pada beberapa jarak atau arah bila diperlukan, lalu gunakan profil tanah dan musim desain untuk perhitungan. Validasi hasil setelah pemasangan dengan metode uji elektrode yang tepat.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: pada model pendekatan, $\rho=100\,\Omega\cdot\mathrm{m}$, $L=3\,\mathrm{m}$, dan $d=0{,}016\,\mathrm{m}$ memberi $R\approx 29{,}9\,\Omega$; hasil ini mengasumsikan tanah homogen dan batang tunggal. Latihan 12.2: Uraikan bagaimana perubahan kelembapan musiman dapat memengaruhi rencana pengujian elektrode di lokasi Anda.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pada model pendekatan, $\rho=100\,\Omega\cdot\mathrm{m}$, $L=3\,\mathrm{m}$, dan $d=0{,}016\,\mathrm{m}$ memberi $R\approx 29{,}8\,\Omega$; hasil ini mengasumsikan tanah homogen dan batang tunggal. Latihan 12.2: Uraikan bagaimana perubahan kelembapan musiman dapat memengaruhi rencana pengujian elektrode di lokasi Anda.</p>
 <h4>Batas Cakupan</h4><p>Rumus contoh hanya ilustrasi estimasi. Lapisan tanah, batuan, pipa tertanam, dan interaksi elektrode dapat menyebabkan hasil lapangan berbeda. Jangan mengubah nilai ukur menjadi klaim kinerja tanpa menilai ketidakpastian dan kondisi uji.</p>
 <h4>Keterkaitan</h4><p>Profil resistivitas digunakan untuk memilih kedalaman dan konfigurasi pada subbab C, serta membantu menilai kenaikan potensial bumi pada subbab E.</p>
 <h4>Kesalahan umum</h4><p>Menganggap tanah seragam, memakai data musim basah untuk mewakili musim kering, atau menyamakan satuan resistivitas dengan resistans elektrode.</p>
@@ -1227,7 +1227,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Mode island berarti beban dilayani sumber lokal yang terpisah dari jaringan utilitas. Gangguan bumi adalah hubungan tak dikehendaki antara bagian aktif dan bumi atau bagian konduktif yang terhubung ke PE. RCD, proteksi arus lebih, dan relai gangguan bumi memiliki prinsip serta batas penerapan berbeda.</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk pemeriksaan awal gangguan, hubungan konseptualnya $I_f=U_0/Z_s$, dengan $U_0$ tegangan fasa-ke-bumi dan $Z_s$ impedansi loop gangguan. Nilai aktual harus memakai data sumber dan konfigurasi yang relevan, termasuk keterbatasan arus genset. Prosedur: identifikasi mode TN/TT/IT, hitung atau ukur parameter sesuai metode yang sah, cocokkan waktu pemutusan dengan proteksi, uji perangkat menurut instruksi pabrikan, lalu ulangi pada konfigurasi utilitas dan island. Pengujian bertegangan hanya oleh personel kompeten dengan pengendalian risiko.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk $U_0=230$ V dan $Z_s=1{,}15$ Ω, perkiraan awal $I_f=230/1{,}15=200$ A. Angka ini belum membuktikan pemutusan memadai tanpa kurva perangkat dan data sumber. Latihan 14.4: daftar data yang diperlukan untuk menilai apakah proteksi arus lebih bekerja pada mode island.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada mode pulau genset dengan $U_0=230$ V dan impedans lingkar lebih tinggi $Z_s=1{,}84$ Ω, perkiraan awal $I_f=230/1{,}84=125$ A. Angka ini belum membuktikan pemutusan memadai tanpa kurva perangkat dan data sumber. Latihan 14.4: daftar data yang diperlukan untuk menilai apakah proteksi arus lebih bekerja pada mode island.</p>
   <h4>Batas Cakupan</h4><p>Rumus sederhana tidak menggantikan studi koordinasi, pengukuran profesional, kurva waktu-arus, ataupun persyaratan pemutusan setempat.</p>
   <h4>Keterkaitan</h4><p>Mode island ditentukan juga oleh netral ATS (Subbab B); hasil pemeriksaan RCD (Subbab C) dan relai (Subbab E) perlu dikaji bersama.</p>
   <h4>Kesalahan umum</h4><p>Menganggap setelan yang lolos pada utilitas otomatis memadai pada genset, atau menguji dengan membuat gangguan berbahaya tanpa prosedur dan alat yang sesuai.</p>
@@ -1280,7 +1280,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>RCD mendeteksi ketidakseimbangan arus pada penghantar aktif. Tipe B dirancang untuk bentuk arus sisa yang lebih beragam, termasuk komponen DC halus. Ketentuan penggunaan tidak dapat ditetapkan hanya dari label “inverter”.</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa skema inverter, deteksi arus sisa bawaan, jenis RCD yang diizinkan pabrikan, dan koordinasi proteksi. Pastikan kontinuitas ikatan rangka ke PE dengan pengujian yang sesuai; catat hasil serta kondisi sambungan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: inverter 5 kW satu fase pada 230 V menghasilkan arus keluaran nominal sekitar $5.000/230 \approx 21{,}7$ A pada faktor daya satu; angka ini bukan dasar tunggal memilih RCD. Latihan 15.2: Tentukan informasi pabrikan yang harus diperiksa sebelum memilih RCD.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: inverter PV 3,6 kW satu fase pada 230 V menghasilkan arus keluaran nominal sekitar $3.600/230 \approx 15{,}65$ A pada faktor daya satu; angka ini bukan dasar tunggal memilih RCD. Latihan 15.2: Tentukan informasi pabrikan yang harus diperiksa sebelum memilih RCD.</p>
   <h4>Batas Cakupan</h4><p>Ukuran konduktor, skema pembumian DC, dan tipe RCD harus ditentukan dari standar lengkap, petunjuk inverter, serta kondisi instalasi aktual.</p>
   <h4>Keterkaitan</h4><p>Kontinuitas konduktor proteksi dan verifikasi instalasi merupakan bagian dari keselamatan listrik. (Sumber: IEC 60364-5-54; IEC 60364-6).</p>
   <h4>Kesalahan umum</h4><p>Memasang RCD tipe B secara otomatis pada semua inverter, mengabaikan deteksi DC bawaan, atau menganggap rangka yang berdekatan pasti memiliki kontinuitas listrik.</p>
@@ -1380,7 +1380,7 @@
 <li>PEN menggabungkan fungsi proteksi dan netral; integritas dan kontinuitasnya penting bagi keselamatan. (Sumber: IEC 60364-4-41).</li>
 </ul>
 <h4>Definisi &amp; notasi</h4><p>Harmonik ke-3 memiliki frekuensi tiga kali frekuensi fundamental. $I_1$ adalah arus fundamental tiap fasa, $I_3$ arus harmonik ke-3 tiap fasa, dan $I_N$ arus netral. PEN adalah konduktor gabungan proteksi dan netral pada bagian sistem yang diizinkan.</p>
-<h4>Rumus &amp; prosedur</h4><p>Untuk fundamental seimbang dan harmonik ke-3 identik sefasa, pendekatan RMS netral ialah $I_N=\sqrt{3I_3^2}=\sqrt{3}I_3$ bila hanya komponen ke-3 dihitung. Jika fundamental juga diperhitungkan, komponen frekuensi berbeda dijumlahkan secara kuadrat: $I_{N,\mathrm{RMS}}=\sqrt{I_{N1}^2+I_{N3}^2+\cdots}$. Ukur spektrum dan arus tiap konduktor.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk fundamental seimbang dan harmonik ke-3 identik sefasa, arus harmonik ke-3 (triplen/urutan nol) pada netral menjumlah secara aljabar menjadi $I_{N3}=3I_3$ (sehingga total RMS netral $I_{N,\mathrm{RMS}}=\sqrt{I_{N1}^2+(3I_3)^2+\cdots}$). Jika fundamental juga diperhitungkan, komponen frekuensi berbeda dijumlahkan secara kuadrat: $I_{N,\mathrm{RMS}}=\sqrt{I_{N1}^2+I_{N3}^2+\cdots}$. Ukur spektrum dan arus tiap konduktor.</p>
 <h4>Contoh &amp; latihan</h4><p>Contoh: tiga fasa masing-masing memiliki fundamental 10 A seimbang dan harmonik ke-3 3 A. Arus harmonik netral 9 A; arus netral total ideal $\sqrt{0^2+9^2}=9$ A. Latihan 16.3: Jika harmonik ke-3 tiap fasa 4 A, tentukan komponen arus harmonik netral.</p>
 <h4>Batas Cakupan</h4><p>Contoh mengabaikan harmonik lain, ketidakseimbangan, dan impedansi. Penentuan ukuran konduktor memerlukan metode instalasi, temperatur, proteksi, serta aturan yang berlaku.</p>
 <h4>Keterkaitan</h4><p>Arus netral dan PEN memengaruhi jatuh tegangan referensi yang dapat mengganggu sinyal pada subbab A dan D.</p>
@@ -1436,7 +1436,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Isolasi sumber dan buktikan bebas tegangan memakai prosedur aman. Periksa sambungan, pilih rentang resistans rendah, hubungkan probe ke ujung jalur yang relevan, lalu ukur dan catat titik, nilai, alat, serta kondisi. Untuk pemeriksaan kewajaran, resistans konduktor seragam dapat diperkirakan dengan $R=\rho L/A$; resistans sambungan menambah nilai hasil. Selidiki pembacaan tidak stabil atau jauh dari perkiraan, bukan sekadar menyatakan lulus berdasarkan angka tunggal.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: tembaga dengan $\rho=0{,}0175\ \Omega\,\text{mm}^2/\text{m}$, panjang satu arah $20\ \text{m}$, dan luas $2{,}5\ \text{mm}^2$ memiliki perkiraan resistans konduktor $0{,}14\ \Omega$; sambungan dapat menambah nilai. Latihan 17.1: perkirakan resistans konduktor tembaga sepanjang $30\ \text{m}$ dengan luas $4\ \text{mm}^2$ menggunakan nilai $\rho$ tersebut.</p>
   <h4>Batas Cakupan</h4><p>Uji ini tidak membuktikan kapasitas termal saat gangguan, mutu elektrode, atau waktu pemutusan. Jangan memakai pipa atau struktur sebagai jalur uji tanpa memahami ikatan yang terpasang; konfigurasi paralel dapat menghasilkan pembacaan menyesatkan.</p>
-  <h4>Keterkaitan</h4><p>Kontinuitas yang baik merupakan prasyarat interpretasi pengukuran $Z_s$ pada subbab B dan pemeriksaan ikatan sistem pembumian menurut Bab 54.</p>
+  <h4>Keterkaitan</h4><p>Kontinuitas yang baik merupakan prasyarat interpretasi pengukuran $Z_s$ pada subbab B dan pemeriksaan ikatan sistem pembumian menurut IEC 60364-5-54 (lihat Bab 11).</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan kompensasi kabel, mengukur melalui jalur paralel, tidak mencatat titik uji, atau menganggap resistans rendah otomatis membuktikan seluruh instalasi aman.</p>
 </details>
 
@@ -1450,7 +1450,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>$Z_s$ adalah impedans total lingkar gangguan dalam $\Omega$; $U_0$ adalah tegangan nominal terhadap bumi. Arus gangguan prospektif secara pendekatan ialah $I_f=U_0/Z_s$. Arus nyata dapat berbeda akibat variasi tegangan dan impedans selama gangguan.</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa identitas rangkaian dan kondisi alat, pastikan kontinuitas PE telah diverifikasi, lalu ukur pada titik yang mewakili rangkaian sesuai prosedur kerja. Catat tegangan, nilai $Z_s$, mode uji, alat, dan perangkat proteksi. Bandingkan dengan kriteria pemutusan yang berlaku menggunakan data pabrikan dan standar, dengan memperhitungkan koreksi atau ketidakpastian yang diwajibkan. Jangan membuka bagian bertegangan atau mengukur jika kondisi kerja tidak aman.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk $U_0=230\ \text{V}$ dan $Z_s=1{,}15\ \Omega$, perkiraan $I_f=230/1{,}15=200\ \text{A}$. Angka ini sendiri belum membuktikan waktu pemutusan memenuhi syarat. Latihan 17.2: hitung perkiraan arus gangguan bila $U_0=230\ \text{V}$ dan $Z_s=0{,}92\ \Omega$, lalu sebutkan data tambahan yang diperlukan untuk menilai pemutusan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dari hasil ukur lapangan $Z_s=0{,}64\ \Omega$ pada $U_0=230\ \text{V}$, perkiraan $I_f=230/0{,}64\approx 359{,}4\ \text{A}$. Angka ini sendiri belum membuktikan waktu pemutusan memenuhi syarat. Latihan 17.2: hitung perkiraan arus gangguan bila $U_0=230\ \text{V}$ dan $Z_s=0{,}92\ \Omega$, lalu sebutkan data tambahan yang diperlukan untuk menilai pemutusan.</p>
   <h4>Batas Cakupan</h4><p>Pengukuran tidak menggantikan pemeriksaan kontinuitas, polaritas, atau pengujian RCD. Mode no-trip bukan alasan untuk mengabaikan risiko kerja live. Pada sistem tertentu, metode dan interpretasi harus disesuaikan dengan topologi pembumian serta proteksi.</p>
   <h4>Keterkaitan</h4><p>Hasil bergantung pada PE dan ikatan yang diuji pada subbab A; pada sistem TT, kondisi elektrode dan perangkat proteksi arus sisa juga penting.</p>
   <h4>Kesalahan umum</h4><p>Membandingkan hasil dengan batas yang tidak sesuai, menganggap mode no-trip selalu aman, mengabaikan RCD yang dapat trip, atau menyimpulkan waktu pemutusan hanya dari arus hitung tanpa kurva perangkat.</p>
@@ -1537,7 +1537,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Untuk sistem tiga fase, arus nominal sisi 400 V diperkirakan I = S/(√3 U) = 2.000.000/(√3 × 400) ≈ 2.887 A. Nilai ini bukan arus gangguan. Kumpulkan data trafo, impedansi sumber, kabel, dan proteksi; hitung Z<sub>s</sub>, lalu verifikasi bahwa U<sub>0</sub>/Z<sub>s</sub> memenuhi syarat pemutusan. Pada TT, periksa syarat R<sub>A</sub> I<sub>Δn</sub> ≤ U<sub>L</sub> dan persyaratan waktu pemutusan yang berlaku.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: bila U<sub>0</sub> = 230 V dan Z<sub>s</sub> terukur 0,08 Ω, arus gangguan prospektif sederhana adalah 230/0,08 = 2.875 A; verifikasi alat proteksi, toleransi ukur, serta kondisi terburuk sebelum menyimpulkan. Latihan 18.1: bandingkan TN-S dan TT untuk mesin dengan arus bocor normal tinggi serta jelaskan data tambahan yang diperlukan.</p>
   <h4>Batas Cakupan</h4><p>Angka contoh bukan desain, bukan nilai setelan proteksi, dan tidak menggantikan studi hubung singkat, koordinasi, atau kajian pembumian gardu.</p>
-  <h4>Keterkaitan</h4><p>Gunakan hasil pengukuran Bab C dan pemeriksaan regulasi Bab D; pertimbangkan pula beban khusus serta kebutuhan kontinuitas.</p>
+  <h4>Keterkaitan</h4><p>Gunakan hasil pengukuran Subbab C dan pemeriksaan regulasi Subbab D; pertimbangkan pula beban khusus serta kebutuhan kontinuitas.</p>
   <h4>Kesalahan umum</h4><p>Memilih TN-S hanya karena trafo berada di lokasi, menganggap kapasitas MVA menentukan skema, atau memakai tahanan elektroda saja sebagai bukti keselamatan.</p>
 </details>
 
@@ -1553,7 +1553,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Audit dokumen dan inspeksi visual; identifikasi PEN dan titik pemisahan; verifikasi ukuran, perlindungan mekanis, sambungan, serta elektroda dan ikatan utama sesuai persyaratan yang berlaku. Setelah isolasi aman, lakukan pengujian menurut prosedur standar. Jangan memutus PEN saat bertegangan. Catat hasil, kekurangan, tindakan korektif, dan uji ulang.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: pengukuran kontinuitas PE pada jalur 35 m menunjukkan 0,42 Ω. Nilai tersebut harus dinilai terhadap desain, sambungan, alat ukur, dan syarat pemutusan; angka tunggal tidak membuktikan kelayakan. Latihan 18.2: buat daftar pemeriksaan untuk menemukan sambungan N-PE yang keliru pada papan hilir sekolah.</p>
   <h4>Batas Cakupan</h4><p>Persyaratan ukuran PEN, konfigurasi titik pemisahan, dan pekerjaan pada instalasi hidup harus ditentukan dari standar yang berlaku, data suplai, serta kompetensi personel.</p>
-  <h4>Keterkaitan</h4><p>Temuan audit dapat mengubah pilihan sistem pada Bab A dan perlu ditinjau terhadap ketentuan Indonesia pada Bab D.</p>
+  <h4>Keterkaitan</h4><p>Temuan audit dapat mengubah pilihan sistem pada Subbab A dan perlu ditinjau terhadap ketentuan Indonesia pada Subbab D.</p>
   <h4>Kesalahan umum</h4><p>Menghubungkan N dan PE kembali di papan hilir, menganggap elektroda lokal menggantikan PEN, atau menutup pekerjaan tanpa pengujian dan dokumentasi.</p>
 </details>
 
@@ -1569,7 +1569,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan Z<sub>s</sub> terukur dengan batas hasil karakteristik proteksi dan waktu pemutusan yang berlaku. Telusuri sirkuit dari sumber ke ujung, lalu perbaiki sambungan atau penghantar yang cacat, atau rancang ulang kabel/proteksi. Uji kembali kontinuitas PE, Z<sub>s</sub>, polaritas, dan operasi perangkat. RCD dapat menjadi bagian rancangan bila sesuai; bukan pengganti PE.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: pada U<sub>0</sub> = 230 V dan Z<sub>s</sub> = 1,8 Ω, I<sub>f</sub> pendekatan = 127,8 A. Jika Z<sub>s</sub> turun menjadi 1,2 Ω, I<sub>f</sub> = 191,7 A. Keduanya tetap harus dibandingkan dengan kurva dan waktu proteksi aktual. Latihan 18.3: tentukan urutan pemeriksaan bila hasil di ujung sirkuit lebih tinggi daripada nilai desain.</p>
   <h4>Batas Cakupan</h4><p>Contoh tidak menetapkan jenis atau rating pemutus. Pengukuran dan perubahan instalasi dilakukan personel kompeten dengan prosedur keselamatan.</p>
-  <h4>Keterkaitan</h4><p>Metode pengujian mendukung audit Bab B; pemilihan sistem dan perangkat proteksi berkaitan dengan Bab A serta Bab E.</p>
+  <h4>Keterkaitan</h4><p>Metode pengujian mendukung audit Subbab B; pemilihan sistem dan perangkat proteksi berkaitan dengan Subbab A serta Subbab E.</p>
   <h4>Kesalahan umum</h4><p>Menganggap arus hasil pembagian sebagai hasil uji proteksi, memperbesar rating pemutus tanpa verifikasi kabel, atau memasang RCD tanpa memastikan kontinuitas PE.</p>
 </details>
 
@@ -1585,7 +1585,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Tetapkan yurisdiksi, tanggal desain, dan dasar hukum/kontrak; periksa status edisi serta amendemen melalui sumber resmi; petakan pasal relevan untuk pembumian, pemutusan otomatis, dan verifikasi; lakukan inspeksi dan pengujian; dokumentasikan penyimpangan dan persetujuan. Untuk perbedaan edisi, minta keputusan pihak berwenang atau penanggung jawab desain—jangan menggabungkan persyaratan secara selektif.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: laporan proyek menyebut “PUIL” tanpa tahun. Auditor meminta identitas SNI, amendemen, dasar pemilihan edisi, dan bukti pengujian; tanpa itu, kesesuaian belum dapat ditelusuri. Latihan 18.4: susun daftar dokumen yang diperlukan untuk menilai perubahan instalasi sekolah.</p>
   <h4>Batas Cakupan</h4><p>Ringkasan ini bukan pendapat hukum dan tidak menyatakan status berlaku terbaru. Periksa naskah resmi, perubahan, dan ketentuan otoritas sebelum menetapkan kewajiban proyek.</p>
-  <h4>Keterkaitan</h4><p>Persyaratan verifikasi membantu audit TN-C-S pada Bab B dan pengujian Z<sub>s</sub> pada Bab C.</p>
+  <h4>Keterkaitan</h4><p>Persyaratan verifikasi membantu audit TN-C-S pada Subbab B dan pengujian Z<sub>s</sub> pada Subbab C.</p>
   <h4>Kesalahan umum</h4><p>Mengutip nomor standar tanpa edisi, menganggap IEC otomatis menggantikan SNI atau peraturan, serta menganggap hasil ukur saja membuktikan seluruh aspek kepatuhan.</p>
 </details>
 
@@ -1601,7 +1601,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Untuk setiap opsi, nilai: ketersediaan jalur proteksi, hasil Z<sub>s</sub> atau R<sub>A</sub>, waktu pemutusan, arus bocor, kontinuitas layanan, pengawasan, dan pemeliharaan. Rumah tinggal atau kantor: TN/TT bergantung suplai dan desain; pabrik: TN-S atau TT setelah studi; fasilitas medis: evaluasi ruang medis dan sistem IT bila diwajibkan; stasiun EV: ikuti konfigurasi EVSE dan proteksinya. Konfirmasi tiap keputusan dengan standar khusus.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: ruang medis dengan peralatan kritis tidak otomatis memakai IT di seluruh gedung; sistem IT medis diterapkan pada lokasi dan sirkuit yang ditentukan standar, dengan pemantauan isolasi. Latihan 18.5: bandingkan pilihan awal untuk bengkel, sekolah, ruang medis, dan area pengisian EV serta sebutkan data yang masih dibutuhkan.</p>
   <h4>Batas Cakupan</h4><p>Kategori bangunan tidak cukup untuk menentukan skema. Persyaratan lokal, sistem utilitas, bahaya lokasi, dan edisi standar harus diperiksa oleh perancang kompeten.</p>
-  <h4>Keterkaitan</h4><p>Gunakan studi industri Bab A, audit konversi Bab B, evaluasi gangguan Bab C, dan pemeriksaan regulasi Bab D sebagai masukan keputusan.</p>
+  <h4>Keterkaitan</h4><p>Gunakan studi industri Subbab A, audit konversi Subbab B, evaluasi gangguan Subbab C, dan pemeriksaan regulasi Subbab D sebagai masukan keputusan.</p>
   <h4>Kesalahan umum</h4><p>Menganggap IT selalu paling aman, memilih TT hanya berdasarkan nilai tahanan elektroda, atau menerapkan satu skema seragam tanpa kajian beban dan kondisi operasi.</p>
 </details>
 </details>
