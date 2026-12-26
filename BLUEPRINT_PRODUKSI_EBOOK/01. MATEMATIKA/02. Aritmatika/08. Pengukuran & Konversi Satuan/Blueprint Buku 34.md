@@ -2778,7 +2778,7 @@
 <li>Simpulkan kesesuaian hasil hitung dan uji tuang.</li>
 </ol>
 <h4>Contoh &amp; latihan</h4>
-<p><strong>Contoh:</strong> Kaleng $r=5\text{ cm}, t=10\text{ cm}$ mencatat $V_{\text{hitung}} = 785\text{ cm}^3$, $V_{\text{ukur}} = 780\text{ mL}$, selisih relatif $\frac{5}{785} \times 100\% \approx 0{,}64\%$. <strong>Latihan:</strong> Mengapa tebal dinding perlu dicatat pada kotak kayu? <strong>Kunci:</strong> Karena volume isi memakai dimensi ruang dalam.</p>
+<p><strong>Contoh:</strong> Kaleng $r=5\text{ cm}, t=10\text{ cm}$ mencatat $V_{\text{hitung}} = 785\text{ cm}^3$, $V_{\text{ukur}} = 780\text{ mL}$, selisih relatif $\frac{5}{785} \times 100\% \approx 0{,}64\%$. <strong>Latihan:</strong> Mengapa tebal dinding patut diperhatikan pada kotak kayu? <strong>Kunci:</strong> Karena volume isi memakai dimensi ruang dalam.</p>
 <h4>Batas Cakupan</h4>
 <p>Dokumentasi proyek sederhana, bukan laporan statistik lanjut.</p>
 <h4>Keterkaitan</h4>
