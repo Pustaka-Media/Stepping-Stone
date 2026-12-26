@@ -32,13 +32,14 @@
   <li>Bab 18: Sintesis Hasil 18 Bulan dan Daftar Periksa Replikasi (5 subbab)</li>
 </ol>
 
-<h2>Bab 1: Peta Studi Kasus: Pabrik dari Mode Pemadam Kebakaran Menuju Andal</h2>
+<details>
+<summary><h2>Bab 1: Peta Studi Kasus: Pabrik dari Mode Pemadam Kebakaran Menuju Andal</h2></summary>
+<p><strong>Catatan:</strong> Bab 1 membedah peta studi kasus: pabrik dari mode pemadam kebakaran menuju andal dalam 6 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
 
 <details>
-<summary><strong>1.A. Profil Pabrik Fiktif-Realistis dalam Studi Kasus</strong></summary>
-
-<h3>1.A. Profil Pabrik Fiktif-Realistis dalam Studi Kasus</h3>
-
+<summary><h3>A. Profil Pabrik Fiktif-Realistis dalam Studi Kasus</h3></summary>
+<p><strong>Catatan:</strong> Subbab 1.A memeriksa memperkenalkan konteks operasional pabrik yang menjadi laboratorium pembelajaran dari Bab 2 hingga Bab 18.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Memperkenalkan konteks operasional pabrik yang menjadi laboratorium pembelajaran dari Bab 2 hingga Bab 18.</p>
 
@@ -63,7 +64,7 @@
 <p>Gambaran awal profil studi kasus pabrik (metode hitung rinci <em>baseline</em> dibahas di Bab 2).</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk Gulati (2013) Bab 1 dan ISO 55001 (2024) Klausul 4.1.</p>
+<p>Membuka rangkaian Buku 31 dan mengarah ke Subbab 1.B. Merujuk Gulati (2013) Bab 1 dan ISO 55001 (2024) Klausul 4.1.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menganalisis studi kasus <em>RCM</em> tanpa menetapkan jam operasi dan konteks produksi yang jelas.</p>
@@ -71,10 +72,9 @@
 </details>
 
 <details>
-<summary><strong>1.B. Mengapa Pendekatan Lama (Reactive & PM Berlebihan) Gagal</strong></summary>
-
-<h3>1.B. Mengapa Pendekatan Lama (Reactive & PM Berlebihan) Gagal</h3>
-
+<summary><h3>B. Mengapa Pendekatan Lama (Reactive & PM Berlebihan) Gagal</h3></summary>
+<p><strong>Catatan:</strong> Subbab 1.B memeriksa menunjukkan dua ekstrem kegagalan pemeliharaan yang mendorong manajemen memilih <em>RCM</em>.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menunjukkan dua ekstrem kegagalan pemeliharaan yang mendorong manajemen memilih <em>RCM</em>.</p>
 
@@ -99,7 +99,7 @@
 <p>Diagnosis makro kegagalan strategi lama sebelum proyek <em>RCM</em>.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk Gulati (2013) Bab 2 dan SAE JA1011 (1999) Klausul 1.1.</p>
+<p>Melanjutkan Subbab 1.A dan menyiapkan dasar menuju Subbab 1.C. Merujuk Gulati (2013) Bab 2 dan SAE JA1011 (1999) Klausul 1.1.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menambah jadwal bongkar rutin lebih sering setiap kali terjadi kerusakan tanpa memeriksa penyebab utamanya.</p>
@@ -107,10 +107,9 @@
 </details>
 
 <details>
-<summary><strong>1.C. Tujuh Pertanyaan SAE JA1011 sebagai Jangkar Studi Kasus</strong></summary>
-
-<h3>1.C. Tujuh Pertanyaan SAE JA1011 sebagai Jangkar Studi Kasus</h3>
-
+<summary><h3>C. Tujuh Pertanyaan SAE JA1011 sebagai Jangkar Studi Kasus</h3></summary>
+<p><strong>Catatan:</strong> Subbab 1.C memeriksa menghubungkan seluruh tahapan studi kasus pabrik ini dengan kriteria resmi <em>SAE JA1011</em>.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menghubungkan seluruh tahapan studi kasus pabrik ini dengan kriteria resmi <em>SAE JA1011</em>.</p>
 
@@ -135,7 +134,7 @@
 <p>Kerangka acuan <em>SAE JA1011</em> yang mengikat alur analisis (penerapan rinci pada pompa dilakukan di Bab 5–7).</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk SAE JA1011 (1999) Klausul 5.1–5.7.</p>
+<p>Melanjutkan Subbab 1.B dan menyiapkan dasar menuju Subbab 1.D. Merujuk SAE JA1011 (1999) Klausul 5.1–5.7.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menjalankan rapat curah pendapat singkat lalu menempel label '<em>RCM</em>' tanpa menjawab pertanyaan konsekuensi dan tindakan <em>default</em>.</p>
@@ -143,10 +142,9 @@
 </details>
 
 <details>
-<summary><strong>1.D. Peran Tim Lintas Fungsi dalam Proyek Studi Kasus</strong></summary>
-
-<h3>1.D. Peran Tim Lintas Fungsi dalam Proyek Studi Kasus</h3>
-
+<summary><h3>D. Peran Tim Lintas Fungsi dalam Proyek Studi Kasus</h3></summary>
+<p><strong>Catatan:</strong> Subbab 1.D memeriksa memetakan siapa saja yang terlibat selama transformasi dari fase <em>pilot</em> hingga <em>plant-wide</em>.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Memetakan siapa saja yang terlibat selama transformasi dari fase <em>pilot</em> hingga <em>plant-wide</em>.</p>
 
@@ -171,7 +169,7 @@
 <p>Struktur kolaborasi lintas fungsi untuk proyek studi kasus.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk ISO 55001 (2024) Klausul 5.3 dan 7.2 serta Gulati (2013) Bab 1.</p>
+<p>Melanjutkan Subbab 1.C dan menyiapkan dasar menuju Subbab 1.E. Merujuk ISO 55001 (2024) Klausul 5.3 dan 7.2 serta Gulati (2013) Bab 1.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Meninggalkan operator senior dari ruang analisis sehingga kondisi operasi nyata terlewat.</p>
@@ -179,10 +177,9 @@
 </details>
 
 <details>
-<summary><strong>1.E. Ringkasan Target Bisnis 12 Bulan Proyek Transformasi</strong></summary>
-
-<h3>1.E. Ringkasan Target Bisnis 12 Bulan Proyek Transformasi</h3>
-
+<summary><h3>E. Ringkasan Target Bisnis 12 Bulan Proyek Transformasi</h3></summary>
+<p><strong>Catatan:</strong> Subbab 1.E memeriksa menetapkan target terukur yang disetujui manajemen sebelum langkah <em>pilot</em> dimulai.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menetapkan target terukur yang disetujui manajemen sebelum langkah <em>pilot</em> dimulai.</p>
 
@@ -207,7 +204,7 @@
 <p>Komitmen sasaran kuantitatif proyek <em>RCM</em> satu tahun.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk ISO 55001 (2024) Klausul 6.2 dan 9.1.</p>
+<p>Melanjutkan Subbab 1.D dan menyiapkan dasar menuju Subbab 1.F. Merujuk ISO 55001 (2024) Klausul 6.2 dan 9.1.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menetapkan target abstrak seperti 'pabrik jadi lebih andal' tanpa angka <em>baseline</em> maupun batas waktu.</p>
@@ -215,10 +212,9 @@
 </details>
 
 <details>
-<summary><strong>1.F. Peta Jalur Baca Buku 31 (Bab 2 hingga Bab 18)</strong></summary>
-
-<h3>1.F. Peta Jalur Baca Buku 31 (Bab 2 hingga Bab 18)</h3>
-
+<summary><h3>F. Peta Jalur Baca Buku 31 (Bab 2 hingga Bab 18)</h3></summary>
+<p><strong>Catatan:</strong> Subbab 1.F memeriksa menunjukkan alur kronologis studi kasus agar pembaca dapat mengikuti transformasi langkah demi langkah.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menunjukkan alur kronologis studi kasus agar pembaca dapat mengikuti transformasi langkah demi langkah.</p>
 
@@ -244,20 +240,23 @@
 <p>Peta navigasi struktur aktual Bab 2 hingga Bab 18.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk struktur siklus <em>PDCA</em> ISO 55001 (2024).</p>
+<p>Melanjutkan Subbab 1.E dan menyiapkan dasar menuju Subbab 2.A. Merujuk struktur siklus <em>PDCA</em> ISO 55001 (2024).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Langsung melompat ke <em>scaling plant-wide</em> (Bab 15) tanpa membuktikan keberhasilan <em>pilot</em> terlebih dahulu.</p>
 
 </details>
 
-<h2>Bab 2: Penetapan Baseline Kinerja Pabrik Sebelum RCM</h2>
+</details>
 
 <details>
-<summary><strong>2.A. Mengumpulkan Data Historis 24 Bulan dari CMMS dan Log Operasi</strong></summary>
+<summary><h2>Bab 2: Penetapan Baseline Kinerja Pabrik Sebelum RCM</h2></summary>
+<p><strong>Catatan:</strong> Bab 2 membedah penetapan baseline kinerja pabrik sebelum rcm dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
 
-<h3>2.A. Mengumpulkan Data Historis 24 Bulan dari CMMS dan Log Operasi</h3>
-
+<details>
+<summary><h3>A. Mengumpulkan Data Historis 24 Bulan dari CMMS dan Log Operasi</h3></summary>
+<p><strong>Catatan:</strong> Subbab 2.A memeriksa membangun fondasi data yang cukup panjang untuk menangkap pola kerusakan musiman dan <em>bad actors</em>.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Membangun fondasi data yang cukup panjang untuk menangkap pola kerusakan musiman dan <em>bad actors</em>.</p>
 
@@ -282,7 +281,7 @@
 <p>Pengumpulan data <em>baseline</em> historis sebelum <em>pilot</em>.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk Gulati (2013) Bab 9 dan ISO 55001 (2024) Klausul 7.6.</p>
+<p>Melanjutkan Subbab 1.F dan menyiapkan dasar menuju Subbab 2.B. Merujuk Gulati (2013) Bab 9 dan ISO 55001 (2024) Klausul 7.6.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Membangun <em>baseline</em> hanya dari data <code>1</code> bulan terakhir yang kebetulan sedang sepi kerusakan.</p>
@@ -290,10 +289,9 @@
 </details>
 
 <details>
-<summary><strong>2.B. Analisis Pareto untuk Menemukan 20% Aset Penyumbang 80% Downtime</strong></summary>
-
-<h3>2.B. Analisis Pareto untuk Menemukan 20% Aset Penyumbang 80% Downtime</h3>
-
+<summary><h3>B. Analisis Pareto untuk Menemukan 20% Aset Penyumbang 80% Downtime</h3></summary>
+<p><strong>Catatan:</strong> Subbab 2.B memeriksa memusatkan perhatian pada segelintir aset penyumbang kerugian terbesar (<em>bad actors</em>).</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Memusatkan perhatian pada segelintir aset penyumbang kerugian terbesar (<em>bad actors</em>).</p>
 
@@ -318,7 +316,7 @@
 <p>Pemeringkatan <em>Pareto</em> jam henti untuk penentuan prioritas.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk Gulati (2013) Bab 11.</p>
+<p>Melanjutkan Subbab 2.A dan menyiapkan dasar menuju Subbab 2.C. Merujuk Gulati (2013) Bab 11.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Memilih aset berdasarkan keluhan paling keras di rapat tanpa memeriksa data jam henti sebenarnya.</p>
@@ -326,10 +324,9 @@
 </details>
 
 <details>
-<summary><strong>2.C. Menghitung MTBF, MTTR, dan Availability Baseline</strong></summary>
-
-<h3>2.C. Menghitung MTBF, MTTR, dan Availability Baseline</h3>
-
+<summary><h3>C. Menghitung MTBF, MTTR, dan Availability Baseline</h3></summary>
+<p><strong>Catatan:</strong> Subbab 2.C memeriksa menyediakan tolok ukur numerik yang akan dibandingkan sebelum dan sesudah implementasi <em>RCM</em>.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menyediakan tolok ukur numerik yang akan dibandingkan sebelum dan sesudah implementasi <em>RCM</em>.</p>
 
@@ -353,7 +350,7 @@
 <p>Perhitungan <em>MTBF</em>, <em>MTTR</em>, dan <em>availability baseline</em>.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk Gulati (2013) Bab 12.</p>
+<p>Melanjutkan Subbab 2.B dan menyiapkan dasar menuju Subbab 2.D. Merujuk Gulati (2013) Bab 12.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Membandingkan <em>MTBF</em> sistem tanpa memisahkan kegagalan kecil (<em>reset</em> <code>5 menit</code>) dari kegagalan besar yang menghentikan pabrik.</p>
@@ -361,10 +358,9 @@
 </details>
 
 <details>
-<summary><strong>2.D. Menghitung Total Biaya Kegagalan: Langsung dan Kehilangan Produksi</strong></summary>
-
-<h3>2.D. Menghitung Total Biaya Kegagalan: Langsung dan Kehilangan Produksi</h3>
-
+<summary><h3>D. Menghitung Total Biaya Kegagalan: Langsung dan Kehilangan Produksi</h3></summary>
+<p><strong>Catatan:</strong> Subbab 2.D memeriksa menunjukkan dampak finansial penuh dari <em>breakdown</em> untuk mendapatkan persetujuan anggaran manajemen.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menunjukkan dampak finansial penuh dari <em>breakdown</em> untuk mendapatkan persetujuan anggaran manajemen.</p>
 
@@ -388,7 +384,7 @@
 <p>Kuantifikasi ekonomi <em>baseline</em> sebelum proyek dimulai.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk ISO 55001 (2024) Klausul 4.5 dan Gulati (2013) Bab 12.</p>
+<p>Melanjutkan Subbab 2.C dan menyiapkan dasar menuju Subbab 2.E. Merujuk ISO 55001 (2024) Klausul 4.5 dan Gulati (2013) Bab 12.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hanya melaporkan harga <em>bearing</em> yang rusak tanpa memasukkan kerugian produksi akibat pabrik berhenti.</p>
@@ -396,10 +392,9 @@
 </details>
 
 <details>
-<summary><strong>2.E. Mendokumentasikan Kondisi Awal dalam Baseline Charter</strong></summary>
-
-<h3>2.E. Mendokumentasikan Kondisi Awal dalam Baseline Charter</h3>
-
+<summary><h3>E. Mendokumentasikan Kondisi Awal dalam Baseline Charter</h3></summary>
+<p><strong>Catatan:</strong> Subbab 2.E memeriksa mengunci kesepakatan data awal agar seluruh pemangku kepentingan tidak berdebat soal angka di akhir proyek.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mengunci kesepakatan data awal agar seluruh pemangku kepentingan tidak berdebat soal angka di akhir proyek.</p>
 
@@ -423,20 +418,23 @@
 <p>Pengesahan resmi data awal sebelum analisis dimulai.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk ISO 55001 (2024) Klausul 7.5 dan 9.1.</p>
+<p>Melanjutkan Subbab 2.D dan menyiapkan dasar menuju Subbab 3.A. Merujuk ISO 55001 (2024) Klausul 7.5 dan 9.1.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Memulai perbaikan tanpa pernah mencatat nilai awal secara tertulis sehingga keberhasilan sulit dibuktikan.</p>
 
 </details>
 
-<h2>Bab 3: Pembersihan Data dan Struktur Aset CMMS</h2>
+</details>
 
 <details>
-<summary><strong>3.A. Merapikan Hierarki Aset (Asset Taxonomy) Sistem Pendingin</strong></summary>
+<summary><h2>Bab 3: Pembersihan Data dan Struktur Aset CMMS</h2></summary>
+<p><strong>Catatan:</strong> Bab 3 membedah pembersihan data dan struktur aset cmms dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
 
-<h3>3.A. Merapikan Hierarki Aset (Asset Taxonomy) Sistem Pendingin</h3>
-
+<details>
+<summary><h3>A. Merapikan Hierarki Aset (Asset Taxonomy) Sistem Pendingin</h3></summary>
+<p><strong>Catatan:</strong> Subbab 3.A memeriksa memastikan setiap pompa, motor, katup, dan sensor berada pada posisi <em>parent-child</em> yang benar di <em>CMMS</em>.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Memastikan setiap pompa, motor, katup, dan sensor berada pada posisi <em>parent-child</em> yang benar di <em>CMMS</em>.</p>
 
@@ -460,7 +458,7 @@
 <p>Penataan taksonomi dan validasi fisik <em>asset register</em>.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk ISO 55001 (2024) Klausul 7.6 dan Gulati (2013) Bab 9.</p>
+<p>Melanjutkan Subbab 2.E dan menyiapkan dasar menuju Subbab 3.B. Merujuk ISO 55001 (2024) Klausul 7.6 dan Gulati (2013) Bab 9.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Memasukkan tugas <em>RCM</em> ke tag pompa induk yang masih tercampur dengan riwayat pompa lain.</p>
@@ -468,10 +466,9 @@
 </details>
 
 <details>
-<summary><strong>3.B. Standarisasi Failure Codes (Problem, Cause, Remedy)</strong></summary>
-
-<h3>3.B. Standarisasi Failure Codes (Problem, Cause, Remedy)</h3>
-
+<summary><h3>B. Standarisasi Failure Codes (Problem, Cause, Remedy)</h3></summary>
+<p><strong>Catatan:</strong> Subbab 3.B memeriksa mengganti catatan bebas 'rusak' dengan kode kegagalan baku agar analisis tren berikutnya akurat.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mengganti catatan bebas 'rusak' dengan kode kegagalan baku agar analisis tren berikutnya akurat.</p>
 
@@ -495,7 +492,7 @@
 <p>Penerapan kode kegagalan tiga lapis pada <em>CMMS</em>.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk Gulati (2013) Bab 9.</p>
+<p>Melanjutkan Subbab 3.A dan menyiapkan dasar menuju Subbab 3.C. Merujuk Gulati (2013) Bab 9.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menyediakan <code>150</code> kode kegagalan yang terlalu rumit sehingga teknisi selalu memilih kode pertama di daftar.</p>
@@ -503,10 +500,9 @@
 </details>
 
 <details>
-<summary><strong>3.C. Mengaudit Riwayat Work Order Pompa Cooling Water</strong></summary>
-
-<h3>3.C. Mengaudit Riwayat Work Order Pompa Cooling Water</h3>
-
+<summary><h3>C. Mengaudit Riwayat Work Order Pompa Cooling Water</h3></summary>
+<p><strong>Catatan:</strong> Subbab 3.C memeriksa memisahkan kerusakan berulang asli dari salah pengoperasian atau gangguan listrik eksternal.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Memisahkan kerusakan berulang asli dari salah pengoperasian atau gangguan listrik eksternal.</p>
 
@@ -530,7 +526,7 @@
 <p>Bedah pola kegagalan historis khusus sistem <em>pilot</em>.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk Gulati (2013) Bab 11.</p>
+<p>Melanjutkan Subbab 3.B dan menyiapkan dasar menuju Subbab 3.D. Merujuk Gulati (2013) Bab 11.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Langsung mengganti merek pompa tanpa menyadari <code>4</code> kegagalan <em>seal</em> terjadi akibat pemasangan yang kurang presisi.</p>
@@ -538,10 +534,9 @@
 </details>
 
 <details>
-<summary><strong>3.D. Verifikasi Gambar Teknik P&ID dan Kurva Pompa</strong></summary>
-
-<h3>3.D. Verifikasi Gambar Teknik P&ID dan Kurva Pompa</h3>
-
+<summary><h3>D. Verifikasi Gambar Teknik P&ID dan Kurva Pompa</h3></summary>
+<p><strong>Catatan:</strong> Subbab 3.D memeriksa menjamin analisis fungsi didasarkan pada desain asli dan modifikasi lapangan terbaru.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjamin analisis fungsi didasarkan pada desain asli dan modifikasi lapangan terbaru.</p>
 
@@ -565,7 +560,7 @@
 <p>Validasi desain hidraulik dan <em>P&ID</em> sebelum <em>FMEA</em>.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk SAE JA1011 (1999) Klausul 5.1 dan ISO 55001 (2024) Klausul 7.5.</p>
+<p>Melanjutkan Subbab 3.C dan menyiapkan dasar menuju Subbab 3.E. Merujuk SAE JA1011 (1999) Klausul 5.1 dan ISO 55001 (2024) Klausul 7.5.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menganalisis fungsi pompa hanya dari dokumen lama tanpa mengecek posisi bukaan katup harian.</p>
@@ -573,10 +568,9 @@
 </details>
 
 <details>
-<summary><strong>3.E. Memastikan Kesiapan Data Suku Cadang Kritis di Gudang</strong></summary>
-
-<h3>3.E. Memastikan Kesiapan Data Suku Cadang Kritis di Gudang</h3>
-
+<summary><h3>E. Memastikan Kesiapan Data Suku Cadang Kritis di Gudang</h3></summary>
+<p><strong>Catatan:</strong> Subbab 3.E memeriksa mengecek apakah waktu perbaikan (<em>MTTR</em>) memanjang karena stok kosong atau salah kode material.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mengecek apakah waktu perbaikan (<em>MTTR</em>) memanjang karena stok kosong atau salah kode material.</p>
 
@@ -600,20 +594,23 @@
 <p>Audit kesiapan gudang suku cadang khusus sistem <em>pilot</em>.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk Gulati (2013) Bab 10.</p>
+<p>Melanjutkan Subbab 3.D dan menyiapkan dasar menuju Subbab 4.A. Merujuk Gulati (2013) Bab 10.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menyalahkan kecepatan kerja mekanik ketika sebagian besar <em>MTTR</em> justru berasal dari stok kosong.</p>
 
 </details>
 
-<h2>Bab 4: Seleksi dan Persiapan Pilot: Sistem Pompa Cooling Water</h2>
+</details>
 
 <details>
-<summary><strong>4.A. Alasan Memilih Sistem Cooling Water sebagai Pilot RCM</strong></summary>
+<summary><h2>Bab 4: Seleksi dan Persiapan Pilot: Sistem Pompa Cooling Water</h2></summary>
+<p><strong>Catatan:</strong> Bab 4 membedah seleksi dan persiapan pilot: sistem pompa cooling water dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
 
-<h3>4.A. Alasan Memilih Sistem Cooling Water sebagai Pilot RCM</h3>
-
+<details>
+<summary><h3>A. Alasan Memilih Sistem Cooling Water sebagai Pilot RCM</h3></summary>
+<p><strong>Catatan:</strong> Subbab 4.A memeriksa menjelaskan kriteria objektif pemilihan sistem percontohan agar hasilnya cepat terlihat dan kredibel.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjelaskan kriteria objektif pemilihan sistem percontohan agar hasilnya cepat terlihat dan kredibel.</p>
 
@@ -638,7 +635,7 @@
 <p>Kriteria pemilihan sistem percontohan <em>RCM</em>.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk Gulati (2013) Bab 2 dan SAE JA1011 (1999).</p>
+<p>Melanjutkan Subbab 3.E dan menyiapkan dasar menuju Subbab 4.B. Merujuk Gulati (2013) Bab 2 dan SAE JA1011 (1999).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Memilih aset yang terlalu kecil sehingga tidak berdampak, atau terlalu raksasa sehingga analisis mandek <code>6 bulan</code>.</p>
@@ -646,10 +643,9 @@
 </details>
 
 <details>
-<summary><strong>4.B. Menentukan Batas Sistem (System Boundary In & Out)</strong></summary>
-
-<h3>4.B. Menentukan Batas Sistem (System Boundary In & Out)</h3>
-
+<summary><h3>B. Menentukan Batas Sistem (System Boundary In & Out)</h3></summary>
+<p><strong>Catatan:</strong> Subbab 4.B memeriksa mencegah pembahasan melebar ke gardu listrik utama atau menara pendingin yang berbeda proyek.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mencegah pembahasan melebar ke gardu listrik utama atau menara pendingin yang berbeda proyek.</p>
 
@@ -673,7 +669,7 @@
 <p>Penetapan ruang lingkup fisik sistem <em>pilot</em>.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk SAE JA1011 (1999) Klausul 5.1.</p>
+<p>Melanjutkan Subbab 4.A dan menyiapkan dasar menuju Subbab 4.C. Merujuk SAE JA1011 (1999) Klausul 5.1.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menghabiskan dua sesi rapat membahas kualitas air <em>cooling tower</em> di luar batas yang disepakati.</p>
@@ -681,10 +677,9 @@
 </details>
 
 <details>
-<summary><strong>4.C. Mendefinisikan Konteks Operasi (Operating Context)</strong></summary>
-
-<h3>4.C. Mendefinisikan Konteks Operasi (Operating Context)</h3>
-
+<summary><h3>C. Mendefinisikan Konteks Operasi (Operating Context)</h3></summary>
+<p><strong>Catatan:</strong> Subbab 4.C memeriksa mendokumentasikan kondisi nyata sistem karena <em>failure mode</em> sangat bergantung pada lingkungan operasi.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mendokumentasikan kondisi nyata sistem karena <em>failure mode</em> sangat bergantung pada lingkungan operasi.</p>
 
@@ -709,7 +704,7 @@
 <p>Dokumentasi kondisi lingkungan dan konfigurasi <em>duty/standby</em>.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk SAE JA1011 (1999) Klausul 3 dan 5.1.</p>
+<p>Melanjutkan Subbab 4.B dan menyiapkan dasar menuju Subbab 4.D. Merujuk SAE JA1011 (1999) Klausul 3 dan 5.1.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menyalin daftar tugas <em>RCM</em> dari pabrik lain tanpa menyesuaikan konfigurasi <em>standby</em> dan iklim lokal.</p>
@@ -717,10 +712,9 @@
 </details>
 
 <details>
-<summary><strong>4.D. Menyiapkan Jadwal, Fasilitator, dan Template Kerja RCM</strong></summary>
-
-<h3>4.D. Menyiapkan Jadwal, Fasilitator, dan Template Kerja RCM</h3>
-
+<summary><h3>D. Menyiapkan Jadwal, Fasilitator, dan Template Kerja RCM</h3></summary>
+<p><strong>Catatan:</strong> Subbab 4.D memeriksa memastikan sesi analisis berjalan produktif, terstruktur, dan bebas rapat maraton yang melelahkan.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Memastikan sesi analisis berjalan produktif, terstruktur, dan bebas rapat maraton yang melelahkan.</p>
 
@@ -744,7 +738,7 @@
 <p>Persiapan logistik dan instrumen kerja fasilitasi <em>RCM</em>.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk SAE JA1011 (1999) dan Gulati (2013) Bab 2.</p>
+<p>Melanjutkan Subbab 4.C dan menyiapkan dasar menuju Subbab 4.E. Merujuk SAE JA1011 (1999) dan Gulati (2013) Bab 2.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Mengadakan rapat <code>8 jam</code> penuh sekaligus yang membuat konsentrasi peserta turun drastis setelah jam ketiga.</p>
@@ -752,10 +746,9 @@
 </details>
 
 <details>
-<summary><strong>4.E. Kick-Off Pilot dan Komitmen Perlindungan Waktu Tim</strong></summary>
-
-<h3>4.E. Kick-Off Pilot dan Komitmen Perlindungan Waktu Tim</h3>
-
+<summary><h3>E. Kick-Off Pilot dan Komitmen Perlindungan Waktu Tim</h3></summary>
+<p><strong>Catatan:</strong> Subbab 4.E memeriksa mendapatkan dukungan terbuka manajemen agar anggota tim tidak ditarik keluar di tengah sesi.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mendapatkan dukungan terbuka manajemen agar anggota tim tidak ditarik keluar di tengah sesi.</p>
 
@@ -779,20 +772,23 @@
 <p>Penguncian komitmen pimpinan pada awal <em>pilot</em>.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk ISO 55001 (2024) Klausul 5.1 dan 7.3.</p>
+<p>Melanjutkan Subbab 4.D dan menyiapkan dasar menuju Subbab 5.A. Merujuk ISO 55001 (2024) Klausul 5.1 dan 7.3.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Memulai sesi tanpa pengaturan <em>backup</em> sehingga operator terus dipanggil keluar ruang rapat.</p>
 
 </details>
 
-<h2>Bab 5: Analisis Fungsi dan Kegagalan Fungsional Cooling Water</h2>
+</details>
 
 <details>
-<summary><strong>5.A. Merumuskan Fungsi Primer yang Terkuantifikasi</strong></summary>
+<summary><h2>Bab 5: Analisis Fungsi dan Kegagalan Fungsional Cooling Water</h2></summary>
+<p><strong>Catatan:</strong> Bab 5 membedah analisis fungsi dan kegagalan fungsional cooling water dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
 
-<h3>5.A. Merumuskan Fungsi Primer yang Terkuantifikasi</h3>
-
+<details>
+<summary><h3>A. Merumuskan Fungsi Primer yang Terkuantifikasi</h3></summary>
+<p><strong>Catatan:</strong> Subbab 5.A memeriksa menulis apa yang harus dilakukan sistem pompa lengkap dengan kata kerja, objek, dan standar kinerja terukur.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menulis apa yang harus dilakukan sistem pompa lengkap dengan kata kerja, objek, dan standar kinerja terukur.</p>
 
@@ -816,7 +812,7 @@
 <p>Perumusan fungsi primer pada sistem <em>pilot</em>.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk SAE JA1011 (1999) Klausul 5.1.2–5.1.3.</p>
+<p>Melanjutkan Subbab 4.E dan menyiapkan dasar menuju Subbab 5.B. Merujuk SAE JA1011 (1999) Klausul 5.1.2–5.1.3.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menulis fungsi kabur seperti 'memompa air pendingin dengan baik' tanpa satuan maupun batas tekanan.</p>
@@ -824,10 +820,9 @@
 </details>
 
 <details>
-<summary><strong>5.B. Mengidentifikasi Fungsi Sekunder (Penampungan, K3, Kontrol, Integritas)</strong></summary>
-
-<h3>5.B. Mengidentifikasi Fungsi Sekunder (Penampungan, K3, Kontrol, Integritas)</h3>
-
+<summary><h3>B. Mengidentifikasi Fungsi Sekunder (Penampungan, K3, Kontrol, Integritas)</h3></summary>
+<p><strong>Catatan:</strong> Subbab 5.B memeriksa menangkap fungsi tersembunyi di luar pemompaan yang sering terlewat namun berbahaya bila gagal.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menangkap fungsi tersembunyi di luar pemompaan yang sering terlewat namun berbahaya bila gagal.</p>
 
@@ -852,7 +847,7 @@
 <p>Identifikasi seluruh fungsi sekunder penting sistem <em>pilot</em>.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk SAE JA1011 (1999) Klausul 5.1.</p>
+<p>Melanjutkan Subbab 5.A dan menyiapkan dasar menuju Subbab 5.C. Merujuk SAE JA1011 (1999) Klausul 5.1.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hanya menuliskan fungsi utama memompa air dan melupakan pelindung kopling serta instrumen alarm.</p>
@@ -860,10 +855,9 @@
 </details>
 
 <details>
-<summary><strong>5.C. Memetakan Kegagalan Fungsional Total dan Parsial</strong></summary>
-
-<h3>5.C. Memetakan Kegagalan Fungsional Total dan Parsial</h3>
-
+<summary><h3>C. Memetakan Kegagalan Fungsional Total dan Parsial</h3></summary>
+<p><strong>Catatan:</strong> Subbab 5.C memeriksa merinci semua cara fungsi gagal memenuhi standar kinerja, baik mati total maupun turun kapasitas.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Merinci semua cara fungsi gagal memenuhi standar kinerja, baik mati total maupun turun kapasitas.</p>
 
@@ -888,7 +882,7 @@
 <p>Identifikasi kegagalan fungsional total, parsial, dan berlebih.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk SAE JA1011 (1999) Klausul 5.2.</p>
+<p>Melanjutkan Subbab 5.B dan menyiapkan dasar menuju Subbab 5.D. Merujuk SAE JA1011 (1999) Klausul 5.2.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hanya mencatat kondisi 'pompa mati' sebagai satu-satunya kegagalan fungsional.</p>
@@ -896,10 +890,9 @@
 </details>
 
 <details>
-<summary><strong>5.D. Menjaga Ketajaman Fungsi Pelindung (Protective Devices)</strong></summary>
-
-<h3>5.D. Menjaga Ketajaman Fungsi Pelindung (Protective Devices)</h3>
-
+<summary><h3>D. Menjaga Ketajaman Fungsi Pelindung (Protective Devices)</h3></summary>
+<p><strong>Catatan:</strong> Subbab 5.D memeriksa menjelaskan mengapa fungsi alat pengaman wajib dipisahkan dari peralatan yang dilindunginya.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjelaskan mengapa fungsi alat pengaman wajib dipisahkan dari peralatan yang dilindunginya.</p>
 
@@ -923,7 +916,7 @@
 <p>Pemodelan fungsi perangkat pengaman dan <em>standby</em>.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk SAE JA1011 (1999) Klausul 5.1.2 dan 5.5.</p>
+<p>Melanjutkan Subbab 5.C dan menyiapkan dasar menuju Subbab 5.E. Merujuk SAE JA1011 (1999) Klausul 5.1.2 dan 5.5.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menganggap pompa cadangan pasti langsung menyala tanpa pernah memodelkan kegagalan sakelar otomatisnya.</p>
@@ -931,10 +924,9 @@
 </details>
 
 <details>
-<summary><strong>5.E. Validasi Daftar Fungsi Bersama Operator Senior</strong></summary>
-
-<h3>5.E. Validasi Daftar Fungsi Bersama Operator Senior</h3>
-
+<summary><h3>E. Validasi Daftar Fungsi Bersama Operator Senior</h3></summary>
+<p><strong>Catatan:</strong> Subbab 5.E memeriksa memastikan tidak ada kesalahan asumsi rekayasa sebelum tim masuk ke fase <em>FMEA</em> yang lebih panjang.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Memastikan tidak ada kesalahan asumsi rekayasa sebelum tim masuk ke fase <em>FMEA</em> yang lebih panjang.</p>
 
@@ -958,20 +950,23 @@
 <p>Pemeriksaan akhir kualitas daftar fungsi sebelum <em>FMEA</em>.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk SAE JA1011 (1999) Klausul 5.1–5.2.</p>
+<p>Melanjutkan Subbab 5.D dan menyiapkan dasar menuju Subbab 6.A. Merujuk SAE JA1011 (1999) Klausul 5.1–5.2.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Melewati validasi operator sehingga seluruh baris <em>FMEA</em> memakai batas kinerja yang keliru.</p>
 
 </details>
 
-<h2>Bab 6: Bedah Failure Mode dan Failure Effect (FMEA Lapangan)</h2>
+</details>
 
 <details>
-<summary><strong>6.A. Menentukan Tingkat Kedalaman Failure Mode yang Tepat</strong></summary>
+<summary><h2>Bab 6: Bedah Failure Mode dan Failure Effect (FMEA Lapangan)</h2></summary>
+<p><strong>Catatan:</strong> Bab 6 membedah bedah failure mode dan failure effect (fmea lapangan) dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
 
-<h3>6.A. Menentukan Tingkat Kedalaman Failure Mode yang Tepat</h3>
-
+<details>
+<summary><h3>A. Menentukan Tingkat Kedalaman Failure Mode yang Tepat</h3></summary>
+<p><strong>Catatan:</strong> Subbab 6.A memeriksa menulis <em>failure mode</em> cukup rinci untuk memilih tugas perbaikan, tanpa tenggelam di level atomik.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menulis <em>failure mode</em> cukup rinci untuk memilih tugas perbaikan, tanpa tenggelam di level atomik.</p>
 
@@ -995,7 +990,7 @@
 <p>Pengaturan granularitas <em>failure mode</em> yang efektif.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk SAE JA1011 (1999) Klausul 5.3.</p>
+<p>Melanjutkan Subbab 5.E dan menyiapkan dasar menuju Subbab 6.B. Merujuk SAE JA1011 (1999) Klausul 5.3.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menulis satu baris 'seal rusak' padahal penyebabnya mencakup pemasangan salah, <em>dry run</em>, dan <em>misalignment</em>.</p>
@@ -1003,10 +998,9 @@
 </details>
 
 <details>
-<summary><strong>6.B. Menangkap Human Error dan Kondisi Operasi Abnormal sebagai FM</strong></summary>
-
-<h3>6.B. Menangkap Human Error dan Kondisi Operasi Abnormal sebagai FM</h3>
-
+<summary><h3>B. Menangkap Human Error dan Kondisi Operasi Abnormal sebagai FM</h3></summary>
+<p><strong>Catatan:</strong> Subbab 6.B memeriksa menyadari bahwa tidak semua kerusakan berasal dari usia komponen fisik semata.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menyadari bahwa tidak semua kerusakan berasal dari usia komponen fisik semata.</p>
 
@@ -1030,7 +1024,7 @@
 <p>Penyertaan kesalahan operasional dan pemeliharaan dalam <em>FMEA</em>.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk SAE JA1011 (1999) Klausul 5.3 dan Gulati (2013) Bab 4.</p>
+<p>Melanjutkan Subbab 6.A dan menyiapkan dasar menuju Subbab 6.C. Merujuk SAE JA1011 (1999) Klausul 5.3 dan Gulati (2013) Bab 4.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menghindari mencantumkan kesalahan pemasangan karena takut menyinggung rekan tim.</p>
@@ -1038,10 +1032,9 @@
 </details>
 
 <details>
-<summary><strong>6.C. Menulis Failure Effect Tanpa Asumsi Ada Tugas PM Saat Ini</strong></summary>
-
-<h3>6.C. Menulis Failure Effect Tanpa Asumsi Ada Tugas PM Saat Ini</h3>
-
+<summary><h3>C. Menulis Failure Effect Tanpa Asumsi Ada Tugas PM Saat Ini</h3></summary>
+<p><strong>Catatan:</strong> Subbab 6.C memeriksa menggambarkan apa yang benar-benar terjadi jika <em>failure mode</em> dibiarkan terjadi tanpa pencegahan.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menggambarkan apa yang benar-benar terjadi jika <em>failure mode</em> dibiarkan terjadi tanpa pencegahan.</p>
 
@@ -1065,7 +1058,7 @@
 <p>Standar penulisan efek kegagalan yang lengkap dan faktual.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk SAE JA1011 (1999) Klausul 5.4.</p>
+<p>Melanjutkan Subbab 6.B dan menyiapkan dasar menuju Subbab 6.D. Merujuk SAE JA1011 (1999) Klausul 5.4.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menulis efek terlalu singkat seperti 'pompa berhenti' tanpa menyebut waktu pulih maupun tanda peringatan.</p>
@@ -1073,10 +1066,9 @@
 </details>
 
 <details>
-<summary><strong>6.D. Menghindari Duplikasi FM Antar Pompa Kembar (A, B, C)</strong></summary>
-
-<h3>6.D. Menghindari Duplikasi FM Antar Pompa Kembar (A, B, C)</h3>
-
+<summary><h3>D. Menghindari Duplikasi FM Antar Pompa Kembar (A, B, C)</h3></summary>
+<p><strong>Catatan:</strong> Subbab 6.D memeriksa menjaga efisiensi kerja tim saat menganalisis <code>3</code> pompa identik dalam satu sistem.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjaga efisiensi kerja tim saat menganalisis <code>3</code> pompa identik dalam satu sistem.</p>
 
@@ -1100,7 +1092,7 @@
 <p>Efisiensi pemodelan aset identik dalam konfigurasi <em>duty/standby</em>.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk SAE JA1011 (1999) Klausul 5.3.</p>
+<p>Melanjutkan Subbab 6.C dan menyiapkan dasar menuju Subbab 6.E. Merujuk SAE JA1011 (1999) Klausul 5.3.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menganalisis ulang <code>3</code> pompa identik dari nol secara berulang hingga peserta kelelahan.</p>
@@ -1108,10 +1100,9 @@
 </details>
 
 <details>
-<summary><strong>6.E. Ringkasan Kuantitatif Hasil FMEA Pilot</strong></summary>
-
-<h3>6.E. Ringkasan Kuantitatif Hasil FMEA Pilot</h3>
-
+<summary><h3>E. Ringkasan Kuantitatif Hasil FMEA Pilot</h3></summary>
+<p><strong>Catatan:</strong> Subbab 6.E memeriksa mengemas hasil akhir fase <em>FMEA</em> sistem pompa sebelum melangkah ke pohon keputusan <em>RCM</em>.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mengemas hasil akhir fase <em>FMEA</em> sistem pompa sebelum melangkah ke pohon keputusan <em>RCM</em>.</p>
 
@@ -1135,20 +1126,23 @@
 <p>Rekapitulasi data <em>FMEA</em> sistem <em>pilot</em>.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk SAE JA1011 (1999) Klausul 5.1–5.4.</p>
+<p>Melanjutkan Subbab 6.D dan menyiapkan dasar menuju Subbab 7.A. Merujuk SAE JA1011 (1999) Klausul 5.1–5.4.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menutup fase <em>FMEA</em> dengan puluhan baris <em>failure effect</em> yang masih kosong atau tertulis 'TBD'.</p>
 
 </details>
 
-<h2>Bab 7: Klasifikasi Konsekuensi dan Pohon Keputusan RCM</h2>
+</details>
 
 <details>
-<summary><strong>7.A. Menyaring Evident vs Hidden Failures</strong></summary>
+<summary><h2>Bab 7: Klasifikasi Konsekuensi dan Pohon Keputusan RCM</h2></summary>
+<p><strong>Catatan:</strong> Bab 7 membedah klasifikasi konsekuensi dan pohon keputusan rcm dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
 
-<h3>7.A. Menyaring Evident vs Hidden Failures</h3>
-
+<details>
+<summary><h3>A. Menyaring Evident vs Hidden Failures</h3></summary>
+<p><strong>Catatan:</strong> Subbab 7.A memeriksa memisahkan kegagalan yang langsung terlihat operator dari kegagalan tersembunyi pada alat pengaman.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Memisahkan kegagalan yang langsung terlihat operator dari kegagalan tersembunyi pada alat pengaman.</p>
 
@@ -1172,7 +1166,7 @@
 <p>Penerapan filter pertama pohon keputusan <em>RCM</em>.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk SAE JA1011 (1999) Klausul 5.5.</p>
+<p>Melanjutkan Subbab 6.E dan menyiapkan dasar menuju Subbab 7.B. Merujuk SAE JA1011 (1999) Klausul 5.5.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Mengabaikan <em>hidden failure</em> karena selama ini belum pernah terlihat menimbulkan gangguan.</p>
@@ -1180,10 +1174,9 @@
 </details>
 
 <details>
-<summary><strong>7.B. Menilai Konsekuensi Keselamatan dan Lingkungan (S/E)</strong></summary>
-
-<h3>7.B. Menilai Konsekuensi Keselamatan dan Lingkungan (S/E)</h3>
-
+<summary><h3>B. Menilai Konsekuensi Keselamatan dan Lingkungan (S/E)</h3></summary>
+<p><strong>Catatan:</strong> Subbab 7.B memeriksa menentukan apakah kegagalan berpotensi melukai pekerja atau melanggar baku mutu lingkungan.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menentukan apakah kegagalan berpotensi melukai pekerja atau melanggar baku mutu lingkungan.</p>
 
@@ -1207,7 +1200,7 @@
 <p>Identifikasi konsekuensi keselamatan dan lingkungan pada <em>pilot</em>.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk SAE JA1011 (1999) Klausul 5.5–5.7.</p>
+<p>Melanjutkan Subbab 7.A dan menyiapkan dasar menuju Subbab 7.C. Merujuk SAE JA1011 (1999) Klausul 5.5–5.7.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menjadikan alasan 'terlalu mahal' untuk membiarkan kegagalan berisiko cedera tanpa mitigasi.</p>
@@ -1215,10 +1208,9 @@
 </details>
 
 <details>
-<summary><strong>7.C. Konsekuensi Operasional vs Non-Operasional</strong></summary>
-
-<h3>7.C. Konsekuensi Operasional vs Non-Operasional</h3>
-
+<summary><h3>C. Konsekuensi Operasional vs Non-Operasional</h3></summary>
+<p><strong>Catatan:</strong> Subbab 7.C memeriksa membedakan kegagalan yang mengganggu produksi dari kegagalan yang hanya memicu biaya perbaikan.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Membedakan kegagalan yang mengganggu produksi dari kegagalan yang hanya memicu biaya perbaikan.</p>
 
@@ -1242,7 +1234,7 @@
 <p>Pemilahan konsekuensi ekonomi pada sistem pompa.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk SAE JA1011 (1999) Klausul 5.5 dan 5.7.</p>
+<p>Melanjutkan Subbab 7.B dan menyiapkan dasar menuju Subbab 7.D. Merujuk SAE JA1011 (1999) Klausul 5.5 dan 5.7.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Membuat jadwal inspeksi harian mahal untuk komponen murah yang kerusakannya tidak memengaruhi produksi.</p>
@@ -1250,10 +1242,9 @@
 </details>
 
 <details>
-<summary><strong>7.D. Menentukan Interval P-F dan Pemilihan Tugas On-Condition</strong></summary>
-
-<h3>7.D. Menentukan Interval P-F dan Pemilihan Tugas On-Condition</h3>
-
+<summary><h3>D. Menentukan Interval P-F dan Pemilihan Tugas On-Condition</h3></summary>
+<p><strong>Catatan:</strong> Subbab 7.D memeriksa memilih tugas pemantauan kondisi (<em>PdM</em>) hanya jika gejala kerusakan dini dapat dideteksi jelas sebelum gagal total.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Memilih tugas pemantauan kondisi (<em>PdM</em>) hanya jika gejala kerusakan dini dapat dideteksi jelas sebelum gagal total.</p>
 
@@ -1277,7 +1268,7 @@
 <p>Penentuan interval inspeksi berbasis <em>P-F</em> pada sistem pompa.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk SAE JA1011 (1999) Klausul 5.7.2.</p>
+<p>Melanjutkan Subbab 7.C dan menyiapkan dasar menuju Subbab 7.E. Merujuk SAE JA1011 (1999) Klausul 5.7.2.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Melakukan uji getaran <code>1×/tahun</code> padahal waktu berkembangnya kerusakan <em>bearing</em> hanya <code>6 minggu</code>.</p>
@@ -1285,10 +1276,9 @@
 </details>
 
 <details>
-<summary><strong>7.E. Distribusi Hasil Keputusan Tugas untuk 84 Failure Mode</strong></summary>
-
-<h3>7.E. Distribusi Hasil Keputusan Tugas untuk 84 Failure Mode</h3>
-
+<summary><h3>E. Distribusi Hasil Keputusan Tugas untuk 84 Failure Mode</h3></summary>
+<p><strong>Catatan:</strong> Subbab 7.E memeriksa merangkum seluruh strategi pemeliharaan hasil pohon keputusan sebelum dikemas menjadi paket kerja.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Merangkum seluruh strategi pemeliharaan hasil pohon keputusan sebelum dikemas menjadi paket kerja.</p>
 
@@ -1314,20 +1304,23 @@
 <p>Rekapitulasi akhir pohon keputusan <em>RCM</em> sistem <em>pilot</em>.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk SAE JA1011 (1999) Klausul 5.6–5.7.</p>
+<p>Melanjutkan Subbab 7.D dan menyiapkan dasar menuju Subbab 8.A. Merujuk SAE JA1011 (1999) Klausul 5.6–5.7.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menyisakan mode <em>hidden failure</em> pada status <em>RTF</em> padahal konsekuensi <em>multiple failure</em>-nya menghentikan pabrik.</p>
 
 </details>
 
-<h2>Bab 8: Mengemas Hasil RCM Menjadi Paket Tugas (Task Packaging)</h2>
+</details>
 
 <details>
-<summary><strong>8.A. Menggabungkan Tugas Berdasarkan Disiplin dan Interval Waktu</strong></summary>
+<summary><h2>Bab 8: Mengemas Hasil RCM Menjadi Paket Tugas (Task Packaging)</h2></summary>
+<p><strong>Catatan:</strong> Bab 8 membedah mengemas hasil rcm menjadi paket tugas (task packaging) dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
 
-<h3>8.A. Menggabungkan Tugas Berdasarkan Disiplin dan Interval Waktu</h3>
-
+<details>
+<summary><h3>A. Menggabungkan Tugas Berdasarkan Disiplin dan Interval Waktu</h3></summary>
+<p><strong>Catatan:</strong> Subbab 8.A memeriksa menghindari pemborosan waktu jalan teknisi dengan mengelompokkan tugas sejenis ke satu <em>work order</em>.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menghindari pemborosan waktu jalan teknisi dengan mengelompokkan tugas sejenis ke satu <em>work order</em>.</p>
 
@@ -1351,7 +1344,7 @@
 <p>Pengelompokan tugas menjadi paket kerja efisien.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk Gulati (2013) Bab 4.</p>
+<p>Melanjutkan Subbab 7.E dan menyiapkan dasar menuju Subbab 8.B. Merujuk Gulati (2013) Bab 4.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menerbitkan <code>56</code> <em>work order</em> terpisah setiap bulan sehingga <em>planner</em> dan operator kewalahan.</p>
@@ -1359,10 +1352,9 @@
 </details>
 
 <details>
-<summary><strong>8.B. Menyusun Operator Care Rounds (Tugas Harian Sederhana)</strong></summary>
-
-<h3>8.B. Menyusun Operator Care Rounds (Tugas Harian Sederhana)</h3>
-
+<summary><h3>B. Menyusun Operator Care Rounds (Tugas Harian Sederhana)</h3></summary>
+<p><strong>Catatan:</strong> Subbab 8.B memeriksa memberdayakan operator untuk menangkap tanda awal kebocoran, suara aneh, atau suhu tidak normal.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Memberdayakan operator untuk menangkap tanda awal kebocoran, suara aneh, atau suhu tidak normal.</p>
 
@@ -1386,7 +1378,7 @@
 <p>Integrasi inspeksi ringan harian ke dalam rutinitas operator.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk Gulati (2013) Bab 4 dan ISO 55001 (2024) Klausul 8.1.</p>
+<p>Melanjutkan Subbab 8.A dan menyiapkan dasar menuju Subbab 8.C. Merujuk Gulati (2013) Bab 4 dan ISO 55001 (2024) Klausul 8.1.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menumpuk puluhan tugas teknis rumit kepada operator sehingga lembar cek hanya diisi asal centang.</p>
@@ -1394,10 +1386,9 @@
 </details>
 
 <details>
-<summary><strong>8.C. Merancang Failure-Finding Task untuk Pompa Standby dan PSL-101</strong></summary>
-
-<h3>8.C. Merancang Failure-Finding Task untuk Pompa Standby dan PSL-101</h3>
-
+<summary><h3>C. Merancang Failure-Finding Task untuk Pompa Standby dan PSL-101</h3></summary>
+<p><strong>Catatan:</strong> Subbab 8.C memeriksa mengubah <em>hidden failure</em> yang diam menjadi risiko terkendali melalui uji fungsi berkala.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mengubah <em>hidden failure</em> yang diam menjadi risiko terkendali melalui uji fungsi berkala.</p>
 
@@ -1421,7 +1412,7 @@
 <p>Perancangan pengujian berkala untuk perangkat pengaman tersembunyi.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk SAE JA1011 (1999) Klausul 5.7.5.</p>
+<p>Melanjutkan Subbab 8.B dan menyiapkan dasar menuju Subbab 8.D. Merujuk SAE JA1011 (1999) Klausul 5.7.5.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Membiarkan pompa cadangan diam tak pernah dinyalakan selama berbulan-bulan lalu berharap menyala saat darurat.</p>
@@ -1429,10 +1420,9 @@
 </details>
 
 <details>
-<summary><strong>8.D. Menghapus Tugas PM Lama yang Tidak Memberi Nilai Tambah</strong></summary>
-
-<h3>8.D. Menghapus Tugas PM Lama yang Tidak Memberi Nilai Tambah</h3>
-
+<summary><h3>D. Menghapus Tugas PM Lama yang Tidak Memberi Nilai Tambah</h3></summary>
+<p><strong>Catatan:</strong> Subbab 8.D memeriksa membebaskan jam kerja teknisi dengan membuang jadwal bongkar rutin yang tidak didukung bukti <em>RCM</em>.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Membebaskan jam kerja teknisi dengan membuang jadwal bongkar rutin yang tidak didukung bukti <em>RCM</em>.</p>
 
@@ -1456,7 +1446,7 @@
 <p>Pembersihan tugas pemeliharaan lama (<em>PM rationalisation</em>).</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk Gulati (2013) Bab 2 dan 4.</p>
+<p>Melanjutkan Subbab 8.C dan menyiapkan dasar menuju Subbab 8.E. Merujuk Gulati (2013) Bab 2 dan 4.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menambahkan seluruh tugas <em>RCM</em> baru di atas <em>PM</em> lama tanpa pernah menghapus satu pun tugas usang.</p>
@@ -1464,10 +1454,9 @@
 </details>
 
 <details>
-<summary><strong>8.E. Menyusun Paket Redesign dan Perbaikan SOP Cepat</strong></summary>
-
-<h3>8.E. Menyusun Paket Redesign dan Perbaikan SOP Cepat</h3>
-
+<summary><h3>E. Menyusun Paket Redesign dan Perbaikan SOP Cepat</h3></summary>
+<p><strong>Catatan:</strong> Subbab 8.E memeriksa menangani <code>7</code> mode yang tidak cukup dipecahkan dengan inspeksi semata.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menangani <code>7</code> mode yang tidak cukup dipecahkan dengan inspeksi semata.</p>
 
@@ -1491,20 +1480,23 @@
 <p>Eksekusi tindakan <em>default redesign</em> dan pembaruan <em>SOP</em>.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk SAE JA1011 (1999) Klausul 5.7.6.</p>
+<p>Melanjutkan Subbab 8.D dan menyiapkan dasar menuju Subbab 9.A. Merujuk SAE JA1011 (1999) Klausul 5.7.6.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Membiarkan daftar rekomendasi <em>redesign</em> menumpuk tanpa anggaran maupun pemilik eksekusi.</p>
 
 </details>
 
-<h2>Bab 9: Implementasi Paket Tugas ke CMMS dan Gudang</h2>
+</details>
 
 <details>
-<summary><strong>9.A. Memasukkan 11 Job Plan Baru ke CMMS</strong></summary>
+<summary><h2>Bab 9: Implementasi Paket Tugas ke CMMS dan Gudang</h2></summary>
+<p><strong>Catatan:</strong> Bab 9 membedah implementasi paket tugas ke cmms dan gudang dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
 
-<h3>9.A. Memasukkan 11 Job Plan Baru ke CMMS</h3>
-
+<details>
+<summary><h3>A. Memasukkan 11 Job Plan Baru ke CMMS</h3></summary>
+<p><strong>Catatan:</strong> Subbab 9.A memeriksa mengubah dokumen hasil rapat <em>RCM</em> menjadi jadwal kerja otomatis yang muncul tepat waktu.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mengubah dokumen hasil rapat <em>RCM</em> menjadi jadwal kerja otomatis yang muncul tepat waktu.</p>
 
@@ -1528,7 +1520,7 @@
 <p>Konfigurasi <em>Job Plan</em> dan perataan jadwal pada <em>CMMS</em>.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk Gulati (2013) Bab 9.</p>
+<p>Melanjutkan Subbab 8.E dan menyiapkan dasar menuju Subbab 9.B. Merujuk Gulati (2013) Bab 9.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menjadwalkan seluruh <em>PM</em> bulanan jatuh tepat pada tanggal <code>1</code> setiap bulan.</p>
@@ -1536,10 +1528,9 @@
 </details>
 
 <details>
-<summary><strong>9.B. Menyesuaikan Min/Max Suku Cadang Kritis di Gudang</strong></summary>
-
-<h3>9.B. Menyesuaikan Min/Max Suku Cadang Kritis di Gudang</h3>
-
+<summary><h3>B. Menyesuaikan Min/Max Suku Cadang Kritis di Gudang</h3></summary>
+<p><strong>Catatan:</strong> Subbab 9.B memeriksa menghilangkan penyebab utama tingginya <em>MTTR</em> akibat menunggu suku cadang khusus.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menghilangkan penyebab utama tingginya <em>MTTR</em> akibat menunggu suku cadang khusus.</p>
 
@@ -1563,7 +1554,7 @@
 <p>Optimasi <em>min/max</em> suku cadang sistem <em>pilot</em>.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk Gulati (2013) Bab 10.</p>
+<p>Melanjutkan Subbab 9.A dan menyiapkan dasar menuju Subbab 9.C. Merujuk Gulati (2013) Bab 10.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menyimpan suku cadang mahal tanpa pernah menyetel titik pesan ulang di sistem gudang.</p>
@@ -1571,10 +1562,9 @@
 </details>
 
 <details>
-<summary><strong>9.C. Pelatihan Praktis Teknisi dan Operator Atas Tugas Baru</strong></summary>
-
-<h3>9.C. Pelatihan Praktis Teknisi dan Operator Atas Tugas Baru</h3>
-
+<summary><h3>C. Pelatihan Praktis Teknisi dan Operator Atas Tugas Baru</h3></summary>
+<p><strong>Catatan:</strong> Subbab 9.C memeriksa memastikan kru lapangan mengerti 'mengapa' tugas diubah, bukan sekadar menerima kertas <em>WO</em> baru.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Memastikan kru lapangan mengerti 'mengapa' tugas diubah, bukan sekadar menerima kertas <em>WO</em> baru.</p>
 
@@ -1598,7 +1588,7 @@
 <p>Sosialisasi dan pelatihan lapangan menjelang <em>go-live</em>.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk ISO 55001 (2024) Klausul 7.2–7.3.</p>
+<p>Melanjutkan Subbab 9.B dan menyiapkan dasar menuju Subbab 9.D. Merujuk ISO 55001 (2024) Klausul 7.2–7.3.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Merilis jadwal <em>PM</em> baru pada hari Senin pagi tanpa pernah memberi tahu teknisi perubahan langkah kerjanya.</p>
@@ -1606,10 +1596,9 @@
 </details>
 
 <details>
-<summary><strong>9.D. Menetapkan Ambang Eskalasi Alarm dan Pemicu Work Order</strong></summary>
-
-<h3>9.D. Menetapkan Ambang Eskalasi Alarm dan Pemicu Work Order</h3>
-
+<summary><h3>D. Menetapkan Ambang Eskalasi Alarm dan Pemicu Work Order</h3></summary>
+<p><strong>Catatan:</strong> Subbab 9.D memeriksa menghubungkan hasil inspeksi <em>PdM</em> dengan tindakan perbaikan sebelum kerusakan mencapai titik <em>F</em>.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menghubungkan hasil inspeksi <em>PdM</em> dengan tindakan perbaikan sebelum kerusakan mencapai titik <em>F</em>.</p>
 
@@ -1633,7 +1622,7 @@
 <p>Penetapan zona peringatan kondisi dan eskalasi perbaikan.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk Gulati (2013) Bab 5 dan 9.</p>
+<p>Melanjutkan Subbab 9.C dan menyiapkan dasar menuju Subbab 9.E. Merujuk Gulati (2013) Bab 5 dan 9.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Mencatat kenaikan getaran di laporan bulanan tanpa pernah membuat <em>work order</em> tindak lanjut.</p>
@@ -1641,10 +1630,9 @@
 </details>
 
 <details>
-<summary><strong>9.E. Checklist Go-Live Pilot 90 Hari Pertama</strong></summary>
-
-<h3>9.E. Checklist Go-Live Pilot 90 Hari Pertama</h3>
-
+<summary><h3>E. Checklist Go-Live Pilot 90 Hari Pertama</h3></summary>
+<p><strong>Catatan:</strong> Subbab 9.E memeriksa memastikan seluruh komponen siap sebelum fase pemantauan lapangan dimulai.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Memastikan seluruh komponen siap sebelum fase pemantauan lapangan dimulai.</p>
 
@@ -1669,20 +1657,23 @@
 <p>Gerbang kesiapan akhir sebelum peluncuran lapangan.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk ISO 55001 (2024) Klausul 8.1.</p>
+<p>Melanjutkan Subbab 9.D dan menyiapkan dasar menuju Subbab 10.A. Merujuk ISO 55001 (2024) Klausul 8.1.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Memaksakan <em>go-live</em> meski <em>checklist</em> digital belum berfungsi dan stok suku cadang masih kosong.</p>
 
 </details>
 
-<h2>Bab 10: Eksekusi Lapangan 90 Hari Pertama</h2>
+</details>
 
 <details>
-<summary><strong>10.A. Ritme Pemantauan Mingguan Selama Fase Stabilisasi</strong></summary>
+<summary><h2>Bab 10: Eksekusi Lapangan 90 Hari Pertama</h2></summary>
+<p><strong>Catatan:</strong> Bab 10 membedah eksekusi lapangan 90 hari pertama dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
 
-<h3>10.A. Ritme Pemantauan Mingguan Selama Fase Stabilisasi</h3>
-
+<details>
+<summary><h3>A. Ritme Pemantauan Mingguan Selama Fase Stabilisasi</h3></summary>
+<p><strong>Catatan:</strong> Subbab 10.A memeriksa menjaga disiplin pelaksanaan agar tim tidak kembali ke kebiasaan lama di bulan pertama.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjaga disiplin pelaksanaan agar tim tidak kembali ke kebiasaan lama di bulan pertama.</p>
 
@@ -1706,7 +1697,7 @@
 <p>Manajemen eksekusi mingguan selama fase awal <em>pilot</em>.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk Gulati (2013) Bab 4 dan 12.</p>
+<p>Melanjutkan Subbab 9.E dan menyiapkan dasar menuju Subbab 10.B. Merujuk Gulati (2013) Bab 4 dan 12.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Mengabaikan pemantauan selama <code>3 bulan</code> penuh lalu kaget saat menemukan jadwal tidak pernah dikerjakan.</p>
@@ -1714,10 +1705,9 @@
 </details>
 
 <details>
-<summary><strong>10.B. Kasus Nyata 1: Deteksi Dini Kerusakan Bearing Sebelum Trip</strong></summary>
-
-<h3>10.B. Kasus Nyata 1: Deteksi Dini Kerusakan Bearing Sebelum Trip</h3>
-
+<summary><h3>B. Kasus Nyata 1: Deteksi Dini Kerusakan Bearing Sebelum Trip</h3></summary>
+<p><strong>Catatan:</strong> Subbab 10.B memeriksa mendokumentasikan bukti lapangan pertama nilai ekonomi dari tugas <em>PdM</em> hasil <em>RCM</em>.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mendokumentasikan bukti lapangan pertama nilai ekonomi dari tugas <em>PdM</em> hasil <em>RCM</em>.</p>
 
@@ -1742,7 +1732,7 @@
 <p>Dokumentasi <em>quick win</em> pertama berbasis <em>PdM</em>.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk SAE JA1011 (1999) Klausul 5.7.2 dan Gulati (2013) Bab 5.</p>
+<p>Melanjutkan Subbab 10.A dan menyiapkan dasar menuju Subbab 10.C. Merujuk SAE JA1011 (1999) Klausul 5.7.2 dan Gulati (2013) Bab 5.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Melewatkan pencatatan <em>cost avoidance</em> saat perbaikan dilakukan lebih awal sehingga kontribusi tim tak terlihat.</p>
@@ -1750,10 +1740,9 @@
 </details>
 
 <details>
-<summary><strong>10.C. Kasus Nyata 2: Menemukan Check Valve Macet Saat Uji FFI</strong></summary>
-
-<h3>10.C. Kasus Nyata 2: Menemukan Check Valve Macet Saat Uji FFI</h3>
-
+<summary><h3>C. Kasus Nyata 2: Menemukan Check Valve Macet Saat Uji FFI</h3></summary>
+<p><strong>Catatan:</strong> Subbab 10.C memeriksa membuktikan nilai kritis <em>failure-finding task</em> dalam mengungkap risiko tersembunyi.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Membuktikan nilai kritis <em>failure-finding task</em> dalam mengungkap risiko tersembunyi.</p>
 
@@ -1778,7 +1767,7 @@
 <p>Validasi nilai pengujian <em>FFI</em> pada <em>hidden failure</em>.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk SAE JA1011 (1999) Klausul 5.7.5.</p>
+<p>Melanjutkan Subbab 10.B dan menyiapkan dasar menuju Subbab 10.D. Merujuk SAE JA1011 (1999) Klausul 5.7.5.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menganggap uji <em>FFI</em> gagal bila menemukan alat bermasalah, padahal menemukan masalah lebih awal justru tanda keberhasilan.</p>
@@ -1786,10 +1775,9 @@
 </details>
 
 <details>
-<summary><strong>10.D. Menyesuaikan Checklist dan Interval Berdasarkan Umpan Balik Lapangan</strong></summary>
-
-<h3>10.D. Menyesuaikan Checklist dan Interval Berdasarkan Umpan Balik Lapangan</h3>
-
+<summary><h3>D. Menyesuaikan Checklist dan Interval Berdasarkan Umpan Balik Lapangan</h3></summary>
+<p><strong>Catatan:</strong> Subbab 10.D memeriksa menunjukkan sifat <em>RCM</em> sebagai dokumen hidup yang terus disempurnakan dari pengalaman nyata.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menunjukkan sifat <em>RCM</em> sebagai dokumen hidup yang terus disempurnakan dari pengalaman nyata.</p>
 
@@ -1813,7 +1801,7 @@
 <p>Kalibrasi adaptif interval tugas selama <code>90 hari</code> pertama.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk ISO 55001 (2024) Klausul 10.1–10.3.</p>
+<p>Melanjutkan Subbab 10.C dan menyiapkan dasar menuju Subbab 10.E. Merujuk ISO 55001 (2024) Klausul 10.1–10.3.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Mempertahankan interval kaku sepanjang tahun meski kondisi beban atau musim berubah drastis.</p>
@@ -1821,10 +1809,9 @@
 </details>
 
 <details>
-<summary><strong>10.E. Evaluasi Penutup 90 Hari Pertama Sebelum Pengukuran Penuh</strong></summary>
-
-<h3>10.E. Evaluasi Penutup 90 Hari Pertama Sebelum Pengukuran Penuh</h3>
-
+<summary><h3>E. Evaluasi Penutup 90 Hari Pertama Sebelum Pengukuran Penuh</h3></summary>
+<p><strong>Catatan:</strong> Subbab 10.E memeriksa merangkum pencapaian awal dan menyiapkan pengambilan data performa <code>6</code> hingga <code>12</code> bulan.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Merangkum pencapaian awal dan menyiapkan pengambilan data performa <code>6</code> hingga <code>12</code> bulan.</p>
 
@@ -1849,20 +1836,23 @@
 <p>Tinjauan hasil kuartal pertama pasca-<em>go-live</em>.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk ISO 55001 (2024) Klausul 9.1 dan Gulati (2013) Bab 12.</p>
+<p>Melanjutkan Subbab 10.D dan menyiapkan dasar menuju Subbab 11.A. Merujuk ISO 55001 (2024) Klausul 9.1 dan Gulati (2013) Bab 12.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Mengumumkan kesuksesan permanen hanya dari data <code>90 hari</code> tanpa melanjutkan disiplin pemantauan <code>12 bulan</code>.</p>
 
 </details>
 
-<h2>Bab 11: Pengukuran Hasil: MTBF, MTTR, Downtime, dan Availability</h2>
+</details>
 
 <details>
-<summary><strong>11.A. Membandingkan MTBF Sebelum vs Sesudah RCM (Data 12 Bulan)</strong></summary>
+<summary><h2>Bab 11: Pengukuran Hasil: MTBF, MTTR, Downtime, dan Availability</h2></summary>
+<p><strong>Catatan:</strong> Bab 11 membedah pengukuran hasil: mtbf, mttr, downtime, dan availability dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
 
-<h3>11.A. Membandingkan MTBF Sebelum vs Sesudah RCM (Data 12 Bulan)</h3>
-
+<details>
+<summary><h3>A. Membandingkan MTBF Sebelum vs Sesudah RCM (Data 12 Bulan)</h3></summary>
+<p><strong>Catatan:</strong> Subbab 11.A memeriksa menyajikan bukti statistik <em>apples-to-apples</em> atas peningkatan keandalan sistem <em>cooling water</em>.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menyajikan bukti statistik <em>apples-to-apples</em> atas peningkatan keandalan sistem <em>cooling water</em>.</p>
 
@@ -1886,7 +1876,7 @@
 <p>Perhitungan objektif kenaikan <em>MTBF</em> pasca-<em>RCM</em>.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk Gulati (2013) Bab 12.</p>
+<p>Melanjutkan Subbab 10.E dan menyiapkan dasar menuju Subbab 11.B. Merujuk Gulati (2013) Bab 12.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Mengubah definisi kegagalan saat menghitung <em>post-RCM</em> agar grafik terlihat lebih bagus.</p>
@@ -1894,10 +1884,9 @@
 </details>
 
 <details>
-<summary><strong>11.B. Evaluasi Penurunan MTTR dan Hilangnya Waktu Tunggu Spare Part</strong></summary>
-
-<h3>11.B. Evaluasi Penurunan MTTR dan Hilangnya Waktu Tunggu Spare Part</h3>
-
+<summary><h3>B. Evaluasi Penurunan MTTR dan Hilangnya Waktu Tunggu Spare Part</h3></summary>
+<p><strong>Catatan:</strong> Subbab 11.B memeriksa mengukur dampak perbaikan gudang dan kualitas <em>SOP</em> terhadap kecepatan pemulihan.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mengukur dampak perbaikan gudang dan kualitas <em>SOP</em> terhadap kecepatan pemulihan.</p>
 
@@ -1921,7 +1910,7 @@
 <p>Pengukuran perbaikan kecepatan pemulihan (<em>MTTR</em>).</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk Gulati (2013) Bab 10 dan 12.</p>
+<p>Melanjutkan Subbab 11.A dan menyiapkan dasar menuju Subbab 11.C. Merujuk Gulati (2013) Bab 10 dan 12.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menyembunyikan jam tunggu izin kerja atau suku cadang dari perhitungan <em>MTTR</em>.</p>
@@ -1929,10 +1918,9 @@
 </details>
 
 <details>
-<summary><strong>11.C. Dampak pada Availability Sistem dan Pabrik Keseluruhan</strong></summary>
-
-<h3>11.C. Dampak pada Availability Sistem dan Pabrik Keseluruhan</h3>
-
+<summary><h3>C. Dampak pada Availability Sistem dan Pabrik Keseluruhan</h3></summary>
+<p><strong>Catatan:</strong> Subbab 11.C memeriksa menunjukkan bagaimana stabilnya sistem <em>cooling water</em> mengangkat kinerja produksi pabrik.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menunjukkan bagaimana stabilnya sistem <em>cooling water</em> mengangkat kinerja produksi pabrik.</p>
 
@@ -1956,7 +1944,7 @@
 <p>Translasi keandalan sistem ke <em>availability</em> produksi.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk ISO 55001 (2024) Klausul 9.1.</p>
+<p>Melanjutkan Subbab 11.B dan menyiapkan dasar menuju Subbab 11.D. Merujuk ISO 55001 (2024) Klausul 9.1.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Mengklaim seluruh kenaikan <em>availability</em> pabrik berasal dari <code>1</code> <em>pilot</em> tanpa memisahkan perbaikan lain.</p>
@@ -1964,10 +1952,9 @@
 </details>
 
 <details>
-<summary><strong>11.D. Perubahan Rasio Kerja Reaktif vs Terencana</strong></summary>
-
-<h3>11.D. Perubahan Rasio Kerja Reaktif vs Terencana</h3>
-
+<summary><h3>D. Perubahan Rasio Kerja Reaktif vs Terencana</h3></summary>
+<p><strong>Catatan:</strong> Subbab 11.D memeriksa mengukur pergeseran nyata pola kerja bengkel dari pemadam kebakaran menjadi perencana tenang.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mengukur pergeseran nyata pola kerja bengkel dari pemadam kebakaran menjadi perencana tenang.</p>
 
@@ -1991,7 +1978,7 @@
 <p>Evaluasi pergeseran proporsi kerja reaktif ke terencana.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk Gulati (2013) Bab 1 dan 12.</p>
+<p>Melanjutkan Subbab 11.C dan menyiapkan dasar menuju Subbab 11.E. Merujuk Gulati (2013) Bab 1 dan 12.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Mengubah label <em>WO</em> darurat menjadi 'terencana' di sistem untuk memoles rasio.</p>
@@ -1999,10 +1986,9 @@
 </details>
 
 <details>
-<summary><strong>11.E. Validasi Silang Angka Bersama Keuangan dan Operasi</strong></summary>
-
-<h3>11.E. Validasi Silang Angka Bersama Keuangan dan Operasi</h3>
-
+<summary><h3>E. Validasi Silang Angka Bersama Keuangan dan Operasi</h3></summary>
+<p><strong>Catatan:</strong> Subbab 11.E memeriksa memastikan seluruh laporan hasil diakui oleh jajaran direksi tanpa keraguan.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Memastikan seluruh laporan hasil diakui oleh jajaran direksi tanpa keraguan.</p>
 
@@ -2027,20 +2013,23 @@
 <p>Audit dan pengesahan laporan hasil <em>pilot</em> lintas fungsi.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk ISO 55001 (2024) Klausul 9.3.</p>
+<p>Melanjutkan Subbab 11.D dan menyiapkan dasar menuju Subbab 12.A. Merujuk ISO 55001 (2024) Klausul 9.3.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Mempresentasikan angka penghematan perkiraan sendiri yang berbeda dari catatan bagian Keuangan.</p>
 
 </details>
 
-<h2>Bab 12: Analisis Biaya, ROI, dan Bisnis Kasus Scaling</h2>
+</details>
 
 <details>
-<summary><strong>12.A. Menghitung Seluruh Biaya Proyek Pilot RCM (Total Cost)</strong></summary>
+<summary><h2>Bab 12: Analisis Biaya, ROI, dan Bisnis Kasus Scaling</h2></summary>
+<p><strong>Catatan:</strong> Bab 12 membedah analisis biaya, roi, dan bisnis kasus scaling dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
 
-<h3>12.A. Menghitung Seluruh Biaya Proyek Pilot RCM (Total Cost)</h3>
-
+<details>
+<summary><h3>A. Menghitung Seluruh Biaya Proyek Pilot RCM (Total Cost)</h3></summary>
+<p><strong>Catatan:</strong> Subbab 12.A memeriksa menyertakan biaya nyata maupun biaya waktu internal agar perhitungan <em>ROI</em> jujur dan realistis.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menyertakan biaya nyata maupun biaya waktu internal agar perhitungan <em>ROI</em> jujur dan realistis.</p>
 
@@ -2065,7 +2054,7 @@
 <p>Rincian lengkap biaya pelaksanaan proyek <em>pilot</em>.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk ISO 55001 (2024) Klausul 4.5 dan Gulati (2013) Bab 12.</p>
+<p>Melanjutkan Subbab 11.E dan menyiapkan dasar menuju Subbab 12.B. Merujuk ISO 55001 (2024) Klausul 4.5 dan Gulati (2013) Bab 12.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Mengabaikan biaya jam kerja tim internal dan biaya <em>redesign</em> agar <em>ROI</em> terlihat mengesankan.</p>
@@ -2073,10 +2062,9 @@
 </details>
 
 <details>
-<summary><strong>12.B. Menghitung ROI dan Payback Period Tahun Pertama</strong></summary>
-
-<h3>12.B. Menghitung ROI dan Payback Period Tahun Pertama</h3>
-
+<summary><h3>B. Menghitung ROI dan Payback Period Tahun Pertama</h3></summary>
+<p><strong>Catatan:</strong> Subbab 12.B memeriksa menyajikan ukuran kelayakan finansial yang paling mudah dipahami manajemen puncak.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menyajikan ukuran kelayakan finansial yang paling mudah dipahami manajemen puncak.</p>
 
@@ -2100,7 +2088,7 @@
 <p>Perhitungan <em>ROI</em> dan masa balik modal versi penuh maupun konservatif.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk ISO 55001 (2024) Klausul 4.5.</p>
+<p>Melanjutkan Subbab 12.A dan menyiapkan dasar menuju Subbab 12.C. Merujuk ISO 55001 (2024) Klausul 4.5.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menyajikan satu angka <em>ROI</em> bombastis tanpa menyertakan uji konservatif tanpa kehilangan produksi.</p>
@@ -2108,10 +2096,9 @@
 </details>
 
 <details>
-<summary><strong>12.C. Mengukur Biaya Pemeliharaan per Unit Produksi</strong></summary>
-
-<h3>12.C. Mengukur Biaya Pemeliharaan per Unit Produksi</h3>
-
+<summary><h3>C. Mengukur Biaya Pemeliharaan per Unit Produksi</h3></summary>
+<p><strong>Catatan:</strong> Subbab 12.C memeriksa menghilangkan bias naik-turunnya volume produksi saat membandingkan anggaran tahunan.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menghilangkan bias naik-turunnya volume produksi saat membandingkan anggaran tahunan.</p>
 
@@ -2135,7 +2122,7 @@
 <p>Normalisasi biaya pemeliharaan terhadap volume produksi.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk Gulati (2013) Bab 12.</p>
+<p>Melanjutkan Subbab 12.B dan menyiapkan dasar menuju Subbab 12.D. Merujuk Gulati (2013) Bab 12.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menilai anggaran pemeliharaan gagal hanya karena total rupiah naik saat pabrik berproduksi <code>20%</code> lebih banyak.</p>
@@ -2143,17 +2130,16 @@
 </details>
 
 <details>
-<summary><strong>12.D. Menyiapkan Proposal Bisnis untuk Ekspansi Plant-Wide</strong></summary>
-
-<h3>12.D. Menyiapkan Proposal Bisnis untuk Ekspansi Plant-Wide</h3>
-
+<summary><h3>D. Menyiapkan Proposal Bisnis untuk Ekspansi Plant-Wide</h3></summary>
+<p><strong>Catatan:</strong> Subbab 12.D memeriksa mengemas keberhasilan <em>pilot</em> menjadi dokumen permintaan anggaran gelombang berikutnya.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mengemas keberhasilan <em>pilot</em> menjadi dokumen permintaan anggaran gelombang berikutnya.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
   <li>Bandingkan investasi <code>10</code> sistem kritis berikutnya terhadap estimasi potensi pemulihan <em>downtime</em>.</li>
-  <li>Cantumkan jadwal bertahap (<code>Gelombang 2: 3 sistem; Gelombang 3: 4 sistem; Gelombang 4: 3 sistem</code>).</li>
+  <li>Cantumkan jadwal bertahap (<code>Gelombang 2: 3 sistem; Gelombang 3: 3 sistem; Gelombang 4: 3 sistem</code>).</li>
   <li>Sertakan risiko bila tidak dilakukan (<em>do-nothing scenario</em>).</li>
   <li>Lampiran: <em>Baseline Charter</em> dan tanda tangan validasi <code>3</code> kepala divisi.</li>
 </ul>
@@ -2171,7 +2157,7 @@
 <p>Penyusunan <em>business case</em> bertahap untuk <em>scaling</em>.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk ISO 55001 (2024) Klausul 4.5 dan 6.2.</p>
+<p>Melanjutkan Subbab 12.C dan menyiapkan dasar menuju Subbab 12.E. Merujuk ISO 55001 (2024) Klausul 4.5 dan 6.2.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Meminta anggaran raksasa untuk seluruh <code>48</code> sistem sekaligus pada satu proposal tanpa bukti bertahap.</p>
@@ -2179,10 +2165,9 @@
 </details>
 
 <details>
-<summary><strong>12.E. Mengelola Ekspektasi Jangka Panjang dan Diminishing Returns</strong></summary>
-
-<h3>12.E. Mengelola Ekspektasi Jangka Panjang dan Diminishing Returns</h3>
-
+<summary><h3>E. Mengelola Ekspektasi Jangka Panjang dan Diminishing Returns</h3></summary>
+<p><strong>Catatan:</strong> Subbab 12.E memeriksa menjelaskan secara jujur bahwa penghematan sistem ke-10 tidak akan sebesar <em>bad actor</em> nomor 1.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjelaskan secara jujur bahwa penghematan sistem ke-10 tidak akan sebesar <em>bad actor</em> nomor 1.</p>
 
@@ -2200,26 +2185,29 @@
 <p>(1) Bagi <code>48</code> sistem pabrik menjadi <code>Tier 1</code> (kritis: <code>10</code>), <code>Tier 2</code> (menengah: <code>18</code>), dan <code>Tier 3</code> (standar: <code>20</code>). (2) Terapkan kedalaman analisis sesuai <em>Tier</em>.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Dengan hanya menerapkan <em>Full RCM</em> pada <code>10</code> sistem <code>Tier 1</code> (<code>20,8%</code> dari populasi), pabrik menargetkan <code>~68%</code> dari total jam henti dapat ditangani dengan biaya analisis yang hemat. Latihan: Berapa persen aset yang cukup memakai pendekatan ringan (<em>Tier 2–3</em>)? Jawaban: <code>(18 + 20) / 48 = 79,2%</code>.</p>
+<p>Jika <code>5</code> sistem teratas memberi penghematan <code>Rp1,4 miliar/tahun</code>, <code>5</code> sistem berikutnya <code>Rp0,6 miliar/tahun</code>, dan <code>38</code> sistem sisanya hanya <code>Rp0,3 miliar/tahun</code>, maka <code>10</code> sistem pertama sudah menyumbang <code>2,0 / 2,3 = 87,0%</code> nilai ekonomi. Latihan: Berapa rasio penghematan rata-rata per sistem di kelompok atas (<code>5</code> pertama) dibanding kelompok <code>38</code> terbawah? Jawaban: <code>(1.400/5) / (300/38) = 280 / 7,89 ≈ 35,5×</code>.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Strategi prioritisasi bertingkat untuk mencegah pemborosan analisis.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk Gulati (2013) Bab 2 dan ISO 55001 (2024) Klausul 6.1.</p>
+<p>Melanjutkan Subbab 12.D dan menyiapkan dasar menuju Subbab 13.A. Merujuk Gulati (2013) Bab 2 dan ISO 55001 (2024) Klausul 6.1.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Memaksakan <em>Full RCM</em> lengkap <code>24 jam</code> rapat untuk kipas angin ruang istirahat.</p>
 
 </details>
 
-<h2>Bab 13: Audit Efektivitas Tugas dan Kalibrasi Living RCM</h2>
+</details>
 
 <details>
-<summary><strong>13.A. Mengevaluasi Mengapa 5 Kegagalan Masih Terjadi</strong></summary>
+<summary><h2>Bab 13: Audit Efektivitas Tugas dan Kalibrasi Living RCM</h2></summary>
+<p><strong>Catatan:</strong> Bab 13 membedah audit efektivitas tugas dan kalibrasi living rcm dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
 
-<h3>13.A. Mengevaluasi Mengapa 5 Kegagalan Masih Terjadi</h3>
-
+<details>
+<summary><h3>A. Mengevaluasi Mengapa 5 Kegagalan Masih Terjadi</h3></summary>
+<p><strong>Catatan:</strong> Subbab 13.A memeriksa membedah sisa kegagalan pasca-<em>RCM</em> untuk menutup celah yang belum tertangkap pada analisis awal.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Membedah sisa kegagalan pasca-<em>RCM</em> untuk menutup celah yang belum tertangkap pada analisis awal.</p>
 
@@ -2243,7 +2231,7 @@
 <p>Investigasi sisa kegagalan sebagai bahan perbaikan berkelanjutan.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk ISO 55001 (2024) Klausul 10.2 dan SAE JA1011 (1999).</p>
+<p>Melanjutkan Subbab 12.E dan menyiapkan dasar menuju Subbab 13.B. Merujuk ISO 55001 (2024) Klausul 10.2 dan SAE JA1011 (1999).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menyimpan dokumen <em>RCM</em> sebagai arsip mati yang tidak pernah diperbarui saat kegagalan baru muncul.</p>
@@ -2251,10 +2239,9 @@
 </details>
 
 <details>
-<summary><strong>13.B. Menilai Kelayakan Interval Melalui Uji Data Aktual (PM Optimization)</strong></summary>
-
-<h3>13.B. Menilai Kelayakan Interval Melalui Uji Data Aktual (PM Optimization)</h3>
-
+<summary><h3>B. Menilai Kelayakan Interval Melalui Uji Data Aktual (PM Optimization)</h3></summary>
+<p><strong>Catatan:</strong> Subbab 13.B memeriksa menguji apakah interval <em>PM/PdM/FFI</em> saat ini terlalu sering (boros) atau terlalu jarang (berisiko).</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menguji apakah interval <em>PM/PdM/FFI</em> saat ini terlalu sering (boros) atau terlalu jarang (berisiko).</p>
 
@@ -2278,7 +2265,7 @@
 <p>Evaluasi dan penyesuaian interval <em>Job Plan</em> berbasis data nyata.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk ISO 55001 (2024) Klausul 9.1 dan Gulati (2013) Bab 4.</p>
+<p>Melanjutkan Subbab 13.A dan menyiapkan dasar menuju Subbab 13.C. Merujuk ISO 55001 (2024) Klausul 9.1 dan Gulati (2013) Bab 4.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Memotong separuh seluruh jadwal <em>PM</em> semata-mata demi menghemat anggaran tanpa memeriksa data kondisi.</p>
@@ -2286,10 +2273,9 @@
 </details>
 
 <details>
-<summary><strong>13.C. Mengukur Kualitas Eksekusi Checklist di Lapangan</strong></summary>
-
-<h3>13.C. Mengukur Kualitas Eksekusi Checklist di Lapangan</h3>
-
+<summary><h3>C. Mengukur Kualitas Eksekusi Checklist di Lapangan</h3></summary>
+<p><strong>Catatan:</strong> Subbab 13.C memeriksa memastikan <em>compliance</em> tinggi di <em>CMMS</em> benar-benar mencerminkan inspeksi fisik yang jujur.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Memastikan <em>compliance</em> tinggi di <em>CMMS</em> benar-benar mencerminkan inspeksi fisik yang jujur.</p>
 
@@ -2313,7 +2299,7 @@
 <p>Verifikasi mutu pengisian dan keakuratan <em>checklist</em> lapangan.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk ISO 55001 (2024) Klausul 9.2.</p>
+<p>Melanjutkan Subbab 13.B dan menyiapkan dasar menuju Subbab 13.D. Merujuk ISO 55001 (2024) Klausul 9.2.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hanya memantau grafik <em>PM compliance</em> hijau <code>98%</code> dari ruang kantor tanpa pernah turun ke lapangan.</p>
@@ -2321,10 +2307,9 @@
 </details>
 
 <details>
-<summary><strong>13.D. Menghitung Beban Kerja Tahunan Bersih Pasca-Kalibrasi</strong></summary>
-
-<h3>13.D. Menghitung Beban Kerja Tahunan Bersih Pasca-Kalibrasi</h3>
-
+<summary><h3>D. Menghitung Beban Kerja Tahunan Bersih Pasca-Kalibrasi</h3></summary>
+<p><strong>Catatan:</strong> Subbab 13.D memeriksa memastikan optimasi <em>Living RCM</em> menjaga beban kerja tim tetap seimbang dan berkelanjutan.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Memastikan optimasi <em>Living RCM</em> menjaga beban kerja tim tetap seimbang dan berkelanjutan.</p>
 
@@ -2348,7 +2333,7 @@
 <p>Perencanaan kapasitas tim <em>PdM</em> dan mekanik menjelang ekspansi.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk Gulati (2013) Bab 4 dan 12.</p>
+<p>Melanjutkan Subbab 13.C dan menyiapkan dasar menuju Subbab 13.E. Merujuk Gulati (2013) Bab 4 dan 12.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Memasukkan sistem baru ke <em>PdM</em> terus-menerus hingga satu analis kewalahan dan mutu analisis jatuh.</p>
@@ -2356,10 +2341,9 @@
 </details>
 
 <details>
-<summary><strong>13.E. Menyimpan Dokumen Living RCM yang Mudah Dicari</strong></summary>
-
-<h3>13.E. Menyimpan Dokumen Living RCM yang Mudah Dicari</h3>
-
+<summary><h3>E. Menyimpan Dokumen Living RCM yang Mudah Dicari</h3></summary>
+<p><strong>Catatan:</strong> Subbab 13.E memeriksa menjaga agar seluruh keputusan teknis, perubahan interval, dan bukti foto tetap utuh saat tim berganti.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjaga agar seluruh keputusan teknis, perubahan interval, dan bukti foto tetap utuh saat tim berganti.</p>
 
@@ -2383,20 +2367,23 @@
 <p>Pengelolaan arsip dan keterlacakan keputusan <em>Living RCM</em>.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk ISO 55001 (2024) Klausul 7.5 dan 7.7.</p>
+<p>Melanjutkan Subbab 13.D dan menyiapkan dasar menuju Subbab 14.A. Merujuk ISO 55001 (2024) Klausul 7.5 dan 7.7.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menyimpan satu-satunya file <em>RCM</em> di laptop pribadi fasilitator tanpa cadangan di server perusahaan.</p>
 
 </details>
 
-<h2>Bab 14: Lessons Learned dari Pilot Pompa Cooling Water</h2>
+</details>
 
 <details>
-<summary><strong>14.A. Lima Hal yang Berjalan Sangat Baik Selama Pilot</strong></summary>
+<summary><h2>Bab 14: Lessons Learned dari Pilot Pompa Cooling Water</h2></summary>
+<p><strong>Catatan:</strong> Bab 14 membedah lessons learned dari pilot pompa cooling water dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
 
-<h3>14.A. Lima Hal yang Berjalan Sangat Baik Selama Pilot</h3>
-
+<details>
+<summary><h3>A. Lima Hal yang Berjalan Sangat Baik Selama Pilot</h3></summary>
+<p><strong>Catatan:</strong> Subbab 14.A memeriksa merekam faktor keberhasilan kunci agar dapat ditiru langsung pada sistem pabrik berikutnya.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Merekam faktor keberhasilan kunci agar dapat ditiru langsung pada sistem pabrik berikutnya.</p>
 
@@ -2422,7 +2409,7 @@
 <p>Identifikasi faktor sukses untuk replikasi proyek.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk ISO 55001 (2024) Klausul 7.7.</p>
+<p>Melanjutkan Subbab 13.E dan menyiapkan dasar menuju Subbab 14.B. Merujuk ISO 55001 (2024) Klausul 7.7.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Langsung berpindah ke proyek baru tanpa meluangkan <code>90 menit</code> mencatat apa yang membuat <em>pilot</em> berhasil.</p>
@@ -2430,10 +2417,9 @@
 </details>
 
 <details>
-<summary><strong>14.B. Tiga Hambatan Terbesar dan Cara Tim Mengatasinya</strong></summary>
-
-<h3>14.B. Tiga Hambatan Terbesar dan Cara Tim Mengatasinya</h3>
-
+<summary><h3>B. Tiga Hambatan Terbesar dan Cara Tim Mengatasinya</h3></summary>
+<p><strong>Catatan:</strong> Subbab 14.B memeriksa menceritakan kendala nyata di lapangan secara jujur agar tim berikutnya tidak mengulangi kesalahan sama.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menceritakan kendala nyata di lapangan secara jujur agar tim berikutnya tidak mengulangi kesalahan sama.</p>
 
@@ -2457,7 +2443,7 @@
 <p>Refleksi hambatan operasional dan mitigasi praktis.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk ISO 55001 (2024) Klausul 10.1.</p>
+<p>Melanjutkan Subbab 14.A dan menyiapkan dasar menuju Subbab 14.C. Merujuk ISO 55001 (2024) Klausul 10.1.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menyembunyikan kendala jadwal <em>pilot</em> sehingga tim gelombang berikutnya terjebak masalah yang sama.</p>
@@ -2465,10 +2451,9 @@
 </details>
 
 <details>
-<summary><strong>14.C. Mengenali Batas Teknis RCM (Kapan Harus Menggunakan Metode Lain)</strong></summary>
-
-<h3>14.C. Mengenali Batas Teknis RCM (Kapan Harus Menggunakan Metode Lain)</h3>
-
+<summary><h3>C. Mengenali Batas Teknis RCM (Kapan Harus Menggunakan Metode Lain)</h3></summary>
+<p><strong>Catatan:</strong> Subbab 14.C memeriksa menjelaskan kapan masalah pabrik membutuhkan <em>RCA</em>, desain ulang mekanik, atau evaluasi kimia, bukan <em>RCM</em>.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menjelaskan kapan masalah pabrik membutuhkan <em>RCA</em>, desain ulang mekanik, atau evaluasi kimia, bukan <em>RCM</em>.</p>
 
@@ -2492,7 +2477,7 @@
 <p>Pemisahan peran <em>RCM</em> terhadap <em>RBI</em>, <em>RCA</em>, dan teknik proses.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk SAE JA1011 (1999) dan ISO 55001 (2024) Klausul 6.1.</p>
+<p>Melanjutkan Subbab 14.B dan menyiapkan dasar menuju Subbab 14.D. Merujuk SAE JA1011 (1999) dan ISO 55001 (2024) Klausul 6.1.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Mengharapkan lembar kerja <em>RCM</em> otomatis memperbaiki air pendingin yang terlalu kotor.</p>
@@ -2500,10 +2485,9 @@
 </details>
 
 <details>
-<summary><strong>14.D. Menyempurnakan Template FMEA dan Fasilitasi untuk Gelombang 2</strong></summary>
-
-<h3>14.D. Menyempurnakan Template FMEA dan Fasilitasi untuk Gelombang 2</h3>
-
+<summary><h3>D. Menyempurnakan Template FMEA dan Fasilitasi untuk Gelombang 2</h3></summary>
+<p><strong>Catatan:</strong> Subbab 14.D memeriksa mempercepat durasi analisis dari <code>4 minggu</code> menjadi <code>2,5–3 minggu</code> berkat <em>template</em> yang lebih matang.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mempercepat durasi analisis dari <code>4 minggu</code> menjadi <code>2,5–3 minggu</code> berkat <em>template</em> yang lebih matang.</p>
 
@@ -2527,7 +2511,7 @@
 <p>Peningkatan efisiensi alat dan <em>template</em> analisis pasca-<em>pilot</em>.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk Gulati (2013) Bab 2.</p>
+<p>Melanjutkan Subbab 14.C dan menyiapkan dasar menuju Subbab 14.E. Merujuk Gulati (2013) Bab 2.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Memulai analisis sistem kedua dari lembar kosong tanpa memanfaatkan pustaka <em>FM</em> yang sudah dibangun.</p>
@@ -2535,10 +2519,9 @@
 </details>
 
 <details>
-<summary><strong>14.E. Komunikasi Hasil Pilot ke Seluruh Lantai Pabrik</strong></summary>
-
-<h3>14.E. Komunikasi Hasil Pilot ke Seluruh Lantai Pabrik</h3>
-
+<summary><h3>E. Komunikasi Hasil Pilot ke Seluruh Lantai Pabrik</h3></summary>
+<p><strong>Catatan:</strong> Subbab 14.E memeriksa membangun rasa bangga dan dukungan sosial dari departemen lain sebelum <em>scaling</em> dimulai.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Membangun rasa bangga dan dukungan sosial dari departemen lain sebelum <em>scaling</em> dimulai.</p>
 
@@ -2562,20 +2545,23 @@
 <p>Penyebaran cerita sukses internal untuk memuluskan ekspansi.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk ISO 55001 (2024) Klausul 7.4.</p>
+<p>Melanjutkan Subbab 14.D dan menyiapkan dasar menuju Subbab 15.A. Merujuk ISO 55001 (2024) Klausul 7.4.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menyimpan laporan hasil sukses <em>pilot</em> hanya di ruang rapat direksi sehingga kru lain tidak tahu manfaatnya.</p>
 
 </details>
 
-<h2>Bab 15: Rencana Scaling Plant-Wide Berbasis Gelombang</h2>
+</details>
 
 <details>
-<summary><strong>15.A. Segmentasi 48 Sistem Pabrik ke Tier 1, 2, dan 3</strong></summary>
+<summary><h2>Bab 15: Rencana Scaling Plant-Wide Berbasis Gelombang</h2></summary>
+<p><strong>Catatan:</strong> Bab 15 membedah rencana scaling plant-wide berbasis gelombang dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
 
-<h3>15.A. Segmentasi 48 Sistem Pabrik ke Tier 1, 2, dan 3</h3>
-
+<details>
+<summary><h3>A. Segmentasi 48 Sistem Pabrik ke Tier 1, 2, dan 3</h3></summary>
+<p><strong>Catatan:</strong> Subbab 15.A memeriksa menentukan urutan ekspansi yang rasional berdasarkan tingkat kekritisan dan jam henti.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menentukan urutan ekspansi yang rasional berdasarkan tingkat kekritisan dan jam henti.</p>
 
@@ -2599,7 +2585,7 @@
 <p>Klasifikasi prioritas seluruh aset pabrik untuk ekspansi.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk ISO 55001 (2024) Klausul 6.1 dan Gulati (2013) Bab 2.</p>
+<p>Melanjutkan Subbab 14.E dan menyiapkan dasar menuju Subbab 15.B. Merujuk ISO 55001 (2024) Klausul 6.1 dan Gulati (2013) Bab 2.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Memperlakukan seluruh <code>48</code> sistem sama pentingnya sehingga sumber daya tim keandalan habis di aset sepele.</p>
@@ -2607,10 +2593,9 @@
 </details>
 
 <details>
-<summary><strong>15.B. Menyusun Peta Jalan 4 Gelombang Selama 18 Bulan</strong></summary>
-
-<h3>15.B. Menyusun Peta Jalan 4 Gelombang Selama 18 Bulan</h3>
-
+<summary><h3>B. Menyusun Peta Jalan 4 Gelombang Selama 18 Bulan</h3></summary>
+<p><strong>Catatan:</strong> Subbab 15.B memeriksa membagi ekspansi <em>plant-wide</em> ke tahapan realistis agar tidak mengganggu operasi normal pabrik.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Membagi ekspansi <em>plant-wide</em> ke tahapan realistis agar tidak mengganggu operasi normal pabrik.</p>
 
@@ -2635,7 +2620,7 @@
 <p>Jadwal bertahap <em>scaling</em> <code>10</code> sistem <em>Tier 1</em> selama <code>18 bulan</code>.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk ISO 55001 (2024) Klausul 6.2.</p>
+<p>Melanjutkan Subbab 15.A dan menyiapkan dasar menuju Subbab 15.C. Merujuk ISO 55001 (2024) Klausul 6.2.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Mencoba menjalankan <code>10</code> studi <em>RCM</em> sekaligus dalam satu kuartal hingga rapat saling bertabrakan.</p>
@@ -2643,10 +2628,9 @@
 </details>
 
 <details>
-<summary><strong>15.C. Membangun Kapasitas Fasilitator Internal (Train-the-Trainer)</strong></summary>
-
-<h3>15.C. Membangun Kapasitas Fasilitator Internal (Train-the-Trainer)</h3>
-
+<summary><h3>C. Membangun Kapasitas Fasilitator Internal (Train-the-Trainer)</h3></summary>
+<p><strong>Catatan:</strong> Subbab 15.C memeriksa menghilangkan ketergantungan pada <code>1</code> <em>reliability engineer</em> atau konsultan luar mahal.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menghilangkan ketergantungan pada <code>1</code> <em>reliability engineer</em> atau konsultan luar mahal.</p>
 
@@ -2670,7 +2654,7 @@
 <p>Pengembangan kader fasilitator <em>RCM</em> mandiri di dalam pabrik.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk ISO 55001 (2024) Klausul 7.2.</p>
+<p>Melanjutkan Subbab 15.B dan menyiapkan dasar menuju Subbab 15.D. Merujuk ISO 55001 (2024) Klausul 7.2.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Mengandalkan konsultan eksternal penuh yang membawa pergi seluruh keahlian begitu kontrak selesai.</p>
@@ -2678,10 +2662,9 @@
 </details>
 
 <details>
-<summary><strong>15.D. Menjaga Kualitas Data CMMS Selama Perluasan Cepat</strong></summary>
-
-<h3>15.D. Menjaga Kualitas Data CMMS Selama Perluasan Cepat</h3>
-
+<summary><h3>D. Menjaga Kualitas Data CMMS Selama Perluasan Cepat</h3></summary>
+<p><strong>Catatan:</strong> Subbab 15.D memeriksa mencegah penurunan disiplin pencatatan ketika jumlah <em>Job Plan</em> melonjak dari <code>11</code> menjadi <code>&gt; 100</code>.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mencegah penurunan disiplin pencatatan ketika jumlah <em>Job Plan</em> melonjak dari <code>11</code> menjadi <code>&gt; 100</code>.</p>
 
@@ -2705,7 +2688,7 @@
 <p>Tata kelola konsistensi data <em>CMMS</em> pada skala pabrik penuh.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk ISO 55001 (2024) Klausul 7.6 dan Gulati (2013) Bab 9.</p>
+<p>Melanjutkan Subbab 15.C dan menyiapkan dasar menuju Subbab 15.E. Merujuk ISO 55001 (2024) Klausul 7.6 dan Gulati (2013) Bab 9.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Membiarkan tiap unit memakai gaya kode <em>Job Plan</em> sendiri hingga <em>CMMS</em> kembali kacau.</p>
@@ -2713,10 +2696,9 @@
 </details>
 
 <details>
-<summary><strong>15.E. Menyelaraskan Program RCM Plant-Wide dengan ISO 55001:2024</strong></summary>
-
-<h3>15.E. Menyelaraskan Program RCM Plant-Wide dengan ISO 55001:2024</h3>
-
+<summary><h3>E. Menyelaraskan Program RCM Plant-Wide dengan ISO 55001:2024</h3></summary>
+<p><strong>Catatan:</strong> Subbab 15.E memeriksa mengintegrasikan seluruh hasil <em>RCM</em> ke dalam <em>SAMP</em>, <em>risk register</em>, dan program audit internal pabrik.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mengintegrasikan seluruh hasil <em>RCM</em> ke dalam <em>SAMP</em>, <em>risk register</em>, dan program audit internal pabrik.</p>
 
@@ -2740,20 +2722,23 @@
 <p>Integrasi sistemik <em>RCM</em> ke tata kelola <em>ISO 55001:2024</em>.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk ISO 55001 (2024) Klausul 6.1–6.2, 9.2, dan 10.3.</p>
+<p>Melanjutkan Subbab 15.D dan menyiapkan dasar menuju Subbab 16.A. Merujuk ISO 55001 (2024) Klausul 6.1–6.2, 9.2, dan 10.3.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menjalankan <em>RCM</em> sebagai program terpisah yang sama sekali tidak terhubung ke tinjauan manajemen.</p>
 
 </details>
 
-<h2>Bab 16: Eksekusi Gelombang Ekspansi (Kompresor, Konveyor, dan Boiler)</h2>
+</details>
 
 <details>
-<summary><strong>16.A. Hasil Gelombang 2A: Sistem Kompresor Udara Pabrik</strong></summary>
+<summary><h2>Bab 16: Eksekusi Gelombang Ekspansi (Kompresor, Konveyor, dan Boiler)</h2></summary>
+<p><strong>Catatan:</strong> Bab 16 membedah eksekusi gelombang ekspansi (kompresor, konveyor, dan boiler) dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
 
-<h3>16.A. Hasil Gelombang 2A: Sistem Kompresor Udara Pabrik</h3>
-
+<details>
+<summary><h3>A. Hasil Gelombang 2A: Sistem Kompresor Udara Pabrik</h3></summary>
+<p><strong>Catatan:</strong> Subbab 16.A memeriksa menunjukkan penyesuaian pendekatan <em>RCM</em> pada mesin berputar bertekanan tinggi.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menunjukkan penyesuaian pendekatan <em>RCM</em> pada mesin berputar bertekanan tinggi.</p>
 
@@ -2777,7 +2762,7 @@
 <p>Ringkasan terapan <em>RCM</em> pada sistem kompresor udara.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk Gulati (2013) Bab 5 dan SAE JA1011 (1999).</p>
+<p>Melanjutkan Subbab 15.E dan menyiapkan dasar menuju Subbab 16.B. Merujuk Gulati (2013) Bab 5 dan SAE JA1011 (1999).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hanya berfokus pada penggantian filter oli terjadwal tanpa pernah mengecek kebocoran udara tekan dengan ultrasonik.</p>
@@ -2785,10 +2770,9 @@
 </details>
 
 <details>
-<summary><strong>16.B. Hasil Gelombang 2B: Sistem Konveyor Utama</strong></summary>
-
-<h3>16.B. Hasil Gelombang 2B: Sistem Konveyor Utama</h3>
-
+<summary><h3>B. Hasil Gelombang 2B: Sistem Konveyor Utama</h3></summary>
+<p><strong>Catatan:</strong> Subbab 16.B memeriksa menerapkan <em>RCM</em> pada peralatan penanganan material dengan puluhan <em>roller</em> dan <em>belt</em> panjang.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menerapkan <em>RCM</em> pada peralatan penanganan material dengan puluhan <em>roller</em> dan <em>belt</em> panjang.</p>
 
@@ -2812,7 +2796,7 @@
 <p>Ringkasan terapan <em>RCM</em> pada sistem konveyor massal.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk Gulati (2013) Bab 5.</p>
+<p>Melanjutkan Subbab 16.A dan menyiapkan dasar menuju Subbab 16.C. Merujuk Gulati (2013) Bab 5.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menjalankan <em>FMEA</em> terpisah untuk masing-masing <code>120</code> buah <em>idler roller</em>.</p>
@@ -2820,10 +2804,9 @@
 </details>
 
 <details>
-<summary><strong>16.C. Hasil Gelombang 3: Pompa Umpan Boiler dan Proteksi Kritis</strong></summary>
-
-<h3>16.C. Hasil Gelombang 3: Pompa Umpan Boiler dan Proteksi Kritis</h3>
-
+<summary><h3>C. Hasil Gelombang 3: Pompa Umpan Boiler dan Proteksi Kritis</h3></summary>
+<p><strong>Catatan:</strong> Subbab 16.C memeriksa menangani sistem berisiko keselamatan tinggi dengan tekanan dan suhu ekstrem.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menangani sistem berisiko keselamatan tinggi dengan tekanan dan suhu ekstrem.</p>
 
@@ -2847,7 +2830,7 @@
 <p>Ringkasan terapan <em>RCM</em> pada sistem proteksi berisiko tinggi.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk SAE JA1011 (1999) Klausul 5.5 dan 5.7.1.</p>
+<p>Melanjutkan Subbab 16.B dan menyiapkan dasar menuju Subbab 16.D. Merujuk SAE JA1011 (1999) Klausul 5.5 dan 5.7.1.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menunda uji <em>low-water cutoff</em> karena khawatir menghentikan operasi produksi selama <code>1 jam</code>.</p>
@@ -2855,16 +2838,15 @@
 </details>
 
 <details>
-<summary><strong>16.D. Hasil Gelombang 4: Standarisasi Aset Pendukung (Tier 2 & 3)</strong></summary>
-
-<h3>16.D. Hasil Gelombang 4: Standarisasi Aset Pendukung (Tier 2 & 3)</h3>
-
+<summary><h3>D. Hasil Gelombang 4 (Tier 1) dan Standarisasi Tier 2–3</h3></summary>
+<p><strong>Catatan:</strong> Subbab 16.D memeriksa menyelesaikan cakupan pabrik secara cepat tanpa terjebak analisis berlebihan.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menyelesaikan cakupan pabrik secara cepat tanpa terjebak analisis berlebihan.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
-  <li>Gunakan <em>RCM Streamlined</em> untuk <code>18</code> sistem <em>Tier 2</em> (rata-rata <code>4 jam</code> rapat per sistem).</li>
+  <li>Tuntaskan <code>3</code> sistem <em>Tier 1</em> terakhir (<em>Agitator Reaktor, Pompa Transfer Produk, Sistem Pemadam</em>), lalu lanjutkan <em>RCM Streamlined</em> untuk <code>18</code> sistem <em>Tier 2</em> (rata-rata <code>4 jam</code> rapat per sistem).</li>
   <li>Terapkan kebijakan <em>PM</em> pabrikan dan <em>RTF</em> terkelola untuk <code>20</code> sistem <em>Tier 3</em>.</li>
   <li>Perbarui seluruh status pada <em>Asset Criticality Register</em> pabrik.</li>
 </ul>
@@ -2882,7 +2864,7 @@
 <p>Penyelesaian cakupan menyeluruh aset <em>Tier 2</em> dan <em>Tier 3</em>.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk Gulati (2013) Bab 2.</p>
+<p>Melanjutkan Subbab 16.C dan menyiapkan dasar menuju Subbab 16.E. Merujuk Gulati (2013) Bab 2.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menghabiskan waktu sama lamanya antara pompa umpan boiler dan pompa air taman.</p>
@@ -2890,10 +2872,9 @@
 </details>
 
 <details>
-<summary><strong>16.E. Kendala Baru Saat Ekspansi dan Solusi Penyelarasannya</strong></summary>
-
-<h3>16.E. Kendala Baru Saat Ekspansi dan Solusi Penyelarasannya</h3>
-
+<summary><h3>E. Kendala Baru Saat Ekspansi dan Solusi Penyelarasannya</h3></summary>
+<p><strong>Catatan:</strong> Subbab 16.E memeriksa mengelola kejenuhan perubahan (<em>change fatigue</em>) saat banyak unit berubah bersamaan.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mengelola kejenuhan perubahan (<em>change fatigue</em>) saat banyak unit berubah bersamaan.</p>
 
@@ -2917,20 +2898,23 @@
 <p>Manajemen beban perubahan selama ekspansi multi-gelombang.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk ISO 55001 (2024) Klausul 7.3.</p>
+<p>Melanjutkan Subbab 16.D dan menyiapkan dasar menuju Subbab 17.A. Merujuk ISO 55001 (2024) Klausul 7.3.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menekan jadwal ekspansi tanpa jeda hingga tim inti kelelahan dan kualitas analisis merosot.</p>
 
 </details>
 
-<h2>Bab 17: Perubahan Budaya Kerja dan Kepemimpinan Keandalan</h2>
+</details>
 
 <details>
-<summary><strong>17.A. Dari Pahlawan Pemadam Kebakaran ke Ahli Pencegah Masalah</strong></summary>
+<summary><h2>Bab 17: Perubahan Budaya Kerja dan Kepemimpinan Keandalan</h2></summary>
+<p><strong>Catatan:</strong> Bab 17 membedah perubahan budaya kerja dan kepemimpinan keandalan dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
 
-<h3>17.A. Dari Pahlawan Pemadam Kebakaran ke Ahli Pencegah Masalah</h3>
-
+<details>
+<summary><h3>A. Dari Pahlawan Pemadam Kebakaran ke Ahli Pencegah Masalah</h3></summary>
+<p><strong>Catatan:</strong> Subbab 17.A memeriksa mengubah sistem penghargaan internal yang selama ini tanpa sadar memuja kerja lembur darurat.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mengubah sistem penghargaan internal yang selama ini tanpa sadar memuja kerja lembur darurat.</p>
 
@@ -2954,7 +2938,7 @@
 <p>Pergeseran insentif dan pengakuan kerja menuju budaya proaktif.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk Gulati (2013) Bab 1 dan ISO 55001 (2024) Klausul 5.1.</p>
+<p>Melanjutkan Subbab 16.E dan menyiapkan dasar menuju Subbab 17.B. Merujuk Gulati (2013) Bab 1 dan ISO 55001 (2024) Klausul 5.1.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menganjurkan kerja terencana di spanduk tetapi hanya memuji tim yang lembur tengah malam saat krisis.</p>
@@ -2962,10 +2946,9 @@
 </details>
 
 <details>
-<summary><strong>17.B. Mematahkan Tembok Silo Operasi dan Pemeliharaan</strong></summary>
-
-<h3>17.B. Mematahkan Tembok Silo Operasi dan Pemeliharaan</h3>
-
+<summary><h3>B. Mematahkan Tembok Silo Operasi dan Pemeliharaan</h3></summary>
+<p><strong>Catatan:</strong> Subbab 17.B memeriksa membangun rasa kepemilikan bersama terhadap aset (<em>joint asset ownership</em>).</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Membangun rasa kepemilikan bersama terhadap aset (<em>joint asset ownership</em>).</p>
 
@@ -2989,7 +2972,7 @@
 <p>Penguatan kolaborasi harian lintas departemen.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk ISO 55001 (2024) Klausul 7.4.</p>
+<p>Melanjutkan Subbab 17.A dan menyiapkan dasar menuju Subbab 17.C. Merujuk ISO 55001 (2024) Klausul 7.4.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menyalahkan operasi saat mesin rusak dan menyalahkan pemeliharaan saat target produksi meleset.</p>
@@ -2997,10 +2980,9 @@
 </details>
 
 <details>
-<summary><strong>17.C. Mengatasi Resistansi Karyawan Senior Melalui Pelibatan</strong></summary>
-
-<h3>17.C. Mengatasi Resistansi Karyawan Senior Melalui Pelibatan</h3>
-
+<summary><h3>C. Mengatasi Resistansi Karyawan Senior Melalui Pelibatan</h3></summary>
+<p><strong>Catatan:</strong> Subbab 17.C memeriksa mengubah sikap skeptis 'sudah 20 tahun begini aman saja' menjadi kontribusi pengalaman berharga.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mengubah sikap skeptis 'sudah 20 tahun begini aman saja' menjadi kontribusi pengalaman berharga.</p>
 
@@ -3024,7 +3006,7 @@
 <p>Strategi merangkul dan memanfaatkan kearifan staf senior.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk ISO 55001 (2024) Klausul 7.7.</p>
+<p>Melanjutkan Subbab 17.B dan menyiapkan dasar menuju Subbab 17.D. Merujuk ISO 55001 (2024) Klausul 7.7.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Memaksakan aturan baru dengan nada menggurui kepada teknisi berpengalaman.</p>
@@ -3032,10 +3014,9 @@
 </details>
 
 <details>
-<summary><strong>17.D. Perilaku Kepemimpinan yang Menjaga Momentum (Leader Standard Work)</strong></summary>
-
-<h3>17.D. Perilaku Kepemimpinan yang Menjaga Momentum (Leader Standard Work)</h3>
-
+<summary><h3>D. Perilaku Kepemimpinan yang Menjaga Momentum (Leader Standard Work)</h3></summary>
+<p><strong>Catatan:</strong> Subbab 17.D memeriksa menetapkan rutinitas sederhana mingguan agar manajer tidak hanya semangat pada bulan pertama.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menetapkan rutinitas sederhana mingguan agar manajer tidak hanya semangat pada bulan pertama.</p>
 
@@ -3059,7 +3040,7 @@
 <p>Standar rutinitas kepemimpinan harian/mingguan (<em>Leader Standard Work</em>).</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk ISO 55001 (2024) Klausul 5.1.</p>
+<p>Melanjutkan Subbab 17.C dan menyiapkan dasar menuju Subbab 17.E. Merujuk ISO 55001 (2024) Klausul 5.1.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menghilang dari area bengkel setelah <em>kick-off</em> lalu tiba-tiba marah saat terjadi <em>breakdown</em>.</p>
@@ -3067,10 +3048,9 @@
 </details>
 
 <details>
-<summary><strong>17.E. Survei Kematangan Budaya: Sebelum vs 18 Bulan Kemudian</strong></summary>
-
-<h3>17.E. Survei Kematangan Budaya: Sebelum vs 18 Bulan Kemudian</h3>
-
+<summary><h3>E. Survei Kematangan Budaya: Sebelum vs 18 Bulan Kemudian</h3></summary>
+<p><strong>Catatan:</strong> Subbab 17.E memeriksa mengukur secara kuantitatif perubahan pola pikir dan disiplin kerja seluruh pabrik.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Mengukur secara kuantitatif perubahan pola pikir dan disiplin kerja seluruh pabrik.</p>
 
@@ -3094,20 +3074,23 @@
 <p>Evaluasi dampak budaya secara objektif pasca-transformasi.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk Gulati (2013) Bab 1 dan ISO 55001 (2024) Klausul 9.1.</p>
+<p>Melanjutkan Subbab 17.D dan menyiapkan dasar menuju Subbab 18.A. Merujuk Gulati (2013) Bab 1 dan ISO 55001 (2024) Klausul 9.1.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menganggap budaya sudah permanen tanpa pernah mengukurnya kembali secara berkala.</p>
 
 </details>
 
-<h2>Bab 18: Sintesis Hasil 18 Bulan dan Daftar Periksa Replikasi</h2>
+</details>
 
 <details>
-<summary><strong>18.A. Papan Skor Transformasi Pabrik: Bulan 0 vs Bulan 18</strong></summary>
+<summary><h2>Bab 18: Sintesis Hasil 18 Bulan dan Daftar Periksa Replikasi</h2></summary>
+<p><strong>Catatan:</strong> Bab 18 membedah sintesis hasil 18 bulan dan daftar periksa replikasi dalam 5 subbab terstruktur beserta contoh terhitung dan batas cakupan.</p>
 
-<h3>18.A. Papan Skor Transformasi Pabrik: Bulan 0 vs Bulan 18</h3>
-
+<details>
+<summary><h3>A. Papan Skor Transformasi Pabrik: Bulan 0 vs Bulan 18</h3></summary>
+<p><strong>Catatan:</strong> Subbab 18.A memeriksa merangkum pencapaian menyeluruh seluruh pabrik dalam satu tabel metrik utama yang mudah dibaca.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Merangkum pencapaian menyeluruh seluruh pabrik dalam satu tabel metrik utama yang mudah dibaca.</p>
 
@@ -3133,7 +3116,7 @@
 <p>Ringkasan akhir kinerja kuantitatif transformasi <code>18 bulan</code>.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk ISO 55001 (2024) Klausul 9.1 & 9.3 dan Gulati (2013) Bab 12.</p>
+<p>Melanjutkan Subbab 17.E dan menyiapkan dasar menuju Subbab 18.B. Merujuk ISO 55001 (2024) Klausul 9.1 & 9.3 dan Gulati (2013) Bab 12.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Mengabaikan dokumentasi perbandingan akhir sehingga manajemen sulit melihat besarnya nilai program.</p>
@@ -3141,10 +3124,9 @@
 </details>
 
 <details>
-<summary><strong>18.B. Menjaga Keberlanjutan Agar Pabrik Tidak Kembali Reaktif</strong></summary>
-
-<h3>18.B. Menjaga Keberlanjutan Agar Pabrik Tidak Kembali Reaktif</h3>
-
+<summary><h3>B. Menjaga Keberlanjutan Agar Pabrik Tidak Kembali Reaktif</h3></summary>
+<p><strong>Catatan:</strong> Subbab 18.B memeriksa merancang pengaman sistemik agar pencapaian <code>18 bulan</code> tidak runtuh saat pimpinan berganti.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Merancang pengaman sistemik agar pencapaian <code>18 bulan</code> tidak runtuh saat pimpinan berganti.</p>
 
@@ -3169,7 +3151,7 @@
 <p>Strategi pelembagaan jangka panjang agar hasil permanen.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk ISO 55001 (2024) Klausul 10.1–10.3.</p>
+<p>Melanjutkan Subbab 18.A dan menyiapkan dasar menuju Subbab 18.C. Merujuk ISO 55001 (2024) Klausul 10.1–10.3.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menganggap program selesai total di bulan ke-18 dan membubarkan seluruh pemantauan.</p>
@@ -3177,10 +3159,9 @@
 </details>
 
 <details>
-<summary><strong>18.C. Menggunakan Studi Kasus Ini Sebagai Cetak Biru Pabrik Lain</strong></summary>
-
-<h3>18.C. Menggunakan Studi Kasus Ini Sebagai Cetak Biru Pabrik Lain</h3>
-
+<summary><h3>C. Menggunakan Studi Kasus Ini Sebagai Cetak Biru Pabrik Lain</h3></summary>
+<p><strong>Catatan:</strong> Subbab 18.C memeriksa memetakan apa yang bisa disalin langsung vs apa yang wajib disesuaikan saat mereplikasi ke fasilitas baru.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Memetakan apa yang bisa disalin langsung vs apa yang wajib disesuaikan saat mereplikasi ke fasilitas baru.</p>
 
@@ -3204,7 +3185,7 @@
 <p>Panduan adaptasi studi kasus ke lokasi industri lain.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk SAE JA1011 (1999) Klausul 5.1 dan ISO 55001 (2024).</p>
+<p>Melanjutkan Subbab 18.B dan menyiapkan dasar menuju Subbab 18.D. Merujuk SAE JA1011 (1999) Klausul 5.1 dan ISO 55001 (2024).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menyalin mentah seluruh <em>Job Plan</em> pompa pabrik A ke pabrik B yang memompa fluida kimia berbeda.</p>
@@ -3212,10 +3193,9 @@
 </details>
 
 <details>
-<summary><strong>18.D. Menyatukan Hasil RCM dengan Inovasi Teknologi (IIoT & Analitik)</strong></summary>
-
-<h3>18.D. Menyatukan Hasil RCM dengan Inovasi Teknologi (IIoT & Analitik)</h3>
-
+<summary><h3>D. Menyatukan Hasil RCM dengan Inovasi Teknologi (IIoT & Analitik)</h3></summary>
+<p><strong>Catatan:</strong> Subbab 18.D memeriksa menunjukkan arah masa depan evolusi pabrik dari pemeliharaan proaktif ke prediktif terhubung.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menunjukkan arah masa depan evolusi pabrik dari pemeliharaan proaktif ke prediktif terhubung.</p>
 
@@ -3239,7 +3219,7 @@
 <p>Langkah lanjut modernisasi pemantauan kondisi berbasis <em>IIoT</em>.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk Gulati (2013) Bab 5 dan ISO 55001 (2024) Klausul 10.3.</p>
+<p>Melanjutkan Subbab 18.C dan menyiapkan dasar menuju Subbab 18.E. Merujuk Gulati (2013) Bab 5 dan ISO 55001 (2024) Klausul 10.3.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Membeli sensor mahal di seluruh mesin tanpa pernah menetapkan ambang batas maupun alur tindak lanjut.</p>
@@ -3247,10 +3227,9 @@
 </details>
 
 <details>
-<summary><strong>18.E. Daftar Periksa Akhir: Apakah Pabrik Anda Siap Memulai Pilot RCM?</strong></summary>
-
-<h3>18.E. Daftar Periksa Akhir: Apakah Pabrik Anda Siap Memulai Pilot RCM?</h3>
-
+<summary><h3>E. Daftar Periksa Akhir: Apakah Pabrik Anda Siap Memulai Pilot RCM?</h3></summary>
+<p><strong>Catatan:</strong> Subbab 18.E memeriksa menyediakan alat evaluasi cepat <code>1</code> halaman bagi pembaca yang siap mempraktikkan studi kasus ini.</p>
+<p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Menyediakan alat evaluasi cepat <code>1</code> halaman bagi pembaca yang siap mempraktikkan studi kasus ini.</p>
 
@@ -3276,9 +3255,11 @@
 <p>Daftar periksa penutup kesiapan replikasi studi kasus <em>RCM</em>.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk SAE JA1011 (1999), ISO 55001 (2024), dan Gulati (2013).</p>
+<p>Menutup rangkaian Buku 31 setelah seluruh bahasan sejak Subbab 18.D. Merujuk SAE JA1011 (1999), ISO 55001 (2024), dan Gulati (2013).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Memulai rapat <em>RCM</em> esok pagi tanpa data <em>baseline</em> maupun dukungan manajemen.</p>
+
+</details>
 
 </details>
