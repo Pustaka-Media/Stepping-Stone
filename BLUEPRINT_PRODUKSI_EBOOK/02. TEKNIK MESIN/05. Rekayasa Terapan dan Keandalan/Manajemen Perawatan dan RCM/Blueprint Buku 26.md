@@ -1,6399 +1,1202 @@
 <h1>Perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana</h1>
 
+<p><strong>Bidang:</strong> 02. TEKNIK MESIN<br>
+<strong>Cabang:</strong> 05. Rekayasa Terapan dan Keandalan<br>
+<strong>Rumpun:</strong> Manajemen Perawatan dan RCM<br>
+<strong>Buku:</strong> 26</p>
+
 <h2>Daftar Bab Buku 26</h2>
 
-<p><strong>Batas Cakupan:</strong> Perencanaan dan penjadwalan perawatan: job plan (langkah, waktu, alat, K3, suku cadang); kitting; weekly look-ahead; penugasan tim; backlog management; koordinasi maintenance–operasi–produksi; shutdown mingguan/bulanan; pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan pelaporannya ada di Buku 25 (Rekayasa Terapan dan Keandalan)). TIDAK membahas shutdown dan turnaround plant besar (milik Buku 28 (Rekayasa Terapan dan Keandalan)), tidak membahas manajemen proyek kapital (milik Buku 50 (Rekayasa Terapan dan Keandalan)), dan tidak membahas permit to work K3 detail (milik rumpun K3 dan Ergonomi Industri di cabang ini)</p>
+<p><strong>Batas Cakupan:</strong> Perencanaan dan penjadwalan perawatan: job plan (langkah, waktu, alat, K3, suku cadang); kitting; weekly look-ahead; penugasan tim; backlog management; koordinasi maintenance, operasi, dan produksi; shutdown mingguan/bulanan; pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan pelaporannya ada di Buku 25 Rekayasa Terapan dan Keandalan). <strong>TIDAK</strong> membahas shutdown dan turnaround plant besar (milik Buku 28 Rekayasa Terapan dan Keandalan), tidak membahas manajemen proyek kapital (milik Buku 50 Rekayasa Terapan dan Keandalan), dan tidak membahas permit to work K3 detail (milik rumpun K3 dan Ergonomi Industri di cabang ini).</p>
 
+<p><strong>Rujukan Utama:</strong><br>
+1. Palmer, R. D. (Doc). (2019). <em>Maintenance Planning and Scheduling Handbook</em> (ed. ke-4). McGraw-Hill Education. ISBN 978-1-260-13528-2.<br>
+2. Gulati, R. (2020). <em>Maintenance and Reliability Best Practices</em> (ed. ke-3). Industrial Press. ISBN 978-0-8311-3647-5.</p>
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini; Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini; Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini; Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 1: Fondasi Planning dan Scheduling Perawatan</h2></summary>
+<p><strong>Catatan:</strong> Pemisahan peran perencanaan dan penjadwalan untuk menaikkan Wrench Time.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>A. Wrench Time dan Efisiensi Teknisi</h3></summary>
+  <p><strong>Catatan:</strong> Porsi waktu aktif kerja langsung teknisi di lapangan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam peta dan kedudukan bahasan: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana</li>
-    <li>Pokok hubungan dasar peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; dimensi hitung terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — perawatan intrusif berlebih justru dapat memicu cacat baru. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem RCM mulai dari fungsi, bukan dari komponen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana dengan pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung dampak kenaikan Wrench Time pada kapasitas kru.</p>
+  <h4>Poin bahasan</h4><p>Wrench Time reaktif 25-35% vs terencana 55%; sumber waktu terbuang.</p>
+  <h4>Definisi &amp; notasi</h4><p>WT = (jam aktif / total jam shift) x 100%; N_eff = N_kru x WT.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Ukur waktu tunggu alat dan izin. (2) Alihkan persiapan ke planner. (3) Bandingkan kapasitas efektif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tim 20 teknisi WT 35% setara 7 teknisi; di WT 55% setara 11 teknisi (+57%). Latihan: kapasitas efektif 10 teknisi WT 50% (kunci: 5 teknisi penuh).</p>
+  <h4>Batas Cakupan</h4><p>KPI pelaporan jadwal penuh di Buku 25.</p>
+  <h4>Keterkaitan</h4><p>Membuka Buku 26. Sumber: Palmer (2019), Bab 1.</p>
   </details>
-
   <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>B. Enam Prinsip Planning Doc Palmer</h3></summary>
+  <p><strong>Catatan:</strong> Planner terpisah dari kru, fokus depan, file riwayat, estimasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai peta dalam peta dan kedudukan bahasan: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; kerangka kerja terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: RCM mulai dari fungsi, bukan dari komponen. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: run-to-failure sah untuk mode tanpa konsekuensi serius. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem tujuh pertanyaan Moubray menuntun analisis RCM diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem perawatan intrusif berlebih justru dapat memicu cacat baru dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (run-to-failure sah untuk mode tanpa konsekuensi serius); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menerapkan pemisahan tugas planner dan supervisor.</p>
+  <h4>Poin bahasan</h4><p>Departemen terpisah; fokus masa depan; file aset; estimasi pengalaman; data objektif; ukur kinerja.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio tipikal planner : teknisi = 1 : 20 sampai 1 : 30.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Bentuk peran planner di luar darurat. (2) Fokus 1-2 minggu ke depan. (3) Pakai file aset.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan 25 teknisi mekanik dibutuhkan 1 planner penuh waktu. Latihan: jumlah planner untuk 60 teknisi (kunci: 2-3 planner).</p>
+  <h4>Batas Cakupan</h4><p>Organisasi perusahaan di Manajemen Aset.</p>
+  <h4>Keterkaitan</h4><p>Fondasi Bab 2-12. Sumber: Palmer (2019), Bab 2.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>C. Enam Prinsip Scheduling Doc Palmer</h3></summary>
+  <p><strong>Catatan:</strong> Menjadwalkan 100% jam tersedia dari pekerjaan siap eksekusi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait peta dalam peta dan kedudukan bahasan: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; kerangka kerja terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tujuh pertanyaan Moubray menuntun analisis RCM. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: run-to-failure sah untuk mode tanpa konsekuensi serius. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana dengan pakem perawatan intrusif berlebih justru dapat memicu cacat baru; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mencegah jadwal gagal akibat memaksakan WO belum siap.</p>
+  <h4>Poin bahasan</h4><p>Jadwal dari job plan siap; alokasi 100%; prioritas tegas; mingguan lalu harian.</p>
+  <h4>Definisi &amp; notasi</h4><p>J_tersedia = n_kru x jam_shift x hari - cuti/training.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Hitung jam tersedia aktual. (2) Pilih WO RTS. (3) Isi 100% jam tanpa overload.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kru 8 teknisi x 5 hari x 7 jam = 280 MH tersedia. Latihan: J_tersedia 6 teknisi x 5 hari x 8 jam dikurangi 16 jam (kunci: 224 MH).</p>
+  <h4>Batas Cakupan</h4><p>KPI jadwal ada di Buku 25.</p>
+  <h4>Keterkaitan</h4><p>Dasar penjadwalan Bab 6-8. Sumber: Palmer (2019), Bab 3.</p>
   </details>
-
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>D. Siklus Hidup Work Order CMMS</h3></summary>
+  <p><strong>Catatan:</strong> REQ -> PLAN -> WAIT-MAT -> RTS -> SCH -> COMP -> CLOSE.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan peta dalam peta dan kedudukan bahasan: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; kerangka kerja terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: run-to-failure sah untuk mode tanpa konsekuensi serius. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem tujuh pertanyaan Moubray menuntun analisis RCM diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (run-to-failure sah untuk mode tanpa konsekuensi serius); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mengendalikan permintaan kerja agar tak tercecer.</p>
+  <h4>Poin bahasan</h4><p>Status baku CMMS; penyaringan duplikat; gerbang RTS.</p>
+  <h4>Definisi &amp; notasi</h4><p>Lead time WO = t_eksekusi - t_permintaan (hari).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Saring duplikat. (2) Rencanakan alat/part. (3) Ubah ke RTS jika lengkap.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari 85 WO direncanakan, 68 siap material memberi RTS 80%. Latihan: persen menunggu material (kunci: 20%).</p>
+  <h4>Batas Cakupan</h4><p>Implementasi IT CMMS di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Peta alur kerja Bab 2-10. Sumber: Gulati (2020), Bab 5.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>E. Memisahkan Reaktif dari Terencana</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga planner tidak menjadi pemadam kebakaran harian.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam peta dalam peta dan kedudukan bahasan: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dimensi hitung terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: RCM mulai dari fungsi, bukan dari komponen. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem tujuh pertanyaan Moubray menuntun analisis RCM diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sintesis sementara mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem perawatan intrusif berlebih justru dapat memicu cacat baru dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Melindungi jadwal mingguan dari gangguan mendadak.</p>
+  <h4>Poin bahasan</h4><p>Jalur darurat (kru siaga kecil) vs jalur terencana mingguan.</p>
+  <h4>Definisi &amp; notasi</h4><p>P_plan = (jam_terencana / total_jam) x 100%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tetapkan kriteria darurat sejati. (2) Tugaskan kru kecil siaga. (3) Lindungi sisa kru.</p>
+  <h4>Contoh &amp; latihan</h4><p>1 dari 10 teknisi siaga menjaga 90% kapasitas fokus pada jadwal. Latihan: persen terjaga jika 2 teknisi siaga (kunci: 80%).</p>
+  <h4>Batas Cakupan</h4><p>Tanggap darurat K3 di rumpun K3.</p>
+  <h4>Keterkaitan</h4><p>Menjamin Bab 7 sukses. Sumber: Palmer (2019), Bab 4.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sintesis sementara mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>F. Batas ke Buku 25, 28, dan 50</h3></summary>
+  <p><strong>Catatan:</strong> Pemisahan planning rutin, KPI, TA besar, dan proyek kapital.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai peta dalam peta dan kedudukan bahasan: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; kerangka kerja terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana untuk dipakai pada bab berikutnya, "Studi kasus: perencanaan dan penjadwalan perawatan: job plan (langkah pada sistem nyata". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem run-to-failure sah untuk mode tanpa konsekuensi serius dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memilih buku rujukan tepat sesuai skala kerja.</p>
+  <h4>Poin bahasan</h4><p>Buku 26: rutin & outage <=48 jam; Buku 25: KPI; Buku 28: TA besar; Buku 50: kapital.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ambang praktis: outage pendek <=48 jam vs TA multi-minggu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Nilai durasi dan kontraktor. (2) Rutin di Buku 26. (3) Multi-minggu di Buku 28.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pembersihan HE 16 jam masuk Buku 26; TA 21 hari masuk Buku 28. Latihan: buku pembahas KPI jadwal (kunci: Buku 25).</p>
+  <h4>Batas Cakupan</h4><p>Sesuai Batas Cakupan.</p>
+  <h4>Keterkaitan</h4><p>Kerapian cabang Rekayasa Terapan. Sumber: Palmer (2019), Bab 1.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 2: Studi kasus: perencanaan dan penjadwalan perawatan: job plan (langkah pada sistem nyata</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui pengertian perencanaan dan penjadwalan perawatan: job plan (langkah dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar perencanaan dan penjadwalan perawatan: job plan (langkah; Penerapan perencanaan dan penjadwalan perawatan: job plan (langkah pada kasus nyata; Salah tafsir yang lazim mengenai perencanaan dan penjadwalan perawatan: job plan (langkah. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: perencanaan dan penjadwalan perawatan: job plan (langkah pada sistem nyata sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 2: Menyusun Job Plan Siap Eksekusi</h2></summary>
+<p><strong>Catatan:</strong> Paket kerja lengkap: lingkup, langkah, durasi, alat, part, dan K3.</p>
   <details>
-  <summary><h3>A. Pengertian perencanaan dan penjadwalan perawatan: job plan (langkah dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Anatomi Enam Elemen Job Plan</h3></summary>
+  <p><strong>Catatan:</strong> Elemen wajib agar teknisi bekerja tanpa bertanya ulang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perencanaan dan penjadwalan perawatan: job plan (langkah secara tepat dalam rangkaian studi kasus: perencanaan dan penjadwalan perawatan: job plan (langkah pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan perencanaan dari penjadwalan perawatan: job plan (langkah dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: perencanaan dan penjadwalan perawatan: job plan (langkah pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian perencanaan dalam studi kasus: perencanaan dan penjadwalan perawatan: job plan (langkah pada sistem nyata</li>
-    <li>Pokok penjadwalan perawatan: job plan (langkah pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; dimensi hitung terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perencanaan dan penjadwalan perawatan: job plan (langkah, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: perawatan intrusif berlebih justru dapat memicu cacat baru. Unsur istilah yang menyusunnya (perencanaan; penjadwalan perawatan: job plan (langkah) diurai lebih dulu, sebab kekeliruan pada studi kasus: perencanaan dan penjadwalan perawatan: job plan (langkah pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: run-to-failure sah untuk mode tanpa konsekuensi serius. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perencanaan dan penjadwalan perawatan: job plan (langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perencanaan dan penjadwalan perawatan: job plan (langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: perencanaan dan penjadwalan perawatan: job plan (langkah pada sistem nyata yang memuat perencanaan: diketahui dan ditanyakan ditulis lebih dulu, pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus diterapkan pada perencanaan dan penjadwalan perawatan: job plan (langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perencanaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perencanaan dan penjadwalan perawatan: job plan (langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: perencanaan dan penjadwalan perawatan: job plan (langkah pada sistem nyata. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar perencanaan dan penjadwalan perawatan: job plan (langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, perencanaan dan penjadwalan perawatan: job plan (langkah meletakkan bekal bagi seluruh rangkaian studi kasus: perencanaan dan penjadwalan perawatan: job plan (langkah pada sistem nyata. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar perencanaan dan penjadwalan perawatan: job plan (langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem tujuh pertanyaan Moubray menuntun analisis RCM dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada perencanaan dan penjadwalan perawatan: job plan (langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (run-to-failure sah untuk mode tanpa konsekuensi serius); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menulis job plan ringkas dan akurat.</p>
+  <h4>Poin bahasan</h4><p>Lingkup, keahlian/kru, durasi MH, alat, part, catatan K3.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tulis apa dan target tanpa mengajari dasar mekanik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Survei lapangan. (2) Catat bahaya K3. (3) Lengkapi 6 elemen di CMMS.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ganti seal pompa: 1 mekanik, 4 MH, 1 set seal, kunci 19-24 mm, LOTO katup. Latihan: 3 elemen wajib selain langkah (kunci: alat, part, K3/durasi).</p>
+  <h4>Batas Cakupan</h4><p>Permit to work detail di rumpun K3.</p>
+  <h4>Keterkaitan</h4><p>Inti kerja planner. Sumber: Palmer (2019), Bab 5.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar perencanaan dan penjadwalan perawatan: job plan (langkah</h3></summary>
-
+  <summary><h3>B. Field Scoping (Survei Lapangan)</h3></summary>
+  <p><strong>Catatan:</strong> Melihat langsung aset sebelum menetapkan alat dan durasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perencanaan dan penjadwalan perawatan: job plan (langkah secara tepat dalam rangkaian studi kasus: perencanaan dan penjadwalan perawatan: job plan (langkah pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan perencanaan dari penjadwalan perawatan: job plan (langkah dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: perencanaan dan penjadwalan perawatan: job plan (langkah pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam studi kasus: perencanaan dan penjadwalan perawatan: job plan (langkah pada sistem nyata</li>
-    <li>Pokok hubungan dasar perencanaan pada subbab ini</li>
-    <li>Pokok penjadwalan perawatan: job plan (langkah pada subbab ini</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; dimensi hitung terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perencanaan dan penjadwalan perawatan: job plan (langkah sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: perawatan intrusif berlebih justru dapat memicu cacat baru. Pembaca dikenalkan pada kosakata pokoknya — perencanaan; penjadwalan perawatan: job plan (langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: perencanaan dan penjadwalan perawatan: job plan (langkah pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perencanaan dan penjadwalan perawatan: job plan (langkah diringkas oleh pakem kelompok berikut: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perencanaan dan penjadwalan perawatan: job plan (langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perencanaan dari awal sampai akhir: rumusan soal, penerapan pakem run-to-failure sah untuk mode tanpa konsekuensi serius pada perencanaan dan penjadwalan perawatan: job plan (langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perencanaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perencanaan dan penjadwalan perawatan: job plan (langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: perencanaan dan penjadwalan perawatan: job plan (langkah pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian perencanaan dan penjadwalan perawatan: job plan (langkah dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan perencanaan dan penjadwalan perawatan: job plan (langkah pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian perencanaan dan penjadwalan perawatan: job plan (langkah dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, perencanaan dan penjadwalan perawatan: job plan (langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan perencanaan dan penjadwalan perawatan: job plan (langkah pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perencanaan dan penjadwalan perawatan: job plan (langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada perencanaan dan penjadwalan perawatan: job plan (langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: perencanaan dan penjadwalan perawatan: job plan (langkah pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mencegah kejutan akses sempit atau baut berkarat.</p>
+  <h4>Poin bahasan</h4><p>Foto aset, jarak angkat, katup isolasi, kebutuhan perancah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Target 100% WO korektif non-rutin disurvei sebelum RTS.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Bawa lembar cek ke aset. (2) Ukur baut/pipa. (3) Tentukan alat angkat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Survei 10 menit mendeteksi pompa di tinggi 4 m sehingga perancah disiapkan lebih awal. Latihan: risiko merencanakan dari meja saja (kunci: kurang alat/akses memicu tunda).</p>
+  <h4>Batas Cakupan</h4><p>Foto bukti gagal di Buku 15.</p>
+  <h4>Keterkaitan</h4><p>Pangkas waktu tunggu. Sumber: Palmer (2019), Bab 5.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan perencanaan dan penjadwalan perawatan: job plan (langkah pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Estimasi Jam Kerja (Man-Hours)</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung durasi wajar dari riwayat dan ukuran kru.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perencanaan dan penjadwalan perawatan: job plan (langkah secara tepat dalam rangkaian studi kasus: perencanaan dan penjadwalan perawatan: job plan (langkah pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai perencanaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan perencanaan dalam studi kasus: perencanaan dan penjadwalan perawatan: job plan (langkah pada sistem nyata</li>
-    <li>Pokok penjadwalan perawatan: job plan (langkah pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; dimensi hitung terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perencanaan dan penjadwalan perawatan: job plan (langkah sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: perawatan intrusif berlebih justru dapat memicu cacat baru. Unsur istilah yang menyusunnya (perencanaan; penjadwalan perawatan: job plan (langkah) diurai lebih dulu, sebab kekeliruan pada studi kasus: perencanaan dan penjadwalan perawatan: job plan (langkah pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perencanaan dan penjadwalan perawatan: job plan (langkah diringkas oleh pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perencanaan dan penjadwalan perawatan: job plan (langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perencanaan dari awal sampai akhir: rumusan soal, penerapan pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding pada perencanaan dan penjadwalan perawatan: job plan (langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perencanaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perencanaan dan penjadwalan perawatan: job plan (langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: perencanaan dan penjadwalan perawatan: job plan (langkah pada sistem nyata. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar perencanaan dan penjadwalan perawatan: job plan (langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai perencanaan dan penjadwalan perawatan: job plan (langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar perencanaan dan penjadwalan perawatan: job plan (langkah" sebagai bekal masuk; tanpa bekal itu, perencanaan dan penjadwalan perawatan: job plan (langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai perencanaan dan penjadwalan perawatan: job plan (langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perencanaan dan penjadwalan perawatan: job plan (langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada perencanaan dan penjadwalan perawatan: job plan (langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: perencanaan dan penjadwalan perawatan: job plan (langkah pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem RCM mulai dari fungsi, bukan dari komponen, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Membedakan durasi kalender dari jam-orang.</p>
+  <h4>Poin bahasan</h4><p>Langkah kerja utama, kondisi normal, perbandingan riwayat.</p>
+  <h4>Definisi &amp; notasi</h4><p>MH = n_teknisi x durasi_jam.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Pecah tugas jadi 3-5 langkah. (2) Estimasi tiap langkah. (3) Cocokkan riwayat aset.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dua mekanik x 3,5 jam = 7,0 MH (kalender 3,5 jam). Latihan: MH untuk 3 teknisi x 4 jam (kunci: 12 MH).</p>
+  <h4>Batas Cakupan</h4><p>Kurva-S kapital di Buku 50.</p>
+  <h4>Keterkaitan</h4><p>Dasar beban jadwal Bab 7. Sumber: Palmer (2019), Bab 5.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai perencanaan dan penjadwalan perawatan: job plan (langkah</h3></summary>
-
+  <summary><h3>D. Alat Khusus dan Kapasitas Angkat</h3></summary>
+  <p><strong>Catatan:</strong> Mengidentifikasi kunci torsi, puller, dan chain block sejak awal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perencanaan dan penjadwalan perawatan: job plan (langkah secara tepat dalam rangkaian studi kasus: perencanaan dan penjadwalan perawatan: job plan (langkah pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan perencanaan dari penjadwalan perawatan: job plan (langkah dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: perencanaan dan penjadwalan perawatan: job plan (langkah pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai perencanaan dalam studi kasus: perencanaan dan penjadwalan perawatan: job plan (langkah pada sistem nyata</li>
-    <li>Pokok penjadwalan perawatan: job plan (langkah pada subbab ini</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; kerangka kerja terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perencanaan dan penjadwalan perawatan: job plan (langkah dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — perawatan intrusif berlebih justru dapat memicu cacat baru. Pembaca dikenalkan pada kosakata pokoknya — perencanaan; penjadwalan perawatan: job plan (langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: perencanaan dan penjadwalan perawatan: job plan (langkah pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perencanaan dan penjadwalan perawatan: job plan (langkah bertumpu pada pakem kelompok ini: tujuh pertanyaan Moubray menuntun analisis RCM. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perencanaan dan penjadwalan perawatan: job plan (langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: perencanaan dan penjadwalan perawatan: job plan (langkah pada sistem nyata diambil kasus yang memuat perencanaan, lalu perencanaan dan penjadwalan perawatan: job plan (langkah dikerjakan mengikuti pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perencanaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perencanaan dan penjadwalan perawatan: job plan (langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: perencanaan dan penjadwalan perawatan: job plan (langkah pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan perencanaan dan penjadwalan perawatan: job plan (langkah pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait perencanaan dan penjadwalan perawatan: job plan (langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan perencanaan dan penjadwalan perawatan: job plan (langkah pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, perencanaan dan penjadwalan perawatan: job plan (langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait perencanaan dan penjadwalan perawatan: job plan (langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan studi kasus: perencanaan dan penjadwalan perawatan: job plan (langkah pada sistem nyata dengan pakem RCM mulai dari fungsi, bukan dari komponen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada perencanaan dan penjadwalan perawatan: job plan (langkah, kekeliruan khas pembaca adalah tertukar antara perencanaan dan penjadwalan perawatan: job plan (langkah, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menghindari bolak-balik gudang alat saat bongkar.</p>
+  <h4>Poin bahasan</h4><p>Alat standar vs khusus terkalibrasi dan alat angkat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kapasitas angkat >= 1,25 x beban komponen.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Cek berat komponen. (2) Hitung 1,25 x berat. (3) Reservasi alat sebelum hari H.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor 320 kg butuh chain block min 400 kg (pilih 500 kg). Latihan: kapasitas min beban 800 kg (kunci: 1.000 kg).</p>
+  <h4>Batas Cakupan</h4><p>Sertifikasi crane di K3 Industri.</p>
+  <h4>Keterkaitan</h4><p>Menaikkan Wrench Time. Sumber: Gulati (2020), Bab 5.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait perencanaan dan penjadwalan perawatan: job plan (langkah</h3></summary>
-
+  <summary><h3>E. Pustaka Standard Job Plan (SJP)</h3></summary>
+  <p><strong>Catatan:</strong> Daur ulang template untuk tugas rutin berulang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perencanaan dan penjadwalan perawatan: job plan (langkah secara tepat dalam rangkaian studi kasus: perencanaan dan penjadwalan perawatan: job plan (langkah pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil perencanaan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait perencanaan dalam studi kasus: perencanaan dan penjadwalan perawatan: job plan (langkah pada sistem nyata</li>
-    <li>Pokok penjadwalan perawatan: job plan (langkah pada subbab ini</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; kerangka kerja terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perencanaan dan penjadwalan perawatan: job plan (langkah dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — perawatan intrusif berlebih justru dapat memicu cacat baru. Istilah penyusunnya — perencanaan; penjadwalan perawatan: job plan (langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: perencanaan dan penjadwalan perawatan: job plan (langkah pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perencanaan dan penjadwalan perawatan: job plan (langkah bertumpu pada pakem kelompok ini: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perencanaan dan penjadwalan perawatan: job plan (langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: perencanaan dan penjadwalan perawatan: job plan (langkah pada sistem nyata diambil kasus yang memuat perencanaan, lalu perencanaan dan penjadwalan perawatan: job plan (langkah dikerjakan mengikuti pakem run-to-failure sah untuk mode tanpa konsekuensi serius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perencanaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perencanaan dan penjadwalan perawatan: job plan (langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: perencanaan dan penjadwalan perawatan: job plan (langkah pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai perencanaan dan penjadwalan perawatan: job plan (langkah") dan subbab berikutnya ("Sintesis sementara mengenai perencanaan dan penjadwalan perawatan: job plan (langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai perencanaan dan penjadwalan perawatan: job plan (langkah" sebagai bekal masuk; tanpa bekal itu, perencanaan dan penjadwalan perawatan: job plan (langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai perencanaan dan penjadwalan perawatan: job plan (langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan studi kasus: perencanaan dan penjadwalan perawatan: job plan (langkah pada sistem nyata dengan pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada perencanaan dan penjadwalan perawatan: job plan (langkah, kekeliruan khas pembaca adalah tertukar antara perencanaan dan penjadwalan perawatan: job plan (langkah, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memangkas waktu kerja planner secara drastis.</p>
+  <h4>Poin bahasan</h4><p>Template SJP per jenis aset (pompa, motor, katup).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio reuse = (WO pakai SJP / total WO) x 100%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Pilih 20 tugas tersering. (2) Perbarui dari umpan balik. (3) Simpan di kode aset.</p>
+  <h4>Contoh &amp; latihan</h4><p>40 dari 50 WO pakai SJP = rasio reuse 80%. Latihan: hemat waktu 20 WO jika turun 45 ke 10 menit (kunci: 700 menit / 11,7 jam).</p>
+  <h4>Batas Cakupan</h4><p>Strategi RCM di buku awal rumpun.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 2. Sumber: Palmer (2019), Bab 5.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai perencanaan dan penjadwalan perawatan: job plan (langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perencanaan dan penjadwalan perawatan: job plan (langkah secara tepat dalam rangkaian studi kasus: perencanaan dan penjadwalan perawatan: job plan (langkah pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan perencanaan dari penjadwalan perawatan: job plan (langkah dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: perencanaan dan penjadwalan perawatan: job plan (langkah pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai perencanaan dalam studi kasus: perencanaan dan penjadwalan perawatan: job plan (langkah pada sistem nyata</li>
-    <li>Pokok penjadwalan perawatan: job plan (langkah pada subbab ini</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; kerangka kerja terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perencanaan dan penjadwalan perawatan: job plan (langkah, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: perawatan intrusif berlebih justru dapat memicu cacat baru. Pembaca dikenalkan pada kosakata pokoknya — perencanaan; penjadwalan perawatan: job plan (langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: perencanaan dan penjadwalan perawatan: job plan (langkah pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tujuh pertanyaan Moubray menuntun analisis RCM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perencanaan dan penjadwalan perawatan: job plan (langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perencanaan dan penjadwalan perawatan: job plan (langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: perencanaan dan penjadwalan perawatan: job plan (langkah pada sistem nyata yang memuat perencanaan: diketahui dan ditanyakan ditulis lebih dulu, pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding diterapkan pada perencanaan dan penjadwalan perawatan: job plan (langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perencanaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perencanaan dan penjadwalan perawatan: job plan (langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: perencanaan dan penjadwalan perawatan: job plan (langkah pada sistem nyata. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait perencanaan dan penjadwalan perawatan: job plan (langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait perencanaan dan penjadwalan perawatan: job plan (langkah" sebagai bekal masuk; tanpa bekal itu, perencanaan dan penjadwalan perawatan: job plan (langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: perencanaan dan penjadwalan perawatan: job plan (langkah pada sistem nyata untuk dipakai pada bab berikutnya, "Mekanisme di balik shutdown mingguan/bulanan". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem run-to-failure sah untuk mode tanpa konsekuensi serius dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada perencanaan dan penjadwalan perawatan: job plan (langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tujuh pertanyaan Moubray menuntun analisis RCM); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 3: Mekanisme di balik shutdown mingguan/bulanan</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui besaran penentu dan hubungan dasar shutdown mingguan/bulanan; Mekanisme shutdown mingguan/bulanan langkah demi langkah; Bukti, data, dan contoh pendukung shutdown mingguan/bulanan; Salah tafsir yang lazim mengenai shutdown mingguan/bulanan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik shutdown mingguan/bulanan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 3: Suku Cadang dan Kitting</h2></summary>
+<p><strong>Catatan:</strong> Mengumpulkan seluruh material dalam satu kotak siap ambil.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar shutdown mingguan/bulanan</h3></summary>
-
+  <summary><h3>A. Reservasi Material vs Pembelian</h3></summary>
+  <p><strong>Catatan:</strong> Mengunci stok gudang untuk WO tertentu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shutdown mingguan/bulanan secara tepat dalam rangkaian mekanisme di balik shutdown mingguan/bulanan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok shutdown mingguan/bulanan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam mekanisme di balik shutdown mingguan/bulanan</li>
-    <li>Pokok hubungan dasar shutdown mingguan/bulanan pada subbab ini</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; kerangka kerja terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti shutdown mingguan/bulanan sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: perawatan intrusif berlebih justru dapat memicu cacat baru. Unsur istilah yang menyusunnya (shutdown mingguan/bulanan) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik shutdown mingguan/bulanan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur shutdown mingguan/bulanan diringkas oleh pakem kelompok berikut: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi shutdown mingguan/bulanan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus shutdown mingguan/bulanan dari awal sampai akhir: rumusan soal, penerapan pakem RCM mulai dari fungsi, bukan dari komponen pada shutdown mingguan/bulanan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data shutdown mingguan/bulanan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang shutdown mingguan/bulanan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik shutdown mingguan/bulanan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme shutdown mingguan/bulanan langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, shutdown mingguan/bulanan meletakkan bekal bagi seluruh rangkaian mekanisme di balik shutdown mingguan/bulanan. Ke depan, hasilnya diteruskan ke "Mekanisme shutdown mingguan/bulanan langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem tujuh pertanyaan Moubray menuntun analisis RCM; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil shutdown mingguan/bulanan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada shutdown mingguan/bulanan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik shutdown mingguan/bulanan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mencegah stok hilang diambil kru lain.</p>
+  <h4>Poin bahasan</h4><p>Stok on-hand, terreservasi, dan stok bebas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Stok bebas = on-hand - terreservasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Cek kode part CMMS. (2) Reservasi WO. (3) Terbitkan PR bila kurang.</p>
+  <h4>Contoh &amp; latihan</h4><p>On-hand 6, terreservasi 5 -> bebas 1 unit. Latihan: kurangnya jika WO baru butuh 3 unit (kunci: kurang 2 unit).</p>
+  <h4>Batas Cakupan</h4><p>Optimasi EOQ di Manajemen Aset.</p>
+  <h4>Keterkaitan</h4><p>Syarat wajib RTS. Sumber: Palmer (2019), Bab 8.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme shutdown mingguan/bulanan langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Konsep Kitting dan Staging Area</h3></summary>
+  <p><strong>Catatan:</strong> Mengemas suku cadang WO di wadah berlabel rak tunggu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shutdown mingguan/bulanan secara tepat dalam rangkaian mekanisme di balik shutdown mingguan/bulanan. Pada akhir subbab, pembaca sanggup membedakan shutdown mingguan/bulanan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik shutdown mingguan/bulanan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme shutdown mingguan/bulanan langkah demi langkah dalam mekanisme di balik shutdown mingguan/bulanan</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; kerangka kerja terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti shutdown mingguan/bulanan sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Pembaca dikenalkan pada kosakata pokoknya — shutdown mingguan/bulanan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik shutdown mingguan/bulanan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur shutdown mingguan/bulanan diringkas oleh pakem kelompok berikut: tujuh pertanyaan Moubray menuntun analisis RCM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi shutdown mingguan/bulanan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus shutdown mingguan/bulanan dari awal sampai akhir: rumusan soal, penerapan pakem RCM mulai dari fungsi, bukan dari komponen pada shutdown mingguan/bulanan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data shutdown mingguan/bulanan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang shutdown mingguan/bulanan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik shutdown mingguan/bulanan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar shutdown mingguan/bulanan") dan subbab berikutnya ("Bukti, data, dan contoh pendukung shutdown mingguan/bulanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar shutdown mingguan/bulanan" sebagai bekal masuk; tanpa bekal itu, shutdown mingguan/bulanan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung shutdown mingguan/bulanan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil shutdown mingguan/bulanan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada shutdown mingguan/bulanan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik shutdown mingguan/bulanan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tujuh pertanyaan Moubray menuntun analisis RCM, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menghapus antre teknisi di loket gudang pagi hari.</p>
+  <h4>Poin bahasan</h4><p>Kit = 1 wadah 1 WO; Staging = rak zona tunggu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Target kesiapan kit >= 95% minimal H-2.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Cetak pick-list WO RTS. (2) Kumpulkan item di kotak. (3) Verifikasi fisik.</p>
+  <h4>Contoh &amp; latihan</h4><p>19 dari 20 WO siap H-2 memberi kesiapan 95%. Latihan: persen jika 4 WO kurang gasket (kunci: 80%).</p>
+  <h4>Batas Cakupan</h4><p>Tata letak gudang di Manajemen Aset.</p>
+  <h4>Keterkaitan</h4><p>Pendongkrak WT tercepat. Sumber: Palmer (2019), Bab 8.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung shutdown mingguan/bulanan</h3></summary>
-
+  <summary><h3>C. Kekurangan Part Menit Akhir</h3></summary>
+  <p><strong>Catatan:</strong> Langkah cepat saat item kit cacat atau kurang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shutdown mingguan/bulanan secara tepat dalam rangkaian mekanisme di balik shutdown mingguan/bulanan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil shutdown mingguan/bulanan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam mekanisme di balik shutdown mingguan/bulanan</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung shutdown mingguan/bulanan pada subbab ini</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; dimensi hitung terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti shutdown mingguan/bulanan sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: run-to-failure sah untuk mode tanpa konsekuensi serius. Unsur istilah yang menyusunnya (shutdown mingguan/bulanan) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik shutdown mingguan/bulanan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur shutdown mingguan/bulanan diringkas oleh pakem kelompok berikut: perawatan intrusif berlebih justru dapat memicu cacat baru. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi shutdown mingguan/bulanan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus shutdown mingguan/bulanan dari awal sampai akhir: rumusan soal, penerapan pakem RCM mulai dari fungsi, bukan dari komponen pada shutdown mingguan/bulanan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data shutdown mingguan/bulanan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang shutdown mingguan/bulanan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik shutdown mingguan/bulanan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme shutdown mingguan/bulanan langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai shutdown mingguan/bulanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme shutdown mingguan/bulanan langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, shutdown mingguan/bulanan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai shutdown mingguan/bulanan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem tujuh pertanyaan Moubray menuntun analisis RCM; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil shutdown mingguan/bulanan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Meminimalkan dampak gagal kit pada jadwal.</p>
+  <h4>Poin bahasan</h4><p>Substitusi, beli kilat, atau tukar WO fill-in.</p>
+  <h4>Definisi &amp; notasi</h4><p>Catat selisih stok untuk audit gudang.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Cek part setara. (2) Alihkan ke WO fill-in. (3) Kembalikan WO asal ke WAIT-MAT.</p>
+  <h4>Contoh &amp; latihan</h4><p>Menukar WO pompa ke WO fill-in 4 jam menyelamatkan jam kru. Latihan: fungsi WO fill-in (kunci: isi celah jadwal tertunda).</p>
+  <h4>Batas Cakupan</h4><p>Biaya ekspres di Buku 17.</p>
+  <h4>Keterkaitan</h4><p>Ketangguhan jadwal. Sumber: Gulati (2020), Bab 5.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai shutdown mingguan/bulanan</h3></summary>
-
+  <summary><h3>D. Pengembalian Part Sisa Pasca-Eksekusi</h3></summary>
+  <p><strong>Catatan:</strong> Mengembalikan part baru tak terpakai <= 24 jam.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shutdown mingguan/bulanan secara tepat dalam rangkaian mekanisme di balik shutdown mingguan/bulanan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai shutdown mingguan/bulanan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai shutdown mingguan/bulanan dalam mekanisme di balik shutdown mingguan/bulanan</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; kerangka kerja terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah shutdown mingguan/bulanan, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Pembaca dikenalkan pada kosakata pokoknya — shutdown mingguan/bulanan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik shutdown mingguan/bulanan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tujuh pertanyaan Moubray menuntun analisis RCM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks shutdown mingguan/bulanan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada shutdown mingguan/bulanan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik shutdown mingguan/bulanan yang memuat shutdown mingguan/bulanan: diketahui dan ditanyakan ditulis lebih dulu, pakem run-to-failure sah untuk mode tanpa konsekuensi serius diterapkan pada shutdown mingguan/bulanan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada shutdown mingguan/bulanan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada shutdown mingguan/bulanan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik shutdown mingguan/bulanan. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung shutdown mingguan/bulanan") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam shutdown mingguan/bulanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung shutdown mingguan/bulanan" sebagai bekal masuk; tanpa bekal itu, shutdown mingguan/bulanan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam shutdown mingguan/bulanan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada shutdown mingguan/bulanan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tujuh pertanyaan Moubray menuntun analisis RCM); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mencegah selisih buku stok CMMS.</p>
+  <h4>Poin bahasan</h4><p>Pisahkan part bekas rusak vs baru sisa.</p>
+  <h4>Definisi &amp; notasi</h4><p>Akurasi stok = (cocok fisik / total dicek) x 100%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Kembalikan sisa berlabel WO. (2) Perbarui jumlah aktual CMMS. (3) Arsipkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Mengembalikan 2 gasket mencegah status habis palsu minggu depan. Latihan: risiko lupa retur sisa (kunci: selisih stok dan beli ganda).</p>
+  <h4>Batas Cakupan</h4><p>Retur vendor di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Menutup siklus material. Sumber: Palmer (2019), Bab 8.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam shutdown mingguan/bulanan</h3></summary>
-
+  <summary><h3>E. Audit Kesiapan Kit Sebelum Jadwal Beku</h3></summary>
+  <p><strong>Catatan:</strong> Cek 15 menit memastikan seluruh item lengkap dan layak.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shutdown mingguan/bulanan secara tepat dalam rangkaian mekanisme di balik shutdown mingguan/bulanan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok shutdown mingguan/bulanan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam shutdown mingguan/bulanan dalam mekanisme di balik shutdown mingguan/bulanan</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; kerangka kerja terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: shutdown mingguan/bulanan dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tujuh pertanyaan Moubray menuntun analisis RCM. Unsur istilah yang menyusunnya (shutdown mingguan/bulanan) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik shutdown mingguan/bulanan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada shutdown mingguan/bulanan bertumpu pada pakem kelompok ini: perawatan intrusif berlebih justru dapat memicu cacat baru. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal shutdown mingguan/bulanan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik shutdown mingguan/bulanan diambil kasus yang memuat shutdown mingguan/bulanan, lalu shutdown mingguan/bulanan dikerjakan mengikuti pakem run-to-failure sah untuk mode tanpa konsekuensi serius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data shutdown mingguan/bulanan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga shutdown mingguan/bulanan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik shutdown mingguan/bulanan. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai shutdown mingguan/bulanan") dan subbab berikutnya ("Sintesis sementara mengenai shutdown mingguan/bulanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai shutdown mingguan/bulanan" sebagai bekal masuk; tanpa bekal itu, shutdown mingguan/bulanan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai shutdown mingguan/bulanan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan mekanisme di balik shutdown mingguan/bulanan dengan pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mencegah gagal eksekusi karena 1 O-ring hilang.</p>
+  <h4>Poin bahasan</h4><p>Nomor part, jumlah, kemasan kering, masa simpan karet.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tanda hijau READY pada kotak staging lengkap.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Cocokkan label dengan WO. (2) Cek jumlah fisik. (3) Beri tanda READY.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kurang 1 O-ring Rp 10 rb bisa membuang 3 jam dua teknisi. Latihan: pelaksana utama staging (kunci: petugas gudang + planner).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 3.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat backlog Bab 4. Sumber: Palmer (2019), Bab 8.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai shutdown mingguan/bulanan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shutdown mingguan/bulanan secara tepat dalam rangkaian mekanisme di balik shutdown mingguan/bulanan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok shutdown mingguan/bulanan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai shutdown mingguan/bulanan dalam mekanisme di balik shutdown mingguan/bulanan</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; dimensi hitung terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: shutdown mingguan/bulanan dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Istilah penyusunnya — shutdown mingguan/bulanan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik shutdown mingguan/bulanan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada shutdown mingguan/bulanan bertumpu pada pakem kelompok ini: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal shutdown mingguan/bulanan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik shutdown mingguan/bulanan diambil kasus yang memuat shutdown mingguan/bulanan, lalu shutdown mingguan/bulanan dikerjakan mengikuti pakem RCM mulai dari fungsi, bukan dari komponen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data shutdown mingguan/bulanan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga shutdown mingguan/bulanan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik shutdown mingguan/bulanan. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam shutdown mingguan/bulanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam shutdown mingguan/bulanan" sebagai bekal masuk; tanpa bekal itu, shutdown mingguan/bulanan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik shutdown mingguan/bulanan untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang koordinasi maintenance–operasi–produksi". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan mekanisme di balik shutdown mingguan/bulanan dengan pakem perawatan intrusif berlebih justru dapat memicu cacat baru; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 4: Batas keabsahan uraian tentang koordinasi maintenance–operasi–produksi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui pengertian koordinasi maintenance–operasi–produksi dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung koordinasi maintenance–operasi–produksi; Penerapan koordinasi maintenance–operasi–produksi pada kasus nyata; Salah tafsir yang lazim mengenai koordinasi maintenance–operasi–produksi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang koordinasi maintenance–operasi–produksi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 4: Pengelolaan Backlog Perawatan</h2></summary>
+<p><strong>Catatan:</strong> Mengendalikan antrian pekerjaan siap eksekusi.</p>
   <details>
-  <summary><h3>A. Pengertian koordinasi maintenance–operasi–produksi dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Backlog Sehat (Crew-Weeks)</h3></summary>
+  <p><strong>Catatan:</strong> Ukuran antrian siap kerja dalam minggu kru.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koordinasi maintenance–operasi–produksi secara tepat dalam rangkaian batas keabsahan uraian tentang koordinasi maintenance–operasi–produksi. Pada akhir subbab, pembaca sanggup membedakan koordinasi maintenance–operasi–produksi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang koordinasi maintenance–operasi–produksi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian koordinasi maintenance–operasi–produksi dalam batas keabsahan uraian tentang koordinasi maintenance–operasi–produksi</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; kerangka kerja terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: koordinasi maintenance–operasi–produksi dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tujuh pertanyaan Moubray menuntun analisis RCM. Unsur istilah yang menyusunnya (koordinasi maintenance–operasi–produksi) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang koordinasi maintenance–operasi–produksi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada koordinasi maintenance–operasi–produksi bertumpu pada pakem kelompok ini: RCM mulai dari fungsi, bukan dari komponen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal koordinasi maintenance–operasi–produksi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang koordinasi maintenance–operasi–produksi diambil kasus yang memuat koordinasi maintenance–operasi–produksi, lalu koordinasi maintenance–operasi–produksi dikerjakan mengikuti pakem perawatan intrusif berlebih justru dapat memicu cacat baru sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data koordinasi maintenance–operasi–produksi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga koordinasi maintenance–operasi–produksi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang koordinasi maintenance–operasi–produksi. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung koordinasi maintenance–operasi–produksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, koordinasi maintenance–operasi–produksi meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang koordinasi maintenance–operasi–produksi. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung koordinasi maintenance–operasi–produksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang koordinasi maintenance–operasi–produksi dengan pakem run-to-failure sah untuk mode tanpa konsekuensi serius; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada koordinasi maintenance–operasi–produksi, kekeliruan khas pembaca adalah tertukar antara koordinasi maintenance–operasi–produksi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menilai kecukupan kapasitas tenaga kerja.</p>
+  <h4>Poin bahasan</h4><p>Rentang sehat tipikal 2-4 minggu kerja kru.</p>
+  <h4>Definisi &amp; notasi</h4><p>Backlog (mgg) = total MH RTS / kapasitas mingguan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Jumlahkan MH WO RTS. (2) Bagi kapasitas mingguan. (3) Amati tren bulanan.</p>
+  <h4>Contoh &amp; latihan</h4><p>840 MH RTS / 280 MH per minggu = 3,0 minggu (sehat). Latihan: hitung bila RTS 1.680 MH (kunci: 6,0 mgg).</p>
+  <h4>Batas Cakupan</h4><p>Rekrutmen di HRD.</p>
+  <h4>Keterkaitan</h4><p>Indikator kesehatan planning. Sumber: Palmer (2019), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung koordinasi maintenance–operasi–produksi</h3></summary>
-
+  <summary><h3>B. Backlog Total vs Ready Backlog</h3></summary>
+  <p><strong>Catatan:</strong> Hanya WO RTS yang boleh masuk jadwal mingguan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koordinasi maintenance–operasi–produksi secara tepat dalam rangkaian batas keabsahan uraian tentang koordinasi maintenance–operasi–produksi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok koordinasi maintenance–operasi–produksi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam batas keabsahan uraian tentang koordinasi maintenance–operasi–produksi</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung koordinasi maintenance–operasi–produksi pada subbab ini</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; kerangka kerja terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti koordinasi maintenance–operasi–produksi sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Istilah penyusunnya — koordinasi maintenance–operasi–produksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang koordinasi maintenance–operasi–produksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur koordinasi maintenance–operasi–produksi diringkas oleh pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi koordinasi maintenance–operasi–produksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus koordinasi maintenance–operasi–produksi dari awal sampai akhir: rumusan soal, penerapan pakem tujuh pertanyaan Moubray menuntun analisis RCM pada koordinasi maintenance–operasi–produksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data koordinasi maintenance–operasi–produksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang koordinasi maintenance–operasi–produksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang koordinasi maintenance–operasi–produksi. Ruang subbab sebelumnya ("Pengertian koordinasi maintenance–operasi–produksi dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan koordinasi maintenance–operasi–produksi pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian koordinasi maintenance–operasi–produksi dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, koordinasi maintenance–operasi–produksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan koordinasi maintenance–operasi–produksi pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil koordinasi maintenance–operasi–produksi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada koordinasi maintenance–operasi–produksi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang koordinasi maintenance–operasi–produksi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem RCM mulai dari fungsi, bukan dari komponen, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memisahkan antrian mentah dari antrian siap.</p>
+  <h4>Poin bahasan</h4><p>Total = PLAN+WAIT-MAT+RTS; Ready = RTS saja.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio siap = (MH RTS / MH Total) x 100%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Kelompokkan WO per status. (2) Laporkan terpisah. (3) Pangkas WAIT-MAT.</p>
+  <h4>Contoh &amp; latihan</h4><p>Total 1.200 MH, RTS 720 MH -> rasio siap 60%. Latihan: basis penyusunan jadwal (kunci: Ready Backlog/RTS).</p>
+  <h4>Batas Cakupan</h4><p>KPI pelaporan di Buku 25.</p>
+  <h4>Keterkaitan</h4><p>Kredibilitas jadwal. Sumber: Gulati (2020), Bab 5.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan koordinasi maintenance–operasi–produksi pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Backlog Scrubbing</h3></summary>
+  <p><strong>Catatan:</strong> Menyingkirkan WO ganda atau aset pensiun.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koordinasi maintenance–operasi–produksi secara tepat dalam rangkaian batas keabsahan uraian tentang koordinasi maintenance–operasi–produksi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil koordinasi maintenance–operasi–produksi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan koordinasi maintenance–operasi–produksi pada kasus nyata dalam batas keabsahan uraian tentang koordinasi maintenance–operasi–produksi</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; kerangka kerja terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah koordinasi maintenance–operasi–produksi, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Unsur istilah yang menyusunnya (koordinasi maintenance–operasi–produksi) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang koordinasi maintenance–operasi–produksi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tujuh pertanyaan Moubray menuntun analisis RCM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks koordinasi maintenance–operasi–produksi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada koordinasi maintenance–operasi–produksi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang koordinasi maintenance–operasi–produksi yang memuat koordinasi maintenance–operasi–produksi: diketahui dan ditanyakan ditulis lebih dulu, pakem perawatan intrusif berlebih justru dapat memicu cacat baru diterapkan pada koordinasi maintenance–operasi–produksi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada koordinasi maintenance–operasi–produksi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada koordinasi maintenance–operasi–produksi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang koordinasi maintenance–operasi–produksi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung koordinasi maintenance–operasi–produksi") dan subbab berikutnya ("Salah tafsir yang lazim mengenai koordinasi maintenance–operasi–produksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung koordinasi maintenance–operasi–produksi" sebagai bekal masuk; tanpa bekal itu, koordinasi maintenance–operasi–produksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai koordinasi maintenance–operasi–produksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada koordinasi maintenance–operasi–produksi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tujuh pertanyaan Moubray menuntun analisis RCM); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menjaga daftar antrian akurat.</p>
+  <h4>Poin bahasan</h4><p>WO umur >90-180 hari wajib ditinjau ulang.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tingkat bersih = (batal/tutup / ditinjau) x 100%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Ekspor WO tua. (2) Tinjau bersama operasi. (3) Tutup duplikat.</p>
+  <h4>Contoh &amp; latihan</h4><p>24 dari 80 WO tua ditutup karena ganda (30%). Latihan: frekuensi wajar scrubbing (kunci: bulanan/kuartalan).</p>
+  <h4>Batas Cakupan</h4><p>Audit IT penuh di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Mencegah antrian semu. Sumber: Palmer (2019), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai koordinasi maintenance–operasi–produksi</h3></summary>
-
+  <summary><h3>D. Prioritas Backlog Berbasis Risiko</h3></summary>
+  <p><strong>Catatan:</strong> Urutan kerja adil menurut kekritisan aset.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koordinasi maintenance–operasi–produksi secara tepat dalam rangkaian batas keabsahan uraian tentang koordinasi maintenance–operasi–produksi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok koordinasi maintenance–operasi–produksi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai koordinasi maintenance–operasi–produksi dalam batas keabsahan uraian tentang koordinasi maintenance–operasi–produksi</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; dimensi hitung terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: koordinasi maintenance–operasi–produksi dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tujuh pertanyaan Moubray menuntun analisis RCM. Pembaca dikenalkan pada kosakata pokoknya — koordinasi maintenance–operasi–produksi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang koordinasi maintenance–operasi–produksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada koordinasi maintenance–operasi–produksi bertumpu pada pakem kelompok ini: RCM mulai dari fungsi, bukan dari komponen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal koordinasi maintenance–operasi–produksi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang koordinasi maintenance–operasi–produksi diambil kasus yang memuat koordinasi maintenance–operasi–produksi, lalu koordinasi maintenance–operasi–produksi dikerjakan mengikuti pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data koordinasi maintenance–operasi–produksi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga koordinasi maintenance–operasi–produksi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang koordinasi maintenance–operasi–produksi. Ruang subbab sebelumnya ("Penerapan koordinasi maintenance–operasi–produksi pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang koordinasi maintenance–operasi–produksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan koordinasi maintenance–operasi–produksi pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, koordinasi maintenance–operasi–produksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang koordinasi maintenance–operasi–produksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang koordinasi maintenance–operasi–produksi dengan pakem run-to-failure sah untuk mode tanpa konsekuensi serius; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada koordinasi maintenance–operasi–produksi, kekeliruan khas pembaca adalah tertukar antara koordinasi maintenance–operasi–produksi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menghindari prioritas subjektif.</p>
+  <h4>Poin bahasan</h4><p>Prioritas = Kekritisan Aset x Urgensi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Skala: P1 Darurat, P2 Tinggi, P3 Normal, P4 Fill-in.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Cek kekritisan aset. (2) Nilai urgensi. (3) Urutkan daftar RTS.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pompa bottleneck skor 20 masuk P2; pompa standby skor 6 masuk P3. Latihan: pemberi izin naik prioritas darurat (kunci: manajer produksi/perawatan).</p>
+  <h4>Batas Cakupan</h4><p>Risiko rupiah di Buku 17.</p>
+  <h4>Keterkaitan</h4><p>Objektivitas antrian. Sumber: Gulati (2020), Bab 5.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang koordinasi maintenance–operasi–produksi</h3></summary>
-
+  <summary><h3>E. Mengatasi Backlog Kelebihan Beban</h3></summary>
+  <p><strong>Catatan:</strong> Opsi saat RTS melampaui 6 minggu kerja kru.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koordinasi maintenance–operasi–produksi secara tepat dalam rangkaian batas keabsahan uraian tentang koordinasi maintenance–operasi–produksi. Pada akhir subbab, pembaca sanggup membedakan koordinasi maintenance–operasi–produksi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang koordinasi maintenance–operasi–produksi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang koordinasi maintenance–operasi–produksi dalam batas keabsahan uraian tentang koordinasi maintenance–operasi–produksi</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; kerangka kerja terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti koordinasi maintenance–operasi–produksi sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: run-to-failure sah untuk mode tanpa konsekuensi serius. Pembaca dikenalkan pada kosakata pokoknya — koordinasi maintenance–operasi–produksi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang koordinasi maintenance–operasi–produksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur koordinasi maintenance–operasi–produksi diringkas oleh pakem kelompok berikut: tujuh pertanyaan Moubray menuntun analisis RCM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi koordinasi maintenance–operasi–produksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus koordinasi maintenance–operasi–produksi dari awal sampai akhir: rumusan soal, penerapan pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding pada koordinasi maintenance–operasi–produksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data koordinasi maintenance–operasi–produksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang koordinasi maintenance–operasi–produksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang koordinasi maintenance–operasi–produksi. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai koordinasi maintenance–operasi–produksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai koordinasi maintenance–operasi–produksi" sebagai bekal masuk; tanpa bekal itu, koordinasi maintenance–operasi–produksi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang koordinasi maintenance–operasi–produksi untuk dipakai pada bab berikutnya, "Mekanisme di balik backlog management". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil koordinasi maintenance–operasi–produksi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada koordinasi maintenance–operasi–produksi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang koordinasi maintenance–operasi–produksi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tujuh pertanyaan Moubray menuntun analisis RCM, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memilih lembur, kontraktor, atau eliminasi.</p>
+  <h4>Poin bahasan</h4><p>Lembur terbatas, kontrak non-inti, tunda kosmetik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bandingkan biaya/jam lembur vs kontraktor.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Pisahkan prioritas rendah. (2) Kontrakkan puncak beban. (3) Cek kapasitas bila >3 bulan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Lembur 70 MH/mgg selama 4 minggu memangkas 280 MH kelebihan. Latihan: batas bawah backlog sehat (kunci: 2 minggu).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 4.</p>
+  <h4>Keterkaitan</h4><p>Jembatan look-ahead Bab 5. Sumber: Palmer (2019), Bab 6.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 5: Mekanisme di balik backlog management</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui pengertian backlog management dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar backlog management; Mekanisme backlog management langkah demi langkah; Penerapan backlog management pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik backlog management sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 5: Weekly Look-Ahead dan Koordinasi</h2></summary>
+<p><strong>Catatan:</strong> Menyelaraskan perawatan dengan rencana produksi 1-2 minggu ke depan.</p>
   <details>
-  <summary><h3>A. Pengertian backlog management dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Rolling 2-Week Look-Ahead</h3></summary>
+  <p><strong>Catatan:</strong> Melihat kebutuhan pembebasan mesin sebelum kunci jadwal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan backlog management secara tepat dalam rangkaian mekanisme di balik backlog management. Pada akhir subbab, pembaca sanggup membedakan backlog management dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik backlog management.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian backlog management dalam mekanisme di balik backlog management</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; kerangka kerja terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti backlog management sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Istilah penyusunnya — backlog management — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik backlog management. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur backlog management diringkas oleh pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi backlog management pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus backlog management dari awal sampai akhir: rumusan soal, penerapan pakem run-to-failure sah untuk mode tanpa konsekuensi serius pada backlog management, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data backlog management yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang backlog management dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik backlog management. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar backlog management") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, backlog management meletakkan bekal bagi seluruh rangkaian mekanisme di balik backlog management. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar backlog management", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil backlog management sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memberi waktu cukup bagi operasi.</p>
+  <h4>Poin bahasan</h4><p>W+1 (frozen) dan W+2 (tentatif).</p>
+  <h4>Definisi &amp; notasi</h4><p>Schedule freeze umumnya Kamis siang untuk W+1.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Kirim draf Selasa. (2) Bahas konflik Rabu. (3) Bekukan Kamis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pembekuan Kamis memberi Jumat penuh untuk persiapan isolasi. Latihan: hari ideal schedule freeze W+1 (kunci: Kamis).</p>
+  <h4>Batas Cakupan</h4><p>Perencanaan produksi di Teknik Industri.</p>
+  <h4>Keterkaitan</h4><p>Hindari bentrok mendadak. Sumber: Palmer (2019), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar backlog management</h3></summary>
-
+  <summary><h3>B. Rapat Penjadwalan Mingguan</h3></summary>
+  <p><strong>Catatan:</strong> Rapat fokus 30-45 menit menyetujui jadwal W+1.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan backlog management secara tepat dalam rangkaian mekanisme di balik backlog management. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil backlog management dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam mekanisme di balik backlog management</li>
-    <li>Pokok hubungan dasar backlog management pada subbab ini</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; kerangka kerja terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: backlog management dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tujuh pertanyaan Moubray menuntun analisis RCM. Pembaca dikenalkan pada kosakata pokoknya — backlog management — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik backlog management, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada backlog management bertumpu pada pakem kelompok ini: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal backlog management dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik backlog management diambil kasus yang memuat backlog management, lalu backlog management dikerjakan mengikuti pakem RCM mulai dari fungsi, bukan dari komponen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data backlog management dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga backlog management harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik backlog management. Ruang subbab sebelumnya ("Pengertian backlog management dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme backlog management langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian backlog management dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, backlog management kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme backlog management langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan mekanisme di balik backlog management dengan pakem perawatan intrusif berlebih justru dapat memicu cacat baru; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada backlog management, kekeliruan khas pembaca adalah tertukar antara backlog management dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Komitmen bersama perawatan, operasi, produksi.</p>
+  <h4>Poin bahasan</h4><p>Draf siap dibaca sebelum masuk ruang rapat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Durasi target <= 45 menit.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Cek kepatuhan lalu (5 mnt). (2) Cek kit (10 mnt). (3) Sepakati window (20 mnt). (4) Komitmen (5 mnt).</p>
+  <h4>Contoh &amp; latihan</h4><p>Agenda ketat memangkas rapat 2 jam jadi 35 menit. Latihan: syarat WO masuk rapat (kunci: sudah direncanakan & RTS).</p>
+  <h4>Batas Cakupan</h4><p>Pelaporan KPI rinci di Buku 25.</p>
+  <h4>Keterkaitan</h4><p>Jantung koordinasi pabrik. Sumber: Palmer (2019), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>C. Mekanisme backlog management langkah demi langkah</h3></summary>
-
+  <summary><h3>C. Jendela Operasi (Production Windows)</h3></summary>
+  <p><strong>Catatan:</strong> Menyelaraskan WO ke changeover atau akhir pekan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan backlog management secara tepat dalam rangkaian mekanisme di balik backlog management. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok backlog management tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme backlog management langkah demi langkah dalam mekanisme di balik backlog management</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dimensi hitung terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah backlog management, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Istilah penyusunnya — backlog management — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik backlog management. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tujuh pertanyaan Moubray menuntun analisis RCM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks backlog management.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada backlog management, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik backlog management yang memuat backlog management: diketahui dan ditanyakan ditulis lebih dulu, pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus diterapkan pada backlog management baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada backlog management diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada backlog management, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik backlog management. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar backlog management") dan subbab berikutnya ("Penerapan backlog management pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar backlog management" sebagai bekal masuk; tanpa bekal itu, backlog management kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan backlog management pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem perawatan intrusif berlebih justru dapat memicu cacat baru dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada backlog management ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tujuh pertanyaan Moubray menuntun analisis RCM); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Meminimalkan gangguan target produksi.</p>
+  <h4>Poin bahasan</h4><p>Window changeover, ganti shift, atau libur.</p>
+  <h4>Definisi &amp; notasi</h4><p>t_window >= durasi_WO + t_isolasi + t_startup.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Ambil jadwal changeover. (2) Cocokkan durasi total. (3) Tambah margin 15%.</p>
+  <h4>Contoh &amp; latihan</h4><p>WO 5 j + isolasi 0,5 j + startup 0,5 j -> 6,0 j (6,9 j dengan 15%). Latihan: tanpa margin untuk 3+0,5+0,5 j (kunci: 4,0 jam).</p>
+  <h4>Batas Cakupan</h4><p>TA besar ada di Buku 28.</p>
+  <h4>Keterkaitan</h4><p>Optimalisasi henti terencana. Sumber: Gulati (2020), Bab 5.</p>
   </details>
-
   <details>
-  <summary><h3>D. Penerapan backlog management pada kasus nyata</h3></summary>
-
+  <summary><h3>D. Aturan Break-In Pascabeku</h3></summary>
+  <p><strong>Catatan:</strong> Menyaring tambahan kerja yang mencoba masuk W+1.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan backlog management secara tepat dalam rangkaian mekanisme di balik backlog management. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok backlog management tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan backlog management pada kasus nyata dalam mekanisme di balik backlog management</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; dimensi hitung terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti backlog management sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Unsur istilah yang menyusunnya (backlog management) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik backlog management umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur backlog management diringkas oleh pakem kelompok berikut: perawatan intrusif berlebih justru dapat memicu cacat baru. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi backlog management pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus backlog management dari awal sampai akhir: rumusan soal, penerapan pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding pada backlog management, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data backlog management yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang backlog management dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik backlog management dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme backlog management langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai backlog management") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme backlog management langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, backlog management kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai backlog management", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil backlog management sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada backlog management rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik backlog management. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem perawatan intrusif berlebih justru dapat memicu cacat baru, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Melindungi jadwal mingguan dari runtuh.</p>
+  <h4>Poin bahasan</h4><p>Hanya darurat K3, lingkungan, atau henti lini kritis.</p>
+  <h4>Definisi &amp; notasi</h4><p>Otorisasi butuh izin manajer perawatan dan produksi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Uji kriteria darurat. (2) Geser WO bawah keluar jadwal. (3) Catat alasan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tukar 1 WO 6 j dengan break-in 6 j menjaga beban tetap seimbang. Latihan: risiko break-in tanpa geser WO lain (kunci: overload dan gagal jadwal).</p>
+  <h4>Batas Cakupan</h4><p>Persentase break-in di Buku 25.</p>
+  <h4>Keterkaitan</h4><p>Wibawa jadwal mingguan. Sumber: Palmer (2019), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai backlog management</h3></summary>
-
+  <summary><h3>E. Distribusi Jadwal Final W+1</h3></summary>
+  <p><strong>Catatan:</strong> Satu lembar jadwal mudah dibaca kru dan operator.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan backlog management secara tepat dalam rangkaian mekanisme di balik backlog management. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai backlog management — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai backlog management dalam mekanisme di balik backlog management</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; dimensi hitung terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti backlog management sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: perawatan intrusif berlebih justru dapat memicu cacat baru. Unsur istilah yang menyusunnya (backlog management) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik backlog management umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur backlog management diringkas oleh pakem kelompok berikut: run-to-failure sah untuk mode tanpa konsekuensi serius. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi backlog management pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus backlog management dari awal sampai akhir: rumusan soal, penerapan pakem RCM mulai dari fungsi, bukan dari komponen pada backlog management, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data backlog management yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang backlog management dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik backlog management dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan backlog management pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang backlog management") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan backlog management pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, backlog management kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang backlog management", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil backlog management sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada backlog management rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik backlog management. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem run-to-failure sah untuk mode tanpa konsekuensi serius, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Semua pihak tahu mesin, waktu, dan kru.</p>
+  <h4>Poin bahasan</h4><p>Nomor WO, aset, hari/jam, durasi, kru, tanda kit.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tempel di ruang perawatan dan kontrol operasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Terbitkan status APPROVED. (2) Tandai butuh isolasi. (3) Cantumkan WO fill-in.</p>
+  <h4>Contoh &amp; latihan</h4><p>Papan visual berwarna mencegah operator menyalakan mesin yang dirawat. Latihan: isi utama lembar jadwal (kunci: WO, aset, waktu/durasi, kru).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 5.</p>
+  <h4>Keterkaitan</h4><p>Transisi penugasan tim Bab 6. Sumber: Palmer (2019), Bab 6.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang backlog management</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan backlog management secara tepat dalam rangkaian mekanisme di balik backlog management. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil backlog management dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang backlog management dalam mekanisme di balik backlog management</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; dimensi hitung terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah backlog management, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: perawatan intrusif berlebih justru dapat memicu cacat baru. Unsur istilah yang menyusunnya (backlog management) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik backlog management umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks backlog management.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada backlog management, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik backlog management yang memuat backlog management: diketahui dan ditanyakan ditulis lebih dulu, pakem RCM mulai dari fungsi, bukan dari komponen diterapkan pada backlog management baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada backlog management diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada backlog management, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik backlog management dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai backlog management") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam backlog management") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai backlog management" sebagai bekal masuk; tanpa bekal itu, backlog management kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam backlog management", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam backlog management</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan backlog management secara tepat dalam rangkaian mekanisme di balik backlog management. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok backlog management tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam backlog management dalam mekanisme di balik backlog management</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; kerangka kerja terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: backlog management dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — run-to-failure sah untuk mode tanpa konsekuensi serius. Pembaca dikenalkan pada kosakata pokoknya — backlog management — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik backlog management, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada backlog management bertumpu pada pakem kelompok ini: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal backlog management dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik backlog management diambil kasus yang memuat backlog management, lalu backlog management dikerjakan mengikuti pakem RCM mulai dari fungsi, bukan dari komponen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data backlog management dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga backlog management harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik backlog management dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang backlog management") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang backlog management" sebagai bekal masuk; tanpa bekal itu, backlog management kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik backlog management untuk dipakai pada bab berikutnya, "Pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan mekanisme di balik backlog management dengan pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 6: Pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui bukti, data, dan contoh pendukung pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan; Batas keabsahan dan kegagalan model pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan; Pertanyaan terbuka terkait pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan; Sejarah singkat pemahaman tentang pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 6: Penugasan Tim dan Jadwal Harian</h2></summary>
+<p><strong>Catatan:</strong> Memecah jadwal mingguan jadi penugasan teknisi harian.</p>
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan</h3></summary>
-
+  <summary><h3>A. Tugas Supervisor Harian</h3></summary>
+  <p><strong>Catatan:</strong> Menyesuaikan jadwal ke kehadiran aktual hari itu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan secara tepat dalam rangkaian pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan. Pada akhir subbab, pembaca sanggup membedakan pengelolaan backlog dari eksekusi jadwal (KPI jadwal dan dan memilih pendekatan yang tepat untuk masing-masing di dalam pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung pengelolaan backlog pada subbab ini</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; dimensi hitung terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Istilah penyusunnya — pengelolaan backlog; eksekusi jadwal (KPI jadwal dan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tujuh pertanyaan Moubray menuntun analisis RCM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan yang memuat pengelolaan backlog: diketahui dan ditanyakan ditulis lebih dulu, pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding diterapkan pada pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengelolaan backlog diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan meletakkan bekal bagi seluruh rangkaian pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem perawatan intrusif berlebih justru dapat memicu cacat baru dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Satu shift penuh tugas siap untuk tiap teknisi.</p>
+  <h4>Poin bahasan</h4><p>Planner: mingguan; Supervisor: nama teknisi harian.</p>
+  <h4>Definisi &amp; notasi</h4><p>Target alokasi 100% jam tersedia hadir.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Cek kehadiran pagi. (2) Pasangkan keahlian dan WO. (3) Bagikan paket + kit.</p>
+  <h4>Contoh &amp; latihan</h4><p>8 teknisi x 7 jam = 56 MH dibagi penuh termasuk fill-in. Latihan: penentu nama teknisi per WO (kunci: supervisor eksekusi).</p>
+  <h4>Batas Cakupan</h4><p>Penilaian SDM di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Pemisahan peran inti. Sumber: Palmer (2019), Bab 7.</p>
   </details>
-
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan</h3></summary>
-
+  <summary><h3>B. Koordinasi Multi-Disiplin</h3></summary>
+  <p><strong>Catatan:</strong> Urutan serah terima mekanik, listrik, dan instrumen.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan secara tepat dalam rangkaian pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengelolaan backlog tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan</li>
-    <li>Pokok kegagalan model pengelolaan backlog pada subbab ini</li>
-    <li>Pokok eksekusi jadwal (KPI jadwal dan pada subbab ini</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; kerangka kerja terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Istilah penyusunnya — pengelolaan backlog; eksekusi jadwal (KPI jadwal dan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan diringkas oleh pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengelolaan backlog dari awal sampai akhir: rumusan soal, penerapan pakem perawatan intrusif berlebih justru dapat memicu cacat baru pada pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengelolaan backlog yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan") dan subbab berikutnya ("Pertanyaan terbuka terkait pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan" sebagai bekal masuk; tanpa bekal itu, pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mencegah kru saling menunggu lama.</p>
+  <h4>Poin bahasan</h4><p>Listrik isolasi -> Mekanik kerja -> Listrik uji -> Operasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tunda start disiplin kedua sesuai estimasi pertama.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tandai ketergantungan job plan. (2) Tetapkan jam handoff. (3) Pantau tengah shift.</p>
+  <h4>Contoh &amp; latihan</h4><p>Listrik 08.00-08.45, mekanik mulai 08.45 menghemat tunggu. Latihan: akibat mulai serentak 08.00 (kunci: mekanik menganggur).</p>
+  <h4>Batas Cakupan</h4><p>Koordinasi TA besar di Buku 28.</p>
+  <h4>Keterkaitan</h4><p>Hemat waktu antar disiplin. Sumber: Palmer (2019), Bab 7.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan</h3></summary>
-
+  <summary><h3>C. Briefing Pagi Lima Menit</h3></summary>
+  <p><strong>Catatan:</strong> Memulai shift fokus, aman, dan jelas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan secara tepat dalam rangkaian pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengelolaan backlog dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait pengelolaan backlog dalam pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan</li>
-    <li>Pokok eksekusi jadwal (KPI jadwal dan pada subbab ini</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; kerangka kerja terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — perawatan intrusif berlebih justru dapat memicu cacat baru. Pembaca dikenalkan pada kosakata pokoknya — pengelolaan backlog; eksekusi jadwal (KPI jadwal dan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan bertumpu pada pakem kelompok ini: RCM mulai dari fungsi, bukan dari komponen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan diambil kasus yang memuat pengelolaan backlog, lalu pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan dikerjakan mengikuti pakem tujuh pertanyaan Moubray menuntun analisis RCM sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengelolaan backlog dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan" sebagai bekal masuk; tanpa bekal itu, pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan dengan pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Komunikasi prioritas, K3, dan lokasi kit.</p>
+  <h4>Poin bahasan</h4><p>Jadwal, bahaya LOTO, paket WO, tanya singkat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Durasi <= 10 menit sebelum berangkat.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Sorot 1 poin K3. (2) Konfirmasi izin operasi. (3) Ambil kit staging.</p>
+  <h4>Contoh &amp; latihan</h4><p>Briefing singkat membuat teknisi berangkat 07.15 bukan 07.45. Latihan: konfirmasi utama selain K3 (kunci: izin operasi & kit).</p>
+  <h4>Batas Cakupan</h4><p>Permit K3 di K3 Industri.</p>
+  <h4>Keterkaitan</h4><p>Disiplin pembuka shift. Sumber: Gulati (2020), Bab 5.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan</h3></summary>
-
+  <summary><h3>D. Perubahan Mendadak Tengah Shift</h3></summary>
+  <p><strong>Catatan:</strong> Keputusan cepat saat sakit atau temuan parah.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan secara tepat dalam rangkaian pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengelolaan backlog dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang pengelolaan backlog dalam pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan</li>
-    <li>Pokok eksekusi jadwal (KPI jadwal dan pada subbab ini</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; kerangka kerja terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: run-to-failure sah untuk mode tanpa konsekuensi serius. Istilah penyusunnya — pengelolaan backlog; eksekusi jadwal (KPI jadwal dan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan diringkas oleh pakem kelompok berikut: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengelolaan backlog dari awal sampai akhir: rumusan soal, penerapan pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding pada pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengelolaan backlog yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan" sebagai bekal masuk; tanpa bekal itu, pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem tujuh pertanyaan Moubray menuntun analisis RCM; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menjaga momentum kerja hari itu.</p>
+  <h4>Poin bahasan</h4><p>Geser WO rendah; terbitkan WO baru untuk temuan berat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Catat kendala waktu nyata di lembar eksekusi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Nilai urgensi temuan. (2) Eskalasi jika kritis. (3) Perbarui papan harian.</p>
+  <h4>Contoh &amp; latihan</h4><p>Poros aus tak terduga diterbitkan sebagai WO terencana baru. Latihan: manfaat WO baru untuk temuan (kunci: riwayat & plan tetap akurat).</p>
+  <h4>Batas Cakupan</h4><p>Menjaga kerapian CMMS.</p>
+  <h4>Keterkaitan</h4><p>Keluwesan harian. Sumber: Palmer (2019), Bab 7.</p>
   </details>
-
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan</h3></summary>
-
+  <summary><h3>E. Penutupan Shift dan Umpan Balik</h3></summary>
+  <p><strong>Catatan:</strong> Lima menit akhir shift catat jam aktual untuk planner.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan secara tepat dalam rangkaian pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengelolaan backlog dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan pengelolaan backlog dalam pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan</li>
-    <li>Pokok eksekusi jadwal (KPI jadwal dan pada subbab ini</li>
-    <li>Kerangka: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; kerangka kerja terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Istilah penyusunnya — pengelolaan backlog; eksekusi jadwal (KPI jadwal dan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan diringkas oleh pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengelolaan backlog dari awal sampai akhir: rumusan soal, penerapan pakem perawatan intrusif berlebih justru dapat memicu cacat baru pada pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengelolaan backlog yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan" sebagai bekal masuk; tanpa bekal itu, pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem RCM mulai dari fungsi, bukan dari komponen, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Meningkatkan akurasi estimasi SJP ke depan.</p>
+  <h4>Poin bahasan</h4><p>Jam aktual, part terpakai, kendala, saran.</p>
+  <h4>Definisi &amp; notasi</h4><p>Target >= 90% WO selesai berumpan balik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tulis jam aktual. (2) Catat saran. (3) Masukkan kotak umpan balik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Catatan baut korosi +1 jam dipakai memperbarui SJP. Latihan: penerima utama umpan balik (kunci: planner).</p>
+  <h4>Batas Cakupan</h4><p>Menutup siklus harian.</p>
+  <h4>Keterkaitan</h4><p>Belajar berkelanjutan. Sumber: Palmer (2019), Bab 7.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan secara tepat dalam rangkaian pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengelolaan backlog tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam pengelolaan backlog dalam pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan</li>
-    <li>Pokok eksekusi jadwal (KPI jadwal dan pada subbab ini</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; kerangka kerja terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Unsur istilah yang menyusunnya (pengelolaan backlog; eksekusi jadwal (KPI jadwal dan) diurai lebih dulu, sebab kekeliruan pada pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan bertumpu pada pakem kelompok ini: RCM mulai dari fungsi, bukan dari komponen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan diambil kasus yang memuat pengelolaan backlog, lalu pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan dikerjakan mengikuti pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengelolaan backlog dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan" sebagai bekal masuk; tanpa bekal itu, pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan dengan pakem run-to-failure sah untuk mode tanpa konsekuensi serius; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 7: Contoh penerapan gagasan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui besaran penentu dan hubungan dasar pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan; Mekanisme pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan langkah demi langkah; Bukti, data, dan contoh pendukung pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan; Salah tafsir yang lazim mengenai pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 7: Koordinasi Maintenance, Operasi, dan Produksi</h2></summary>
+<p><strong>Catatan:</strong> Menyelaraskan tiga fungsi agar serah terima mulus.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan</h3></summary>
-
+  <summary><h3>A. Peran Gatekeeper Permintaan</h3></summary>
+  <p><strong>Catatan:</strong> Satu pintu permintaan operasi ke perawatan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan secara tepat dalam rangkaian contoh penerapan gagasan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengelolaan backlog tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan</li>
-    <li>Pokok hubungan dasar pengelolaan backlog pada subbab ini</li>
-    <li>Pokok eksekusi jadwal (KPI jadwal dan pada subbab ini</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; dimensi hitung terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Unsur istilah yang menyusunnya (pengelolaan backlog; eksekusi jadwal (KPI jadwal dan) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: perawatan intrusif berlebih justru dapat memicu cacat baru. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan yang memuat pengelolaan backlog: diketahui dan ditanyakan ditulis lebih dulu, pakem RCM mulai dari fungsi, bukan dari komponen diterapkan pada pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengelolaan backlog diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan. Ke depan, hasilnya diteruskan ke "Mekanisme pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (perawatan intrusif berlebih justru dapat memicu cacat baru); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mencegah instruksi langsung memotong antrian.</p>
+  <h4>Poin bahasan</h4><p>Operator -> CMMS/supervisor -> Gatekeeper.</p>
+  <h4>Definisi &amp; notasi</h4><p>Seluruh permintaan dinilai seragam.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tetapkan jalur tunggal. (2) Saring duplikat pagi. (3) Kabari status pelapor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Gatekeeper menekan permintaan ganda sebesar 25%. Latihan: bahaya perintah langsung ke teknisi (kunci: merusak prioritas/jadwal).</p>
+  <h4>Batas Cakupan</h4><p>Disiplin alur kerja.</p>
+  <h4>Keterkaitan</h4><p>Menunjang Bab 1D. Sumber: Gulati (2020), Bab 5.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Penyerahan Mesin (Handover)</h3></summary>
+  <p><strong>Catatan:</strong> Mesin berhenti, kosong, dingin tepat jam mulai.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan secara tepat dalam rangkaian contoh penerapan gagasan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan. Pada akhir subbab, pembaca sanggup membedakan pengelolaan backlog dari eksekusi jadwal (KPI jadwal dan dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme pengelolaan backlog dalam contoh penerapan gagasan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan</li>
-    <li>Pokok eksekusi jadwal (KPI jadwal pada subbab ini</li>
-    <li>Pokok langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; kerangka kerja terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Istilah penyusunnya — pengelolaan backlog; eksekusi jadwal (KPI jadwal dan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan diringkas oleh pakem kelompok berikut: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengelolaan backlog dari awal sampai akhir: rumusan soal, penerapan pakem perawatan intrusif berlebih justru dapat memicu cacat baru pada pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengelolaan backlog yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan") dan subbab berikutnya ("Bukti, data, dan contoh pendukung pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan" sebagai bekal masuk; tanpa bekal itu, pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mencegah tunda start akibat mesin belum bebas.</p>
+  <h4>Poin bahasan</h4><p>Target >= 90% on-time handover.</p>
+  <h4>Definisi &amp; notasi</h4><p>t_tunggu = t_mulai_kerja - t_jadwal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Henti & kuras H-30 menit. (2) Pasang LOTO. (3) Konfirmasi ke supervisor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tunda 30 menit di 10 WO x 2 orang = 10 MH hilang. Latihan: 45 menit x 8 WO x 2 orang (kunci: 12 MH).</p>
+  <h4>Batas Cakupan</h4><p>LOTO rinci di K3 Industri.</p>
+  <h4>Keterkaitan</h4><p>Hemat tunggu terbesar. Sumber: Palmer (2019), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan</h3></summary>
-
+  <summary><h3>C. Uji Coba dan Serah Terima Kembali</h3></summary>
+  <p><strong>Catatan:</strong> Perbaikan tuntas tanpa bocor atau salah putar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan secara tepat dalam rangkaian contoh penerapan gagasan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengelolaan backlog dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung pengelolaan backlog pada subbab ini</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; dimensi hitung terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: RCM mulai dari fungsi, bukan dari komponen. Istilah penyusunnya — pengelolaan backlog; eksekusi jadwal (KPI jadwal dan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan yang memuat pengelolaan backlog: diketahui dan ditanyakan ditulis lebih dulu, pakem run-to-failure sah untuk mode tanpa konsekuensi serius diterapkan pada pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengelolaan backlog diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menghindari rework dan salah status mesin.</p>
+  <h4>Poin bahasan</h4><p>Cek putaran, bocor, pelindung, housekeeping.</p>
+  <h4>Definisi &amp; notasi</h4><p>Selesai hanya pasca operator uji normal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Lepas LOTO aman. (2) Uji jalan bersama. (3) Tutup izin & bersihkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Uji putar 2 menit mencegah rusak seal akibat jalan mundur. Latihan: syarat lepas tanggung jawab perawatan (kunci: uji jalan bersama & bersih).</p>
+  <h4>Batas Cakupan</h4><p>Terkait kualitas kerja.</p>
+  <h4>Keterkaitan</h4><p>Penutup siklus lapangan. Sumber: Gulati (2020), Bab 5.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan</h3></summary>
-
+  <summary><h3>D. Kepercayaan lewat Janji Realistis</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan 9/10 janji lebih baik dari 20 gagal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan secara tepat dalam rangkaian contoh penerapan gagasan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan. Pada akhir subbab, pembaca sanggup membedakan pengelolaan backlog dari eksekusi jadwal (KPI jadwal dan dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai pengelolaan backlog dalam contoh penerapan gagasan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan</li>
-    <li>Pokok eksekusi jadwal (KPI jadwal dan pada subbab ini</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; kerangka kerja terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Unsur istilah yang menyusunnya (pengelolaan backlog; eksekusi jadwal (KPI jadwal dan) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan diringkas oleh pakem kelompok berikut: run-to-failure sah untuk mode tanpa konsekuensi serius. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengelolaan backlog dari awal sampai akhir: rumusan soal, penerapan pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding pada pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengelolaan backlog yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan" sebagai bekal masuk; tanpa bekal itu, pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem run-to-failure sah untuk mode tanpa konsekuensi serius, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Membangun reputasi dapat diandalkan.</p>
+  <h4>Poin bahasan</h4><p>Kepatuhan jadwal = (selesai / dijadwalkan) x 100%.</p>
+  <h4>Definisi &amp; notasi</h4><p>Target kelas dunia >= 80-90%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Jadwalkan hanya WO siap. (2) Kabari kendala dini. (3) Konsisten mingguan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Produksi lebih rela melepas mesin saat jadwal selalu ditepati. Latihan: akibat jadwal sering batal (kunci: operasi enggan melepas mesin).</p>
+  <h4>Batas Cakupan</h4><p>Rumus KPI lengkap di Buku 25.</p>
+  <h4>Keterkaitan</h4><p>Modal sosial pabrik. Sumber: Palmer (2019), Bab 3.</p>
   </details>
-
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan</h3></summary>
-
+  <summary><h3>E. Evaluasi Mingguan Lintas Fungsi</h3></summary>
+  <p><strong>Catatan:</strong> Tinjau 3 hambatan terbesar tanpa menyalahkan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan secara tepat dalam rangkaian contoh penerapan gagasan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengelolaan backlog — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan pengelolaan backlog dalam contoh penerapan gagasan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan</li>
-    <li>Pokok eksekusi jadwal (KPI jadwal dan pada subbab ini</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; dimensi hitung terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Unsur istilah yang menyusunnya (pengelolaan backlog; eksekusi jadwal (KPI jadwal dan) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: run-to-failure sah untuk mode tanpa konsekuensi serius. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan yang memuat pengelolaan backlog: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional diterapkan pada pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengelolaan backlog diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan" sebagai bekal masuk; tanpa bekal itu, pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem tujuh pertanyaan Moubray menuntun analisis RCM dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (run-to-failure sah untuk mode tanpa konsekuensi serius); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mengatasi akar tunda handover, kit, atau startup.</p>
+  <h4>Poin bahasan</h4><p>Kategori: material, operasi, kru, alat, break-in.</p>
+  <h4>Definisi &amp; notasi</h4><p>Durasi <= 15 menit bersama rapat Bab 5B.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Cek alasan gagal jadwal. (2) Kelompokkan kategori. (3) Tunjuk 1 pemilik perbaikan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Data 4 minggu mengungkap 60% gagal akibat telat handover. Latihan: 3 kategori alasan tunda utama (kunci: material, operasi, alat/break-in).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Jembatan outage pendek Bab 8. Sumber: Palmer (2019), Bab 6.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan secara tepat dalam rangkaian contoh penerapan gagasan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan. Pada akhir subbab, pembaca sanggup membedakan pengelolaan backlog dari eksekusi jadwal (KPI jadwal dan dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam pengelolaan backlog dalam contoh penerapan gagasan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan</li>
-    <li>Pokok eksekusi jadwal (KPI jadwal dan pada subbab ini</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; kerangka kerja terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Unsur istilah yang menyusunnya (pengelolaan backlog; eksekusi jadwal (KPI jadwal dan) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan yang memuat pengelolaan backlog: diketahui dan ditanyakan ditulis lebih dulu, pakem run-to-failure sah untuk mode tanpa konsekuensi serius diterapkan pada pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengelolaan backlog diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan" sebagai bekal masuk; tanpa bekal itu, pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada penugasan tim". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem perawatan intrusif berlebih justru dapat memicu cacat baru dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 8: Besaran dan hubungan kunci pada penugasan tim</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui pengertian penugasan tim dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung penugasan tim; Penerapan penugasan tim pada kasus nyata; Batas keabsahan dan kegagalan model penugasan tim. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada penugasan tim sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 8: Shutdown Mingguan dan Bulanan</h2></summary>
+<p><strong>Catatan:</strong> Penghentian singkat <= 48 jam terukur sebelum TA besar.</p>
   <details>
-  <summary><h3>A. Pengertian penugasan tim dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Outage Pendek vs Turnaround Besar</h3></summary>
+  <p><strong>Catatan:</strong> Batas 8-48 jam dibanding TA tahunan multi-minggu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penugasan tim secara tepat dalam rangkaian besaran dan hubungan kunci pada penugasan tim. Pada akhir subbab, pembaca sanggup membedakan penugasan tim dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada penugasan tim.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian penugasan tim dalam besaran dan hubungan kunci pada penugasan tim</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; dimensi hitung terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penugasan tim, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: RCM mulai dari fungsi, bukan dari komponen. Istilah penyusunnya — penugasan tim — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada penugasan tim. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penugasan tim.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penugasan tim, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada penugasan tim yang memuat penugasan tim: diketahui dan ditanyakan ditulis lebih dulu, pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus diterapkan pada penugasan tim baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penugasan tim diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penugasan tim, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada penugasan tim. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung penugasan tim") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penugasan tim meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada penugasan tim. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung penugasan tim", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem perawatan intrusif berlebih justru dapat memicu cacat baru dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menetapkan kerumitan perencanaan proporsional.</p>
+  <h4>Poin bahasan</h4><p>Outage: kru internal dominan, jadwal per jam.</p>
+  <h4>Definisi &amp; notasi</h4><p>Outage <=48 j di Buku 26; TA besar di Buku 28.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tetapkan jendela maks. (2) Bekukan H-2 mgg. (3) Jadwal per jam jalur utama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Henti bulanan 24 j pengemasan cukup memakai Buku 26. Latihan: buku pembahas TA besar (kunci: Buku 28).</p>
+  <h4>Batas Cakupan</h4><p>Sesuai Batas Cakupan.</p>
+  <h4>Keterkaitan</h4><p>Jembatan rutin ke TA. Sumber: Palmer (2019), Bab 11.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung penugasan tim</h3></summary>
-
+  <summary><h3>B. Scope Freeze Outage Pendek</h3></summary>
+  <p><strong>Catatan:</strong> Menyaring daftar kerja bernilai tinggi saja.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penugasan tim secara tepat dalam rangkaian besaran dan hubungan kunci pada penugasan tim. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penugasan tim tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam besaran dan hubungan kunci pada penugasan tim</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung penugasan tim pada subbab ini</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; dimensi hitung terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penugasan tim sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: RCM mulai dari fungsi, bukan dari komponen. Pembaca dikenalkan pada kosakata pokoknya — penugasan tim — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada penugasan tim, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penugasan tim diringkas oleh pakem kelompok berikut: perawatan intrusif berlebih justru dapat memicu cacat baru. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penugasan tim pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penugasan tim dari awal sampai akhir: rumusan soal, penerapan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus pada penugasan tim, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penugasan tim yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penugasan tim dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada penugasan tim. Ruang subbab sebelumnya ("Pengertian penugasan tim dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan penugasan tim pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian penugasan tim dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, penugasan tim kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan penugasan tim pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem tujuh pertanyaan Moubray menuntun analisis RCM; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penugasan tim sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mencegah tumpukan kerja dadakan menjelang H.</p>
+  <h4>Poin bahasan</h4><p>Tinjau H-14, beku H-7, kit 100% H-2.</p>
+  <h4>Definisi &amp; notasi</h4><p>Beban jam tidak melebihi kapasitas tim.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Kumpulkan WO wajib henti. (2) Cek material. (3) Tolak non-kritis pasca H-7.</p>
+  <h4>Contoh &amp; latihan</h4><p>Beku 12 WO sejak H-7 membuat 100% part siap tanpa kirim udara. Latihan: waktu beku outage bulanan (kunci: H-7 hari).</p>
+  <h4>Batas Cakupan</h4><p>Scope TA penuh di Buku 28.</p>
+  <h4>Keterkaitan</h4><p>Cegah kepanikan hari H. Sumber: Palmer (2019), Bab 11.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan penugasan tim pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Jadwal Per Jam dan Jalur Utama</h3></summary>
+  <p><strong>Catatan:</strong> Rangkaian tugas terlama penentu nyala ulang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penugasan tim secara tepat dalam rangkaian besaran dan hubungan kunci pada penugasan tim. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penugasan tim — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan penugasan tim pada kasus nyata dalam besaran dan hubungan kunci pada penugasan tim</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; kerangka kerja terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penugasan tim sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: perawatan intrusif berlebih justru dapat memicu cacat baru. Istilah penyusunnya — penugasan tim — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada penugasan tim. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penugasan tim diringkas oleh pakem kelompok berikut: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penugasan tim pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penugasan tim dari awal sampai akhir: rumusan soal, penerapan pakem run-to-failure sah untuk mode tanpa konsekuensi serius pada penugasan tim, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penugasan tim yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penugasan tim dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada penugasan tim. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung penugasan tim") dan subbab berikutnya ("Batas keabsahan dan kegagalan model penugasan tim") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung penugasan tim" sebagai bekal masuk; tanpa bekal itu, penugasan tim kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model penugasan tim", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem RCM mulai dari fungsi, bukan dari komponen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penugasan tim sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada penugasan tim rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada penugasan tim. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menjaga durasi tetap di jendela disepakati.</p>
+  <h4>Poin bahasan</h4><p>Jalur kritis = urutan terlama tanpa jeda.</p>
+  <h4>Definisi &amp; notasi</h4><p>Total = jumlah durasi jalur utama.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Urutkan dingin -> bongkar -> ganti -> pasang -> uji. (2) Tandai paralel. (3) Pantau tiap 2 jam.</p>
+  <h4>Contoh &amp; latihan</h4><p>2+3+4+1 = 10 jam jalur utama. Latihan: durasi bila pasang molor 1 jam (kunci: 11 jam).</p>
+  <h4>Batas Cakupan</h4><p>CPM TA kompleks di Buku 28.</p>
+  <h4>Keterkaitan</h4><p>Kunci tepat nyala ulang. Sumber: Gulati (2020), Bab 5.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model penugasan tim</h3></summary>
-
+  <summary><h3>D. Logistik dan Dukungan Area Kerja</h3></summary>
+  <p><strong>Catatan:</strong> Drop zone alat, penerangan, listrik, limbah oli.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penugasan tim secara tepat dalam rangkaian besaran dan hubungan kunci pada penugasan tim. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penugasan tim dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada penugasan tim</li>
-    <li>Pokok kegagalan model penugasan tim pada subbab ini</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; kerangka kerja terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penugasan tim, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Pembaca dikenalkan pada kosakata pokoknya — penugasan tim — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada penugasan tim, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penugasan tim.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penugasan tim, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada penugasan tim yang memuat penugasan tim: diketahui dan ditanyakan ditulis lebih dulu, pakem RCM mulai dari fungsi, bukan dari komponen diterapkan pada penugasan tim baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penugasan tim diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penugasan tim, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada penugasan tim. Ruang subbab sebelumnya ("Penerapan penugasan tim pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai penugasan tim") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan penugasan tim pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, penugasan tim kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai penugasan tim", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem tujuh pertanyaan Moubray menuntun analisis RCM dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menghindari waktu habis mencari alat bantu.</p>
+  <h4>Poin bahasan</h4><p>Penempatan kit dan kunci torsi dekat mesin pada H-1.</p>
+  <h4>Definisi &amp; notasi</h4><p>Siapkan cadangan alat vital.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tetapkan drop zone. (2) Kirim kit H-1. (3) Sediakan wadah limbah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Menaruh kit di samping mesin memangkas 45 menit start. Latihan: waktu terbaik pindah kit (kunci: H-1/sebelum henti).</p>
+  <h4>Batas Cakupan</h4><p>Logistik skala besar di Buku 28.</p>
+  <h4>Keterkaitan</h4><p>Praktik lapangan berdampak. Sumber: Palmer (2019), Bab 11.</p>
   </details>
-
   <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai penugasan tim</h3></summary>
-
+  <summary><h3>E. Evaluasi Singkat Pasca-Outage</h3></summary>
+  <p><strong>Catatan:</strong> Merekam 3 sukses dan 3 perbaikan bulan depan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penugasan tim secara tepat dalam rangkaian besaran dan hubungan kunci pada penugasan tim. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penugasan tim dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai penugasan tim dalam besaran dan hubungan kunci pada penugasan tim</li>
-    <li>Kerangka: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; kerangka kerja terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penugasan tim, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: run-to-failure sah untuk mode tanpa konsekuensi serius. Unsur istilah yang menyusunnya (penugasan tim) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada penugasan tim umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penugasan tim.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penugasan tim, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada penugasan tim yang memuat penugasan tim: diketahui dan ditanyakan ditulis lebih dulu, pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus diterapkan pada penugasan tim baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penugasan tim diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penugasan tim, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada penugasan tim dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model penugasan tim") dan subbab berikutnya ("Sejarah singkat pemahaman tentang penugasan tim") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model penugasan tim" sebagai bekal masuk; tanpa bekal itu, penugasan tim kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang penugasan tim", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penugasan tim ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mempercepat penghentian rutin berikutnya.</p>
+  <h4>Poin bahasan</h4><p>Durasi target vs aktual, hambatan alat/part.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rapat 20 menit dalam <= 48 jam.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Kumpul umpan balik kru. (2) Update SJP. (3) Arsipkan aksi bulan depan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Catatan baut karatan +1 jam memicu semprot penetrant H-1. Latihan: waktu ideal evaluasi (kunci: <=48 jam).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 8.</p>
+  <h4>Keterkaitan</h4><p>Persiapan masuk Bab 9-18. Sumber: Palmer (2019), Bab 11.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang penugasan tim</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penugasan tim secara tepat dalam rangkaian besaran dan hubungan kunci pada penugasan tim. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penugasan tim — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang penugasan tim dalam besaran dan hubungan kunci pada penugasan tim</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dimensi hitung terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penugasan tim dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Pembaca dikenalkan pada kosakata pokoknya — penugasan tim — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada penugasan tim, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penugasan tim bertumpu pada pakem kelompok ini: run-to-failure sah untuk mode tanpa konsekuensi serius. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penugasan tim dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada penugasan tim diambil kasus yang memuat penugasan tim, lalu penugasan tim dikerjakan mengikuti pakem perawatan intrusif berlebih justru dapat memicu cacat baru sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penugasan tim dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penugasan tim harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada penugasan tim. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai penugasan tim") dan subbab berikutnya ("Sintesis sementara mengenai penugasan tim") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai penugasan tim" sebagai bekal masuk; tanpa bekal itu, penugasan tim kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai penugasan tim", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada penugasan tim dengan pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai penugasan tim</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penugasan tim secara tepat dalam rangkaian besaran dan hubungan kunci pada penugasan tim. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penugasan tim — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai penugasan tim dalam besaran dan hubungan kunci pada penugasan tim</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; kerangka kerja terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penugasan tim sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: RCM mulai dari fungsi, bukan dari komponen. Istilah penyusunnya — penugasan tim — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada penugasan tim. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penugasan tim diringkas oleh pakem kelompok berikut: run-to-failure sah untuk mode tanpa konsekuensi serius. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penugasan tim pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penugasan tim dari awal sampai akhir: rumusan soal, penerapan pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding pada penugasan tim, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penugasan tim yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penugasan tim dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada penugasan tim. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang penugasan tim") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang penugasan tim" sebagai bekal masuk; tanpa bekal itu, penugasan tim kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada penugasan tim untuk dipakai pada bab berikutnya, "Keterkaitan weekly look-ahead dengan bahasan lain di buku ini". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penugasan tim sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 9: Keterkaitan weekly look-ahead dengan bahasan lain di buku ini</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui mekanisme weekly look-ahead langkah demi langkah; Penerapan weekly look-ahead pada kasus nyata; Batas keabsahan dan kegagalan model weekly look-ahead; Pertanyaan terbuka terkait weekly look-ahead. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan weekly look-ahead dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 9: Optimasi dari Umpan Balik Riwayat</h2></summary>
+<p><strong>Catatan:</strong> Memanfaatkan data eksekusi mempertajam estimasi.</p>
   <details>
-  <summary><h3>A. Mekanisme weekly look-ahead langkah demi langkah</h3></summary>
-
+  <summary><h3>A. File Riwayat Aset</h3></summary>
+  <p><strong>Catatan:</strong> Arsip tiap pekerjaan selesai pada tag aset tepat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan weekly look-ahead secara tepat dalam rangkaian keterkaitan weekly look-ahead dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan weekly look-ahead dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan weekly look-ahead dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme weekly look-ahead langkah demi langkah dalam keterkaitan weekly look-ahead dengan bahasan lain di buku ini</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; kerangka kerja terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: weekly look-ahead dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — RCM mulai dari fungsi, bukan dari komponen. Istilah penyusunnya — weekly look-ahead — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan weekly look-ahead dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada weekly look-ahead bertumpu pada pakem kelompok ini: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal weekly look-ahead dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan weekly look-ahead dengan bahasan lain di buku ini diambil kasus yang memuat weekly look-ahead, lalu weekly look-ahead dikerjakan mengikuti pakem tujuh pertanyaan Moubray menuntun analisis RCM sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data weekly look-ahead dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga weekly look-ahead harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan weekly look-ahead dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Penerapan weekly look-ahead pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, weekly look-ahead meletakkan bekal bagi seluruh rangkaian keterkaitan weekly look-ahead dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Penerapan weekly look-ahead pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan keterkaitan weekly look-ahead dengan bahasan lain di buku ini dengan pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada weekly look-ahead, kekeliruan khas pembaca adalah tertukar antara weekly look-ahead dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Meninjau kerusakan lama dalam 1 menit.</p>
+  <h4>Poin bahasan</h4><p>Kode hierarki Area-Unit-Aset.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pisahkan riwayat tiap mesin berbeda.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Wajibkan tag aset WO. (2) Simpan ukuran part. (3) Cek saat plan baru.</p>
+  <h4>Contoh &amp; latihan</h4><p>Melihat 3x ganti seal ukuran khusus menghemat survei ulang. Latihan: manfaat utama file riwayat (kunci: percepat plan & deteksi ulang).</p>
+  <h4>Batas Cakupan</h4><p>Hierarki penuh di Manajemen Aset.</p>
+  <h4>Keterkaitan</h4><p>Prinsip Doc Palmer. Sumber: Palmer (2019), Bab 2.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan weekly look-ahead pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Kalibrasi Estimasi Jam Kerja</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan rencana vs aktual tercatat teknisi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan weekly look-ahead secara tepat dalam rangkaian keterkaitan weekly look-ahead dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok weekly look-ahead tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan weekly look-ahead pada kasus nyata dalam keterkaitan weekly look-ahead dengan bahasan lain di buku ini</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; dimensi hitung terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah weekly look-ahead, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Pembaca dikenalkan pada kosakata pokoknya — weekly look-ahead — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan weekly look-ahead dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks weekly look-ahead.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada weekly look-ahead, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan weekly look-ahead dengan bahasan lain di buku ini yang memuat weekly look-ahead: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional diterapkan pada weekly look-ahead baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada weekly look-ahead diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada weekly look-ahead, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan weekly look-ahead dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme weekly look-ahead langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model weekly look-ahead") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme weekly look-ahead langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, weekly look-ahead kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model weekly look-ahead", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem RCM mulai dari fungsi, bukan dari komponen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada weekly look-ahead ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memperbaiki bias terlalu optimis atau longgar.</p>
+  <h4>Poin bahasan</h4><p>Galat = (aktual - rencana) / rencana x 100%.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rentang akurat praktis ±15-20%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Ambil rata-rata 3-5 eksekusi. (2) Revisi SJP bila >20%. (3) Hindari ubah karena 1 anomali.</p>
+  <h4>Contoh &amp; latihan</h4><p>Rencana 4 MH aktual 5,2 MH -> galat +30% (revisi ~5-5,5 MH). Latihan: rencana 10, aktual 8 MH (kunci: -20%).</p>
+  <h4>Batas Cakupan</h4><p>Menjaga akurasi jadwal.</p>
+  <h4>Keterkaitan</h4><p>Peningkatan berkelanjutan. Sumber: Palmer (2019), Bab 5.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model weekly look-ahead</h3></summary>
-
+  <summary><h3>C. Temuan PM menjadi WO Terencana</h3></summary>
+  <p><strong>Catatan:</strong> Menutup lingkaran dari inspeksi ke jadwal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan weekly look-ahead secara tepat dalam rangkaian keterkaitan weekly look-ahead dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan weekly look-ahead dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan weekly look-ahead dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam keterkaitan weekly look-ahead dengan bahasan lain di buku ini</li>
-    <li>Pokok kegagalan model weekly look-ahead pada subbab ini</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; dimensi hitung terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah weekly look-ahead, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: RCM mulai dari fungsi, bukan dari komponen. Unsur istilah yang menyusunnya (weekly look-ahead) diurai lebih dulu, sebab kekeliruan pada keterkaitan weekly look-ahead dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks weekly look-ahead.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada weekly look-ahead, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan weekly look-ahead dengan bahasan lain di buku ini yang memuat weekly look-ahead: diketahui dan ditanyakan ditulis lebih dulu, pakem perawatan intrusif berlebih justru dapat memicu cacat baru diterapkan pada weekly look-ahead baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada weekly look-ahead diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada weekly look-ahead, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan weekly look-ahead dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Penerapan weekly look-ahead pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait weekly look-ahead") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan weekly look-ahead pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, weekly look-ahead kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait weekly look-ahead", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem tujuh pertanyaan Moubray menuntun analisis RCM dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mencegah kerusakan kecil berkembang fatal.</p>
+  <h4>Poin bahasan</h4><p>PM deteksi -> terbitkan WO -> plan -> jadwal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jangan kerjakan perbaikan besar di tengah rute PM.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Foto temuan. (2) Beri urgensi. (3) Masukkan backlog RTS.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sabuk retak saat PM dijadikan WO ganti terencana minggu depan. Latihan: alasan pisah dari WO PM (kunci: rute PM tidak terganggu).</p>
+  <h4>Batas Cakupan</h4><p>Integrasi CBM/PdM di Buku 27.</p>
+  <h4>Keterkaitan</h4><p>Jembatan ke Putaran 2. Sumber: Palmer (2019), Bab 10.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait weekly look-ahead</h3></summary>
-
+  <summary><h3>D. Audit Kualitas Job Plan</h3></summary>
+  <p><strong>Catatan:</strong> Menilai acak 10 WO terhadap 6 elemen baku.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan weekly look-ahead secara tepat dalam rangkaian keterkaitan weekly look-ahead dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan weekly look-ahead dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan weekly look-ahead dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait weekly look-ahead dalam keterkaitan weekly look-ahead dengan bahasan lain di buku ini</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; kerangka kerja terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: weekly look-ahead dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Pembaca dikenalkan pada kosakata pokoknya — weekly look-ahead — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan weekly look-ahead dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada weekly look-ahead bertumpu pada pakem kelompok ini: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal weekly look-ahead dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan weekly look-ahead dengan bahasan lain di buku ini diambil kasus yang memuat weekly look-ahead, lalu weekly look-ahead dikerjakan mengikuti pakem perawatan intrusif berlebih justru dapat memicu cacat baru sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data weekly look-ahead dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga weekly look-ahead harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan weekly look-ahead dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model weekly look-ahead") dan subbab berikutnya ("Sejarah singkat pemahaman tentang weekly look-ahead") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model weekly look-ahead" sebagai bekal masuk; tanpa bekal itu, weekly look-ahead kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang weekly look-ahead", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan keterkaitan weekly look-ahead dengan bahasan lain di buku ini dengan pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menjaga konsistensi antar planner.</p>
+  <h4>Poin bahasan</h4><p>Skor 0-100% lingkup, durasi, alat, part, K3, riwayat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Target mutu >= 90%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Ambil 10 WO acak/bln. (2) Nilai elemen. (3) Diskusikan perbaikan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Audit mengungkap 4 WO lupa alat angkat -> perbaiki template SJP. Latihan: sampel bulanan praktis (kunci: ~10 WO).</p>
+  <h4>Batas Cakupan</h4><p>Audit penuh di Buku 25.</p>
+  <h4>Keterkaitan</h4><p>Menjaga mutu planning. Sumber: Gulati (2020), Bab 5.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang weekly look-ahead</h3></summary>
-
+  <summary><h3>E. Rujukan Masalah Berulang ke Keandalan</h3></summary>
+  <p><strong>Catatan:</strong> Menandai aset penyedot WO berulang untuk RCA.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan weekly look-ahead secara tepat dalam rangkaian keterkaitan weekly look-ahead dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil weekly look-ahead dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang weekly look-ahead dalam keterkaitan weekly look-ahead dengan bahasan lain di buku ini</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; dimensi hitung terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: weekly look-ahead dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — kurva P-F memberi jendela deteksi sebelum gagal fungsional. Pembaca dikenalkan pada kosakata pokoknya — weekly look-ahead — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan weekly look-ahead dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada weekly look-ahead bertumpu pada pakem kelompok ini: run-to-failure sah untuk mode tanpa konsekuensi serius. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal weekly look-ahead dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan weekly look-ahead dengan bahasan lain di buku ini diambil kasus yang memuat weekly look-ahead, lalu weekly look-ahead dikerjakan mengikuti pakem RCM mulai dari fungsi, bukan dari komponen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data weekly look-ahead dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga weekly look-ahead harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan weekly look-ahead dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait weekly look-ahead") dan subbab berikutnya ("Sintesis sementara mengenai weekly look-ahead") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait weekly look-ahead" sebagai bekal masuk; tanpa bekal itu, weekly look-ahead kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai weekly look-ahead", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan keterkaitan weekly look-ahead dengan bahasan lain di buku ini dengan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengalihkan masalah kronis ke tim keandalan.</p>
+  <h4>Poin bahasan</h4><p>Ambang >= 3 gagal serupa/tahun -> tanda RCA.</p>
+  <h4>Definisi &amp; notasi</h4><p>Terhubung ke metode Buku 15-17.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tinjau 10 aset teratas WO. (2) Kelompokkan mode. (3) Ajukan RCA.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ganti bantalan 4x/th dirujuk ke diagnosis ISO 15243 (Buku 16). Latihan: ambang rujukan RCA (kunci: >=3 kali/tahun).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 9.</p>
+  <h4>Keterkaitan</h4><p>Integrasi cabang. Sumber: Gulati (2020), Bab 5.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai weekly look-ahead</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan weekly look-ahead secara tepat dalam rangkaian keterkaitan weekly look-ahead dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok weekly look-ahead tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai weekly look-ahead dalam keterkaitan weekly look-ahead dengan bahasan lain di buku ini</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; kerangka kerja terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti weekly look-ahead sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Unsur istilah yang menyusunnya (weekly look-ahead) diurai lebih dulu, sebab kekeliruan pada keterkaitan weekly look-ahead dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur weekly look-ahead diringkas oleh pakem kelompok berikut: tujuh pertanyaan Moubray menuntun analisis RCM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi weekly look-ahead pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus weekly look-ahead dari awal sampai akhir: rumusan soal, penerapan pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional pada weekly look-ahead, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data weekly look-ahead yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang weekly look-ahead dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan weekly look-ahead dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang weekly look-ahead") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang weekly look-ahead" sebagai bekal masuk; tanpa bekal itu, weekly look-ahead kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan weekly look-ahead dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Studi kasus: backlog management pada sistem nyata". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem perawatan intrusif berlebih justru dapat memicu cacat baru; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil weekly look-ahead sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 10: Studi kasus: backlog management pada sistem nyata</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui pengertian backlog management dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar backlog management; Mekanisme backlog management langkah demi langkah; Batas keabsahan dan kegagalan model backlog management. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: backlog management pada sistem nyata sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 10: CMMS untuk Mendukung Perencanaan</h2></summary>
+<p><strong>Catatan:</strong> Memakai perangkat lunak secara ramping tanpa birokrasi.</p>
   <details>
-  <summary><h3>A. Pengertian backlog management dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Data Dasar Wajib CMMS</h3></summary>
+  <p><strong>Catatan:</strong> Aset, BOM, stok, dan kode status WO.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan backlog management secara tepat dalam rangkaian studi kasus: backlog management pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok backlog management tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian backlog management dalam studi kasus: backlog management pada sistem nyata</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; kerangka kerja terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: backlog management dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — kurva P-F memberi jendela deteksi sebelum gagal fungsional. Istilah penyusunnya — backlog management — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: backlog management pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada backlog management bertumpu pada pakem kelompok ini: RCM mulai dari fungsi, bukan dari komponen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal backlog management dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: backlog management pada sistem nyata diambil kasus yang memuat backlog management, lalu backlog management dikerjakan mengikuti pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data backlog management dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga backlog management harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: backlog management pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar backlog management") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, backlog management meletakkan bekal bagi seluruh rangkaian studi kasus: backlog management pada sistem nyata. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar backlog management", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan studi kasus: backlog management pada sistem nyata dengan pakem tujuh pertanyaan Moubray menuntun analisis RCM; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Fondasi perencanaan cepat.</p>
+  <h4>Poin bahasan</h4><p>BOM memetakan aset ke kode part gudang.</p>
+  <h4>Definisi &amp; notasi</h4><p>BOM memangkas waktu cari part >50%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Lengkapi BOM 20% aset kritis dulu. (2) Perbarui terus. (3) Standarkan status.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari 20 menit mencari kode seal menjadi 1 menit. Latihan: aset prioritas BOM (kunci: 20% aset kritis).</p>
+  <h4>Batas Cakupan</h4><p>Arsitektur ERP di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Efisiensi harian planner. Sumber: Palmer (2019), Bab 9.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar backlog management</h3></summary>
-
+  <summary><h3>B. Menjaga Kode Status Jujur</h3></summary>
+  <p><strong>Catatan:</strong> Pemutakhiran tepat waktu agar papan akurat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan backlog management secara tepat dalam rangkaian studi kasus: backlog management pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai backlog management — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam studi kasus: backlog management pada sistem nyata</li>
-    <li>Pokok hubungan dasar backlog management pada subbab ini</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; dimensi hitung terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti backlog management sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Unsur istilah yang menyusunnya (backlog management) diurai lebih dulu, sebab kekeliruan pada studi kasus: backlog management pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur backlog management diringkas oleh pakem kelompok berikut: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi backlog management pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus backlog management dari awal sampai akhir: rumusan soal, penerapan pakem run-to-failure sah untuk mode tanpa konsekuensi serius pada backlog management, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data backlog management yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang backlog management dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: backlog management pada sistem nyata. Ruang subbab sebelumnya ("Pengertian backlog management dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme backlog management langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian backlog management dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, backlog management kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme backlog management langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem tujuh pertanyaan Moubray menuntun analisis RCM; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil backlog management sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada backlog management rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: backlog management pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Hindari WO selesai tetap terbuka.</p>
+  <h4>Poin bahasan</h4><p>REQ -> PLAN -> WAIT-MAT -> RTS -> SCH -> COMP -> CLOSE.</p>
+  <h4>Definisi &amp; notasi</h4><p>Satu kode hanya punya satu arti.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Kunci syarat RTS. (2) Tutup WO <=48 j. (3) Cek WO macet >30 hr.</p>
+  <h4>Contoh &amp; latihan</h4><p>Menutup 50 WO usang mengembalikan akurasi backlog. Latihan: risiko WO selesai tak ditutup (kunci: backlog palsu).</p>
+  <h4>Batas Cakupan</h4><p>KPI penuh di Buku 25.</p>
+  <h4>Keterkaitan</h4><p>Integritas data CMMS. Sumber: Palmer (2019), Bab 9.</p>
   </details>
-
   <details>
-  <summary><h3>C. Mekanisme backlog management langkah demi langkah</h3></summary>
-
+  <summary><h3>C. Otomasi dan Level-Loading PM</h3></summary>
+  <p><strong>Catatan:</strong> Meratakan beban PM agar tidak menumpuk.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan backlog management secara tepat dalam rangkaian studi kasus: backlog management pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok backlog management tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme backlog management langkah demi langkah dalam studi kasus: backlog management pada sistem nyata</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; dimensi hitung terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti backlog management sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Istilah penyusunnya — backlog management — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: backlog management pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur backlog management diringkas oleh pakem kelompok berikut: perawatan intrusif berlebih justru dapat memicu cacat baru. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi backlog management pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus backlog management dari awal sampai akhir: rumusan soal, penerapan pakem run-to-failure sah untuk mode tanpa konsekuensi serius pada backlog management, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data backlog management yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang backlog management dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: backlog management pada sistem nyata. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar backlog management") dan subbab berikutnya ("Batas keabsahan dan kegagalan model backlog management") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar backlog management" sebagai bekal masuk; tanpa bekal itu, backlog management kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model backlog management", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem tujuh pertanyaan Moubray menuntun analisis RCM; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil backlog management sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada backlog management rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: backlog management pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem perawatan intrusif berlebih justru dapat memicu cacat baru, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mencegah jadwal PM terlewat.</p>
+  <h4>Poin bahasan</h4><p>Auto-generate H-14; ratakan tiap minggu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Level-loading menjaga beban stabil.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Bagi PM tahunan per minggu. (2) Set terbit H-14. (3) Cek kapasitas kru.</p>
+  <h4>Contoh &amp; latihan</h4><p>52 PM bulanan diratakan jadi 13/minggu. Latihan: arti level-loading (kunci: ratakan beban sepanjang minggu/bulan).</p>
+  <h4>Batas Cakupan</h4><p>Interval PM di RCM.</p>
+  <h4>Keterkaitan</h4><p>Mengurangi puncak buatan. Sumber: Gulati (2020), Bab 5.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model backlog management</h3></summary>
-
+  <summary><h3>D. Hindari Terlalu Banyak Klik</h3></summary>
+  <p><strong>Catatan:</strong> Sederhanakan input teknisi <= 3 menit.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan backlog management secara tepat dalam rangkaian studi kasus: backlog management pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai backlog management — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam studi kasus: backlog management pada sistem nyata</li>
-    <li>Pokok kegagalan model backlog management pada subbab ini</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; kerangka kerja terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah backlog management, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Pembaca dikenalkan pada kosakata pokoknya — backlog management — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: backlog management pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: run-to-failure sah untuk mode tanpa konsekuensi serius. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks backlog management.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada backlog management, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: backlog management pada sistem nyata yang memuat backlog management: diketahui dan ditanyakan ditulis lebih dulu, pakem tujuh pertanyaan Moubray menuntun analisis RCM diterapkan pada backlog management baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada backlog management diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada backlog management, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: backlog management pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme backlog management langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai backlog management") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme backlog management langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, backlog management kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai backlog management", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem perawatan intrusif berlebih justru dapat memicu cacat baru dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>CMMS membantu bukan membebani.</p>
+  <h4>Poin bahasan</h4><p>Wajib: status, jam aktual, part, catatan singkat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sembunyikan kolom opsional.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Pakai dropdown baku. (2) Ringkas layar tutup. (3) Sediakan kertas bila darurat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pangkas 15 ke 4 kolom menaikkan isi umpan balik dari 35% ke 92%. Latihan: 3 isian wajib teknisi (kunci: jam, part, catatan).</p>
+  <h4>Batas Cakupan</h4><p>UI software di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Adopsi CMMS sukses. Sumber: Palmer (2019), Bab 9.</p>
   </details>
-
   <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai backlog management</h3></summary>
-
+  <summary><h3>E. Cadangan Manual Saat Sistem Mati</h3></summary>
+  <p><strong>Catatan:</strong> Tetap jalankan jadwal dengan cetakan fisik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan backlog management secara tepat dalam rangkaian studi kasus: backlog management pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan backlog management dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: backlog management pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai backlog management dalam studi kasus: backlog management pada sistem nyata</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; dimensi hitung terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti backlog management sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: perawatan intrusif berlebih justru dapat memicu cacat baru. Pembaca dikenalkan pada kosakata pokoknya — backlog management — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: backlog management pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur backlog management diringkas oleh pakem kelompok berikut: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi backlog management pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus backlog management dari awal sampai akhir: rumusan soal, penerapan pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding pada backlog management, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data backlog management yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang backlog management dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: backlog management pada sistem nyata. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model backlog management") dan subbab berikutnya ("Pertanyaan terbuka terkait backlog management") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model backlog management" sebagai bekal masuk; tanpa bekal itu, backlog management kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait backlog management", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem run-to-failure sah untuk mode tanpa konsekuensi serius; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil backlog management sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada backlog management rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: backlog management pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Keberlanjutan kerja tanpa tergantung jaringan.</p>
+  <h4>Poin bahasan</h4><p>Cetak W+1 dan WO utama tiap Jumat sore.</p>
+  <h4>Definisi &amp; notasi</h4><p>Input ulang saat sistem pulih.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Siapkan map fisik W+1. (2) Catat aktual kertas. (3) Sinkronisasi ulang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Cetakan menjaga Senin pagi tetap jalan saat server maintenance. Latihan: kapan cetak W+1 disiapkan (kunci: Jumat sore).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 10.</p>
+  <h4>Keterkaitan</h4><p>Ketahanan operasional. Sumber: Palmer (2019), Bab 9.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Pertanyaan terbuka terkait backlog management</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan backlog management secara tepat dalam rangkaian studi kasus: backlog management pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan backlog management dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: backlog management pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait backlog management dalam studi kasus: backlog management pada sistem nyata</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; dimensi hitung terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah backlog management, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Pembaca dikenalkan pada kosakata pokoknya — backlog management — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: backlog management pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tujuh pertanyaan Moubray menuntun analisis RCM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks backlog management.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada backlog management, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: backlog management pada sistem nyata yang memuat backlog management: diketahui dan ditanyakan ditulis lebih dulu, pakem perawatan intrusif berlebih justru dapat memicu cacat baru diterapkan pada backlog management baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada backlog management diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada backlog management, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: backlog management pada sistem nyata. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai backlog management") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai backlog management" sebagai bekal masuk; tanpa bekal itu, backlog management kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: backlog management pada sistem nyata untuk dipakai pada bab berikutnya, "Keterkaitan kitting dengan bahasan lain di buku ini". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 11: Keterkaitan kitting dengan bahasan lain di buku ini</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui mekanisme kitting langkah demi langkah; Penerapan kitting pada kasus nyata; Batas keabsahan dan kegagalan model kitting; Pertanyaan terbuka terkait kitting. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan kitting dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 11: Studi Kasus Implementasi</h2></summary>
+<p><strong>Catatan:</strong> Transisi pabrik dari reaktif ke terencana dalam 6 bulan.</p>
   <details>
-  <summary><h3>A. Mekanisme kitting langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Kondisi Awal Reaktif</h3></summary>
+  <p><strong>Catatan:</strong> 20 teknisi, WT 30%, tanpa planner, lembur 40%.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kitting secara tepat dalam rangkaian keterkaitan kitting dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kitting dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme kitting langkah demi langkah dalam keterkaitan kitting dengan bahasan lain di buku ini</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; dimensi hitung terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kitting sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Pembaca dikenalkan pada kosakata pokoknya — kitting — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan kitting dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kitting diringkas oleh pakem kelompok berikut: run-to-failure sah untuk mode tanpa konsekuensi serius. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kitting pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kitting dari awal sampai akhir: rumusan soal, penerapan pakem RCM mulai dari fungsi, bukan dari komponen pada kitting, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kitting yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kitting dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan kitting dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Penerapan kitting pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kitting meletakkan bekal bagi seluruh rangkaian keterkaitan kitting dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Penerapan kitting pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem perawatan intrusif berlebih justru dapat memicu cacat baru; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kitting sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kitting rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan kitting dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem run-to-failure sah untuk mode tanpa konsekuensi serius, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memahami gejala awal organisasi reaktif.</p>
+  <h4>Poin bahasan</h4><p>Waktu habis cari alat, izin, dan antre gudang.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kapasitas = 20 x 0,30 = 6 teknisi penuh.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Ukur WT dasar. (2) Catat lembur tahunan. (3) Tetapkan target 6 bulan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Hampir 70% jam terbuang non-aktif. Latihan: kapasitas efektif 20 teknisi WT 30% (kunci: 6 teknisi penuh).</p>
+  <h4>Batas Cakupan</h4><p>Pola kasus industri umum.</p>
+  <h4>Keterkaitan</h4><p>Titik awal perbaikan. Sumber: Palmer (2019), Bab 1 & 12.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan kitting pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Bulan 1-3: Planner dan Kitting</h3></summary>
+  <p><strong>Catatan:</strong> Tunjuk 1 planner dan bangun 1 rak staging.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kitting secara tepat dalam rangkaian keterkaitan kitting dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kitting tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan kitting pada kasus nyata dalam keterkaitan kitting dengan bahasan lain di buku ini</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dimensi hitung terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kitting dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — kurva P-F memberi jendela deteksi sebelum gagal fungsional. Istilah penyusunnya — kitting — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan kitting dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kitting bertumpu pada pakem kelompok ini: RCM mulai dari fungsi, bukan dari komponen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kitting dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan kitting dengan bahasan lain di buku ini diambil kasus yang memuat kitting, lalu kitting dikerjakan mengikuti pakem tujuh pertanyaan Moubray menuntun analisis RCM sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kitting dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kitting harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan kitting dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme kitting langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model kitting") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme kitting langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, kitting kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model kitting", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan keterkaitan kitting dengan bahasan lain di buku ini dengan pakem perawatan intrusif berlebih justru dapat memicu cacat baru; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kitting, kekeliruan khas pembaca adalah tertukar antara kitting dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Urutan implementasi tercepat.</p>
+  <h4>Poin bahasan</h4><p>19 teknisi tetap eksekusi; rapat mingguan 35 mnt.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kesiapan kit mencapai 85%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Pisahkan planner. (2) Kit WO RTS. (3) Terbitkan jadwal W+1.</p>
+  <h4>Contoh &amp; latihan</h4><p>Antre loket gudang pagi langsung hilang drastis. Latihan: perubahan paling cepat angkat WT (kunci: kitting/staging).</p>
+  <h4>Batas Cakupan</h4><p>Prinsip Palmer.</p>
+  <h4>Keterkaitan</h4><p>Tanpa belanja modal besar. Sumber: Palmer (2019), Bab 12.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model kitting</h3></summary>
-
+  <summary><h3>C. Bulan 4-6: Kepatuhan 78% dan WT 50%</h3></summary>
+  <p><strong>Catatan:</strong> Hasil terukur tambahan kapasitas tanpa rekrut.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kitting secara tepat dalam rangkaian keterkaitan kitting dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kitting — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam keterkaitan kitting dengan bahasan lain di buku ini</li>
-    <li>Pokok kegagalan model kitting pada subbab ini</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; dimensi hitung terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kitting sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: run-to-failure sah untuk mode tanpa konsekuensi serius. Pembaca dikenalkan pada kosakata pokoknya — kitting — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan kitting dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kitting diringkas oleh pakem kelompok berikut: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kitting pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kitting dari awal sampai akhir: rumusan soal, penerapan pakem tujuh pertanyaan Moubray menuntun analisis RCM pada kitting, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kitting yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kitting dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan kitting dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Penerapan kitting pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait kitting") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan kitting pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, kitting kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait kitting", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kitting sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung ROI kapasitas tim.</p>
+  <h4>Poin bahasan</h4><p>19 x 0,50 = 9,5 teknisi (+58,3% dibanding awal).</p>
+  <h4>Definisi &amp; notasi</h4><p>Naik = (9,5 - 6,0) / 6,0 = +58,3%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Disiplin break-in. (2) Umpan balik rutin. (3) Update SJP.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tambahan efektif setara 3,5 teknisi penuh. Latihan: kapasitas 19 teknisi di WT 55% (kunci: 10,45).</p>
+  <h4>Batas Cakupan</h4><p>Simulasi rumus Bab 1A.</p>
+  <h4>Keterkaitan</h4><p>ROI kuat fungsi planner. Sumber: Palmer (2019), Bab 1 & 12.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait kitting</h3></summary>
-
+  <summary><h3>D. Mengatasi Resistensi Budaya</h3></summary>
+  <p><strong>Catatan:</strong> Membangun dukungan lewat manfaat nyata.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kitting secara tepat dalam rangkaian keterkaitan kitting dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan kitting dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan kitting dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait kitting dalam keterkaitan kitting dengan bahasan lain di buku ini</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; kerangka kerja terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kitting dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Unsur istilah yang menyusunnya (kitting) diurai lebih dulu, sebab kekeliruan pada keterkaitan kitting dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kitting bertumpu pada pakem kelompok ini: run-to-failure sah untuk mode tanpa konsekuensi serius. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kitting dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan kitting dengan bahasan lain di buku ini diambil kasus yang memuat kitting, lalu kitting dikerjakan mengikuti pakem tujuh pertanyaan Moubray menuntun analisis RCM sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kitting dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kitting harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan kitting dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model kitting") dan subbab berikutnya ("Sejarah singkat pemahaman tentang kitting") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model kitting" sebagai bekal masuk; tanpa bekal itu, kitting kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang kitting", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan keterkaitan kitting dengan bahasan lain di buku ini dengan pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengajak teknisi senior meninjau SJP.</p>
+  <h4>Poin bahasan</h4><p>Fokus bantu kerja lebih mudah, bukan mengawasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Libatkan produksi sejak draf W+1.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Dengarkan hambatan. (2) Mulai 1 area pilot. (3) Tunjukkan turunnya lembur.</p>
+  <h4>Contoh &amp; latihan</h4><p>Saat kit selalu siap pagi, dukungan tumbuh alami. Latihan: cara kurangi resistensi senior (kunci: libatkan review SJP).</p>
+  <h4>Batas Cakupan</h4><p>Manajemen perubahan praktis.</p>
+  <h4>Keterkaitan</h4><p>Keberlanjutan sistem. Sumber: Gulati (2020), Bab 5.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang kitting</h3></summary>
-
+  <summary><h3>E. Daftar Periksa 6 Bulan Pertama</h3></summary>
+  <p><strong>Catatan:</strong> Lima indikator pastikan sistem mengakar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kitting secara tepat dalam rangkaian keterkaitan kitting dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kitting dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang kitting dalam keterkaitan kitting dengan bahasan lain di buku ini</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; kerangka kerja terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kitting sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Pembaca dikenalkan pada kosakata pokoknya — kitting — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan kitting dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kitting diringkas oleh pakem kelompok berikut: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kitting pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kitting dari awal sampai akhir: rumusan soal, penerapan pakem RCM mulai dari fungsi, bukan dari komponen pada kitting, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kitting yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kitting dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan kitting dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait kitting") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan kitting") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait kitting" sebagai bekal masuk; tanpa bekal itu, kitting kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan kitting", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem perawatan intrusif berlebih justru dapat memicu cacat baru; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kitting sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Evaluasi objektif kemajuan.</p>
+  <h4>Poin bahasan</h4><p>Planner bebas reaktif, kit >=90%, rapat rutin, RTS 2-4 mgg, feedback >=85%.</p>
+  <h4>Definisi &amp; notasi</h4><p>Lulus minimal 4/5 indikator.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tinjau akhir bulan. (2) Perbaiki 1 titik terlemah. (3) Rayakan capaian.</p>
+  <h4>Contoh &amp; latihan</h4><p>Lembur darurat turun >30% saat kelima poin tercapai. Latihan: indikator terpenting stabilitas jadwal (kunci: kit >=90% / hanya jadwal RTS).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 11.</p>
+  <h4>Keterkaitan</h4><p>Persiapan masuk Bab 12-18. Sumber: Palmer (2019), Bab 12.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan kitting</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kitting secara tepat dalam rangkaian keterkaitan kitting dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kitting — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan kitting dalam keterkaitan kitting dengan bahasan lain di buku ini</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; kerangka kerja terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kitting, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Istilah penyusunnya — kitting — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan kitting dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kitting.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kitting, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan kitting dengan bahasan lain di buku ini yang memuat kitting: diketahui dan ditanyakan ditulis lebih dulu, pakem perawatan intrusif berlebih justru dapat memicu cacat baru diterapkan pada kitting baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kitting diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kitting, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan kitting dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang kitting") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam kitting") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang kitting" sebagai bekal masuk; tanpa bekal itu, kitting kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam kitting", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem run-to-failure sah untuk mode tanpa konsekuensi serius dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kitting ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (OEE mengukur ketersediaan, kinerja, dan mutu sekaligus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam kitting</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kitting secara tepat dalam rangkaian keterkaitan kitting dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kitting — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam kitting dalam keterkaitan kitting dengan bahasan lain di buku ini</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; dimensi hitung terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kitting sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Istilah penyusunnya — kitting — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan kitting dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kitting diringkas oleh pakem kelompok berikut: tujuh pertanyaan Moubray menuntun analisis RCM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kitting pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kitting dari awal sampai akhir: rumusan soal, penerapan pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding pada kitting, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kitting yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kitting dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan kitting dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan kitting") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan kitting" sebagai bekal masuk; tanpa bekal itu, kitting kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan kitting dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang perencanaan dan penjadwalan perawatan: job plan (langkah". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem RCM mulai dari fungsi, bukan dari komponen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kitting sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 12: Batas keabsahan uraian tentang perencanaan dan penjadwalan perawatan: job plan (langkah</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui pengertian perencanaan dan penjadwalan perawatan: job plan (langkah dan kedudukannya dalam bab ini; Penerapan perencanaan dan penjadwalan perawatan: job plan (langkah pada kasus nyata; Batas keabsahan dan kegagalan model perencanaan dan penjadwalan perawatan: job plan (langkah; Pertanyaan terbuka terkait perencanaan dan penjadwalan perawatan: job plan (langkah. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang perencanaan dan penjadwalan perawatan: job plan (langkah sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 12: Kontraktor dan Multi-Shift</h2></summary>
+<p><strong>Catatan:</strong> Integrasi vendor rutin dan serah terima antar shift.</p>
   <details>
-  <summary><h3>A. Pengertian perencanaan dan penjadwalan perawatan: job plan (langkah dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Paket Kerja Kontraktor Rutin</h3></summary>
+  <p><strong>Catatan:</strong> Lingkup tegas, hold point, dan kit siap.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perencanaan dan penjadwalan perawatan: job plan (langkah secara tepat dalam rangkaian batas keabsahan uraian tentang perencanaan dan penjadwalan perawatan: job plan (langkah. Pada akhir subbab, pembaca sanggup membedakan perencanaan dari penjadwalan perawatan: job plan (langkah dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang perencanaan dan penjadwalan perawatan: job plan (langkah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian perencanaan dalam batas keabsahan uraian tentang perencanaan dan penjadwalan perawatan: job plan (langkah</li>
-    <li>Pokok penjadwalan perawatan: job plan (langkah pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; kerangka kerja terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perencanaan dan penjadwalan perawatan: job plan (langkah sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: perawatan intrusif berlebih justru dapat memicu cacat baru. Istilah penyusunnya — perencanaan; penjadwalan perawatan: job plan (langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang perencanaan dan penjadwalan perawatan: job plan (langkah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perencanaan dan penjadwalan perawatan: job plan (langkah diringkas oleh pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perencanaan dan penjadwalan perawatan: job plan (langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perencanaan dari awal sampai akhir: rumusan soal, penerapan pakem tujuh pertanyaan Moubray menuntun analisis RCM pada perencanaan dan penjadwalan perawatan: job plan (langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perencanaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perencanaan dan penjadwalan perawatan: job plan (langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang perencanaan dan penjadwalan perawatan: job plan (langkah. Ruang subbab berikutnya ("Penerapan perencanaan dan penjadwalan perawatan: job plan (langkah pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, perencanaan dan penjadwalan perawatan: job plan (langkah meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang perencanaan dan penjadwalan perawatan: job plan (langkah. Ke depan, hasilnya diteruskan ke "Penerapan perencanaan dan penjadwalan perawatan: job plan (langkah pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perencanaan dan penjadwalan perawatan: job plan (langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada perencanaan dan penjadwalan perawatan: job plan (langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang perencanaan dan penjadwalan perawatan: job plan (langkah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem RCM mulai dari fungsi, bukan dari komponen, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menghindari jam menganggur vendor.</p>
+  <h4>Poin bahasan</h4><p>Tunjuk 1 pengawas internal sebelum vendor tiba.</p>
+  <h4>Definisi &amp; notasi</h4><p>Mesin dan kit wajib siap H-1.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Kunci lingkup. (2) Siapkan akses/izin. (3) Cek hasil bersama.</p>
+  <h4>Contoh &amp; latihan</h4><p>5 kontraktor tunggu izin 2 jam = 10 MH sia-sia. Latihan: penyiap mesin sebelum vendor tiba (kunci: tim internal).</p>
+  <h4>Batas Cakupan</h4><p>Kontrak EPC di Buku 46.</p>
+  <h4>Keterkaitan</h4><p>Efisiensi vendor rutin. Sumber: Gulati (2020), Bab 5.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan perencanaan dan penjadwalan perawatan: job plan (langkah pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Serah Terima Lintas Shift</h3></summary>
+  <p><strong>Catatan:</strong> Melanjutkan tugas besar tanpa ulang kerja.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perencanaan dan penjadwalan perawatan: job plan (langkah secara tepat dalam rangkaian batas keabsahan uraian tentang perencanaan dan penjadwalan perawatan: job plan (langkah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil perencanaan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan perencanaan dalam batas keabsahan uraian tentang perencanaan dan penjadwalan perawatan: job plan (langkah</li>
-    <li>Pokok penjadwalan perawatan: job plan (langkah pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; kerangka kerja terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perencanaan dan penjadwalan perawatan: job plan (langkah, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: perawatan intrusif berlebih justru dapat memicu cacat baru. Pembaca dikenalkan pada kosakata pokoknya — perencanaan; penjadwalan perawatan: job plan (langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang perencanaan dan penjadwalan perawatan: job plan (langkah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perencanaan dan penjadwalan perawatan: job plan (langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perencanaan dan penjadwalan perawatan: job plan (langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang perencanaan dan penjadwalan perawatan: job plan (langkah yang memuat perencanaan: diketahui dan ditanyakan ditulis lebih dulu, pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding diterapkan pada perencanaan dan penjadwalan perawatan: job plan (langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perencanaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perencanaan dan penjadwalan perawatan: job plan (langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang perencanaan dan penjadwalan perawatan: job plan (langkah. Ruang subbab sebelumnya ("Pengertian perencanaan dan penjadwalan perawatan: job plan (langkah dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model perencanaan dan penjadwalan perawatan: job plan (langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian perencanaan dan penjadwalan perawatan: job plan (langkah dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, perencanaan dan penjadwalan perawatan: job plan (langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model perencanaan dan penjadwalan perawatan: job plan (langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem tujuh pertanyaan Moubray menuntun analisis RCM dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada perencanaan dan penjadwalan perawatan: job plan (langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (RCM mulai dari fungsi, bukan dari komponen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Tidak ada baut lupa dikencangkan.</p>
+  <h4>Poin bahasan</h4><p>Overlap 15-30 menit; catatan selesai & sisa.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tanda pita merah untuk baut belum torsi final.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tandai fisik komponen. (2) Catat langkah. (3) Jalan bersama singkat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Mencegah shift malam melewatkan sisi baut belum kencang. Latihan: tanda baut belum torsi (kunci: pita merah).</p>
+  <h4>Batas Cakupan</h4><p>Disiplin serah terima.</p>
+  <h4>Keterkaitan</h4><p>Cegah cacat K3. Sumber: Palmer (2019), Bab 7.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model perencanaan dan penjadwalan perawatan: job plan (langkah</h3></summary>
-
+  <summary><h3>C. Bantuan Silang antar Area</h3></summary>
+  <p><strong>Catatan:</strong> Pinjam teknisi saat beban puncak sesaat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perencanaan dan penjadwalan perawatan: job plan (langkah secara tepat dalam rangkaian batas keabsahan uraian tentang perencanaan dan penjadwalan perawatan: job plan (langkah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai perencanaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam batas keabsahan uraian tentang perencanaan dan penjadwalan perawatan: job plan (langkah</li>
-    <li>Pokok kegagalan model perencanaan pada subbab ini</li>
-    <li>Pokok penjadwalan perawatan: job plan (langkah pada subbab ini</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; dimensi hitung terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perencanaan dan penjadwalan perawatan: job plan (langkah dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — perawatan intrusif berlebih justru dapat memicu cacat baru. Unsur istilah yang menyusunnya (perencanaan; penjadwalan perawatan: job plan (langkah) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang perencanaan dan penjadwalan perawatan: job plan (langkah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perencanaan dan penjadwalan perawatan: job plan (langkah bertumpu pada pakem kelompok ini: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perencanaan dan penjadwalan perawatan: job plan (langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang perencanaan dan penjadwalan perawatan: job plan (langkah diambil kasus yang memuat perencanaan, lalu perencanaan dan penjadwalan perawatan: job plan (langkah dikerjakan mengikuti pakem RCM mulai dari fungsi, bukan dari komponen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perencanaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perencanaan dan penjadwalan perawatan: job plan (langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang perencanaan dan penjadwalan perawatan: job plan (langkah. Ruang subbab sebelumnya ("Penerapan perencanaan dan penjadwalan perawatan: job plan (langkah pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait perencanaan dan penjadwalan perawatan: job plan (langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan perencanaan dan penjadwalan perawatan: job plan (langkah pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, perencanaan dan penjadwalan perawatan: job plan (langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait perencanaan dan penjadwalan perawatan: job plan (langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang perencanaan dan penjadwalan perawatan: job plan (langkah dengan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada perencanaan dan penjadwalan perawatan: job plan (langkah, kekeliruan khas pembaca adalah tertukar antara perencanaan dan penjadwalan perawatan: job plan (langkah, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Seimbangkan beban tanpa ganggu prioritas asal.</p>
+  <h4>Poin bahasan</h4><p>Hanya ambil dari WO prioritas rendah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Catat jam pinjam di kode biaya penerima.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Bandingkan prioritas. (2) Orientasi K3 area baru. (3) Kembalikan sesuai jadwal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pinjam 2 mekanik mempercepat outage 6 jam bottleneck. Latihan: syarat pinjam kru (kunci: dari WO prioritas lebih rendah).</p>
+  <h4>Batas Cakupan</h4><p>Koordinasi sumber daya.</p>
+  <h4>Keterkaitan</h4><p>Keluwesan organisasi. Sumber: Palmer (2019), Bab 7.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait perencanaan dan penjadwalan perawatan: job plan (langkah</h3></summary>
-
+  <summary><h3>D. Kerja Akhir Pekan Terencana</h3></summary>
+  <p><strong>Catatan:</strong> Lembur efisien dengan kit 100% siap Jumat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perencanaan dan penjadwalan perawatan: job plan (langkah secara tepat dalam rangkaian batas keabsahan uraian tentang perencanaan dan penjadwalan perawatan: job plan (langkah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil perencanaan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait perencanaan dalam batas keabsahan uraian tentang perencanaan dan penjadwalan perawatan: job plan (langkah</li>
-    <li>Pokok penjadwalan perawatan: job plan (langkah pada subbab ini</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; dimensi hitung terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perencanaan dan penjadwalan perawatan: job plan (langkah sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: perawatan intrusif berlebih justru dapat memicu cacat baru. Unsur istilah yang menyusunnya (perencanaan; penjadwalan perawatan: job plan (langkah) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang perencanaan dan penjadwalan perawatan: job plan (langkah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perencanaan dan penjadwalan perawatan: job plan (langkah diringkas oleh pakem kelompok berikut: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perencanaan dan penjadwalan perawatan: job plan (langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perencanaan dari awal sampai akhir: rumusan soal, penerapan pakem tujuh pertanyaan Moubray menuntun analisis RCM pada perencanaan dan penjadwalan perawatan: job plan (langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perencanaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perencanaan dan penjadwalan perawatan: job plan (langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang perencanaan dan penjadwalan perawatan: job plan (langkah. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model perencanaan dan penjadwalan perawatan: job plan (langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang perencanaan dan penjadwalan perawatan: job plan (langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model perencanaan dan penjadwalan perawatan: job plan (langkah" sebagai bekal masuk; tanpa bekal itu, perencanaan dan penjadwalan perawatan: job plan (langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang perencanaan dan penjadwalan perawatan: job plan (langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem run-to-failure sah untuk mode tanpa konsekuensi serius; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perencanaan dan penjadwalan perawatan: job plan (langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada perencanaan dan penjadwalan perawatan: job plan (langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang perencanaan dan penjadwalan perawatan: job plan (langkah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mencegah lembur boros tanpa hasil.</p>
+  <h4>Poin bahasan</h4><p>Daftar kerja beku Kamis; kit penuh Jumat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Produktivitas target sama hari biasa.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Beku Kamis. (2) Kit Jumat. (3) Evaluasi biaya vs downtime.</p>
+  <h4>Contoh &amp; latihan</h4><p>Paket Sabtu 8 j menuntaskan 2 WO besar tanpa ganggu produksi. Latihan: tenggat kit kerja Sabtu (kunci: Jumat siang).</p>
+  <h4>Batas Cakupan</h4><p>Terkait biaya Buku 17.</p>
+  <h4>Keterkaitan</h4><p>Efisiensi lembur terencana. Sumber: Palmer (2019), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang perencanaan dan penjadwalan perawatan: job plan (langkah</h3></summary>
-
+  <summary><h3>E. Visual Management Papan Kerja</h3></summary>
+  <p><strong>Catatan:</strong> Status jadwal, kit, dan hambatan terlihat 10 detik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perencanaan dan penjadwalan perawatan: job plan (langkah secara tepat dalam rangkaian batas keabsahan uraian tentang perencanaan dan penjadwalan perawatan: job plan (langkah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil perencanaan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang perencanaan dalam batas keabsahan uraian tentang perencanaan dan penjadwalan perawatan: job plan (langkah</li>
-    <li>Pokok penjadwalan perawatan: job plan (langkah pada subbab ini</li>
-    <li>Kerangka: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; kerangka kerja terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perencanaan dan penjadwalan perawatan: job plan (langkah sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: perawatan intrusif berlebih justru dapat memicu cacat baru. Unsur istilah yang menyusunnya (perencanaan; penjadwalan perawatan: job plan (langkah) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang perencanaan dan penjadwalan perawatan: job plan (langkah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perencanaan dan penjadwalan perawatan: job plan (langkah diringkas oleh pakem kelompok berikut: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perencanaan dan penjadwalan perawatan: job plan (langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perencanaan dari awal sampai akhir: rumusan soal, penerapan pakem RCM mulai dari fungsi, bukan dari komponen pada perencanaan dan penjadwalan perawatan: job plan (langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perencanaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perencanaan dan penjadwalan perawatan: job plan (langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang perencanaan dan penjadwalan perawatan: job plan (langkah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait perencanaan dan penjadwalan perawatan: job plan (langkah") dan subbab berikutnya ("Sintesis sementara mengenai perencanaan dan penjadwalan perawatan: job plan (langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait perencanaan dan penjadwalan perawatan: job plan (langkah" sebagai bekal masuk; tanpa bekal itu, perencanaan dan penjadwalan perawatan: job plan (langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai perencanaan dan penjadwalan perawatan: job plan (langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem tujuh pertanyaan Moubray menuntun analisis RCM; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perencanaan dan penjadwalan perawatan: job plan (langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada perencanaan dan penjadwalan perawatan: job plan (langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang perencanaan dan penjadwalan perawatan: job plan (langkah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Transparansi progres seluruh kru.</p>
+  <h4>Poin bahasan</h4><p>Kolom: Belum Siap, Kitted, Hari Ini, Berjalan, Selesai.</p>
+  <h4>Definisi &amp; notasi</h4><p>Stiker merah untuk tugas tertahan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Perbarui pagi/sore. (2) Sorot hambatan. (3) Pakai briefing pagi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Manajer langsung lihat 3 WO kurang part tanpa buka laporan. Latihan: manfaat utama papan visual (kunci: transparansi cepat).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 12.</p>
+  <h4>Keterkaitan</h4><p>Disiplin harian. Sumber: Gulati (2020), Bab 5.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai perencanaan dan penjadwalan perawatan: job plan (langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perencanaan dan penjadwalan perawatan: job plan (langkah secara tepat dalam rangkaian batas keabsahan uraian tentang perencanaan dan penjadwalan perawatan: job plan (langkah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil perencanaan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai perencanaan dalam batas keabsahan uraian tentang perencanaan dan penjadwalan perawatan: job plan (langkah</li>
-    <li>Pokok penjadwalan perawatan: job plan (langkah pada subbab ini</li>
-    <li>Kerangka: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; kerangka kerja terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perencanaan dan penjadwalan perawatan: job plan (langkah, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: perawatan intrusif berlebih justru dapat memicu cacat baru. Pembaca dikenalkan pada kosakata pokoknya — perencanaan; penjadwalan perawatan: job plan (langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang perencanaan dan penjadwalan perawatan: job plan (langkah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perencanaan dan penjadwalan perawatan: job plan (langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perencanaan dan penjadwalan perawatan: job plan (langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang perencanaan dan penjadwalan perawatan: job plan (langkah yang memuat perencanaan: diketahui dan ditanyakan ditulis lebih dulu, pakem run-to-failure sah untuk mode tanpa konsekuensi serius diterapkan pada perencanaan dan penjadwalan perawatan: job plan (langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perencanaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perencanaan dan penjadwalan perawatan: job plan (langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang perencanaan dan penjadwalan perawatan: job plan (langkah. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang perencanaan dan penjadwalan perawatan: job plan (langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang perencanaan dan penjadwalan perawatan: job plan (langkah" sebagai bekal masuk; tanpa bekal itu, perencanaan dan penjadwalan perawatan: job plan (langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang perencanaan dan penjadwalan perawatan: job plan (langkah untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada backlog management". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem RCM mulai dari fungsi, bukan dari komponen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada perencanaan dan penjadwalan perawatan: job plan (langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (OEE mengukur ketersediaan, kinerja, dan mutu sekaligus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 13: Besaran dan hubungan kunci pada backlog management</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui bukti, data, dan contoh pendukung backlog management; Penerapan backlog management pada kasus nyata; Batas keabsahan dan kegagalan model backlog management; Salah tafsir yang lazim mengenai backlog management. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada backlog management sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 13: Kesalahan Umum Planning dan Scheduling</h2></summary>
+<p><strong>Catatan:</strong> Jebakan klasik penggagal sistem perencanaan.</p>
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung backlog management</h3></summary>
-
+  <summary><h3>A. Jadwal Hanya 70% Jam Tersedia</h3></summary>
+  <p><strong>Catatan:</strong> Menyisakan ruang kosong justru menurunkan hasil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan backlog management secara tepat dalam rangkaian besaran dan hubungan kunci pada backlog management. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai backlog management — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam besaran dan hubungan kunci pada backlog management</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung backlog management pada subbab ini</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; dimensi hitung terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti backlog management sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Unsur istilah yang menyusunnya (backlog management) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada backlog management umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur backlog management diringkas oleh pakem kelompok berikut: tujuh pertanyaan Moubray menuntun analisis RCM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi backlog management pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus backlog management dari awal sampai akhir: rumusan soal, penerapan pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding pada backlog management, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data backlog management yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang backlog management dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada backlog management dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan backlog management pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, backlog management meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada backlog management. Ke depan, hasilnya diteruskan ke "Penerapan backlog management pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem perawatan intrusif berlebih justru dapat memicu cacat baru; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil backlog management sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pahami jadwal penuh 100% menurut Palmer.</p>
+  <h4>Poin bahasan</h4><p>Ruang kosong cepat terisi tugas tak penting.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pakai WO fill-in, bukan mengosongkan jadwal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Isi 100% jam tersedia. (2) Geser bawah bila darurat. (3) Ukur alasan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jadwal 100% capai 85-90% vs jadwal 70% capai <65%. Latihan: cara tepat siaga darurat (kunci: WO fill-in dan kru kecil reaktif).</p>
+  <h4>Batas Cakupan</h4><p>Koreksi Bab 1C.</p>
+  <h4>Keterkaitan</h4><p>Kesalahan tersering. Sumber: Palmer (2019), Bab 3.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan backlog management pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Menjadwalkan WO Tanpa Material</h3></summary>
+  <p><strong>Catatan:</strong> Mengirim kru saat part belum ada di gudang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan backlog management secara tepat dalam rangkaian besaran dan hubungan kunci pada backlog management. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil backlog management dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan backlog management pada kasus nyata dalam besaran dan hubungan kunci pada backlog management</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; kerangka kerja terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: backlog management dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — RCM mulai dari fungsi, bukan dari komponen. Unsur istilah yang menyusunnya (backlog management) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada backlog management umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada backlog management bertumpu pada pakem kelompok ini: run-to-failure sah untuk mode tanpa konsekuensi serius. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal backlog management dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada backlog management diambil kasus yang memuat backlog management, lalu backlog management dikerjakan mengikuti pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data backlog management dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga backlog management harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada backlog management. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung backlog management") dan subbab berikutnya ("Batas keabsahan dan kegagalan model backlog management") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung backlog management" sebagai bekal masuk; tanpa bekal itu, backlog management kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model backlog management", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada backlog management dengan pakem tujuh pertanyaan Moubray menuntun analisis RCM; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada backlog management, kekeliruan khas pembaca adalah tertukar antara backlog management dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Tegakkan gerbang keras status RTS.</p>
+  <h4>Poin bahasan</h4><p>WO WAIT-MAT dilarang masuk jadwal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Gagal kit mengikis kepercayaan operasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Kunci RTS hanya saat kit lengkap. (2) Tunda ke W+2. (3) Isi WO lain.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bongkar pompa tanpa seal membuang 2 jam sia-sia. Latihan: status wajib sebelum jadwal (kunci: RTS).</p>
+  <h4>Batas Cakupan</h4><p>Koreksi Bab 3-4.</p>
+  <h4>Keterkaitan</h4><p>Kredibilitas jadwal. Sumber: Palmer (2019), Bab 8.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model backlog management</h3></summary>
-
+  <summary><h3>C. Planner Jadi Pemadam Kebakaran</h3></summary>
+  <p><strong>Catatan:</strong> Menarik planner tiap ada darurat hari ini.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan backlog management secara tepat dalam rangkaian besaran dan hubungan kunci pada backlog management. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil backlog management dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada backlog management</li>
-    <li>Pokok kegagalan model backlog management pada subbab ini</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; dimensi hitung terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti backlog management sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Istilah penyusunnya — backlog management — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada backlog management. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur backlog management diringkas oleh pakem kelompok berikut: tujuh pertanyaan Moubray menuntun analisis RCM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi backlog management pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus backlog management dari awal sampai akhir: rumusan soal, penerapan pakem run-to-failure sah untuk mode tanpa konsekuensi serius pada backlog management, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data backlog management yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang backlog management dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada backlog management. Ruang subbab sebelumnya ("Penerapan backlog management pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai backlog management") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan backlog management pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, backlog management kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai backlog management", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem RCM mulai dari fungsi, bukan dari komponen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil backlog management sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Lindungi fokus masa depan planner.</p>
+  <h4>Poin bahasan</h4><p>Planner: minggu depan; Supervisor: hari ini.</p>
+  <h4>Definisi &amp; notasi</h4><p>Hanya libatkan planner bila darurat butuh part baru.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tulis batas tugas. (2) Ukur % waktu non-reaktif. (3) Lindungi fokus.</p>
+  <h4>Contoh &amp; latihan</h4><p>50% waktu reaktif meruntuhkan jadwal minggu depan. Latihan: penanggung jawab darurat hari ini (kunci: supervisor eksekusi).</p>
+  <h4>Batas Cakupan</h4><p>Koreksi Bab 1B.</p>
+  <h4>Keterkaitan</h4><p>Kelangsungan sistem. Sumber: Palmer (2019), Bab 2.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai backlog management</h3></summary>
-
+  <summary><h3>D. Job Plan Terlalu Panjang</h3></summary>
+  <p><strong>Catatan:</strong> 10 halaman untuk ganti sabuk V sederhana.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan backlog management secara tepat dalam rangkaian besaran dan hubungan kunci pada backlog management. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai backlog management — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai backlog management dalam besaran dan hubungan kunci pada backlog management</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; dimensi hitung terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: backlog management dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Istilah penyusunnya — backlog management — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada backlog management. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada backlog management bertumpu pada pakem kelompok ini: tujuh pertanyaan Moubray menuntun analisis RCM. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal backlog management dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada backlog management diambil kasus yang memuat backlog management, lalu backlog management dikerjakan mengikuti pakem perawatan intrusif berlebih justru dapat memicu cacat baru sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data backlog management dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga backlog management harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada backlog management. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model backlog management") dan subbab berikutnya ("Pertanyaan terbuka terkait backlog management") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model backlog management" sebagai bekal masuk; tanpa bekal itu, backlog management kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait backlog management", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada backlog management dengan pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada backlog management, kekeliruan khas pembaca adalah tertukar antara backlog management dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Sesuaikan detail dengan keahlian teknisi.</p>
+  <h4>Poin bahasan</h4><p>Aturan praktis 1 halaman untuk tugas rutin.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rinci hanya pada tugas langka atau risiko K3 tinggi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Fokus poin aksi, kunci, K3. (2) Hindari teori dasar. (3) Tambah gambar seperlunya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kartu 1 halaman jauh lebih dibaca daripada manual 12 halaman. Latihan: kapan detail rinci perlu (kunci: tugas langka/kritis K3/toleransi ketat).</p>
+  <h4>Batas Cakupan</h4><p>Koreksi Bab 2A.</p>
+  <h4>Keterkaitan</h4><p>Efisiensi waktu planner. Sumber: Palmer (2019), Bab 5.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait backlog management</h3></summary>
-
+  <summary><h3>E. Tidak Menutup Umpan Balik</h3></summary>
+  <p><strong>Catatan:</strong> Estimasi salah terus berulang tiap bulan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan backlog management secara tepat dalam rangkaian besaran dan hubungan kunci pada backlog management. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil backlog management dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait backlog management dalam besaran dan hubungan kunci pada backlog management</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; kerangka kerja terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti backlog management sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Pembaca dikenalkan pada kosakata pokoknya — backlog management — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada backlog management, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur backlog management diringkas oleh pakem kelompok berikut: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi backlog management pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus backlog management dari awal sampai akhir: rumusan soal, penerapan pakem perawatan intrusif berlebih justru dapat memicu cacat baru pada backlog management, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data backlog management yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang backlog management dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada backlog management. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai backlog management") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan backlog management") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai backlog management" sebagai bekal masuk; tanpa bekal itu, backlog management kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan backlog management", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil backlog management sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Wajibkan pembaruan SJP dari catatan aktual.</p>
+  <h4>Poin bahasan</h4><p>Kartu umpan balik pascakerja dari teknisi ke planner.</p>
+  <h4>Definisi &amp; notasi</h4><p>Estimasi statis mengikis akurasi jadwal dari bulan ke bulan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) 30 menit tiap Jumat baca kartu selesai. (2) Update SJP. (3) Apresiasi saran kru.</p>
+  <h4>Contoh &amp; latihan</h4><p>Teknisi rajin mencatat bila sarannya langsung muncul di SJP baru. Latihan: durasi mingguan review feedback (kunci: ~30 menit Jumat).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 13.</p>
+  <h4>Keterkaitan</h4><p>Perbaikan berkelanjutan. Sumber: Palmer (2019), Bab 5.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan backlog management</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan backlog management secara tepat dalam rangkaian besaran dan hubungan kunci pada backlog management. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil backlog management dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan backlog management dalam besaran dan hubungan kunci pada backlog management</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; kerangka kerja terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah backlog management, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Istilah penyusunnya — backlog management — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada backlog management. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks backlog management.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada backlog management, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada backlog management yang memuat backlog management: diketahui dan ditanyakan ditulis lebih dulu, pakem run-to-failure sah untuk mode tanpa konsekuensi serius diterapkan pada backlog management baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada backlog management diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada backlog management, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada backlog management. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait backlog management") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait backlog management" sebagai bekal masuk; tanpa bekal itu, backlog management kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada backlog management untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang shutdown mingguan/bulanan". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem perawatan intrusif berlebih justru dapat memicu cacat baru dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada backlog management ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (OEE mengukur ketersediaan, kinerja, dan mutu sekaligus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 14: Sejarah perkembangan pemahaman tentang shutdown mingguan/bulanan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui besaran penentu dan hubungan dasar shutdown mingguan/bulanan; Bukti, data, dan contoh pendukung shutdown mingguan/bulanan; Penerapan shutdown mingguan/bulanan pada kasus nyata; Salah tafsir yang lazim mengenai shutdown mingguan/bulanan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang shutdown mingguan/bulanan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 14: Studi Kasus Jadwal Mingguan</h2></summary>
+<p><strong>Catatan:</strong> Menyusun jadwal nyata kru 4 mekanik dari kapasitas ke evaluasi.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar shutdown mingguan/bulanan</h3></summary>
-
+  <summary><h3>A. Kapasitas Bersih Kru</h3></summary>
+  <p><strong>Catatan:</strong> 160 jam kotor dikurangi rapat 4 j dan cuti 16 j.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shutdown mingguan/bulanan secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang shutdown mingguan/bulanan. Pada akhir subbab, pembaca sanggup membedakan shutdown mingguan/bulanan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang shutdown mingguan/bulanan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang shutdown mingguan/bulanan</li>
-    <li>Pokok hubungan dasar shutdown mingguan/bulanan pada subbab ini</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dimensi hitung terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti shutdown mingguan/bulanan sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Pembaca dikenalkan pada kosakata pokoknya — shutdown mingguan/bulanan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang shutdown mingguan/bulanan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur shutdown mingguan/bulanan diringkas oleh pakem kelompok berikut: run-to-failure sah untuk mode tanpa konsekuensi serius. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi shutdown mingguan/bulanan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus shutdown mingguan/bulanan dari awal sampai akhir: rumusan soal, penerapan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus pada shutdown mingguan/bulanan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data shutdown mingguan/bulanan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang shutdown mingguan/bulanan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang shutdown mingguan/bulanan. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung shutdown mingguan/bulanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, shutdown mingguan/bulanan meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang shutdown mingguan/bulanan. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung shutdown mingguan/bulanan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem tujuh pertanyaan Moubray menuntun analisis RCM; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil shutdown mingguan/bulanan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada shutdown mingguan/bulanan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang shutdown mingguan/bulanan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem run-to-failure sah untuk mode tanpa konsekuensi serius, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menghitung J_tersedia jujur.</p>
+  <h4>Poin bahasan</h4><p>4 mekanik x 5 hari x 8 jam.</p>
+  <h4>Definisi &amp; notasi</h4><p>J_tersedia = 160 - 4 - 16 = 140 MH.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Cek hadir. (2) Potong rapat/cuti. (3) Jadikan plafon 100%.</p>
+  <h4>Contoh &amp; latihan</h4><p>Plafon jadwal mingguan tepat 140 MH WO RTS. Latihan: J_tersedia bila tanpa cuti/training (kunci: 156 MH).</p>
+  <h4>Batas Cakupan</h4><p>Penerapan Bab 1C.</p>
+  <h4>Keterkaitan</h4><p>Langkah awal jadwal. Sumber: Palmer (2019), Bab 3.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung shutdown mingguan/bulanan</h3></summary>
-
+  <summary><h3>B. Memilih WO dari Backlog RTS</h3></summary>
+  <p><strong>Catatan:</strong> 5 WO utama total 140 MH + cadangan fill-in.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shutdown mingguan/bulanan secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang shutdown mingguan/bulanan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai shutdown mingguan/bulanan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang shutdown mingguan/bulanan</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung shutdown mingguan/bulanan pada subbab ini</li>
-    <li>Kerangka: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; dimensi hitung terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah shutdown mingguan/bulanan, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Istilah penyusunnya — shutdown mingguan/bulanan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang shutdown mingguan/bulanan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks shutdown mingguan/bulanan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada shutdown mingguan/bulanan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang shutdown mingguan/bulanan yang memuat shutdown mingguan/bulanan: diketahui dan ditanyakan ditulis lebih dulu, pakem run-to-failure sah untuk mode tanpa konsekuensi serius diterapkan pada shutdown mingguan/bulanan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada shutdown mingguan/bulanan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada shutdown mingguan/bulanan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang shutdown mingguan/bulanan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar shutdown mingguan/bulanan") dan subbab berikutnya ("Penerapan shutdown mingguan/bulanan pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar shutdown mingguan/bulanan" sebagai bekal masuk; tanpa bekal itu, shutdown mingguan/bulanan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan shutdown mingguan/bulanan pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem tujuh pertanyaan Moubray menuntun analisis RCM dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Seimbangkan prioritas dan PM.</p>
+  <h4>Poin bahasan</h4><p>32 + 24 + 40 + 28 + 16 = 140 MH.</p>
+  <h4>Definisi &amp; notasi</h4><p>Semua WO wajib RTS dan kitted.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Cek kit. (2) Masukkan PM wajib. (3) Siapkan fill-in 16 MH.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pengisian penuh menjaga kru produktif tanpa overload. Latihan: sisa jam bila WO 40 MH ditunda (kunci: 40 MH).</p>
+  <h4>Batas Cakupan</h4><p>Penerapan Bab 4-5.</p>
+  <h4>Keterkaitan</h4><p>Simulasi realistis. Sumber: Palmer (2019), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan shutdown mingguan/bulanan pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Distribusi Senin sampai Jumat</h3></summary>
+  <p><strong>Catatan:</strong> Meratakan beban agar tak menumpuk satu hari.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shutdown mingguan/bulanan secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang shutdown mingguan/bulanan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok shutdown mingguan/bulanan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan shutdown mingguan/bulanan pada kasus nyata dalam sejarah perkembangan pemahaman tentang shutdown mingguan/bulanan</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; kerangka kerja terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah shutdown mingguan/bulanan, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: perawatan intrusif berlebih justru dapat memicu cacat baru. Unsur istilah yang menyusunnya (shutdown mingguan/bulanan) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang shutdown mingguan/bulanan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks shutdown mingguan/bulanan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada shutdown mingguan/bulanan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang shutdown mingguan/bulanan yang memuat shutdown mingguan/bulanan: diketahui dan ditanyakan ditulis lebih dulu, pakem RCM mulai dari fungsi, bukan dari komponen diterapkan pada shutdown mingguan/bulanan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada shutdown mingguan/bulanan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada shutdown mingguan/bulanan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang shutdown mingguan/bulanan. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung shutdown mingguan/bulanan") dan subbab berikutnya ("Salah tafsir yang lazim mengenai shutdown mingguan/bulanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung shutdown mingguan/bulanan" sebagai bekal masuk; tanpa bekal itu, shutdown mingguan/bulanan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai shutdown mingguan/bulanan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada shutdown mingguan/bulanan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kurva P-F memberi jendela deteksi sebelum gagal fungsional); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Hindari bentrok window dan alat angkat.</p>
+  <h4>Poin bahasan</h4><p>Sen 28, Sel 28, Rab 32, Kam 28, Jum 24 MH.</p>
+  <h4>Definisi &amp; notasi</h4><p>Total = 140 MH.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Taruh henti produksi di changeover. (2) Jumat agak ringan. (3) Cek alat angkat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Distribusi merata mempermudah pengawasan. Latihan: selisih hari terberat dan teringan (kunci: 8 MH).</p>
+  <h4>Batas Cakupan</h4><p>Penerapan Bab 5C.</p>
+  <h4>Keterkaitan</h4><p>Siap rapat mingguan. Sumber: Palmer (2019), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai shutdown mingguan/bulanan</h3></summary>
-
+  <summary><h3>D. Gangguan Break-In Hari Rabu</h3></summary>
+  <p><strong>Catatan:</strong> 1 darurat pompa 12 MH menggeser WO rendah.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shutdown mingguan/bulanan secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang shutdown mingguan/bulanan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok shutdown mingguan/bulanan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai shutdown mingguan/bulanan dalam sejarah perkembangan pemahaman tentang shutdown mingguan/bulanan</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; kerangka kerja terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti shutdown mingguan/bulanan sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Pembaca dikenalkan pada kosakata pokoknya — shutdown mingguan/bulanan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang shutdown mingguan/bulanan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur shutdown mingguan/bulanan diringkas oleh pakem kelompok berikut: perawatan intrusif berlebih justru dapat memicu cacat baru. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi shutdown mingguan/bulanan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus shutdown mingguan/bulanan dari awal sampai akhir: rumusan soal, penerapan pakem tujuh pertanyaan Moubray menuntun analisis RCM pada shutdown mingguan/bulanan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data shutdown mingguan/bulanan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang shutdown mingguan/bulanan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang shutdown mingguan/bulanan. Ruang subbab sebelumnya ("Penerapan shutdown mingguan/bulanan pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait shutdown mingguan/bulanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan shutdown mingguan/bulanan pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, shutdown mingguan/bulanan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait shutdown mingguan/bulanan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem RCM mulai dari fungsi, bukan dari komponen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil shutdown mingguan/bulanan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada shutdown mingguan/bulanan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang shutdown mingguan/bulanan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem perawatan intrusif berlebih justru dapat memicu cacat baru, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Terapkan pertukaran transparan.</p>
+  <h4>Poin bahasan</h4><p>WO-4 (16 MH, P3) digeser ke W+2.</p>
+  <h4>Definisi &amp; notasi</h4><p>Total jam tetap ~136-140 MH.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Konfirmasi darurat. (2) Catat log. (3) Retur kit WO batal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Menyelamatkan pompa kritis tanpa lembur paksa. Latihan: pemberi otorisasi tukar (kunci: manajer perawatan/produksi).</p>
+  <h4>Batas Cakupan</h4><p>Integrasi Bab 5D & 6D.</p>
+  <h4>Keterkaitan</h4><p>Dinamika nyata pabrik. Sumber: Palmer (2019), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait shutdown mingguan/bulanan</h3></summary>
-
+  <summary><h3>E. Evaluasi Akhir Pekan</h3></summary>
+  <p><strong>Catatan:</strong> 4/5 WO selesai = kepatuhan 80%.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shutdown mingguan/bulanan secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang shutdown mingguan/bulanan. Pada akhir subbab, pembaca sanggup membedakan shutdown mingguan/bulanan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang shutdown mingguan/bulanan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait shutdown mingguan/bulanan dalam sejarah perkembangan pemahaman tentang shutdown mingguan/bulanan</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; kerangka kerja terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: shutdown mingguan/bulanan dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tujuh pertanyaan Moubray menuntun analisis RCM. Istilah penyusunnya — shutdown mingguan/bulanan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang shutdown mingguan/bulanan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada shutdown mingguan/bulanan bertumpu pada pakem kelompok ini: RCM mulai dari fungsi, bukan dari komponen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal shutdown mingguan/bulanan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang shutdown mingguan/bulanan diambil kasus yang memuat shutdown mingguan/bulanan, lalu shutdown mingguan/bulanan dikerjakan mengikuti pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data shutdown mingguan/bulanan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga shutdown mingguan/bulanan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang shutdown mingguan/bulanan. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai shutdown mingguan/bulanan") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam shutdown mingguan/bulanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai shutdown mingguan/bulanan" sebagai bekal masuk; tanpa bekal itu, shutdown mingguan/bulanan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam shutdown mingguan/bulanan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang shutdown mingguan/bulanan dengan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Tutup siklus dan catat ke W+2.</p>
+  <h4>Poin bahasan</h4><p>1 WO geser akibat break-in.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kepatuhan = 4 / 5 x 100% = 80%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Lapor minggu depan. (2) Tinjau alasan. (3) Prioritaskan sisa ke W+2.</p>
+  <h4>Contoh &amp; latihan</h4><p>80% saat ada darurat menunjukkan sistem sehat. Latihan: kepatuhan bila 3/5 selesai (kunci: 60%).</p>
+  <h4>Batas Cakupan</h4><p>KPI rinci di Buku 25.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 14. Sumber: Palmer (2019), Bab 3 & 6.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam shutdown mingguan/bulanan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shutdown mingguan/bulanan secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang shutdown mingguan/bulanan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai shutdown mingguan/bulanan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam shutdown mingguan/bulanan dalam sejarah perkembangan pemahaman tentang shutdown mingguan/bulanan</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; dimensi hitung terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti shutdown mingguan/bulanan sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Pembaca dikenalkan pada kosakata pokoknya — shutdown mingguan/bulanan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang shutdown mingguan/bulanan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur shutdown mingguan/bulanan diringkas oleh pakem kelompok berikut: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi shutdown mingguan/bulanan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus shutdown mingguan/bulanan dari awal sampai akhir: rumusan soal, penerapan pakem run-to-failure sah untuk mode tanpa konsekuensi serius pada shutdown mingguan/bulanan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data shutdown mingguan/bulanan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang shutdown mingguan/bulanan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang shutdown mingguan/bulanan. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait shutdown mingguan/bulanan") dan subbab berikutnya ("Sintesis sementara mengenai shutdown mingguan/bulanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait shutdown mingguan/bulanan" sebagai bekal masuk; tanpa bekal itu, shutdown mingguan/bulanan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai shutdown mingguan/bulanan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem tujuh pertanyaan Moubray menuntun analisis RCM; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil shutdown mingguan/bulanan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai shutdown mingguan/bulanan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shutdown mingguan/bulanan secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang shutdown mingguan/bulanan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil shutdown mingguan/bulanan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai shutdown mingguan/bulanan dalam sejarah perkembangan pemahaman tentang shutdown mingguan/bulanan</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; dimensi hitung terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti shutdown mingguan/bulanan sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: run-to-failure sah untuk mode tanpa konsekuensi serius. Pembaca dikenalkan pada kosakata pokoknya — shutdown mingguan/bulanan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang shutdown mingguan/bulanan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur shutdown mingguan/bulanan diringkas oleh pakem kelompok berikut: perawatan intrusif berlebih justru dapat memicu cacat baru. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi shutdown mingguan/bulanan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus shutdown mingguan/bulanan dari awal sampai akhir: rumusan soal, penerapan pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding pada shutdown mingguan/bulanan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data shutdown mingguan/bulanan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang shutdown mingguan/bulanan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang shutdown mingguan/bulanan. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam shutdown mingguan/bulanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam shutdown mingguan/bulanan" sebagai bekal masuk; tanpa bekal itu, shutdown mingguan/bulanan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang shutdown mingguan/bulanan untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang koordinasi maintenance–operasi–produksi". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil shutdown mingguan/bulanan sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 15: Salah tafsir yang lazim tentang koordinasi maintenance–operasi–produksi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui bukti, data, dan contoh pendukung koordinasi maintenance–operasi–produksi; Penerapan koordinasi maintenance–operasi–produksi pada kasus nyata; Batas keabsahan dan kegagalan model koordinasi maintenance–operasi–produksi; Salah tafsir yang lazim mengenai koordinasi maintenance–operasi–produksi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang koordinasi maintenance–operasi–produksi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 15: Latihan Evaluasi Buku 26</h2></summary>
+<p><strong>Catatan:</strong> Lima latihan numerik mandiri penguasaan inti.</p>
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung koordinasi maintenance–operasi–produksi</h3></summary>
-
+  <summary><h3>A. Latihan 1: Kapasitas Wrench Time</h3></summary>
+  <p><strong>Catatan:</strong> 15 teknisi, 8 jam; WT 32% naik ke 52%.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koordinasi maintenance–operasi–produksi secara tepat dalam rangkaian salah tafsir yang lazim tentang koordinasi maintenance–operasi–produksi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai koordinasi maintenance–operasi–produksi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam salah tafsir yang lazim tentang koordinasi maintenance–operasi–produksi</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung koordinasi maintenance–operasi–produksi pada subbab ini</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; dimensi hitung terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti koordinasi maintenance–operasi–produksi sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Istilah penyusunnya — koordinasi maintenance–operasi–produksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang koordinasi maintenance–operasi–produksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur koordinasi maintenance–operasi–produksi diringkas oleh pakem kelompok berikut: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi koordinasi maintenance–operasi–produksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus koordinasi maintenance–operasi–produksi dari awal sampai akhir: rumusan soal, penerapan pakem perawatan intrusif berlebih justru dapat memicu cacat baru pada koordinasi maintenance–operasi–produksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data koordinasi maintenance–operasi–produksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang koordinasi maintenance–operasi–produksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang koordinasi maintenance–operasi–produksi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan koordinasi maintenance–operasi–produksi pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, koordinasi maintenance–operasi–produksi meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang koordinasi maintenance–operasi–produksi. Ke depan, hasilnya diteruskan ke "Penerapan koordinasi maintenance–operasi–produksi pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil koordinasi maintenance–operasi–produksi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada koordinasi maintenance–operasi–produksi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang koordinasi maintenance–operasi–produksi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Hitung selisih jam aktif harian.</p>
+  <h4>Poin bahasan</h4><p>Awal 38,4 j vs Target 62,4 j.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jam aktif = n x jam x WT.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Hitung awal. (2) Hitung target. (3) Cari persen naik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tambahan +24 jam/hari (+62,5%). Latihan: persen kenaikan tersebut (kunci: +62,5%).</p>
+  <h4>Batas Cakupan</h4><p>Menguji Bab 1A.</p>
+  <h4>Keterkaitan</h4><p>Latihan dasar wajib. Sumber: Palmer (2019), Bab 1.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan koordinasi maintenance–operasi–produksi pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Latihan 2: Backlog Crew-Weeks</h3></summary>
+  <p><strong>Catatan:</strong> RTS 1.350 MH; kapasitas 300 MH/mgg.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koordinasi maintenance–operasi–produksi secara tepat dalam rangkaian salah tafsir yang lazim tentang koordinasi maintenance–operasi–produksi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok koordinasi maintenance–operasi–produksi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan koordinasi maintenance–operasi–produksi pada kasus nyata dalam salah tafsir yang lazim tentang koordinasi maintenance–operasi–produksi</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; kerangka kerja terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti koordinasi maintenance–operasi–produksi sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Pembaca dikenalkan pada kosakata pokoknya — koordinasi maintenance–operasi–produksi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang koordinasi maintenance–operasi–produksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur koordinasi maintenance–operasi–produksi diringkas oleh pakem kelompok berikut: tujuh pertanyaan Moubray menuntun analisis RCM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi koordinasi maintenance–operasi–produksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus koordinasi maintenance–operasi–produksi dari awal sampai akhir: rumusan soal, penerapan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus pada koordinasi maintenance–operasi–produksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data koordinasi maintenance–operasi–produksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang koordinasi maintenance–operasi–produksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang koordinasi maintenance–operasi–produksi. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung koordinasi maintenance–operasi–produksi") dan subbab berikutnya ("Batas keabsahan dan kegagalan model koordinasi maintenance–operasi–produksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung koordinasi maintenance–operasi–produksi" sebagai bekal masuk; tanpa bekal itu, koordinasi maintenance–operasi–produksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model koordinasi maintenance–operasi–produksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem run-to-failure sah untuk mode tanpa konsekuensi serius; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil koordinasi maintenance–operasi–produksi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada koordinasi maintenance–operasi–produksi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang koordinasi maintenance–operasi–produksi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tujuh pertanyaan Moubray menuntun analisis RCM, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Tentukan status kesehatan backlog.</p>
+  <h4>Poin bahasan</h4><p>1.350 / 300 = 4,5 minggu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Backlog = RTS / kapasitas mingguan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Bagi langsung. (2) Bandingkan 2-4 mgg.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sedikit di atas batas sehat 4 mgg. Latihan: MH dipangkas untuk 3,5 mgg (kunci: 300 MH).</p>
+  <h4>Batas Cakupan</h4><p>Menguji Bab 4A.</p>
+  <h4>Keterkaitan</h4><p>Evaluasi cepat kapasitas. Sumber: Palmer (2019), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model koordinasi maintenance–operasi–produksi</h3></summary>
-
+  <summary><h3>C. Latihan 3: Window Henti Minimum</h3></summary>
+  <p><strong>Catatan:</strong> Kerja 4 j, isolasi 0,5 j, startup 0,5 j, margin 15%.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koordinasi maintenance–operasi–produksi secara tepat dalam rangkaian salah tafsir yang lazim tentang koordinasi maintenance–operasi–produksi. Pada akhir subbab, pembaca sanggup membedakan koordinasi maintenance–operasi–produksi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang koordinasi maintenance–operasi–produksi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang koordinasi maintenance–operasi–produksi</li>
-    <li>Pokok kegagalan model koordinasi maintenance–operasi–produksi pada subbab ini</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; dimensi hitung terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: koordinasi maintenance–operasi–produksi dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tujuh pertanyaan Moubray menuntun analisis RCM. Istilah penyusunnya — koordinasi maintenance–operasi–produksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang koordinasi maintenance–operasi–produksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada koordinasi maintenance–operasi–produksi bertumpu pada pakem kelompok ini: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal koordinasi maintenance–operasi–produksi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang koordinasi maintenance–operasi–produksi diambil kasus yang memuat koordinasi maintenance–operasi–produksi, lalu koordinasi maintenance–operasi–produksi dikerjakan mengikuti pakem run-to-failure sah untuk mode tanpa konsekuensi serius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data koordinasi maintenance–operasi–produksi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga koordinasi maintenance–operasi–produksi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang koordinasi maintenance–operasi–produksi. Ruang subbab sebelumnya ("Penerapan koordinasi maintenance–operasi–produksi pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai koordinasi maintenance–operasi–produksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan koordinasi maintenance–operasi–produksi pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, koordinasi maintenance–operasi–produksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai koordinasi maintenance–operasi–produksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang koordinasi maintenance–operasi–produksi dengan pakem RCM mulai dari fungsi, bukan dari komponen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada koordinasi maintenance–operasi–produksi, kekeliruan khas pembaca adalah tertukar antara koordinasi maintenance–operasi–produksi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Hindari memesan window pendek.</p>
+  <h4>Poin bahasan</h4><p>(4+0,5+0,5) x 1,15 = 5,75 j.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pesan dibulatkan ke atas 6,0 jam.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Jumlah durasi. (2) Kali 1,15. (3) Bulatkan naik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Memesan 6,0 jam memberi ruang aman. Latihan: tanpa margin untuk 6+1+1 j (kunci: 8,0 jam).</p>
+  <h4>Batas Cakupan</h4><p>Menguji Bab 5C.</p>
+  <h4>Keterkaitan</h4><p>Akurasi koordinasi. Sumber: Gulati (2020), Bab 5.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai koordinasi maintenance–operasi–produksi</h3></summary>
-
+  <summary><h3>D. Latihan 4: Galat Estimasi SJP</h3></summary>
+  <p><strong>Catatan:</strong> Rencana 8,0 MH; rata-rata aktual 10,4 MH.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koordinasi maintenance–operasi–produksi secara tepat dalam rangkaian salah tafsir yang lazim tentang koordinasi maintenance–operasi–produksi. Pada akhir subbab, pembaca sanggup membedakan koordinasi maintenance–operasi–produksi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang koordinasi maintenance–operasi–produksi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai koordinasi maintenance–operasi–produksi dalam salah tafsir yang lazim tentang koordinasi maintenance–operasi–produksi</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dimensi hitung terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti koordinasi maintenance–operasi–produksi sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Istilah penyusunnya — koordinasi maintenance–operasi–produksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang koordinasi maintenance–operasi–produksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur koordinasi maintenance–operasi–produksi diringkas oleh pakem kelompok berikut: tujuh pertanyaan Moubray menuntun analisis RCM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi koordinasi maintenance–operasi–produksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus koordinasi maintenance–operasi–produksi dari awal sampai akhir: rumusan soal, penerapan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus pada koordinasi maintenance–operasi–produksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data koordinasi maintenance–operasi–produksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang koordinasi maintenance–operasi–produksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang koordinasi maintenance–operasi–produksi. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model koordinasi maintenance–operasi–produksi") dan subbab berikutnya ("Sejarah singkat pemahaman tentang koordinasi maintenance–operasi–produksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model koordinasi maintenance–operasi–produksi" sebagai bekal masuk; tanpa bekal itu, koordinasi maintenance–operasi–produksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang koordinasi maintenance–operasi–produksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem run-to-failure sah untuk mode tanpa konsekuensi serius; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil koordinasi maintenance–operasi–produksi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada koordinasi maintenance–operasi–produksi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang koordinasi maintenance–operasi–produksi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tujuh pertanyaan Moubray menuntun analisis RCM, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Putuskan revisi SJP bila >±20%.</p>
+  <h4>Poin bahasan</h4><p>(10,4 - 8,0) / 8,0 = +30%.</p>
+  <h4>Definisi &amp; notasi</h4><p>Wajib revisi ke ~10,0-10,5 MH.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Kurangi rencana. (2) Bagi rencana. (3) Uji ±20%.</p>
+  <h4>Contoh &amp; latihan</h4><p>Revisi mencegah overload kronis. Latihan: galat bila aktual 6,8 MH (kunci: -15%, aman).</p>
+  <h4>Batas Cakupan</h4><p>Menguji Bab 9B.</p>
+  <h4>Keterkaitan</h4><p>Kalibrasi berkelanjutan. Sumber: Palmer (2019), Bab 5.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang koordinasi maintenance–operasi–produksi</h3></summary>
-
+  <summary><h3>E. Latihan 5: Kapasitas Alat Angkat</h3></summary>
+  <p><strong>Catatan:</strong> Beban 1.200 kg; faktor 1,25.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koordinasi maintenance–operasi–produksi secara tepat dalam rangkaian salah tafsir yang lazim tentang koordinasi maintenance–operasi–produksi. Pada akhir subbab, pembaca sanggup membedakan koordinasi maintenance–operasi–produksi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang koordinasi maintenance–operasi–produksi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang koordinasi maintenance–operasi–produksi dalam salah tafsir yang lazim tentang koordinasi maintenance–operasi–produksi</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; dimensi hitung terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti koordinasi maintenance–operasi–produksi sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Istilah penyusunnya — koordinasi maintenance–operasi–produksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang koordinasi maintenance–operasi–produksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur koordinasi maintenance–operasi–produksi diringkas oleh pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi koordinasi maintenance–operasi–produksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus koordinasi maintenance–operasi–produksi dari awal sampai akhir: rumusan soal, penerapan pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding pada koordinasi maintenance–operasi–produksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data koordinasi maintenance–operasi–produksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang koordinasi maintenance–operasi–produksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang koordinasi maintenance–operasi–produksi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai koordinasi maintenance–operasi–produksi") dan subbab berikutnya ("Sintesis sementara mengenai koordinasi maintenance–operasi–produksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai koordinasi maintenance–operasi–produksi" sebagai bekal masuk; tanpa bekal itu, koordinasi maintenance–operasi–produksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai koordinasi maintenance–operasi–produksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem perawatan intrusif berlebih justru dapat memicu cacat baru; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil koordinasi maintenance–operasi–produksi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada koordinasi maintenance–operasi–produksi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang koordinasi maintenance–operasi–produksi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem RCM mulai dari fungsi, bukan dari komponen, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pilih ukuran standar chain block.</p>
+  <h4>Poin bahasan</h4><p>1,25 x 1.200 = 1.500 kg.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pilih standar terdekat di atasnya (2 ton).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Kali 1,25. (2) Pilih katalog.</p>
+  <h4>Contoh &amp; latihan</h4><p>Chain block 2 ton aman digunakan. Latihan: beban 600 kg (kunci: min 750 kg, pilih 1 ton).</p>
+  <h4>Batas Cakupan</h4><p>Menguji Bab 2D.</p>
+  <h4>Keterkaitan</h4><p>Menutup blok latihan. Sumber: Palmer (2019), Bab 5.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai koordinasi maintenance–operasi–produksi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koordinasi maintenance–operasi–produksi secara tepat dalam rangkaian salah tafsir yang lazim tentang koordinasi maintenance–operasi–produksi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok koordinasi maintenance–operasi–produksi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai koordinasi maintenance–operasi–produksi dalam salah tafsir yang lazim tentang koordinasi maintenance–operasi–produksi</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; kerangka kerja terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: koordinasi maintenance–operasi–produksi dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Istilah penyusunnya — koordinasi maintenance–operasi–produksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang koordinasi maintenance–operasi–produksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada koordinasi maintenance–operasi–produksi bertumpu pada pakem kelompok ini: perawatan intrusif berlebih justru dapat memicu cacat baru. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal koordinasi maintenance–operasi–produksi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang koordinasi maintenance–operasi–produksi diambil kasus yang memuat koordinasi maintenance–operasi–produksi, lalu koordinasi maintenance–operasi–produksi dikerjakan mengikuti pakem RCM mulai dari fungsi, bukan dari komponen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data koordinasi maintenance–operasi–produksi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga koordinasi maintenance–operasi–produksi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang koordinasi maintenance–operasi–produksi. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang koordinasi maintenance–operasi–produksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang koordinasi maintenance–operasi–produksi" sebagai bekal masuk; tanpa bekal itu, koordinasi maintenance–operasi–produksi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang koordinasi maintenance–operasi–produksi untuk dipakai pada bab berikutnya, "Teknik analisis terkait koordinasi maintenance–operasi–produksi". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang koordinasi maintenance–operasi–produksi dengan pakem tujuh pertanyaan Moubray menuntun analisis RCM; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada koordinasi maintenance–operasi–produksi, kekeliruan khas pembaca adalah tertukar antara koordinasi maintenance–operasi–produksi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 16: Teknik analisis terkait koordinasi maintenance–operasi–produksi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui pengertian koordinasi maintenance–operasi–produksi dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar koordinasi maintenance–operasi–produksi; Bukti, data, dan contoh pendukung koordinasi maintenance–operasi–produksi; Batas keabsahan dan kegagalan model koordinasi maintenance–operasi–produksi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait koordinasi maintenance–operasi–produksi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 16: Template Praktis</h2></summary>
+<p><strong>Catatan:</strong> Format satu halaman siap pakai di lantai pabrik.</p>
   <details>
-  <summary><h3>A. Pengertian koordinasi maintenance–operasi–produksi dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Template 1: Kartu Job Plan</h3></summary>
+  <p><strong>Catatan:</strong> 6 blok baku siap cetak/CMMS.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koordinasi maintenance–operasi–produksi secara tepat dalam rangkaian teknik analisis terkait koordinasi maintenance–operasi–produksi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok koordinasi maintenance–operasi–produksi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian koordinasi maintenance–operasi–produksi dalam teknik analisis terkait koordinasi maintenance–operasi–produksi</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; kerangka kerja terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah koordinasi maintenance–operasi–produksi, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Istilah penyusunnya — koordinasi maintenance–operasi–produksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait koordinasi maintenance–operasi–produksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks koordinasi maintenance–operasi–produksi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada koordinasi maintenance–operasi–produksi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait koordinasi maintenance–operasi–produksi yang memuat koordinasi maintenance–operasi–produksi: diketahui dan ditanyakan ditulis lebih dulu, pakem perawatan intrusif berlebih justru dapat memicu cacat baru diterapkan pada koordinasi maintenance–operasi–produksi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada koordinasi maintenance–operasi–produksi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada koordinasi maintenance–operasi–produksi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait koordinasi maintenance–operasi–produksi. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar koordinasi maintenance–operasi–produksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, koordinasi maintenance–operasi–produksi meletakkan bekal bagi seluruh rangkaian teknik analisis terkait koordinasi maintenance–operasi–produksi. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar koordinasi maintenance–operasi–produksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem run-to-failure sah untuk mode tanpa konsekuensi serius dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada koordinasi maintenance–operasi–produksi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kurva P-F memberi jendela deteksi sebelum gagal fungsional); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Percepat penulisan job plan.</p>
+  <h4>Poin bahasan</h4><p>Header, lingkup, MH, alat/part, K3, umpan balik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Maksimal 1 halaman.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Isi dari field scoping. (2) Lampirkan foto seperlunya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pangkas waktu baca supervisor separuh. Latihan: blok paling bawah (kunci: umpan balik jam aktual).</p>
+  <h4>Batas Cakupan</h4><p>Alat bantu praktis.</p>
+  <h4>Keterkaitan</h4><p>Terhubung Bab 2 & 6. Sumber: Palmer (2019), Bab 5.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar koordinasi maintenance–operasi–produksi</h3></summary>
-
+  <summary><h3>B. Template 2: Label Kotak Kitting</h3></summary>
+  <p><strong>Catatan:</strong> Identitas jelas di rak staging.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koordinasi maintenance–operasi–produksi secara tepat dalam rangkaian teknik analisis terkait koordinasi maintenance–operasi–produksi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai koordinasi maintenance–operasi–produksi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam teknik analisis terkait koordinasi maintenance–operasi–produksi</li>
-    <li>Pokok hubungan dasar koordinasi maintenance–operasi–produksi pada subbab ini</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; kerangka kerja terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: koordinasi maintenance–operasi–produksi dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tujuh pertanyaan Moubray menuntun analisis RCM. Unsur istilah yang menyusunnya (koordinasi maintenance–operasi–produksi) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait koordinasi maintenance–operasi–produksi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada koordinasi maintenance–operasi–produksi bertumpu pada pakem kelompok ini: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal koordinasi maintenance–operasi–produksi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait koordinasi maintenance–operasi–produksi diambil kasus yang memuat koordinasi maintenance–operasi–produksi, lalu koordinasi maintenance–operasi–produksi dikerjakan mengikuti pakem run-to-failure sah untuk mode tanpa konsekuensi serius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data koordinasi maintenance–operasi–produksi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga koordinasi maintenance–operasi–produksi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait koordinasi maintenance–operasi–produksi. Ruang subbab sebelumnya ("Pengertian koordinasi maintenance–operasi–produksi dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung koordinasi maintenance–operasi–produksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian koordinasi maintenance–operasi–produksi dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, koordinasi maintenance–operasi–produksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung koordinasi maintenance–operasi–produksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan teknik analisis terkait koordinasi maintenance–operasi–produksi dengan pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada koordinasi maintenance–operasi–produksi, kekeliruan khas pembaca adalah tertukar antara koordinasi maintenance–operasi–produksi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Temukan kit dalam 10 detik.</p>
+  <h4>Poin bahasan</h4><p>No. WO, aset, tanggal, status, jumlah item.</p>
+  <h4>Definisi &amp; notasi</h4><p>Warna hijau (lengkap) / kuning (tunggu).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tempel menghadap lorong. (2) Update saat lengkap.</p>
+  <h4>Contoh &amp; latihan</h4><p>Hilangkan salah ambil pagi hari. Latihan: tanda visual siap (kunci: hijau lengkap).</p>
+  <h4>Batas Cakupan</h4><p>Terhubung Bab 3B.</p>
+  <h4>Keterkaitan</h4><p>Efisiensi staging. Sumber: Palmer (2019), Bab 8.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung koordinasi maintenance–operasi–produksi</h3></summary>
-
+  <summary><h3>C. Template 3: Jadwal Mingguan W+1</h3></summary>
+  <p><strong>Catatan:</strong> Satu sumber kebenaran jadwal pabrik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koordinasi maintenance–operasi–produksi secara tepat dalam rangkaian teknik analisis terkait koordinasi maintenance–operasi–produksi. Pada akhir subbab, pembaca sanggup membedakan koordinasi maintenance–operasi–produksi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait koordinasi maintenance–operasi–produksi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam teknik analisis terkait koordinasi maintenance–operasi–produksi</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung koordinasi maintenance–operasi–produksi pada subbab ini</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; dimensi hitung terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti koordinasi maintenance–operasi–produksi sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Istilah penyusunnya — koordinasi maintenance–operasi–produksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait koordinasi maintenance–operasi–produksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur koordinasi maintenance–operasi–produksi diringkas oleh pakem kelompok berikut: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi koordinasi maintenance–operasi–produksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus koordinasi maintenance–operasi–produksi dari awal sampai akhir: rumusan soal, penerapan pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional pada koordinasi maintenance–operasi–produksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data koordinasi maintenance–operasi–produksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang koordinasi maintenance–operasi–produksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait koordinasi maintenance–operasi–produksi. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar koordinasi maintenance–operasi–produksi") dan subbab berikutnya ("Batas keabsahan dan kegagalan model koordinasi maintenance–operasi–produksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar koordinasi maintenance–operasi–produksi" sebagai bekal masuk; tanpa bekal itu, koordinasi maintenance–operasi–produksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model koordinasi maintenance–operasi–produksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil koordinasi maintenance–operasi–produksi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada koordinasi maintenance–operasi–produksi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait koordinasi maintenance–operasi–produksi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Komitmen perawatan dan produksi.</p>
+  <h4>Poin bahasan</h4><p>WO, aset, MH, hari, henti, kit, blok fill-in.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dua tanda tangan persetujuan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Bahas rapat. (2) Tandatangani. (3) Tempel papan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Memperkuat janji bebas mesin tepat waktu. Latihan: dua penandatangan (kunci: perawatan dan produksi/operasi).</p>
+  <h4>Batas Cakupan</h4><p>Terhubung Bab 5E.</p>
+  <h4>Keterkaitan</h4><p>Standar rapat mingguan. Sumber: Palmer (2019), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model koordinasi maintenance–operasi–produksi</h3></summary>
-
+  <summary><h3>D. Template 4: Log Break-In</h3></summary>
+  <p><strong>Catatan:</strong> Mencatat sisipan dan alasan pergeseran.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koordinasi maintenance–operasi–produksi secara tepat dalam rangkaian teknik analisis terkait koordinasi maintenance–operasi–produksi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil koordinasi maintenance–operasi–produksi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam teknik analisis terkait koordinasi maintenance–operasi–produksi</li>
-    <li>Pokok kegagalan model koordinasi maintenance–operasi–produksi pada subbab ini</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; kerangka kerja terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: koordinasi maintenance–operasi–produksi dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tujuh pertanyaan Moubray menuntun analisis RCM. Unsur istilah yang menyusunnya (koordinasi maintenance–operasi–produksi) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait koordinasi maintenance–operasi–produksi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada koordinasi maintenance–operasi–produksi bertumpu pada pakem kelompok ini: run-to-failure sah untuk mode tanpa konsekuensi serius. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal koordinasi maintenance–operasi–produksi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait koordinasi maintenance–operasi–produksi diambil kasus yang memuat koordinasi maintenance–operasi–produksi, lalu koordinasi maintenance–operasi–produksi dikerjakan mengikuti pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data koordinasi maintenance–operasi–produksi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga koordinasi maintenance–operasi–produksi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait koordinasi maintenance–operasi–produksi. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung koordinasi maintenance–operasi–produksi") dan subbab berikutnya ("Pertanyaan terbuka terkait koordinasi maintenance–operasi–produksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung koordinasi maintenance–operasi–produksi" sebagai bekal masuk; tanpa bekal itu, koordinasi maintenance–operasi–produksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait koordinasi maintenance–operasi–produksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan teknik analisis terkait koordinasi maintenance–operasi–produksi dengan pakem RCM mulai dari fungsi, bukan dari komponen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada koordinasi maintenance–operasi–produksi, kekeliruan khas pembaca adalah tertukar antara koordinasi maintenance–operasi–produksi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Analisis gangguan jadwal bulanan.</p>
+  <h4>Poin bahasan</h4><p>Tanggal, WO masuk, WO geser, izin, alasan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Isi < 1 menit per kejadian.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Catat tiap perubahan. (2) Rekap akhir bulan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Mengungkap sumber 70% gangguan. Latihan: data wajib selain WO masuk (kunci: WO digeser & alasan).</p>
+  <h4>Batas Cakupan</h4><p>Terhubung Bab 5D.</p>
+  <h4>Keterkaitan</h4><p>Data evaluasi Bab 7E. Sumber: Palmer (2019), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait koordinasi maintenance–operasi–produksi</h3></summary>
-
+  <summary><h3>E. Template 5: Evaluasi Outage Pendek</h3></summary>
+  <p><strong>Catatan:</strong> Daftar cek 20 menit pasca-outage.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koordinasi maintenance–operasi–produksi secara tepat dalam rangkaian teknik analisis terkait koordinasi maintenance–operasi–produksi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil koordinasi maintenance–operasi–produksi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait koordinasi maintenance–operasi–produksi dalam teknik analisis terkait koordinasi maintenance–operasi–produksi</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; kerangka kerja terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah koordinasi maintenance–operasi–produksi, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Pembaca dikenalkan pada kosakata pokoknya — koordinasi maintenance–operasi–produksi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait koordinasi maintenance–operasi–produksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks koordinasi maintenance–operasi–produksi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada koordinasi maintenance–operasi–produksi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait koordinasi maintenance–operasi–produksi yang memuat koordinasi maintenance–operasi–produksi: diketahui dan ditanyakan ditulis lebih dulu, pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus diterapkan pada koordinasi maintenance–operasi–produksi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada koordinasi maintenance–operasi–produksi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada koordinasi maintenance–operasi–produksi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait koordinasi maintenance–operasi–produksi. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model koordinasi maintenance–operasi–produksi") dan subbab berikutnya ("Sejarah singkat pemahaman tentang koordinasi maintenance–operasi–produksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model koordinasi maintenance–operasi–produksi" sebagai bekal masuk; tanpa bekal itu, koordinasi maintenance–operasi–produksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang koordinasi maintenance–operasi–produksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem RCM mulai dari fungsi, bukan dari komponen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada koordinasi maintenance–operasi–produksi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Tangkap pelajaran sebelum lupa.</p>
+  <h4>Poin bahasan</h4><p>Target vs aktual, hambatan, temuan, 2-3 aksi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Simpan bersama SJP bulan depan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Gelar <=48 j. (2) Bagi ringkasan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Outage berikutnya 15-20% lebih cepat. Latihan: jumlah aksi ideal (kunci: 2-3 aksi berdampak).</p>
+  <h4>Batas Cakupan</h4><p>Terhubung Bab 8E.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 16. Sumber: Palmer (2019), Bab 11.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang koordinasi maintenance–operasi–produksi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koordinasi maintenance–operasi–produksi secara tepat dalam rangkaian teknik analisis terkait koordinasi maintenance–operasi–produksi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok koordinasi maintenance–operasi–produksi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang koordinasi maintenance–operasi–produksi dalam teknik analisis terkait koordinasi maintenance–operasi–produksi</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; dimensi hitung terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: koordinasi maintenance–operasi–produksi dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tujuh pertanyaan Moubray menuntun analisis RCM. Istilah penyusunnya — koordinasi maintenance–operasi–produksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait koordinasi maintenance–operasi–produksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada koordinasi maintenance–operasi–produksi bertumpu pada pakem kelompok ini: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal koordinasi maintenance–operasi–produksi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait koordinasi maintenance–operasi–produksi diambil kasus yang memuat koordinasi maintenance–operasi–produksi, lalu koordinasi maintenance–operasi–produksi dikerjakan mengikuti pakem run-to-failure sah untuk mode tanpa konsekuensi serius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data koordinasi maintenance–operasi–produksi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga koordinasi maintenance–operasi–produksi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait koordinasi maintenance–operasi–produksi. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait koordinasi maintenance–operasi–produksi") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam koordinasi maintenance–operasi–produksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait koordinasi maintenance–operasi–produksi" sebagai bekal masuk; tanpa bekal itu, koordinasi maintenance–operasi–produksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam koordinasi maintenance–operasi–produksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan teknik analisis terkait koordinasi maintenance–operasi–produksi dengan pakem RCM mulai dari fungsi, bukan dari komponen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada koordinasi maintenance–operasi–produksi, kekeliruan khas pembaca adalah tertukar antara koordinasi maintenance–operasi–produksi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam koordinasi maintenance–operasi–produksi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koordinasi maintenance–operasi–produksi secara tepat dalam rangkaian teknik analisis terkait koordinasi maintenance–operasi–produksi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil koordinasi maintenance–operasi–produksi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam koordinasi maintenance–operasi–produksi dalam teknik analisis terkait koordinasi maintenance–operasi–produksi</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; dimensi hitung terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti koordinasi maintenance–operasi–produksi sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Istilah penyusunnya — koordinasi maintenance–operasi–produksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait koordinasi maintenance–operasi–produksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur koordinasi maintenance–operasi–produksi diringkas oleh pakem kelompok berikut: run-to-failure sah untuk mode tanpa konsekuensi serius. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi koordinasi maintenance–operasi–produksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus koordinasi maintenance–operasi–produksi dari awal sampai akhir: rumusan soal, penerapan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus pada koordinasi maintenance–operasi–produksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data koordinasi maintenance–operasi–produksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang koordinasi maintenance–operasi–produksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait koordinasi maintenance–operasi–produksi. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang koordinasi maintenance–operasi–produksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang koordinasi maintenance–operasi–produksi" sebagai bekal masuk; tanpa bekal itu, koordinasi maintenance–operasi–produksi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait koordinasi maintenance–operasi–produksi untuk dipakai pada bab berikutnya, "Weekly look-ahead". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem perawatan intrusif berlebih justru dapat memicu cacat baru; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil koordinasi maintenance–operasi–produksi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada koordinasi maintenance–operasi–produksi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait koordinasi maintenance–operasi–produksi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem run-to-failure sah untuk mode tanpa konsekuensi serius, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 17: Weekly look-ahead</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui besaran penentu dan hubungan dasar weekly look-ahead; Mekanisme weekly look-ahead langkah demi langkah; Batas keabsahan dan kegagalan model weekly look-ahead; Pertanyaan terbuka terkait weekly look-ahead. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan weekly look-ahead sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 17: Sinergi Planning dengan RCM</h2></summary>
+<p><strong>Catatan:</strong> Menjaga jadwal rutin melayani keandalan jangka panjang.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar weekly look-ahead</h3></summary>
-
+  <summary><h3>A. Hasil RCM ke SJP Terjadwal</h3></summary>
+  <p><strong>Catatan:</strong> Ubah strategi RCM jadi job plan siap pakai.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan weekly look-ahead secara tepat dalam rangkaian weekly look-ahead. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai weekly look-ahead — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam weekly look-ahead</li>
-    <li>Pokok hubungan dasar weekly look-ahead pada subbab ini</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; kerangka kerja terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah weekly look-ahead, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: RCM mulai dari fungsi, bukan dari komponen. Pembaca dikenalkan pada kosakata pokoknya — weekly look-ahead — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di weekly look-ahead, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: perawatan intrusif berlebih justru dapat memicu cacat baru. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks weekly look-ahead.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada weekly look-ahead, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang weekly look-ahead yang memuat weekly look-ahead: diketahui dan ditanyakan ditulis lebih dulu, pakem tujuh pertanyaan Moubray menuntun analisis RCM diterapkan pada weekly look-ahead baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada weekly look-ahead diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada weekly look-ahead, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam weekly look-ahead. Ruang subbab berikutnya ("Mekanisme weekly look-ahead langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, weekly look-ahead meletakkan bekal bagi seluruh rangkaian weekly look-ahead. Ke depan, hasilnya diteruskan ke "Mekanisme weekly look-ahead langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada weekly look-ahead ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (perawatan intrusif berlebih justru dapat memicu cacat baru); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memastikan RCM jalan di lapangan.</p>
+  <h4>Poin bahasan</h4><p>RCM: apa/kapan; Buku 26: siapa/alat/bagaimana.</p>
+  <h4>Definisi &amp; notasi</h4><p>100% PM RCM punya SJP.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Impor daftar RCM. (2) Buat SJP. (3) Masuk CMMS.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tanpa planning, RCM hanya jadi dokumen kertas. Latihan: peran Buku 26 pada RCM (kunci: wujudkan jadi SJP/jadwal).</p>
+  <h4>Batas Cakupan</h4><p>Metodologi RCM di awal rumpun.</p>
+  <h4>Keterkaitan</h4><p>Strategi ke eksekusi. Sumber: Gulati (2020), Bab 5.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme weekly look-ahead langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Melindungi PM dari Reaktif</h3></summary>
+  <p><strong>Catatan:</strong> PM tertunda hari ini jadi darurat bulan depan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan weekly look-ahead secara tepat dalam rangkaian weekly look-ahead. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok weekly look-ahead tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme weekly look-ahead langkah demi langkah dalam weekly look-ahead</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; dimensi hitung terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah weekly look-ahead, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Istilah penyusunnya — weekly look-ahead — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam weekly look-ahead. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks weekly look-ahead.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada weekly look-ahead, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang weekly look-ahead yang memuat weekly look-ahead: diketahui dan ditanyakan ditulis lebih dulu, pakem run-to-failure sah untuk mode tanpa konsekuensi serius diterapkan pada weekly look-ahead baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada weekly look-ahead diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada weekly look-ahead, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini weekly look-ahead dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar weekly look-ahead") dan subbab berikutnya ("Batas keabsahan dan kegagalan model weekly look-ahead") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar weekly look-ahead" sebagai bekal masuk; tanpa bekal itu, weekly look-ahead kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model weekly look-ahead", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada weekly look-ahead ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menjaga ketepatan waktu PM.</p>
+  <h4>Poin bahasan</h4><p>Toleransi pelaksanaan ±10% interval.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pantau kepatuhan PM terpisah.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tandai PM kritis. (2) Jangan geser sembarangan.</p>
+  <h4>Contoh &amp; latihan</h4><p>PM 30 hari berjendela ±3 hari. Latihan: toleransi PM 90 hari (kunci: ±9 hari).</p>
+  <h4>Batas Cakupan</h4><p>Rumus kepatuhan PM di Buku 25.</p>
+  <h4>Keterkaitan</h4><p>Keandalan jangka panjang. Sumber: Gulati (2020), Bab 5.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model weekly look-ahead</h3></summary>
-
+  <summary><h3>C. Tindak Lanjut Temuan PdM</h3></summary>
+  <p><strong>Catatan:</strong> Jembatan deteksi dini ke eksekusi terjadwal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan weekly look-ahead secara tepat dalam rangkaian weekly look-ahead. Pada akhir subbab, pembaca sanggup membedakan weekly look-ahead dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam weekly look-ahead.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam weekly look-ahead</li>
-    <li>Pokok kegagalan model weekly look-ahead pada subbab ini</li>
-    <li>Kerangka: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; kerangka kerja terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: weekly look-ahead dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — run-to-failure sah untuk mode tanpa konsekuensi serius. Pembaca dikenalkan pada kosakata pokoknya — weekly look-ahead — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di weekly look-ahead, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada weekly look-ahead bertumpu pada pakem kelompok ini: tujuh pertanyaan Moubray menuntun analisis RCM. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal weekly look-ahead dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi weekly look-ahead diambil kasus yang memuat weekly look-ahead, lalu weekly look-ahead dikerjakan mengikuti pakem perawatan intrusif berlebih justru dapat memicu cacat baru sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data weekly look-ahead dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga weekly look-ahead harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini weekly look-ahead dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme weekly look-ahead langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait weekly look-ahead") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme weekly look-ahead langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, weekly look-ahead kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait weekly look-ahead", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan weekly look-ahead dengan pakem RCM mulai dari fungsi, bukan dari komponen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Alarm PdM jadi WO sebelum rusak.</p>
+  <h4>Poin bahasan</h4><p>Alarm -> WO -> plan/kit -> W+1 -> verifikasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kode sumber WO 'PdM'.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Rencanakan segera. (2) Jadwalkan aman. (3) Verifikasi ulang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Menangkap spalling dini menghilangkan risiko henti mendadak. Latihan: buku bahas loop CBM/PdM (kunci: Buku 27).</p>
+  <h4>Batas Cakupan</h4><p>Transisi Putaran 2.</p>
+  <h4>Keterkaitan</h4><p>Jembatan ke Buku 27. Sumber: Palmer (2019), Bab 10.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait weekly look-ahead</h3></summary>
-
+  <summary><h3>D. Kalender Tahunan Outage dan PM</h3></summary>
+  <p><strong>Catatan:</strong> Meratakan beban 12 bulan ke depan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan weekly look-ahead secara tepat dalam rangkaian weekly look-ahead. Pada akhir subbab, pembaca sanggup membedakan weekly look-ahead dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam weekly look-ahead.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait weekly look-ahead dalam weekly look-ahead</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; dimensi hitung terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti weekly look-ahead sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Istilah penyusunnya — weekly look-ahead — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam weekly look-ahead. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur weekly look-ahead diringkas oleh pakem kelompok berikut: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi weekly look-ahead pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus weekly look-ahead dari awal sampai akhir: rumusan soal, penerapan pakem tujuh pertanyaan Moubray menuntun analisis RCM pada weekly look-ahead, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data weekly look-ahead yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang weekly look-ahead dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini weekly look-ahead dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model weekly look-ahead") dan subbab berikutnya ("Sintesis sementara mengenai weekly look-ahead") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model weekly look-ahead" sebagai bekal masuk; tanpa bekal itu, weekly look-ahead kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai weekly look-ahead", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem perawatan intrusif berlebih justru dapat memicu cacat baru; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil weekly look-ahead sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Hindari bentrok dua outage besar.</p>
+  <h4>Poin bahasan</h4><p>Jeda min 2 minggu antar kerja besar kru sama.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bagikan ke gudang lebih awal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tandai musim puncak. (2) Sebar outage di luar puncak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Gudang dapat peringatan 3 bulan untuk part impor. Latihan: manfaat bagi gudang (kunci: waktu pesan part lead time panjang).</p>
+  <h4>Batas Cakupan</h4><p>TA besar di Buku 28.</p>
+  <h4>Keterkaitan</h4><p>Transisi ke Buku 28. Sumber: Gulati (2020), Bab 5.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai weekly look-ahead</h3></summary>
-
+  <summary><h3>E. Planner Penjaga Pengetahuan</h3></summary>
+  <p><strong>Catatan:</strong> Menyimpan memori teknis aset pabrik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan weekly look-ahead secara tepat dalam rangkaian weekly look-ahead. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil weekly look-ahead dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai weekly look-ahead dalam weekly look-ahead</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; kerangka kerja terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah weekly look-ahead, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Unsur istilah yang menyusunnya (weekly look-ahead) diurai lebih dulu, sebab kekeliruan pada weekly look-ahead umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks weekly look-ahead.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada weekly look-ahead, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang weekly look-ahead yang memuat weekly look-ahead: diketahui dan ditanyakan ditulis lebih dulu, pakem run-to-failure sah untuk mode tanpa konsekuensi serius diterapkan pada weekly look-ahead baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada weekly look-ahead diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada weekly look-ahead, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam weekly look-ahead. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait weekly look-ahead") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait weekly look-ahead" sebagai bekal masuk; tanpa bekal itu, weekly look-ahead kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal weekly look-ahead untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada backlog management". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pengetahuan senior hidup di SJP CMMS.</p>
+  <h4>Poin bahasan</h4><p>Tambahkan tips lapangan baru tiap bulan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Wawancarai teknisi senior sebelum pensiun.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tulis trik bongkar di SJP. (2) Verifikasi kru baru.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pelatihan teknisi baru menjadi 2x lebih cepat. Latihan: aset tak berwujud yang dijaga planner (kunci: memori teknis aset).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 17.</p>
+  <h4>Keterkaitan</h4><p>Nilai strategis jangka panjang. Sumber: Palmer (2019), Bab 2.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 18: Parameter penentu dan sensitivitasnya pada backlog management</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui besaran penentu dan hubungan dasar backlog management; Mekanisme backlog management langkah demi langkah; Batas keabsahan dan kegagalan model backlog management; Pertanyaan terbuka terkait backlog management. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada backlog management sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 18: Sintesis dan Transisi</h2></summary>
+<p><strong>Catatan:</strong> Merangkum Buku 26 dan membuka Buku 27 serta 28.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar backlog management</h3></summary>
-
+  <summary><h3>A. Peta Konsep Terpadu Buku 26</h3></summary>
+  <p><strong>Catatan:</strong> 6 prinsip planning, 6 scheduling, kitting, eksekusi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan backlog management secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada backlog management. Pada akhir subbab, pembaca sanggup membedakan backlog management dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada backlog management.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam parameter penentu dan sensitivitasnya pada backlog management</li>
-    <li>Pokok hubungan dasar backlog management pada subbab ini</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; kerangka kerja terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti backlog management sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Istilah penyusunnya — backlog management — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada backlog management. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur backlog management diringkas oleh pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi backlog management pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus backlog management dari awal sampai akhir: rumusan soal, penerapan pakem tujuh pertanyaan Moubray menuntun analisis RCM pada backlog management, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data backlog management yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang backlog management dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada backlog management. Ruang subbab berikutnya ("Mekanisme backlog management langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, backlog management meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada backlog management. Ke depan, hasilnya diteruskan ke "Mekanisme backlog management langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil backlog management sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada backlog management rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada backlog management. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem RCM mulai dari fungsi, bukan dari komponen, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Melihat alur Bab 1-17 utuh.</p>
+  <h4>Poin bahasan</h4><p>WO -> Scoping -> Plan/SJP -> Kit/RTS -> W+1 -> Eksekusi -> Feedback.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tiap tahap menaikkan WT.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Pisahkan planner. (2) Tegakkan RTS. (3) Tutup loop feedback.</p>
+  <h4>Contoh &amp; latihan</h4><p>Beralih dari antrian panik ke eksekusi tenang. Latihan: 2 rujukan utama Buku 26 (kunci: Palmer 2019 & Gulati 2020).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menambah teori baru.</p>
+  <h4>Keterkaitan</h4><p>Sintesis menyeluruh. Sumber: Palmer (2019); Gulati (2020).</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme backlog management langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Jembatan ke Buku 25 (KPI)</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur keberhasilan dengan metrik kepatuhan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan backlog management secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada backlog management. Pada akhir subbab, pembaca sanggup membedakan backlog management dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada backlog management.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme backlog management langkah demi langkah dalam parameter penentu dan sensitivitasnya pada backlog management</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; kerangka kerja terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti backlog management sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Pembaca dikenalkan pada kosakata pokoknya — backlog management — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada backlog management, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur backlog management diringkas oleh pakem kelompok berikut: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi backlog management pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus backlog management dari awal sampai akhir: rumusan soal, penerapan pakem RCM mulai dari fungsi, bukan dari komponen pada backlog management, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data backlog management yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang backlog management dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada backlog management dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar backlog management") dan subbab berikutnya ("Batas keabsahan dan kegagalan model backlog management") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar backlog management" sebagai bekal masuk; tanpa bekal itu, backlog management kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model backlog management", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem perawatan intrusif berlebih justru dapat memicu cacat baru; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil backlog management sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada backlog management rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada backlog management. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mengetahui rujukan rumus KPI.</p>
+  <h4>Poin bahasan</h4><p>Schedule compliance, PM compliance, WT.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pakai data log Bab 5, 6, 10.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Rekap mingguan. (2) Lapor di Buku 25.</p>
+  <h4>Contoh &amp; latihan</h4><p>KPI berbasis data mendorong diskusi solusi. Latihan: buku bahas KPI jadwal (kunci: Buku 25).</p>
+  <h4>Batas Cakupan</h4><p>Sesuai Batas Cakupan.</p>
+  <h4>Keterkaitan</h4><p>Rujukan balik satu rumpun. Sumber: Palmer (2019), Bab 10.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model backlog management</h3></summary>
-
+  <summary><h3>C. Jembatan ke Buku 27 (CBM)</h3></summary>
+  <p><strong>Catatan:</strong> Menutup loop PdM ke WO terjadwal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan backlog management secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada backlog management. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok backlog management tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada backlog management</li>
-    <li>Pokok kegagalan model backlog management pada subbab ini</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; kerangka kerja terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: backlog management dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — perawatan intrusif berlebih justru dapat memicu cacat baru. Unsur istilah yang menyusunnya (backlog management) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada backlog management umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada backlog management bertumpu pada pakem kelompok ini: tujuh pertanyaan Moubray menuntun analisis RCM. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal backlog management dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada backlog management diambil kasus yang memuat backlog management, lalu backlog management dikerjakan mengikuti pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data backlog management dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga backlog management harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada backlog management dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme backlog management langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait backlog management") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme backlog management langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, backlog management kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait backlog management", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada backlog management dengan pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memahami integrasi alarm CBM.</p>
+  <h4>Poin bahasan</h4><p>Deteksi -> Data -> Trigger -> Analisis -> WO -> Aksi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Planning jadi mesin eksekusi CBM.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Terima alarm. (2) Rencanakan WO. (3) Verifikasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Mayoritas rusak diperbaiki sebelum henti mendadak. Latihan: langkah sesudah analisis CBM (kunci: WO & aksi terencana).</p>
+  <h4>Batas Cakupan</h4><p>Kelanjutan satu rumpun.</p>
+  <h4>Keterkaitan</h4><p>Transisi ke Putaran 2. Sumber: Palmer (2019), Bab 10.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait backlog management</h3></summary>
-
+  <summary><h3>D. Jembatan ke Buku 28 (Turnaround)</h3></summary>
+  <p><strong>Catatan:</strong> Skala naik dari outage <=48 j ke TA besar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan backlog management secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada backlog management. Pada akhir subbab, pembaca sanggup membedakan backlog management dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada backlog management.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait backlog management dalam parameter penentu dan sensitivitasnya pada backlog management</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; kerangka kerja terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti backlog management sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Unsur istilah yang menyusunnya (backlog management) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada backlog management umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur backlog management diringkas oleh pakem kelompok berikut: tujuh pertanyaan Moubray menuntun analisis RCM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi backlog management pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus backlog management dari awal sampai akhir: rumusan soal, penerapan pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional pada backlog management, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data backlog management yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang backlog management dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada backlog management. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model backlog management") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan backlog management") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model backlog management" sebagai bekal masuk; tanpa bekal itu, backlog management kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan backlog management", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem perawatan intrusif berlebih justru dapat memicu cacat baru; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil backlog management sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Beda kompleksitas pengelolaan.</p>
+  <h4>Poin bahasan</h4><p>Buku 28: CPM, kontraktor masal, PSSR.</p>
+  <h4>Definisi &amp; notasi</h4><p>Prinsip scope freeze tetap berlaku.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Kuasai outage pendek dulu. (2) Eskalasi ke TA besar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Rapi harian mempermudah TA sukses. Latihan: buku bahas TA plant besar (kunci: Buku 28).</p>
+  <h4>Batas Cakupan</h4><p>Kelanjutan satu rumpun.</p>
+  <h4>Keterkaitan</h4><p>Transisi ke Putaran 3. Sumber: Palmer (2019), Bab 11.</p>
   </details>
-
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan backlog management</h3></summary>
-
+  <summary><h3>E. Daftar Periksa Kesiapan Pembaca</h3></summary>
+  <p><strong>Catatan:</strong> Verifikasi akhir kemampuan planning.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan backlog management secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada backlog management. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai backlog management — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan backlog management dalam parameter penentu dan sensitivitasnya pada backlog management</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dimensi hitung terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti backlog management sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: perawatan intrusif berlebih justru dapat memicu cacat baru. Istilah penyusunnya — backlog management — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada backlog management. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur backlog management diringkas oleh pakem kelompok berikut: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi backlog management pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus backlog management dari awal sampai akhir: rumusan soal, penerapan pakem run-to-failure sah untuk mode tanpa konsekuensi serius pada backlog management, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data backlog management yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang backlog management dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada backlog management. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait backlog management") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait backlog management" sebagai bekal masuk; tanpa bekal itu, backlog management kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada backlog management untuk dipakai pada bab berikutnya, "Mekanisme di balik weekly look-ahead". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem tujuh pertanyaan Moubray menuntun analisis RCM; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil backlog management sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada backlog management rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada backlog management. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Siap membangun langkah pertama.</p>
+  <h4>Poin bahasan</h4><p>Hitung WT & backlog, job plan, kitting, rapat W+1.</p>
+  <h4>Definisi &amp; notasi</h4><p>Lindungi planner dan hanya jadwal RTS.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Mulai 10 aset kritis. (2) 1 rak staging. (3) Rapat W+1 minggu depan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Langkah kecil memangkas lembur darurat segera. Latihan: 3 syarat sebelum jadwal WO (kunci: job plan, kit lengkap, window operasi).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Buku 26.</p>
+  <h4>Keterkaitan</h4><p>Penutup resmi Buku 26. Sumber: Palmer (2019); Gulati (2020).</p>
   </details>
-
 </details>
 
-<details>
-<summary><h2>Bab 19: Mekanisme di balik weekly look-ahead</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui besaran penentu dan hubungan dasar weekly look-ahead; Bukti, data, dan contoh pendukung weekly look-ahead; Pertanyaan terbuka terkait weekly look-ahead; Sejarah singkat pemahaman tentang weekly look-ahead. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik weekly look-ahead sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar weekly look-ahead</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan weekly look-ahead secara tepat dalam rangkaian mekanisme di balik weekly look-ahead. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai weekly look-ahead — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam mekanisme di balik weekly look-ahead</li>
-    <li>Pokok hubungan dasar weekly look-ahead pada subbab ini</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; dimensi hitung terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: weekly look-ahead dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — RCM mulai dari fungsi, bukan dari komponen. Istilah penyusunnya — weekly look-ahead — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik weekly look-ahead. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada weekly look-ahead bertumpu pada pakem kelompok ini: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal weekly look-ahead dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik weekly look-ahead diambil kasus yang memuat weekly look-ahead, lalu weekly look-ahead dikerjakan mengikuti pakem run-to-failure sah untuk mode tanpa konsekuensi serius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data weekly look-ahead dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga weekly look-ahead harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik weekly look-ahead dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung weekly look-ahead") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, weekly look-ahead meletakkan bekal bagi seluruh rangkaian mekanisme di balik weekly look-ahead. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung weekly look-ahead", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan mekanisme di balik weekly look-ahead dengan pakem perawatan intrusif berlebih justru dapat memicu cacat baru; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada weekly look-ahead, kekeliruan khas pembaca adalah tertukar antara weekly look-ahead dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung weekly look-ahead</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan weekly look-ahead secara tepat dalam rangkaian mekanisme di balik weekly look-ahead. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil weekly look-ahead dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam mekanisme di balik weekly look-ahead</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung weekly look-ahead pada subbab ini</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dimensi hitung terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah weekly look-ahead, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: perawatan intrusif berlebih justru dapat memicu cacat baru. Istilah penyusunnya — weekly look-ahead — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik weekly look-ahead. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tujuh pertanyaan Moubray menuntun analisis RCM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks weekly look-ahead.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada weekly look-ahead, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik weekly look-ahead yang memuat weekly look-ahead: diketahui dan ditanyakan ditulis lebih dulu, pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding diterapkan pada weekly look-ahead baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada weekly look-ahead diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada weekly look-ahead, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik weekly look-ahead dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar weekly look-ahead") dan subbab berikutnya ("Pertanyaan terbuka terkait weekly look-ahead") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar weekly look-ahead" sebagai bekal masuk; tanpa bekal itu, weekly look-ahead kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait weekly look-ahead", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pertanyaan terbuka terkait weekly look-ahead</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan weekly look-ahead secara tepat dalam rangkaian mekanisme di balik weekly look-ahead. Pada akhir subbab, pembaca sanggup membedakan weekly look-ahead dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik weekly look-ahead.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait weekly look-ahead dalam mekanisme di balik weekly look-ahead</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; dimensi hitung terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah weekly look-ahead, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Istilah penyusunnya — weekly look-ahead — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik weekly look-ahead. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks weekly look-ahead.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada weekly look-ahead, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik weekly look-ahead yang memuat weekly look-ahead: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional diterapkan pada weekly look-ahead baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada weekly look-ahead diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada weekly look-ahead, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik weekly look-ahead. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung weekly look-ahead") dan subbab berikutnya ("Sejarah singkat pemahaman tentang weekly look-ahead") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung weekly look-ahead" sebagai bekal masuk; tanpa bekal itu, weekly look-ahead kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang weekly look-ahead", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang weekly look-ahead</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan weekly look-ahead secara tepat dalam rangkaian mekanisme di balik weekly look-ahead. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai weekly look-ahead — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang weekly look-ahead dalam mekanisme di balik weekly look-ahead</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; dimensi hitung terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah weekly look-ahead, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Unsur istilah yang menyusunnya (weekly look-ahead) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik weekly look-ahead umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: perawatan intrusif berlebih justru dapat memicu cacat baru. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks weekly look-ahead.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada weekly look-ahead, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik weekly look-ahead yang memuat weekly look-ahead: diketahui dan ditanyakan ditulis lebih dulu, pakem run-to-failure sah untuk mode tanpa konsekuensi serius diterapkan pada weekly look-ahead baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada weekly look-ahead diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada weekly look-ahead, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik weekly look-ahead. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait weekly look-ahead") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam weekly look-ahead") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait weekly look-ahead" sebagai bekal masuk; tanpa bekal itu, weekly look-ahead kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam weekly look-ahead", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem RCM mulai dari fungsi, bukan dari komponen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam weekly look-ahead</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan weekly look-ahead secara tepat dalam rangkaian mekanisme di balik weekly look-ahead. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai weekly look-ahead — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam weekly look-ahead dalam mekanisme di balik weekly look-ahead</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dimensi hitung terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: weekly look-ahead dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — perawatan intrusif berlebih justru dapat memicu cacat baru. Unsur istilah yang menyusunnya (weekly look-ahead) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik weekly look-ahead umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada weekly look-ahead bertumpu pada pakem kelompok ini: tujuh pertanyaan Moubray menuntun analisis RCM. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal weekly look-ahead dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik weekly look-ahead diambil kasus yang memuat weekly look-ahead, lalu weekly look-ahead dikerjakan mengikuti pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data weekly look-ahead dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga weekly look-ahead harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik weekly look-ahead. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang weekly look-ahead") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang weekly look-ahead" sebagai bekal masuk; tanpa bekal itu, weekly look-ahead kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik weekly look-ahead untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan koordinasi maintenance–operasi–produksi". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan mekanisme di balik weekly look-ahead dengan pakem run-to-failure sah untuk mode tanpa konsekuensi serius; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 20: Contoh penerapan gagasan koordinasi maintenance–operasi–produksi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui besaran penentu dan hubungan dasar koordinasi maintenance–operasi–produksi; Bukti, data, dan contoh pendukung koordinasi maintenance–operasi–produksi; Penerapan koordinasi maintenance–operasi–produksi pada kasus nyata; Salah tafsir yang lazim mengenai koordinasi maintenance–operasi–produksi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan koordinasi maintenance–operasi–produksi sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar koordinasi maintenance–operasi–produksi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koordinasi maintenance–operasi–produksi secara tepat dalam rangkaian contoh penerapan gagasan koordinasi maintenance–operasi–produksi. Pada akhir subbab, pembaca sanggup membedakan koordinasi maintenance–operasi–produksi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan koordinasi maintenance–operasi–produksi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan koordinasi maintenance–operasi–produksi</li>
-    <li>Pokok hubungan dasar koordinasi maintenance–operasi–produksi pada subbab ini</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; kerangka kerja terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti koordinasi maintenance–operasi–produksi sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: perawatan intrusif berlebih justru dapat memicu cacat baru. Istilah penyusunnya — koordinasi maintenance–operasi–produksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan koordinasi maintenance–operasi–produksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur koordinasi maintenance–operasi–produksi diringkas oleh pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi koordinasi maintenance–operasi–produksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus koordinasi maintenance–operasi–produksi dari awal sampai akhir: rumusan soal, penerapan pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional pada koordinasi maintenance–operasi–produksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data koordinasi maintenance–operasi–produksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang koordinasi maintenance–operasi–produksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan koordinasi maintenance–operasi–produksi. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung koordinasi maintenance–operasi–produksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, koordinasi maintenance–operasi–produksi meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan koordinasi maintenance–operasi–produksi. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung koordinasi maintenance–operasi–produksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil koordinasi maintenance–operasi–produksi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada koordinasi maintenance–operasi–produksi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan koordinasi maintenance–operasi–produksi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem RCM mulai dari fungsi, bukan dari komponen, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung koordinasi maintenance–operasi–produksi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koordinasi maintenance–operasi–produksi secara tepat dalam rangkaian contoh penerapan gagasan koordinasi maintenance–operasi–produksi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil koordinasi maintenance–operasi–produksi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan koordinasi maintenance–operasi–produksi</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung koordinasi maintenance–operasi–produksi pada subbab ini</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dimensi hitung terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti koordinasi maintenance–operasi–produksi sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: run-to-failure sah untuk mode tanpa konsekuensi serius. Pembaca dikenalkan pada kosakata pokoknya — koordinasi maintenance–operasi–produksi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan koordinasi maintenance–operasi–produksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur koordinasi maintenance–operasi–produksi diringkas oleh pakem kelompok berikut: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi koordinasi maintenance–operasi–produksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus koordinasi maintenance–operasi–produksi dari awal sampai akhir: rumusan soal, penerapan pakem perawatan intrusif berlebih justru dapat memicu cacat baru pada koordinasi maintenance–operasi–produksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data koordinasi maintenance–operasi–produksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang koordinasi maintenance–operasi–produksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan koordinasi maintenance–operasi–produksi. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar koordinasi maintenance–operasi–produksi") dan subbab berikutnya ("Penerapan koordinasi maintenance–operasi–produksi pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar koordinasi maintenance–operasi–produksi" sebagai bekal masuk; tanpa bekal itu, koordinasi maintenance–operasi–produksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan koordinasi maintenance–operasi–produksi pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem tujuh pertanyaan Moubray menuntun analisis RCM; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil koordinasi maintenance–operasi–produksi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada koordinasi maintenance–operasi–produksi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan koordinasi maintenance–operasi–produksi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan koordinasi maintenance–operasi–produksi pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koordinasi maintenance–operasi–produksi secara tepat dalam rangkaian contoh penerapan gagasan koordinasi maintenance–operasi–produksi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok koordinasi maintenance–operasi–produksi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan koordinasi maintenance–operasi–produksi pada kasus nyata dalam contoh penerapan gagasan koordinasi maintenance–operasi–produksi</li>
-    <li>Kerangka: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; kerangka kerja terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti koordinasi maintenance–operasi–produksi sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: perawatan intrusif berlebih justru dapat memicu cacat baru. Istilah penyusunnya — koordinasi maintenance–operasi–produksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan koordinasi maintenance–operasi–produksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur koordinasi maintenance–operasi–produksi diringkas oleh pakem kelompok berikut: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi koordinasi maintenance–operasi–produksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus koordinasi maintenance–operasi–produksi dari awal sampai akhir: rumusan soal, penerapan pakem tujuh pertanyaan Moubray menuntun analisis RCM pada koordinasi maintenance–operasi–produksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data koordinasi maintenance–operasi–produksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang koordinasi maintenance–operasi–produksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan koordinasi maintenance–operasi–produksi. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung koordinasi maintenance–operasi–produksi") dan subbab berikutnya ("Salah tafsir yang lazim mengenai koordinasi maintenance–operasi–produksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung koordinasi maintenance–operasi–produksi" sebagai bekal masuk; tanpa bekal itu, koordinasi maintenance–operasi–produksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai koordinasi maintenance–operasi–produksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem run-to-failure sah untuk mode tanpa konsekuensi serius; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil koordinasi maintenance–operasi–produksi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada koordinasi maintenance–operasi–produksi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan koordinasi maintenance–operasi–produksi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai koordinasi maintenance–operasi–produksi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koordinasi maintenance–operasi–produksi secara tepat dalam rangkaian contoh penerapan gagasan koordinasi maintenance–operasi–produksi. Pada akhir subbab, pembaca sanggup membedakan koordinasi maintenance–operasi–produksi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan koordinasi maintenance–operasi–produksi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai koordinasi maintenance–operasi–produksi dalam contoh penerapan gagasan koordinasi maintenance–operasi–produksi</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; kerangka kerja terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti koordinasi maintenance–operasi–produksi sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Istilah penyusunnya — koordinasi maintenance–operasi–produksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan koordinasi maintenance–operasi–produksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur koordinasi maintenance–operasi–produksi diringkas oleh pakem kelompok berikut: run-to-failure sah untuk mode tanpa konsekuensi serius. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi koordinasi maintenance–operasi–produksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus koordinasi maintenance–operasi–produksi dari awal sampai akhir: rumusan soal, penerapan pakem perawatan intrusif berlebih justru dapat memicu cacat baru pada koordinasi maintenance–operasi–produksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data koordinasi maintenance–operasi–produksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang koordinasi maintenance–operasi–produksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan koordinasi maintenance–operasi–produksi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan koordinasi maintenance–operasi–produksi pada kasus nyata") dan subbab berikutnya ("Sintesis sementara mengenai koordinasi maintenance–operasi–produksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan koordinasi maintenance–operasi–produksi pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, koordinasi maintenance–operasi–produksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai koordinasi maintenance–operasi–produksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil koordinasi maintenance–operasi–produksi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada koordinasi maintenance–operasi–produksi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan koordinasi maintenance–operasi–produksi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem run-to-failure sah untuk mode tanpa konsekuensi serius, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai koordinasi maintenance–operasi–produksi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koordinasi maintenance–operasi–produksi secara tepat dalam rangkaian contoh penerapan gagasan koordinasi maintenance–operasi–produksi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai koordinasi maintenance–operasi–produksi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai koordinasi maintenance–operasi–produksi dalam contoh penerapan gagasan koordinasi maintenance–operasi–produksi</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; kerangka kerja terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: koordinasi maintenance–operasi–produksi dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — perawatan intrusif berlebih justru dapat memicu cacat baru. Istilah penyusunnya — koordinasi maintenance–operasi–produksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan koordinasi maintenance–operasi–produksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada koordinasi maintenance–operasi–produksi bertumpu pada pakem kelompok ini: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal koordinasi maintenance–operasi–produksi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan koordinasi maintenance–operasi–produksi diambil kasus yang memuat koordinasi maintenance–operasi–produksi, lalu koordinasi maintenance–operasi–produksi dikerjakan mengikuti pakem run-to-failure sah untuk mode tanpa konsekuensi serius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data koordinasi maintenance–operasi–produksi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga koordinasi maintenance–operasi–produksi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan koordinasi maintenance–operasi–produksi. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai koordinasi maintenance–operasi–produksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai koordinasi maintenance–operasi–produksi" sebagai bekal masuk; tanpa bekal itu, koordinasi maintenance–operasi–produksi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan koordinasi maintenance–operasi–produksi untuk dipakai pada bab berikutnya, "Model teoretis untuk pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan koordinasi maintenance–operasi–produksi dengan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada koordinasi maintenance–operasi–produksi, kekeliruan khas pembaca adalah tertukar antara koordinasi maintenance–operasi–produksi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 21: Model teoretis untuk pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui pengertian pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan dan kedudukannya dalam bab ini; Mekanisme pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan langkah demi langkah; Penerapan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan pada kasus nyata; Salah tafsir yang lazim mengenai pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan secara tepat dalam rangkaian model teoretis untuk pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengelolaan backlog dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian pengelolaan backlog dalam model teoretis untuk pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan</li>
-    <li>Pokok eksekusi jadwal (KPI jadwal pada subbab ini</li>
-    <li>Pokok dan kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; kerangka kerja terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Pembaca dikenalkan pada kosakata pokoknya — pengelolaan backlog; eksekusi jadwal (KPI jadwal dan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan yang memuat pengelolaan backlog: diketahui dan ditanyakan ditulis lebih dulu, pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding diterapkan pada pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengelolaan backlog diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan. Ruang subbab berikutnya ("Mekanisme pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan meletakkan bekal bagi seluruh rangkaian model teoretis untuk pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan. Ke depan, hasilnya diteruskan ke "Mekanisme pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan secara tepat dalam rangkaian model teoretis untuk pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan. Pada akhir subbab, pembaca sanggup membedakan pengelolaan backlog dari eksekusi jadwal (KPI jadwal dan dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme pengelolaan backlog dalam model teoretis untuk pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan</li>
-    <li>Pokok eksekusi jadwal (KPI jadwal pada subbab ini</li>
-    <li>Pokok langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; dimensi hitung terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Unsur istilah yang menyusunnya (pengelolaan backlog; eksekusi jadwal (KPI jadwal dan) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan diringkas oleh pakem kelompok berikut: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengelolaan backlog dari awal sampai akhir: rumusan soal, penerapan pakem perawatan intrusif berlebih justru dapat memicu cacat baru pada pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengelolaan backlog yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem run-to-failure sah untuk mode tanpa konsekuensi serius; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan secara tepat dalam rangkaian model teoretis untuk pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengelolaan backlog — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan pengelolaan backlog dalam model teoretis untuk pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan</li>
-    <li>Pokok eksekusi jadwal (KPI jadwal pada subbab ini</li>
-    <li>Pokok pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; kerangka kerja terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Pembaca dikenalkan pada kosakata pokoknya — pengelolaan backlog; eksekusi jadwal (KPI jadwal dan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan yang memuat pengelolaan backlog: diketahui dan ditanyakan ditulis lebih dulu, pakem perawatan intrusif berlebih justru dapat memicu cacat baru diterapkan pada pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengelolaan backlog diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan secara tepat dalam rangkaian model teoretis untuk pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan. Pada akhir subbab, pembaca sanggup membedakan pengelolaan backlog dari eksekusi jadwal (KPI jadwal dan dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai pengelolaan backlog dalam model teoretis untuk pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan</li>
-    <li>Pokok eksekusi jadwal (KPI jadwal dan pada subbab ini</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; kerangka kerja terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Istilah penyusunnya — pengelolaan backlog; eksekusi jadwal (KPI jadwal dan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan diringkas oleh pakem kelompok berikut: perawatan intrusif berlebih justru dapat memicu cacat baru. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengelolaan backlog dari awal sampai akhir: rumusan soal, penerapan pakem tujuh pertanyaan Moubray menuntun analisis RCM pada pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengelolaan backlog yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem RCM mulai dari fungsi, bukan dari komponen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem perawatan intrusif berlebih justru dapat memicu cacat baru, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan secara tepat dalam rangkaian model teoretis untuk pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengelolaan backlog — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang pengelolaan backlog dalam model teoretis untuk pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan</li>
-    <li>Pokok eksekusi jadwal (KPI jadwal dan pada subbab ini</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; dimensi hitung terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Pembaca dikenalkan pada kosakata pokoknya — pengelolaan backlog; eksekusi jadwal (KPI jadwal dan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan diringkas oleh pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengelolaan backlog dari awal sampai akhir: rumusan soal, penerapan pakem perawatan intrusif berlebih justru dapat memicu cacat baru pada pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengelolaan backlog yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan" sebagai bekal masuk; tanpa bekal itu, pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan secara tepat dalam rangkaian model teoretis untuk pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengelolaan backlog dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam pengelolaan backlog dalam model teoretis untuk pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan</li>
-    <li>Pokok eksekusi jadwal (KPI jadwal dan pada subbab ini</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; dimensi hitung terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Unsur istilah yang menyusunnya (pengelolaan backlog; eksekusi jadwal (KPI jadwal dan) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: run-to-failure sah untuk mode tanpa konsekuensi serius. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan yang memuat pengelolaan backlog: diketahui dan ditanyakan ditulis lebih dulu, pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus diterapkan pada pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengelolaan backlog diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan" sebagai bekal masuk; tanpa bekal itu, pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk pengelolaan backlog dan eksekusi jadwal (KPI jadwal dan untuk dipakai pada bab berikutnya, "Penugasan tim". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem RCM mulai dari fungsi, bukan dari komponen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 22: Penugasan tim</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui mekanisme penugasan tim langkah demi langkah; Batas keabsahan dan kegagalan model penugasan tim; Pertanyaan terbuka terkait penugasan tim; Teknik pengukuran yang terkait dengan penugasan tim. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penugasan tim sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mekanisme penugasan tim langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penugasan tim secara tepat dalam rangkaian penugasan tim. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penugasan tim dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme penugasan tim langkah demi langkah dalam penugasan tim</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; dimensi hitung terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penugasan tim dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Pembaca dikenalkan pada kosakata pokoknya — penugasan tim — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penugasan tim, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penugasan tim bertumpu pada pakem kelompok ini: RCM mulai dari fungsi, bukan dari komponen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penugasan tim dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penugasan tim diambil kasus yang memuat penugasan tim, lalu penugasan tim dikerjakan mengikuti pakem perawatan intrusif berlebih justru dapat memicu cacat baru sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penugasan tim dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penugasan tim harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penugasan tim. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model penugasan tim") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penugasan tim meletakkan bekal bagi seluruh rangkaian penugasan tim. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model penugasan tim", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan penugasan tim dengan pakem tujuh pertanyaan Moubray menuntun analisis RCM; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada penugasan tim, kekeliruan khas pembaca adalah tertukar antara penugasan tim dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model penugasan tim</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penugasan tim secara tepat dalam rangkaian penugasan tim. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penugasan tim tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam penugasan tim</li>
-    <li>Pokok kegagalan model penugasan tim pada subbab ini</li>
-    <li>Kerangka: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; kerangka kerja terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penugasan tim sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: perawatan intrusif berlebih justru dapat memicu cacat baru. Pembaca dikenalkan pada kosakata pokoknya — penugasan tim — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penugasan tim, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penugasan tim diringkas oleh pakem kelompok berikut: tujuh pertanyaan Moubray menuntun analisis RCM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penugasan tim pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penugasan tim dari awal sampai akhir: rumusan soal, penerapan pakem run-to-failure sah untuk mode tanpa konsekuensi serius pada penugasan tim, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penugasan tim yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penugasan tim dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penugasan tim. Ruang subbab sebelumnya ("Mekanisme penugasan tim langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait penugasan tim") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme penugasan tim langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, penugasan tim kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait penugasan tim", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem RCM mulai dari fungsi, bukan dari komponen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penugasan tim sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pertanyaan terbuka terkait penugasan tim</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penugasan tim secara tepat dalam rangkaian penugasan tim. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penugasan tim dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait penugasan tim dalam penugasan tim</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; kerangka kerja terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penugasan tim, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: perawatan intrusif berlebih justru dapat memicu cacat baru. Pembaca dikenalkan pada kosakata pokoknya — penugasan tim — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penugasan tim, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penugasan tim.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penugasan tim, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penugasan tim yang memuat penugasan tim: diketahui dan ditanyakan ditulis lebih dulu, pakem RCM mulai dari fungsi, bukan dari komponen diterapkan pada penugasan tim baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penugasan tim diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penugasan tim, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penugasan tim dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model penugasan tim") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan penugasan tim") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model penugasan tim" sebagai bekal masuk; tanpa bekal itu, penugasan tim kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan penugasan tim", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem tujuh pertanyaan Moubray menuntun analisis RCM dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan penugasan tim</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penugasan tim secara tepat dalam rangkaian penugasan tim. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penugasan tim dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan penugasan tim dalam penugasan tim</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; dimensi hitung terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penugasan tim sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: run-to-failure sah untuk mode tanpa konsekuensi serius. Unsur istilah yang menyusunnya (penugasan tim) diurai lebih dulu, sebab kekeliruan pada penugasan tim umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penugasan tim diringkas oleh pakem kelompok berikut: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penugasan tim pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penugasan tim dari awal sampai akhir: rumusan soal, penerapan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus pada penugasan tim, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penugasan tim yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penugasan tim dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penugasan tim. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait penugasan tim") dan subbab berikutnya ("Sintesis sementara mengenai penugasan tim") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait penugasan tim" sebagai bekal masuk; tanpa bekal itu, penugasan tim kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai penugasan tim", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem tujuh pertanyaan Moubray menuntun analisis RCM; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penugasan tim sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada penugasan tim rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam penugasan tim. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai penugasan tim</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penugasan tim secara tepat dalam rangkaian penugasan tim. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penugasan tim dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai penugasan tim dalam penugasan tim</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dimensi hitung terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penugasan tim sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Istilah penyusunnya — penugasan tim — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penugasan tim. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penugasan tim diringkas oleh pakem kelompok berikut: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi penugasan tim pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penugasan tim dari awal sampai akhir: rumusan soal, penerapan pakem run-to-failure sah untuk mode tanpa konsekuensi serius pada penugasan tim, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penugasan tim yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penugasan tim dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penugasan tim dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan penugasan tim") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan penugasan tim" sebagai bekal masuk; tanpa bekal itu, penugasan tim kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal penugasan tim untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penugasan tim sebagai bahan mentahnya.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 23: Sintesis dan pertanyaan terbuka: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini; Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah; Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian sintesis dalam sintesis dan pertanyaan terbuka: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; kerangka kerja terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sintesis dan pertanyaan terbuka: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana</li>
-    <li>Pokok hubungan dasar sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; dimensi hitung terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem run-to-failure sah untuk mode tanpa konsekuensi serius diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana. Ruang subbab sebelumnya ("Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem perawatan intrusif berlebih justru dapat memicu cacat baru dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (OEE mengukur ketersediaan, kinerja, dan mutu sekaligus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme sintesis dalam sintesis dan pertanyaan terbuka: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana</li>
-    <li>Pokok pertanyaan terbuka buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dimensi hitung terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem perawatan intrusif berlebih justru dapat memicu cacat baru diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (OEE mengukur ketersediaan, kinerja, dan mutu sekaligus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan sintesis dalam sintesis dan pertanyaan terbuka: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana</li>
-    <li>Pokok pertanyaan terbuka buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; dimensi hitung terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: run-to-failure sah untuk mode tanpa konsekuensi serius. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana. Ruang subbab sebelumnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem run-to-failure sah untuk mode tanpa konsekuensi serius, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai sintesis dalam sintesis dan pertanyaan terbuka: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dimensi hitung terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana. Ruang subbab sebelumnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem run-to-failure sah untuk mode tanpa konsekuensi serius dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (RCM mulai dari fungsi, bukan dari komponen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sintesis dalam sintesis dan pertanyaan terbuka: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dimensi hitung terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tujuh pertanyaan Moubray menuntun analisis RCM. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: RCM mulai dari fungsi, bukan dari komponen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Manajemen Perawatan dan RCM. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: perencanaan dan Penjadwalan: Dari Antrian ke Terlaksana dengan pakem run-to-failure sah untuk mode tanpa konsekuensi serius; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-</details>
+<h2>Daftar Pustaka Utama</h2>
+<ol>
+  <li><strong>Palmer, R. D. (Doc). (2019).</strong> <em>Maintenance Planning and Scheduling Handbook</em> (4th ed.). New York, NY: McGraw-Hill Education. ISBN <code>978-1-260-13528-2</code>. <a href="https://www.mheducation.com/highered/mhp/product/maintenance-planning-scheduling-handbook-4th-edition.html">https://www.mheducation.com/highered/mhp/product/maintenance-planning-scheduling-handbook-4th-edition.html</a></li>
+  <li><strong>Gulati, R. (2020).</strong> <em>Maintenance and Reliability Best Practices</em> (3rd ed.). South Norwalk, CT: Industrial Press. ISBN <code>978-0-8311-3647-5</code>. <a href="https://books.google.com/books/about/Maintenance_and_Reliability_Best_Practic.html?id=Uqw0yAEACAAJ">https://books.google.com/books/about/Maintenance_and_Reliability_Best_Practic.html?id=Uqw0yAEACAAJ</a></li>
+</ol>
