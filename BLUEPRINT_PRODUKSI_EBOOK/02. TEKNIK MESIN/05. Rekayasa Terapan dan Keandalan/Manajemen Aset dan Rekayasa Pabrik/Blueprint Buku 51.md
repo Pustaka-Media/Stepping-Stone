@@ -14,7 +14,7 @@
 
 <details>
 <summary><h2>Bab 1: Peta Jalan Dokumentasi, Kompetensi, dan Audit Manajemen Aset</h2></summary>
-<p><strong>Catatan:</strong> Bab 1 mencakup 6 subbab (A s.d. F) dengan fokus pada Peta Jalan Dokumentasi, Kompetensi, dan Audit Manajemen Aset: Menjelaskan nilai praktis sistem manajemen aset yang terdokumentasi bagi keandalan dan keselamatan pabrik hingga Menyediakan navigasi cepat seluruh materi dari pengendalian dokumen hingga kesiapan sertifikasi dan sintesis.</p>
+<p><strong>Catatan:</strong> Bab 1 mencakup 6 subbab (A s.d. F) dengan fokus pada Peta Jalan Dokumentasi, Kompetensi, dan Audit Manajemen Aset: Menjelaskan nilai praktis sistem manajemen aset yang terdokumentasi bagi keandalan dan keselamatan pabrik hingga Memandu pembaca mengikuti alur logis buku dari fondasi dokumen, kompetensi, pelaksanaan audit, hingga perbaikan berkelanjutan.</p>
 <details>
 <summary><h3>A. Mengapa Dokumen dan Audit Bukan Sekadar Birokrasi Kertas</h3></summary>
   <p><strong>Catatan:</strong> Cakupan subbab 1.A: Menjelaskan nilai praktis sistem manajemen aset yang terdokumentasi bagi keandalan dan keselamatan pabrik. Batas: Pengantar nilai bisnis dokumentasi dan audit manajemen aset.</p>
@@ -69,108 +69,109 @@
   <p>Menjalankan audit kesiapan tahun <code>2026</code> masih memakai daftar cek <em>ISO 55001:2014</em> yang usang.</p>
 </details>
 <details>
-<summary><h3>C. Prinsip Audit Menurut ISO 19011:2018</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 1.C: Memahami tujuh prinsip dasar yang membuat hasil audit objektif, adil, dan dipercaya. Batas: Tujuh prinsip audit sistem manajemen <em>ISO 19011:2018</em>.</p>
+<summary><h3>C. Pemetaan Klausul ISO 55001:2024 ke Bukti Objektif</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 1.C: Menghubungkan setiap kelompok klausul standar dengan jenis bukti kerja nyata yang dicari saat asesmen. Batas: Peta makro hubungan klausul <em>ISO 55001:2024</em> dengan bukti kerja (rincian prinsip audit dibahas di Bab 9).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memahami tujuh prinsip dasar yang membuat hasil audit objektif, adil, dan dipercaya.</p>
+  <p>Menghubungkan setiap kelompok klausul standar dengan jenis bukti kerja nyata yang dicari saat asesmen.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Integritas, penyajian adil (<em>fair presentation</em>), dan kecermatan profesional.</li>
-    <li>Kerahasiaan data pabrik dan independensi auditor (<em>tidak mengaudit kerja sendiri</em>).</li>
-    <li>Pendekatan berbasis bukti (<em>evidence-based</em>) dan berbasis risiko (<em>risk-based</em>).</li>
-    <li>Fokus audit pada area yang paling memengaruhi keselamatan dan tujuan bisnis.</li>
+    <li>Klausul <code>4–5</code> (<em>Konteks & Kepemimpinan</em>): daftar pemangku kepentingan, <em>scope</em>, kebijakan, kerangka keputusan nilai (<code>4.5</code>), dan struktur peran.</li>
+    <li>Klausul <code>6</code> (<em>Perencanaan</em>): <em>risk register</em>, <em>SAMP</em> (<code>6.2</code>), sasaran aset, dan rencana pencapaian.</li>
+    <li>Klausul <code>7–8</code> (<em>Dukungan & Operasi</em>): matriks kompetensi (<code>7.2</code>), daftar dokumen induk (<code>7.5</code>), kualitas data (<code>7.6</code>), dan kendali <em>MOC/outsourcing</em>.</li>
+    <li>Klausul <code>9–10</code> (<em>Evaluasi & Perbaikan</em>): laporan <em>KPI</em>, audit internal (<code>9.2</code>), notulen tinjauan manajemen (<code>9.3</code>), <em>CAPA</em> (<code>10.2</code>), dan tindakan prediktif (<code>10.3</code>).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Independensi mutlak: auditor internal wajib berasal dari luar unit/tim yang diaudit.</p>
+  <p>Prinsip penelusuran (<em>traceability</em>): setiap klaim kepatuhan wajib memiliki minimal <code>1</code> rekaman bukti terverifikasi bertanggal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pilih auditor independen terhadap proses yang diperiksa. (2) Kumpulkan bukti terverifikasi (dokumen, observasi, wawancara). (3) Prioritaskan sampel pada aset kritis.</p>
+  <p>(1) Buat tabel matriks <code>Klausul -&gt; Pemilik Proses -&gt; Bukti Utama</code>. (2) Perbarui lokasi tautan <em>EDMS</em> tiap kuartal. (3) Gunakan matriks ini sebagai peta navigasi cepat saat audit.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika <code>1</code> audit memiliki <code>20</code> jam lapangan, pendekatan <em>risk-based</em> mengarahkan <code>14 jam</code> (<code>70%</code>) ke proses aset kritis dan <code>6 jam</code> (<code>30%</code>) ke aset pendukung. Latihan: Bila <code>2</code> auditor bekerja paralel selama <code>1</code> hari (<code>7 jam/orang</code>), berapa persen alokasi ke aset kritis? Jawaban: <code>14</code> dari <code>14 jam</code> (atau <code>9,8 jam</code> bila dibagi <code>70:30</code>).</p>
+  <p>Sebuah pabrik memetakan <code>24</code> subklausul <em>ISO 55001:2024</em> ke folder bukti digital. Saat persiapan audit, <code>21</code> subklausul sudah lengkap dan <code>3</code> masih perlu pembaruan rekaman. Persentase kesiapan bukti awal adalah <code>21 / 24 = 87,5%</code>. Latihan: Jika <code>2</code> dari <code>3</code> rekaman tersebut dilengkapi minggu ini, berapa persen kesiapan baru? Jawaban: <code>23 / 24 = 95,8%</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tujuh prinsip audit sistem manajemen <em>ISO 19011:2018</em>.</p>
+  <p>Peta makro hubungan klausul <em>ISO 55001:2024</em> dengan bukti kerja (rincian prinsip audit dibahas di Bab 9).</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan dari Subbab 1.B dan menjadi landasan menuju Subbab 1.D. Merujuk ISO 19011 (2018) Klausul 4.</p>
+  <p>Melanjutkan pembahasan dari Subbab 1.B dan menjadi landasan menuju Subbab 1.D. Merujuk ISO 55001 (2024) Klausul 4–10.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menugaskan <em>Maintenance Planner</em> mengaudit kualitas jadwal <em>PM</em> miliknya sendiri.</p>
+  <p>Mengumpulkan dokumen acak satu malam sebelum audit tanpa memahami klausul mana yang dibuktikan.</p>
 </details>
 <details>
-<summary><h3>D. Perbedaan Audit Internal (Pihak ke-1), Pihak ke-2, dan Sertifikasi (Pihak ke-3)</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 1.D: Membedakan tujuan, pelaksana, dan kedalaman ketiga jenis audit manajemen aset. Batas: Klasifikasi tiga jenis audit sistem manajemen.</p>
+<summary><h3>D. Keterkaitan Buku 51 dengan Seri Manajemen Aset (Buku 42–50)</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 1.D: Menjelaskan posisi dokumentasi, kompetensi, dan audit sebagai payung pengendali atas seluruh disiplin teknis seri. Batas: Posisi konseptual Buku 51 dalam seri Manajemen Aset (jenis audit pihak ke-1/2/3 dibahas di Bab 9).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Membedakan tujuan, pelaksana, dan kedalaman ketiga jenis audit manajemen aset.</p>
+  <p>Menjelaskan posisi dokumentasi, kompetensi, dan audit sebagai payung pengendali atas seluruh disiplin teknis seri.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pihak ke-1 (Internal): dilakukan tim sendiri untuk perbaikan internal dan pra-audit.</li>
-    <li>Pihak ke-2 (Eksternal non-sertifikasi): dilakukan oleh induk perusahaan, pelanggan, atau pemasok.</li>
-    <li>Pihak ke-3 (Sertifikasi): dilakukan lembaga sertifikasi independen untuk menerbitkan sertifikat <em>ISO 55001</em>.</li>
-    <li>Urutan logis: audit internal selalu mendahului audit sertifikasi.</li>
+    <li>Buku 43 (<em>LCC/TCO</em>) dan Buku 44 (<em>RBI/IOW</em>): menghasilkan dasar keputusan ekonomi dan risiko yang wajib disimpan di <em>SAMP</em> serta <em>risk register</em>.</li>
+    <li>Buku 45 (<em>Inspeksi API 510/570/653</em>): memasok rekaman sertifikat dan laporan ketebalan yang diaudit kepatuhannya.</li>
+    <li>Buku 49 (<em>Fasilitas & Gedung</em>) dan Buku 50 (<em>Shutdown/Revamping</em>): menghasilkan arsip <em>as-built</em>, <em>PSSR</em>, dan <em>lessons learned</em>.</li>
+    <li>Buku 51 menyatukan seluruh keluaran teknis tersebut dalam tata kelola dokumen, kompetensi, dan verifikasi independen.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Siklus umum sertifikasi: <code>Stage 1 (Dokumen) -&gt; Stage 2 (Implementasi) -&gt; Surveillance (Thn 1 &amp; 2) -&gt; Recertification (Thn 3)</code>.</p>
+  <p>Prinsip arsitektur seri: Buku 42–50 fokus pada metode teknis; Buku 51 memastikan metode tersebut konsisten, terbukti, dan dapat diaudit.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Jadwalkan audit internal minimal <code>1×/tahun</code> sebelum audit eksternal. (2) Tutup seluruh temuan <em>major</em> sebelum <em>Stage 2</em>. (3) Gunakan audit pihak ke-2 untuk memeriksa kinerja kontraktor utama.</p>
+  <p>(1) Identifikasi keluaran dokumen dari tiap disiplin teknis. (2) Simpan di sistem kendali tunggal (<em>EDMS/CMMS</em>). (3) Verifikasi keterkiniannya dalam siklus audit tahunan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Siklus <code>3 tahun</code> sertifikasi terdiri dari <code>1</code> audit awal/resertifikasi (<code>4 hari-orang</code>) dan <code>2</code> audit <em>surveillance</em> (<code>2 hari-orang</code> masing-masing). Total = <code>4 + 2 + 2 = 8 hari-orang</code>. Latihan: Jika tarif lembaga <code>Rp15 juta/hari-orang</code>, berapa total biaya 3 tahun? Jawaban: <code>8 × 15 = Rp120 juta</code> (<code>Rp40 juta/tahun</code>).</p>
+  <p>Setelah proyek <em>shutdown</em> (Buku 50) selesai, tim menyerahkan <code>1</code> paket <em>handover</em> berisi <code>14</code> laporan inspeksi <em>API</em> (Buku 45) dan <code>22</code> pembaruan <em>asset register</em>. Seluruhnya diverifikasi sesuai prosedur Buku 51 dalam <code>10 hari kerja</code>. Latihan: Berapa total dokumen teknis yang langsung terintegrasi? Jawaban: <code>14 + 22 = 36</code> dokumen.</p>
   <h4>Batas Cakupan</h4>
-  <p>Klasifikasi tiga jenis audit sistem manajemen.</p>
+  <p>Posisi konseptual Buku 51 dalam seri Manajemen Aset (jenis audit pihak ke-1/2/3 dibahas di Bab 9).</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan dari Subbab 1.C dan menjadi landasan menuju Subbab 1.E. Merujuk ISO 19011 (2018) Klausul 3 & 5.</p>
+  <p>Melanjutkan pembahasan dari Subbab 1.C dan menjadi landasan menuju Subbab 1.E. Merujuk ISO 55001 (2024) Klausul 4.4 dan 7.5 serta Gulati (2013) Bab 1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengundang lembaga sertifikasi eksternal sebelum pernah melaksanakan satu pun audit internal.</p>
+  <p>Memperlakukan sistem dokumentasi dan audit sebagai proyek terpisah yang tidak terhubung dengan pekerjaan inspeksi dan pemeliharaan.</p>
 </details>
 <details>
-<summary><h3>E. Hierarki Dokumen Manajemen Aset (Level 1 hingga Level 4)</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 1.E: Menyusun piramida dokumentasi rapi agar tidak terjadi aturan saling bertentangan. Batas: Struktur piramida dokumentasi <em>ISO 55001</em>.</p>
+<summary><h3>E. Peran Manajemen Puncak dan Pemilik Proses dalam Kesiapan Audit</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 1.E: Mempertegas bahwa kesiapan sistem bukan tugas staf administrasi semata, melainkan tanggung jawab pimpinan dan pemilik proses. Batas: Tata kelola kepemilikan proses menuju kesiapan audit (hierarki dokumen Level 1–4 dibahas rinci di Bab 5).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menyusun piramida dokumentasi rapi agar tidak terjadi aturan saling bertentangan.</p>
+  <p>Mempertegas bahwa kesiapan sistem bukan tugas staf administrasi semata, melainkan tanggung jawab pimpinan dan pemilik proses.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li><em>Level 1</em> (Strategi): Kebijakan Manajemen Aset (<em>Policy</em>) & <em>SAMP</em>.</li>
-    <li><em>Level 2</em> (Proses): Prosedur lintas fungsi (<em>SOP</em>, <em>MOC</em>, <em>Risk</em>, <em>Audit</em>).</li>
-    <li><em>Level 3</em> (Instruksi): <em>Work Instruction</em> (<em>WI</em>), daftar periksa <em>PM</em>, <em>JSA</em>.</li>
-    <li><em>Level 4</em> (Rekaman/Bukti): <em>Work Order</em>, laporan inspeksi, sertifikat, hasil audit.</li>
+    <li>Manajemen puncak menetapkan prioritas risiko, anggaran pelatihan, dan dukungan independensi auditor.</li>
+    <li>Pemilik proses (<em>process owner</em>) bertanggung jawab atas akurasi <em>SOP</em>, kelengkapan bukti lapangan, dan penutupan <em>CAPA</em>.</li>
+    <li>Pengendali dokumen menjaga penomoran dan versi aktif tanpa mengubah substansi teknis.</li>
+    <li>Tim lapangan menjalankan tugas sesuai prosedur dan melapor jujur saat prosedur tidak praktis.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Konsistensi piramida: <code>Level 3 (WI)</code> wajib selaras dengan <code>Level 2 (SOP)</code> dan <code>Level 1 (Policy/SAMP)</code>.</p>
+  <p>Pembagian akuntabilitas: pengendali dokumen mengelola format dan status; pemilik proses menjamin kebenaran isi dan eksekusi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Kelompokkan dokumen ke 4 level. (2) Hindari menulis detail teknis lapangan di dokumen <em>Level 1</em>. (3) Kelola <em>Level 4</em> sebagai rekaman tak mudah diubah (<em>controlled records</em>).</p>
+  <p>(1) Tetapkan nama spesifik pemilik proses untuk tiap bab prosedur utama. (2) Libatkan pemilik proses dalam tinjauan berkala dan audit silang. (3) Jadwalkan pemantauan kemajuan bulanan bersama manajemen puncak.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu perusahaan memiliki <code>2</code> dokumen Level 1, <code>15</code> SOP Level 2, <code>120</code> WI Level 3, dan ribuan rekaman Level 4. Rasio <em>WI</em> terhadap <em>SOP</em> adalah <code>120 / 15 = 8 WI/SOP</code>. Latihan: Bila <code>10%</code> dokumen <em>SOP/WI</em> kedaluwarsa (<code>&gt; 3 tahun</code> tak ditinjau), berapa dokumen perlu ditinjau? Jawaban: <code>0,10 × (15 + 120) ≈ 14 dokumen</code>.</p>
+  <p>Dari <code>12</code> proses inti pabrik, <code>10</code> sudah memiliki pemilik proses tertulis dan <code>2</code> masih kosong sehingga temuan auditnya terlambat ditutup. Setelah manajemen menunjuk pemilik resmi untuk <code>2</code> proses tersebut, rata-rata waktu tutup <em>CAPA</em> turun dari <code>58 hari</code> menjadi <code>26 hari</code>. Latihan: Hitung persentase percepatan penutupan <em>CAPA</em>! Jawaban: <code>(58 - 26) / 58 = 55,2%</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Struktur piramida dokumentasi <em>ISO 55001</em>.</p>
+  <p>Tata kelola kepemilikan proses menuju kesiapan audit (hierarki dokumen Level 1–4 dibahas rinci di Bab 5).</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan dari Subbab 1.D dan menjadi landasan menuju Subbab 1.F. Merujuk ISO 55001 (2024) Klausul 7.5.</p>
+  <p>Melanjutkan pembahasan dari Subbab 1.D dan menjadi landasan menuju Subbab 1.F. Merujuk ISO 55001 (2024) Klausul 5.1 dan 5.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menaruh seluruh instruksi pengencangan baut langsung di dalam dokumen Kebijakan Direksi.</p>
+  <p>Menyerahkan seluruh tanggung jawab kesiapan audit kepada satu koordinator <em>ISO</em> tanpa wewenang lintas departemen.</p>
 </details>
 <details>
 <summary><h3>F. Peta Jalur Belajar Buku 51 (Bab 2 hingga Bab 18)</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 1.F: Menyediakan navigasi cepat seluruh materi dari pengendalian dokumen hingga kesiapan sertifikasi dan sintesis. Batas: Panduan navigasi internal Buku 51.</p>
+  <p><strong>Catatan:</strong> Cakupan subbab 1.F: Memandu pembaca mengikuti alur logis buku dari fondasi dokumen, kompetensi, pelaksanaan audit, hingga perbaikan berkelanjutan. Batas: Peta navigasi struktur aktual Bab 2 hingga Bab 18 di dalam Buku 51.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menyediakan navigasi cepat seluruh materi dari pengendalian dokumen hingga kesiapan sertifikasi dan sintesis.</p>
+  <p>Memandu pembaca mengikuti alur logis buku dari fondasi dokumen, kompetensi, pelaksanaan audit, hingga perbaikan berkelanjutan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Bab 2-4 (Dokumentasi Inti): <em>Policy</em> & <em>SAMP</em>, pengendalian informasi terdokumentasi (<em>document control</em>), serta <em>asset register, risk register,</em> & rekaman data.</li>
-    <li>Bab 5-8 (Kompetensi & SDM): kerangka peran & <em>RACI</em>, matriks kompetensi (<em>asset manager, engineer, planner, technician</em>), analisis kesenjangan pelatihan, serta manajemen pengetahuan & suksesi.</li>
-    <li>Bab 9-11 (Program & Pelaksanaan Audit): perencanaan program audit <em>ISO 19011</em>, pelaksanaan audit lapangan (wawancara & sampling), serta latihan perhitungan & studi temuan audit.</li>
-    <li>Bab 12-18 (Temuan, Sertifikasi & Sintesis): klasifikasi temuan (<em>major/minor/OFI</em>) & <em>CAPA</em>, tinjauan manajemen, kesiapan sertifikasi <em>ISO 55001</em>, audit cepat mandiri, studi kasus audit lintas pabrik, <em>lessons learned</em> & perbaikan berkelanjutan, serta glosarium & sintesis.</li>
+    <li>Blok 1 (<code>Bab 2–4</code>): <em>Kebijakan & SAMP</em>, <em>Document Control</em>, serta <em>Asset Register & Risk Register</em>.</li>
+    <li>Blok 2 (<code>Bab 5–6</code>): <em>SOP/WI/Checklist</em> lapangan serta <em>Manajemen Pengetahuan, Data & Informasi</em> (Klausul 7.6–7.7).</li>
+    <li>Blok 3 (<code>Bab 7–8</code>): <em>Kerangka Kompetensi & Peran</em> (Klausul 7.2) serta <em>Komunikasi, Kesadaran & Budaya Aset</em> (Klausul 7.3–7.4).</li>
+    <li>Blok 4 (<code>Bab 9–14</code>): <em>Prinsip & Program Audit</em>, <em>Persiapan</em>, <em>Pelaksanaan</em>, <em>Klasifikasi Temuan & NCR</em>, <em>CAPA</em>, dan <em>Kesiapan Sertifikasi Stage 1–2</em>.</li>
+    <li>Blok 5 (<code>Bab 15–18</code>): <em>Audit Khusus</em> (kontraktor/CMMS/risiko/gudang/regulasi), <em>Tinjauan Manajemen</em>, <em>Audit Digital/CMMS</em>, serta <em>Lessons Learned, PDCA & Peta Jalan 90 Hari</em>.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Struktur buku terbagi dalam empat blok: Dokumentasi Inti (<code>Bab 2-4</code>), Kompetensi & SDM (<code>Bab 5-8</code>), Audit <code>ISO 19011</code> (<code>Bab 9-11</code>), serta Temuan, Sertifikasi & Sintesis (<code>Bab 12-18</code>).</p>
+  <p>Komposisi buku: <code>18 bab</code> dan <code>91 subbab</code> (<code>6</code> subbab pada Bab 1; <code>5</code> subbab pada Bab 2–18).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Gunakan Bab 2-4 untuk merapikan sistem dokumen. (2) Buka Bab 5-8 untuk membangun matriks kompetensi. (3) Gunakan Bab 9-14 saat mempersiapkan dan menjalankan audit sertifikasi.</p>
+  <p>(1) Pelajari Blok 1–3 untuk membangun fondasi dokumen, data, kompetensi, dan budaya. (2) Lanjutkan ke Blok 4 untuk merancang dan menjalankan audit hingga penutupan <em>CAPA</em>. (3) Tutup dengan Blok 5 guna memperkuat audit khusus, tinjauan manajemen, dan digitalisasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika manajer ingin membedakan apakah temuan audit termasuk <em>Major Nonconformity</em> atau <em>Minor</em>, langsung buka Bab <code>12</code>. Latihan: Total ada berapa bab pada Blok Kompetensi & SDM? Jawaban: <code>8 - 5 + 1 = 4 bab</code>.</p>
+  <p>Tim pemeliharaan yang baru mulai merapikan sistem dapat membaca <code>Blok 1–3</code> (<code>Bab 2–8</code>, <code>7 bab</code>) dalam <code>4 minggu</code>, lalu melanjutkan <code>Blok 4–5</code> (<code>Bab 9–18</code>, <code>10 bab</code>) sebelum audit internal perdana. Latihan: Berapa persen jumlah bab yang berada pada Blok 4–5 dibanding total <code>17</code> bab lanjutan (Bab 2–18)? Jawaban: <code>10 / 17 = 58,8%</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Panduan navigasi internal Buku 51.</p>
+  <p>Peta navigasi struktur aktual Bab 2 hingga Bab 18 di dalam Buku 51.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan dari Subbab 1.E dan menjadi landasan menuju Subbab 2.A. Merujuk ISO 55001 (2024) Klausul 4-10 dan ISO 19011 (2018) Klausul 5-7.</p>
+  <p>Melanjutkan pembahasan dari Subbab 1.E dan menjadi landasan menuju Subbab 2.A. Merujuk struktur <em>PDCA</em> ISO 55001 (2024) dan ISO 19011 (2018).</p>
   <h4>Kesalahan umum</h4>
-  <p>Langsung mengejar jadwal sertifikasi eksternal (Bab 14) sebelum menutup celah kompetensi (Bab 6-7) dan dokumentasi (Bab 2-4).</p>
+  <p>Langsung melompat ke persiapan sertifikasi (Bab 14) tanpa membereskan <em>asset register</em>, <em>SOP</em>, dan kompetensi dasar.</p>
 </details>
 </details>
 
@@ -311,84 +312,84 @@
 
 <details>
 <summary><h2>Bab 3: Pengendalian Informasi Terdokumentasi (Document Control)</h2></summary>
-<p><strong>Catatan:</strong> Bab 3 mencakup 5 subbab (A s.d. E) dengan fokus pada Pengendalian Informasi Terdokumentasi (Document Control): Menghindari beredarnya dua versi prosedur berbeda di lokasi kerja hingga Memastikan dokumen tersedia tepat di tangan pekerja saat dibutuhkan tanpa risiko diubah tak sah.</p>
+<p><strong>Catatan:</strong> Bab 3 mencakup 5 subbab (A s.d. E) dengan fokus pada Pengendalian Informasi Terdokumentasi (Document Control): Membangun satu daftar induk terkendali beserta skema kode unik agar setiap dokumen memiliki identitas tunggal tanpa duplikasi hingga Memastikan dokumen tersedia tepat di tangan pekerja saat dibutuhkan tanpa risiko diubah tak sah.</p>
 <details>
-<summary><h3>A. Aturan Penomoran, Versi, dan Persetujuan Dokumen</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 3.A: Menghindari beredarnya dua versi prosedur berbeda di lokasi kerja. Batas: Pengendalian revisi dokumen sistem manajemen aset.</p>
+<summary><h3>A. Master Document List (MDL) dan Standar Penomoran Unik</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 3.A: Membangun satu daftar induk terkendali beserta skema kode unik agar setiap dokumen memiliki identitas tunggal tanpa duplikasi. Batas: Tata kelola <em>MDL</em> dan aturan penomoran unik (penarikan salinan cetak usang dan kode QR lapangan dibahas di Subbab 5.E).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menghindari beredarnya dua versi prosedur berbeda di lokasi kerja.</p>
+  <p>Membangun satu daftar induk terkendali beserta skema kode unik agar setiap dokumen memiliki identitas tunggal tanpa duplikasi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kode unik baku: <code>[Perusahaan]-[Fungsi]-[Jenis]-[Nomor]-[Rev]</code>.</li>
-    <li>Alur persetujuan jelas: <em>Prepared by -> Reviewed by -> Approved by</em>.</li>
-    <li>Tanda jelas pada salinan usang (<em>OBSOLETE</em>) agar tidak dipakai lagi.</li>
-    <li>Satu sumber kebenaran digital (<em>Master Document List</em>).</li>
+    <li>Struktur kode baku: <code>[UNIT]-[JENIS]-[NOMOR]-[REVISI]</code> (mis. <code>UTL-SOP-014-R02</code>).</li>
+    <li>Kolom wajib <em>MDL</em>: kode dokumen, judul, pemilik proses, versi aktif, tanggal berlaku, dan lokasi tautan <em>EDMS</em>.</li>
+    <li>Satu jenis kode hanya boleh mewakili satu dokumen sepanjang umur pabrik (nomor dokumen dihapus tidak dipakai ulang).</li>
+    <li>Alur persetujuan berjenjang: <em>Author -> Reviewer Teknis -> Approver Berwenang</em> tercatat digital.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kepatuhan versi: <code>100%</code> dokumen di lapangan cocok dengan versi terbaru di <em>Master List</em>.</p>
+  <p>Aturan integritas <em>MDL</em>: <code>100%</code> dokumen aktif wajib terdaftar di <em>MDL</em> sebagai satu-satunya sumber kebenaran (<em>single source of truth</em>).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Terbitkan aturan pengodean dokumen tunggal. (2) Tarik semua salinan cetak lama setiap kali revisi terbit. (3) Beri tanggal efektif dan catatan perubahan (<em>revision history</em>).</p>
+  <p>(1) Terbitkan kamus singkatan kode unit dan jenis dokumen. (2) Kunci penomoran terpusat melalui pengendali dokumen. (3) Perbarui <em>MDL</em> pada hari yang sama saat dokumen baru dirilis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Inspeksi acak menemukan <code>2</code> dari <code>20</code> salinan cetak <em>SOP</em> di ruang kontrol masih memakai <code>Rev 1</code> padahal sistem digital sudah <code>Rev 3</code> (<code>10%</code> usang). Keduanya segera dimusnahkan dan diganti. Latihan: Berapa persen kepatuhan versi sebelum perbaikan? Jawaban: <code>18/20 = 90%</code>.</p>
+  <p>Sebuah unit utilitas merapikan <code>95</code> file tersebar ke dalam <code>1</code> <em>MDL</em> berformat <code>[UNIT]-[JENIS]-[NOMOR]-[REVISI]</code>, menemukan <code>7</code> dokumen duplikat dengan isi berbeda yang akhirnya digabung. Latihan: Berapa jumlah dokumen bersih unik yang tersisa di <em>MDL</em>? Jawaban: <code>95 - 7 = 88</code> dokumen.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pengendalian revisi dokumen sistem manajemen aset.</p>
+  <p>Tata kelola <em>MDL</em> dan aturan penomoran unik (penarikan salinan cetak usang dan kode QR lapangan dibahas di Subbab 5.E).</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan dari Subbab 2.E dan menjadi landasan menuju Subbab 3.B. Merujuk ISO 55001 (2024) Klausul 7.5 dan ISO 41001 (2018) Klausul 7.5.</p>
+  <p>Melanjutkan pembahasan dari Subbab 2.E dan menjadi landasan menuju Subbab 3.B. Merujuk ISO 55001 (2024) Klausul 7.5.2 dan ISO 41001 (2018) Klausul 7.5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyimpan banyak versi file dengan nama <code>SOP_Final_Revisi2_Terbaru_v3.pdf</code> di folder bersama.</p>
+  <p>Membiarkan setiap departemen menciptakan nomor dokumen dan nama file sendiri tanpa pendaftaran ke <em>MDL</em>.</p>
 </details>
 <details>
-<summary><h3>B. Siklus Tinjauan Berkala dan Pengarsipan Rekaman</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 3.B: Menjaga prosedur tetap relevan dengan kondisi peralatan terbaru dan menetapkan masa simpan bukti. Batas: Jadwal tinjauan dan retensi rekaman.</p>
+<summary><h3>B. Kebijakan Retensi, Indeks Metadata, dan Pemusnahan Arsip Rekaman</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 3.B: Menetapkan berapa lama rekaman teknis dan audit disimpan serta syarat pemusnahan resmi setelah masa simpan berakhir. Batas: Kebijakan masa simpan, metadata, dan pemusnahan arsip rekaman (siklus tinjauan berkala isi <em>SOP/WI</em> dibahas di Subbab 5.D).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menjaga prosedur tetap relevan dengan kondisi peralatan terbaru dan menetapkan masa simpan bukti.</p>
+  <p>Menetapkan berapa lama rekaman teknis dan audit disimpan serta syarat pemusnahan resmi setelah masa simpan berakhir.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Jadwal tinjauan dokumen rutin tiap <code>2-3 tahun</code> (atau lebih cepat jika ada <em>MOC</em>).</li>
-    <li>Kebijakan retensi rekaman: laporan inspeksi/bejana disimpan seumur hidup aset, <em>WO</em> rutin <code>5-7 tahun</code>.</li>
-    <li>Penghapusan aman rekaman yang sudah melewati masa retensi.</li>
-    <li>Pengingat otomatis dokumen mendekati tanggal tinjauan.</li>
+    <li>Kelompok masa retensi: permanen/umur aset (<em>as-built, P&ID, sertifikat konstruksi</em>), <code>7–10 tahun</code> (<em>laporan inspeksi API, uji riksa K3</em>), <code>3–5 tahun</code> (<em>WO rutin, notulen rapat</em>).</li>
+    <li>Metadata wajib arsip: tag aset, nomor proyek/<em>MOC</em>, tahun, status hukum, dan tanggal berakhir retensi.</li>
+    <li>Pisahkan rekaman yang tunduk pada <em>legal hold</em> (sengketa/investigasi insiden) agar tidak terhapus otomatis.</li>
+    <li>Pemusnahan arsip kedaluwarsa wajib disertai berita acara persetujuan pemilik proses.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Rasio kesegaran dokumen: <code>(Dokumen ditinjau tepat waktu / Total dokumen aktif) × 100%</code>.</p>
+  <p>Prinsip proporsionalitas retensi: menyimpan terlalu sebentar melanggar hukum; menyimpan tanpa batas membebani penyimpanan dan memperlambat pencarian.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Cantumkan kolom <code>Next Review Date</code> pada <em>Master List</em>. (2) Tinjau <code>10-15%</code> dokumen per kuartal agar beban merata. (3) Tetapkan tabel retensi untuk tiap jenis rekaman.</p>
+  <p>(1) Susun tabel jadwal retensi (<em>retention schedule</em>) per jenis rekaman. (2) Terapkan penandaan metadata seragam saat pengarsipan. (3) Tinjau daftar arsip jatuh tempo pemusnahan setahun sekali.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Dari <code>60</code> prosedur <em>SOP/WI</em>, <code>54</code> masih dalam masa berlaku tinjauan (<code>90%</code>) dan <code>6</code> melewati batas <code>3 tahun</code>. Tim menjadwalkan <code>2</code> prosedur/bulan selama 3 bulan untuk menutupnya. Latihan: Berapa persen dokumen yang lewat tinjauan? Jawaban: <code>6/60 = 10%</code>.</p>
+  <p>Gudang arsip menyimpan <code>40</code> kotak rekaman <em>WO</em> rutin berusia <code>8 tahun</code> padahal masa retensi resminya <code>5 tahun</code>, sementara <code>12</code> gambar <em>as-built</em> kritis masih bercampur di kotak yang sama. Setelah pemilahan dan indeks metadata, <code>28</code> kotak siap dimusnahkan resmi. Latihan: Berapa persen pengurangan volume arsip fisik? Jawaban: <code>28 / 40 = 70%</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Jadwal tinjauan dan retensi rekaman.</p>
+  <p>Kebijakan masa simpan, metadata, dan pemusnahan arsip rekaman (siklus tinjauan berkala isi <em>SOP/WI</em> dibahas di Subbab 5.D).</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan dari Subbab 3.A dan menjadi landasan menuju Subbab 3.C. Merujuk ISO 55001 (2024) Klausul 7.5-7.6.</p>
+  <p>Melanjutkan pembahasan dari Subbab 3.A dan menjadi landasan menuju Subbab 3.C. Merujuk ISO 55001 (2024) Klausul 7.5.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Membuang laporan inspeksi awal (<em>baseline</em>) bejana tekan setelah <code>5 tahun</code> sehingga riwayat korosi hilang.</p>
+  <p>Menghapus seluruh arsip lama secara massal untuk menghemat ruang server tanpa memeriksa kewajiban retensi hukum.</p>
 </details>
 <details>
-<summary><h3>C. Kualitas Data dan Informasi Sesuai ISO 55001:2024 Klausul 7.6</h3></summary>
-  <p><strong>Catatan:</strong> Cakupan subbab 3.C: Menetapkan standar atribut, kualitas, sumber, dan keterlacakan data finansial maupun teknis. Batas: Tata kelola kualitas data sesuai <em>ISO 55001:2024</em>.</p>
+<summary><h3>C. Aturan Format Baku, Template Resmi, dan Log Perubahan (Revision History)</h3></summary>
+  <p><strong>Catatan:</strong> Cakupan subbab 3.C: Menyeragamkan tata letak dokumen serta jejak riwayat perubahan agar revisi mudah dibandingkan dan diaudit. Batas: Standardisasi <em>template</em>, format distribusi, dan pencatatan riwayat revisi (arsitektur data <em>CMMS</em> dan perhitungan skor kualitas data <code>DQ</code> dibahas di Bab 6).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menetapkan standar atribut, kualitas, sumber, dan keterlacakan data finansial maupun teknis.</p>
+  <p>Menyeragamkan tata letak dokumen serta jejak riwayat perubahan agar revisi mudah dibandingkan dan diaudit.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Lima dimensi kualitas data: lengkap (<em>complete</em>), akurat (<em>accurate</em>), tepat waktu (<em>timely</em>), konsisten (<em>consistent</em>), dapat ditelusuri (<em>traceable</em>).</li>
-    <li>Keterkaitan jelas antara data teknis (<em>CMMS</em>) dan data keuangan (<em>ERP</em>).</li>
-    <li>Penunjukan <em>Data Owner</em> untuk tiap basis data utama.</li>
-    <li>Audit berkala atas penyimpangan entri.</li>
+    <li>Sediakan <em>template</em> resmi terkunci per jenis dokumen (<em>header/footer</em> otomatis memuat kode, revisi, halaman <code>X dari Y</code>).</li>
+    <li>Wajibkan tabel <em>Revision History</em> berisi nomor revisi, tanggal, ringkasan perubahan spesifik, penyusun, dan penyetuju.</li>
+    <li>Gunakan format distribusi terkunci (<em>PDF</em>) untuk salinan baca; simpan format sunting (<em>.docx/.xlsx</em>) di ruang kerja penulis.</li>
+    <li>Hindari catatan revisi kabur seperti 'perbaikan redaksi' bila nilai batas teknis ikut berubah.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Skor kualitas data: rata-rata dari keterisian, akurasi sampel, dan ketepatan waktu pembaruan.</p>
+  <p>Jejak perubahan yang baik memungkinkan auditor melihat perbedaan substansi antara revisi <code>R01</code> dan <code>R02</code> dalam <code>&lt; 30 detik</code>.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Dokumentasikan spesifikasi kualitas untuk <code>asset register</code>, <code>risk register</code>, dan <code>CMMS</code>. (2) Jalankan cek otomatis data kosong atau nilai ekstrem tiap bulan. (3) Perbaiki akar penyebab salah input.</p>
+  <p>(1) Kunci elemen header/footer di <em>template</em>. (2) Tulis ringkasan perubahan menunjuk nomor bagian dan angka lama -> baru. (3) Tandai perubahan teknis di margin bila dokumen sangat panjang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Audit <em>CMMS</em> menemukan <code>475</code> dari <code>500</code> <em>WO</em> penutupan bulan ini memuat kode kegagalan lengkap (<code>95%</code>), sedangkan <code>25</code> masih kosong (<code>5%</code>). Tim menambahkan validasi wajib (<em>mandatory field</em>) agar bulan depan mencapai <code>100%</code>. Latihan: Berapa persen kenaikan yang ditargetkan? Jawaban: <code>+5</code> poin persen.</p>
+  <p>Pada tabel revisi <em>SOP</em> tekanan bejana, tertulis jelas: <code>R03 (12-03-2026): Bagian 4.2 ubah batas uji hidrostatis dari 1,3× MAWP menjadi 1,5× MAWP sesuai hasil MOC-019.</code> Latihan: Sebutkan <code>3</code> elemen kejelasan yang membuat log revisi itu kuat! Jawaban: bagian spesifik (<code>4.2</code>), nilai lama vs baru, dan referensi <code>MOC-019</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tata kelola kualitas data sesuai <em>ISO 55001:2024</em>.</p>
+  <p>Standardisasi <em>template</em>, format distribusi, dan pencatatan riwayat revisi (arsitektur data <em>CMMS</em> dan perhitungan skor kualitas data <code>DQ</code> dibahas di Bab 6).</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan dari Subbab 3.B dan menjadi landasan menuju Subbab 3.D. Merujuk ISO 55001 (2024) Klausul 7.6.</p>
+  <p>Melanjutkan pembahasan dari Subbab 3.B dan menjadi landasan menuju Subbab 3.D. Merujuk ISO 55001 (2024) Klausul 7.5.2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyalahkan <em>software CMMS</em> ketika laporan rusak padahal tidak ada standar wajib pengisian data oleh teknisi.</p>
+  <p>Mengunggah file sunting <em>.docx</em> mentah ke folder umum sehingga siapa saja bisa mengubah isi prosedur tanpa jejak revisi.</p>
 </details>
 <details>
 <summary><h3>D. Menjaga Keterkaitan Dokumen Asset Register dan Risk Register</h3></summary>
