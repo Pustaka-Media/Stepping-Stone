@@ -11,7 +11,8 @@
 
 <p><strong>Rujukan Utama:</strong><br>
 1. International Organization for Standardization. (2018). <em>ISO 17359:2018: Condition monitoring and diagnostics of machines - General guidelines</em>.<br>
-2. Gulati, R. (2020). <em>Maintenance and Reliability Best Practices</em> (ed. ke-3). Industrial Press. ISBN 978-0-8311-3647-5.</p>
+2. Gulati, R. (2020). <em>Maintenance and Reliability Best Practices</em> (ed. ke-3). Industrial Press. ISBN 978-0-8311-3647-5.<br>
+3. Palmer, R. D. (Doc). (2019). <em>Maintenance Planning and Scheduling Handbook</em> (ed. ke-4). McGraw-Hill Education. ISBN 978-1-260-13528-2.</p>
 <details>
 <summary><h2>Bab 1: Arsitektur Condition-Based Maintenance (CBM)</h2></summary>
 <p><strong>Catatan:</strong> Menghubungkan pemantauan kondisi ke keputusan dan eksekusi perawatan nyata.</p>
@@ -71,7 +72,7 @@
   <h4>Poin bahasan</h4><p>PM (berdasar jam/waktu), CBM (berdasar kondisi nyata), RTF (jalan sampai gagal).</p>
   <h4>Definisi &amp; notasi</h4><p>CBM unggul bila umur acak dan P-F dapat diukur.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Cek apakah ada P-F jelas. (2) Cek biaya pantau vs biaya ganti rutin. (3) Tetapkan strategi per aset.</p>
-  <h4>Contoh &amp; latihan</h4><p>Mengganti oli berdasar uji viskositas/TAN (CBM) menghemat hingga 30% dibanding ganti kaku tiap 6 bulan. Latihan: strategi untuk aset murah tak berisiko (kunci: RTF).</p>
+  <h4>Contoh &amp; latihan</h4><p>Ganti oli terjadwal 2x/th menelan Rp 12 jt/th; uji oli CBM Rp 2 jt/th + ganti 1x/th Rp 6 jt = Rp 8 jt/th (hemat Rp 4 jt/th atau 33%). Latihan: strategi untuk aset murah tak berisiko (kunci: RTF).</p>
   <h4>Batas Cakupan</h4><p>Optimasi RCM awal di buku awal rumpun.</p>
   <h4>Keterkaitan</h4><p>Kejelasan terminologi seri. Sumber: Gulati (2020), Bab 6.</p>
   </details>
@@ -252,7 +253,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghindari kebingungan dan penundaan saat alarm berbunyi.</p>
   <h4>Poin bahasan</h4><p>Hijau (rutin), Kuning/Alert (perketat pantau + buat WO terencana), Merah/Alarm (aksi segera/jadwal darurat).</p>
-  <h4>Definisi &amp; notasi</h4><p>Tanpa daftar aksi, alarm hanya menjadi kebisingan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Alert = batas peringatan rencana (t_SLA = 14-30 hari); Alarm = batas aksi segera (t_SLA = 1-7 hari).</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Tulis tabel respons di samping tiap trigger. (2) Tetapkan tenggat eksekusi WO (mis. Kuning 30 hari, Merah 7 hari). (3) Distribusikan ke planner dan operasi.</p>
   <h4>Contoh &amp; latihan</h4><p>Alarm suhu oli kuning memicu cek pendingin dalam 14 hari; alarm merah memicu periksa segera hari itu juga. Latihan: risiko alarm tanpa daftar aksi tertulis (kunci: diabaikan atau reaksi panik).</p>
   <h4>Batas Cakupan</h4><p>Bukan alarm management SCADA.</p>
@@ -319,7 +320,7 @@
   <h4>Poin bahasan</h4><p>P-F pendek (<2 minggu) -> W+1; P-F sedang (1-2 bulan) -> outage/W+3.</p>
   <h4>Definisi &amp; notasi</h4><p>Selalu tandai batas tanggal akhir aman (latest finish date).</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Bandingkan sisa umur P-F terhadap waktu kirim part. (2) Masukkan ke rapat W+1. (3) Eskalasi bila part lebih lambat dari P-F.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika sisa P-F 3 minggu dan kirim bantalan 2 minggu, WO wajib diprioritaskan paling atas minggu ke-3. Latihan: tindakan bila lead time part > sisa P-F (kunci: percepat kirim/eskalasi atau kurangi beban operasi).</p>
+  <h4>Contoh &amp; latihan</h4><p>Slack waktu = sisa P-F (21 hari) - lead time part (14 hari) - durasi eksekusi (2 hari) = 5 hari; WO wajib dijadwalkan di jendela 5 hari tersebut. Latihan: tindakan bila lead time part > sisa P-F (kunci: percepat kirim/eskalasi atau kurangi beban operasi).</p>
   <h4>Batas Cakupan</h4><p>Rapat jadwal mingguan di Buku 26.</p>
   <h4>Keterkaitan</h4><p>Kunci mencegah gagal mendadak. Sumber: Palmer (2019), Bab 10.</p>
   </details>
@@ -540,7 +541,7 @@
   <h4>Rumus &amp; prosedur</h4><p>(1) Tunjuk pemilik alarm. (2) Kunci tenggat sesuai P-F. (3) Tutup dengan ukur ulang.</p>
   <h4>Contoh &amp; latihan</h4><p>Disiplin tiga hal ini lebih menentukan sukses daripada harga alat ukur. Latihan: 3 faktor penentu sukses loop CBM (kunci: pemilik jelas, SLA cepat, verifikasi wajib).</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 8.</p>
-  <h4>Keterkaitan</h4><p>Transisi ke Bab 9-18. Sumber: ISO 17359:2018.</p>
+  <h4>Keterkaitan</h4><p>Transisi ke Bab 9-18. Sumber: ISO 17359:2018, Klausul 4-8.</p>
   </details>
 </details>
 
@@ -605,7 +606,7 @@
   <h4>Rumus &amp; prosedur</h4><p>(1) Nilai kelima poin. (2) Bandingkan biaya tahunan total. (3) Putuskan per aset.</p>
   <h4>Contoh &amp; latihan</h4><p>Pompa air bersih lantai dasar ber-P-F 4 bulan cukup dipantau rute portabel bulanan. Latihan: sebutkan 2 faktor pembenaran biaya sensor online (kunci: downtime tinggi dan akses bahaya).</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 9.</p>
-  <h4>Keterkaitan</h4><p>Persiapan masuk Bab 10-18. Sumber: ISO 17359:2018.</p>
+  <h4>Keterkaitan</h4><p>Persiapan masuk Bab 10-18. Sumber: ISO 17359:2018, Klausul 4-8.</p>
   </details>
 </details>
 
@@ -740,7 +741,7 @@
 </details>
 
 <details>
-<summary><h2>Bab 12: Latihan Evaluasi Loop CBM</h2></summary>
+<summary><h2>Bab 12: Studi Kasus Hitungan Terintegrasi Multi-Variabel</h2></summary>
 <p><strong>Catatan:</strong> Lima latihan kuantitatif menguji penguasaan Bab 1-11.</p>
   <details>
   <summary><h3>A. Latihan 1: Menentukan Interval Inspeksi dari P-F</h3></summary>
@@ -764,7 +765,7 @@
   <h4>Rumus &amp; prosedur</h4><p>(1) Bagi selesai tepat waktu dengan total. (2) Bandingkan target >=90%.</p>
   <h4>Contoh &amp; latihan</h4><p>Kekurangan 10% dari target menjadi fokus perbaikan rapat bulanan. Latihan: hitung rasio bila 22 selesai (kunci: 88%).</p>
   <h4>Batas Cakupan</h4><p>Menguji Bab 1A & 10B.</p>
-  <h4>Keterkaitan</h4><p>KPI inti CBM. Sumber: ISO 17359:2018.</p>
+  <h4>Keterkaitan</h4><p>KPI inti CBM. Sumber: ISO 17359:2018, Klausul 4-8.</p>
   </details>
   <details>
   <summary><h3>C. Latihan 3: Menetapkan Ambang Alert & Alarm Awal</h3></summary>
@@ -880,7 +881,7 @@
   <h4>Poin bahasan</h4><p>Perpendek interval rute pada aset bottleneck saat musim sibuk.</p>
   <h4>Definisi &amp; notasi</h4><p>P-F dapat menyusut 20-40% saat mesin dipaksa di dekat kapasitas maks.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Identifikasi aset paling terbebani. (2) Percepat pantau sementara. (3) Kembalikan normal pasca puncak.</p>
-  <h4>Contoh &amp; latihan</h4><p>Saat produksi naik 25%, pompa utama dipantau tiap 2 minggu alih-alih bulanan. Latihan: dampak beban berlebih pada interval P-F (kunci: memperpendek P-F).</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila P-F awal 12 minggu menyusut 30% menjadi 8,4 minggu saat beban puncak, batas interval pantau baru <= 0,5 x 8,4 = 4,2 minggu (jadwalkan tiap 2-3 minggu). Latihan: dampak beban berlebih pada interval P-F (kunci: memperpendek P-F).</p>
   <h4>Batas Cakupan</h4><p>Adaptasi dinamis risiko.</p>
   <h4>Keterkaitan</h4><p>Perlindungan musim sibuk. Sumber: ISO 17359:2018, Klausul 6.</p>
   </details>
@@ -930,7 +931,7 @@
   <h4>Rumus &amp; prosedur</h4><p>(1) Tinjau aset musiman. (2) Perbarui baseline pascamodifikasi. (3) Komunikasi ke analis.</p>
   <h4>Contoh &amp; latihan</h4><p>Fleksibilitas terukur menjaga CBM tetap relevan dan hemat biaya sepanjang tahun. Latihan: seberapa sering rute sebaiknya ditinjau terhadap perubahan pabrik (kunci: tiap triwulan/ada modifikasi).</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 14.</p>
-  <h4>Keterkaitan</h4><p>Persiapan masuk Bab 15-18. Sumber: ISO 17359:2018.</p>
+  <h4>Keterkaitan</h4><p>Persiapan masuk Bab 15-18. Sumber: ISO 17359:2018, Klausul 4-8.</p>
   </details>
 </details>
 
@@ -945,7 +946,7 @@
   <h4>Poin bahasan</h4><p>In-house (rutin tiap minggu, aset banyak) vs Vendor (triwulanan/alat mahal seperti DGA/IR).</p>
   <h4>Definisi &amp; notasi</h4><p>Bandingkan biaya tahunan total kedua opsi.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Daftar kebutuhan alat. (2) Hitung biaya tahunan internal vs kontrak. (3) Pertimbangkan model hibrida.</p>
-  <h4>Contoh &amp; latihan</h4><p>Perusahaan menengah sering melakukan getaran internal bulanan namun memakai vendor luar untuk uji oli lab. Latihan: alasan utama mengontrak uji oli lab (kunci: biaya instrumen dan keahlian analis tinggi).</p>
+  <h4>Contoh &amp; latihan</h4><p>Alat in-house Rp 90 jt (umur 3 th, biaya Rp 30 jt/th + tenaga Rp 20 jt/th = Rp 50 jt/th) vs vendor Rp 1,5 jt/kunjungan; titik impas = 50 / 1,5 = 33 kunjungan/tahun. Latihan: alasan utama mengontrak uji oli lab (kunci: biaya instrumen dan keahlian analis tinggi).</p>
   <h4>Batas Cakupan</h4><p>Keputusan buat vs beli.</p>
   <h4>Keterkaitan</h4><p>Efisiensi anggaran CBM. Sumber: Gulati (2020), Bab 6.</p>
   </details>
@@ -971,7 +972,7 @@
   <h4>Rumus &amp; prosedur</h4><p>(1) Temani vendor di kunjungan awal. (2) Cek konsistensi nomor tag. (3) Bahas temuan langsung sebelum vendor pulang.</p>
   <h4>Contoh &amp; latihan</h4><p>Diskusi 15 menit bersama vendor sebelum pulang mempercepat penerbitan WO Merah di hari sama. Latihan: waktu terbaik membahas temuan darurat vendor (kunci: sebelum vendor meninggalkan lokasi).</p>
   <h4>Batas Cakupan</h4><p>Disiplin pengawasan lapangan.</p>
-  <h4>Keterkaitan</h4><p>Menjaga mutu layanan luar. Sumber: ISO 17359:2018.</p>
+  <h4>Keterkaitan</h4><p>Menjaga mutu layanan luar. Sumber: ISO 17359:2018, Klausul 4-8.</p>
   </details>
   <details>
   <summary><h3>D. Menilai Kinerja Vendor Secara Objektif</h3></summary>
@@ -1166,7 +1167,7 @@
   <h4>Rumus &amp; prosedur</h4><p>(1) Kuasai dulu alur penutupan loop. (2) Lanjutkan ke Buku 32-41 sesuai alat pabrik.</p>
   <h4>Contoh &amp; latihan</h4><p>Analis mendalam membaca Buku 32-41; manajer dan planner wajib menguasai Buku 27. Latihan: buku rujukan untuk teknologi pemantauan per teknologi (kunci: Buku 32-41).</p>
   <h4>Batas Cakupan</h4><p>Sesuai Batas Cakupan.</p>
-  <h4>Keterkaitan</h4><p>Transisi belajar lintas rumpun. Sumber: ISO 17359:2018.</p>
+  <h4>Keterkaitan</h4><p>Transisi belajar lintas rumpun. Sumber: ISO 17359:2018, Klausul 4-8.</p>
   </details>
   <details>
   <summary><h3>D. Jembatan ke Buku 28: Shutdown dan Turnaround Plant</h3></summary>
@@ -1199,4 +1200,5 @@
 <ol>
   <li><strong>International Organization for Standardization. (2018).</strong> <em>ISO 17359:2018: Condition monitoring and diagnostics of machines - General guidelines</em>. Geneva: ISO. <a href="https://cdn.standards.iteh.ai/samples/71194/c551f4c170654bb19be2ee017d144969/ISO-17359-2018.pdf">https://cdn.standards.iteh.ai/samples/71194/c551f4c170654bb19be2ee017d144969/ISO-17359-2018.pdf</a></li>
   <li><strong>Gulati, R. (2020).</strong> <em>Maintenance and Reliability Best Practices</em> (3rd ed.). South Norwalk, CT: Industrial Press. ISBN <code>978-0-8311-3647-5</code>. <a href="https://books.google.com/books/about/Maintenance_and_Reliability_Best_Practic.html?id=Uqw0yAEACAAJ">https://books.google.com/books/about/Maintenance_and_Reliability_Best_Practic.html?id=Uqw0yAEACAAJ</a></li>
+  <li><strong>Palmer, R. D. (Doc). (2019).</strong> <em>Maintenance Planning and Scheduling Handbook</em> (4th ed.). New York, NY: McGraw-Hill Education. ISBN <code>978-1-260-13528-2</code>. <a href="https://www.mheducation.com/highered/mhp/product/maintenance-planning-scheduling-handbook-4th-edition.html">https://www.mheducation.com/highered/mhp/product/maintenance-planning-scheduling-handbook-4th-edition.html</a></li>
 </ol>
