@@ -291,6 +291,31 @@
 <h4>Batas Cakupan</h4><p>P5 dan P95 tidak menjamin semua pekerja terakomodasi, dan penerapan satu persentil untuk seluruh dimensi dapat menghasilkan rancangan yang tidak sesuai. Pilih populasi rujukan, dimensi, kelonggaran, dan opsi penyetelan berdasarkan tugas serta kebutuhan nyata tempat kerja.</p>
 <h4>Keterkaitan</h4><p>Verifikasi ini menguji zona horizontal subbab A, zona vertikal subbab B, prioritas penempatan subbab C, dan akses rak atau lini pada subbab D. Temuan harus diterjemahkan menjadi perubahan tata letak yang dapat diuji ulang dan didokumentasikan.</p>
 </details>
+
+<details>
+<summary><h3>F. Verifikasi Jangkauan Ergonomis pada Operator dengan Alat Pelindung Diri</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini melengkapi analisis zona jangkauan dengan memperhitungkan ketebalan pakaian kerja dan sarung tangan pelindung yang mengurangi kelonggaran gerak.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Menyesuaikan batas jangkauan horizontal kerja untuk pengguna yang memakai alat pelindung diri (APD) tebal agar tetap nyaman dan aman [S1] [S2].</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Pengurangan panjang jangkauan efektif akibat sarung tangan tahan panas atau jaket pelindung berlapis.</li>
+<li>Penempatan kontrol darurat dan sakelar utama tetap di dalam zona primer setelah koreksi APD.</li>
+<li>Uji coba fisik bersama pekerja berpostur persentil 5 untuk memastikan tidak ada peregangan bahu berlebih.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p><strong>Jangkauan efektif terkoreksi</strong> dinyatakan sebagai <em>J</em><sub>efektif</sub> = <em>J</em><sub>P5</sub> − <em>k</em><sub>apd</sub>, dengan <em>J</em><sub>P5</sub> adalah jangkauan fungsional persentil 5 tanpa APD dan <em>k</em><sub>apd</sub> adalah faktor pengurangan gerak akibat APD (cm).</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Prosedur penyesuaian: (1) ukur atau ambil nilai <em>J</em><sub>P5</sub> dari tabel antropometri; (2) tetapkan koreksi <em>k</em><sub>apd</sub> sesuai uji coba sarung tangan dan pakaian kerja; (3) hitung <em>J</em><sub>efektif</sub>; dan (4) pastikan seluruh kontrol rutin berjarak ≤ <em>J</em><sub>efektif</sub>.</p>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Operator wanita memiliki jangkauan primer <em>J</em><sub>P5</sub> = 38,0 cm. Penggunaan sarung tangan tahan potong tebal dan lengan pelindung mengurangi jangkauan efektif sebesar <em>k</em><sub>apd</sub> = 3,5 cm. Jangkauan terkoreksi menjadi <em>J</em><sub>efektif</sub> = 38,0 − 3,5 = 34,5 cm.</p>
+<p><strong>Latihan:</strong> Bila <em>J</em><sub>P5</sub> = 41,0 cm dan <em>k</em><sub>apd</sub> = 4,0 cm, hitung <em>J</em><sub>efektif</sub>. <strong>Kunci:</strong> <em>J</em><sub>efektif</sub> = 41,0 − 4,0 = 37,0 cm.</p>
+<h4>Batas Cakupan</h4>
+<p>Berfokus pada koreksi jangkauan horizontal akibat APD. Tidak membahas spesifikasi sertifikasi ketahanan kimia APD.</p>
+<h4>Keterkaitan</h4>
+<p>Melengkapi desain zona jangkauan Bab 4/A–E dan memandu penentuan tinggi permukaan kerja pada Bab 5.</p>
+</details>
 </details>
 
 <details>
@@ -880,7 +905,7 @@
 <h4>Poin bahasan</h4><p>RULA digunakan sebagai metode penyaringan paparan postur anggota tubuh atas pada tugas kerja yang dipilih, dengan perhatian pada sisi tubuh dan fase kerja yang diamati. Grup A mencakup lengan atas, lengan bawah, pergelangan tangan, serta putaran pergelangan; Grup B mencakup leher, batang tubuh, dan kaki.</p>
 <h4>Definisi &amp; notasi</h4><p>Skor postur adalah nilai dari kombinasi posisi segmen tubuh berdasarkan tabel RULA, sedangkan skor otot dan beban merupakan penyesuaian atas pola penggunaan otot dan gaya eksternal. Notasi skor A dan skor B dipakai untuk hasil kedua grup setelah penyesuaian, sementara skor akhir RULA bernilai 1 sampai 7.</p>
 <h4>Rumus &amp; prosedur</h4><p>Pilih tugas dan postur representatif atau postur paling membebani; amati segmen tubuh, tentukan skor postur masing-masing grup, lalu tambahkan penyesuaian otot dan beban sesuai lembar kerja RULA. Masukkan skor A dan B yang telah disesuaikan ke Tabel C untuk memperoleh skor akhir, tanpa menjumlahkan skor grup secara langsung.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: operator memegang alat pada postur yang dipilih selama 70 detik; hasil penilaian lembar kerja adalah skor A 5 dan skor B 4 setelah penyesuaian, sehingga pasangan masukan Tabel C adalah (5, 4), bukan skor akhir 9. Latihan: jika skor A 3 dan skor B 6, berapa skor akhir? Kunci: baca sel perpotongan skor 3 dan 6 pada Tabel C RULA yang digunakan; jangan menjumlahkan menjadi 9.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: operator memegang alat pada postur yang dipilih selama 70 detik; hasil penilaian lembar kerja adalah skor A 5 dan skor B 4 setelah penyesuaian, sehingga pasangan masukan Tabel C adalah (5, 4), bukan skor akhir 9. Latihan: jika skor A 3 dan skor B 6, berapa skor akhir? Kunci: pada Tabel C RULA (McAtamney &amp; Corlett, 1993), perpotongan baris skor A = 3 dan kolom skor B = 6 menghasilkan skor akhir 5 (Action Level 3: investigasi lebih lanjut dan perubahan segera); jangan menjumlahkan menjadi 9.</p>
 <h4>Batas Cakupan</h4><p>RULA tidak mengukur seluruh faktor risiko secara lengkap, seperti organisasi kerja, variasi tugas sepanjang giliran, atau paparan psikososial. Penilaian ini tidak menggantikan pengukuran gaya, durasi, frekuensi, antropometri, maupun pemeriksaan kesehatan bila diperlukan.</p>
 <h4>Keterkaitan</h4><p>Kerangka Grup A dan B menjadi dasar pengukuran sudut pada subbab B dan C, kemudian dipadukan melalui tabel pada subbab D. Hasil penyaringan harus dibaca bersama kondisi kerja dan kewajiban pengendalian faktor ergonomi di tempat kerja [S1].</p>
 </details>
@@ -919,7 +944,7 @@
 <h4>Poin bahasan</h4><p>Tabel A menggabungkan postur lengan atas, lengan bawah, pergelangan, dan putaran pergelangan; Tabel B menggabungkan postur leher, batang tubuh, dan kaki. Skor otot dan beban dipakai untuk memperoleh skor grup yang disesuaikan sebelum kedua skor tersebut dirujuk pada Tabel C.</p>
 <h4>Definisi &amp; notasi</h4><p>Tabel A dan B menghasilkan skor postur grup berdasarkan kombinasi kategori segmen, sedangkan Tabel C menggabungkan skor A dan B yang telah disesuaikan menjadi skor akhir. Skor akhir 1 menunjukkan tingkat tindakan terendah dalam skala RULA, sedangkan skor 7 merupakan nilai tertinggi dalam skala tersebut, bukan persentase risiko cedera.</p>
 <h4>Rumus &amp; prosedur</h4><p>Urutannya adalah memberi skor tiap segmen, membaca skor awal dari Tabel A dan Tabel B, menambahkan penyesuaian otot dan beban sesuai panduan, lalu menemukan sel perpotongan skor A dan B pada Tabel C. Salin skor akhir dan seluruh masukan yang mendasarinya ke lembar kerja; jangan menjumlahkan nilai tabel A dan B atau membulatkan kategori sudut secara bebas.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: penilaian menghasilkan skor A awal 4 dan skor B awal 3; setelah penyesuaian yang didukung catatan tugas, skor A menjadi 5 dan skor B menjadi 4. Pembacaan yang benar adalah mencari sel (5, 4) pada Tabel C versi RULA yang dipakai dan mencatat nilai sel tersebut; angka 9 dari 5 tambah 4 bukan skor akhir RULA. Latihan: skor tersesuaikan A 2 dan B 5; bagaimana memperoleh skor akhir? Kunci: baca sel (2, 5) pada Tabel C, lalu catat nilai 1 sampai 7 yang tercetak di sana.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: penilaian menghasilkan skor A awal 4 dan skor B awal 3; setelah penyesuaian yang didukung catatan tugas, skor A menjadi 5 dan skor B menjadi 4. Pembacaan yang benar adalah mencari sel (5, 4) pada Tabel C versi RULA yang dipakai dan mencatat nilai sel tersebut; angka 9 dari 5 tambah 4 bukan skor akhir RULA. Latihan: skor tersesuaikan A 2 dan B 5; bagaimana memperoleh skor akhir? Kunci: pada Tabel C RULA (McAtamney &amp; Corlett, 1993), perpotongan baris skor A = 2 dan kolom skor B = 5 menghasilkan skor akhir 4 (Action Level 2: investigasi lebih lanjut, perubahan mungkin diperlukan).</p>
 <h4>Batas Cakupan</h4><p>Sel dan nilai tabel harus disalin dari formulir atau panduan RULA yang tervalidasi; bab ini tidak mengganti tabel resmi dengan daftar angka sekunder. Nilai hasil tidak dengan sendirinya membuktikan hubungan sebab-akibat antara postur dan gangguan kesehatan.</p>
 <h4>Keterkaitan</h4><p>Skor akhir yang telah diperiksa menjadi masukan interpretasi Action Level pada subbab E. RULA berfokus pada anggota tubuh atas, sedangkan REBA menilai seluruh tubuh dengan skor akhir 1 sampai 15 dan kerangka tindakan yang berbeda [S5].</p>
 </details>
@@ -935,6 +960,31 @@
 <h4>Contoh &amp; latihan</h4><p>Contoh: skor akhir 6 masuk Action Level 3; hasil ini mengarahkan penyelidikan dan perubahan dalam waktu dekat, disertai pemeriksaan apakah alat, tata letak, atau cara kerja dapat mengurangi paparan. Latihan: skor akhir 4 masuk Action Level berapa dan apa tindak lanjut awalnya? Kunci: Action Level 2; lakukan penyelidikan lebih lanjut dan pertimbangkan perubahan.</p>
 <h4>Batas Cakupan</h4><p>Rentang Action Level tidak menentukan tenggat hukum universal dan tidak menjamin bahwa risiko telah hilang setelah perubahan. Bila tugas melibatkan paparan seluruh tubuh atau faktor yang tidak tercakup RULA, gunakan metode tambahan yang sesuai, termasuk REBA untuk penilaian seluruh tubuh bila tepat [S5].</p>
 <h4>Keterkaitan</h4><p>Interpretasi akhir menutup alur dari pengamatan postur, penghitungan skor, hingga prioritas pengendalian pada seluruh bab. Prioritas perlu diterjemahkan menjadi perbaikan cara dan posisi kerja, alat yang sesuai ukuran tubuh, penanganan beban, serta pemeriksaan kondisi lingkungan kerja yang relevan [S1].</p>
+</details>
+
+<details>
+<summary><h3>F. Verifikasi Konsistensi Penilaian RULA Antarpenilai (Inter-Rater Check)</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjaga reliabilitas skor RULA ketika lebih dari satu petugas ergonomi menilai stasiun kerja yang sama.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4>
+<p>Mengukur tingkat kesepakatan antarpenilai saat menerapkan prosedur RULA agar prioritas perbaikan tempat kerja tetap konsisten [S1] [S4].</p>
+<h4>Poin bahasan</h4>
+<ul>
+<li>Penggunaan foto atau video sudut ortogonal agar kedua penilai melihat sudut sendi dari bidang yang sama.</li>
+<li>Penyamaan definisi postur terburuk atau tersering selama siklus kerja sebelum mengisi skor Tabel A dan Tabel B.</li>
+<li>Peninjauan ulang bersama apabila selisih skor akhir melebihi 1 poin Action Level.</li>
+</ul>
+<h4>Definisi &amp; notasi</h4>
+<p><strong>Persentase kesepakatan tepat</strong> dinyatakan sebagai <em>K</em><sub>tepat</sub> = (<em>N</em><sub>sepakat</sub> / <em>N</em><sub>tugas diuji</sub>) × 100%, dengan <em>N</em><sub>sepakat</sub> adalah jumlah tugas yang menghasilkan Action Level identik dari dua penilai independen.</p>
+<h4>Rumus &amp; prosedur</h4>
+<p>Prosedur kalibrasi tim: (1) pilih sampel tugas berulang di lantai produksi; (2) minta dua penilai memberi skor secara terpisah; (3) hitung <em>K</em><sub>tepat</sub>; dan (4) lakukan diskusi penyamaan persepsi bila <em>K</em><sub>tepat</sub> &lt; 80,0%.</p>
+<h4>Contoh &amp; latihan</h4>
+<p><strong>Contoh:</strong> Dua analis ergonomi menilai 10 tugas perakitan secara independen menggunakan RULA. Sebanyak 8 tugas menghasilkan Action Level yang sama persis, sementara 2 tugas berbeda tipis pada skor pergelangan tangan. Maka <em>K</em><sub>tepat</sub> = (8 / 10) × 100% = 80,0%, memenuhi ambang minimum kalibrasi.</p>
+<p><strong>Latihan:</strong> Apabila dari 15 tugas yang dinilai dua analis, 12 tugas menghasilkan Action Level sama, hitung <em>K</em><sub>tepat</sub>. <strong>Kunci:</strong> <em>K</em><sub>tepat</sub> = (12 / 15) × 100% = 80,0%.</p>
+<h4>Batas Cakupan</h4>
+<p>Fokus pada kalibrasi konsistensi internal penilai RULA. Tidak membahas uji koefisien kappa statistik lanjutan.</p>
+<h4>Keterkaitan</h4>
+<p>Melengkapi alur pembacaan Tabel C pada Bab 13/D dan mempersiapkan perbandingan dengan metode REBA pada Bab 14.</p>
 </details>
 </details>
 
