@@ -162,7 +162,7 @@
   <h4>Poin bahasan</h4><p>Traceability matrix (kode tugas → mode kegagalan → mekanisme degradasi → efek operasional); identifikasi tugas tanpa dasar teknis (ghost PM); eliminasi redundansi antar-disiplin.</p>
   <h4>Definisi &amp; notasi</h4><p><em>Traceability matrix</em>: tabel pemetaan relasional ID tugas terhadap komponen, mode kegagalan, dan mekanisme degradasi; <em>ghost PM</em>: tugas aktif yang tidak mencegah mode kegagalan nyata.</p>
   <h4>Rumus &amp; prosedur</h4><p>Kolom matriks minimum: `ID Tugas | Komponen | Mode Kegagalan | Mekanisme | Interval Saat Ini | Status Validasi`. Tugas tanpa mode kegagalan teridentifikasi ditandai untuk evaluasi penghapusan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: kode tugas `PM-CMP-MEC-01M-002` (bersihkan sirip pendingin kompresor) ditautkan ke mode kegagalan 'overheat tahap 2' akibat mekanisme penumpukan debu. Contoh: tugas ganti V-belt setiap 3 bulan ditautkan ke mode kegagalan 'retak kelelahan karet akibat lenturan siklik'. Latihan: audit 5 tugas rutin di bengkel dan identifikasi tugas mana yang tidak punya mekanisme jelas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kode tugas <code>PM-CMP-MEC-01M-002</code> (bersihkan sirip pendingin kompresor) ditautkan ke mode kegagalan 'overheat tahap 2' akibat mekanisme penumpukan debu. Latihan: audit 5 tugas rutin di bengkel dan identifikasi tugas mana yang tidak punya mekanisme jelas.</p>
   <h4>Batas Cakupan</h4><p>Analisis FMEA/RPN lengkap dibahas pada rumpun Analisis Kegagalan Mesin dan FMEA (Buku 12–14).</p>
   <h4>Keterkaitan</h4><p>Menjadi input utama sesi PMO pada Bab 15 dan pengkajian interval Bab 5. Sumber: [S8] Jurnal Rekayasa Industri UWM (2021); [S2] FreeMaint Academy (2026).</p>
   <h4>Kesalahan umum</h4><p>Menambah tugas PM baru setiap kali terjadi insiden tanpa memeriksa apakah tugas lama sudah menyasar mode kegagalan yang sama.</p>
@@ -176,7 +176,7 @@
   <h4>Poin bahasan</h4><p>Peran pemilik dokumen (reliability engineer, planner, supervisor); frekuensi tinjauan berkala (tahunan untuk aset A); alasan teknis tertulis, analisis risiko, dan nomor revisi; pengarsipan versi lama.</p>
   <h4>Definisi &amp; notasi</h4><p><em>Change control</em>: tata kelola perubahan terkendali mencakup usulan tertulis, tinjauan risiko teknis/K3, nomor revisi dokumen, dan persetujuan pemilik proses sebelum pembaruan master list.</p>
   <h4>Rumus &amp; prosedur</h4><p>Alur perubahan: usulan tertulis → tinjauan teknis dan K3 → validasi dampak suku cadang → persetujuan manajer perawatan → pembaruan master list dan sosialisasi teknisi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: usulan `CHG-2026-014` memperpanjang interval filter oli hidrolik dari 2.000 ke 3.000 jam dengan lampiran 3 hasil uji analisis oli bersih (ISO 4406 16/14/11). Contoh: memperpanjang interval ganti filter oli hidrolik dari 2.000 ke 3.000 jam wajib disertai bukti analisis oli bersih tiga siklus berturut-turut. Latihan: rancang formulir permohonan perubahan interval 1 halaman.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: usulan <code>CHG-2026-014</code> memperpanjang interval filter oli hidrolik dari 2.000 ke 3.000 jam dengan lampiran bukti tiga siklus hasil uji analisis oli bersih (ISO 4406 16/14/11). Latihan: rancang formulir permohonan perubahan interval 1 halaman.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas sistem manajemen dokumen ISO 9001 perusahaan secara menyeluruh.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan Bab 2 dengan audit kepatuhan dan perbaikan berkelanjutan Bab 16–18. Sumber: [S7] IAEA TECDOC-1383; [S5] SMRP Best Practices via eWorkOrders (2026).</p>
   <h4>Kesalahan umum</h4><p>Membolehkan perubahan frekuensi langsung di lapangan secara lisan tanpa pembaruan pustaka induk.</p>
@@ -195,7 +195,7 @@
   <h4>Poin bahasan</h4><p>Tabel jadwal servis OEM; batasan garansi pabrikan; daftar pelumas dan torsi resmi; peringatan keselamatan dan prosedur penghentian darurat sebelum servis.</p>
   <h4>Definisi &amp; notasi</h4><p><em>Manual OEM</em>: dokumen pabrikan resmi memuat jadwal servis, spesifikasi pelumas, torsi standar, dan klausul masa garansi.</p>
   <h4>Rumus &amp; prosedur</h4><p>Klasifikasi ekstraksi: `Wajib Garansi` (dieksekusi sesuai interval OEM selama masa garansi), `Standar Teknis` (basis awal), `Opsional/Konservatif` (kandidat optimasi pasca-garansi).</p>
-  <h4>Contoh &amp; latihan</h4><p>Prosedur: baca bab maintenance & lubrication manual OEM; tandai interval berbasis jam vs bulan; konversi satuan ke standar pabrik; tautkan nomor halaman manual pada job plan. Latihan: ekstrak 6 item wajib dari jadwal kompresor udara.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dari manual kompresor sekrup, penggantian oli 4.000 jam dan filter udara 2.000 jam diklasifikasikan sebagai <code>Wajib Garansi</code> selama 24 bulan pertama, sedangkan pembersihan bodi mingguan sebagai <code>Opsional/Konservatif</code>. Latihan: ekstrak 6 item wajib dari jadwal kompresor udara.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas manajemen klaim hukum atau kontrak pengadaan OEM.</p>
   <h4>Keterkaitan</h4><p>Menjadi titik awal penentuan interval awal pada Bab 5 sebelum data keandalan terkumpul. Sumber: [S6] Fluke (2026).</p>
   <h4>Kesalahan umum</h4><p>Memperlakukan seluruh saran pabrikan sebagai hukum mutlak selamanya bahkan setelah masa garansi berakhir.</p>
@@ -371,7 +371,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu memperkirakan interval uji (FFI) menggunakan pendekatan target ketidaktersediaan rata-rata (unavailability).</p>
   <h4>Poin bahasan</h4><p>Kegagalan tersembunyi (hidden failure) pada alarm, katup pelepas, sakelar level; konsep Mean Time Between Failures ($M_{\text{TBF}}$) perangkat proteksi; target unavailability $U$ rata-rata.</p>
-  <h4>Definisi &amp; notasi</h4><p>$	ext{FFI}$: interval uji temu kegagalan (tahun/bulan); $U$: target ketidaktersediaan rata-rata perangkat proteksi (tak berdimensi); $M_{\text{TBF}}$: waktu rata-rata antar-kegagalan perangkat proteksi.</p>
+  <h4>Definisi &amp; notasi</h4><p>$\text{FFI}$: interval uji temu kegagalan (tahun/bulan); $U$: target ketidaktersediaan rata-rata perangkat proteksi (tak berdimensi); $M_{\text{TBF}}$: waktu rata-rata antar-kegagalan perangkat proteksi.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pendekatan sederhana Moubray (untuk $U$ kecil): $\text{FFI} \approx 2 \times U \times M_{\text{TBF}}$. Semakin tinggi risiko kegagalan ganda, semakin kecil nilai $U$ yang diizinkan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: jika $M_{\text{TBF}}$ perangkat proteksi $=10$ tahun dan target $U=0{,}01$ (ketersediaan 99%), maka $\text{FFI} = 2\times 0{,}01\times 10=0{,}2$ tahun ($\approx 2{,}4$ bulan). Latihan: hitung ulang bila $U$ diperketat ke 0,005.</p>
   <h4>Batas Cakupan</h4><p>Pemodelan Markov dan SIL IEC 61508 penuh di luar cakupan buku ini.</p>
@@ -523,7 +523,7 @@
   <h4>Poin bahasan</h4><p>Plot biaya $C(T)$ pada $0{,}7T^*$ hingga $1{,}3T^*$; konsep penalti biaya $\Delta C = (C(T_{\text{praktis}})-C(T^*))/C(T^*)\times 100\%$.</p>
   <h4>Definisi &amp; notasi</h4><p>$\Delta C$ (%): persentase penalti kenaikan biaya saat menggunakan interval kalender praktis $T_{\text{praktis}}$ dibandingkan titik optimum matematis $T^*$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi: hitung $C(T)$ pada minimal 5 titik (termasuk $T^*$ dan dua kelipatan jadwal terdekat); pilih kelipatan kalender bila penalti biaya $<3\%$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada kasus $\beta=1{,}8, \eta=120$, menggeser interval dari 65,1 jam ke 60 jam atau 72 jam biasanya menaikkan laju biaya kurang dari 1%. Latihan: hitung penalti biaya pada $T=50$ dan $T=80$ jam.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada kasus $\beta=1{,}8, \eta=120$, menggeser interval dari 65,2 jam ke 60 jam atau 72 jam biasanya menaikkan laju biaya kurang dari 1%. Latihan: hitung penalti biaya pada $T=50$ dan $T=80$ jam.</p>
   <h4>Batas Cakupan</h4><p>Tidak memasukkan kendala ketersediaan teknisi serentak (dibahas pada Bab 11).</p>
   <h4>Keterkaitan</h4><p>Menjelaskan landasan matematis aturan pembulatan praktis di Bab 5D. Sumber: [S3] MetricGate (2026).</p>
   <h4>Kesalahan umum</h4><p>Memaksakan interval aneh seperti 65 jam demi mengejar penghematan 0,2% yang justru mengacaukan jadwal shift.</p>
