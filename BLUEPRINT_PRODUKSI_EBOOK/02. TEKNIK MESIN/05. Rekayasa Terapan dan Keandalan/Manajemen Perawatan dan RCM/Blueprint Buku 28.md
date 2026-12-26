@@ -1,6148 +1,1202 @@
 <h1>Shutdown dan Turnaround Plant: Eksekusi Tanpa Panik</h1>
 
+<p><strong>Bidang:</strong> 02. TEKNIK MESIN<br>
+<strong>Cabang:</strong> 05. Rekayasa Terapan dan Keandalan<br>
+<strong>Rumpun:</strong> Manajemen Perawatan dan RCM<br>
+<strong>Buku:</strong> 28</p>
+
 <h2>Daftar Bab Buku 28</h2>
 
-<p><strong>Batas Cakupan:</strong> Turnaround (TA/STO): siklus perencanaan (scope definition, critical path, procurement, logistik, kontraktor); eksekusi harian; quality assurance dan pre-startup safety review (PSSR); insiden umum di TA; cost control dan earned value sekilas; hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa Terapan dan Keandalan)). Proyek kapital dan revamping ada di Buku 50 (Rekayasa Terapan dan Keandalan); kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan Keandalan). TIDAK membahas maintenance harian dan planning reguler (milik Buku 26 (Rekayasa Terapan dan Keandalan)), tidak membahas inspeksi berbasis risiko detail (milik Buku 44 (Rekayasa Terapan dan Keandalan)), dan tidak membahas keselamatan kerja umum di TA (milik rumpun K3 dan Ergonomi Industri di cabang ini)</p>
+<p><strong>Batas Cakupan:</strong> Turnaround (TA/STO): siklus perencanaan (scope definition, critical path, procurement, logistik, kontraktor); eksekusi harian; quality assurance dan pre-startup safety review (PSSR); insiden umum di TA; cost control dan earned value sekilas; hubungan dengan integrity inspection (Buku 44-45 Rekayasa Terapan dan Keandalan). Proyek kapital dan revamping ada di Buku 50; kontrak EPC/EPCM dijelaskan di Buku 46. <strong>TIDAK</strong> membahas maintenance harian dan planning reguler (milik Buku 26 Rekayasa Terapan dan Keandalan), tidak membahas inspeksi berbasis risiko detail (milik Buku 44 Rekayasa Terapan dan Keandalan), dan tidak membahas keselamatan kerja umum di TA (milik rumpun K3 dan Ergonomi Industri di cabang ini).</p>
 
+<p><strong>Rujukan Utama:</strong><br>
+1. Lenahan, T. (2005). <em>Turnaround, Shutdown and Outage Management</em>. Butterworth-Heinemann. ISBN 978-0-7506-6787-6.<br>
+2. Palmer, R. D. (Doc). (2019). <em>Maintenance Planning and Scheduling Handbook</em> (ed. ke-4). McGraw-Hill Education. ISBN 978-1-260-13528-2.</p>
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Shutdown dan Turnaround Plant: Eksekusi Tanpa Panik" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini; Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah; Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata; Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 1: Fondasi Turnaround dan Shutdown Plant</h2></summary>
+<p><strong>Catatan:</strong> Karakter unik penghentian pabrik besar dibanding rutin.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>A. TA/STO vs Perawatan Rutin</h3></summary>
+  <p><strong>Catatan:</strong> Penghentian multi-minggu untuk inspeksi dan overhaul.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam peta dan kedudukan bahasan: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik</li>
-    <li>Pokok hubungan dasar peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; kerangka kerja terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — run-to-failure sah untuk mode tanpa konsekuensi serius. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem perawatan intrusif berlebih justru dapat memicu cacat baru sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik. Ruang subbab berikutnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik. Ke depan, hasilnya diteruskan ke "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik dengan pakem tujuh pertanyaan Moubray menuntun analisis RCM; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Membedakan skala TA dari outage <= 48 jam.</p>
+  <h4>Poin bahasan</h4><p>Ribuan MH dalam hitungan hari, kontraktor masal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Biaya TA sering 20-40% anggaran perawatan tahunan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tetapkan siklus TA (2-4 th). (2) Bentuk tim TA khusus. (3) Jaga lingkup.</p>
+  <h4>Contoh &amp; latihan</h4><p>TA 21 hari menyerap 40.000 MH setara 1 tahun kerja rutin. Latihan: buku bahas outage <= 48 jam (kunci: Buku 26).</p>
+  <h4>Batas Cakupan</h4><p>Proyek kapital di Buku 50.</p>
+  <h4>Keterkaitan</h4><p>Membuka Buku 28. Sumber: Lenahan (2005), Bab 1.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Empat Fase Siklus TA</h3></summary>
+  <p><strong>Catatan:</strong> Inisiasi -> Perencanaan -> Eksekusi -> Penutupan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme peta dalam peta dan kedudukan bahasan: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik</li>
-    <li>Pokok kedudukan bahasan buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; kerangka kerja terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — run-to-failure sah untuk mode tanpa konsekuensi serius. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: tujuh pertanyaan Moubray menuntun analisis RCM. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik dengan pakem perawatan intrusif berlebih justru dapat memicu cacat baru; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memetakan tonggak mundur dari T-0.</p>
+  <h4>Poin bahasan</h4><p>T-18 s.d. T-12, T-12 s.d. T-6, T-6 s.d. T-0, T+0.</p>
+  <h4>Definisi &amp; notasi</h4><p>T = hari mulai shutdown (T-0).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tetapkan T-0. (2) Hitung mundur pengadaan. (3) Gunakan stage-gate.</p>
+  <h4>Contoh &amp; latihan</h4><p>Impor lead time 24 mgg wajib dipesan sebelum T-7 bln. Latihan: arti T-6 bulan (kunci: 6 bulan sebelum shutdown).</p>
+  <h4>Batas Cakupan</h4><p>Siklus standar Lenahan.</p>
+  <h4>Keterkaitan</h4><p>Peta Bab 2-12. Sumber: Lenahan (2005), Bab 2.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Organisasi Inti Tim TA</h3></summary>
+  <p><strong>Catatan:</strong> TA Manager, Planner, Scheduler, Cost, QA/QC, K3.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan peta dalam peta dan kedudukan bahasan: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik</li>
-    <li>Pokok kedudukan bahasan buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; dimensi hitung terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — run-to-failure sah untuk mode tanpa konsekuensi serius. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: RCM mulai dari fungsi, bukan dari komponen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem perawatan intrusif berlebih justru dapat memicu cacat baru sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik. Ruang subbab sebelumnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik dengan pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menghindari tumpang tindih fungsi kritis.</p>
+  <h4>Poin bahasan</h4><p>Task force terpisah dari operasi harian.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio ideal pengawas : pekerja = 1:10 hingga 1:15.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tunjuk TA Manager awal. (2) Bagi peran scope/biaya. (3) Garis komando tegas.</p>
+  <h4>Contoh &amp; latihan</h4><p>120 pekerja butuh 8-12 pengawas lapangan. Latihan: rasio pengawas TA (kunci: 1:10 hingga 1:15).</p>
+  <h4>Batas Cakupan</h4><p>Detail K3 di rumpun K3.</p>
+  <h4>Keterkaitan</h4><p>Fondasi eksekusi tenang. Sumber: Lenahan (2005), Bab 7.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>D. Empat Sasaran Terukur TA</h3></summary>
+  <p><strong>Catatan:</strong> Safety, Quality, Schedule, Cost berurutan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai peta dalam peta dan kedudukan bahasan: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; dimensi hitung terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — run-to-failure sah untuk mode tanpa konsekuensi serius. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: RCM mulai dari fungsi, bukan dari komponen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik dengan pakem perawatan intrusif berlebih justru dapat memicu cacat baru; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menyelaraskan tim pada urutan prioritas.</p>
+  <h4>Poin bahasan</h4><p>Zero LTI, no leak startup, tepat waktu, tepat anggaran.</p>
+  <h4>Definisi &amp; notasi</h4><p>1 hari molor = 1 hari margin produksi hilang.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tetapkan target angka. (2) Sosialisasikan ke vendor. (3) Pantau harian.</p>
+  <h4>Contoh &amp; latihan</h4><p>Hemat 2 hari di margin Rp 500 jt/hr menyelamatkan Rp 1 M. Latihan: urutan teratas sasaran TA (kunci: keselamatan/K3).</p>
+  <h4>Batas Cakupan</h4><p>Ekonomi downtime di Buku 17.</p>
+  <h4>Keterkaitan</h4><p>Kompas keputusan TA. Sumber: Lenahan (2005), Bab 1.</p>
   </details>
-
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>E. Kaitan Integrity Inspection</h3></summary>
+  <p><strong>Catatan:</strong> Membuka bejana tekan dan boiler saat TA.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan peta dalam peta dan kedudukan bahasan: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; kerangka kerja terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: run-to-failure sah untuk mode tanpa konsekuensi serius. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: perawatan intrusif berlebih justru dapat memicu cacat baru. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada cost control dan earned value sekilas". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem perawatan intrusif berlebih justru dapat memicu cacat baru, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Izin hukum sering menentukan tanggal T-0.</p>
+  <h4>Poin bahasan</h4><p>Bejana tekan, boiler, perpipaan kritis.</p>
+  <h4>Definisi &amp; notasi</h4><p>Interval sertifikasi jadi penggerak siklus TA.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Terima daftar inspeksi wajib. (2) Masuk worklist awal. (3) Jadwalkan bersih.</p>
+  <h4>Contoh &amp; latihan</h4><p>Reaktor wajib buka tiap 4 th jadi jangkar TA. Latihan: buku bahas RBI (kunci: Buku 44).</p>
+  <h4>Batas Cakupan</h4><p>RBI rinci di Buku 44-45.</p>
+  <h4>Keterkaitan</h4><p>Kaitan lintas cabang. Sumber: Lenahan (2005), Bab 3.</p>
   </details>
-
+  <details>
+  <summary><h3>F. Batas ke Buku 26, 46, dan 50</h3></summary>
+  <p><strong>Catatan:</strong> Pemisahan rutin, EPC, dan revamping kapital.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Menjaga lingkup perencanaan tepat.</p>
+  <h4>Poin bahasan</h4><p>26 harian, 46 EPC/EPCM, 50 kapital.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pisahkan kode biaya bila kapital menumpang TA.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Pisahkan worklist. (2) Lindungi jalur kritis TA.</p>
+  <h4>Contoh &amp; latihan</h4><p>Proyek kompresor baru diisolasi agar tak tunda restart. Latihan: buku bahas EPC/EPCM (kunci: Buku 46).</p>
+  <h4>Batas Cakupan</h4><p>Sesuai Batas Cakupan.</p>
+  <h4>Keterkaitan</h4><p>Kerapian seri. Sumber: Palmer (2019), Bab 11.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 2: Besaran dan hubungan kunci pada cost control dan earned value sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Shutdown dan Turnaround Plant: Eksekusi Tanpa Panik" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui besaran penentu dan hubungan dasar cost control dan earned value sekilas; Penerapan cost control dan earned value sekilas pada kasus nyata; Batas keabsahan dan kegagalan model cost control dan earned value sekilas; Pertanyaan terbuka terkait cost control dan earned value sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada cost control dan earned value sekilas sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 2: Scope Definition dan Validasi</h2></summary>
+<p><strong>Catatan:</strong> Menyaring usulan agar hanya yang wajib masuk TA.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar cost control dan earned value sekilas</h3></summary>
-
+  <summary><h3>A. Scope Challenge</h3></summary>
+  <p><strong>Catatan:</strong> Menguji apakah usulan benar wajib henti pabrik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cost control dan earned value sekilas secara tepat dalam rangkaian besaran dan hubungan kunci pada cost control dan earned value sekilas. Pada akhir subbab, pembaca sanggup membedakan cost control dari earned value sekilas dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada cost control dan earned value sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam besaran dan hubungan kunci pada cost control dan earned value sekilas</li>
-    <li>Pokok hubungan dasar cost control pada subbab ini</li>
-    <li>Pokok earned value sekilas pada subbab ini</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; kerangka kerja terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cost control dan earned value sekilas dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tujuh pertanyaan Moubray menuntun analisis RCM. Pembaca dikenalkan pada kosakata pokoknya — cost control; earned value sekilas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada cost control dan earned value sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cost control dan earned value sekilas bertumpu pada pakem kelompok ini: perawatan intrusif berlebih justru dapat memicu cacat baru. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cost control dan earned value sekilas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada cost control dan earned value sekilas diambil kasus yang memuat cost control, lalu cost control dan earned value sekilas dikerjakan mengikuti pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cost control dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cost control dan earned value sekilas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada cost control dan earned value sekilas. Ruang subbab berikutnya ("Penerapan cost control dan earned value sekilas pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, cost control dan earned value sekilas meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada cost control dan earned value sekilas. Ke depan, hasilnya diteruskan ke "Penerapan cost control dan earned value sekilas pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada cost control dan earned value sekilas dengan pakem run-to-failure sah untuk mode tanpa konsekuensi serius; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada cost control dan earned value sekilas, kekeliruan khas pembaca adalah tertukar antara cost control dan earned value sekilas, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memangkas 15-30% usulan tak perlu.</p>
+  <h4>Poin bahasan</h4><p>Online? Dampak K3/hukum/produksi jika ditunda?</p>
+  <h4>Definisi &amp; notasi</h4><p>Tingkat pangkas sehat 15-30%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Kumpulkan usulan. (2) Uji online. (3) Tunda non-wajib.</p>
+  <h4>Contoh &amp; latihan</h4><p>200 usulan dipangkas 44 online = 156 item (-22%). Latihan: kriteria pertama scope challenge (kunci: wajib henti pabrik atau bisa online).</p>
+  <h4>Batas Cakupan</h4><p>Masukan CBM Buku 27.</p>
+  <h4>Keterkaitan</h4><p>Cegah bengkak lingkup. Sumber: Lenahan (2005), Bab 3.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan cost control dan earned value sekilas pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Pembekuan Lingkup (Scope Freeze)</h3></summary>
+  <p><strong>Catatan:</strong> Mengunci daftar kerja di T-6 hingga T-4 bulan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cost control dan earned value sekilas secara tepat dalam rangkaian besaran dan hubungan kunci pada cost control dan earned value sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cost control — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan cost control dalam besaran dan hubungan kunci pada cost control dan earned value sekilas</li>
-    <li>Pokok earned value sekilas pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; kerangka kerja terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cost control dan earned value sekilas, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Istilah penyusunnya — cost control; earned value sekilas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada cost control dan earned value sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cost control dan earned value sekilas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cost control dan earned value sekilas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada cost control dan earned value sekilas yang memuat cost control: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional diterapkan pada cost control dan earned value sekilas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cost control diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cost control dan earned value sekilas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada cost control dan earned value sekilas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar cost control dan earned value sekilas") dan subbab berikutnya ("Batas keabsahan dan kegagalan model cost control dan earned value sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar cost control dan earned value sekilas" sebagai bekal masuk; tanpa bekal itu, cost control dan earned value sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model cost control dan earned value sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem RCM mulai dari fungsi, bukan dari komponen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada cost control dan earned value sekilas ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (OEE mengukur ketersediaan, kinerja, dan mutu sekaligus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menghentikan permintaan baru perusak jadwal.</p>
+  <h4>Poin bahasan</h4><p>Daftar final beku; late add perlu izin puncak.</p>
+  <h4>Definisi &amp; notasi</h4><p>Late add = pekerjaan masuk sesudah tanggal freeze.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Umumkan tanggal freeze. (2) Tandatangani daftar. (3) Tolak tambahan non-K3.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tambahan pasca freeze memicu tunda material dan lembur mahal. Latihan: pemberi izin late add (kunci: TA Manager/manajemen puncak).</p>
+  <h4>Batas Cakupan</h4><p>Kunci persiapan tenang.</p>
+  <h4>Keterkaitan</h4><p>Disiplin awal TA. Sumber: Lenahan (2005), Bab 3.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model cost control dan earned value sekilas</h3></summary>
-
+  <summary><h3>C. Pre-Shutdown Work</h3></summary>
+  <p><strong>Catatan:</strong> Memindahkan tugas persiapan keluar jendela henti.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cost control dan earned value sekilas secara tepat dalam rangkaian besaran dan hubungan kunci pada cost control dan earned value sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cost control — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada cost control dan earned value sekilas</li>
-    <li>Pokok kegagalan model cost control pada subbab ini</li>
-    <li>Pokok earned value sekilas pada subbab ini</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; kerangka kerja terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cost control dan earned value sekilas dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tujuh pertanyaan Moubray menuntun analisis RCM. Unsur istilah yang menyusunnya (cost control; earned value sekilas) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada cost control dan earned value sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cost control dan earned value sekilas bertumpu pada pakem kelompok ini: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cost control dan earned value sekilas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada cost control dan earned value sekilas diambil kasus yang memuat cost control, lalu cost control dan earned value sekilas dikerjakan mengikuti pakem run-to-failure sah untuk mode tanpa konsekuensi serius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cost control dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cost control dan earned value sekilas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada cost control dan earned value sekilas. Ruang subbab sebelumnya ("Penerapan cost control dan earned value sekilas pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait cost control dan earned value sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan cost control dan earned value sekilas pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, cost control dan earned value sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait cost control dan earned value sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada cost control dan earned value sekilas dengan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pangkas durasi kritis sebelum T-0.</p>
+  <h4>Poin bahasan</h4><p>Perancah aman, fabrikasi pipa, pre-kitting.</p>
+  <h4>Definisi &amp; notasi</h4><p>Target 15-25% total MH selesai sebelum T-0.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Identifikasi kerja aman online. (2) Mulai T-4 mgg. (3) Selesai sebelum T-0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Fabrikasi spool pipa sebelum T-0 menghemat 2 hari TA. Latihan: contoh pre-shutdown (kunci: perancah, fabrikasi pipa, pre-kitting).</p>
+  <h4>Batas Cakupan</h4><p>Persiapan matang.</p>
+  <h4>Keterkaitan</h4><p>Hemat durasi kritis. Sumber: Lenahan (2005), Bab 4.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait cost control dan earned value sekilas</h3></summary>
-
+  <summary><h3>D. Discovery Work dan Kontingensi</h3></summary>
+  <p><strong>Catatan:</strong> Cadangan untuk temuan baru saat bejana dibuka.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cost control dan earned value sekilas secara tepat dalam rangkaian besaran dan hubungan kunci pada cost control dan earned value sekilas. Pada akhir subbab, pembaca sanggup membedakan cost control dari earned value sekilas dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada cost control dan earned value sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait cost control dalam besaran dan hubungan kunci pada cost control dan earned value sekilas</li>
-    <li>Pokok earned value sekilas pada subbab ini</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; dimensi hitung terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cost control dan earned value sekilas dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — kurva P-F memberi jendela deteksi sebelum gagal fungsional. Unsur istilah yang menyusunnya (cost control; earned value sekilas) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada cost control dan earned value sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cost control dan earned value sekilas bertumpu pada pakem kelompok ini: run-to-failure sah untuk mode tanpa konsekuensi serius. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cost control dan earned value sekilas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada cost control dan earned value sekilas diambil kasus yang memuat cost control, lalu cost control dan earned value sekilas dikerjakan mengikuti pakem RCM mulai dari fungsi, bukan dari komponen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cost control dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cost control dan earned value sekilas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada cost control dan earned value sekilas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model cost control dan earned value sekilas") dan subbab berikutnya ("Sejarah singkat pemahaman tentang cost control dan earned value sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model cost control dan earned value sekilas" sebagai bekal masuk; tanpa bekal itu, cost control dan earned value sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang cost control dan earned value sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada cost control dan earned value sekilas dengan pakem tujuh pertanyaan Moubray menuntun analisis RCM; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menyiapkan waktu, part, dan dana cadangan.</p>
+  <h4>Poin bahasan</h4><p>Hasil inspeksi dalam pasca buka unit.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kontingensi anggaran tipikal 10-20%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Inspeksi cepat pasca buka. (2) Stok gasket cadangan. (3) Jalur izin cepat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Anggaran Rp 2 M + 15% = cadangan Rp 300 jt. Latihan: kontingensi 10% dari Rp 5 M (kunci: Rp 500 jt).</p>
+  <h4>Batas Cakupan</h4><p>Kendali biaya Bab 9.</p>
+  <h4>Keterkaitan</h4><p>Siap hadapi kejutan. Sumber: Lenahan (2005), Bab 3.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang cost control dan earned value sekilas</h3></summary>
-
+  <summary><h3>E. Standar Work Package TA</h3></summary>
+  <p><strong>Catatan:</strong> Kelengkapan paket sebelum turun ke kontraktor.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cost control dan earned value sekilas secara tepat dalam rangkaian besaran dan hubungan kunci pada cost control dan earned value sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok cost control tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang cost control dalam besaran dan hubungan kunci pada cost control dan earned value sekilas</li>
-    <li>Pokok earned value sekilas pada subbab ini</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; kerangka kerja terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cost control dan earned value sekilas, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Istilah penyusunnya — cost control; earned value sekilas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada cost control dan earned value sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tujuh pertanyaan Moubray menuntun analisis RCM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cost control dan earned value sekilas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cost control dan earned value sekilas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada cost control dan earned value sekilas yang memuat cost control: diketahui dan ditanyakan ditulis lebih dulu, pakem perawatan intrusif berlebih justru dapat memicu cacat baru diterapkan pada cost control dan earned value sekilas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cost control diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cost control dan earned value sekilas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada cost control dan earned value sekilas. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait cost control dan earned value sekilas") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan cost control dan earned value sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait cost control dan earned value sekilas" sebagai bekal masuk; tanpa bekal itu, cost control dan earned value sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan cost control dan earned value sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem run-to-failure sah untuk mode tanpa konsekuensi serius dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Nol kerja tanpa gambar dan instruksi.</p>
+  <h4>Poin bahasan</h4><p>P&ID, langkah, BOM, hold point QA, K3.</p>
+  <h4>Definisi &amp; notasi</h4><p>Target 100% selesai T-1 bulan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Pecah paket. (2) Lampirkan torsi/uji. (3) Verifikasi material.</p>
+  <h4>Contoh &amp; latihan</h4><p>Paket HE memuat gambar bundle, gasket, dan uji tekan. Latihan: tenggat ideal work package (kunci: T-1 bulan).</p>
+  <h4>Batas Cakupan</h4><p>Terkait Buku 26.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 2. Sumber: Palmer (2019), Bab 11.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan cost control dan earned value sekilas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cost control dan earned value sekilas secara tepat dalam rangkaian besaran dan hubungan kunci pada cost control dan earned value sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cost control — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan cost control dalam besaran dan hubungan kunci pada cost control dan earned value sekilas</li>
-    <li>Pokok earned value sekilas pada subbab ini</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; kerangka kerja terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cost control dan earned value sekilas, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Istilah penyusunnya — cost control; earned value sekilas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada cost control dan earned value sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cost control dan earned value sekilas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cost control dan earned value sekilas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada cost control dan earned value sekilas yang memuat cost control: diketahui dan ditanyakan ditulis lebih dulu, pakem tujuh pertanyaan Moubray menuntun analisis RCM diterapkan pada cost control dan earned value sekilas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cost control diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cost control dan earned value sekilas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada cost control dan earned value sekilas. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang cost control dan earned value sekilas") dan subbab berikutnya ("Sintesis sementara mengenai cost control dan earned value sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang cost control dan earned value sekilas" sebagai bekal masuk; tanpa bekal itu, cost control dan earned value sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai cost control dan earned value sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem perawatan intrusif berlebih justru dapat memicu cacat baru dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada cost control dan earned value sekilas ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kurva P-F memberi jendela deteksi sebelum gagal fungsional); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai cost control dan earned value sekilas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cost control dan earned value sekilas secara tepat dalam rangkaian besaran dan hubungan kunci pada cost control dan earned value sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok cost control tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai cost control dalam besaran dan hubungan kunci pada cost control dan earned value sekilas</li>
-    <li>Pokok earned value sekilas pada subbab ini</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; kerangka kerja terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cost control dan earned value sekilas, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Unsur istilah yang menyusunnya (cost control; earned value sekilas) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada cost control dan earned value sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: perawatan intrusif berlebih justru dapat memicu cacat baru. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cost control dan earned value sekilas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cost control dan earned value sekilas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada cost control dan earned value sekilas yang memuat cost control: diketahui dan ditanyakan ditulis lebih dulu, pakem tujuh pertanyaan Moubray menuntun analisis RCM diterapkan pada cost control dan earned value sekilas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cost control diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cost control dan earned value sekilas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada cost control dan earned value sekilas. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan cost control dan earned value sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan cost control dan earned value sekilas" sebagai bekal masuk; tanpa bekal itu, cost control dan earned value sekilas kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada cost control dan earned value sekilas untuk dipakai pada bab berikutnya, "Model teoretis untuk eksekusi harian". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem RCM mulai dari fungsi, bukan dari komponen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 3: Model teoretis untuk eksekusi harian</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Shutdown dan Turnaround Plant: Eksekusi Tanpa Panik" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui mekanisme eksekusi harian langkah demi langkah; Bukti, data, dan contoh pendukung eksekusi harian; Batas keabsahan dan kegagalan model eksekusi harian; Salah tafsir yang lazim mengenai eksekusi harian. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk eksekusi harian sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 3: Critical Path Method (CPM) TA</h2></summary>
+<p><strong>Catatan:</strong> Menentukan rangkaian tugas terlama penentu restart.</p>
   <details>
-  <summary><h3>A. Mekanisme eksekusi harian langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Jalur Kritis dan Float</h3></summary>
+  <p><strong>Catatan:</strong> Tugas ber-float 0 tidak boleh molor.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eksekusi harian secara tepat dalam rangkaian model teoretis untuk eksekusi harian. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok eksekusi harian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme eksekusi harian langkah demi langkah dalam model teoretis untuk eksekusi harian</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; kerangka kerja terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti eksekusi harian sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: perawatan intrusif berlebih justru dapat memicu cacat baru. Istilah penyusunnya — eksekusi harian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk eksekusi harian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur eksekusi harian diringkas oleh pakem kelompok berikut: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi eksekusi harian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus eksekusi harian dari awal sampai akhir: rumusan soal, penerapan pakem run-to-failure sah untuk mode tanpa konsekuensi serius pada eksekusi harian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data eksekusi harian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang eksekusi harian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk eksekusi harian. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung eksekusi harian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, eksekusi harian meletakkan bekal bagi seluruh rangkaian model teoretis untuk eksekusi harian. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung eksekusi harian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil eksekusi harian sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada eksekusi harian rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk eksekusi harian. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Fokus pengawasan harian TA.</p>
+  <h4>Poin bahasan</h4><p>Total Float TF = LS - ES.</p>
+  <h4>Definisi &amp; notasi</h4><p>TF = 0 menandai jalur kritis.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Susun ketergantungan. (2) Hitung jalur terlama. (3) Sorot merah.</p>
+  <h4>Contoh &amp; latihan</h4><p>A(2)+B(5)+C(3)=10 hari kritis; D(4) float 6 hr. Latihan: durasi bila B molor 2 hr (kunci: 12 hari).</p>
+  <h4>Batas Cakupan</h4><p>CPM kompleks di Buku 50.</p>
+  <h4>Keterkaitan</h4><p>Jantung jadwal TA. Sumber: Lenahan (2005), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung eksekusi harian</h3></summary>
-
+  <summary><h3>B. Near-Critical Path</h3></summary>
+  <p><strong>Catatan:</strong> Jalur ber-float tipis <= 1-2 shift.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eksekusi harian secara tepat dalam rangkaian model teoretis untuk eksekusi harian. Pada akhir subbab, pembaca sanggup membedakan eksekusi harian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk eksekusi harian.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam model teoretis untuk eksekusi harian</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung eksekusi harian pada subbab ini</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; dimensi hitung terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: eksekusi harian dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — run-to-failure sah untuk mode tanpa konsekuensi serius. Istilah penyusunnya — eksekusi harian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk eksekusi harian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada eksekusi harian bertumpu pada pakem kelompok ini: RCM mulai dari fungsi, bukan dari komponen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal eksekusi harian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk eksekusi harian diambil kasus yang memuat eksekusi harian, lalu eksekusi harian dikerjakan mengikuti pakem tujuh pertanyaan Moubray menuntun analisis RCM sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data eksekusi harian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga eksekusi harian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk eksekusi harian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme eksekusi harian langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model eksekusi harian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme eksekusi harian langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, eksekusi harian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model eksekusi harian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan model teoretis untuk eksekusi harian dengan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menjaga ketangguhan jadwal.</p>
+  <h4>Poin bahasan</h4><p>Pantau paralel bersama jalur kritis.</p>
+  <h4>Definisi &amp; notasi</h4><p>Risiko tinggi saat banyak jalur bertemu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Saring float <=1 hr. (2) Siapkan kru cadangan.</p>
+  <h4>Contoh &amp; latihan</h4><p>4 jalur ber-float 0 rawan saling menahan restart. Latihan: arti near-critical (kunci: float tipis rawan jadi kritis).</p>
+  <h4>Batas Cakupan</h4><p>Optimasi jaringan.</p>
+  <h4>Keterkaitan</h4><p>Waspada scheduler. Sumber: Lenahan (2005), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model eksekusi harian</h3></summary>
-
+  <summary><h3>C. Resource Leveling</h3></summary>
+  <p><strong>Catatan:</strong> Meratakan jumlah pekerja di area sempit.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eksekusi harian secara tepat dalam rangkaian model teoretis untuk eksekusi harian. Pada akhir subbab, pembaca sanggup membedakan eksekusi harian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk eksekusi harian.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam model teoretis untuk eksekusi harian</li>
-    <li>Pokok kegagalan model eksekusi harian pada subbab ini</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; kerangka kerja terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: eksekusi harian dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — run-to-failure sah untuk mode tanpa konsekuensi serius. Unsur istilah yang menyusunnya (eksekusi harian) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk eksekusi harian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada eksekusi harian bertumpu pada pakem kelompok ini: perawatan intrusif berlebih justru dapat memicu cacat baru. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal eksekusi harian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk eksekusi harian diambil kasus yang memuat eksekusi harian, lalu eksekusi harian dikerjakan mengikuti pakem tujuh pertanyaan Moubray menuntun analisis RCM sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data eksekusi harian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga eksekusi harian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk eksekusi harian. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung eksekusi harian") dan subbab berikutnya ("Salah tafsir yang lazim mengenai eksekusi harian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung eksekusi harian" sebagai bekal masuk; tanpa bekal itu, eksekusi harian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai eksekusi harian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan model teoretis untuk eksekusi harian dengan pakem RCM mulai dari fungsi, bukan dari komponen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mencegah kepadatan ekstrem dan risiko K3.</p>
+  <h4>Poin bahasan</h4><p>Histogram pekerja harian.</p>
+  <h4>Definisi &amp; notasi</h4><p>Peak-to-average ratio ideal <= 1,5.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Buat histogram. (2) Geser float besar. (3) Cek ruang kerja.</p>
+  <h4>Contoh &amp; latihan</h4><p>Turunkan puncak 200 ke 140 orang tanpa mundur selesai. Latihan: manfaat geser float (kunci: kurangi kepadatan/risiko K3).</p>
+  <h4>Batas Cakupan</h4><p>Histogram praktis.</p>
+  <h4>Keterkaitan</h4><p>Produktivitas tinggi. Sumber: Lenahan (2005), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai eksekusi harian</h3></summary>
-
+  <summary><h3>D. Fase Shutdown dan Startup Terintegrasi</h3></summary>
+  <p><strong>Catatan:</strong> Memasukkan pendinginan dan uji bocor ke jadwal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eksekusi harian secara tepat dalam rangkaian model teoretis untuk eksekusi harian. Pada akhir subbab, pembaca sanggup membedakan eksekusi harian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk eksekusi harian.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai eksekusi harian dalam model teoretis untuk eksekusi harian</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dimensi hitung terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: eksekusi harian dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Unsur istilah yang menyusunnya (eksekusi harian) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk eksekusi harian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada eksekusi harian bertumpu pada pakem kelompok ini: run-to-failure sah untuk mode tanpa konsekuensi serius. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal eksekusi harian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk eksekusi harian diambil kasus yang memuat eksekusi harian, lalu eksekusi harian dikerjakan mengikuti pakem perawatan intrusif berlebih justru dapat memicu cacat baru sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data eksekusi harian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga eksekusi harian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk eksekusi harian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model eksekusi harian") dan subbab berikutnya ("Sejarah singkat pemahaman tentang eksekusi harian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model eksekusi harian" sebagai bekal masuk; tanpa bekal itu, eksekusi harian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang eksekusi harian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan model teoretis untuk eksekusi harian dengan pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada eksekusi harian, kekeliruan khas pembaca adalah tertukar antara eksekusi harian dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Hindari hanya menjadwalkan kerja mekanik.</p>
+  <h4>Poin bahasan</h4><p>Operasi awal + mekanik + startup.</p>
+  <h4>Definisi &amp; notasi</h4><p>Total = operasi + mekanik + startup.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Petakan jam operasi. (2) Kunci handover. (3) Hitung purging.</p>
+  <h4>Contoh &amp; latihan</h4><p>Mekanik 10 hr + dingin 2 hr + startup 2 hr = 14 hr. Latihan: 2 fase operasi di luar mekanik (kunci: shutdown/pendinginan & startup).</p>
+  <h4>Batas Cakupan</h4><p>Koordinasi Buku 26.</p>
+  <h4>Keterkaitan</h4><p>Cegah jadwal semu. Sumber: Lenahan (2005), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang eksekusi harian</h3></summary>
-
+  <summary><h3>E. Shift 12 Jam vs 24 Jam</h3></summary>
+  <p><strong>Catatan:</strong> Shift malam hanya untuk jalur kritis.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eksekusi harian secara tepat dalam rangkaian model teoretis untuk eksekusi harian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil eksekusi harian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang eksekusi harian dalam model teoretis untuk eksekusi harian</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; kerangka kerja terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: eksekusi harian dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — kurva P-F memberi jendela deteksi sebelum gagal fungsional. Pembaca dikenalkan pada kosakata pokoknya — eksekusi harian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk eksekusi harian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada eksekusi harian bertumpu pada pakem kelompok ini: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal eksekusi harian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk eksekusi harian diambil kasus yang memuat eksekusi harian, lalu eksekusi harian dikerjakan mengikuti pakem run-to-failure sah untuk mode tanpa konsekuensi serius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data eksekusi harian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga eksekusi harian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk eksekusi harian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai eksekusi harian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai eksekusi harian" sebagai bekal masuk; tanpa bekal itu, eksekusi harian kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk eksekusi harian untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada turnaround (TA/STO): siklus perencanaan (scope definition". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan model teoretis untuk eksekusi harian dengan pakem perawatan intrusif berlebih justru dapat memicu cacat baru; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Seimbangkan kecepatan vs kelelahan.</p>
+  <h4>Poin bahasan</h4><p>Produktivitas malam 70-85% siang.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sediakan pengawas malam penuh.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Pilih kritis saja. (2) Lampu memadai. (3) Overlap 30 mnt.</p>
+  <h4>Contoh &amp; latihan</h4><p>Malam khusus 30% kritis menekan lembur. Latihan: alasan tak semua shift malam (kunci: biaya tinggi & lelah).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 3.</p>
+  <h4>Keterkaitan</h4><p>Persiapan logistik. Sumber: Lenahan (2005), Bab 6.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 4: Besaran dan hubungan kunci pada turnaround (TA/STO): siklus perencanaan (scope definition</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Shutdown dan Turnaround Plant: Eksekusi Tanpa Panik" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui pengertian turnaround (TA/STO): siklus perencanaan (scope definition dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung turnaround (TA/STO): siklus perencanaan (scope definition; Salah tafsir yang lazim mengenai turnaround (TA/STO): siklus perencanaan (scope definition; Sejarah singkat pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada turnaround (TA/STO): siklus perencanaan (scope definition sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 4: Procurement dan Logistik TA</h2></summary>
+<p><strong>Catatan:</strong> Memastikan material dan alat berat tiba sebelum T-0.</p>
   <details>
-  <summary><h3>A. Pengertian turnaround (TA/STO): siklus perencanaan (scope definition dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Long-Lead Items dan Expediting</h3></summary>
+  <p><strong>Catatan:</strong> Pesan komponen impor sejak T-9 hingga T-6 bln.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan turnaround (TA/STO): siklus perencanaan (scope definition secara tepat dalam rangkaian besaran dan hubungan kunci pada turnaround (TA/STO): siklus perencanaan (scope definition. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok turnaround (TA/STO): siklus perencanaan (scope definition tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian turnaround (TA/STO): siklus perencanaan (scope definition dalam besaran dan hubungan kunci pada turnaround (TA/STO): siklus perencanaan (scope definition</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; dimensi hitung terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti turnaround (TA/STO): siklus perencanaan (scope definition sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Unsur istilah yang menyusunnya (turnaround (TA/STO): siklus perencanaan (scope definition) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada turnaround (TA/STO): siklus perencanaan (scope definition umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur turnaround (TA/STO): siklus perencanaan (scope definition diringkas oleh pakem kelompok berikut: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi turnaround (TA/STO): siklus perencanaan (scope definition pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus turnaround (TA/STO): siklus perencanaan (scope definition dari awal sampai akhir: rumusan soal, penerapan pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding pada turnaround (TA/STO): siklus perencanaan (scope definition, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data turnaround (TA/STO): siklus perencanaan (scope definition yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang turnaround (TA/STO): siklus perencanaan (scope definition dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada turnaround (TA/STO): siklus perencanaan (scope definition. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung turnaround (TA/STO): siklus perencanaan (scope definition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, turnaround (TA/STO): siklus perencanaan (scope definition meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada turnaround (TA/STO): siklus perencanaan (scope definition. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung turnaround (TA/STO): siklus perencanaan (scope definition", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem tujuh pertanyaan Moubray menuntun analisis RCM; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil turnaround (TA/STO): siklus perencanaan (scope definition sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Hilangkan telat barang pasca T-0.</p>
+  <h4>Poin bahasan</h4><p>Tube bundle, gasket khusus, rotor.</p>
+  <h4>Definisi &amp; notasi</h4><p>Expediting = pantau aktif vendor sebelum kirim.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Pisahkan >12 mgg. (2) Terbitkan PO awal. (3) Cek progres 50/80%.</p>
+  <h4>Contoh &amp; latihan</h4><p>1 gasket khusus telat 3 hr menahan seluruh unit. Latihan: arti expediting (kunci: pantau aktif vendor).</p>
+  <h4>Batas Cakupan</h4><p>Kontrak besar Buku 46.</p>
+  <h4>Keterkaitan</h4><p>Pengaman jadwal TA. Sumber: Lenahan (2005), Bab 8.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung turnaround (TA/STO): siklus perencanaan (scope definition</h3></summary>
-
+  <summary><h3>B. Receiving dan Laydown Area</h3></summary>
+  <p><strong>Catatan:</strong> Gudang sementara khusus TA terkendali.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan turnaround (TA/STO): siklus perencanaan (scope definition secara tepat dalam rangkaian besaran dan hubungan kunci pada turnaround (TA/STO): siklus perencanaan (scope definition. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok turnaround (TA/STO): siklus perencanaan (scope definition tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam besaran dan hubungan kunci pada turnaround (TA/STO): siklus perencanaan (scope definition</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung turnaround (TA/STO): siklus perencanaan (scope definition pada subbab ini</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dimensi hitung terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah turnaround (TA/STO): siklus perencanaan (scope definition, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: perawatan intrusif berlebih justru dapat memicu cacat baru. Pembaca dikenalkan pada kosakata pokoknya — turnaround (TA/STO): siklus perencanaan (scope definition — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada turnaround (TA/STO): siklus perencanaan (scope definition, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks turnaround (TA/STO): siklus perencanaan (scope definition.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada turnaround (TA/STO): siklus perencanaan (scope definition, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada turnaround (TA/STO): siklus perencanaan (scope definition yang memuat turnaround (TA/STO): siklus perencanaan (scope definition: diketahui dan ditanyakan ditulis lebih dulu, pakem tujuh pertanyaan Moubray menuntun analisis RCM diterapkan pada turnaround (TA/STO): siklus perencanaan (scope definition baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada turnaround (TA/STO): siklus perencanaan (scope definition diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada turnaround (TA/STO): siklus perencanaan (scope definition, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada turnaround (TA/STO): siklus perencanaan (scope definition. Ruang subbab sebelumnya ("Pengertian turnaround (TA/STO): siklus perencanaan (scope definition dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai turnaround (TA/STO): siklus perencanaan (scope definition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian turnaround (TA/STO): siklus perencanaan (scope definition dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, turnaround (TA/STO): siklus perencanaan (scope definition kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai turnaround (TA/STO): siklus perencanaan (scope definition", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem run-to-failure sah untuk mode tanpa konsekuensi serius dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Cegah barang tercampur atau hilang.</p>
+  <h4>Poin bahasan</h4><p>Pagar khusus, label paket TA, inspeksi fisik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Target 100% material kritis tiba T-2 mgg.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Terima di laydown. (2) Ukur dimensi. (3) Pre-kitting.</p>
+  <h4>Contoh &amp; latihan</h4><p>Buka peti T-3 mgg menangkap baut stud salah ukuran. Latihan: alasan cek sebelum T-0 (kunci: cegah salah ukuran/cacat).</p>
+  <h4>Batas Cakupan</h4><p>Dasar kitting Buku 26.</p>
+  <h4>Keterkaitan</h4><p>Nol kejutan bongkar. Sumber: Lenahan (2005), Bab 8.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai turnaround (TA/STO): siklus perencanaan (scope definition</h3></summary>
-
+  <summary><h3>C. Manajemen Crane dan Rigging</h3></summary>
+  <p><strong>Catatan:</strong> Jadwal bersama alat berat ruang sempit.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan turnaround (TA/STO): siklus perencanaan (scope definition secara tepat dalam rangkaian besaran dan hubungan kunci pada turnaround (TA/STO): siklus perencanaan (scope definition. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok turnaround (TA/STO): siklus perencanaan (scope definition tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai turnaround (TA/STO): siklus perencanaan (scope definition dalam besaran dan hubungan kunci pada turnaround (TA/STO): siklus perencanaan (scope definition</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; dimensi hitung terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: turnaround (TA/STO): siklus perencanaan (scope definition dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Istilah penyusunnya — turnaround (TA/STO): siklus perencanaan (scope definition — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada turnaround (TA/STO): siklus perencanaan (scope definition. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada turnaround (TA/STO): siklus perencanaan (scope definition bertumpu pada pakem kelompok ini: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal turnaround (TA/STO): siklus perencanaan (scope definition dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada turnaround (TA/STO): siklus perencanaan (scope definition diambil kasus yang memuat turnaround (TA/STO): siklus perencanaan (scope definition, lalu turnaround (TA/STO): siklus perencanaan (scope definition dikerjakan mengikuti pakem run-to-failure sah untuk mode tanpa konsekuensi serius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data turnaround (TA/STO): siklus perencanaan (scope definition dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga turnaround (TA/STO): siklus perencanaan (scope definition harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada turnaround (TA/STO): siklus perencanaan (scope definition. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung turnaround (TA/STO): siklus perencanaan (scope definition") dan subbab berikutnya ("Sejarah singkat pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung turnaround (TA/STO): siklus perencanaan (scope definition" sebagai bekal masuk; tanpa bekal itu, turnaround (TA/STO): siklus perencanaan (scope definition kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada turnaround (TA/STO): siklus perencanaan (scope definition dengan pakem tujuh pertanyaan Moubray menuntun analisis RCM; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada turnaround (TA/STO): siklus perencanaan (scope definition, kekeliruan khas pembaca adalah tertukar antara turnaround (TA/STO): siklus perencanaan (scope definition dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Cegah rebutan mobile crane hari sibuk.</p>
+  <h4>Poin bahasan</h4><p>Lifting plan & batas kecepatan angin.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rigger tersertifikasi wajib hadir.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Daftar angkatan berat. (2) Jadwal harian crane. (3) Parkir aman.</p>
+  <h4>Contoh &amp; latihan</h4><p>Satu crane 50 ton terkelola menghemat sewa unit ke-2. Latihan: syarat angkatan berat (kunci: lifting plan & rigger).</p>
+  <h4>Batas Cakupan</h4><p>K3 angkat di rumpun K3.</p>
+  <h4>Keterkaitan</h4><p>Lancar area sempit. Sumber: Lenahan (2005), Bab 8.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition</h3></summary>
-
+  <summary><h3>D. Fasilitas Pendukung Site</h3></summary>
+  <p><strong>Catatan:</strong> Tenda istirahat, toilet, air minum, listrik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan turnaround (TA/STO): siklus perencanaan (scope definition secara tepat dalam rangkaian besaran dan hubungan kunci pada turnaround (TA/STO): siklus perencanaan (scope definition. Pada akhir subbab, pembaca sanggup membedakan turnaround (TA/STO): siklus perencanaan (scope definition dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada turnaround (TA/STO): siklus perencanaan (scope definition.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition dalam besaran dan hubungan kunci pada turnaround (TA/STO): siklus perencanaan (scope definition</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; dimensi hitung terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah turnaround (TA/STO): siklus perencanaan (scope definition, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Istilah penyusunnya — turnaround (TA/STO): siklus perencanaan (scope definition — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada turnaround (TA/STO): siklus perencanaan (scope definition. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tujuh pertanyaan Moubray menuntun analisis RCM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks turnaround (TA/STO): siklus perencanaan (scope definition.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada turnaround (TA/STO): siklus perencanaan (scope definition, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada turnaround (TA/STO): siklus perencanaan (scope definition yang memuat turnaround (TA/STO): siklus perencanaan (scope definition: diketahui dan ditanyakan ditulis lebih dulu, pakem RCM mulai dari fungsi, bukan dari komponen diterapkan pada turnaround (TA/STO): siklus perencanaan (scope definition baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada turnaround (TA/STO): siklus perencanaan (scope definition diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada turnaround (TA/STO): siklus perencanaan (scope definition, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada turnaround (TA/STO): siklus perencanaan (scope definition dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai turnaround (TA/STO): siklus perencanaan (scope definition") dan subbab berikutnya ("Sintesis sementara mengenai turnaround (TA/STO): siklus perencanaan (scope definition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai turnaround (TA/STO): siklus perencanaan (scope definition" sebagai bekal masuk; tanpa bekal itu, turnaround (TA/STO): siklus perencanaan (scope definition kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai turnaround (TA/STO): siklus perencanaan (scope definition", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem perawatan intrusif berlebih justru dapat memicu cacat baru dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Jaga kecepatan dan stamina ratusan pekerja.</p>
+  <h4>Poin bahasan</h4><p>Rasio fasilitas sesuai jumlah pekerja.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jarak dekat memangkas waktu jalan kru.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Peta tata letak T-1 bln. (2) Jalur truk. (3) Lampu malam.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pos minum teduh mengurangi lelah panas lapangan. Latihan: dampak fasilitas terlalu jauh (kunci: turunkan Wrench Time).</p>
+  <h4>Batas Cakupan</h4><p>Logistik site.</p>
+  <h4>Keterkaitan</h4><p>Vital namun sering lupa. Sumber: Lenahan (2005), Bab 8.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai turnaround (TA/STO): siklus perencanaan (scope definition</h3></summary>
-
+  <summary><h3>E. Pengeluaran Material 24 Jam</h3></summary>
+  <p><strong>Catatan:</strong> Pencatatan cepat laydown area tiap shift.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan turnaround (TA/STO): siklus perencanaan (scope definition secara tepat dalam rangkaian besaran dan hubungan kunci pada turnaround (TA/STO): siklus perencanaan (scope definition. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok turnaround (TA/STO): siklus perencanaan (scope definition tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai turnaround (TA/STO): siklus perencanaan (scope definition dalam besaran dan hubungan kunci pada turnaround (TA/STO): siklus perencanaan (scope definition</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dimensi hitung terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti turnaround (TA/STO): siklus perencanaan (scope definition sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Istilah penyusunnya — turnaround (TA/STO): siklus perencanaan (scope definition — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada turnaround (TA/STO): siklus perencanaan (scope definition. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur turnaround (TA/STO): siklus perencanaan (scope definition diringkas oleh pakem kelompok berikut: perawatan intrusif berlebih justru dapat memicu cacat baru. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi turnaround (TA/STO): siklus perencanaan (scope definition pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus turnaround (TA/STO): siklus perencanaan (scope definition dari awal sampai akhir: rumusan soal, penerapan pakem RCM mulai dari fungsi, bukan dari komponen pada turnaround (TA/STO): siklus perencanaan (scope definition, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data turnaround (TA/STO): siklus perencanaan (scope definition yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang turnaround (TA/STO): siklus perencanaan (scope definition dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada turnaround (TA/STO): siklus perencanaan (scope definition. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition" sebagai bekal masuk; tanpa bekal itu, turnaround (TA/STO): siklus perencanaan (scope definition kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada turnaround (TA/STO): siklus perencanaan (scope definition untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil turnaround (TA/STO): siklus perencanaan (scope definition sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pantau stok cadangan dan cegah bocor.</p>
+  <h4>Poin bahasan</h4><p>Kartu ambil bernomor WO/paket.</p>
+  <h4>Definisi &amp; notasi</h4><p>Catat barang sisa untuk retur pasca TA.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Loket cepat kit TA. (2) Tanda tangan ambil. (3) Cek batas min.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sisa baut tinggal 10% hari ke-5 memicu pesan ulang dini. Latihan: guna nomor paket kartu ambil (kunci: kendali biaya & sisa).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 4.</p>
+  <h4>Keterkaitan</h4><p>Jembatan kontraktor. Sumber: Lenahan (2005), Bab 8.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 5: Salah tafsir yang lazim tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Shutdown dan Turnaround Plant: Eksekusi Tanpa Panik" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui mekanisme kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan langkah demi langkah; Penerapan kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan pada kasus nyata; Salah tafsir yang lazim mengenai kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan; Sejarah singkat pemahaman tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 5: Manajemen Paket Kontraktor</h2></summary>
+<p><strong>Catatan:</strong> Menyelaraskan pekerja luar aman, tepat mutu, terkendali.</p>
   <details>
-  <summary><h3>A. Mekanisme kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Work Packaging dan Battery Limit</h3></summary>
+  <p><strong>Catatan:</strong> Bagi area menurut keahlian khusus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan secara tepat dalam rangkaian salah tafsir yang lazim tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dalam salah tafsir yang lazim tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan</li>
-    <li>Pokok langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; dimensi hitung terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: perawatan intrusif berlebih justru dapat memicu cacat baru. Istilah penyusunnya — kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan diringkas oleh pakem kelompok berikut: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan dari awal sampai akhir: rumusan soal, penerapan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan. Ke depan, hasilnya diteruskan ke "Penerapan kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem run-to-failure sah untuk mode tanpa konsekuensi serius; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Hindari vendor tumpang tindih.</p>
+  <h4>Poin bahasan</h4><p>Batas fisik tanggung jawab jelas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Mekanik, rotating, perancah, NDT terpisah.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Kelompokkan aset dekat. (2) Pisahkan spesialis. (3) Definisi selesai.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pisah perancah memudahkan pakai ulang lintas tim. Latihan: arti battery limit (kunci: batas fisik tanggung jawab).</p>
+  <h4>Batas Cakupan</h4><p>Kontrak EPC Buku 46.</p>
+  <h4>Keterkaitan</h4><p>Kejelasan lapangan. Sumber: Lenahan (2005), Bab 5.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Induksi K3 Sebelum T-0</h3></summary>
+  <p><strong>Catatan:</strong> Pekerja siap sejak jam pertama hari H.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan secara tepat dalam rangkaian salah tafsir yang lazim tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan. Pada akhir subbab, pembaca sanggup membedakan kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dalam salah tafsir yang lazim tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan</li>
-    <li>Pokok pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; kerangka kerja terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — kurva P-F memberi jendela deteksi sebelum gagal fungsional. Pembaca dikenalkan pada kosakata pokoknya — kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan bertumpu pada pakem kelompok ini: RCM mulai dari fungsi, bukan dari komponen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan diambil kasus yang memuat kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan, lalu kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan dikerjakan mengikuti pakem run-to-failure sah untuk mode tanpa konsekuensi serius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan. Ruang subbab sebelumnya ("Mekanisme kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan dengan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan, kekeliruan khas pembaca adalah tertukar antara kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Hindari antre panjang pos keamanan.</p>
+  <h4>Poin bahasan</h4><p>Sertifikat keahlian dan kartu akses.</p>
+  <h4>Definisi &amp; notasi</h4><p>Induksi H-7 sampai H-2 sebelum mobilisasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Daftar nama H-10. (2) Kelas bergelombang. (3) Kartu siap kerja.</p>
+  <h4>Contoh &amp; latihan</h4><p>Induksi 150 orang sebelum T-0 hemat setengah hari kerja. Latihan: waktu ideal induksi (kunci: H-7 s.d. H-2).</p>
+  <h4>Batas Cakupan</h4><p>K3 rinci di rumpun K3.</p>
+  <h4>Keterkaitan</h4><p>Maksimalkan eksekusi. Sumber: Lenahan (2005), Bab 5.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan</h3></summary>
-
+  <summary><h3>C. Izin Kerja Massal</h3></summary>
+  <p><strong>Catatan:</strong> Hindari macet loket ratusan permit pagi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan secara tepat dalam rangkaian salah tafsir yang lazim tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan dalam salah tafsir yang lazim tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; dimensi hitung terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: RCM mulai dari fungsi, bukan dari komponen. Pembaca dikenalkan pada kosakata pokoknya — kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tujuh pertanyaan Moubray menuntun analisis RCM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan yang memuat kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan: diketahui dan ditanyakan ditulis lebih dulu, pakem run-to-failure sah untuk mode tanpa konsekuensi serius diterapkan pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan. Ruang subbab sebelumnya ("Penerapan kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tujuh pertanyaan Moubray menuntun analisis RCM); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Percepat start shift tanpa potong K3.</p>
+  <h4>Poin bahasan</h4><p>Siapkan pre-prepared permit H-1 sore.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jadwal giliran tanda tangan pengawas.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Ajukan H-1. (2) Cek isolasi pagi buta. (3) Tanda tangan cepat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Persiapan H-1 pangkas antre 90 mnt jadi 20 mnt. Latihan: penyebab antre pagi TA (kunci: ratusan izin serentak).</p>
+  <h4>Batas Cakupan</h4><p>Permit detail di K3.</p>
+  <h4>Keterkaitan</h4><p>Hemat jam kerja masal. Sumber: Lenahan (2005), Bab 5.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan</h3></summary>
-
+  <summary><h3>D. Kendali Extra Work (SI/VO)</h3></summary>
+  <p><strong>Catatan:</strong> Otorisasi tertulis sebelum kerja luar kontrak.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan secara tepat dalam rangkaian salah tafsir yang lazim tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan dalam salah tafsir yang lazim tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; kerangka kerja terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — run-to-failure sah untuk mode tanpa konsekuensi serius. Pembaca dikenalkan pada kosakata pokoknya — kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan bertumpu pada pakem kelompok ini: tujuh pertanyaan Moubray menuntun analisis RCM. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan diambil kasus yang memuat kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan, lalu kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan dikerjakan mengikuti pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan") dan subbab berikutnya ("Sintesis sementara mengenai kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan" sebagai bekal masuk; tanpa bekal itu, kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan dengan pakem RCM mulai dari fungsi, bukan dari komponen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Cegah ledakan tagihan pasca-TA.</p>
+  <h4>Poin bahasan</h4><p>Site Instruction / Variation Order bernomor.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tanpa tanda tangan TA Manager dilarang mulai.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Cek luar lingkup. (2) Estimasi dulu. (3) Terbitkan nomor SI.</p>
+  <h4>Contoh &amp; latihan</h4><p>Aturan tanpa SI = tak ada tagihan memangkas sengketa. Latihan: fungsi VO/SI (kunci: otorisasi tertulis kerja tambahan).</p>
+  <h4>Batas Cakupan</h4><p>Kendali biaya Bab 9.</p>
+  <h4>Keterkaitan</h4><p>Penjaga anggaran. Sumber: Lenahan (2005), Bab 5 & 9.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan</h3></summary>
-
+  <summary><h3>E. Evaluasi Vendor Pasca-TA</h3></summary>
+  <p><strong>Catatan:</strong> Nilai objektif referensi TA berikutnya.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan secara tepat dalam rangkaian salah tafsir yang lazim tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan dalam salah tafsir yang lazim tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan</li>
-    <li>Kerangka: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; kerangka kerja terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Pembaca dikenalkan pada kosakata pokoknya — kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan diringkas oleh pakem kelompok berikut: perawatan intrusif berlebih justru dapat memicu cacat baru. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan dari awal sampai akhir: rumusan soal, penerapan pakem tujuh pertanyaan Moubray menuntun analisis RCM pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan" sebagai bekal masuk; tanpa bekal itu, kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang eksekusi harian". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Bangun daftar mitra terbaik.</p>
+  <h4>Poin bahasan</h4><p>4 dimensi: Safety, Quality, Schedule, Commercial.</p>
+  <h4>Definisi &amp; notasi</h4><p>Simpan raport di arsip pengadaan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Umpan balik pengawas. (2) Skor objektif. (3) Bahas close-out.</p>
+  <h4>Contoh &amp; latihan</h4><p>Catatan rework membantu pilih mitra terbaik siklus berikut. Latihan: 4 dimensi evaluasi (kunci: K3, mutu, jadwal, biaya).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 5.</p>
+  <h4>Keterkaitan</h4><p>Persiapan Bab 6. Sumber: Lenahan (2005), Bab 5.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 6: Salah tafsir yang lazim tentang eksekusi harian</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Shutdown dan Turnaround Plant: Eksekusi Tanpa Panik" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui besaran penentu dan hubungan dasar eksekusi harian; Bukti, data, dan contoh pendukung eksekusi harian; Batas keabsahan dan kegagalan model eksekusi harian; Salah tafsir yang lazim mengenai eksekusi harian. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang eksekusi harian sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 6: Eksekusi Harian dan War Room</h2></summary>
+<p><strong>Catatan:</strong> Kendali ritme, koordinasi, dan keputusan cepat tiap shift.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar eksekusi harian</h3></summary>
-
+  <summary><h3>A. Pusat Kendali (War Room)</h3></summary>
+  <p><strong>Catatan:</strong> Satu tempat pantau progres dan bloker.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eksekusi harian secara tepat dalam rangkaian salah tafsir yang lazim tentang eksekusi harian. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok eksekusi harian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang eksekusi harian</li>
-    <li>Pokok hubungan dasar eksekusi harian pada subbab ini</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; kerangka kerja terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: eksekusi harian dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Istilah penyusunnya — eksekusi harian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang eksekusi harian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada eksekusi harian bertumpu pada pakem kelompok ini: perawatan intrusif berlebih justru dapat memicu cacat baru. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal eksekusi harian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang eksekusi harian diambil kasus yang memuat eksekusi harian, lalu eksekusi harian dikerjakan mengikuti pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data eksekusi harian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga eksekusi harian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang eksekusi harian. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung eksekusi harian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, eksekusi harian meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang eksekusi harian. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung eksekusi harian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang eksekusi harian dengan pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada eksekusi harian, kekeliruan khas pembaca adalah tertukar antara eksekusi harian dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Gambaran nyata pabrik sekali lihat.</p>
+  <h4>Poin bahasan</h4><p>Peta unit, kurva-S, jalur kritis, papan isu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Perbarui progres fisik 2x sehari.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Kumpulkan laporan area. (2) Tandai Hijau/Merah. (3) Eskalasi segera.</p>
+  <h4>Contoh &amp; latihan</h4><p>Papan peta mengarahkan crane tepat ke unit tertinggal 4 j. Latihan: fungsi utama War Room (kunci: pusat koordinasi & eskalasi).</p>
+  <h4>Batas Cakupan</h4><p>Komunikasi visual.</p>
+  <h4>Keterkaitan</h4><p>Otak harian TA. Sumber: Lenahan (2005), Bab 11.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung eksekusi harian</h3></summary>
-
+  <summary><h3>B. Rapat Harian 30 Menit</h3></summary>
+  <p><strong>Catatan:</strong> Selaraskan 24 jam ke depan tiap sore.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eksekusi harian secara tepat dalam rangkaian salah tafsir yang lazim tentang eksekusi harian. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai eksekusi harian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam salah tafsir yang lazim tentang eksekusi harian</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung eksekusi harian pada subbab ini</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; kerangka kerja terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah eksekusi harian, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Istilah penyusunnya — eksekusi harian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang eksekusi harian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks eksekusi harian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada eksekusi harian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang eksekusi harian yang memuat eksekusi harian: diketahui dan ditanyakan ditulis lebih dulu, pakem perawatan intrusif berlebih justru dapat memicu cacat baru diterapkan pada eksekusi harian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada eksekusi harian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada eksekusi harian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang eksekusi harian. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar eksekusi harian") dan subbab berikutnya ("Batas keabsahan dan kegagalan model eksekusi harian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar eksekusi harian" sebagai bekal masuk; tanpa bekal itu, eksekusi harian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model eksekusi harian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Fokus, singkat, berbasis data.</p>
+  <h4>Poin bahasan</h4><p>K3 5 mnt, kritis 10 mnt, bloker 10 mnt, besok 5 mnt.</p>
+  <h4>Definisi &amp; notasi</h4><p>Parkirkan diskusi teknis panjang.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Berdiri depan papan. (2) Parkir isu rinci. (3) Catat pemilik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Rapat berdiri 25 mnt hemat jam kerja pengawas. Latihan: cara atasi diskusi teknis panjang (kunci: parkir ke rapat terpisah).</p>
+  <h4>Batas Cakupan</h4><p>Disiplin waktu.</p>
+  <h4>Keterkaitan</h4><p>Ritme tanpa panik. Sumber: Lenahan (2005), Bab 11.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model eksekusi harian</h3></summary>
-
+  <summary><h3>C. Jalur Cepat Discovery Work</h3></summary>
+  <p><strong>Catatan:</strong> Keputusan cepat temuan baru saat buka unit.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eksekusi harian secara tepat dalam rangkaian salah tafsir yang lazim tentang eksekusi harian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil eksekusi harian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang eksekusi harian</li>
-    <li>Pokok kegagalan model eksekusi harian pada subbab ini</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; dimensi hitung terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah eksekusi harian, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: run-to-failure sah untuk mode tanpa konsekuensi serius. Istilah penyusunnya — eksekusi harian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang eksekusi harian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks eksekusi harian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada eksekusi harian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang eksekusi harian yang memuat eksekusi harian: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional diterapkan pada eksekusi harian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada eksekusi harian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada eksekusi harian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang eksekusi harian. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung eksekusi harian") dan subbab berikutnya ("Salah tafsir yang lazim mengenai eksekusi harian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung eksekusi harian" sebagai bekal masuk; tanpa bekal itu, eksekusi harian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai eksekusi harian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem perawatan intrusif berlebih justru dapat memicu cacat baru dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Putuskan sekarang atau tunda aman.</p>
+  <h4>Poin bahasan</h4><p>Formulir discovery 1 halaman + foto.</p>
+  <h4>Definisi &amp; notasi</h4><p>Cek dampak ke jalur kritis.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Inspektor lapor foto. (2) Teknik nilai risiko. (3) TA Manager terbit SI.</p>
+  <h4>Contoh &amp; latihan</h4><p>Putuskan baut aus dalam 1 jam tanpa hentikan unit. Latihan: uji utama sebelum terima temuan (kunci: aman ditunda atau wajib sekarang).</p>
+  <h4>Batas Cakupan</h4><p>Terkait Bab 2D.</p>
+  <h4>Keterkaitan</h4><p>Kecepatan terukur. Sumber: Lenahan (2005), Bab 11.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai eksekusi harian</h3></summary>
-
+  <summary><h3>D. Serah Terima Siang ke Malam</h3></summary>
+  <p><strong>Catatan:</strong> Kesinambungan kerja 24 jam tanpa celah.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eksekusi harian secara tepat dalam rangkaian salah tafsir yang lazim tentang eksekusi harian. Pada akhir subbab, pembaca sanggup membedakan eksekusi harian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang eksekusi harian.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai eksekusi harian dalam salah tafsir yang lazim tentang eksekusi harian</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; kerangka kerja terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: eksekusi harian dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Unsur istilah yang menyusunnya (eksekusi harian) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang eksekusi harian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada eksekusi harian bertumpu pada pakem kelompok ini: tujuh pertanyaan Moubray menuntun analisis RCM. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal eksekusi harian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang eksekusi harian diambil kasus yang memuat eksekusi harian, lalu eksekusi harian dikerjakan mengikuti pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data eksekusi harian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga eksekusi harian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang eksekusi harian. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model eksekusi harian") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam eksekusi harian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model eksekusi harian" sebagai bekal masuk; tanpa bekal itu, eksekusi harian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam eksekusi harian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang eksekusi harian dengan pakem perawatan intrusif berlebih justru dapat memicu cacat baru; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada eksekusi harian, kekeliruan khas pembaca adalah tertukar antara eksekusi harian dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Cegah hilang progres & salah isolasi.</p>
+  <h4>Poin bahasan</h4><p>Progres, posisi alat, risiko, status izin.</p>
+  <h4>Definisi &amp; notasi</h4><p>Overlap wajib 30 mnt di area langsung.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Jalan bersama. (2) Cek baut/blind. (3) Tanda tangan log.</p>
+  <h4>Contoh &amp; latihan</h4><p>Shift malam langsung kerja tanpa buang 1 j baca. Latihan: durasi overlap ideal (kunci: ~30 menit).</p>
+  <h4>Batas Cakupan</h4><p>Terkait Buku 26 Bab 12B.</p>
+  <h4>Keterkaitan</h4><p>Penjaga 24 jam. Sumber: Lenahan (2005), Bab 11.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam eksekusi harian</h3></summary>
-
+  <summary><h3>E. Laporan Harian Manajemen</h3></summary>
+  <p><strong>Catatan:</strong> Fakta jernih satu halaman tiap malam.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eksekusi harian secara tepat dalam rangkaian salah tafsir yang lazim tentang eksekusi harian. Pada akhir subbab, pembaca sanggup membedakan eksekusi harian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang eksekusi harian.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam eksekusi harian dalam salah tafsir yang lazim tentang eksekusi harian</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; dimensi hitung terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah eksekusi harian, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: perawatan intrusif berlebih justru dapat memicu cacat baru. Unsur istilah yang menyusunnya (eksekusi harian) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang eksekusi harian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks eksekusi harian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada eksekusi harian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang eksekusi harian yang memuat eksekusi harian: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional diterapkan pada eksekusi harian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada eksekusi harian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada eksekusi harian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang eksekusi harian. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai eksekusi harian") dan subbab berikutnya ("Sintesis sementara mengenai eksekusi harian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai eksekusi harian" sebagai bekal masuk; tanpa bekal itu, eksekusi harian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai eksekusi harian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem tujuh pertanyaan Moubray menuntun analisis RCM dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Hindari pertanyaan mendadak ke lapangan.</p>
+  <h4>Poin bahasan</h4><p>K3, % rencana vs aktual, prediksi selesai, isu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kirim jam tetap tiap malam.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Ambil angka final sore. (2) Ringkas 1 hal. (3) 1-2 foto.</p>
+  <h4>Contoh &amp; latihan</h4><p>Laporan konsisten menjaga fokus tim lapangan. Latihan: 4 poin wajib laporan (kunci: K3, progres, prediksi, isu).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 6.</p>
+  <h4>Keterkaitan</h4><p>Transisi QA & PSSR. Sumber: Lenahan (2005), Bab 11.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai eksekusi harian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eksekusi harian secara tepat dalam rangkaian salah tafsir yang lazim tentang eksekusi harian. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai eksekusi harian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai eksekusi harian dalam salah tafsir yang lazim tentang eksekusi harian</li>
-    <li>Kerangka: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; kerangka kerja terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti eksekusi harian sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Unsur istilah yang menyusunnya (eksekusi harian) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang eksekusi harian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur eksekusi harian diringkas oleh pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi eksekusi harian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus eksekusi harian dari awal sampai akhir: rumusan soal, penerapan pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional pada eksekusi harian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data eksekusi harian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang eksekusi harian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang eksekusi harian. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam eksekusi harian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam eksekusi harian" sebagai bekal masuk; tanpa bekal itu, eksekusi harian kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang eksekusi harian untuk dipakai pada bab berikutnya, "Mekanisme di balik eksekusi harian". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil eksekusi harian sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 7: Mekanisme di balik eksekusi harian</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Shutdown dan Turnaround Plant: Eksekusi Tanpa Panik" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui bukti, data, dan contoh pendukung eksekusi harian; Penerapan eksekusi harian pada kasus nyata; Sejarah singkat pemahaman tentang eksekusi harian; Teknik pengukuran yang terkait dengan eksekusi harian. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik eksekusi harian sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 7: QA/QC dan PSSR</h2></summary>
+<p><strong>Catatan:</strong> Bebas bocor, bebas alat tertinggal, dan aman saat startup.</p>
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung eksekusi harian</h3></summary>
-
+  <summary><h3>A. Hold Point Inspeksi QA</h3></summary>
+  <p><strong>Catatan:</strong> Titik henti wajib verifikasi sebelum tutup.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eksekusi harian secara tepat dalam rangkaian mekanisme di balik eksekusi harian. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai eksekusi harian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam mekanisme di balik eksekusi harian</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung eksekusi harian pada subbab ini</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; kerangka kerja terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti eksekusi harian sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Pembaca dikenalkan pada kosakata pokoknya — eksekusi harian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik eksekusi harian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur eksekusi harian diringkas oleh pakem kelompok berikut: tujuh pertanyaan Moubray menuntun analisis RCM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi eksekusi harian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus eksekusi harian dari awal sampai akhir: rumusan soal, penerapan pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding pada eksekusi harian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data eksekusi harian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang eksekusi harian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik eksekusi harian. Ruang subbab berikutnya ("Penerapan eksekusi harian pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, eksekusi harian meletakkan bekal bagi seluruh rangkaian mekanisme di balik eksekusi harian. Ke depan, hasilnya diteruskan ke "Penerapan eksekusi harian pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem RCM mulai dari fungsi, bukan dari komponen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil eksekusi harian sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Cegah cacat tersembunyi dalam bejana.</p>
+  <h4>Poin bahasan</h4><p>Torsi flange, NDT, uji tekan, bersih dalam.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tutup manhole wajib paraf inspektor.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tetapkan hold point. (2) Panggil inspektor. (3) Arsipkan bukti.</p>
+  <h4>Contoh &amp; latihan</h4><p>Inspeksi menemukan kunci pas tertinggal dalam bejana. Latihan: arti hold point (kunci: titik henti wajib verifikasi).</p>
+  <h4>Batas Cakupan</h4><p>RBI rinci di Buku 44.</p>
+  <h4>Keterkaitan</h4><p>Nol bocor startup. Sumber: Lenahan (2005), Bab 10.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan eksekusi harian pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Flange, Torsi, dan Blind Register</h3></summary>
+  <p><strong>Catatan:</strong> Daftar bernomor pasang/lepas pelat isolasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eksekusi harian secara tepat dalam rangkaian mekanisme di balik eksekusi harian. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai eksekusi harian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan eksekusi harian pada kasus nyata dalam mekanisme di balik eksekusi harian</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; kerangka kerja terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: eksekusi harian dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — RCM mulai dari fungsi, bukan dari komponen. Pembaca dikenalkan pada kosakata pokoknya — eksekusi harian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik eksekusi harian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada eksekusi harian bertumpu pada pakem kelompok ini: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal eksekusi harian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik eksekusi harian diambil kasus yang memuat eksekusi harian, lalu eksekusi harian dikerjakan mengikuti pakem tujuh pertanyaan Moubray menuntun analisis RCM sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data eksekusi harian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga eksekusi harian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik eksekusi harian. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung eksekusi harian") dan subbab berikutnya ("Sejarah singkat pemahaman tentang eksekusi harian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung eksekusi harian" sebagai bekal masuk; tanpa bekal itu, eksekusi harian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang eksekusi harian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan mekanisme di balik eksekusi harian dengan pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada eksekusi harian, kekeliruan khas pembaca adalah tertukar antara eksekusi harian dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Cegah blind tertinggal saat startup.</p>
+  <h4>Poin bahasan</h4><p>Blind Register lacak nomor dan lokasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Wajib centang lepas dua pihak sebelum nyala.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Catat pasang. (2) Beri tag fisik. (3) Verifikasi dua pihak saat lepas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Blind lupa lepas memicu bahaya tekanan besar. Latihan: fungsi blind register (kunci: pastikan seluruh blind dilepas).</p>
+  <h4>Batas Cakupan</h4><p>K3 proses kritis.</p>
+  <h4>Keterkaitan</h4><p>Standar emas proses. Sumber: Lenahan (2005), Bab 10.</p>
   </details>
-
   <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang eksekusi harian</h3></summary>
-
+  <summary><h3>C. Uji Kebocoran dan Hydrotest</h3></summary>
+  <p><strong>Catatan:</strong> Verifikasi integritas sistem pasca bongkar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eksekusi harian secara tepat dalam rangkaian mekanisme di balik eksekusi harian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil eksekusi harian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang eksekusi harian dalam mekanisme di balik eksekusi harian</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; dimensi hitung terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti eksekusi harian sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Istilah penyusunnya — eksekusi harian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik eksekusi harian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur eksekusi harian diringkas oleh pakem kelompok berikut: run-to-failure sah untuk mode tanpa konsekuensi serius. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi eksekusi harian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus eksekusi harian dari awal sampai akhir: rumusan soal, penerapan pakem perawatan intrusif berlebih justru dapat memicu cacat baru pada eksekusi harian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data eksekusi harian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang eksekusi harian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik eksekusi harian. Ruang subbab sebelumnya ("Penerapan eksekusi harian pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan eksekusi harian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan eksekusi harian pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, eksekusi harian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan eksekusi harian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem RCM mulai dari fungsi, bukan dari komponen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil eksekusi harian sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Temukan bocor sebelum fluida panas masuk.</p>
+  <h4>Poin bahasan</h4><p>Uji air/nitrogen bertahap.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tahan tekanan sesuai standar kode.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Cek torsi final. (2) Naikkan bertahap. (3) Cek sambungan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Uji nitrogen dingin menangkap 2 gasket belum rata aman. Latihan: guna uji dingin sebelum startup (kunci: tangkap bocor sebelum fluida panas).</p>
+  <h4>Batas Cakupan</h4><p>Kode pipa/bejana terkait.</p>
+  <h4>Keterkaitan</h4><p>Penjamin mutu. Sumber: Lenahan (2005), Bab 10.</p>
   </details>
-
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan eksekusi harian</h3></summary>
-
+  <summary><h3>D. Pre-Startup Safety Review (PSSR)</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan akhir lintas fungsi sebelum nyala.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eksekusi harian secara tepat dalam rangkaian mekanisme di balik eksekusi harian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil eksekusi harian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan eksekusi harian dalam mekanisme di balik eksekusi harian</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; kerangka kerja terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: eksekusi harian dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Unsur istilah yang menyusunnya (eksekusi harian) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik eksekusi harian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada eksekusi harian bertumpu pada pakem kelompok ini: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal eksekusi harian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik eksekusi harian diambil kasus yang memuat eksekusi harian, lalu eksekusi harian dikerjakan mengikuti pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data eksekusi harian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga eksekusi harian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik eksekusi harian. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang eksekusi harian") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam eksekusi harian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang eksekusi harian" sebagai bekal masuk; tanpa bekal itu, eksekusi harian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam eksekusi harian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan mekanisme di balik eksekusi harian dengan pakem tujuh pertanyaan Moubray menuntun analisis RCM; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada eksekusi harian, kekeliruan khas pembaca adalah tertukar antara eksekusi harian dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Tutup semua item K3 dan kesiapan operasi.</p>
+  <h4>Poin bahasan</h4><p>Pelindung poros, area bersih, blind lepas, operator siap.</p>
+  <h4>Definisi &amp; notasi</h4><p>Category A wajib 100% tuntas.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Walkdown bersama. (2) Pisahkan punch list. (3) Tanda tangan izin nyala.</p>
+  <h4>Contoh &amp; latihan</h4><p>Temuan 1 pelindung kopling selesai 15 mnt sebelum start. Latihan: syarat Category A PSSR (kunci: 100% selesai sebelum startup).</p>
+  <h4>Batas Cakupan</h4><p>K3 lengkap di rumpun K3.</p>
+  <h4>Keterkaitan</h4><p>Gerbang K3 terakhir. Sumber: Lenahan (2005), Bab 9 & 10.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam eksekusi harian</h3></summary>
-
+  <summary><h3>E. Punch List Pasca-TA</h3></summary>
+  <p><strong>Catatan:</strong> Pisahkan sisa kecil aman pasca startup.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eksekusi harian secara tepat dalam rangkaian mekanisme di balik eksekusi harian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil eksekusi harian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam eksekusi harian dalam mekanisme di balik eksekusi harian</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; kerangka kerja terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: eksekusi harian dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — kurva P-F memberi jendela deteksi sebelum gagal fungsional. Pembaca dikenalkan pada kosakata pokoknya — eksekusi harian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik eksekusi harian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada eksekusi harian bertumpu pada pakem kelompok ini: tujuh pertanyaan Moubray menuntun analisis RCM. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal eksekusi harian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik eksekusi harian diambil kasus yang memuat eksekusi harian, lalu eksekusi harian dikerjakan mengikuti pakem run-to-failure sah untuk mode tanpa konsekuensi serius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data eksekusi harian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga eksekusi harian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik eksekusi harian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan eksekusi harian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan eksekusi harian" sebagai bekal masuk; tanpa bekal itu, eksekusi harian kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik eksekusi harian untuk dipakai pada bab berikutnya, "Mekanisme di balik insiden umum di TA". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan mekanisme di balik eksekusi harian dengan pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Percepat startup tanpa melupakan sisa.</p>
+  <h4>Poin bahasan</h4><p>A (wajib sebelum nyala) vs B (aman pasca nyala, 30 hr).</p>
+  <h4>Definisi &amp; notasi</h4><p>Serahkan B ke planner rutin.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Pisah A dan B. (2) Masuk CMMS. (3) Lacak sampai nol.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pengecatan pipa ke List B menghemat 6 j tunggu startup. Latihan: beda List A dan B (kunci: A wajib pra-startup, B aman pasca-startup).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Transisi Bab 8. Sumber: Lenahan (2005), Bab 10.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 8: Mekanisme di balik insiden umum di TA</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Shutdown dan Turnaround Plant: Eksekusi Tanpa Panik" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui mekanisme insiden umum di TA langkah demi langkah; Bukti, data, dan contoh pendukung insiden umum di TA; Penerapan insiden umum di TA pada kasus nyata; Salah tafsir yang lazim mengenai insiden umum di TA. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik insiden umum di TA sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 8: Insiden Umum dan Pencegahan Risiko</h2></summary>
+<p><strong>Catatan:</strong> Pola kegagalan umum pengacau jadwal dan K3 TA.</p>
   <details>
-  <summary><h3>A. Mekanisme insiden umum di TA langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Scope Creep</h3></summary>
+  <p><strong>Catatan:</strong> Penambahan puluhan kerja kecil saat TA.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan insiden umum di TA secara tepat dalam rangkaian mekanisme di balik insiden umum di TA. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil insiden umum di TA dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme insiden umum di TA langkah demi langkah dalam mekanisme di balik insiden umum di TA</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; kerangka kerja terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti insiden umum di TA sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Unsur istilah yang menyusunnya (insiden umum di TA) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik insiden umum di TA umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur insiden umum di TA diringkas oleh pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi insiden umum di TA pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus insiden umum di TA dari awal sampai akhir: rumusan soal, penerapan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus pada insiden umum di TA, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data insiden umum di TA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang insiden umum di TA dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik insiden umum di TA. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung insiden umum di TA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, insiden umum di TA meletakkan bekal bagi seluruh rangkaian mekanisme di balik insiden umum di TA. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung insiden umum di TA", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem perawatan intrusif berlebih justru dapat memicu cacat baru; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil insiden umum di TA sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada insiden umum di TA rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik insiden umum di TA. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem RCM mulai dari fungsi, bukan dari komponen, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Kenali bahaya utama bengkak biaya.</p>
+  <h4>Poin bahasan</h4><p>Picu langka alat, perancah, dan pengawas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Target tambah non-discovery < 10%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tegakkan freeze. (2) Cek jalur kritis. (3) Tolak kosmetik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tambah 15% kerja sering naik durasi 25%. Latihan: istilah tambah lingkup tak terkendali (kunci: scope creep).</p>
+  <h4>Batas Cakupan</h4><p>Koreksi Bab 2B.</p>
+  <h4>Keterkaitan</h4><p>Insiden tersering. Sumber: Lenahan (2005), Bab 3.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung insiden umum di TA</h3></summary>
-
+  <summary><h3>B. Rework akibat Tergesa-gesa</h3></summary>
+  <p><strong>Catatan:</strong> Lupa mutu dasar saat mengejar jadwal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan insiden umum di TA secara tepat dalam rangkaian mekanisme di balik insiden umum di TA. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai insiden umum di TA — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam mekanisme di balik insiden umum di TA</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung insiden umum di TA pada subbab ini</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; kerangka kerja terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: insiden umum di TA dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Istilah penyusunnya — insiden umum di TA — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik insiden umum di TA. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada insiden umum di TA bertumpu pada pakem kelompok ini: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal insiden umum di TA dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik insiden umum di TA diambil kasus yang memuat insiden umum di TA, lalu insiden umum di TA dikerjakan mengikuti pakem run-to-failure sah untuk mode tanpa konsekuensi serius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data insiden umum di TA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga insiden umum di TA harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik insiden umum di TA. Ruang subbab sebelumnya ("Mekanisme insiden umum di TA langkah demi langkah") dan subbab berikutnya ("Penerapan insiden umum di TA pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme insiden umum di TA langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, insiden umum di TA kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan insiden umum di TA pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan mekanisme di balik insiden umum di TA dengan pakem perawatan intrusif berlebih justru dapat memicu cacat baru; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Jaga keseimbangan cepat dan teliti.</p>
+  <h4>Poin bahasan</h4><p>Gasket salah, kurang torsi, katup terbalik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rework startup jauh lebih mahal dari QA awal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Jangan lewati hold point. (2) Cek arah aliran. (3) Torsi terkalibrasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Katup terbalik menunda startup 18 jam penuh. Latihan: contoh rework mahal (kunci: katup terbalik/gasket salah).</p>
+  <h4>Batas Cakupan</h4><p>Koreksi Bab 7.</p>
+  <h4>Keterkaitan</h4><p>QA tak bisa ditawar. Sumber: Lenahan (2005), Bab 10.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan insiden umum di TA pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Kelelahan Shift Malam</h3></summary>
+  <p><strong>Catatan:</strong> Turun kewaspadaan pasca kerja >12 j beruntun.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan insiden umum di TA secara tepat dalam rangkaian mekanisme di balik insiden umum di TA. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok insiden umum di TA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan insiden umum di TA pada kasus nyata dalam mekanisme di balik insiden umum di TA</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; kerangka kerja terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah insiden umum di TA, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Pembaca dikenalkan pada kosakata pokoknya — insiden umum di TA — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik insiden umum di TA, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks insiden umum di TA.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada insiden umum di TA, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik insiden umum di TA yang memuat insiden umum di TA: diketahui dan ditanyakan ditulis lebih dulu, pakem run-to-failure sah untuk mode tanpa konsekuensi serius diterapkan pada insiden umum di TA baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada insiden umum di TA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada insiden umum di TA, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik insiden umum di TA. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung insiden umum di TA") dan subbab berikutnya ("Salah tafsir yang lazim mengenai insiden umum di TA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung insiden umum di TA" sebagai bekal masuk; tanpa bekal itu, insiden umum di TA kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai insiden umum di TA", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem perawatan intrusif berlebih justru dapat memicu cacat baru dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada insiden umum di TA ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (RCM mulai dari fungsi, bukan dari komponen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Tetapkan batas jam kerja aman.</p>
+  <h4>Poin bahasan</h4><p>Rotasi istirahat wajib & pengawas ekstra.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jam rawan dini hari 02.00-05.00.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Pantau jam/mgg. (2) Terang memadai. (3) Rotasi tugas berat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Salah katup sering terjadi akhir shift malam beruntun. Latihan: jam rawan kelelahan malam (kunci: ~02.00-05.00).</p>
+  <h4>Batas Cakupan</h4><p>Ergonomi K3 di rumpun K3.</p>
+  <h4>Keterkaitan</h4><p>Lindungi kru & aset. Sumber: Lenahan (2005), Bab 9.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai insiden umum di TA</h3></summary>
-
+  <summary><h3>D. Antrian Crane dan Izin Kerja</h3></summary>
+  <p><strong>Catatan:</strong> Ratusan kru menganggur tiap pagi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan insiden umum di TA secara tepat dalam rangkaian mekanisme di balik insiden umum di TA. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok insiden umum di TA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai insiden umum di TA dalam mekanisme di balik insiden umum di TA</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; kerangka kerja terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: insiden umum di TA dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Unsur istilah yang menyusunnya (insiden umum di TA) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik insiden umum di TA umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada insiden umum di TA bertumpu pada pakem kelompok ini: tujuh pertanyaan Moubray menuntun analisis RCM. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal insiden umum di TA dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik insiden umum di TA diambil kasus yang memuat insiden umum di TA, lalu insiden umum di TA dikerjakan mengikuti pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data insiden umum di TA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga insiden umum di TA harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik insiden umum di TA. Ruang subbab sebelumnya ("Penerapan insiden umum di TA pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam insiden umum di TA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan insiden umum di TA pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, insiden umum di TA kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam insiden umum di TA", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan mekanisme di balik insiden umum di TA dengan pakem perawatan intrusif berlebih justru dapat memicu cacat baru; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada insiden umum di TA, kekeliruan khas pembaca adalah tertukar antara insiden umum di TA dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Antisipasi titik macet sebelum T-0.</p>
+  <h4>Poin bahasan</h4><p>Jadwal crane sore; permit H-1.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ukur jam mulai kerja aktual pertama.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Cek area padat. (2) Start bertingkat. (3) Optimalkan crane.</p>
+  <h4>Contoh &amp; latihan</h4><p>Start bertahap pangkas antre pagi 50%. Latihan: 2 macet pagi tersering (kunci: izin kerja & crane).</p>
+  <h4>Batas Cakupan</h4><p>Koreksi Bab 4C & 5C.</p>
+  <h4>Keterkaitan</h4><p>Jaga Wrench Time. Sumber: Lenahan (2005), Bab 8.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam insiden umum di TA</h3></summary>
-
+  <summary><h3>E. Kontingensi Cuaca Buruk</h3></summary>
+  <p><strong>Catatan:</strong> Langkah cadangan hujan, petir, padam listrik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan insiden umum di TA secara tepat dalam rangkaian mekanisme di balik insiden umum di TA. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok insiden umum di TA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam insiden umum di TA dalam mekanisme di balik insiden umum di TA</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; kerangka kerja terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: insiden umum di TA dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — run-to-failure sah untuk mode tanpa konsekuensi serius. Istilah penyusunnya — insiden umum di TA — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik insiden umum di TA. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada insiden umum di TA bertumpu pada pakem kelompok ini: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal insiden umum di TA dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik insiden umum di TA diambil kasus yang memuat insiden umum di TA, lalu insiden umum di TA dikerjakan mengikuti pakem perawatan intrusif berlebih justru dapat memicu cacat baru sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data insiden umum di TA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga insiden umum di TA harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik insiden umum di TA dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai insiden umum di TA") dan subbab berikutnya ("Sintesis sementara mengenai insiden umum di TA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai insiden umum di TA" sebagai bekal masuk; tanpa bekal itu, insiden umum di TA kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai insiden umum di TA", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan mekanisme di balik insiden umum di TA dengan pakem RCM mulai dari fungsi, bukan dari komponen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Jaga keamanan dan jalur kritis.</p>
+  <h4>Poin bahasan</h4><p>Henti ketinggian saat angin/petir.</p>
+  <h4>Definisi &amp; notasi</h4><p>Siapkan tugas pengganti indoor ber-kit.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Pantau cuaca. (2) Aturan angin jelas. (3) Tutup aset terbuka.</p>
+  <h4>Contoh &amp; latihan</h4><p>Terpal siap cegah hujan masuk turbin terbuka. Latihan: aksi cepat saat hujan (kunci: tutup aset & pindah indoor).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 8.</p>
+  <h4>Keterkaitan</h4><p>Siap tak terduga. Sumber: Lenahan (2005), Bab 9.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai insiden umum di TA</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan insiden umum di TA secara tepat dalam rangkaian mekanisme di balik insiden umum di TA. Pada akhir subbab, pembaca sanggup membedakan insiden umum di TA dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik insiden umum di TA.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai insiden umum di TA dalam mekanisme di balik insiden umum di TA</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; dimensi hitung terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti insiden umum di TA sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Istilah penyusunnya — insiden umum di TA — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik insiden umum di TA. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur insiden umum di TA diringkas oleh pakem kelompok berikut: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi insiden umum di TA pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus insiden umum di TA dari awal sampai akhir: rumusan soal, penerapan pakem tujuh pertanyaan Moubray menuntun analisis RCM pada insiden umum di TA, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data insiden umum di TA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang insiden umum di TA dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik insiden umum di TA. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam insiden umum di TA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam insiden umum di TA" sebagai bekal masuk; tanpa bekal itu, insiden umum di TA kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik insiden umum di TA untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami eksekusi harian". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem run-to-failure sah untuk mode tanpa konsekuensi serius; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil insiden umum di TA sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 9: Perbandingan pendekatan dalam memahami eksekusi harian</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Shutdown dan Turnaround Plant: Eksekusi Tanpa Panik" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui besaran penentu dan hubungan dasar eksekusi harian; Bukti, data, dan contoh pendukung eksekusi harian; Penerapan eksekusi harian pada kasus nyata; Salah tafsir yang lazim mengenai eksekusi harian. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami eksekusi harian sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 9: Cost Control dan Earned Value</h2></summary>
+<p><strong>Catatan:</strong> Pantau anggaran harian agar tak meledak di akhir.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar eksekusi harian</h3></summary>
-
+  <summary><h3>A. Cost Breakdown Structure (CBS)</h3></summary>
+  <p><strong>Catatan:</strong> Bagi mekanik, perancah, crane, material, kontingensi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eksekusi harian secara tepat dalam rangkaian perbandingan pendekatan dalam memahami eksekusi harian. Pada akhir subbab, pembaca sanggup membedakan eksekusi harian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami eksekusi harian.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami eksekusi harian</li>
-    <li>Pokok hubungan dasar eksekusi harian pada subbab ini</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; kerangka kerja terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: eksekusi harian dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Istilah penyusunnya — eksekusi harian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami eksekusi harian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada eksekusi harian bertumpu pada pakem kelompok ini: tujuh pertanyaan Moubray menuntun analisis RCM. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal eksekusi harian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami eksekusi harian diambil kasus yang memuat eksekusi harian, lalu eksekusi harian dikerjakan mengikuti pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data eksekusi harian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga eksekusi harian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami eksekusi harian. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung eksekusi harian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, eksekusi harian meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami eksekusi harian. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung eksekusi harian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami eksekusi harian dengan pakem perawatan intrusif berlebih justru dapat memicu cacat baru; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada eksekusi harian, kekeliruan khas pembaca adalah tertukar antara eksekusi harian dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Lacak pos penyedot dana tercepat.</p>
+  <h4>Poin bahasan</h4><p>Pisahkan anggaran dasar vs kontingensi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kontingensi 10-20% terpisah dari kontrak.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Kode per paket. (2) Catat PO. (3) Update harian.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pos perancah +25% langsung terlihat minggu pertama. Latihan: alasan pisah kontingensi (kunci: cegah habis otomatis tanpa izin).</p>
+  <h4>Batas Cakupan</h4><p>Akuntansi penuh Buku 50.</p>
+  <h4>Keterkaitan</h4><p>Dasar biaya TA. Sumber: Lenahan (2005), Bab 9.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung eksekusi harian</h3></summary>
-
+  <summary><h3>B. Komitmen Biaya vs Faktur</h3></summary>
+  <p><strong>Catatan:</strong> Faktur akhir bulan terlambat untuk koreksi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eksekusi harian secara tepat dalam rangkaian perbandingan pendekatan dalam memahami eksekusi harian. Pada akhir subbab, pembaca sanggup membedakan eksekusi harian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami eksekusi harian.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami eksekusi harian</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung eksekusi harian pada subbab ini</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; kerangka kerja terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah eksekusi harian, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: run-to-failure sah untuk mode tanpa konsekuensi serius. Pembaca dikenalkan pada kosakata pokoknya — eksekusi harian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami eksekusi harian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks eksekusi harian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada eksekusi harian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami eksekusi harian yang memuat eksekusi harian: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional diterapkan pada eksekusi harian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada eksekusi harian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada eksekusi harian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami eksekusi harian. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar eksekusi harian") dan subbab berikutnya ("Penerapan eksekusi harian pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar eksekusi harian" sebagai bekal masuk; tanpa bekal itu, eksekusi harian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan eksekusi harian pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pantau biaya harian dari jam dan SI.</p>
+  <h4>Poin bahasan</h4><p>Accrued cost = kerja yang sudah berjalan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Harian = kontrak + SI + lembur aktual.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Rekap jam harian. (2) Tambah SI. (3) Banding plafon.</p>
+  <h4>Contoh &amp; latihan</h4><p>Stop lembur non-kritis dini sebelum anggaran jebol. Latihan: kelemahan hanya pantau faktur (kunci: terlambat koreksi).</p>
+  <h4>Batas Cakupan</h4><p>Disiplin real-time.</p>
+  <h4>Keterkaitan</h4><p>Prinsip Lenahan. Sumber: Lenahan (2005), Bab 9.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan eksekusi harian pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Earned Value (PV, EV, AC)</h3></summary>
+  <p><strong>Catatan:</strong> Gabungkan progres fisik dan biaya nyata.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eksekusi harian secara tepat dalam rangkaian perbandingan pendekatan dalam memahami eksekusi harian. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai eksekusi harian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan eksekusi harian pada kasus nyata dalam perbandingan pendekatan dalam memahami eksekusi harian</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; dimensi hitung terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti eksekusi harian sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Pembaca dikenalkan pada kosakata pokoknya — eksekusi harian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami eksekusi harian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur eksekusi harian diringkas oleh pakem kelompok berikut: perawatan intrusif berlebih justru dapat memicu cacat baru. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi eksekusi harian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus eksekusi harian dari awal sampai akhir: rumusan soal, penerapan pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional pada eksekusi harian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data eksekusi harian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang eksekusi harian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami eksekusi harian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung eksekusi harian") dan subbab berikutnya ("Salah tafsir yang lazim mengenai eksekusi harian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung eksekusi harian" sebagai bekal masuk; tanpa bekal itu, eksekusi harian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai eksekusi harian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem run-to-failure sah untuk mode tanpa konsekuensi serius; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil eksekusi harian sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada eksekusi harian rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami eksekusi harian. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem perawatan intrusif berlebih justru dapat memicu cacat baru, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Bedakan hemat dari belum kerja.</p>
+  <h4>Poin bahasan</h4><p>CPI = EV/AC; SPI = EV/PV.</p>
+  <h4>Definisi &amp; notasi</h4><p>>1 hemat/cepat; <1 boros/lambat.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) % fisik x BAC = EV. (2) Hitung CPI & SPI.</p>
+  <h4>Contoh &amp; latihan</h4><p>BAC 1 M, PV 500 jt, EV 450 jt, AC 500 jt -> SPI/CPI 0,90. Latihan: arti CPI = 1,10 (kunci: hemat 10%).</p>
+  <h4>Batas Cakupan</h4><p>EVM lengkap di Buku 50.</p>
+  <h4>Keterkaitan</h4><p>Diagnostik sehat TA. Sumber: Lenahan (2005), Bab 9.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai eksekusi harian</h3></summary>
-
+  <summary><h3>D. Estimate at Completion (EAC)</h3></summary>
+  <p><strong>Catatan:</strong> Prediksi total biaya akhir dari CPI.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eksekusi harian secara tepat dalam rangkaian perbandingan pendekatan dalam memahami eksekusi harian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil eksekusi harian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai eksekusi harian dalam perbandingan pendekatan dalam memahami eksekusi harian</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; kerangka kerja terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah eksekusi harian, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Unsur istilah yang menyusunnya (eksekusi harian) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami eksekusi harian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks eksekusi harian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada eksekusi harian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami eksekusi harian yang memuat eksekusi harian: diketahui dan ditanyakan ditulis lebih dulu, pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus diterapkan pada eksekusi harian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada eksekusi harian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada eksekusi harian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami eksekusi harian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan eksekusi harian pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang eksekusi harian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan eksekusi harian pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, eksekusi harian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang eksekusi harian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem tujuh pertanyaan Moubray menuntun analisis RCM dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada eksekusi harian ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Peringatan dini perlu dana tambahan.</p>
+  <h4>Poin bahasan</h4><p>EAC = BAC / CPI.</p>
+  <h4>Definisi &amp; notasi</h4><p>Hitung tiap akhir minggu TA.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Ambil CPI kini. (2) Bagi BAC/CPI. (3) Koreksi bila >BAC.</p>
+  <h4>Contoh &amp; latihan</h4><p>BAC 2 M, CPI 0,80 -> EAC = Rp 2,5 M. Latihan: BAC 1,2 M, CPI 0,96 (kunci: Rp 1,25 M).</p>
+  <h4>Batas Cakupan</h4><p>Prediksi sederhana.</p>
+  <h4>Keterkaitan</h4><p>Transparansi finansial. Sumber: Lenahan (2005), Bab 9.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang eksekusi harian</h3></summary>
-
+  <summary><h3>E. Rekonsiliasi dan Tutup Buku</h3></summary>
+  <p><strong>Catatan:</strong> Tutup SI dan retur material sisa.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eksekusi harian secara tepat dalam rangkaian perbandingan pendekatan dalam memahami eksekusi harian. Pada akhir subbab, pembaca sanggup membedakan eksekusi harian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami eksekusi harian.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang eksekusi harian dalam perbandingan pendekatan dalam memahami eksekusi harian</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; kerangka kerja terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah eksekusi harian, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Istilah penyusunnya — eksekusi harian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami eksekusi harian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks eksekusi harian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada eksekusi harian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami eksekusi harian yang memuat eksekusi harian: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional diterapkan pada eksekusi harian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada eksekusi harian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada eksekusi harian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami eksekusi harian. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai eksekusi harian") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan eksekusi harian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai eksekusi harian" sebagai bekal masuk; tanpa bekal itu, eksekusi harian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan eksekusi harian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem tujuh pertanyaan Moubray menuntun analisis RCM dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Laporan akhir akurat untuk TA berikut.</p>
+  <h4>Poin bahasan</h4><p>Banding anggaran vs realisasi per CBS.</p>
+  <h4>Definisi &amp; notasi</h4><p>Target tutup buku <= 60 hari pasca startup.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tutup PO. (2) Retur sisa. (3) Laporan per unit.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kredit retur Rp 150 jt langsung kurangi biaya bersih. Latihan: tenggat tutup buku (kunci: <= 60 hari).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 9.</p>
+  <h4>Keterkaitan</h4><p>Transisi penutupan. Sumber: Lenahan (2005), Bab 9.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan eksekusi harian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eksekusi harian secara tepat dalam rangkaian perbandingan pendekatan dalam memahami eksekusi harian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil eksekusi harian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan eksekusi harian dalam perbandingan pendekatan dalam memahami eksekusi harian</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; dimensi hitung terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: eksekusi harian dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — kurva P-F memberi jendela deteksi sebelum gagal fungsional. Pembaca dikenalkan pada kosakata pokoknya — eksekusi harian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami eksekusi harian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada eksekusi harian bertumpu pada pakem kelompok ini: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal eksekusi harian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami eksekusi harian diambil kasus yang memuat eksekusi harian, lalu eksekusi harian dikerjakan mengikuti pakem perawatan intrusif berlebih justru dapat memicu cacat baru sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data eksekusi harian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga eksekusi harian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami eksekusi harian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang eksekusi harian") dan subbab berikutnya ("Sintesis sementara mengenai eksekusi harian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang eksekusi harian" sebagai bekal masuk; tanpa bekal itu, eksekusi harian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai eksekusi harian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami eksekusi harian dengan pakem RCM mulai dari fungsi, bukan dari komponen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada eksekusi harian, kekeliruan khas pembaca adalah tertukar antara eksekusi harian dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai eksekusi harian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eksekusi harian secara tepat dalam rangkaian perbandingan pendekatan dalam memahami eksekusi harian. Pada akhir subbab, pembaca sanggup membedakan eksekusi harian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami eksekusi harian.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai eksekusi harian dalam perbandingan pendekatan dalam memahami eksekusi harian</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dimensi hitung terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah eksekusi harian, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Unsur istilah yang menyusunnya (eksekusi harian) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami eksekusi harian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tujuh pertanyaan Moubray menuntun analisis RCM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks eksekusi harian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada eksekusi harian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami eksekusi harian yang memuat eksekusi harian: diketahui dan ditanyakan ditulis lebih dulu, pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus diterapkan pada eksekusi harian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada eksekusi harian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada eksekusi harian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami eksekusi harian. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan eksekusi harian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan eksekusi harian" sebagai bekal masuk; tanpa bekal itu, eksekusi harian kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami eksekusi harian untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar cost control dan earned value sekilas". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 10: Pertanyaan terbuka seputar cost control dan earned value sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Shutdown dan Turnaround Plant: Eksekusi Tanpa Panik" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui mekanisme cost control dan earned value sekilas langkah demi langkah; Bukti, data, dan contoh pendukung cost control dan earned value sekilas; Salah tafsir yang lazim mengenai cost control dan earned value sekilas; Pertanyaan terbuka terkait cost control dan earned value sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar cost control dan earned value sekilas sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 10: Penutupan, Lessons Learned, dan Arsip</h2></summary>
+<p><strong>Catatan:</strong> Kunci pelajaran untuk TA berikutnya lebih baik.</p>
   <details>
-  <summary><h3>A. Mekanisme cost control dan earned value sekilas langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Demobilisasi Bersih dan Aman</h3></summary>
+  <p><strong>Catatan:</strong> Tarik perancah, alat berat, dan limbah.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cost control dan earned value sekilas secara tepat dalam rangkaian pertanyaan terbuka seputar cost control dan earned value sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cost control — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme cost control dalam pertanyaan terbuka seputar cost control dan earned value sekilas</li>
-    <li>Pokok earned value sekilas langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; kerangka kerja terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cost control dan earned value sekilas dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tujuh pertanyaan Moubray menuntun analisis RCM. Istilah penyusunnya — cost control; earned value sekilas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar cost control dan earned value sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cost control dan earned value sekilas bertumpu pada pakem kelompok ini: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cost control dan earned value sekilas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar cost control dan earned value sekilas diambil kasus yang memuat cost control, lalu cost control dan earned value sekilas dikerjakan mengikuti pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cost control dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cost control dan earned value sekilas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar cost control dan earned value sekilas dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung cost control dan earned value sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, cost control dan earned value sekilas meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar cost control dan earned value sekilas. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung cost control dan earned value sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar cost control dan earned value sekilas dengan pakem run-to-failure sah untuk mode tanpa konsekuensi serius; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada cost control dan earned value sekilas, kekeliruan khas pembaca adalah tertukar antara cost control dan earned value sekilas, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Kembalikan pabrik rapi aman.</p>
+  <h4>Poin bahasan</h4><p>Tutup izin, bersih laydown, cek barang vendor.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jangan tunda karena sewa terus jalan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Lepas utilitas. (2) Cek area. (3) Berita acara.</p>
+  <h4>Contoh &amp; latihan</h4><p>Cepat 2 hari hemat puluhan juta sewa. Latihan: dampak tunda demobilisasi (kunci: sewa alat terus jalan).</p>
+  <h4>Batas Cakupan</h4><p>Penutupan fisik.</p>
+  <h4>Keterkaitan</h4><p>Kesan profesional. Sumber: Lenahan (2005), Bab 12.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung cost control dan earned value sekilas</h3></summary>
-
+  <summary><h3>B. Rapat Lessons Learned</h3></summary>
+  <p><strong>Catatan:</strong> Kumpul tim selagi ingatan masih segar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cost control dan earned value sekilas secara tepat dalam rangkaian pertanyaan terbuka seputar cost control dan earned value sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cost control — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pertanyaan terbuka seputar cost control dan earned value sekilas</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung cost control pada subbab ini</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; dimensi hitung terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cost control dan earned value sekilas dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tujuh pertanyaan Moubray menuntun analisis RCM. Pembaca dikenalkan pada kosakata pokoknya — cost control; earned value sekilas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar cost control dan earned value sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cost control dan earned value sekilas bertumpu pada pakem kelompok ini: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cost control dan earned value sekilas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar cost control dan earned value sekilas diambil kasus yang memuat cost control, lalu cost control dan earned value sekilas dikerjakan mengikuti pakem run-to-failure sah untuk mode tanpa konsekuensi serius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cost control dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cost control dan earned value sekilas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar cost control dan earned value sekilas. Ruang subbab sebelumnya ("Mekanisme cost control dan earned value sekilas langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai cost control dan earned value sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme cost control dan earned value sekilas langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, cost control dan earned value sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai cost control dan earned value sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar cost control dan earned value sekilas dengan pakem perawatan intrusif berlebih justru dapat memicu cacat baru; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Catat sukses dan perbaikan.</p>
+  <h4>Poin bahasan</h4><p>Apa berhasil, meleset, aksi & pemilik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Fokus perbaiki proses bukan orang.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Survei awal. (2) 5 positif/5 perbaikan. (3) Pemilik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Catatan buka katup 2x estimasi selamatkan TA berikut. Latihan: waktu ideal rapat (kunci: 1-2 minggu pasca startup).</p>
+  <h4>Batas Cakupan</h4><p>Mirip Buku 26 Bab 8E.</p>
+  <h4>Keterkaitan</h4><p>Belajar organisasi. Sumber: Lenahan (2005), Bab 12.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai cost control dan earned value sekilas</h3></summary>
-
+  <summary><h3>C. Arsip Close-Out Report</h3></summary>
+  <p><strong>Catatan:</strong> Dokumen induk titik awal TA 2-4 th lagi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cost control dan earned value sekilas secara tepat dalam rangkaian pertanyaan terbuka seputar cost control dan earned value sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cost control — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai cost control dalam pertanyaan terbuka seputar cost control dan earned value sekilas</li>
-    <li>Pokok earned value sekilas pada subbab ini</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; dimensi hitung terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cost control dan earned value sekilas dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tujuh pertanyaan Moubray menuntun analisis RCM. Unsur istilah yang menyusunnya (cost control; earned value sekilas) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar cost control dan earned value sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cost control dan earned value sekilas bertumpu pada pakem kelompok ini: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cost control dan earned value sekilas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar cost control dan earned value sekilas diambil kasus yang memuat cost control, lalu cost control dan earned value sekilas dikerjakan mengikuti pakem RCM mulai dari fungsi, bukan dari komponen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cost control dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cost control dan earned value sekilas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar cost control dan earned value sekilas. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung cost control dan earned value sekilas") dan subbab berikutnya ("Pertanyaan terbuka terkait cost control dan earned value sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung cost control dan earned value sekilas" sebagai bekal masuk; tanpa bekal itu, cost control dan earned value sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait cost control dan earned value sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar cost control dan earned value sekilas dengan pakem run-to-failure sah untuk mode tanpa konsekuensi serius; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada cost control dan earned value sekilas, kekeliruan khas pembaca adalah tertukar antara cost control dan earned value sekilas, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Cegah mulai dari kertas kosong.</p>
+  <h4>Poin bahasan</h4><p>Worklist, jadwal aktual, biaya, vendor, foto.</p>
+  <h4>Definisi &amp; notasi</h4><p>Simpan di lokasi bersama terindeks.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Gabung laporan. (2) Lampir blind register. (3) Indeks.</p>
+  <h4>Contoh &amp; latihan</h4><p>Hemat 2 bulan perencanaan bagi TA Manager baru. Latihan: 3 isi utama close-out (kunci: jadwal aktual, biaya, lessons learned).</p>
+  <h4>Batas Cakupan</h4><p>Nilai jangka panjang.</p>
+  <h4>Keterkaitan</h4><p>Aset pengetahuan. Sumber: Lenahan (2005), Bab 12.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait cost control dan earned value sekilas</h3></summary>
-
+  <summary><h3>D. Serah Temuan ke Perawatan Rutin</h3></summary>
+  <p><strong>Catatan:</strong> Punch List B dan inspeksi ke CMMS.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cost control dan earned value sekilas secara tepat dalam rangkaian pertanyaan terbuka seputar cost control dan earned value sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cost control dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait cost control dalam pertanyaan terbuka seputar cost control dan earned value sekilas</li>
-    <li>Pokok earned value sekilas pada subbab ini</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; kerangka kerja terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cost control dan earned value sekilas, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Unsur istilah yang menyusunnya (cost control; earned value sekilas) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar cost control dan earned value sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cost control dan earned value sekilas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cost control dan earned value sekilas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar cost control dan earned value sekilas yang memuat cost control: diketahui dan ditanyakan ditulis lebih dulu, pakem perawatan intrusif berlebih justru dapat memicu cacat baru diterapkan pada cost control dan earned value sekilas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cost control diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cost control dan earned value sekilas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar cost control dan earned value sekilas. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai cost control dan earned value sekilas") dan subbab berikutnya ("Sejarah singkat pemahaman tentang cost control dan earned value sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai cost control dan earned value sekilas" sebagai bekal masuk; tanpa bekal itu, cost control dan earned value sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang cost control dan earned value sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Temuan dalam TA tidak terlupakan.</p>
+  <h4>Poin bahasan</h4><p>WO rutin, daftar TA berikut, update BOM.</p>
+  <h4>Definisi &amp; notasi</h4><p>Verifikasi masuk jadwal Buku 26.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Buat WO List B. (2) Tandai panjang. (3) Update riwayat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Catat elbow menipis memberi 2 th pesan tenang. Latihan: tujuan serah Punch List B (kunci: planner rutin/CMMS Buku 26).</p>
+  <h4>Batas Cakupan</h4><p>Balik ke Buku 26.</p>
+  <h4>Keterkaitan</h4><p>Menutup lingkaran. Sumber: Palmer (2019), Bab 11.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang cost control dan earned value sekilas</h3></summary>
-
+  <summary><h3>E. Evaluasi Empat Sasaran</h3></summary>
+  <p><strong>Catatan:</strong> Banding capaian vs target Bab 1D.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cost control dan earned value sekilas secara tepat dalam rangkaian pertanyaan terbuka seputar cost control dan earned value sekilas. Pada akhir subbab, pembaca sanggup membedakan cost control dari earned value sekilas dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar cost control dan earned value sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang cost control dalam pertanyaan terbuka seputar cost control dan earned value sekilas</li>
-    <li>Pokok earned value sekilas pada subbab ini</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; dimensi hitung terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cost control dan earned value sekilas dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tujuh pertanyaan Moubray menuntun analisis RCM. Unsur istilah yang menyusunnya (cost control; earned value sekilas) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar cost control dan earned value sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cost control dan earned value sekilas bertumpu pada pakem kelompok ini: RCM mulai dari fungsi, bukan dari komponen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cost control dan earned value sekilas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar cost control dan earned value sekilas diambil kasus yang memuat cost control, lalu cost control dan earned value sekilas dikerjakan mengikuti pakem run-to-failure sah untuk mode tanpa konsekuensi serius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cost control dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cost control dan earned value sekilas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar cost control dan earned value sekilas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait cost control dan earned value sekilas") dan subbab berikutnya ("Sintesis sementara mengenai cost control dan earned value sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait cost control dan earned value sekilas" sebagai bekal masuk; tanpa bekal itu, cost control dan earned value sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai cost control dan earned value sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar cost control dan earned value sekilas dengan pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Nilai objektif dan rayakan tim.</p>
+  <h4>Poin bahasan</h4><p>Safety, Quality, Schedule, Cost.</p>
+  <h4>Definisi &amp; notasi</h4><p>Skor lampu warna sederhana.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Rekonsiliasi angka. (2) Lapor direksi. (3) Apresiasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Apresiasi nol kecelakaan jaga semangat siklus berikut. Latihan: 4 sasaran evaluasi (kunci: Safety, Quality, Schedule, Cost).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 10.</p>
+  <h4>Keterkaitan</h4><p>Persiapan kasus Bab 11. Sumber: Lenahan (2005), Bab 1 & 12.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai cost control dan earned value sekilas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cost control dan earned value sekilas secara tepat dalam rangkaian pertanyaan terbuka seputar cost control dan earned value sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cost control — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai cost control dalam pertanyaan terbuka seputar cost control dan earned value sekilas</li>
-    <li>Pokok earned value sekilas pada subbab ini</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; kerangka kerja terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cost control dan earned value sekilas dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tujuh pertanyaan Moubray menuntun analisis RCM. Pembaca dikenalkan pada kosakata pokoknya — cost control; earned value sekilas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar cost control dan earned value sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cost control dan earned value sekilas bertumpu pada pakem kelompok ini: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cost control dan earned value sekilas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar cost control dan earned value sekilas diambil kasus yang memuat cost control, lalu cost control dan earned value sekilas dikerjakan mengikuti pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cost control dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cost control dan earned value sekilas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar cost control dan earned value sekilas. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang cost control dan earned value sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang cost control dan earned value sekilas" sebagai bekal masuk; tanpa bekal itu, cost control dan earned value sekilas kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar cost control dan earned value sekilas untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar turnaround (TA/STO): siklus perencanaan (scope definition". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar cost control dan earned value sekilas dengan pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 11: Pertanyaan terbuka seputar turnaround (TA/STO): siklus perencanaan (scope definition</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Shutdown dan Turnaround Plant: Eksekusi Tanpa Panik" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui pengertian turnaround (TA/STO): siklus perencanaan (scope definition dan kedudukannya dalam bab ini; Penerapan turnaround (TA/STO): siklus perencanaan (scope definition pada kasus nyata; Teknik pengukuran yang terkait dengan turnaround (TA/STO): siklus perencanaan (scope definition; Perbandingan dengan pendekatan lain dalam turnaround (TA/STO): siklus perencanaan (scope definition. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar turnaround (TA/STO): siklus perencanaan (scope definition sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 11: Studi Kasus Turnaround</h2></summary>
+<p><strong>Catatan:</strong> Kontras TA terencana tenang vs terburu-buru bengkak.</p>
   <details>
-  <summary><h3>A. Pengertian turnaround (TA/STO): siklus perencanaan (scope definition dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Kasus 1: TA 14 Hari Sukses</h3></summary>
+  <p><strong>Catatan:</strong> Disiplin freeze, pre-shutdown, dan PSSR.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan turnaround (TA/STO): siklus perencanaan (scope definition secara tepat dalam rangkaian pertanyaan terbuka seputar turnaround (TA/STO): siklus perencanaan (scope definition. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai turnaround (TA/STO): siklus perencanaan (scope definition — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian turnaround (TA/STO): siklus perencanaan (scope definition dalam pertanyaan terbuka seputar turnaround (TA/STO): siklus perencanaan (scope definition</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; kerangka kerja terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah turnaround (TA/STO): siklus perencanaan (scope definition, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Pembaca dikenalkan pada kosakata pokoknya — turnaround (TA/STO): siklus perencanaan (scope definition — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar turnaround (TA/STO): siklus perencanaan (scope definition, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks turnaround (TA/STO): siklus perencanaan (scope definition.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada turnaround (TA/STO): siklus perencanaan (scope definition, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar turnaround (TA/STO): siklus perencanaan (scope definition yang memuat turnaround (TA/STO): siklus perencanaan (scope definition: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional diterapkan pada turnaround (TA/STO): siklus perencanaan (scope definition baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada turnaround (TA/STO): siklus perencanaan (scope definition diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada turnaround (TA/STO): siklus perencanaan (scope definition, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar turnaround (TA/STO): siklus perencanaan (scope definition dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan turnaround (TA/STO): siklus perencanaan (scope definition pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, turnaround (TA/STO): siklus perencanaan (scope definition meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar turnaround (TA/STO): siklus perencanaan (scope definition. Ke depan, hasilnya diteruskan ke "Penerapan turnaround (TA/STO): siklus perencanaan (scope definition pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem perawatan intrusif berlebih justru dapat memicu cacat baru dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Lihat dampak perencanaan 6 bulan.</p>
+  <h4>Poin bahasan</h4><p>Freeze T-4 bln, 20% pre-shutdown, 100% kit H-14.</p>
+  <h4>Definisi &amp; notasi</h4><p>13,5 hari, nol LTI, CPI 1,04.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Kunci lingkup. (2) Pisah kapital. (3) Blind register.</p>
+  <h4>Contoh &amp; latihan</h4><p>Startup mulus tanpa bocor flange. Latihan: kunci hemat 0,5 hari (kunci: pre-shutdown & kit 100%).</p>
+  <h4>Batas Cakupan</h4><p>Praktik terbaik Lenahan.</p>
+  <h4>Keterkaitan</h4><p>Bukti nyata manfaat. Sumber: Lenahan (2005), Bab 13.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan turnaround (TA/STO): siklus perencanaan (scope definition pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Kasus 2: TA Molor 4 Hari</h3></summary>
+  <p><strong>Catatan:</strong> Lemah freeze dan tanpa inspeksi material.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan turnaround (TA/STO): siklus perencanaan (scope definition secara tepat dalam rangkaian pertanyaan terbuka seputar turnaround (TA/STO): siklus perencanaan (scope definition. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok turnaround (TA/STO): siklus perencanaan (scope definition tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan turnaround (TA/STO): siklus perencanaan (scope definition pada kasus nyata dalam pertanyaan terbuka seputar turnaround (TA/STO): siklus perencanaan (scope definition</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; dimensi hitung terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti turnaround (TA/STO): siklus perencanaan (scope definition sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Pembaca dikenalkan pada kosakata pokoknya — turnaround (TA/STO): siklus perencanaan (scope definition — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar turnaround (TA/STO): siklus perencanaan (scope definition, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur turnaround (TA/STO): siklus perencanaan (scope definition diringkas oleh pakem kelompok berikut: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi turnaround (TA/STO): siklus perencanaan (scope definition pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus turnaround (TA/STO): siklus perencanaan (scope definition dari awal sampai akhir: rumusan soal, penerapan pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional pada turnaround (TA/STO): siklus perencanaan (scope definition, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data turnaround (TA/STO): siklus perencanaan (scope definition yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang turnaround (TA/STO): siklus perencanaan (scope definition dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar turnaround (TA/STO): siklus perencanaan (scope definition. Ruang subbab sebelumnya ("Pengertian turnaround (TA/STO): siklus perencanaan (scope definition dan kedudukannya dalam bab ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan turnaround (TA/STO): siklus perencanaan (scope definition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian turnaround (TA/STO): siklus perencanaan (scope definition dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, turnaround (TA/STO): siklus perencanaan (scope definition kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan turnaround (TA/STO): siklus perencanaan (scope definition", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem perawatan intrusif berlebih justru dapat memicu cacat baru; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil turnaround (TA/STO): siklus perencanaan (scope definition sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada turnaround (TA/STO): siklus perencanaan (scope definition rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar turnaround (TA/STO): siklus perencanaan (scope definition. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Kenali pola bahaya sebelum krisis.</p>
+  <h4>Poin bahasan</h4><p>+25% kerja dadakan; gasket salah ukuran H+2.</p>
+  <h4>Definisi &amp; notasi</h4><p>Molor 4 hr (Rp 1,6 M) dan lembur +35%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Identifikasi 2 cacat utama. (2) Terapkan perbaikan wajib.</p>
+  <h4>Contoh &amp; latihan</h4><p>Gasket Rp 500 rb memicu rugi ratusan juta. Latihan: 2 penyebab gagal (kunci: scope creep & tak cek material).</p>
+  <h4>Batas Cakupan</h4><p>Kontras kasus 1.</p>
+  <h4>Keterkaitan</h4><p>Pengingat disiplin. Sumber: Lenahan (2005), Bab 13.</p>
   </details>
-
   <details>
-  <summary><h3>C. Teknik pengukuran yang terkait dengan turnaround (TA/STO): siklus perencanaan (scope definition</h3></summary>
-
+  <summary><h3>C. Dampak Finansial Selisih Kasus</h3></summary>
+  <p><strong>Catatan:</strong> Margin hilang vs biaya rencana ekstra.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan turnaround (TA/STO): siklus perencanaan (scope definition secara tepat dalam rangkaian pertanyaan terbuka seputar turnaround (TA/STO): siklus perencanaan (scope definition. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil turnaround (TA/STO): siklus perencanaan (scope definition dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan turnaround (TA/STO): siklus perencanaan (scope definition dalam pertanyaan terbuka seputar turnaround (TA/STO): siklus perencanaan (scope definition</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; dimensi hitung terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: turnaround (TA/STO): siklus perencanaan (scope definition dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tujuh pertanyaan Moubray menuntun analisis RCM. Unsur istilah yang menyusunnya (turnaround (TA/STO): siklus perencanaan (scope definition) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar turnaround (TA/STO): siklus perencanaan (scope definition umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada turnaround (TA/STO): siklus perencanaan (scope definition bertumpu pada pakem kelompok ini: perawatan intrusif berlebih justru dapat memicu cacat baru. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal turnaround (TA/STO): siklus perencanaan (scope definition dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar turnaround (TA/STO): siklus perencanaan (scope definition diambil kasus yang memuat turnaround (TA/STO): siklus perencanaan (scope definition, lalu turnaround (TA/STO): siklus perencanaan (scope definition dikerjakan mengikuti pakem run-to-failure sah untuk mode tanpa konsekuensi serius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data turnaround (TA/STO): siklus perencanaan (scope definition dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga turnaround (TA/STO): siklus perencanaan (scope definition harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar turnaround (TA/STO): siklus perencanaan (scope definition. Ruang subbab sebelumnya ("Penerapan turnaround (TA/STO): siklus perencanaan (scope definition pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam turnaround (TA/STO): siklus perencanaan (scope definition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan turnaround (TA/STO): siklus perencanaan (scope definition pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, turnaround (TA/STO): siklus perencanaan (scope definition kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam turnaround (TA/STO): siklus perencanaan (scope definition", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar turnaround (TA/STO): siklus perencanaan (scope definition dengan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada turnaround (TA/STO): siklus perencanaan (scope definition, kekeliruan khas pembaca adalah tertukar antara turnaround (TA/STO): siklus perencanaan (scope definition dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>ROI waktu perencanaan sangat tinggi.</p>
+  <h4>Poin bahasan</h4><p>4 hr x 400 jt = Rp 1,6 M vs biaya plan Rp 150 jt.</p>
+  <h4>Definisi &amp; notasi</h4><p>ROI perencanaan ekstra > 10x.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Banding biaya ekstra vs risiko molor. (2) Argumen manajemen.</p>
+  <h4>Contoh &amp; latihan</h4><p>Rp 1 perencanaan hemat Rp 5-10 telat startup. Latihan: rasio manfaat/biaya kasus (kunci: ~10,7x).</p>
+  <h4>Batas Cakupan</h4><p>Ekonomi Buku 17.</p>
+  <h4>Keterkaitan</h4><p>Bukti bisnis TA. Sumber: Lenahan (2005), Bab 1 & 9.</p>
   </details>
-
   <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam turnaround (TA/STO): siklus perencanaan (scope definition</h3></summary>
-
+  <summary><h3>D. Simulasi EVM Hari ke-7</h3></summary>
+  <p><strong>Catatan:</strong> CPI, SPI, EAC tengah pelaksanaan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan turnaround (TA/STO): siklus perencanaan (scope definition secara tepat dalam rangkaian pertanyaan terbuka seputar turnaround (TA/STO): siklus perencanaan (scope definition. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil turnaround (TA/STO): siklus perencanaan (scope definition dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam turnaround (TA/STO): siklus perencanaan (scope definition dalam pertanyaan terbuka seputar turnaround (TA/STO): siklus perencanaan (scope definition</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; kerangka kerja terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah turnaround (TA/STO): siklus perencanaan (scope definition, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Unsur istilah yang menyusunnya (turnaround (TA/STO): siklus perencanaan (scope definition) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar turnaround (TA/STO): siklus perencanaan (scope definition umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks turnaround (TA/STO): siklus perencanaan (scope definition.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada turnaround (TA/STO): siklus perencanaan (scope definition, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar turnaround (TA/STO): siklus perencanaan (scope definition yang memuat turnaround (TA/STO): siklus perencanaan (scope definition: diketahui dan ditanyakan ditulis lebih dulu, pakem RCM mulai dari fungsi, bukan dari komponen diterapkan pada turnaround (TA/STO): siklus perencanaan (scope definition baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada turnaround (TA/STO): siklus perencanaan (scope definition diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada turnaround (TA/STO): siklus perencanaan (scope definition, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar turnaround (TA/STO): siklus perencanaan (scope definition dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan turnaround (TA/STO): siklus perencanaan (scope definition") dan subbab berikutnya ("Sintesis sementara mengenai turnaround (TA/STO): siklus perencanaan (scope definition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan turnaround (TA/STO): siklus perencanaan (scope definition" sebagai bekal masuk; tanpa bekal itu, turnaround (TA/STO): siklus perencanaan (scope definition kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai turnaround (TA/STO): siklus perencanaan (scope definition", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Deteksi dini masalah biaya/jadwal.</p>
+  <h4>Poin bahasan</h4><p>BAC 1.000, PV 500, EV 450, AC 540 jt.</p>
+  <h4>Definisi &amp; notasi</h4><p>SPI 0,90; CPI 0,83; EAC ~Rp 1.205 jt.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Cek tren. (2) Pangkas lembur non-kritis. (3) Fokus kritis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Peringatan hari ke-7 beri waktu koreksi. Latihan: status SPI 0,90 CPI 0,83 (kunci: lambat & boros).</p>
+  <h4>Batas Cakupan</h4><p>Penerapan Bab 9C-D.</p>
+  <h4>Keterkaitan</h4><p>Kendali proyek. Sumber: Lenahan (2005), Bab 9.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai turnaround (TA/STO): siklus perencanaan (scope definition</h3></summary>
-
+  <summary><h3>E. Empat Pilar TA Tenang</h3></summary>
+  <p><strong>Catatan:</strong> Scope freeze, pre-shutdown, QA/blind, biaya harian.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan turnaround (TA/STO): siklus perencanaan (scope definition secara tepat dalam rangkaian pertanyaan terbuka seputar turnaround (TA/STO): siklus perencanaan (scope definition. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok turnaround (TA/STO): siklus perencanaan (scope definition tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai turnaround (TA/STO): siklus perencanaan (scope definition dalam pertanyaan terbuka seputar turnaround (TA/STO): siklus perencanaan (scope definition</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; kerangka kerja terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti turnaround (TA/STO): siklus perencanaan (scope definition sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Unsur istilah yang menyusunnya (turnaround (TA/STO): siklus perencanaan (scope definition) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar turnaround (TA/STO): siklus perencanaan (scope definition umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur turnaround (TA/STO): siklus perencanaan (scope definition diringkas oleh pakem kelompok berikut: perawatan intrusif berlebih justru dapat memicu cacat baru. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi turnaround (TA/STO): siklus perencanaan (scope definition pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus turnaround (TA/STO): siklus perencanaan (scope definition dari awal sampai akhir: rumusan soal, penerapan pakem run-to-failure sah untuk mode tanpa konsekuensi serius pada turnaround (TA/STO): siklus perencanaan (scope definition, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data turnaround (TA/STO): siklus perencanaan (scope definition yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang turnaround (TA/STO): siklus perencanaan (scope definition dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar turnaround (TA/STO): siklus perencanaan (scope definition dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam turnaround (TA/STO): siklus perencanaan (scope definition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam turnaround (TA/STO): siklus perencanaan (scope definition" sebagai bekal masuk; tanpa bekal itu, turnaround (TA/STO): siklus perencanaan (scope definition kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar turnaround (TA/STO): siklus perencanaan (scope definition untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil turnaround (TA/STO): siklus perencanaan (scope definition sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Inti seluruh studi kasus.</p>
+  <h4>Poin bahasan</h4><p>Tenang mengalahkan kerja keras panik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Hasil persiapan berbulan-bulan sebelumnya.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Mulai awal. (2) Tolak late add. (3) PSSR utuh.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pabrik tenang saat TA adalah buah disiplin persiapan. Latihan: 4 pilar TA tenang (kunci: freeze, pre-shutdown, QA/blind, biaya harian).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 11.</p>
+  <h4>Keterkaitan</h4><p>Persiapan latihan. Sumber: Lenahan (2005), Bab 13.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 12: Sejarah perkembangan pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Shutdown dan Turnaround Plant: Eksekusi Tanpa Panik" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui besaran penentu dan hubungan dasar turnaround (TA/STO): siklus perencanaan (scope definition; Mekanisme turnaround (TA/STO): siklus perencanaan (scope definition langkah demi langkah; Bukti, data, dan contoh pendukung turnaround (TA/STO): siklus perencanaan (scope definition; Penerapan turnaround (TA/STO): siklus perencanaan (scope definition pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 12: Latihan Evaluasi Turnaround</h2></summary>
+<p><strong>Catatan:</strong> Lima latihan kuantitatif mandiri Buku 28.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar turnaround (TA/STO): siklus perencanaan (scope definition</h3></summary>
-
+  <summary><h3>A. Latihan 1: Jalur Kritis dan Float</h3></summary>
+  <p><strong>Catatan:</strong> A(3)+B(6)+C(2), D(5) paralel B.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan turnaround (TA/STO): siklus perencanaan (scope definition secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai turnaround (TA/STO): siklus perencanaan (scope definition — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition</li>
-    <li>Pokok hubungan dasar turnaround (TA/STO): siklus perencanaan (scope definition pada subbab ini</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; kerangka kerja terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: turnaround (TA/STO): siklus perencanaan (scope definition dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — perawatan intrusif berlebih justru dapat memicu cacat baru. Istilah penyusunnya — turnaround (TA/STO): siklus perencanaan (scope definition — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada turnaround (TA/STO): siklus perencanaan (scope definition bertumpu pada pakem kelompok ini: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal turnaround (TA/STO): siklus perencanaan (scope definition dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition diambil kasus yang memuat turnaround (TA/STO): siklus perencanaan (scope definition, lalu turnaround (TA/STO): siklus perencanaan (scope definition dikerjakan mengikuti pakem tujuh pertanyaan Moubray menuntun analisis RCM sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data turnaround (TA/STO): siklus perencanaan (scope definition dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga turnaround (TA/STO): siklus perencanaan (scope definition harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition. Ruang subbab berikutnya ("Mekanisme turnaround (TA/STO): siklus perencanaan (scope definition langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, turnaround (TA/STO): siklus perencanaan (scope definition meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition. Ke depan, hasilnya diteruskan ke "Mekanisme turnaround (TA/STO): siklus perencanaan (scope definition langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition dengan pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada turnaround (TA/STO): siklus perencanaan (scope definition, kekeliruan khas pembaca adalah tertukar antara turnaround (TA/STO): siklus perencanaan (scope definition dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Kuasai CPM sederhana.</p>
+  <h4>Poin bahasan</h4><p>Kritis 11 hr; float D = 1 hr.</p>
+  <h4>Definisi &amp; notasi</h4><p>D molor 1 hr belum undur akhir.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Jumlah utama. (2) Banding paralel.</p>
+  <h4>Contoh &amp; latihan</h4><p>D molor 3 hr jadi 13 hr. Latihan: durasi bila D molor 3 hr (kunci: 13 hari).</p>
+  <h4>Batas Cakupan</h4><p>Menguji Bab 3A.</p>
+  <h4>Keterkaitan</h4><p>Dasar jadwal TA. Sumber: Lenahan (2005), Bab 6.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme turnaround (TA/STO): siklus perencanaan (scope definition langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Latihan 2: Scope Challenge & Kontingensi</h3></summary>
+  <p><strong>Catatan:</strong> 180 usulan, 36 ditunda; Rp 3 M, 15%.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan turnaround (TA/STO): siklus perencanaan (scope definition secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai turnaround (TA/STO): siklus perencanaan (scope definition — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme turnaround (TA/STO): siklus perencanaan (scope definition langkah demi langkah dalam sejarah perkembangan pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; dimensi hitung terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti turnaround (TA/STO): siklus perencanaan (scope definition sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: RCM mulai dari fungsi, bukan dari komponen. Pembaca dikenalkan pada kosakata pokoknya — turnaround (TA/STO): siklus perencanaan (scope definition — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur turnaround (TA/STO): siklus perencanaan (scope definition diringkas oleh pakem kelompok berikut: perawatan intrusif berlebih justru dapat memicu cacat baru. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi turnaround (TA/STO): siklus perencanaan (scope definition pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus turnaround (TA/STO): siklus perencanaan (scope definition dari awal sampai akhir: rumusan soal, penerapan pakem tujuh pertanyaan Moubray menuntun analisis RCM pada turnaround (TA/STO): siklus perencanaan (scope definition, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data turnaround (TA/STO): siklus perencanaan (scope definition yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang turnaround (TA/STO): siklus perencanaan (scope definition dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar turnaround (TA/STO): siklus perencanaan (scope definition") dan subbab berikutnya ("Bukti, data, dan contoh pendukung turnaround (TA/STO): siklus perencanaan (scope definition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar turnaround (TA/STO): siklus perencanaan (scope definition" sebagai bekal masuk; tanpa bekal itu, turnaround (TA/STO): siklus perencanaan (scope definition kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung turnaround (TA/STO): siklus perencanaan (scope definition", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil turnaround (TA/STO): siklus perencanaan (scope definition sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada turnaround (TA/STO): siklus perencanaan (scope definition rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem perawatan intrusif berlebih justru dapat memicu cacat baru, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Hitung persen pangkas & dana cadangan.</p>
+  <h4>Poin bahasan</h4><p>Pangkas 20%; cadangan Rp 450 jt.</p>
+  <h4>Definisi &amp; notasi</h4><p>Total anggaran Rp 3,45 M.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) 36/180. (2) 0,15 x 3 M.</p>
+  <h4>Contoh &amp; latihan</h4><p>Disiplin awal jaga stabilitas dana. Latihan: pangkas bila 54 ditunda (kunci: 30%).</p>
+  <h4>Batas Cakupan</h4><p>Menguji Bab 2A & 2D.</p>
+  <h4>Keterkaitan</h4><p>Disiplin awal. Sumber: Lenahan (2005), Bab 3.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung turnaround (TA/STO): siklus perencanaan (scope definition</h3></summary>
-
+  <summary><h3>C. Latihan 3: Jumlah Pengawas</h3></summary>
+  <p><strong>Catatan:</strong> 180 pekerja puncak, rasio 1:12.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan turnaround (TA/STO): siklus perencanaan (scope definition secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai turnaround (TA/STO): siklus perencanaan (scope definition — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung turnaround (TA/STO): siklus perencanaan (scope definition pada subbab ini</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; dimensi hitung terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah turnaround (TA/STO): siklus perencanaan (scope definition, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Unsur istilah yang menyusunnya (turnaround (TA/STO): siklus perencanaan (scope definition) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks turnaround (TA/STO): siklus perencanaan (scope definition.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada turnaround (TA/STO): siklus perencanaan (scope definition, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition yang memuat turnaround (TA/STO): siklus perencanaan (scope definition: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional diterapkan pada turnaround (TA/STO): siklus perencanaan (scope definition baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada turnaround (TA/STO): siklus perencanaan (scope definition diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada turnaround (TA/STO): siklus perencanaan (scope definition, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition. Ruang subbab sebelumnya ("Mekanisme turnaround (TA/STO): siklus perencanaan (scope definition langkah demi langkah") dan subbab berikutnya ("Penerapan turnaround (TA/STO): siklus perencanaan (scope definition pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme turnaround (TA/STO): siklus perencanaan (scope definition langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, turnaround (TA/STO): siklus perencanaan (scope definition kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan turnaround (TA/STO): siklus perencanaan (scope definition pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem RCM mulai dari fungsi, bukan dari komponen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Rencanakan pengawasan aman.</p>
+  <h4>Poin bahasan</h4><p>180 / 12 = 15 pengawas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rentang 12-18 (rasio 1:10-1:15).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Bagi total/rasio. (2) Cek shift malam.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tekan rework dan jaga K3. Latihan: 100 pekerja rasio 1:10 (kunci: 10 pengawas).</p>
+  <h4>Batas Cakupan</h4><p>Menguji Bab 1C.</p>
+  <h4>Keterkaitan</h4><p>Keamanan lapangan. Sumber: Lenahan (2005), Bab 7.</p>
   </details>
-
   <details>
-  <summary><h3>D. Penerapan turnaround (TA/STO): siklus perencanaan (scope definition pada kasus nyata</h3></summary>
-
+  <summary><h3>D. Latihan 4: EVM (CPI, SPI, EAC)</h3></summary>
+  <p><strong>Catatan:</strong> BAC 800, PV 400, EV 440, AC 400 jt.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan turnaround (TA/STO): siklus perencanaan (scope definition secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition. Pada akhir subbab, pembaca sanggup membedakan turnaround (TA/STO): siklus perencanaan (scope definition dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan turnaround (TA/STO): siklus perencanaan (scope definition pada kasus nyata dalam sejarah perkembangan pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; kerangka kerja terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: turnaround (TA/STO): siklus perencanaan (scope definition dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Unsur istilah yang menyusunnya (turnaround (TA/STO): siklus perencanaan (scope definition) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada turnaround (TA/STO): siklus perencanaan (scope definition bertumpu pada pakem kelompok ini: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal turnaround (TA/STO): siklus perencanaan (scope definition dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition diambil kasus yang memuat turnaround (TA/STO): siklus perencanaan (scope definition, lalu turnaround (TA/STO): siklus perencanaan (scope definition dikerjakan mengikuti pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data turnaround (TA/STO): siklus perencanaan (scope definition dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga turnaround (TA/STO): siklus perencanaan (scope definition harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung turnaround (TA/STO): siklus perencanaan (scope definition") dan subbab berikutnya ("Batas keabsahan dan kegagalan model turnaround (TA/STO): siklus perencanaan (scope definition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung turnaround (TA/STO): siklus perencanaan (scope definition" sebagai bekal masuk; tanpa bekal itu, turnaround (TA/STO): siklus perencanaan (scope definition kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model turnaround (TA/STO): siklus perencanaan (scope definition", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition dengan pakem tujuh pertanyaan Moubray menuntun analisis RCM; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada turnaround (TA/STO): siklus perencanaan (scope definition, kekeliruan khas pembaca adalah tertukar antara turnaround (TA/STO): siklus perencanaan (scope definition dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Nilai kesehatan TA.</p>
+  <h4>Poin bahasan</h4><p>SPI 1,10; CPI 1,10; EAC ~Rp 727 jt.</p>
+  <h4>Definisi &amp; notasi</h4><p>Cepat 10% dan hemat 10%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) EV/PV. (2) EV/AC. (3) BAC/CPI.</p>
+  <h4>Contoh &amp; latihan</h4><p>Proyek sehat dan efisien. Latihan: arti SPI = 1,10 (kunci: lebih cepat 10%).</p>
+  <h4>Batas Cakupan</h4><p>Menguji Bab 9C-D.</p>
+  <h4>Keterkaitan</h4><p>Kontrol harian. Sumber: Lenahan (2005), Bab 9.</p>
   </details>
-
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model turnaround (TA/STO): siklus perencanaan (scope definition</h3></summary>
-
+  <summary><h3>E. Latihan 5: Target Pre-Shutdown</h3></summary>
+  <p><strong>Catatan:</strong> Total 10.000 MH; pre-shutdown 2.200 MH.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan turnaround (TA/STO): siklus perencanaan (scope definition secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition. Pada akhir subbab, pembaca sanggup membedakan turnaround (TA/STO): siklus perencanaan (scope definition dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sejarah perkembangan pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition</li>
-    <li>Pokok kegagalan model turnaround (TA/STO): siklus perencanaan (scope definition pada subbab ini</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; dimensi hitung terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti turnaround (TA/STO): siklus perencanaan (scope definition sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Unsur istilah yang menyusunnya (turnaround (TA/STO): siklus perencanaan (scope definition) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur turnaround (TA/STO): siklus perencanaan (scope definition diringkas oleh pakem kelompok berikut: run-to-failure sah untuk mode tanpa konsekuensi serius. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi turnaround (TA/STO): siklus perencanaan (scope definition pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus turnaround (TA/STO): siklus perencanaan (scope definition dari awal sampai akhir: rumusan soal, penerapan pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding pada turnaround (TA/STO): siklus perencanaan (scope definition, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data turnaround (TA/STO): siklus perencanaan (scope definition yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang turnaround (TA/STO): siklus perencanaan (scope definition dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition. Ruang subbab sebelumnya ("Penerapan turnaround (TA/STO): siklus perencanaan (scope definition pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai turnaround (TA/STO): siklus perencanaan (scope definition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan turnaround (TA/STO): siklus perencanaan (scope definition pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, turnaround (TA/STO): siklus perencanaan (scope definition kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai turnaround (TA/STO): siklus perencanaan (scope definition", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem perawatan intrusif berlebih justru dapat memicu cacat baru; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil turnaround (TA/STO): siklus perencanaan (scope definition sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Nilai porsi pindah keluar henti.</p>
+  <h4>Poin bahasan</h4><p>2.200 / 10.000 = 22%.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ideal di rentang 15-25%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Bagi pre/total. (2) Banding target.</p>
+  <h4>Contoh &amp; latihan</h4><p>Perpendek durasi kritis TA. Latihan: bila hanya 1.000 MH (kunci: 10%, rendah).</p>
+  <h4>Batas Cakupan</h4><p>Menguji Bab 2C.</p>
+  <h4>Keterkaitan</h4><p>Menutup latihan. Sumber: Lenahan (2005), Bab 4.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Salah tafsir yang lazim mengenai turnaround (TA/STO): siklus perencanaan (scope definition</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan turnaround (TA/STO): siklus perencanaan (scope definition secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil turnaround (TA/STO): siklus perencanaan (scope definition dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai turnaround (TA/STO): siklus perencanaan (scope definition dalam sejarah perkembangan pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; kerangka kerja terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: turnaround (TA/STO): siklus perencanaan (scope definition dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — perawatan intrusif berlebih justru dapat memicu cacat baru. Istilah penyusunnya — turnaround (TA/STO): siklus perencanaan (scope definition — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada turnaround (TA/STO): siklus perencanaan (scope definition bertumpu pada pakem kelompok ini: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal turnaround (TA/STO): siklus perencanaan (scope definition dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition diambil kasus yang memuat turnaround (TA/STO): siklus perencanaan (scope definition, lalu turnaround (TA/STO): siklus perencanaan (scope definition dikerjakan mengikuti pakem run-to-failure sah untuk mode tanpa konsekuensi serius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data turnaround (TA/STO): siklus perencanaan (scope definition dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga turnaround (TA/STO): siklus perencanaan (scope definition harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model turnaround (TA/STO): siklus perencanaan (scope definition") dan subbab berikutnya ("Sintesis sementara mengenai turnaround (TA/STO): siklus perencanaan (scope definition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model turnaround (TA/STO): siklus perencanaan (scope definition" sebagai bekal masuk; tanpa bekal itu, turnaround (TA/STO): siklus perencanaan (scope definition kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai turnaround (TA/STO): siklus perencanaan (scope definition", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition dengan pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada turnaround (TA/STO): siklus perencanaan (scope definition, kekeliruan khas pembaca adalah tertukar antara turnaround (TA/STO): siklus perencanaan (scope definition dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai turnaround (TA/STO): siklus perencanaan (scope definition</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan turnaround (TA/STO): siklus perencanaan (scope definition secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok turnaround (TA/STO): siklus perencanaan (scope definition tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai turnaround (TA/STO): siklus perencanaan (scope definition dalam sejarah perkembangan pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition</li>
-    <li>Kerangka: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; dimensi hitung terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah turnaround (TA/STO): siklus perencanaan (scope definition, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Unsur istilah yang menyusunnya (turnaround (TA/STO): siklus perencanaan (scope definition) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tujuh pertanyaan Moubray menuntun analisis RCM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks turnaround (TA/STO): siklus perencanaan (scope definition.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada turnaround (TA/STO): siklus perencanaan (scope definition, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition yang memuat turnaround (TA/STO): siklus perencanaan (scope definition: diketahui dan ditanyakan ditulis lebih dulu, pakem RCM mulai dari fungsi, bukan dari komponen diterapkan pada turnaround (TA/STO): siklus perencanaan (scope definition baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada turnaround (TA/STO): siklus perencanaan (scope definition diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada turnaround (TA/STO): siklus perencanaan (scope definition, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai turnaround (TA/STO): siklus perencanaan (scope definition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai turnaround (TA/STO): siklus perencanaan (scope definition" sebagai bekal masuk; tanpa bekal itu, turnaround (TA/STO): siklus perencanaan (scope definition kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang insiden umum di TA". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 13: Salah tafsir yang lazim tentang insiden umum di TA</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Shutdown dan Turnaround Plant: Eksekusi Tanpa Panik" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui mekanisme insiden umum di TA langkah demi langkah; Bukti, data, dan contoh pendukung insiden umum di TA; Batas keabsahan dan kegagalan model insiden umum di TA; Pertanyaan terbuka terkait insiden umum di TA. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang insiden umum di TA sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 13: Komunikasi Stakeholder</h2></summary>
+<p><strong>Catatan:</strong> Selaraskan manajemen, produksi, vendor, dan operasi.</p>
   <details>
-  <summary><h3>A. Mekanisme insiden umum di TA langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Ekspektasi Pelanggan & Penjualan</h3></summary>
+  <p><strong>Catatan:</strong> Komunikasi T-0 dan stok penyangga.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan insiden umum di TA secara tepat dalam rangkaian salah tafsir yang lazim tentang insiden umum di TA. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil insiden umum di TA dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme insiden umum di TA langkah demi langkah dalam salah tafsir yang lazim tentang insiden umum di TA</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; dimensi hitung terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti insiden umum di TA sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Pembaca dikenalkan pada kosakata pokoknya — insiden umum di TA — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang insiden umum di TA, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur insiden umum di TA diringkas oleh pakem kelompok berikut: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi insiden umum di TA pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus insiden umum di TA dari awal sampai akhir: rumusan soal, penerapan pakem RCM mulai dari fungsi, bukan dari komponen pada insiden umum di TA, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data insiden umum di TA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang insiden umum di TA dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang insiden umum di TA. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung insiden umum di TA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, insiden umum di TA meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang insiden umum di TA. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung insiden umum di TA", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil insiden umum di TA sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada insiden umum di TA rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang insiden umum di TA. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Hindari kejutan pasokan.</p>
+  <h4>Poin bahasan</h4><p>Notifikasi sejak T-6 bulan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tingkatkan stok sebelum henti.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Lapor awal. (2) Update tonggak. (3) Info bila geser.</p>
+  <h4>Contoh &amp; latihan</h4><p>Stok penyangga lindungi pasokan 2 mgg. Latihan: waktu notifikasi penjualan (kunci: ~T-6 bulan).</p>
+  <h4>Batas Cakupan</h4><p>Rantai pasok di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Kepercayaan bisnis. Sumber: Lenahan (2005), Bab 10.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung insiden umum di TA</h3></summary>
-
+  <summary><h3>B. Persiapan Handover Operasi</h3></summary>
+  <p><strong>Catatan:</strong> Pengosongan, purge, uji gas, pasang blind.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan insiden umum di TA secara tepat dalam rangkaian salah tafsir yang lazim tentang insiden umum di TA. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai insiden umum di TA — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam salah tafsir yang lazim tentang insiden umum di TA</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung insiden umum di TA pada subbab ini</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; dimensi hitung terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: insiden umum di TA dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — perawatan intrusif berlebih justru dapat memicu cacat baru. Pembaca dikenalkan pada kosakata pokoknya — insiden umum di TA — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang insiden umum di TA, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada insiden umum di TA bertumpu pada pakem kelompok ini: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal insiden umum di TA dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang insiden umum di TA diambil kasus yang memuat insiden umum di TA, lalu insiden umum di TA dikerjakan mengikuti pakem tujuh pertanyaan Moubray menuntun analisis RCM sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data insiden umum di TA dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga insiden umum di TA harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang insiden umum di TA. Ruang subbab sebelumnya ("Mekanisme insiden umum di TA langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model insiden umum di TA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme insiden umum di TA langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, insiden umum di TA kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model insiden umum di TA", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang insiden umum di TA dengan pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Handover aman tepat T-0.</p>
+  <h4>Poin bahasan</h4><p>Uji gas bebas sebelum izin masuk.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pantau suhu pendinginan real-time.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Latih prosedur. (2) Pantau dingin. (3) Tandai siap.</p>
+  <h4>Contoh &amp; latihan</h4><p>Unit bersih bikin buka manhole hari ke-2 lancar. Latihan: risiko serah sebelum bebas gas (kunci: bahaya K3 fatal).</p>
+  <h4>Batas Cakupan</h4><p>Ruang terbatas di K3.</p>
+  <h4>Keterkaitan</h4><p>Kunci hari pertama. Sumber: Lenahan (2005), Bab 4.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model insiden umum di TA</h3></summary>
-
+  <summary><h3>C. Kick-Off Meeting TA</h3></summary>
+  <p><strong>Catatan:</strong> Satukan tim dan vendor di T-1 bulan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan insiden umum di TA secara tepat dalam rangkaian salah tafsir yang lazim tentang insiden umum di TA. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok insiden umum di TA tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang insiden umum di TA</li>
-    <li>Pokok kegagalan model insiden umum di TA pada subbab ini</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; dimensi hitung terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah insiden umum di TA, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Unsur istilah yang menyusunnya (insiden umum di TA) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang insiden umum di TA umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks insiden umum di TA.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada insiden umum di TA, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang insiden umum di TA yang memuat insiden umum di TA: diketahui dan ditanyakan ditulis lebih dulu, pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding diterapkan pada insiden umum di TA baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada insiden umum di TA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada insiden umum di TA, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang insiden umum di TA. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung insiden umum di TA") dan subbab berikutnya ("Pertanyaan terbuka terkait insiden umum di TA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung insiden umum di TA" sebagai bekal masuk; tanpa bekal itu, insiden umum di TA kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait insiden umum di TA", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem perawatan intrusif berlebih justru dapat memicu cacat baru dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Satu visi K3, jadwal, komando.</p>
+  <h4>Poin bahasan</h4><p>Agenda 60-90 menit terfokus.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bagikan buku saku panduan TA.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Undang pengawas vendor. (2) Bagi buku saku. (3) Tanya jawab.</p>
+  <h4>Contoh &amp; latihan</h4><p>Samakan bahasa sebelum ratusan pekerja datang. Latihan: dokumen ringkas kick-off (kunci: buku saku TA).</p>
+  <h4>Batas Cakupan</h4><p>Komunikasi proyek.</p>
+  <h4>Keterkaitan</h4><p>Semangat satu tim. Sumber: Lenahan (2005), Bab 7.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait insiden umum di TA</h3></summary>
-
+  <summary><h3>D. Informasi Darurat Saat TA</h3></summary>
+  <p><strong>Catatan:</strong> Jalur telepon, titik kumpul, satu juru bicara.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan insiden umum di TA secara tepat dalam rangkaian salah tafsir yang lazim tentang insiden umum di TA. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai insiden umum di TA — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait insiden umum di TA dalam salah tafsir yang lazim tentang insiden umum di TA</li>
-    <li>Kerangka: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; kerangka kerja terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah insiden umum di TA, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: run-to-failure sah untuk mode tanpa konsekuensi serius. Unsur istilah yang menyusunnya (insiden umum di TA) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang insiden umum di TA umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tujuh pertanyaan Moubray menuntun analisis RCM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks insiden umum di TA.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada insiden umum di TA, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang insiden umum di TA yang memuat insiden umum di TA: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional diterapkan pada insiden umum di TA baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada insiden umum di TA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada insiden umum di TA, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang insiden umum di TA. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model insiden umum di TA") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan insiden umum di TA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model insiden umum di TA" sebagai bekal masuk; tanpa bekal itu, insiden umum di TA kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan insiden umum di TA", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Cegah panik dan simpang siur.</p>
+  <h4>Poin bahasan</h4><p>Simulasi singkat sebelum T-0.</p>
+  <h4>Definisi &amp; notasi</h4><p>Satu pintu informasi resmi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tempel nomor darurat. (2) Tunjuk medis. (3) 1 juru bicara.</p>
+  <h4>Contoh &amp; latihan</h4><p>Cegah berita keliru saat tangani insiden. Latihan: guna satu juru bicara (kunci: cegah simpang siur).</p>
+  <h4>Batas Cakupan</h4><p>Tanggap darurat di K3.</p>
+  <h4>Keterkaitan</h4><p>Kesiapan krisis. Sumber: Lenahan (2005), Bab 9.</p>
   </details>
-
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan insiden umum di TA</h3></summary>
-
+  <summary><h3>E. Apresiasi dan Penutupan</h3></summary>
+  <p><strong>Catatan:</strong> Akui kerja aman seluruh pihak.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan insiden umum di TA secara tepat dalam rangkaian salah tafsir yang lazim tentang insiden umum di TA. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai insiden umum di TA — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan insiden umum di TA dalam salah tafsir yang lazim tentang insiden umum di TA</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; kerangka kerja terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti insiden umum di TA sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Unsur istilah yang menyusunnya (insiden umum di TA) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang insiden umum di TA umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur insiden umum di TA diringkas oleh pakem kelompok berikut: tujuh pertanyaan Moubray menuntun analisis RCM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi insiden umum di TA pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus insiden umum di TA dari awal sampai akhir: rumusan soal, penerapan pakem run-to-failure sah untuk mode tanpa konsekuensi serius pada insiden umum di TA, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data insiden umum di TA yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang insiden umum di TA dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang insiden umum di TA. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait insiden umum di TA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait insiden umum di TA" sebagai bekal masuk; tanpa bekal itu, insiden umum di TA kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang insiden umum di TA untuk dipakai pada bab berikutnya, "Mekanisme di balik turnaround (TA/STO): siklus perencanaan (scope definition". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem perawatan intrusif berlebih justru dapat memicu cacat baru; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil insiden umum di TA sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada insiden umum di TA rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang insiden umum di TA. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tujuh pertanyaan Moubray menuntun analisis RCM, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Bangun motivasi siklus mendatang.</p>
+  <h4>Poin bahasan</h4><p>Pengumuman nol kecelakaan + sertifikat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Libatkan pekerja kontraktor.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Sampaikan angka. (2) Terima kasih langsung. (3) Foto tim.</p>
+  <h4>Contoh &amp; latihan</h4><p>Apresiasi nyata perkuat budaya K3. Latihan: momen terbaik apresiasi (kunci: segera pasca startup sukses).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 13.</p>
+  <h4>Keterkaitan</h4><p>Budaya tim kuat. Sumber: Lenahan (2005), Bab 12.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 14: Mekanisme di balik turnaround (TA/STO): siklus perencanaan (scope definition</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Shutdown dan Turnaround Plant: Eksekusi Tanpa Panik" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui besaran penentu dan hubungan dasar turnaround (TA/STO): siklus perencanaan (scope definition; Mekanisme turnaround (TA/STO): siklus perencanaan (scope definition langkah demi langkah; Bukti, data, dan contoh pendukung turnaround (TA/STO): siklus perencanaan (scope definition; Pertanyaan terbuka terkait turnaround (TA/STO): siklus perencanaan (scope definition. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik turnaround (TA/STO): siklus perencanaan (scope definition sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 14: Strategi TA Multi-Unit</h2></summary>
+<p><strong>Catatan:</strong> Mengatur dua atau lebih unit berhenti bersamaan.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar turnaround (TA/STO): siklus perencanaan (scope definition</h3></summary>
-
+  <summary><h3>A. Staggered vs Full Plant</h3></summary>
+  <p><strong>Catatan:</strong> Bertahap vs serentak total.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan turnaround (TA/STO): siklus perencanaan (scope definition secara tepat dalam rangkaian mekanisme di balik turnaround (TA/STO): siklus perencanaan (scope definition. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok turnaround (TA/STO): siklus perencanaan (scope definition tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam mekanisme di balik turnaround (TA/STO): siklus perencanaan (scope definition</li>
-    <li>Pokok hubungan dasar turnaround (TA/STO): siklus perencanaan (scope definition pada subbab ini</li>
-    <li>Kerangka: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; kerangka kerja terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti turnaround (TA/STO): siklus perencanaan (scope definition sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: RCM mulai dari fungsi, bukan dari komponen. Istilah penyusunnya — turnaround (TA/STO): siklus perencanaan (scope definition — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik turnaround (TA/STO): siklus perencanaan (scope definition. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur turnaround (TA/STO): siklus perencanaan (scope definition diringkas oleh pakem kelompok berikut: tujuh pertanyaan Moubray menuntun analisis RCM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi turnaround (TA/STO): siklus perencanaan (scope definition pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus turnaround (TA/STO): siklus perencanaan (scope definition dari awal sampai akhir: rumusan soal, penerapan pakem perawatan intrusif berlebih justru dapat memicu cacat baru pada turnaround (TA/STO): siklus perencanaan (scope definition, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data turnaround (TA/STO): siklus perencanaan (scope definition yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang turnaround (TA/STO): siklus perencanaan (scope definition dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik turnaround (TA/STO): siklus perencanaan (scope definition dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme turnaround (TA/STO): siklus perencanaan (scope definition langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, turnaround (TA/STO): siklus perencanaan (scope definition meletakkan bekal bagi seluruh rangkaian mekanisme di balik turnaround (TA/STO): siklus perencanaan (scope definition. Ke depan, hasilnya diteruskan ke "Mekanisme turnaround (TA/STO): siklus perencanaan (scope definition langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil turnaround (TA/STO): siklus perencanaan (scope definition sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada turnaround (TA/STO): siklus perencanaan (scope definition rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik turnaround (TA/STO): siklus perencanaan (scope definition. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tujuh pertanyaan Moubray menuntun analisis RCM, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pilih hemat downtime dan tenaga.</p>
+  <h4>Poin bahasan</h4><p>Staggered (tenaga rata) vs Full (durasi pendek).</p>
+  <h4>Definisi &amp; notasi</h4><p>Cek ketergantungan utilitas bersama.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Hitung margin hilang. (2) Cek boiler/uap. (3) Pilih opsi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Full cocok bila satu boiler tanpa cadangan. Latihan: unggul staggered (kunci: puncak tenaga lebih rendah).</p>
+  <h4>Batas Cakupan</h4><p>Optimasi pabrik.</p>
+  <h4>Keterkaitan</h4><p>Keputusan TA Manager. Sumber: Lenahan (2005), Bab 2.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme turnaround (TA/STO): siklus perencanaan (scope definition langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Utilitas Bersama dan Isolasi Ganda</h3></summary>
+  <p><strong>Catatan:</strong> Unit aktif tetap aman di samping TA.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan turnaround (TA/STO): siklus perencanaan (scope definition secara tepat dalam rangkaian mekanisme di balik turnaround (TA/STO): siklus perencanaan (scope definition. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok turnaround (TA/STO): siklus perencanaan (scope definition tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme turnaround (TA/STO): siklus perencanaan (scope definition langkah demi langkah dalam mekanisme di balik turnaround (TA/STO): siklus perencanaan (scope definition</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; dimensi hitung terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah turnaround (TA/STO): siklus perencanaan (scope definition, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Unsur istilah yang menyusunnya (turnaround (TA/STO): siklus perencanaan (scope definition) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik turnaround (TA/STO): siklus perencanaan (scope definition umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks turnaround (TA/STO): siklus perencanaan (scope definition.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada turnaround (TA/STO): siklus perencanaan (scope definition, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik turnaround (TA/STO): siklus perencanaan (scope definition yang memuat turnaround (TA/STO): siklus perencanaan (scope definition: diketahui dan ditanyakan ditulis lebih dulu, pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus diterapkan pada turnaround (TA/STO): siklus perencanaan (scope definition baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada turnaround (TA/STO): siklus perencanaan (scope definition diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada turnaround (TA/STO): siklus perencanaan (scope definition, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik turnaround (TA/STO): siklus perencanaan (scope definition dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar turnaround (TA/STO): siklus perencanaan (scope definition") dan subbab berikutnya ("Bukti, data, dan contoh pendukung turnaround (TA/STO): siklus perencanaan (scope definition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar turnaround (TA/STO): siklus perencanaan (scope definition" sebagai bekal masuk; tanpa bekal itu, turnaround (TA/STO): siklus perencanaan (scope definition kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung turnaround (TA/STO): siklus perencanaan (scope definition", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem perawatan intrusif berlebih justru dapat memicu cacat baru dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada turnaround (TA/STO): siklus perencanaan (scope definition ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (RCM mulai dari fungsi, bukan dari komponen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Hindari padam unit tetangga.</p>
+  <h4>Poin bahasan</h4><p>Double block & bleed atau blind batas unit.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tinjau operasi kedua unit.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tandai batas. (2) Barikade fisik. (3) Cek sisa utilitas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Isolasi ganda lindungi kru di area bertekanan. Latihan: batas isolasi teraman (kunci: blind/double block and bleed).</p>
+  <h4>Batas Cakupan</h4><p>K3 proses lanjut.</p>
+  <h4>Keterkaitan</h4><p>Cegah insiden lintas unit. Sumber: Lenahan (2005), Bab 4.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung turnaround (TA/STO): siklus perencanaan (scope definition</h3></summary>
-
+  <summary><h3>C. Berbagi Sumber Daya Langka</h3></summary>
+  <p><strong>Catatan:</strong> Prioritas crane, NDT, rigger lintas unit.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan turnaround (TA/STO): siklus perencanaan (scope definition secara tepat dalam rangkaian mekanisme di balik turnaround (TA/STO): siklus perencanaan (scope definition. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil turnaround (TA/STO): siklus perencanaan (scope definition dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam mekanisme di balik turnaround (TA/STO): siklus perencanaan (scope definition</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung turnaround (TA/STO): siklus perencanaan (scope definition pada subbab ini</li>
-    <li>Kerangka: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; dimensi hitung terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti turnaround (TA/STO): siklus perencanaan (scope definition sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Istilah penyusunnya — turnaround (TA/STO): siklus perencanaan (scope definition — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik turnaround (TA/STO): siklus perencanaan (scope definition. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur turnaround (TA/STO): siklus perencanaan (scope definition diringkas oleh pakem kelompok berikut: perawatan intrusif berlebih justru dapat memicu cacat baru. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi turnaround (TA/STO): siklus perencanaan (scope definition pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus turnaround (TA/STO): siklus perencanaan (scope definition dari awal sampai akhir: rumusan soal, penerapan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus pada turnaround (TA/STO): siklus perencanaan (scope definition, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data turnaround (TA/STO): siklus perencanaan (scope definition yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang turnaround (TA/STO): siklus perencanaan (scope definition dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik turnaround (TA/STO): siklus perencanaan (scope definition. Ruang subbab sebelumnya ("Mekanisme turnaround (TA/STO): siklus perencanaan (scope definition langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait turnaround (TA/STO): siklus perencanaan (scope definition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme turnaround (TA/STO): siklus perencanaan (scope definition langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, turnaround (TA/STO): siklus perencanaan (scope definition kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait turnaround (TA/STO): siklus perencanaan (scope definition", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil turnaround (TA/STO): siklus perencanaan (scope definition sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Cegah konflik antar area.</p>
+  <h4>Poin bahasan</h4><p>Satu koordinator pusat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Prioritas ke jalur kritis tertinggi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Daftar kebutuhan. (2) Rapat harian. (3) Cadangan sewa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Akhiri sembunyikan alat uji di unit masing-masing. Latihan: penentu prioritas crane (kunci: jalur kritis terpanjang).</p>
+  <h4>Batas Cakupan</h4><p>Keseimbangan alat.</p>
+  <h4>Keterkaitan</h4><p>Lancar multi-unit. Sumber: Lenahan (2005), Bab 8.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait turnaround (TA/STO): siklus perencanaan (scope definition</h3></summary>
-
+  <summary><h3>D. Pelaporan Hierarkis Multi-Unit</h3></summary>
+  <p><strong>Catatan:</strong> Ringkas per unit jadi satu dashboard.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan turnaround (TA/STO): siklus perencanaan (scope definition secara tepat dalam rangkaian mekanisme di balik turnaround (TA/STO): siklus perencanaan (scope definition. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai turnaround (TA/STO): siklus perencanaan (scope definition — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait turnaround (TA/STO): siklus perencanaan (scope definition dalam mekanisme di balik turnaround (TA/STO): siklus perencanaan (scope definition</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; dimensi hitung terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah turnaround (TA/STO): siklus perencanaan (scope definition, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Unsur istilah yang menyusunnya (turnaround (TA/STO): siklus perencanaan (scope definition) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik turnaround (TA/STO): siklus perencanaan (scope definition umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks turnaround (TA/STO): siklus perencanaan (scope definition.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada turnaround (TA/STO): siklus perencanaan (scope definition, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik turnaround (TA/STO): siklus perencanaan (scope definition yang memuat turnaround (TA/STO): siklus perencanaan (scope definition: diketahui dan ditanyakan ditulis lebih dulu, pakem run-to-failure sah untuk mode tanpa konsekuensi serius diterapkan pada turnaround (TA/STO): siklus perencanaan (scope definition baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada turnaround (TA/STO): siklus perencanaan (scope definition diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada turnaround (TA/STO): siklus perencanaan (scope definition, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik turnaround (TA/STO): siklus perencanaan (scope definition. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung turnaround (TA/STO): siklus perencanaan (scope definition") dan subbab berikutnya ("Sejarah singkat pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung turnaround (TA/STO): siklus perencanaan (scope definition" sebagai bekal masuk; tanpa bekal itu, turnaround (TA/STO): siklus perencanaan (scope definition kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Hindari banjir info War Room.</p>
+  <h4>Poin bahasan</h4><p>Pengawas -> Area Mgr -> TA Mgr.</p>
+  <h4>Definisi &amp; notasi</h4><p>Format lampu seragam.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) 1 hal per unit. (2) Konsolidasi 16.00. (3) Sorot Merah/Kuning.</p>
+  <h4>Contoh &amp; latihan</h4><p>Rapat 4 unit tetap tuntas 30 menit. Latihan: manfaat format seragam (kunci: cepat banding & fokus).</p>
+  <h4>Batas Cakupan</h4><p>Terhubung Bab 6A.</p>
+  <h4>Keterkaitan</h4><p>Skalabilitas TA. Sumber: Lenahan (2005), Bab 11.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition</h3></summary>
-
+  <summary><h3>E. Ringkasan Kendali Multi-Unit</h3></summary>
+  <p><strong>Catatan:</strong> Isolasi jelas, alat terpusat, laporan seragam.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan turnaround (TA/STO): siklus perencanaan (scope definition secara tepat dalam rangkaian mekanisme di balik turnaround (TA/STO): siklus perencanaan (scope definition. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok turnaround (TA/STO): siklus perencanaan (scope definition tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition dalam mekanisme di balik turnaround (TA/STO): siklus perencanaan (scope definition</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; dimensi hitung terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah turnaround (TA/STO): siklus perencanaan (scope definition, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Istilah penyusunnya — turnaround (TA/STO): siklus perencanaan (scope definition — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik turnaround (TA/STO): siklus perencanaan (scope definition. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks turnaround (TA/STO): siklus perencanaan (scope definition.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada turnaround (TA/STO): siklus perencanaan (scope definition, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik turnaround (TA/STO): siklus perencanaan (scope definition yang memuat turnaround (TA/STO): siklus perencanaan (scope definition: diketahui dan ditanyakan ditulis lebih dulu, pakem perawatan intrusif berlebih justru dapat memicu cacat baru diterapkan pada turnaround (TA/STO): siklus perencanaan (scope definition baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada turnaround (TA/STO): siklus perencanaan (scope definition diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada turnaround (TA/STO): siklus perencanaan (scope definition, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik turnaround (TA/STO): siklus perencanaan (scope definition. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait turnaround (TA/STO): siklus perencanaan (scope definition") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam turnaround (TA/STO): siklus perencanaan (scope definition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait turnaround (TA/STO): siklus perencanaan (scope definition" sebagai bekal masuk; tanpa bekal itu, turnaround (TA/STO): siklus perencanaan (scope definition kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam turnaround (TA/STO): siklus perencanaan (scope definition", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Prinsip TA skala besar.</p>
+  <h4>Poin bahasan</h4><p>Kurangi interaksi tak terduga.</p>
+  <h4>Definisi &amp; notasi</h4><p>Simulasi jadwal sebelum T-1 bln.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Cek isolasi. (2) Kunci jadwal alat. (3) Uji alur.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tanggung jawab tegas cegah kekacauan. Latihan: 3 kunci multi-unit (kunci: isolasi jelas, alat terpusat, laporan seragam).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 14.</p>
+  <h4>Keterkaitan</h4><p>Persiapan Bab 15-18. Sumber: Lenahan (2005), Bab 2 & 11.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam turnaround (TA/STO): siklus perencanaan (scope definition</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan turnaround (TA/STO): siklus perencanaan (scope definition secara tepat dalam rangkaian mekanisme di balik turnaround (TA/STO): siklus perencanaan (scope definition. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil turnaround (TA/STO): siklus perencanaan (scope definition dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam turnaround (TA/STO): siklus perencanaan (scope definition dalam mekanisme di balik turnaround (TA/STO): siklus perencanaan (scope definition</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; dimensi hitung terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti turnaround (TA/STO): siklus perencanaan (scope definition sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Istilah penyusunnya — turnaround (TA/STO): siklus perencanaan (scope definition — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik turnaround (TA/STO): siklus perencanaan (scope definition. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur turnaround (TA/STO): siklus perencanaan (scope definition diringkas oleh pakem kelompok berikut: tujuh pertanyaan Moubray menuntun analisis RCM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi turnaround (TA/STO): siklus perencanaan (scope definition pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus turnaround (TA/STO): siklus perencanaan (scope definition dari awal sampai akhir: rumusan soal, penerapan pakem RCM mulai dari fungsi, bukan dari komponen pada turnaround (TA/STO): siklus perencanaan (scope definition, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data turnaround (TA/STO): siklus perencanaan (scope definition yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang turnaround (TA/STO): siklus perencanaan (scope definition dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik turnaround (TA/STO): siklus perencanaan (scope definition dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition" sebagai bekal masuk; tanpa bekal itu, turnaround (TA/STO): siklus perencanaan (scope definition kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik turnaround (TA/STO): siklus perencanaan (scope definition untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang turnaround (TA/STO): siklus perencanaan (scope definition". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil turnaround (TA/STO): siklus perencanaan (scope definition sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 15: Salah tafsir yang lazim tentang turnaround (TA/STO): siklus perencanaan (scope definition</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Shutdown dan Turnaround Plant: Eksekusi Tanpa Panik" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui pengertian turnaround (TA/STO): siklus perencanaan (scope definition dan kedudukannya dalam bab ini; Mekanisme turnaround (TA/STO): siklus perencanaan (scope definition langkah demi langkah; Batas keabsahan dan kegagalan model turnaround (TA/STO): siklus perencanaan (scope definition; Pertanyaan terbuka terkait turnaround (TA/STO): siklus perencanaan (scope definition. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang turnaround (TA/STO): siklus perencanaan (scope definition sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 15: Optimalisasi Siklus TA</h2></summary>
+<p><strong>Catatan:</strong> Memperjarang jadwal TA dengan keandalan dan CBM.</p>
   <details>
-  <summary><h3>A. Pengertian turnaround (TA/STO): siklus perencanaan (scope definition dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Penggerak Interval Siklus</h3></summary>
+  <p><strong>Catatan:</strong> Hukum, korosi, fouling, atau katalis.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan turnaround (TA/STO): siklus perencanaan (scope definition secara tepat dalam rangkaian salah tafsir yang lazim tentang turnaround (TA/STO): siklus perencanaan (scope definition. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok turnaround (TA/STO): siklus perencanaan (scope definition tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian turnaround (TA/STO): siklus perencanaan (scope definition dalam salah tafsir yang lazim tentang turnaround (TA/STO): siklus perencanaan (scope definition</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; dimensi hitung terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah turnaround (TA/STO): siklus perencanaan (scope definition, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Unsur istilah yang menyusunnya (turnaround (TA/STO): siklus perencanaan (scope definition) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang turnaround (TA/STO): siklus perencanaan (scope definition umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks turnaround (TA/STO): siklus perencanaan (scope definition.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada turnaround (TA/STO): siklus perencanaan (scope definition, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang turnaround (TA/STO): siklus perencanaan (scope definition yang memuat turnaround (TA/STO): siklus perencanaan (scope definition: diketahui dan ditanyakan ditulis lebih dulu, pakem tujuh pertanyaan Moubray menuntun analisis RCM diterapkan pada turnaround (TA/STO): siklus perencanaan (scope definition baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada turnaround (TA/STO): siklus perencanaan (scope definition diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada turnaround (TA/STO): siklus perencanaan (scope definition, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang turnaround (TA/STO): siklus perencanaan (scope definition dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme turnaround (TA/STO): siklus perencanaan (scope definition langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, turnaround (TA/STO): siklus perencanaan (scope definition meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang turnaround (TA/STO): siklus perencanaan (scope definition. Ke depan, hasilnya diteruskan ke "Mekanisme turnaround (TA/STO): siklus perencanaan (scope definition langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem run-to-failure sah untuk mode tanpa konsekuensi serius dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Temukan tuas perpanjangan siklus.</p>
+  <h4>Poin bahasan</h4><p>Dibatasi komponen umur aman terpendek.</p>
+  <h4>Definisi &amp; notasi</h4><p>5 komponen pembatas utama.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Daftar pembatas. (2) Cek terpendek. (3) Fokus modifikasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>HE paralel bisa perpanjang 2 ke 4 tahun. Latihan: pembatas utama siklus TA (kunci: komponen umur aman terpendek).</p>
+  <h4>Batas Cakupan</h4><p>RBI rinci di Buku 44.</p>
+  <h4>Keterkaitan</h4><p>Wawasan strategis. Sumber: Lenahan (2005), Bab 2.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme turnaround (TA/STO): siklus perencanaan (scope definition langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Ekonomi Perpanjangan Siklus</h3></summary>
+  <p><strong>Catatan:</strong> Banding modifikasi vs hemat 1x TA.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan turnaround (TA/STO): siklus perencanaan (scope definition secara tepat dalam rangkaian salah tafsir yang lazim tentang turnaround (TA/STO): siklus perencanaan (scope definition. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai turnaround (TA/STO): siklus perencanaan (scope definition — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme turnaround (TA/STO): siklus perencanaan (scope definition langkah demi langkah dalam salah tafsir yang lazim tentang turnaround (TA/STO): siklus perencanaan (scope definition</li>
-    <li>Kerangka: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; kerangka kerja terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah turnaround (TA/STO): siklus perencanaan (scope definition, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Istilah penyusunnya — turnaround (TA/STO): siklus perencanaan (scope definition — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang turnaround (TA/STO): siklus perencanaan (scope definition. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: perawatan intrusif berlebih justru dapat memicu cacat baru. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks turnaround (TA/STO): siklus perencanaan (scope definition.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada turnaround (TA/STO): siklus perencanaan (scope definition, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang turnaround (TA/STO): siklus perencanaan (scope definition yang memuat turnaround (TA/STO): siklus perencanaan (scope definition: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional diterapkan pada turnaround (TA/STO): siklus perencanaan (scope definition baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada turnaround (TA/STO): siklus perencanaan (scope definition diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada turnaround (TA/STO): siklus perencanaan (scope definition, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang turnaround (TA/STO): siklus perencanaan (scope definition. Ruang subbab sebelumnya ("Pengertian turnaround (TA/STO): siklus perencanaan (scope definition dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model turnaround (TA/STO): siklus perencanaan (scope definition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian turnaround (TA/STO): siklus perencanaan (scope definition dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, turnaround (TA/STO): siklus perencanaan (scope definition kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model turnaround (TA/STO): siklus perencanaan (scope definition", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem tujuh pertanyaan Moubray menuntun analisis RCM dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada turnaround (TA/STO): siklus perencanaan (scope definition ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (perawatan intrusif berlebih justru dapat memicu cacat baru); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Justifikasi material lebih awet.</p>
+  <h4>Poin bahasan</h4><p>C_TA_th = C_TA / interval_th.</p>
+  <h4>Definisi &amp; notasi</h4><p>2 ke 4 th memangkas beban tahunan 50%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Hitung C_TA. (2) Bagi interval lama vs baru. (3) Banding biaya.</p>
+  <h4>Contoh &amp; latihan</h4><p>TA Rp 8 M: 2->4 th hemat Rp 2 M/th. Latihan: Rp 6 M tiap 3 th (kunci: Rp 2 M/th).</p>
+  <h4>Batas Cakupan</h4><p>Ekonomi Buku 17.</p>
+  <h4>Keterkaitan</h4><p>ROI besar keandalan. Sumber: Lenahan (2005), Bab 1 & 2.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model turnaround (TA/STO): siklus perencanaan (scope definition</h3></summary>
-
+  <summary><h3>C. CBM Menuju Siklus Panjang</h3></summary>
+  <p><strong>Catatan:</strong> Pantau non-intrusif tanpa buka unit.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan turnaround (TA/STO): siklus perencanaan (scope definition secara tepat dalam rangkaian salah tafsir yang lazim tentang turnaround (TA/STO): siklus perencanaan (scope definition. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil turnaround (TA/STO): siklus perencanaan (scope definition dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang turnaround (TA/STO): siklus perencanaan (scope definition</li>
-    <li>Pokok kegagalan model turnaround (TA/STO): siklus perencanaan (scope definition pada subbab ini</li>
-    <li>Kerangka: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; kerangka kerja terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: turnaround (TA/STO): siklus perencanaan (scope definition dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — kurva P-F memberi jendela deteksi sebelum gagal fungsional. Istilah penyusunnya — turnaround (TA/STO): siklus perencanaan (scope definition — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang turnaround (TA/STO): siklus perencanaan (scope definition. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada turnaround (TA/STO): siklus perencanaan (scope definition bertumpu pada pakem kelompok ini: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal turnaround (TA/STO): siklus perencanaan (scope definition dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang turnaround (TA/STO): siklus perencanaan (scope definition diambil kasus yang memuat turnaround (TA/STO): siklus perencanaan (scope definition, lalu turnaround (TA/STO): siklus perencanaan (scope definition dikerjakan mengikuti pakem tujuh pertanyaan Moubray menuntun analisis RCM sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data turnaround (TA/STO): siklus perencanaan (scope definition dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga turnaround (TA/STO): siklus perencanaan (scope definition harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang turnaround (TA/STO): siklus perencanaan (scope definition dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme turnaround (TA/STO): siklus perencanaan (scope definition langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait turnaround (TA/STO): siklus perencanaan (scope definition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme turnaround (TA/STO): siklus perencanaan (scope definition langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, turnaround (TA/STO): siklus perencanaan (scope definition kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait turnaround (TA/STO): siklus perencanaan (scope definition", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang turnaround (TA/STO): siklus perencanaan (scope definition dengan pakem run-to-failure sah untuk mode tanpa konsekuensi serius; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Bukti aman perpanjang izin.</p>
+  <h4>Poin bahasan</h4><p>UT online, getaran, analisis oli.</p>
+  <h4>Definisi &amp; notasi</h4><p>Data terverifikasi mutlak diperlukan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Pasang pantau. (2) Lacak degradasi. (3) Tinjau inspektor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pantau korosi online perpanjang aman 1 tahun. Latihan: syarat perpanjang berbasis kondisi (kunci: data inspeksi terverifikasi).</p>
+  <h4>Batas Cakupan</h4><p>Integrasi Buku 27 & 44.</p>
+  <h4>Keterkaitan</h4><p>Sinergi jangka panjang. Sumber: Lenahan (2005), Bab 2.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait turnaround (TA/STO): siklus perencanaan (scope definition</h3></summary>
-
+  <summary><h3>D. Risiko Tunda TA Tanpa Data</h3></summary>
+  <p><strong>Catatan:</strong> Bahaya memaksa lewat batas aman.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan turnaround (TA/STO): siklus perencanaan (scope definition secara tepat dalam rangkaian salah tafsir yang lazim tentang turnaround (TA/STO): siklus perencanaan (scope definition. Pada akhir subbab, pembaca sanggup membedakan turnaround (TA/STO): siklus perencanaan (scope definition dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang turnaround (TA/STO): siklus perencanaan (scope definition.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait turnaround (TA/STO): siklus perencanaan (scope definition dalam salah tafsir yang lazim tentang turnaround (TA/STO): siklus perencanaan (scope definition</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; dimensi hitung terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah turnaround (TA/STO): siklus perencanaan (scope definition, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Unsur istilah yang menyusunnya (turnaround (TA/STO): siklus perencanaan (scope definition) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang turnaround (TA/STO): siklus perencanaan (scope definition umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks turnaround (TA/STO): siklus perencanaan (scope definition.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada turnaround (TA/STO): siklus perencanaan (scope definition, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang turnaround (TA/STO): siklus perencanaan (scope definition yang memuat turnaround (TA/STO): siklus perencanaan (scope definition: diketahui dan ditanyakan ditulis lebih dulu, pakem tujuh pertanyaan Moubray menuntun analisis RCM diterapkan pada turnaround (TA/STO): siklus perencanaan (scope definition baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada turnaround (TA/STO): siklus perencanaan (scope definition diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada turnaround (TA/STO): siklus perencanaan (scope definition, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang turnaround (TA/STO): siklus perencanaan (scope definition. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model turnaround (TA/STO): siklus perencanaan (scope definition") dan subbab berikutnya ("Sejarah singkat pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model turnaround (TA/STO): siklus perencanaan (scope definition" sebagai bekal masuk; tanpa bekal itu, turnaround (TA/STO): siklus perencanaan (scope definition kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem RCM mulai dari fungsi, bukan dari komponen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Jaga integritas K3 dan hukum.</p>
+  <h4>Poin bahasan</h4><p>Wajib kajian risiko resmi MOC/RBI.</p>
+  <h4>Definisi &amp; notasi</h4><p>Gagal mendadak 5-10x biaya TA normal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tolak tanpa data. (2) Mitigasi beban. (3) Izin puncak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Penundaan nekat berisiko bencana besar. Latihan: syarat tunda TA terpaksa (kunci: kajian risiko resmi berbasis inspeksi).</p>
+  <h4>Batas Cakupan</h4><p>Etika K3 & integritas.</p>
+  <h4>Keterkaitan</h4><p>Seimbang aman & produksi. Sumber: Lenahan (2005), Bab 2.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition</h3></summary>
-
+  <summary><h3>E. Integrasi TA dengan Harian</h3></summary>
+  <p><strong>Catatan:</strong> TA adalah puncak siklus perawatan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan turnaround (TA/STO): siklus perencanaan (scope definition secara tepat dalam rangkaian salah tafsir yang lazim tentang turnaround (TA/STO): siklus perencanaan (scope definition. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok turnaround (TA/STO): siklus perencanaan (scope definition tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition dalam salah tafsir yang lazim tentang turnaround (TA/STO): siklus perencanaan (scope definition</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; kerangka kerja terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah turnaround (TA/STO): siklus perencanaan (scope definition, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Unsur istilah yang menyusunnya (turnaround (TA/STO): siklus perencanaan (scope definition) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang turnaround (TA/STO): siklus perencanaan (scope definition umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tujuh pertanyaan Moubray menuntun analisis RCM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks turnaround (TA/STO): siklus perencanaan (scope definition.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada turnaround (TA/STO): siklus perencanaan (scope definition, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang turnaround (TA/STO): siklus perencanaan (scope definition yang memuat turnaround (TA/STO): siklus perencanaan (scope definition: diketahui dan ditanyakan ditulis lebih dulu, pakem perawatan intrusif berlebih justru dapat memicu cacat baru diterapkan pada turnaround (TA/STO): siklus perencanaan (scope definition baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada turnaround (TA/STO): siklus perencanaan (scope definition diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada turnaround (TA/STO): siklus perencanaan (scope definition, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang turnaround (TA/STO): siklus perencanaan (scope definition. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait turnaround (TA/STO): siklus perencanaan (scope definition") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan turnaround (TA/STO): siklus perencanaan (scope definition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait turnaround (TA/STO): siklus perencanaan (scope definition" sebagai bekal masuk; tanpa bekal itu, turnaround (TA/STO): siklus perencanaan (scope definition kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan turnaround (TA/STO): siklus perencanaan (scope definition", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem RCM mulai dari fungsi, bukan dari komponen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Harian rapi kecilkan scope TA.</p>
+  <h4>Poin bahasan</h4><p>26 -> 27 -> 28 -> 44.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sukses TA ditentukan 2-4 th sebelumnya.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Stabil harian. (2) Data CBM. (3) Eksekusi TA tenang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pabrik andal tak bergantung TA menebus lalai. Latihan: kaitan harian ke scope TA (kunci: harian rapi kecilkan scope).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Persiapan Bab 16. Sumber: Lenahan (2005), Bab 2 & 12.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan turnaround (TA/STO): siklus perencanaan (scope definition</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan turnaround (TA/STO): siklus perencanaan (scope definition secara tepat dalam rangkaian salah tafsir yang lazim tentang turnaround (TA/STO): siklus perencanaan (scope definition. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil turnaround (TA/STO): siklus perencanaan (scope definition dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan turnaround (TA/STO): siklus perencanaan (scope definition dalam salah tafsir yang lazim tentang turnaround (TA/STO): siklus perencanaan (scope definition</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; dimensi hitung terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah turnaround (TA/STO): siklus perencanaan (scope definition, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Pembaca dikenalkan pada kosakata pokoknya — turnaround (TA/STO): siklus perencanaan (scope definition — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang turnaround (TA/STO): siklus perencanaan (scope definition, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tujuh pertanyaan Moubray menuntun analisis RCM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks turnaround (TA/STO): siklus perencanaan (scope definition.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada turnaround (TA/STO): siklus perencanaan (scope definition, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang turnaround (TA/STO): siklus perencanaan (scope definition yang memuat turnaround (TA/STO): siklus perencanaan (scope definition: diketahui dan ditanyakan ditulis lebih dulu, pakem perawatan intrusif berlebih justru dapat memicu cacat baru diterapkan pada turnaround (TA/STO): siklus perencanaan (scope definition baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada turnaround (TA/STO): siklus perencanaan (scope definition diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada turnaround (TA/STO): siklus perencanaan (scope definition, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang turnaround (TA/STO): siklus perencanaan (scope definition dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang turnaround (TA/STO): siklus perencanaan (scope definition" sebagai bekal masuk; tanpa bekal itu, turnaround (TA/STO): siklus perencanaan (scope definition kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang turnaround (TA/STO): siklus perencanaan (scope definition untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang turnaround (TA/STO): siklus perencanaan (scope definition". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada turnaround (TA/STO): siklus perencanaan (scope definition ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tujuh pertanyaan Moubray menuntun analisis RCM); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 16: Batas keabsahan uraian tentang turnaround (TA/STO): siklus perencanaan (scope definition</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Shutdown dan Turnaround Plant: Eksekusi Tanpa Panik" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui pengertian turnaround (TA/STO): siklus perencanaan (scope definition dan kedudukannya dalam bab ini; Mekanisme turnaround (TA/STO): siklus perencanaan (scope definition langkah demi langkah; Bukti, data, dan contoh pendukung turnaround (TA/STO): siklus perencanaan (scope definition; Teknik pengukuran yang terkait dengan turnaround (TA/STO): siklus perencanaan (scope definition. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang turnaround (TA/STO): siklus perencanaan (scope definition sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 16: Template Praktis TA</h2></summary>
+<p><strong>Catatan:</strong> Lima lembar kerja siap pakai tim TA.</p>
   <details>
-  <summary><h3>A. Pengertian turnaround (TA/STO): siklus perencanaan (scope definition dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Template Scope Challenge</h3></summary>
+  <p><strong>Catatan:</strong> Kolom saringan alasan wajib henti.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan turnaround (TA/STO): siklus perencanaan (scope definition secara tepat dalam rangkaian batas keabsahan uraian tentang turnaround (TA/STO): siklus perencanaan (scope definition. Pada akhir subbab, pembaca sanggup membedakan turnaround (TA/STO): siklus perencanaan (scope definition dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang turnaround (TA/STO): siklus perencanaan (scope definition.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian turnaround (TA/STO): siklus perencanaan (scope definition dalam batas keabsahan uraian tentang turnaround (TA/STO): siklus perencanaan (scope definition</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; kerangka kerja terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah turnaround (TA/STO): siklus perencanaan (scope definition, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: perawatan intrusif berlebih justru dapat memicu cacat baru. Pembaca dikenalkan pada kosakata pokoknya — turnaround (TA/STO): siklus perencanaan (scope definition — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang turnaround (TA/STO): siklus perencanaan (scope definition, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: run-to-failure sah untuk mode tanpa konsekuensi serius. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks turnaround (TA/STO): siklus perencanaan (scope definition.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada turnaround (TA/STO): siklus perencanaan (scope definition, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang turnaround (TA/STO): siklus perencanaan (scope definition yang memuat turnaround (TA/STO): siklus perencanaan (scope definition: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional diterapkan pada turnaround (TA/STO): siklus perencanaan (scope definition baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada turnaround (TA/STO): siklus perencanaan (scope definition diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada turnaround (TA/STO): siklus perencanaan (scope definition, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang turnaround (TA/STO): siklus perencanaan (scope definition dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme turnaround (TA/STO): siklus perencanaan (scope definition langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, turnaround (TA/STO): siklus perencanaan (scope definition meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang turnaround (TA/STO): siklus perencanaan (scope definition. Ke depan, hasilnya diteruskan ke "Mekanisme turnaround (TA/STO): siklus perencanaan (scope definition langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem tujuh pertanyaan Moubray menuntun analisis RCM dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Cepat seleksi T-8 s.d. T-6 bln.</p>
+  <h4>Poin bahasan</h4><p>No, Aset, Bisa Online?, Wajib K3/Hukum?, Status, MH.</p>
+  <h4>Definisi &amp; notasi</h4><p>Catat alasan tiap ditolak.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Kumpulkan. (2) Challenge. (3) Bekukan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Cegah debat berulang soal item tertolak. Latihan: 2 saringan utama (kunci: bisa online & wajib K3/hukum).</p>
+  <h4>Batas Cakupan</h4><p>Terhubung Bab 2A-B.</p>
+  <h4>Keterkaitan</h4><p>Alat bantu TA. Sumber: Lenahan (2005), Bab 3.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme turnaround (TA/STO): siklus perencanaan (scope definition langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Template Blind Register</h3></summary>
+  <p><strong>Catatan:</strong> Lacak pasang/lepas pelat isolasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan turnaround (TA/STO): siklus perencanaan (scope definition secara tepat dalam rangkaian batas keabsahan uraian tentang turnaround (TA/STO): siklus perencanaan (scope definition. Pada akhir subbab, pembaca sanggup membedakan turnaround (TA/STO): siklus perencanaan (scope definition dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang turnaround (TA/STO): siklus perencanaan (scope definition.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme turnaround (TA/STO): siklus perencanaan (scope definition langkah demi langkah dalam batas keabsahan uraian tentang turnaround (TA/STO): siklus perencanaan (scope definition</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; kerangka kerja terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti turnaround (TA/STO): siklus perencanaan (scope definition sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Pembaca dikenalkan pada kosakata pokoknya — turnaround (TA/STO): siklus perencanaan (scope definition — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang turnaround (TA/STO): siklus perencanaan (scope definition, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur turnaround (TA/STO): siklus perencanaan (scope definition diringkas oleh pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi turnaround (TA/STO): siklus perencanaan (scope definition pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus turnaround (TA/STO): siklus perencanaan (scope definition dari awal sampai akhir: rumusan soal, penerapan pakem tujuh pertanyaan Moubray menuntun analisis RCM pada turnaround (TA/STO): siklus perencanaan (scope definition, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data turnaround (TA/STO): siklus perencanaan (scope definition yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang turnaround (TA/STO): siklus perencanaan (scope definition dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang turnaround (TA/STO): siklus perencanaan (scope definition. Ruang subbab sebelumnya ("Pengertian turnaround (TA/STO): siklus perencanaan (scope definition dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung turnaround (TA/STO): siklus perencanaan (scope definition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian turnaround (TA/STO): siklus perencanaan (scope definition dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, turnaround (TA/STO): siklus perencanaan (scope definition kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung turnaround (TA/STO): siklus perencanaan (scope definition", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil turnaround (TA/STO): siklus perencanaan (scope definition sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada turnaround (TA/STO): siklus perencanaan (scope definition rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang turnaround (TA/STO): siklus perencanaan (scope definition. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem RCM mulai dari fungsi, bukan dari komponen, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Jamin nol blind tertinggal.</p>
+  <h4>Poin bahasan</h4><p>Tag, P&ID, Pasang, Paraf, Lepas, Cek.</p>
+  <h4>Definisi &amp; notasi</h4><p>Hijau hanya pasca cek 2 pihak.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Isi isolasi. (2) Cek harian. (3) Verifikasi PSSR.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dokumen K3 wajib industri proses. Latihan: paraf verifikasi lepas (kunci: 2 pihak).</p>
+  <h4>Batas Cakupan</h4><p>Terhubung Bab 7B.</p>
+  <h4>Keterkaitan</h4><p>Standar K3 wajib. Sumber: Lenahan (2005), Bab 10.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung turnaround (TA/STO): siklus perencanaan (scope definition</h3></summary>
-
+  <summary><h3>C. Template Discovery / SI</h3></summary>
+  <p><strong>Catatan:</strong> Otorisasi cepat temuan baru.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan turnaround (TA/STO): siklus perencanaan (scope definition secara tepat dalam rangkaian batas keabsahan uraian tentang turnaround (TA/STO): siklus perencanaan (scope definition. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok turnaround (TA/STO): siklus perencanaan (scope definition tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam batas keabsahan uraian tentang turnaround (TA/STO): siklus perencanaan (scope definition</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung turnaround (TA/STO): siklus perencanaan (scope definition pada subbab ini</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; kerangka kerja terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah turnaround (TA/STO): siklus perencanaan (scope definition, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Istilah penyusunnya — turnaround (TA/STO): siklus perencanaan (scope definition — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang turnaround (TA/STO): siklus perencanaan (scope definition. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tujuh pertanyaan Moubray menuntun analisis RCM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks turnaround (TA/STO): siklus perencanaan (scope definition.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada turnaround (TA/STO): siklus perencanaan (scope definition, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang turnaround (TA/STO): siklus perencanaan (scope definition yang memuat turnaround (TA/STO): siklus perencanaan (scope definition: diketahui dan ditanyakan ditulis lebih dulu, pakem run-to-failure sah untuk mode tanpa konsekuensi serius diterapkan pada turnaround (TA/STO): siklus perencanaan (scope definition baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada turnaround (TA/STO): siklus perencanaan (scope definition diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada turnaround (TA/STO): siklus perencanaan (scope definition, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang turnaround (TA/STO): siklus perencanaan (scope definition. Ruang subbab sebelumnya ("Mekanisme turnaround (TA/STO): siklus perencanaan (scope definition langkah demi langkah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan turnaround (TA/STO): siklus perencanaan (scope definition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme turnaround (TA/STO): siklus perencanaan (scope definition langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, turnaround (TA/STO): siklus perencanaan (scope definition kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan turnaround (TA/STO): siklus perencanaan (scope definition", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem RCM mulai dari fungsi, bukan dari komponen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Cegah kerja liar tanpa izin.</p>
+  <h4>Poin bahasan</h4><p>No SI, Foto, MH/Biaya, Kritis?, TTD TA Mgr.</p>
+  <h4>Definisi &amp; notasi</h4><p>Salinan di War Room.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Isi temuan. (2) Cek kritis. (3) Terbit SI.</p>
+  <h4>Contoh &amp; latihan</h4><p>Laporan biaya harian selalu akurat. Latihan: penandatangan wajib SI (kunci: TA Manager).</p>
+  <h4>Batas Cakupan</h4><p>Terhubung Bab 5D & 6C.</p>
+  <h4>Keterkaitan</h4><p>Kendali perubahan. Sumber: Lenahan (2005), Bab 9.</p>
   </details>
-
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan turnaround (TA/STO): siklus perencanaan (scope definition</h3></summary>
-
+  <summary><h3>D. Template Laporan Harian</h3></summary>
+  <p><strong>Catatan:</strong> Ringkasan 1 halaman War Room.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan turnaround (TA/STO): siklus perencanaan (scope definition secara tepat dalam rangkaian batas keabsahan uraian tentang turnaround (TA/STO): siklus perencanaan (scope definition. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok turnaround (TA/STO): siklus perencanaan (scope definition tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan turnaround (TA/STO): siklus perencanaan (scope definition dalam batas keabsahan uraian tentang turnaround (TA/STO): siklus perencanaan (scope definition</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; kerangka kerja terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: turnaround (TA/STO): siklus perencanaan (scope definition dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — run-to-failure sah untuk mode tanpa konsekuensi serius. Istilah penyusunnya — turnaround (TA/STO): siklus perencanaan (scope definition — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang turnaround (TA/STO): siklus perencanaan (scope definition. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada turnaround (TA/STO): siklus perencanaan (scope definition bertumpu pada pakem kelompok ini: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal turnaround (TA/STO): siklus perencanaan (scope definition dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang turnaround (TA/STO): siklus perencanaan (scope definition diambil kasus yang memuat turnaround (TA/STO): siklus perencanaan (scope definition, lalu turnaround (TA/STO): siklus perencanaan (scope definition dikerjakan mengikuti pakem tujuh pertanyaan Moubray menuntun analisis RCM sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data turnaround (TA/STO): siklus perencanaan (scope definition dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga turnaround (TA/STO): siklus perencanaan (scope definition harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang turnaround (TA/STO): siklus perencanaan (scope definition dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung turnaround (TA/STO): siklus perencanaan (scope definition") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam turnaround (TA/STO): siklus perencanaan (scope definition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung turnaround (TA/STO): siklus perencanaan (scope definition" sebagai bekal masuk; tanpa bekal itu, turnaround (TA/STO): siklus perencanaan (scope definition kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam turnaround (TA/STO): siklus perencanaan (scope definition", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang turnaround (TA/STO): siklus perencanaan (scope definition dengan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada turnaround (TA/STO): siklus perencanaan (scope definition, kekeliruan khas pembaca adalah tertukar antara turnaround (TA/STO): siklus perencanaan (scope definition dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Status K3, progres, biaya, isu.</p>
+  <h4>Poin bahasan</h4><p>LTI, PV/EV/AC, prediksi, top 3 bloker.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tabel lampu warna.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Update sore. (2) Presentasi 5 mnt. (3) Kirim.</p>
+  <h4>Contoh &amp; latihan</h4><p>Mudahkan direksi baca tren 2-3 mgg. Latihan: 3 angka EVM laporan (kunci: PV, EV, AC).</p>
+  <h4>Batas Cakupan</h4><p>Terhubung Bab 6E & 9C.</p>
+  <h4>Keterkaitan</h4><p>Standar eksekutif. Sumber: Lenahan (2005), Bab 11.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam turnaround (TA/STO): siklus perencanaan (scope definition</h3></summary>
-
+  <summary><h3>E. Template PSSR & Punch List</h3></summary>
+  <p><strong>Catatan:</strong> Pemisahan akhir item A dan B.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan turnaround (TA/STO): siklus perencanaan (scope definition secara tepat dalam rangkaian batas keabsahan uraian tentang turnaround (TA/STO): siklus perencanaan (scope definition. Pada akhir subbab, pembaca sanggup membedakan turnaround (TA/STO): siklus perencanaan (scope definition dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang turnaround (TA/STO): siklus perencanaan (scope definition.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam turnaround (TA/STO): siklus perencanaan (scope definition dalam batas keabsahan uraian tentang turnaround (TA/STO): siklus perencanaan (scope definition</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; dimensi hitung terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah turnaround (TA/STO): siklus perencanaan (scope definition, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: perawatan intrusif berlebih justru dapat memicu cacat baru. Istilah penyusunnya — turnaround (TA/STO): siklus perencanaan (scope definition — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang turnaround (TA/STO): siklus perencanaan (scope definition. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks turnaround (TA/STO): siklus perencanaan (scope definition.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada turnaround (TA/STO): siklus perencanaan (scope definition, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang turnaround (TA/STO): siklus perencanaan (scope definition yang memuat turnaround (TA/STO): siklus perencanaan (scope definition: diketahui dan ditanyakan ditulis lebih dulu, pakem tujuh pertanyaan Moubray menuntun analisis RCM diterapkan pada turnaround (TA/STO): siklus perencanaan (scope definition baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada turnaround (TA/STO): siklus perencanaan (scope definition diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada turnaround (TA/STO): siklus perencanaan (scope definition, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang turnaround (TA/STO): siklus perencanaan (scope definition dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan turnaround (TA/STO): siklus perencanaan (scope definition") dan subbab berikutnya ("Sintesis sementara mengenai turnaround (TA/STO): siklus perencanaan (scope definition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan turnaround (TA/STO): siklus perencanaan (scope definition" sebagai bekal masuk; tanpa bekal itu, turnaround (TA/STO): siklus perencanaan (scope definition kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai turnaround (TA/STO): siklus perencanaan (scope definition", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Startup aman tanpa tunda.</p>
+  <h4>Poin bahasan</h4><p>Item, Status, Kategori A/B, Pemilik, Tenggat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Semua A wajib OK pra-start.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Walkdown. (2) Tutup A. (3) Kirim B ke CMMS.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pastikan tak ada sensor/pelindung terlupa. Latihan: kategori tunda pasca startup (kunci: Kategori B).</p>
+  <h4>Batas Cakupan</h4><p>Terhubung Bab 7D-E.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 16. Sumber: Lenahan (2005), Bab 10.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai turnaround (TA/STO): siklus perencanaan (scope definition</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan turnaround (TA/STO): siklus perencanaan (scope definition secara tepat dalam rangkaian batas keabsahan uraian tentang turnaround (TA/STO): siklus perencanaan (scope definition. Pada akhir subbab, pembaca sanggup membedakan turnaround (TA/STO): siklus perencanaan (scope definition dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang turnaround (TA/STO): siklus perencanaan (scope definition.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai turnaround (TA/STO): siklus perencanaan (scope definition dalam batas keabsahan uraian tentang turnaround (TA/STO): siklus perencanaan (scope definition</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; kerangka kerja terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah turnaround (TA/STO): siklus perencanaan (scope definition, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Unsur istilah yang menyusunnya (turnaround (TA/STO): siklus perencanaan (scope definition) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang turnaround (TA/STO): siklus perencanaan (scope definition umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks turnaround (TA/STO): siklus perencanaan (scope definition.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada turnaround (TA/STO): siklus perencanaan (scope definition, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang turnaround (TA/STO): siklus perencanaan (scope definition yang memuat turnaround (TA/STO): siklus perencanaan (scope definition: diketahui dan ditanyakan ditulis lebih dulu, pakem run-to-failure sah untuk mode tanpa konsekuensi serius diterapkan pada turnaround (TA/STO): siklus perencanaan (scope definition baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada turnaround (TA/STO): siklus perencanaan (scope definition diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada turnaround (TA/STO): siklus perencanaan (scope definition, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang turnaround (TA/STO): siklus perencanaan (scope definition. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam turnaround (TA/STO): siklus perencanaan (scope definition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam turnaround (TA/STO): siklus perencanaan (scope definition" sebagai bekal masuk; tanpa bekal itu, turnaround (TA/STO): siklus perencanaan (scope definition kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang turnaround (TA/STO): siklus perencanaan (scope definition untuk dipakai pada bab berikutnya, "Bukti dan data mengenai hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem perawatan intrusif berlebih justru dapat memicu cacat baru dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 17: Bukti dan data mengenai hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Shutdown dan Turnaround Plant: Eksekusi Tanpa Panik" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui pengertian hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa; Bukti, data, dan contoh pendukung hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa; Penerapan hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 17: Peta Mundur T-Minus 12 Bulan</h2></summary>
+<p><strong>Catatan:</strong> Tonggak waktu satu tahun sebelum shutdown.</p>
   <details>
-  <summary><h3>A. Pengertian hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. T-12 s.d. T-6 Bulan</h3></summary>
+  <p><strong>Catatan:</strong> Strategi, T-0, PO impor, scope freeze.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa secara tepat dalam rangkaian bukti dan data mengenai hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa dalam bukti dan data mengenai hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; dimensi hitung terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Istilah penyusunnya — hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa diringkas oleh pakem kelompok berikut: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa dari awal sampai akhir: rumusan soal, penerapan pakem perawatan intrusif berlebih justru dapat memicu cacat baru pada hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pondasi awal kuat jauh hari.</p>
+  <h4>Poin bahasan</h4><p>Long-lead jangan lewat T-6 bln.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bentuk tim inti & anggaran.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Kunci T-0. (2) PO impor. (3) Scope challenge.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tak kehabisan waktu pesan impor. Latihan: 2 tugas inti T-12..T-6 (kunci: long-lead PO & scope freeze).</p>
+  <h4>Batas Cakupan</h4><p>Peta waktu praktis.</p>
+  <h4>Keterkaitan</h4><p>Disiplin awal. Sumber: Lenahan (2005), Bab 2-3.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa</h3></summary>
-
+  <summary><h3>B. T-6 s.d. T-3 Bulan</h3></summary>
+  <p><strong>Catatan:</strong> Work package, tender, draf CPM.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa secara tepat dalam rangkaian bukti dan data mengenai hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam bukti dan data mengenai hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa</li>
-    <li>Pokok hubungan dasar hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa pada subbab ini</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; kerangka kerja terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Pembaca dikenalkan pada kosakata pokoknya — hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa bertumpu pada pakem kelompok ini: run-to-failure sah untuk mode tanpa konsekuensi serius. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa diambil kasus yang memuat hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa, lalu hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa dikerjakan mengikuti pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa. Ruang subbab sebelumnya ("Pengertian hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa dengan pakem tujuh pertanyaan Moubray menuntun analisis RCM; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa, kekeliruan khas pembaca adalah tertukar antara hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Kunci rencana dan mitra.</p>
+  <h4>Poin bahasan</h4><p>Kontrak final sekitar T-3 bln.</p>
+  <h4>Definisi &amp; notasi</h4><p>Paket siap tinjau vendor.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Selesai gambar. (2) Tender. (3) Uji CPM.</p>
+  <h4>Contoh &amp; latihan</h4><p>Vendor punya waktu mobilisasi tim terbaik. Latihan: waktu final kontrak (kunci: ~T-3 bulan).</p>
+  <h4>Batas Cakupan</h4><p>Menuju mobilisasi.</p>
+  <h4>Keterkaitan</h4><p>Kertas ke siap. Sumber: Lenahan (2005), Bab 5-6.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa</h3></summary>
-
+  <summary><h3>C. T-3 s.d. T-1 Bulan</h3></summary>
+  <p><strong>Catatan:</strong> Pre-shutdown, laydown, induksi, kick-off.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa secara tepat dalam rangkaian bukti dan data mengenai hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam bukti dan data mengenai hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa pada subbab ini</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; dimensi hitung terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — RCM mulai dari fungsi, bukan dari komponen. Pembaca dikenalkan pada kosakata pokoknya — hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa bertumpu pada pakem kelompok ini: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa diambil kasus yang memuat hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa, lalu hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa dikerjakan mengikuti pakem run-to-failure sah untuk mode tanpa konsekuensi serius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa") dan subbab berikutnya ("Penerapan hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa" sebagai bekal masuk; tanpa bekal itu, hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa dengan pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Verifikasi kesiapan fisik.</p>
+  <h4>Poin bahasan</h4><p>100% material tiba T-2 mgg.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kurang part harus tampak T-2 mgg.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Aktif laydown. (2) Perancah. (3) Kick-off.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kesiapan T-2 mgg tentukan tenang/panik. Latihan: target tiba material kritis (kunci: T-2 minggu).</p>
+  <h4>Batas Cakupan</h4><p>Kesiapan lapangan.</p>
+  <h4>Keterkaitan</h4><p>Akhir persiapan. Sumber: Lenahan (2005), Bab 4 & 8.</p>
   </details>
-
   <details>
-  <summary><h3>D. Penerapan hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa pada kasus nyata</h3></summary>
-
+  <summary><h3>D. T-0 s.d. Startup</h3></summary>
+  <p><strong>Catatan:</strong> War Room, QA, PSSR, startup.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa secara tepat dalam rangkaian bukti dan data mengenai hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa. Pada akhir subbab, pembaca sanggup membedakan hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa pada kasus nyata dalam bukti dan data mengenai hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; kerangka kerja terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — run-to-failure sah untuk mode tanpa konsekuensi serius. Istilah penyusunnya — hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa bertumpu pada pakem kelompok ini: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa diambil kasus yang memuat hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa, lalu hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa dikerjakan mengikuti pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa") dan subbab berikutnya ("Batas keabsahan dan kegagalan model hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa" sebagai bekal masuk; tanpa bekal itu, hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa dengan pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa, kekeliruan khas pembaca adalah tertukar antara hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Fokus K3, mutu, jalur kritis.</p>
+  <h4>Poin bahasan</h4><p>Rapat harian 30 mnt tanpa absen.</p>
+  <h4>Definisi &amp; notasi</h4><p>PSSR A wajib 100% sebelum start.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Eksekusi CPM. (2) SI. (3) Lulus PSSR.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tenang eksekusi = buah persiapan rapi. Latihan: gerbang akhir sebelum start (kunci: lulus PSSR A).</p>
+  <h4>Batas Cakupan</h4><p>Integrasi Bab 6-7.</p>
+  <h4>Keterkaitan</h4><p>Puncak TA. Sumber: Lenahan (2005), Bab 10-11.</p>
   </details>
-
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa</h3></summary>
-
+  <summary><h3>E. T+1 Mgg s.d. T+2 Bln</h3></summary>
+  <p><strong>Catatan:</strong> Demobilisasi, lessons learned, tutup buku.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa secara tepat dalam rangkaian bukti dan data mengenai hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam bukti dan data mengenai hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa</li>
-    <li>Pokok kegagalan model hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa pada subbab ini</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dimensi hitung terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — run-to-failure sah untuk mode tanpa konsekuensi serius. Unsur istilah yang menyusunnya (hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa bertumpu pada pakem kelompok ini: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa diambil kasus yang memuat hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa, lalu hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa dikerjakan mengikuti pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa. Ruang subbab sebelumnya ("Penerapan hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa pada kasus nyata") dan subbab berikutnya ("Sintesis sementara mengenai hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa dengan pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Bekal siklus TA berikutnya.</p>
+  <h4>Poin bahasan</h4><p>Lessons 1-2 mgg; tutup buku <=60 hr.</p>
+  <h4>Definisi &amp; notasi</h4><p>Punch List B ke planner rutin.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Bersih area. (2) Rapat. (3) Arsip close-out.</p>
+  <h4>Contoh &amp; latihan</h4><p>Hemat berbulan-bulan bagi tim berikutnya. Latihan: tenggat lessons learned (kunci: 1-2 minggu).</p>
+  <h4>Batas Cakupan</h4><p>Integrasi Bab 10.</p>
+  <h4>Keterkaitan</h4><p>Menutup peta mundur. Sumber: Lenahan (2005), Bab 12.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa secara tepat dalam rangkaian bukti dan data mengenai hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa dalam bukti dan data mengenai hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; kerangka kerja terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Pembaca dikenalkan pada kosakata pokoknya — hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa diringkas oleh pakem kelompok berikut: tujuh pertanyaan Moubray menuntun analisis RCM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa dari awal sampai akhir: rumusan soal, penerapan pakem RCM mulai dari fungsi, bukan dari komponen pada hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa" sebagai bekal masuk; tanpa bekal itu, hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan dengan integrity inspection (→ Buku 44–45 (Rekayasa sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 18: Parameter penentu dan sensitivitasnya pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Shutdown dan Turnaround Plant: Eksekusi Tanpa Panik" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui mekanisme kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan langkah demi langkah; Bukti, data, dan contoh pendukung kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan; Penerapan kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan pada kasus nyata; Salah tafsir yang lazim mengenai kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 18: Sintesis Buku 26, 27, dan 28</h2></summary>
+<p><strong>Catatan:</strong> Rangkuman utuh rutin, CBM, dan turnaround besar.</p>
   <details>
-  <summary><h3>A. Mekanisme kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Peta Konsep Turnaround Tanpa Panik</h3></summary>
+  <p><strong>Catatan:</strong> T-12 ke T+2 terukur aman.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan. Pada akhir subbab, pembaca sanggup membedakan kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dalam parameter penentu dan sensitivitasnya pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan</li>
-    <li>Pokok langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; dimensi hitung terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Istilah penyusunnya — kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan diringkas oleh pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan dari awal sampai akhir: rumusan soal, penerapan pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem RCM mulai dari fungsi, bukan dari komponen, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Melihat Bab 1-17 utuh.</p>
+  <h4>Poin bahasan</h4><p>Safety, Quality, Schedule, Cost.</p>
+  <h4>Definisi &amp; notasi</h4><p>Persiapan awal hapus kepanikan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Mulai awal. (2) Freeze. (3) QA & PSSR.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ubah krisis stres jadi proyek terkendali. Latihan: 2 rujukan utama Buku 28 (kunci: Lenahan 2005 & Palmer 2019).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menambah teori.</p>
+  <h4>Keterkaitan</h4><p>Sintesis Buku 28. Sumber: Lenahan (2005); Palmer (2019).</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan</h3></summary>
-
+  <summary><h3>B. Integrasi Buku 26, 27, dan 28</h3></summary>
+  <p><strong>Catatan:</strong> Sinergi rutin, CBM, dan TA besar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam parameter penentu dan sensitivitasnya pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan pada subbab ini</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; dimensi hitung terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: perawatan intrusif berlebih justru dapat memicu cacat baru. Istilah penyusunnya — kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan diringkas oleh pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan dari awal sampai akhir: rumusan soal, penerapan pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan langkah demi langkah") dan subbab berikutnya ("Penerapan kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Kesatuan operasional pabrik.</p>
+  <h4>Poin bahasan</h4><p>26: rutin. 27: CBM. 28: TA besar.</p>
+  <h4>Definisi &amp; notasi</h4><p>CBM saring scope TA; planning jadi fondasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Rapi harian. (2) Tutup CBM. (3) TA berbasis data.</p>
+  <h4>Contoh &amp; latihan</h4><p>Keandalan tinggi, biaya stabil, nol LTI. Latihan: urutan peran 3 buku (kunci: planning -> CBM -> TA).</p>
+  <h4>Batas Cakupan</h4><p>Sintesis lintas putaran.</p>
+  <h4>Keterkaitan</h4><p>Rangkuman estafet. Sumber: Lenahan (2005); Palmer (2019).</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Jembatan ke Buku 44-46 dan 50</h3></summary>
+  <p><strong>Catatan:</strong> Rujukan RBI, EPC, dan proyek kapital.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dalam parameter penentu dan sensitivitasnya pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan</li>
-    <li>Pokok pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; kerangka kerja terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: RCM mulai dari fungsi, bukan dari komponen. Pembaca dikenalkan pada kosakata pokoknya — kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: run-to-failure sah untuk mode tanpa konsekuensi serius. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan yang memuat kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional diterapkan pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan") dan subbab berikutnya ("Salah tafsir yang lazim mengenai kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan" sebagai bekal masuk; tanpa bekal itu, kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem tujuh pertanyaan Moubray menuntun analisis RCM dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (run-to-failure sah untuk mode tanpa konsekuensi serius); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Batas resmi proyek lebih besar.</p>
+  <h4>Poin bahasan</h4><p>44-45 RBI, 46 EPC, 50 kapital.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pisah anggaran bila jalan bareng.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Rujuk 44/45/46/50 sesuai kebutuhan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jaga jalur kritis TA bebas gangguan ekspansi. Latihan: buku bahas proyek kapital (kunci: Buku 50).</p>
+  <h4>Batas Cakupan</h4><p>Sesuai Batas Cakupan.</p>
+  <h4>Keterkaitan</h4><p>Navigasi cabang. Sumber: Lenahan (2005), Bab 3 & 5.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan</h3></summary>
-
+  <summary><h3>D. Budaya Eksekusi Tenang</h3></summary>
+  <p><strong>Catatan:</strong> Standar permanen antar siklus TA.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan dalam parameter penentu dan sensitivitasnya pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; kerangka kerja terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: run-to-failure sah untuk mode tanpa konsekuensi serius. Pembaca dikenalkan pada kosakata pokoknya — kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan diringkas oleh pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan dari awal sampai akhir: rumusan soal, penerapan pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan. Ruang subbab sebelumnya ("Penerapan kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem tujuh pertanyaan Moubray menuntun analisis RCM; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem RCM mulai dari fungsi, bukan dari komponen, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Kaderisasi dan apresiasi aman.</p>
+  <h4>Poin bahasan</h4><p>Tinjau close-out 1 th sebelum TA berikut.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tiap siklus wajib lebih baik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tinjau arsip. (2) Latih kader. (3) Rayakan KPI.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tak hilang arah saat senior pensiun. Latihan: cara pastikan perbaikan antar siklus (kunci: tinjau close-out sebelumnya).</p>
+  <h4>Batas Cakupan</h4><p>Kepemimpinan teknik.</p>
+  <h4>Keterkaitan</h4><p>Warisan berkelanjutan. Sumber: Lenahan (2005), Bab 12.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan</h3></summary>
-
+  <summary><h3>E. Daftar Periksa Kesiapan Pembaca</h3></summary>
+  <p><strong>Catatan:</strong> Verifikasi akhir penguasaan TA/STO.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan dalam parameter penentu dan sensitivitasnya pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; kerangka kerja terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Unsur istilah yang menyusunnya (kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan diringkas oleh pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan dari awal sampai akhir: rumusan soal, penerapan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan" sebagai bekal masuk; tanpa bekal itu, kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem run-to-failure sah untuk mode tanpa konsekuensi serius; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Siap berkontribusi di tim TA.</p>
+  <h4>Poin bahasan</h4><p>T-12, freeze, CPM, pre-shutdown, blind, PSSR, EVM.</p>
+  <h4>Definisi &amp; notasi</h4><p>Utamakan K3, kunci lingkup, jaga mutu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Terapkan template Bab 16. (2) Latih EV. (3) Arsip rapi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ubah shutdown jadi operasi aman tepat waktu. Latihan: 2 dokumen K3/mutu krusial pra-start (kunci: blind register & PSSR).</p>
+  <h4>Batas Cakupan</h4><p>Menutup Buku 28.</p>
+  <h4>Keterkaitan</h4><p>Penutup resmi Buku 28. Sumber: Lenahan (2005); Palmer (2019).</p>
   </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan dalam parameter penentu dan sensitivitasnya pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; dimensi hitung terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — run-to-failure sah untuk mode tanpa konsekuensi serius. Istilah penyusunnya — kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan bertumpu pada pakem kelompok ini: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan diambil kasus yang memuat kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan, lalu kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan dikerjakan mengikuti pakem perawatan intrusif berlebih justru dapat memicu cacat baru sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan" sebagai bekal masuk; tanpa bekal itu, kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan dengan pakem tujuh pertanyaan Moubray menuntun analisis RCM; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan, kekeliruan khas pembaca adalah tertukar antara kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan dalam parameter penentu dan sensitivitasnya pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan</li>
-    <li>Kerangka: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; kerangka kerja terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Unsur istilah yang menyusunnya (kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan yang memuat kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan: diketahui dan ditanyakan ditulis lebih dulu, pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus diterapkan pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan" sebagai bekal masuk; tanpa bekal itu, kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada kontrak EPC/EPCM dijelaskan di Buku 46 (Rekayasa Terapan dan untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami turnaround (TA/STO): siklus perencanaan (scope definition". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem tujuh pertanyaan Moubray menuntun analisis RCM dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
-<details>
-<summary><h2>Bab 19: Perbandingan pendekatan dalam memahami turnaround (TA/STO): siklus perencanaan (scope definition</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Shutdown dan Turnaround Plant: Eksekusi Tanpa Panik" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui besaran penentu dan hubungan dasar turnaround (TA/STO): siklus perencanaan (scope definition; Mekanisme turnaround (TA/STO): siklus perencanaan (scope definition langkah demi langkah; Bukti, data, dan contoh pendukung turnaround (TA/STO): siklus perencanaan (scope definition; Salah tafsir yang lazim mengenai turnaround (TA/STO): siklus perencanaan (scope definition. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami turnaround (TA/STO): siklus perencanaan (scope definition sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar turnaround (TA/STO): siklus perencanaan (scope definition</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan turnaround (TA/STO): siklus perencanaan (scope definition secara tepat dalam rangkaian perbandingan pendekatan dalam memahami turnaround (TA/STO): siklus perencanaan (scope definition. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai turnaround (TA/STO): siklus perencanaan (scope definition — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami turnaround (TA/STO): siklus perencanaan (scope definition</li>
-    <li>Pokok hubungan dasar turnaround (TA/STO): siklus perencanaan (scope definition pada subbab ini</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; dimensi hitung terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: turnaround (TA/STO): siklus perencanaan (scope definition dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — perawatan intrusif berlebih justru dapat memicu cacat baru. Pembaca dikenalkan pada kosakata pokoknya — turnaround (TA/STO): siklus perencanaan (scope definition — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami turnaround (TA/STO): siklus perencanaan (scope definition, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada turnaround (TA/STO): siklus perencanaan (scope definition bertumpu pada pakem kelompok ini: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal turnaround (TA/STO): siklus perencanaan (scope definition dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami turnaround (TA/STO): siklus perencanaan (scope definition diambil kasus yang memuat turnaround (TA/STO): siklus perencanaan (scope definition, lalu turnaround (TA/STO): siklus perencanaan (scope definition dikerjakan mengikuti pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data turnaround (TA/STO): siklus perencanaan (scope definition dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga turnaround (TA/STO): siklus perencanaan (scope definition harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami turnaround (TA/STO): siklus perencanaan (scope definition. Ruang subbab berikutnya ("Mekanisme turnaround (TA/STO): siklus perencanaan (scope definition langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, turnaround (TA/STO): siklus perencanaan (scope definition meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami turnaround (TA/STO): siklus perencanaan (scope definition. Ke depan, hasilnya diteruskan ke "Mekanisme turnaround (TA/STO): siklus perencanaan (scope definition langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami turnaround (TA/STO): siklus perencanaan (scope definition dengan pakem tujuh pertanyaan Moubray menuntun analisis RCM; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada turnaround (TA/STO): siklus perencanaan (scope definition, kekeliruan khas pembaca adalah tertukar antara turnaround (TA/STO): siklus perencanaan (scope definition dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme turnaround (TA/STO): siklus perencanaan (scope definition langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan turnaround (TA/STO): siklus perencanaan (scope definition secara tepat dalam rangkaian perbandingan pendekatan dalam memahami turnaround (TA/STO): siklus perencanaan (scope definition. Pada akhir subbab, pembaca sanggup membedakan turnaround (TA/STO): siklus perencanaan (scope definition dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami turnaround (TA/STO): siklus perencanaan (scope definition.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme turnaround (TA/STO): siklus perencanaan (scope definition langkah demi langkah dalam perbandingan pendekatan dalam memahami turnaround (TA/STO): siklus perencanaan (scope definition</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dimensi hitung terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: turnaround (TA/STO): siklus perencanaan (scope definition dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — RCM mulai dari fungsi, bukan dari komponen. Unsur istilah yang menyusunnya (turnaround (TA/STO): siklus perencanaan (scope definition) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami turnaround (TA/STO): siklus perencanaan (scope definition umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada turnaround (TA/STO): siklus perencanaan (scope definition bertumpu pada pakem kelompok ini: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal turnaround (TA/STO): siklus perencanaan (scope definition dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami turnaround (TA/STO): siklus perencanaan (scope definition diambil kasus yang memuat turnaround (TA/STO): siklus perencanaan (scope definition, lalu turnaround (TA/STO): siklus perencanaan (scope definition dikerjakan mengikuti pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data turnaround (TA/STO): siklus perencanaan (scope definition dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga turnaround (TA/STO): siklus perencanaan (scope definition harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami turnaround (TA/STO): siklus perencanaan (scope definition. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar turnaround (TA/STO): siklus perencanaan (scope definition") dan subbab berikutnya ("Bukti, data, dan contoh pendukung turnaround (TA/STO): siklus perencanaan (scope definition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar turnaround (TA/STO): siklus perencanaan (scope definition" sebagai bekal masuk; tanpa bekal itu, turnaround (TA/STO): siklus perencanaan (scope definition kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung turnaround (TA/STO): siklus perencanaan (scope definition", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami turnaround (TA/STO): siklus perencanaan (scope definition dengan pakem tujuh pertanyaan Moubray menuntun analisis RCM; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada turnaround (TA/STO): siklus perencanaan (scope definition, kekeliruan khas pembaca adalah tertukar antara turnaround (TA/STO): siklus perencanaan (scope definition dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung turnaround (TA/STO): siklus perencanaan (scope definition</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan turnaround (TA/STO): siklus perencanaan (scope definition secara tepat dalam rangkaian perbandingan pendekatan dalam memahami turnaround (TA/STO): siklus perencanaan (scope definition. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai turnaround (TA/STO): siklus perencanaan (scope definition — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami turnaround (TA/STO): siklus perencanaan (scope definition</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung turnaround (TA/STO): siklus perencanaan (scope definition pada subbab ini</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; dimensi hitung terkait: RCM mulai dari fungsi, bukan dari komponen</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti turnaround (TA/STO): siklus perencanaan (scope definition sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Pembaca dikenalkan pada kosakata pokoknya — turnaround (TA/STO): siklus perencanaan (scope definition — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami turnaround (TA/STO): siklus perencanaan (scope definition, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur turnaround (TA/STO): siklus perencanaan (scope definition diringkas oleh pakem kelompok berikut: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi turnaround (TA/STO): siklus perencanaan (scope definition pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus turnaround (TA/STO): siklus perencanaan (scope definition dari awal sampai akhir: rumusan soal, penerapan pakem perawatan intrusif berlebih justru dapat memicu cacat baru pada turnaround (TA/STO): siklus perencanaan (scope definition, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data turnaround (TA/STO): siklus perencanaan (scope definition yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang turnaround (TA/STO): siklus perencanaan (scope definition dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami turnaround (TA/STO): siklus perencanaan (scope definition dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme turnaround (TA/STO): siklus perencanaan (scope definition langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai turnaround (TA/STO): siklus perencanaan (scope definition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme turnaround (TA/STO): siklus perencanaan (scope definition langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, turnaround (TA/STO): siklus perencanaan (scope definition kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai turnaround (TA/STO): siklus perencanaan (scope definition", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil turnaround (TA/STO): siklus perencanaan (scope definition sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai turnaround (TA/STO): siklus perencanaan (scope definition</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan turnaround (TA/STO): siklus perencanaan (scope definition secara tepat dalam rangkaian perbandingan pendekatan dalam memahami turnaround (TA/STO): siklus perencanaan (scope definition. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai turnaround (TA/STO): siklus perencanaan (scope definition — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai turnaround (TA/STO): siklus perencanaan (scope definition dalam perbandingan pendekatan dalam memahami turnaround (TA/STO): siklus perencanaan (scope definition</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; dimensi hitung terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah turnaround (TA/STO): siklus perencanaan (scope definition, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: run-to-failure sah untuk mode tanpa konsekuensi serius. Unsur istilah yang menyusunnya (turnaround (TA/STO): siklus perencanaan (scope definition) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami turnaround (TA/STO): siklus perencanaan (scope definition umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks turnaround (TA/STO): siklus perencanaan (scope definition.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada turnaround (TA/STO): siklus perencanaan (scope definition, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami turnaround (TA/STO): siklus perencanaan (scope definition yang memuat turnaround (TA/STO): siklus perencanaan (scope definition: diketahui dan ditanyakan ditulis lebih dulu, pakem tujuh pertanyaan Moubray menuntun analisis RCM diterapkan pada turnaround (TA/STO): siklus perencanaan (scope definition baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada turnaround (TA/STO): siklus perencanaan (scope definition diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada turnaround (TA/STO): siklus perencanaan (scope definition, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami turnaround (TA/STO): siklus perencanaan (scope definition. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung turnaround (TA/STO): siklus perencanaan (scope definition") dan subbab berikutnya ("Pertanyaan terbuka terkait turnaround (TA/STO): siklus perencanaan (scope definition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung turnaround (TA/STO): siklus perencanaan (scope definition" sebagai bekal masuk; tanpa bekal itu, turnaround (TA/STO): siklus perencanaan (scope definition kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait turnaround (TA/STO): siklus perencanaan (scope definition", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada turnaround (TA/STO): siklus perencanaan (scope definition ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kurva P-F memberi jendela deteksi sebelum gagal fungsional); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait turnaround (TA/STO): siklus perencanaan (scope definition</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan turnaround (TA/STO): siklus perencanaan (scope definition secara tepat dalam rangkaian perbandingan pendekatan dalam memahami turnaround (TA/STO): siklus perencanaan (scope definition. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai turnaround (TA/STO): siklus perencanaan (scope definition — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait turnaround (TA/STO): siklus perencanaan (scope definition dalam perbandingan pendekatan dalam memahami turnaround (TA/STO): siklus perencanaan (scope definition</li>
-    <li>Kerangka: tujuh pertanyaan Moubray menuntun analisis RCM; dimensi hitung terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti turnaround (TA/STO): siklus perencanaan (scope definition sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: run-to-failure sah untuk mode tanpa konsekuensi serius. Istilah penyusunnya — turnaround (TA/STO): siklus perencanaan (scope definition — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami turnaround (TA/STO): siklus perencanaan (scope definition. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur turnaround (TA/STO): siklus perencanaan (scope definition diringkas oleh pakem kelompok berikut: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi turnaround (TA/STO): siklus perencanaan (scope definition pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus turnaround (TA/STO): siklus perencanaan (scope definition dari awal sampai akhir: rumusan soal, penerapan pakem perawatan intrusif berlebih justru dapat memicu cacat baru pada turnaround (TA/STO): siklus perencanaan (scope definition, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data turnaround (TA/STO): siklus perencanaan (scope definition yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang turnaround (TA/STO): siklus perencanaan (scope definition dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami turnaround (TA/STO): siklus perencanaan (scope definition. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai turnaround (TA/STO): siklus perencanaan (scope definition") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan turnaround (TA/STO): siklus perencanaan (scope definition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai turnaround (TA/STO): siklus perencanaan (scope definition" sebagai bekal masuk; tanpa bekal itu, turnaround (TA/STO): siklus perencanaan (scope definition kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan turnaround (TA/STO): siklus perencanaan (scope definition", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil turnaround (TA/STO): siklus perencanaan (scope definition sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan turnaround (TA/STO): siklus perencanaan (scope definition</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan turnaround (TA/STO): siklus perencanaan (scope definition secara tepat dalam rangkaian perbandingan pendekatan dalam memahami turnaround (TA/STO): siklus perencanaan (scope definition. Pada akhir subbab, pembaca sanggup membedakan turnaround (TA/STO): siklus perencanaan (scope definition dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami turnaround (TA/STO): siklus perencanaan (scope definition.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan turnaround (TA/STO): siklus perencanaan (scope definition dalam perbandingan pendekatan dalam memahami turnaround (TA/STO): siklus perencanaan (scope definition</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; dimensi hitung terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: turnaround (TA/STO): siklus perencanaan (scope definition dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Unsur istilah yang menyusunnya (turnaround (TA/STO): siklus perencanaan (scope definition) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami turnaround (TA/STO): siklus perencanaan (scope definition umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada turnaround (TA/STO): siklus perencanaan (scope definition bertumpu pada pakem kelompok ini: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal turnaround (TA/STO): siklus perencanaan (scope definition dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami turnaround (TA/STO): siklus perencanaan (scope definition diambil kasus yang memuat turnaround (TA/STO): siklus perencanaan (scope definition, lalu turnaround (TA/STO): siklus perencanaan (scope definition dikerjakan mengikuti pakem run-to-failure sah untuk mode tanpa konsekuensi serius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data turnaround (TA/STO): siklus perencanaan (scope definition dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga turnaround (TA/STO): siklus perencanaan (scope definition harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami turnaround (TA/STO): siklus perencanaan (scope definition. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait turnaround (TA/STO): siklus perencanaan (scope definition") dan subbab berikutnya ("Sintesis sementara mengenai turnaround (TA/STO): siklus perencanaan (scope definition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait turnaround (TA/STO): siklus perencanaan (scope definition" sebagai bekal masuk; tanpa bekal itu, turnaround (TA/STO): siklus perencanaan (scope definition kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai turnaround (TA/STO): siklus perencanaan (scope definition", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami turnaround (TA/STO): siklus perencanaan (scope definition dengan pakem tujuh pertanyaan Moubray menuntun analisis RCM; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada turnaround (TA/STO): siklus perencanaan (scope definition, kekeliruan khas pembaca adalah tertukar antara turnaround (TA/STO): siklus perencanaan (scope definition dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai turnaround (TA/STO): siklus perencanaan (scope definition</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan turnaround (TA/STO): siklus perencanaan (scope definition secara tepat dalam rangkaian perbandingan pendekatan dalam memahami turnaround (TA/STO): siklus perencanaan (scope definition. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil turnaround (TA/STO): siklus perencanaan (scope definition dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai turnaround (TA/STO): siklus perencanaan (scope definition dalam perbandingan pendekatan dalam memahami turnaround (TA/STO): siklus perencanaan (scope definition</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; kerangka kerja terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah turnaround (TA/STO): siklus perencanaan (scope definition, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Unsur istilah yang menyusunnya (turnaround (TA/STO): siklus perencanaan (scope definition) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami turnaround (TA/STO): siklus perencanaan (scope definition umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tujuh pertanyaan Moubray menuntun analisis RCM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks turnaround (TA/STO): siklus perencanaan (scope definition.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada turnaround (TA/STO): siklus perencanaan (scope definition, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami turnaround (TA/STO): siklus perencanaan (scope definition yang memuat turnaround (TA/STO): siklus perencanaan (scope definition: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional diterapkan pada turnaround (TA/STO): siklus perencanaan (scope definition baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada turnaround (TA/STO): siklus perencanaan (scope definition diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada turnaround (TA/STO): siklus perencanaan (scope definition, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami turnaround (TA/STO): siklus perencanaan (scope definition dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan turnaround (TA/STO): siklus perencanaan (scope definition") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan turnaround (TA/STO): siklus perencanaan (scope definition" sebagai bekal masuk; tanpa bekal itu, turnaround (TA/STO): siklus perencanaan (scope definition kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami turnaround (TA/STO): siklus perencanaan (scope definition untuk dipakai pada bab berikutnya, "Keterkaitan eksekusi harian dengan bahasan lain di buku ini". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem perawatan intrusif berlebih justru dapat memicu cacat baru dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 20: Keterkaitan eksekusi harian dengan bahasan lain di buku ini</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Shutdown dan Turnaround Plant: Eksekusi Tanpa Panik" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui besaran penentu dan hubungan dasar eksekusi harian; Penerapan eksekusi harian pada kasus nyata; Batas keabsahan dan kegagalan model eksekusi harian; Pertanyaan terbuka terkait eksekusi harian. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan eksekusi harian dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar eksekusi harian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eksekusi harian secara tepat dalam rangkaian keterkaitan eksekusi harian dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil eksekusi harian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam keterkaitan eksekusi harian dengan bahasan lain di buku ini</li>
-    <li>Pokok hubungan dasar eksekusi harian pada subbab ini</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; dimensi hitung terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: eksekusi harian dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Istilah penyusunnya — eksekusi harian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan eksekusi harian dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada eksekusi harian bertumpu pada pakem kelompok ini: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal eksekusi harian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan eksekusi harian dengan bahasan lain di buku ini diambil kasus yang memuat eksekusi harian, lalu eksekusi harian dikerjakan mengikuti pakem run-to-failure sah untuk mode tanpa konsekuensi serius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data eksekusi harian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga eksekusi harian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan eksekusi harian dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Penerapan eksekusi harian pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, eksekusi harian meletakkan bekal bagi seluruh rangkaian keterkaitan eksekusi harian dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Penerapan eksekusi harian pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan keterkaitan eksekusi harian dengan bahasan lain di buku ini dengan pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada eksekusi harian, kekeliruan khas pembaca adalah tertukar antara eksekusi harian dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan eksekusi harian pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eksekusi harian secara tepat dalam rangkaian keterkaitan eksekusi harian dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai eksekusi harian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan eksekusi harian pada kasus nyata dalam keterkaitan eksekusi harian dengan bahasan lain di buku ini</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; dimensi hitung terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: eksekusi harian dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Unsur istilah yang menyusunnya (eksekusi harian) diurai lebih dulu, sebab kekeliruan pada keterkaitan eksekusi harian dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada eksekusi harian bertumpu pada pakem kelompok ini: perawatan intrusif berlebih justru dapat memicu cacat baru. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal eksekusi harian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan eksekusi harian dengan bahasan lain di buku ini diambil kasus yang memuat eksekusi harian, lalu eksekusi harian dikerjakan mengikuti pakem run-to-failure sah untuk mode tanpa konsekuensi serius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data eksekusi harian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga eksekusi harian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan eksekusi harian dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar eksekusi harian") dan subbab berikutnya ("Batas keabsahan dan kegagalan model eksekusi harian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar eksekusi harian" sebagai bekal masuk; tanpa bekal itu, eksekusi harian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model eksekusi harian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan keterkaitan eksekusi harian dengan bahasan lain di buku ini dengan pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada eksekusi harian, kekeliruan khas pembaca adalah tertukar antara eksekusi harian dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model eksekusi harian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eksekusi harian secara tepat dalam rangkaian keterkaitan eksekusi harian dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil eksekusi harian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam keterkaitan eksekusi harian dengan bahasan lain di buku ini</li>
-    <li>Pokok kegagalan model eksekusi harian pada subbab ini</li>
-    <li>Kerangka: run-to-failure sah untuk mode tanpa konsekuensi serius; kerangka kerja terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah eksekusi harian, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: run-to-failure sah untuk mode tanpa konsekuensi serius. Unsur istilah yang menyusunnya (eksekusi harian) diurai lebih dulu, sebab kekeliruan pada keterkaitan eksekusi harian dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks eksekusi harian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada eksekusi harian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan eksekusi harian dengan bahasan lain di buku ini yang memuat eksekusi harian: diketahui dan ditanyakan ditulis lebih dulu, pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding diterapkan pada eksekusi harian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada eksekusi harian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada eksekusi harian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan eksekusi harian dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Penerapan eksekusi harian pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait eksekusi harian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan eksekusi harian pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, eksekusi harian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait eksekusi harian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait eksekusi harian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eksekusi harian secara tepat dalam rangkaian keterkaitan eksekusi harian dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok eksekusi harian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait eksekusi harian dalam keterkaitan eksekusi harian dengan bahasan lain di buku ini</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; kerangka kerja terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: eksekusi harian dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Unsur istilah yang menyusunnya (eksekusi harian) diurai lebih dulu, sebab kekeliruan pada keterkaitan eksekusi harian dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada eksekusi harian bertumpu pada pakem kelompok ini: RCM mulai dari fungsi, bukan dari komponen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal eksekusi harian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan eksekusi harian dengan bahasan lain di buku ini diambil kasus yang memuat eksekusi harian, lalu eksekusi harian dikerjakan mengikuti pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data eksekusi harian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga eksekusi harian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan eksekusi harian dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model eksekusi harian") dan subbab berikutnya ("Sejarah singkat pemahaman tentang eksekusi harian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model eksekusi harian" sebagai bekal masuk; tanpa bekal itu, eksekusi harian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang eksekusi harian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan keterkaitan eksekusi harian dengan bahasan lain di buku ini dengan pakem perawatan intrusif berlebih justru dapat memicu cacat baru; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang eksekusi harian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eksekusi harian secara tepat dalam rangkaian keterkaitan eksekusi harian dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai eksekusi harian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang eksekusi harian dalam keterkaitan eksekusi harian dengan bahasan lain di buku ini</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; dimensi hitung terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: eksekusi harian dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Istilah penyusunnya — eksekusi harian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan eksekusi harian dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada eksekusi harian bertumpu pada pakem kelompok ini: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal eksekusi harian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan eksekusi harian dengan bahasan lain di buku ini diambil kasus yang memuat eksekusi harian, lalu eksekusi harian dikerjakan mengikuti pakem run-to-failure sah untuk mode tanpa konsekuensi serius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data eksekusi harian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga eksekusi harian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan eksekusi harian dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait eksekusi harian") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan eksekusi harian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait eksekusi harian" sebagai bekal masuk; tanpa bekal itu, eksekusi harian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan eksekusi harian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan keterkaitan eksekusi harian dengan bahasan lain di buku ini dengan pakem perawatan intrusif berlebih justru dapat memicu cacat baru; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan eksekusi harian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eksekusi harian secara tepat dalam rangkaian keterkaitan eksekusi harian dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil eksekusi harian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan eksekusi harian dalam keterkaitan eksekusi harian dengan bahasan lain di buku ini</li>
-    <li>Kerangka: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dimensi hitung terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti eksekusi harian sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Pembaca dikenalkan pada kosakata pokoknya — eksekusi harian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan eksekusi harian dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur eksekusi harian diringkas oleh pakem kelompok berikut: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi eksekusi harian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus eksekusi harian dari awal sampai akhir: rumusan soal, penerapan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus pada eksekusi harian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data eksekusi harian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang eksekusi harian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan eksekusi harian dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang eksekusi harian") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam eksekusi harian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang eksekusi harian" sebagai bekal masuk; tanpa bekal itu, eksekusi harian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam eksekusi harian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem run-to-failure sah untuk mode tanpa konsekuensi serius; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil eksekusi harian sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada eksekusi harian rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan eksekusi harian dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam eksekusi harian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eksekusi harian secara tepat dalam rangkaian keterkaitan eksekusi harian dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok eksekusi harian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam eksekusi harian dalam keterkaitan eksekusi harian dengan bahasan lain di buku ini</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; dimensi hitung terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti eksekusi harian sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Istilah penyusunnya — eksekusi harian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan eksekusi harian dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur eksekusi harian diringkas oleh pakem kelompok berikut: kurva P-F memberi jendela deteksi sebelum gagal fungsional. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi eksekusi harian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus eksekusi harian dari awal sampai akhir: rumusan soal, penerapan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus pada eksekusi harian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data eksekusi harian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang eksekusi harian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan eksekusi harian dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan eksekusi harian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan eksekusi harian" sebagai bekal masuk; tanpa bekal itu, eksekusi harian kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan eksekusi harian dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Teknik analisis terkait cost control dan earned value sekilas". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem tujuh pertanyaan Moubray menuntun analisis RCM; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil eksekusi harian sebagai bahan mentahnya.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 21: Teknik analisis terkait cost control dan earned value sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Shutdown dan Turnaround Plant: Eksekusi Tanpa Panik" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui besaran penentu dan hubungan dasar cost control dan earned value sekilas; Bukti, data, dan contoh pendukung cost control dan earned value sekilas; Batas keabsahan dan kegagalan model cost control dan earned value sekilas; Pertanyaan terbuka terkait cost control dan earned value sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait cost control dan earned value sekilas sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar cost control dan earned value sekilas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cost control dan earned value sekilas secara tepat dalam rangkaian teknik analisis terkait cost control dan earned value sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cost control dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam teknik analisis terkait cost control dan earned value sekilas</li>
-    <li>Pokok hubungan dasar cost control pada subbab ini</li>
-    <li>Pokok earned value sekilas pada subbab ini</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; kerangka kerja terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cost control dan earned value sekilas, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Unsur istilah yang menyusunnya (cost control; earned value sekilas) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait cost control dan earned value sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cost control dan earned value sekilas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cost control dan earned value sekilas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait cost control dan earned value sekilas yang memuat cost control: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional diterapkan pada cost control dan earned value sekilas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cost control diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cost control dan earned value sekilas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait cost control dan earned value sekilas. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung cost control dan earned value sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, cost control dan earned value sekilas meletakkan bekal bagi seluruh rangkaian teknik analisis terkait cost control dan earned value sekilas. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung cost control dan earned value sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada cost control dan earned value sekilas ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (RCM mulai dari fungsi, bukan dari komponen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung cost control dan earned value sekilas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cost control dan earned value sekilas secara tepat dalam rangkaian teknik analisis terkait cost control dan earned value sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cost control dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam teknik analisis terkait cost control dan earned value sekilas</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung cost control pada subbab ini</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; kerangka kerja terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cost control dan earned value sekilas dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tujuh pertanyaan Moubray menuntun analisis RCM. Unsur istilah yang menyusunnya (cost control; earned value sekilas) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait cost control dan earned value sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cost control dan earned value sekilas bertumpu pada pakem kelompok ini: perawatan intrusif berlebih justru dapat memicu cacat baru. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cost control dan earned value sekilas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait cost control dan earned value sekilas diambil kasus yang memuat cost control, lalu cost control dan earned value sekilas dikerjakan mengikuti pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cost control dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cost control dan earned value sekilas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait cost control dan earned value sekilas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar cost control dan earned value sekilas") dan subbab berikutnya ("Batas keabsahan dan kegagalan model cost control dan earned value sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar cost control dan earned value sekilas" sebagai bekal masuk; tanpa bekal itu, cost control dan earned value sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model cost control dan earned value sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan teknik analisis terkait cost control dan earned value sekilas dengan pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model cost control dan earned value sekilas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cost control dan earned value sekilas secara tepat dalam rangkaian teknik analisis terkait cost control dan earned value sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cost control dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam teknik analisis terkait cost control dan earned value sekilas</li>
-    <li>Pokok kegagalan model cost control pada subbab ini</li>
-    <li>Pokok earned value sekilas pada subbab ini</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; dimensi hitung terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cost control dan earned value sekilas sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Unsur istilah yang menyusunnya (cost control; earned value sekilas) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait cost control dan earned value sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cost control dan earned value sekilas diringkas oleh pakem kelompok berikut: RCM mulai dari fungsi, bukan dari komponen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cost control dan earned value sekilas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cost control dari awal sampai akhir: rumusan soal, penerapan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus pada cost control dan earned value sekilas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cost control yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cost control dan earned value sekilas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait cost control dan earned value sekilas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung cost control dan earned value sekilas") dan subbab berikutnya ("Pertanyaan terbuka terkait cost control dan earned value sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung cost control dan earned value sekilas" sebagai bekal masuk; tanpa bekal itu, cost control dan earned value sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait cost control dan earned value sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem run-to-failure sah untuk mode tanpa konsekuensi serius; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cost control dan earned value sekilas sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait cost control dan earned value sekilas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cost control dan earned value sekilas secara tepat dalam rangkaian teknik analisis terkait cost control dan earned value sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok cost control tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait cost control dalam teknik analisis terkait cost control dan earned value sekilas</li>
-    <li>Pokok earned value sekilas pada subbab ini</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; kerangka kerja terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cost control dan earned value sekilas dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tujuh pertanyaan Moubray menuntun analisis RCM. Pembaca dikenalkan pada kosakata pokoknya — cost control; earned value sekilas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait cost control dan earned value sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cost control dan earned value sekilas bertumpu pada pakem kelompok ini: perawatan intrusif berlebih justru dapat memicu cacat baru. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cost control dan earned value sekilas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait cost control dan earned value sekilas diambil kasus yang memuat cost control, lalu cost control dan earned value sekilas dikerjakan mengikuti pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cost control dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cost control dan earned value sekilas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait cost control dan earned value sekilas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model cost control dan earned value sekilas") dan subbab berikutnya ("Sejarah singkat pemahaman tentang cost control dan earned value sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model cost control dan earned value sekilas" sebagai bekal masuk; tanpa bekal itu, cost control dan earned value sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang cost control dan earned value sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan teknik analisis terkait cost control dan earned value sekilas dengan pakem RCM mulai dari fungsi, bukan dari komponen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang cost control dan earned value sekilas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cost control dan earned value sekilas secara tepat dalam rangkaian teknik analisis terkait cost control dan earned value sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cost control — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang cost control dalam teknik analisis terkait cost control dan earned value sekilas</li>
-    <li>Pokok earned value sekilas pada subbab ini</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; kerangka kerja terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cost control dan earned value sekilas sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Istilah penyusunnya — cost control; earned value sekilas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait cost control dan earned value sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cost control dan earned value sekilas diringkas oleh pakem kelompok berikut: perawatan intrusif berlebih justru dapat memicu cacat baru. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cost control dan earned value sekilas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cost control dari awal sampai akhir: rumusan soal, penerapan pakem run-to-failure sah untuk mode tanpa konsekuensi serius pada cost control dan earned value sekilas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cost control yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cost control dan earned value sekilas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait cost control dan earned value sekilas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait cost control dan earned value sekilas") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan cost control dan earned value sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait cost control dan earned value sekilas" sebagai bekal masuk; tanpa bekal itu, cost control dan earned value sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan cost control dan earned value sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cost control dan earned value sekilas sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan cost control dan earned value sekilas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cost control dan earned value sekilas secara tepat dalam rangkaian teknik analisis terkait cost control dan earned value sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cost control — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan cost control dalam teknik analisis terkait cost control dan earned value sekilas</li>
-    <li>Pokok earned value sekilas pada subbab ini</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; dimensi hitung terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cost control dan earned value sekilas, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Unsur istilah yang menyusunnya (cost control; earned value sekilas) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait cost control dan earned value sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cost control dan earned value sekilas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cost control dan earned value sekilas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait cost control dan earned value sekilas yang memuat cost control: diketahui dan ditanyakan ditulis lebih dulu, pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding diterapkan pada cost control dan earned value sekilas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cost control diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cost control dan earned value sekilas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait cost control dan earned value sekilas. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang cost control dan earned value sekilas") dan subbab berikutnya ("Sintesis sementara mengenai cost control dan earned value sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang cost control dan earned value sekilas" sebagai bekal masuk; tanpa bekal itu, cost control dan earned value sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai cost control dan earned value sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem run-to-failure sah untuk mode tanpa konsekuensi serius dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada cost control dan earned value sekilas ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (OEE mengukur ketersediaan, kinerja, dan mutu sekaligus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai cost control dan earned value sekilas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cost control dan earned value sekilas secara tepat dalam rangkaian teknik analisis terkait cost control dan earned value sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cost control — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai cost control dalam teknik analisis terkait cost control dan earned value sekilas</li>
-    <li>Pokok earned value sekilas pada subbab ini</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; kerangka kerja terkait: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cost control dan earned value sekilas dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tujuh pertanyaan Moubray menuntun analisis RCM. Unsur istilah yang menyusunnya (cost control; earned value sekilas) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait cost control dan earned value sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cost control dan earned value sekilas bertumpu pada pakem kelompok ini: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cost control dan earned value sekilas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait cost control dan earned value sekilas diambil kasus yang memuat cost control, lalu cost control dan earned value sekilas dikerjakan mengikuti pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cost control dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cost control dan earned value sekilas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait cost control dan earned value sekilas. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan cost control dan earned value sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan cost control dan earned value sekilas" sebagai bekal masuk; tanpa bekal itu, cost control dan earned value sekilas kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait cost control dan earned value sekilas untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan teknik analisis terkait cost control dan earned value sekilas dengan pakem perawatan intrusif berlebih justru dapat memicu cacat baru; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 22: Sintesis dan pertanyaan terbuka: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Shutdown dan Turnaround Plant: Eksekusi Tanpa Panik" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Manajemen Perawatan dan RCM). Isi bab bergerak melalui pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini; Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata; Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian sintesis dalam sintesis dan pertanyaan terbuka: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; dimensi hitung terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — run-to-failure sah untuk mode tanpa konsekuensi serius. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: tujuh pertanyaan Moubray menuntun analisis RCM. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem RCM mulai dari fungsi, bukan dari komponen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik dengan pakem perawatan intrusif berlebih justru dapat memicu cacat baru; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sintesis dan pertanyaan terbuka: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik</li>
-    <li>Pokok hubungan dasar sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; dimensi hitung terkait: tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: run-to-failure sah untuk mode tanpa konsekuensi serius. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik. Ruang subbab sebelumnya ("Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem perawatan intrusif berlebih justru dapat memicu cacat baru dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (run-to-failure sah untuk mode tanpa konsekuensi serius); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan sintesis dalam sintesis dan pertanyaan terbuka: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik</li>
-    <li>Pokok pertanyaan terbuka buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: OEE mengukur ketersediaan, kinerja, dan mutu sekaligus; dimensi hitung terkait: kurva P-F memberi jendela deteksi sebelum gagal fungsional</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — run-to-failure sah untuk mode tanpa konsekuensi serius. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: tujuh pertanyaan Moubray menuntun analisis RCM. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem perawatan intrusif berlebih justru dapat memicu cacat baru sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik dengan pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai sintesis dalam sintesis dan pertanyaan terbuka: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: perawatan intrusif berlebih justru dapat memicu cacat baru; kerangka kerja terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: run-to-failure sah untuk mode tanpa konsekuensi serius. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem OEE mengukur ketersediaan, kinerja, dan mutu sekaligus pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik. Ruang subbab sebelumnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem perawatan intrusif berlebih justru dapat memicu cacat baru; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem run-to-failure sah untuk mode tanpa konsekuensi serius, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait sintesis dalam sintesis dan pertanyaan terbuka: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; kerangka kerja terkait: perawatan intrusif berlebih justru dapat memicu cacat baru</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Manajemen Perawatan dan RCM: tujuh pertanyaan Moubray menuntun analisis RCM. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: run-to-failure sah untuk mode tanpa konsekuensi serius. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem perawatan intrusif berlebih justru dapat memicu cacat baru dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sintesis dalam sintesis dan pertanyaan terbuka: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: RCM mulai dari fungsi, bukan dari komponen; dimensi hitung terkait: run-to-failure sah untuk mode tanpa konsekuensi serius</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Manajemen Perawatan dan RCM — tujuh pertanyaan Moubray menuntun analisis RCM. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: run-to-failure sah untuk mode tanpa konsekuensi serius. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem RCM mulai dari fungsi, bukan dari komponen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik dengan pakem perawatan intrusif berlebih justru dapat memicu cacat baru; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan sintesis dalam sintesis dan pertanyaan terbuka: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: kurva P-F memberi jendela deteksi sebelum gagal fungsional; kerangka kerja terkait: tujuh pertanyaan Moubray menuntun analisis RCM</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Manajemen Perawatan dan RCM: run-to-failure sah untuk mode tanpa konsekuensi serius. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: tujuh pertanyaan Moubray menuntun analisis RCM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem kurva P-F memberi jendela deteksi sebelum gagal fungsional pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Manajemen Perawatan dan RCM. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem tugas: on-condition, restorasi terjadwal, buang terjadwal, failure-finding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: shutdown dan Turnaround Plant: Eksekusi Tanpa Panik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tujuh pertanyaan Moubray menuntun analisis RCM, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-</details>
+<h2>Daftar Pustaka Utama</h2>
+<ol>
+  <li><strong>Lenahan, T. (2005).</strong> <em>Turnaround, Shutdown and Outage Management</em>. Oxford: Butterworth-Heinemann. ISBN <code>978-0-7506-6787-6</code>. <a href="https://shop.elsevier.com/books/turnaround-shutdown-and-outage-management/lenahan/978-0-7506-6787-6">https://shop.elsevier.com/books/turnaround-shutdown-and-outage-management/lenahan/978-0-7506-6787-6</a></li>
+  <li><strong>Palmer, R. D. (Doc). (2019).</strong> <em>Maintenance Planning and Scheduling Handbook</em> (4th ed.). New York, NY: McGraw-Hill Education. ISBN <code>978-1-260-13528-2</code>. <a href="https://www.mheducation.com/highered/mhp/product/maintenance-planning-scheduling-handbook-4th-edition.html">https://www.mheducation.com/highered/mhp/product/maintenance-planning-scheduling-handbook-4th-edition.html</a></li>
+</ol>
