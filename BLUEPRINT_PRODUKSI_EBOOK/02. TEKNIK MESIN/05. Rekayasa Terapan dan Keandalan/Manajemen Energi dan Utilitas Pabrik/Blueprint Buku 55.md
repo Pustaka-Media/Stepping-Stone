@@ -1608,7 +1608,7 @@
   <h4>Tujuan</h4>
   <p>Mengganti penggunaan vortex tube atau pipa udara tekan kontinu pada panel listrik dengan pendinginan elektrik hemat energi.</p>
   <h4>Poin bahasan</h4>
-  <p>Perbandingan efisiensi koefisien kinerja (COP): pendingin vortex udara tekan ($	ext{COP} \approx 0{,}1$–$0{,}2$) vs heat exchanger/AC panel ($	ext{COP} \approx 2{,}5$–$3{,}5$) vs kipas filter panel.</p>
+  <p>Perbandingan efisiensi koefisien kinerja (COP): pendingin vortex udara tekan ($\text{COP} \approx 0{,}1$–$0{,}2$) vs heat exchanger/AC panel ($\text{COP} \approx 2{,}5$–$3{,}5$) vs kipas filter panel.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>COP comparison; thermal load (W) of panel.</p>
   <h4>Rumus &amp; prosedur</h4>
