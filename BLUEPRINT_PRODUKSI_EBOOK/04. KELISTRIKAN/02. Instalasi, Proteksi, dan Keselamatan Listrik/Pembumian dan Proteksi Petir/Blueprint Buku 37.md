@@ -7,6 +7,8 @@
   <li><strong>IEC 61643-11 / 61643-12 / 61643-21:</strong> International Electrotechnical Commission, <em>Low-voltage surge protective devices — Performance, selection/application, and telecom/signalling networks</em>. <a href="https://webstore.iec.ch/en/publication/5687">IEC Webstore IEC 61643-11</a></li>
   <li><strong>IEC 60364-4-44 &amp; IEC 60364-5-53:</strong> International Electrotechnical Commission, <em>Protection against voltage disturbances &amp; Selection and erection of SPDs</em>. <a href="https://webstore.iec.ch/en/publication/1884">IEC Webstore</a></li>
   <li><strong>IEC 62305-4:</strong> International Electrotechnical Commission, <em>Protection against lightning — Electrical and electronic systems within structures</em>. <a href="https://webstore.iec.ch/en/publication/6794">IEC Webstore IEC 62305-4</a></li>
+  <li><strong>IEC 60664-1:</strong> International Electrotechnical Commission, <em>Insulation coordination for equipment within low-voltage supply systems</em> (kategori tegangan lebih I–IV). <a href="https://webstore.iec.ch/en/publication/59671">IEC Webstore IEC 60664-1</a></li>
+  <li><strong>IEC 60364-7-710:</strong> International Electrotechnical Commission, <em>Requirements for special installations or locations — Medical locations</em>. <a href="https://webstore.iec.ch/en/publication/61802">IEC Webstore IEC 60364-7-710</a></li>
   <li><strong>SNI 0225:2011 (PUIL 2011 + Amd 1:2013) &amp; SNI 0225:2020 (PUIL 2020 / Permen ESDM No. 7 Tahun 2021):</strong> Badan Standardisasi Nasional (BSN) / Kementerian ESDM RI, <em>Persyaratan Umum Instalasi Listrik</em>. <a href="https://peraturan.bpk.go.id/Details/180040/permen-esdm-no-7-tahun-2021">JDIH BPK</a></li>
 </ul>
 
@@ -98,7 +100,7 @@
 </ul>
 <h4>Definisi &amp; notasi</h4><p>Downtime adalah periode layanan tidak tersedia; $E$ menyatakan energi yang diterima komponen, sedangkan $R$ menyatakan resistansi ekuivalen.</p>
 <h4>Rumus &amp; prosedur</h4><p>Untuk pendekatan tegangan konstan pada resistansi, energi selama waktu $t$ adalah $E=V^2t/R$. Persamaan ini hanya perkiraan energi disipasi dan bukan model lengkap kerusakan semikonduktor.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: tegangan hipotetis $600\ \text{V}$ selama $10\ \mu\text{s}$ pada resistansi ekuivalen $1.200\ \Omega$ menghasilkan $E=600^2\times10\times10^{-6}/1.200=3.600.000\times0{,}00001/1.200=36/1.200=0{,}03\ \text{J}$. Latihan 1.4: Sebutkan dua dampak yang berbeda dari surja pada peralatan elektronik dan operasi sistem kritis.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: tegangan hipotetis $600\ \text{V}$ selama $10\ \mu\text{s}$ pada resistansi ekuivalen $1.200\ \Omega$ menghasilkan $E=600^2\times10\times10^{-6}/1.200=360.000\times0{,}00001/1.200=3{,}6/1.200=0{,}003\ \text{J}$. Latihan 1.4: Sebutkan dua dampak yang berbeda dari surja pada peralatan elektronik dan operasi sistem kritis.</p>
 <h4>Batas Cakupan</h4><p>Perhitungan energi contoh tidak memprediksi ambang kerusakan, yang bergantung pada konstruksi dan kondisi komponen.</p>
 <h4>Keterkaitan</h4><p>Penilaian dampak membantu menetapkan prioritas proteksi dan kebutuhan koordinasi SPD pada sistem yang menuntut kontinuitas layanan.</p>
 <h4>Kesalahan umum</h4><p>Menganggap tidak adanya kerusakan yang terlihat berarti tidak terjadi degradasi atau gangguan layanan akibat surja.</p>
@@ -891,8 +893,8 @@
 </ul>
 <h4>Definisi &amp; notasi</h4><p>$U_{p,\mathrm{eff}}$ menyatakan tegangan efektif yang dipertimbangkan pada peralatan terlindungi setelah pengaruh SPD dan sambungannya diperhitungkan.</p>
 <h4>Rumus &amp; prosedur</h4><p>Untuk perkiraan konservatif, gunakan $U_{p,\mathrm{eff}}\approx U_p+U_L$ apabila kontribusi induktif menambah tegangan pada peralatan; sambungan Kelvin bertujuan mengurangi bagian $U_L$ yang relevan, bukan mengubah rating $U_p$ perangkat.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Jika panjang jalur bersama pada susunan awal 0,62 m dan setelah penataan menjadi 0,28 m, pengurangan panjangnya $0,62-0,28=0,34\,\text{m}$. Dengan pendekatan 1 µH/m dan $di/dt=1.500\,\text{A}/\mu\text{s}=1.500.000.000\,\text{A/s}$, pengurangan tegangan induktif diperkirakan $0,34\times10^{-6}\times1.500.000.000=510\,\text{V}$. Latihan 10.C: Hitung pengurangan perkiraan tegangan induktif jika panjang jalur bersama berubah dari 0,48 m menjadi 0,19 m pada $di/dt=900$ A/µs.</p>
-<h4>Batas Cakupan</h4><p>Contoh hanya menunjukkan kontribusi induktif jalur bersama dan tidak menetapkan kesesuaian konfigurasi bagi suatu produk tertentu.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah SPD memiliki $U_p = 1{,}2\text{ kV}$. Pada sambungan cabang panjang (T-wiring) dengan tambahan jatuh tegangan sambungan $\Delta U_{\text{cabang}} = 0{,}8\text{ kV}$, tegangan efektif di beban menjadi $U_{p,\text{eff}} = 1{,}2 + 0{,}8 = 2{,}0\text{ kV}$. Dengan V-wiring (Kelvin connection), jalur beban mengalir langsung melalui terminal SPD sehingga tambahan jatuh tegangan mendekati $0\text{ kV}$ dan $U_{p,\text{eff}} \approx 1{,}2\text{ kV}$ (turun $40\%$). Latihan 10.3: Bandingkan $U_{p,\text{eff}}$ pada beban berketahanan $U_w = 1{,}5\text{ kV}$ antara SPD $U_p = 1{,}1\text{ kV}$ dengan T-wiring (tambahan $0{,}7\text{ kV}$) dan V-wiring.</p>
+  <h4>Batas Cakupan</h4><p>Contoh hanya menunjukkan kontribusi induktif jalur bersama dan tidak menetapkan kesesuaian konfigurasi bagi suatu produk tertentu.</p>
 <h4>Keterkaitan</h4><p>V-wiring berkaitan langsung dengan pemendekan sambungan SPD dan penerapan aturan panjang kabel.</p>
 <h4>Kesalahan umum</h4><p>Menganggap sambungan V-wiring meniadakan seluruh tegangan induktif atau selalu sesuai untuk semua jenis SPD.</p>
 </details>
@@ -925,8 +927,8 @@
 </ul>
 <h4>Definisi &amp; notasi</h4><p>Busbar ialah penghantar kaku bersama untuk distribusi listrik, sedangkan bar terminal menyediakan titik sambungan bagi penghantar sesuai fungsi rangkaian.</p>
 <h4>Rumus &amp; prosedur</h4><p>Ukur panjang jalur sambungan yang benar-benar dilalui arus surja, perkirakan $L\approx l\times1\,\mu\text{H/m}$, lalu hitung $U_L=L\times di/dt$ untuk membandingkan alternatif tata letak.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Dua tata letak menghasilkan jalur sambungan 0,26 m dan 0,11 m, sehingga selisihnya $0,26-0,11=0,15\,\text{m}$. Pada $di/dt=2.200\,\text{A}/\mu\text{s}=2.200.000.000\,\text{A/s}$, pengurangan perkiraan tegangan induktif ialah $0,15\times10^{-6}\times2.200.000.000=330\,\text{V}$. Latihan 10.E: Bandingkan perkiraan kontribusi tegangan induktif pada jalur 0,32 m dan 0,14 m ketika $di/dt=1.100$ A/µs.</p>
-<h4>Batas Cakupan</h4><p>Prinsip tata letak ini tidak menggantikan persyaratan keselamatan panel, jarak isolasi, kapasitas hantar arus, atau petunjuk produsen.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Pada panel dengan busbar fasa dan busbar PE berjarak $D = 0{,}35\text{ m}$, menggeser rel DIN SPD tepat di antara keduanya memangkas panjang bentang total dari $0{,}62\text{ m}$ menjadi $0{,}28\text{ m}$ (pengurangan geometri jalur sebesar $54{,}8\%$). Penataan jarak terminal simetris juga meminimalkan luas loop induksi magnetis. Latihan 10.5: Hitung persentase pengurangan luas loop persegi panjang bila dimensi sambungan berubah dari $0{,}40\text{ m} \times 0{,}25\text{ m}$ menjadi $0{,}20\text{ m} \times 0{,}15\text{ m}$.</p>
+  <h4>Batas Cakupan</h4><p>Prinsip tata letak ini tidak menggantikan persyaratan keselamatan panel, jarak isolasi, kapasitas hantar arus, atau petunjuk produsen.</p>
 <h4>Keterkaitan</h4><p>Penataan busbar mendukung penerapan sambungan pendek, V-wiring, dan jalur PE yang ringkas.</p>
 <h4>Kesalahan umum</h4><p>Menyusun komponen berdasarkan kerapian visual saja tanpa menelusuri panjang dan lintasan arus surja.</p>
 </details>
@@ -981,7 +983,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>SCB adalah perangkat pemutus khusus yang dipasarkan untuk koordinasi dengan SPD tertentu, sedangkan $I^2t$ menggambarkan integral kuadrat arus terhadap waktu pada interval yang ditinjau.</p>
   <h4>Rumus &amp; prosedur</h4><p>Besaran energi let-through dapat dinyatakan sebagai $I^2t=\int_{0}^{t_{\mathrm{p}}} i^2(t)\,\mathrm{d}t$. Bandingkan data yang relevan hanya dengan batas dan metode pengujian pabrikan; kesamaan $I^2t$ saja tidak membuktikan bahwa fuse gG dan SCB setara.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika data hipotetis sebuah perangkat mencatat arus tetap $1{,}000\,\mathrm{A}$ selama $0{,}02\,\mathrm{s}$, pendekatan arus konstan memberi $I^2t=(1{,}000)^2\times0{,}02=20{,}000\,\mathrm{A^2s}$. Nilai hitung ini hanya contoh matematis, bukan nilai kinerja fuse atau SCB tertentu. Latihan 11.3: Dengan pendekatan arus konstan $800\,\mathrm{A}$ selama $0{,}05\,\mathrm{s}$, hitung $I^2t$ dan jelaskan mengapa hasil itu belum cukup untuk menyatakan koordinasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika data hipotetis sebuah perangkat mencatat arus tetap $1.000\,\mathrm{A}$ selama $0{,}02\,\mathrm{s}$, pendekatan arus konstan memberi $I^2t=(1{,}000)^2\times0{,}02=20.000\,\mathrm{A^2s}$. Nilai hitung ini hanya contoh matematis, bukan nilai kinerja fuse atau SCB tertentu. Latihan 11.3: Dengan pendekatan arus konstan $800\,\mathrm{A}$ selama $0{,}05\,\mathrm{s}$, hitung $I^2t$ dan jelaskan mengapa hasil itu belum cukup untuk menyatakan koordinasi.</p>
   <h4>Batas Cakupan</h4><p>Karakteristik aktual SCB, fuse, dan SPD bergantung pada produk serta hasil uji yang didokumentasikan pabrikan.</p>
   <h4>Keterkaitan</h4><p>Perbedaan karakteristik perangkat memengaruhi selektivitas proteksi pada subbab D.</p>
   <h4>Kesalahan umum</h4><p>Menganggap SCB selalu lebih baik daripada fuse gG atau menganggap semua perangkat dengan rating sama memiliki perilaku sama.</p>
@@ -1015,7 +1017,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Pemutusan adalah penghentian arus gangguan oleh perangkat proteksi, sedangkan kegagalan termal berarti pemanasan komponen atau sambungan yang dapat merusak bahan di sekitarnya.</p>
   <h4>Rumus &amp; prosedur</h4><p>Energi yang dilepas oleh arus pada suatu resistansi dapat diperkirakan dengan $E=I^2Rt$, dengan $E$ dalam joule, $I$ dalam ampere, $R$ dalam ohm, dan $t$ dalam sekon. Rumus ini menjelaskan pengaruh arus serta waktu secara sederhana, tetapi tidak menetapkan ambang kebakaran atau ukuran proteksi yang aman.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada model hipotetis dengan $I=12\,\mathrm{A}$, $R=0{,}4\,\Omega$, dan $t=30\,\mathrm{s}$, energi hasil pendekatan adalah $E=12^2\times0{,}4\times30=144\times0{,}4\times30=57{,}6\times30=1{,}728\,\mathrm{J}$. Ini bukan prediksi suhu atau bukti ambang kebakaran suatu produk. Latihan 11.5: Hitung energi model untuk $I=10\,\mathrm{A}$, $R=0{,}5\,\Omega$, dan $t=20\,\mathrm{s}$, lalu jelaskan batas penggunaan hasilnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada model hipotetis dengan $I=12\,\mathrm{A}$, $R=0{,}4\,\Omega$, dan $t=30\,\mathrm{s}$, energi hasil pendekatan adalah $E=12^2\times0{,}4\times30=144\times0{,}4\times30=57{,}6\times30=1.728\,\mathrm{J}$. Ini bukan prediksi suhu atau bukti ambang kebakaran suatu produk. Latihan 11.5: Hitung energi model untuk $I=10\,\mathrm{A}$, $R=0{,}5\,\Omega$, dan $t=20\,\mathrm{s}$, lalu jelaskan batas penggunaan hasilnya.</p>
   <h4>Batas Cakupan</h4><p>Perhitungan energi sederhana tidak menggantikan penilaian risiko kebakaran, pemeriksaan lapangan, atau petunjuk pabrikan.</p>
   <h4>Keterkaitan</h4><p>Subbab ini merangkum alasan proteksi cadangan harus dipilih dan dikoordinasikan secara benar.</p>
   <h4>Kesalahan umum</h4><p>Meniadakan proteksi cadangan atau memperbesar ratingnya demi mengurangi trip tanpa memastikan SPD dan penghantar tetap terlindungi.</p>
@@ -1234,7 +1236,7 @@
 </ul>
 <h4>Definisi &amp; notasi</h4><p>$P$ ialah daya aktif, $U$ tegangan antarfasa, $I$ arus saluran, dan $\cos\varphi$ faktor daya pada sistem tiga fasa.</p>
 <h4>Rumus &amp; prosedur</h4><p>Untuk beban tiga fasa seimbang, daya aktif dihitung dengan $P=\sqrt{3}\,UI\cos\varphi$. Gunakan hasil perhitungan beban bersama data instalasi untuk memeriksa rancangan sirkuit dan SPD; persamaan daya ini tidak menentukan sendiri rating SPD.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Pengisi daya tiga fasa beroperasi pada $U=400\ \text{V}$, $I=32\ \text{A}$, dan $\cos\varphi=0{,}98$; maka $P=\sqrt{3}\times400\times32\times0{,}98=21.729{,}6\ \text{W}$ (dibulatkan), atau sekitar $21{,}73\ \text{kW}$. Latihan 14.2: Hitung daya aktif pengisi daya tiga fasa pada $400\ \text{V}$, $25\ \text{A}$, dan faktor daya $0{,}95$.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Pengisi daya tiga fasa beroperasi pada $U=400\ \text{V}$, $I=32\ \text{A}$, dan $\cos\varphi=0{,}98$; maka $P=\sqrt{3}\times400\times32\times0{,}98=21.726{,}8\ \text{W}$ (dibulatkan), atau sekitar $21{,}73\ \text{kW}$. Latihan 14.2: Hitung daya aktif pengisi daya tiga fasa pada $400\ \text{V}$, $25\ \text{A}$, dan faktor daya $0{,}95$.</p>
 <h4>Batas Cakupan</h4><p>Perhitungan daya tidak menggantikan penentuan kapasitas kabel, proteksi arus lebih, proteksi kebocoran arus, atau persyaratan khusus pengisi daya.</p>
 <h4>Keterkaitan</h4><p>Koordinasi SPD perlu diselaraskan dengan rancangan distribusi, sistem pembumian, proteksi arus lebih, dan komunikasi pengisi daya.</p>
 <h4>Kesalahan umum</h4><p>Memilih SPD hanya dari arus pengisi daya tanpa memeriksa sistem pembumian, tegangan maksimum kontinu, dan ketentuan produsen.</p>
