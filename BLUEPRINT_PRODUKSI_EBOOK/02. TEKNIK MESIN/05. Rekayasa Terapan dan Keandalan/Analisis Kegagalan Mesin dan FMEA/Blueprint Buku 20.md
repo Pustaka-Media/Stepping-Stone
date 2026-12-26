@@ -31,7 +31,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Alur integrasi makro: Risiko/Kejadian → Analisis (FMEA/RCA) → Keputusan Strategi (RCM) → Eksekusi Terjadwal (CMMS) → Data Historis → Review Ulang [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Laporan RCA tentang macetnya pelumas kipas boiler yang disimpan dalam folder PDF tanpa pembuatan task PM baru di CMMS membuat kipas yang sama kembali macet 8 bulan kemudian [S1, S3]. Latihan: sebutkan satu tanda di pabrik Anda bahwa dokumen FMEA belum terhubung ke operasional harian.</p>
+  <p>Laporan RCA tentang macetnya pelumas kipas boiler yang disimpan dalam folder PDF tanpa pembuatan task PM baru di CMMS membuat kipas yang sama kembali macet 8 bulan kemudian [S1, S4]. Latihan: sebutkan satu tanda di pabrik Anda bahwa dokumen FMEA belum terhubung ke operasional harian.</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada integrasi antar-alat manajemen keandalan; pelaksanaan studi kasus mekanis tunggal berada pada Buku 19 (Rekayasa Terapan dan Keandalan).</p>
   <h4>Keterkaitan</h4>
@@ -46,7 +46,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menempatkan FMEA, RCA, RCM, dan CMMS secara tepat pada sumbu Proaktif/Reaktif dan Analisis/Eksekusi [S1, S2].</p>
   <h4>Poin bahasan</h4>
-  <p><strong>FMEA</strong> mengidentifikasi potensi mode kegagalan sebelum terjadi (proaktif/analisis) [S2]; <strong>RCA</strong> menyelidiki akar masalah kegagalan yang sudah terjadi (reaktif/analisis) [S3]; <strong>RCM</strong> menentukan strategi perawatan paling layak atas setiap mode kegagalan (keputusan strategis) [S1]; dan <strong>CMMS</strong> mengelola jadwal work order, suku cadang, serta riwayat aktual di lapangan (eksekusi &amp; pencatatan) [S1].</p>
+  <p><strong>FMEA</strong> mengidentifikasi potensi mode kegagalan sebelum terjadi (proaktif/analisis) [S3]; <strong>RCA</strong> menyelidiki akar masalah kegagalan yang sudah terjadi (reaktif/analisis) [S4]; <strong>RCM</strong> menentukan strategi perawatan paling layak atas setiap mode kegagalan (keputusan strategis) [S1]; dan <strong>CMMS</strong> mengelola jadwal work order, suku cadang, serta riwayat aktual di lapangan (eksekusi &amp; pencatatan) [S1].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>FMEA: Failure Mode and Effects Analysis; RCA: Root Cause Analysis; RCM: Reliability-Centered Maintenance; CMMS: Computerized Maintenance Management System.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -86,19 +86,19 @@
   <p><strong>Catatan:</strong> Menjelaskan bagaimana data histori kerusakan di CMMS menyempurnakan kembali akurasi peringkat risiko FMEA.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan bagaimana riwayat kerusakan CMMS dipakai untuk memvalidasi ulang angka <em>Occurrence</em> dan <em>Detection</em> di FMEA [S1, S2].</p>
+  <p>Pembaca mampu menjelaskan bagaimana riwayat kerusakan CMMS dipakai untuk memvalidasi ulang angka <em>Occurrence</em> dan <em>Detection</em> di FMEA [S1, S3].</p>
   <h4>Poin bahasan</h4>
   <p>Rantai tindakan bersifat melingkar, bukan satu arah: setelah CMMS mengumpulkan riwayat aktual selama 6–12 bulan, reliability engineer meninjau kembali apakah perkiraan frekuensi gagal awal pada FMEA akurat atau terlalu optimis [S1, S2]. Mode kegagalan baru yang ditemukan di lapangan wajib ditambahkan ke FMEA agar daftar risiko tetap hidup [S2].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Living document: dokumen FMEA/RCM yang diperbarui secara berkala berdasarkan bukti lapangan aktual.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Siklus tinjau 3 langkah: Ekstrak kegagalan CMMS per kode mode → Bandingkan dengan tabel FMEA aktif → Revisi prioritas tindakan (AP/RPN) dan sesuaikan interval PM [S1, S2].</p>
+  <p>Siklus tinjau 3 langkah: Ekstrak kegagalan CMMS per kode mode → Bandingkan dengan tabel FMEA aktif → Revisi prioritas tindakan (AP/RPN) dan sesuaikan interval PM [S1, S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika FMEA semula menilai peluang gagal kopling rendah (Occurrence 2) tetapi CMMS mencatat tiga kali kerusakan dalam satu tahun, peringkat Occurrence wajib dinaikkan dan strategi inspeksi diperketat [S2]. Latihan: sebutkan satu risiko bila tabel FMEA tidak pernah diperbarui selama 5 tahun setelah komisioning pabrik.</p>
+  <p>Jika FMEA semula menilai peluang gagal kopling rendah (Occurrence 2) tetapi CMMS mencatat tiga kali kerusakan dalam satu tahun, peringkat Occurrence wajib dinaikkan dan strategi inspeksi diperketat [S3]. Latihan: sebutkan satu risiko bila tabel FMEA tidak pernah diperbarui selama 5 tahun setelah komisioning pabrik.</p>
   <h4>Batas Cakupan</h4>
   <p>Kerangka kerja integrasi; pengelolaan basis pengetahuan kegagalan rinci berada pada Buku 18 (Rekayasa Terapan dan Keandalan).</p>
   <h4>Keterkaitan</h4>
-  <p>Dasar bagi siklus belajar organisasi pada Bab 11.</p>
+  <p>Dasar bagi siklus belajar organisasi pada Bab 9.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap FMEA sebagai dokumen proyek satu kali yang dikunci mati setelah pabrik mulai beroperasi.</p>
   </details>
@@ -175,7 +175,7 @@
   <p><strong>Catatan:</strong> Menghapus entri teks bebas kabur seperti 'rusak' atau 'trouble' saat menutup work order CMMS.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan pasangan kode Problem (gejala), Mechanism (fisika kerusakan), dan Cause (akar pemicu) [S1, S3].</p>
+  <p>Pembaca mampu membedakan pasangan kode Problem (gejala), Mechanism (fisika kerusakan), dan Cause (akar pemicu) [S1, S5].</p>
   <h4>Poin bahasan</h4>
   <p>Data histori CMMS hanya bernilai bagi FMEA/RCM bila teknisi memilih kode terstruktur dari menu drop-down terbatas: <strong>Failure Mode</strong> (apa yang gagal: bocor, macet, patah), <strong>Mechanism</strong> (fisika: kelelahan, abrasi, korosi), dan <strong>Cause</strong> (pemicu: misalignment, salah pelumas, kontaminasi air) [S1, S3].</p>
   <h4>Definisi &amp; notasi</h4>
@@ -187,7 +187,7 @@
   <h4>Batas Cakupan</h4>
   <p>Desain kamus kode tingkat integrasi; detail taksonomi penuh mengikuti standar industri terkait (misal ISO 14224).</p>
   <h4>Keterkaitan</h4>
-  <p>Menyambung langsung ke umpan balik FMEA–CMMS pada Bab 10.</p>
+  <p>Menyambung langsung ke umpan balik FMEA–CMMS pada Bab 8.</p>
   <h4>Kesalahan umum</h4>
   <p>Membuat daftar kode hingga 200 pilihan terlalu rumit sehingga teknisi akhirnya selalu memilih '99 - Lain-lain'.</p>
   </details>
@@ -229,7 +229,7 @@
   <h4>Batas Cakupan</h4>
   <p>Kerangka saring prioritas; perhitungan matriks risiko korporat lengkap disesuaikan kebijakan masing-masing pabrik.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyambungkan strategi alokasi sumber daya dengan peran engineer vs planner (Bab 13).</p>
+  <p>Menyambungkan strategi alokasi sumber daya dengan peran engineer vs planner (Bab 11).</p>
   <h4>Kesalahan umum</h4>
   <p>Menetapkan hampir 80% peralatan pabrik sebagai 'Prioritas Darurat/Kritis' sehingga tidak ada lagi prioritas nyata.</p>
   </details>
@@ -264,13 +264,13 @@
   <p><strong>Catatan:</strong> Menjelaskan hubungan jelas antara Fungsi, Functional Failure, Failure Mode, Cause, Effect, dan Current Controls.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan penulisan <em>failure mode</em> yang benar (spesifik terukur) dari penulisan yang kabur [S1, S2].</p>
+  <p>Pembaca mampu membedakan penulisan <em>failure mode</em> yang benar (spesifik terukur) dari penulisan yang kabur [S1, S3].</p>
   <h4>Poin bahasan</h4>
   <p>Baris FMEA yang baik menuliskan rantai sebab-akibat utuh: <em>Fungsi</em> (menjaga tekanan 5 bar) → <em>Functional Failure</em> (tekanan turun &lt; 4 bar) → <em>Failure Mode</em> (impeler pompa aus erosi) → <em>Effect</em> (lini melambat 30%, butuh 6 jam ganti) → <em>Control</em> (cek vibrasi &amp; arus bulanan) [S1, S2].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Failure mode: cara spesifik yang dapat diamati tentang bagaimana komponen kehilangan fungsi; Failure effect: akibat lokal dan sistem saat mode tersebut terjadi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Format kalimat failure mode: [Komponen spesifik] + [Kondisi gagal fisik] (misal: 'bantalan rol sferis macet karena pelumas tercemar air', bukan 'pompa rusak') [S1, S2].</p>
+  <p>Format kalimat failure mode: [Komponen spesifik] + [Kondisi gagal fisik] (misal: 'bantalan rol sferis macet karena pelumas tercemar air', bukan 'pompa rusak') [S1, S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Menulis 'motor rusak' membuat tim RCM mustahil memilih tugas deteksi, sedangkan menulis 'isolasi gulungan stator terbakar akibat panas berlebih dari kipas tersumbat' langsung mengarahkan tugas ke pembersihan kisi pendingin dan IR [S1]. Latihan: perbaiki penulisan failure mode 'katup bermasalah' menjadi kalimat spesifik.</p>
   <h4>Batas Cakupan</h4>
@@ -285,15 +285,15 @@
   <p><strong>Catatan:</strong> Membandingkan kelemahan perkalian tunggal RPN ($S \times O \times D$) terhadap tabel Action Priority (High/Medium/Low).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan alasan dua baris dengan skor RPN sama dapat memiliki tingkat bahaya yang sangat berbeda [S2].</p>
+  <p>Pembaca mampu menjelaskan alasan dua baris dengan skor RPN sama dapat memiliki tingkat bahaya yang sangat berbeda [S3].</p>
   <h4>Poin bahasan</h4>
-  <p>Pada metode klasik, <strong>RPN</strong> $= S \times O \times D$ (skala 1–10 tiap faktor) sering menyembunyikan risiko keselamatan tinggi: kasus $S=10, O=2, D=2$ menghasilkan RPN 40 (tampak kecil!), padahal dampaknya fatal [S2]. Panduan <em>AIAG &amp; VDA FMEA (2019)</em> menggantinya dengan <strong>Action Priority (AP: High, Medium, Low)</strong> yang mengutamakan Severity terlebih dahulu [S2].</p>
+  <p>Pada metode klasik, <strong>RPN</strong> $= S \times O \times D$ (skala 1–10 tiap faktor) sering menyembunyikan risiko keselamatan tinggi: kasus $S=10, O=2, D=2$ menghasilkan RPN 40 (tampak kecil!), padahal dampaknya fatal [S3]. Panduan <em>AIAG &amp; VDA FMEA (2019)</em> menggantinya dengan <strong>Action Priority (AP: High, Medium, Low)</strong> yang mengutamakan Severity terlebih dahulu [S2].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Severity ($S$): tingkat keparahan dampak; Occurrence ($O$): peluang kemunculan; Detection ($D$): kemampuan kontrol saat ini mendeteksi sebelum berdampak; AP: prioritas tindakan berbasis kombinasi logis.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Uji banding contoh: Kasus A ($S=10, O=2, D=2 \rightarrow \text{RPN}=40$) vs Kasus B ($S=4, O=5, D=2 \rightarrow \text{RPN}=40$). Meski RPN identik, Kasus A wajib diprioritaskan tinggi (High AP) karena menyangkut keselamatan [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Menerapkan prinsip prioritas berbasis Severity menjamin kegagalan berkonsekuensi K3/lingkungan (seperti katup pelepas tekanan macet) tidak pernah tersingkir di bawah gangguan minor bernilai RPN serupa [S1, S2]. Latihan: hitung RPN untuk $S=8, O=3, D=5$ (120) dan jelaskan mengapa kita tetap wajib membaca nilai $S$-nya secara terpisah.</p>
+  <p>Menerapkan prinsip prioritas berbasis Severity menjamin kegagalan berkonsekuensi K3/lingkungan (seperti katup pelepas tekanan macet) tidak pernah tersingkir di bawah gangguan minor bernilai RPN serupa [S1, S3]. Latihan: hitung RPN untuk $S=8, O=3, D=5$ (120) dan jelaskan mengapa kita tetap wajib membaca nilai $S$-nya secara terpisah.</p>
   <h4>Batas Cakupan</h4>
   <p>Perbandingan konseptual untuk konteks integrasi ke RCM.</p>
   <h4>Keterkaitan</h4>
@@ -306,13 +306,13 @@
   <p><strong>Catatan:</strong> Meluruskan kekeliruan umum dalam kolom <em>Current Controls</em> FMEA sebelum diserahkan ke tim RCM.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengelompokkan contoh tugas pabrik ke dalam <em>Prevention Control</em> atau <em>Detection Control</em> [S2].</p>
+  <p>Pembaca mampu mengelompokkan contoh tugas pabrik ke dalam <em>Prevention Control</em> atau <em>Detection Control</em> [S3].</p>
   <h4>Poin bahasan</h4>
-  <p>Kontrol pencegahan (seperti desain segel tahan debu, jadwal pelumasan rutin, atau training operator) menurunkan nilai <strong>Occurrence</strong> [S2]. Kontrol deteksi (seperti sensor vibrasi online, inspeksi IR, atau uji oli) menurunkan nilai <strong>Detection</strong> dengan menangkap gejala sebelum kegagalan fungsional meluas [S1, S2].</p>
+  <p>Kontrol pencegahan (seperti desain segel tahan debu, jadwal pelumasan rutin, atau training operator) menurunkan nilai <strong>Occurrence</strong> [S3]. Kontrol deteksi (seperti sensor vibrasi online, inspeksi IR, atau uji oli) menurunkan nilai <strong>Detection</strong> dengan menangkap gejala sebelum kegagalan fungsional meluas [S1, S2].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Prevention control: upaya mencegah akar penyebab muncul; Detection control: upaya menemukan mode kegagalan atau gejala awal sedini mungkin.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pemetaan cepat: ubah interval ganti oli terjadwal → pencegahan; pasang analisis vibrasi BPFO → deteksi; tambahkan uji fungsi katup pengaman → failure-finding [S1, S2].</p>
+  <p>Pemetaan cepat: ubah interval ganti oli terjadwal → pencegahan; pasang analisis vibrasi BPFO → deteksi; tambahkan uji fungsi katup pengaman → failure-finding [S1, S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Memasang termometer inframerah tidak pernah mengurangi terjadinya overheating (itu deteksi), melainkan hanya membantu tim memadamkan risiko lebih cepat sebelum bantalan macet total [S1]. Latihan: klasifikasikan 'penggantian filter oli tiap 500 jam' (pencegahan) dan 'uji ketebalan pipa ultrasonik tahunan' (deteksi).</p>
   <h4>Batas Cakupan</h4>
@@ -348,7 +348,7 @@
   <p><strong>Catatan:</strong> Menetapkan syarat mutu minimum agar tabel FMEA layak diserahkan ke sesi RCM tanpa mengulang kerja dari nol.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menilai kesiapan tabel FMEA menggunakan lima syarat serah terima (<em>hand-off gate</em>) [S1, S2].</p>
+  <p>Pembaca mampu menilai kesiapan tabel FMEA menggunakan lima syarat serah terima (<em>hand-off gate</em>) [S1, S3].</p>
   <h4>Poin bahasan</h4>
   <p>Sebelum tabel FMEA masuk ke RCM, pastikan: (1) setiap baris terikat ke ID aset CMMS yang valid, (2) failure mode spesifik fisik, (3) konsekuensi K3/lingkungan/produksi tertulis jelas, (4) status hidden failure sudah ditandai, dan (5) kontrol aktif saat ini terpisah antara pencegahan dan deteksi [S1, S2].</p>
   <h4>Definisi &amp; notasi</h4>
@@ -517,7 +517,7 @@
   <h4>Batas Cakupan</h4>
   <p>Standar konten paket kerja perawatan.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan keputusan teknis reliability engineer dengan kebutuhan harian planner (Bab 13).</p>
+  <p>Menghubungkan keputusan teknis reliability engineer dengan kebutuhan harian planner (Bab 11).</p>
   <h4>Kesalahan umum</h4>
   <p>Menulis instruksi terlalu umum sehingga mutu pemeriksaan bergantung penuh pada siapa teknisi yang sedang bertugas.</p>
   </details>
@@ -559,7 +559,7 @@
   <h4>Batas Cakupan</h4>
   <p>Koordinasi teknis suku cadang; model matematis EOQ inventaris di luar ruang lingkup.</p>
   <h4>Keterkaitan</h4>
-  <p>Mengaitkan hasil RCM dengan kesiapan eksekusi planner (Bab 13).</p>
+  <p>Mengaitkan hasil RCM dengan kesiapan eksekusi planner (Bab 11).</p>
   <h4>Kesalahan umum</h4>
   <p>Mencabut jadwal stok komponen kritis demi penghematan modal kerja sesaat tanpa mengecek waktu tunggu impornya.</p>
   </details>
@@ -594,7 +594,7 @@
   <p><strong>Catatan:</strong> Mengubah kalimat rekomendasi luas menjadi baris tugas tunggal yang jelas dapat dijadikan work order terpisah.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memecah rekomendasi RCA majemuk menjadi tindakan atomik dengan satu PIC dan satu bukti selesai [S1, S3].</p>
+  <p>Pembaca mampu memecah rekomendasi RCA majemuk menjadi tindakan atomik dengan satu PIC dan satu bukti selesai [S1, S4].</p>
   <h4>Poin bahasan</h4>
   <p>Satu rekomendasi RCA sering mencampur tiga hal sekaligus ('perbaiki segel, revisi PM, dan latih teknisi'). Sebelum masuk CMMS, pecah menjadi tiga tiket terpisah: (1) WO perbaikan mekanis segel, (2) tiket revisi dokumen Job Plan PM, dan (3) tugas pelatihan tim [S1].</p>
   <h4>Definisi &amp; notasi</h4>
@@ -604,7 +604,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Mengubah rekomendasi 'tingkatkan kebersihan oli gearbox' menjadi 'WO #1: pasang desiccant breather pada GB-201' dan 'WO #2: jadwalkan flush oli &amp; ambil sampel bulan depan' langsung memungkinkan pelacakan persentase penyelesaian di dashboard [S1]. Latihan: pecah kalimat 'perbaiki misalignment dan perbarui SOP alignment' menjadi dua tiket terpisah.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pengolahan keluaran RCA; teknik analisis fisik akar masalah sendiri ada di Buku 19 dan ASM Vol. 11 [S3].</p>
+  <p>Pengolahan keluaran RCA; teknik analisis fisik akar masalah sendiri ada di Buku 19 dan ASM Vol. 11 [S4].</p>
   <h4>Keterkaitan</h4>
   <p>Menyiapkan data masukan langsung untuk pemrosesan tiket CMMS di Bab 7.</p>
   <h4>Kesalahan umum</h4>
@@ -737,7 +737,7 @@
   <h4>Batas Cakupan</h4>
   <p>Standar perencanaan kerja perawatan terpadu.</p>
   <h4>Keterkaitan</h4>
-  <p>Menekankan tugas inti seorang <em>planner</em> yang diuraikan lebih dalam pada Bab 13.</p>
+  <p>Menekankan tugas inti seorang <em>planner</em> yang diuraikan lebih dalam pada Bab 11.</p>
   <h4>Kesalahan umum</h4>
   <p>Menjadwalkan pekerjaan kritis tanpa memverifikasi stok fisik suku cadang di rak gudang.</p>
   </details>
@@ -754,11 +754,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Format wajib catatan tutup WO: Temuan As-Found + Tindakan Aktual + Angka As-Left + Kode Mode/Cause + Foto Bukti [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Catatan as-found 'torsi baut kendor dan fretting di 4 lubang' menjadi bukti paling kuat untuk merevisi nilai Occurrence pada tabel FMEA — bukan sekadar kalimat 'ganti baru selesai' [S1, S2]. Latihan: sebutkan satu data as-left yang wajib dicatat setelah memasang kopling baru.</p>
+  <p>Catatan as-found 'torsi baut kendor dan fretting di 4 lubang' menjadi bukti paling kuat untuk merevisi nilai Occurrence pada tabel FMEA — bukan sekadar kalimat 'ganti baru selesai' [S1, S3]. Latihan: sebutkan satu data as-left yang wajib dicatat setelah memasang kopling baru.</p>
   <h4>Batas Cakupan</h4>
   <p>Standar pelaporan eksekusi teknisi lapangan.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyediakan data umpan balik berkualitas tinggi untuk Bab 10.</p>
+  <p>Menyediakan data umpan balik berkualitas tinggi untuk Bab 8.</p>
   <h4>Kesalahan umum</h4>
   <p>Menulis 'done OK' saja pada kolom komentar penutupan work order kritis.</p>
   </details>
@@ -779,7 +779,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tata kelola tindak lanjut berbasis CMMS.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan pelacakan lapangan dengan siklus belajar organisasi Bab 11.</p>
+  <p>Menghubungkan pelacakan lapangan dengan siklus belajar organisasi Bab 9.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengizinkan PIC menggeser mundur tanggal jatuh tempo tiket RCA terus-menerus tanpa catatan hambatan.</p>
   </details>
@@ -835,15 +835,15 @@
   <p><strong>Catatan:</strong> Menunjukkan cara mengkalibrasi ulang skor risiko FMEA dari estimasi awal menjadi angka berbasis fakta lapangan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyesuaikan skor <em>Occurrence</em> pada FMEA berdasarkan frekuensi kegagalan aktual tercatat di CMMS [S2].</p>
+  <p>Pembaca mampu menyesuaikan skor <em>Occurrence</em> pada FMEA berdasarkan frekuensi kegagalan aktual tercatat di CMMS [S3, S5].</p>
   <h4>Poin bahasan</h4>
-  <p>Pada proyek baru, angka Occurrence di FMEA bersifat tebakan berbasis literatur. Setelah 1 tahun operasi, data CMMS menyediakan laju kegagalan nyata ($\lambda$ = gagal per tahun) [S1, S2]. Mode kegagalan yang lebih sering muncul dari dugaan wajib dinaikkan skor Occurrence-nya agar mendapat strategi kontrol lebih kuat [S2].</p>
+  <p>Pada proyek baru, angka Occurrence di FMEA bersifat tebakan berbasis literatur. Setelah 1 tahun operasi, data CMMS menyediakan laju kegagalan nyata ($\lambda$ = gagal per tahun) [S1, S5]. Mode kegagalan yang lebih sering muncul dari dugaan wajib dinaikkan skor Occurrence-nya agar mendapat strategi kontrol lebih kuat [S2].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Failure rate ($\lambda$): jumlah kegagalan dibagi total jam/tahun operasi aktual; Rekalibrasi FMEA: pembaruan skor berbasis data lapangan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Alur pembaruan: hitung gagal aktual per aset per tahun → cocokkan dengan tabel skala Occurrence pabrik → bila AP naik ke High/Medium, jadwalkan review RCM [S2].</p>
+  <p>Alur pembaruan: hitung gagal aktual per aset per tahun → cocokkan dengan tabel skala Occurrence pabrik → bila AP naik ke High/Medium, jadwalkan review RCM [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Mode 'bocor segel pompa' yang awalnya dinilai $O = 2$ (jarang), ternyata muncul 5 kali dalam 12 bulan di CMMS sehingga dinaikkan ke $O = 7$ dan langsung memicu perubahan rencana desain flush seal [S1, S2]. Latihan: kapan skor <em>Detection</em> boleh diturunkan (saat alat PdM efektif baru benar-benar terpasang dan terbukti menangkap gejala dini)?</p>
+  <p>Mode 'bocor segel pompa' yang awalnya dinilai $O = 2$ (jarang), ternyata muncul 5 kali dalam 12 bulan di CMMS sehingga dinaikkan ke $O = 7$ dan langsung memicu perubahan rencana desain flush seal [S1, S3]. Latihan: kapan skor <em>Detection</em> boleh diturunkan (saat alat PdM efektif baru benar-benar terpasang dan terbukti menangkap gejala dini)?</p>
   <h4>Batas Cakupan</h4>
   <p>Penyelarasan dinamis FMEA hidup (<em>living FMEA</em>).</p>
   <h4>Keterkaitan</h4>
@@ -856,7 +856,7 @@
   <p><strong>Catatan:</strong> Menangkap kejutan kegagalan baru akibat perubahan bahan baku, cuaca ekstrem, atau penuaan aset.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan prosedur cepat menyisipkan mode kegagalan baru hasil RCA lapangan ke dalam baris FMEA aktif [S2].</p>
+  <p>Pembaca mampu menjelaskan prosedur cepat menyisipkan mode kegagalan baru hasil RCA lapangan ke dalam baris FMEA aktif [S3].</p>
   <h4>Poin bahasan</h4>
   <p>FMEA awal tidak mungkin meramal seluruh cara mesin akan rusak di masa depan — misalnya perubahan kualitas bahan baku batubara memicu erosi jenis baru pada fan IDF [S1]. Setiap kali muncul mode kegagalan yang belum ada di tabel FMEA, tambahkan sebagai baris baru lengkap dengan kode RCM dan kontrolnya [S1, S2].</p>
   <h4>Definisi &amp; notasi</h4>
@@ -889,7 +889,7 @@
   <h4>Batas Cakupan</h4>
   <p>Prinsip optimasi jadwal berbasis bukti; kehati-hatian ekstra pada aset K3/lingkungan.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyambung ke penguatan peran planner dan reliability engineer (Bab 13).</p>
+  <p>Menyambung ke penguatan peran planner dan reliability engineer (Bab 11).</p>
   <h4>Kesalahan umum</h4>
   <p>Memotong frekuensi seluruh PM secara rata-rata 30% hanya untuk mengejar target efisiensi anggaran jangka pendek.</p>
   </details>
@@ -978,7 +978,7 @@
   <h4>Batas Cakupan</h4>
   <p>Fokus pada budaya keandalan dan keterbukaan data.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan lingkungan sehat bagi rapat review Bab 11.</p>
+  <p>Menyiapkan lingkungan sehat bagi rapat review Bab 8.E.</p>
   <h4>Kesalahan umum</h4>
   <p>Mencari satu nama teknisi untuk disalahkan di akhir laporan RCA sebagai jalan pintas manajemen.</p>
   </details>
@@ -1240,7 +1240,7 @@
   <h4>Batas Cakupan</h4>
   <p>Adaptasi praktis untuk UKM/pabrik menengah.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 11 dan membuka Bab 12 (Peta Jalan Implementasi 90–180 Hari).</p>
+  <p>Menutup Bab 11 dan membuka Bab 12 (Peta Jalan Implementasi 90–360 Hari).</p>
   <h4>Kesalahan umum</h4>
   <p>Menunda seluruh upaya integrasi FMEA–RCA–CMMS dengan alasan 'kami terlalu kecil untuk punya Reliability Engineer'.</p>
   </details>
@@ -1350,7 +1350,7 @@
   <h4>Batas Cakupan</h4>
   <p>Alat audit diri internal tingkat integrasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Membuka bab studi mini simulasi dan templat praktis (Bab 13–17).</p>
+  <p>Mengantar ke integrasi khusus PdM dan K3 (Bab 13–14) sebelum simulasi terpadu dan templat praktis (Bab 15–17).</p>
   <h4>Kesalahan umum</h4>
   <p>Membiarkan sistem perawatan berjalan otomatis tanpa pernah diaudit apakah tautan datanya masih tersambung.</p>
   </details>
@@ -1914,9 +1914,9 @@
   <p><strong>Catatan:</strong> Mengikat seluruh 17 bab sebelumnya dalam satu gambaran menyeluruh tentang rantai tindakan tertutup.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan secara utuh alur dua arah antara FMEA/RCA, RCM, CMMS, peran organisasi, dan metrik MTBF [S1–S3].</p>
+  <p>Pembaca mampu menjelaskan secara utuh alur dua arah antara FMEA/RCA, RCM, CMMS, peran organisasi, dan metrik MTBF [S1–S6].</p>
   <h4>Poin bahasan</h4>
-  <p>Buku 20 membuktikan bahwa nilai sejati FMEA dan RCA baru lahir ketika keduanya mengalir rapi ke dalam strategi RCM dan jadwal eksekusi CMMS, dijaga oleh pemisahan peran <em>Reliability Engineer</em> vs <em>Planner</em>, diukur memakai MTBF dan repeat failure, serta disempurnakan lewat siklus belajar organisasi tanpa henti [S1–S3].</p>
+  <p>Buku 20 membuktikan bahwa nilai sejati FMEA dan RCA baru lahir ketika keduanya mengalir rapi ke dalam strategi RCM dan jadwal eksekusi CMMS, dijaga oleh pemisahan peran <em>Reliability Engineer</em> vs <em>Planner</em>, diukur memakai MTBF dan repeat failure, serta disempurnakan lewat siklus belajar organisasi tanpa henti [S1–S6].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Rantai tindakan tertutup: sistem terpadu tempat setiap risiko dan kegagalan nyata berubah menjadi peningkatan daya tahan aset.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1998,21 +1998,21 @@
   <p><strong>Catatan:</strong> Menutup Buku 20 dengan daftar rujukan sumber akademik dan standar industri resmi yang dapat ditelusuri.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menelusuri kembali prinsip RCM, SAE JA1011, FMEA modern, dan investigasi kegagalan ke dokumen rujukan aslinya [S1–S3].</p>
+  <p>Pembaca mampu menelusuri kembali prinsip RCM, SAE JA1011, FMEA modern, dan investigasi kegagalan ke dokumen rujukan aslinya [S1–S6].</p>
   <h4>Poin bahasan</h4>
-  <p>Seluruh kerangka integrasi dalam cetak biru ini bersandar pada tiga sumber utama terverifikasi: <em>Reliability-centred Maintenance (RCM II)</em> edisi ke-2 oleh John Moubray (1997) [S1], standar <em>SAE JA1011</em> bersama pedoman <em>AIAG &amp; VDA FMEA Handbook</em> (2019) [S2], serta <em>ASM Handbook, Volume 11: Failure Analysis and Prevention</em> (2021) [S3].</p>
+  <p>Seluruh kerangka integrasi dalam cetak biru ini bersandar pada enam sumber utama terverifikasi: <em>Reliability-centred Maintenance (RCM II)</em> edisi ke-2 oleh John Moubray (1997) [S1], standar kriteria RCM <em>SAE JA1011</em> [S2], pedoman <em>AIAG &amp; VDA FMEA Handbook</em> (2019) [S3], <em>ASM Handbook, Volume 11: Failure Analysis and Prevention</em> (2021) [S4], standar taksonomi data keandalan <em>ISO 14224:2016</em> [S5], serta <em>Maintenance Planning and Scheduling Handbook</em> edisi ke-3 oleh Doc Palmer (2013) [S6].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Pustaka terverifikasi: standar profesi dan buku referensi otoritatif keandalan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Jalur penelusuran cepat: prinsip RCM II/konsekuensi/hidden failures → [S1]; kriteria RCM &amp; Action Priority FMEA → [S2]; metode investigasi &amp; pelaporan RCA → [S3].</p>
+  <p>Jalur penelusuran cepat: prinsip RCM II/konsekuensi/hidden failures → [S1]; kriteria proses RCM → [S2]; Action Priority FMEA → [S3]; metode investigasi &amp; RCA → [S4]; taksonomi kode data CMMS → [S5]; perencanaan &amp; penjadwalan <em>planner</em> → [S6].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Saat mengusulkan pembaruan tata kelola FMEA dan RCM kepada pimpinan pabrik, selalu lampirkan rujukan kriteria resmi <em>SAE JA1011</em> [S2] agar standar mutu proses dapat diuji secara objektif. Latihan: pastikan skala Severity/Occurrence/Detection di template FMEA perusahaan Anda sudah selaras dengan panduan [S2].</p>
+  <p>Saat mengusulkan pembaruan tata kelola FMEA dan RCM kepada pimpinan pabrik, selalu lampirkan rujukan kriteria resmi <em>SAE JA1011</em> [S2] agar standar mutu proses dapat diuji secara objektif. Latihan: pastikan skala Severity/Occurrence/Detection di template FMEA perusahaan Anda sudah selaras dengan panduan [S3].</p>
   <h4>Batas Cakupan</h4>
   <p>Daftar rujukan inti cetak biru; naskah buku lengkap dapat menambahkan contoh studi implementasi industri terbaru.</p>
   <h4>Keterkaitan</h4>
   <p>Menutup Buku 20 secara utuh dan siap masuk ke tahap penulisan naskah.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyusun prosedur perawatan berbasis keandalan dari template internet tanpa mencocokkan definisi resminya terhadap [S1] atau [S2].</p>
+  <p>Menyusun prosedur perawatan berbasis keandalan dari template internet tanpa mencocokkan definisi resminya terhadap [S1]–[S3].</p>
   </details>
 </details>
 
