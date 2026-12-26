@@ -283,7 +283,7 @@
 </ul>
 <h4>Definisi &amp; notasi</h4><p>SPD adalah Surge Protective Device; $U_p$ menyatakan tingkat tegangan proteksi SPD dan harus dikoordinasikan dengan ketahanan impuls peralatan serta instalasi.</p>
 <h4>Rumus &amp; prosedur</h4><p>Pemeriksaan dasar koordinasi tegangan menggunakan syarat $U_p \leq U_w$, dengan $U_w$ sebagai tegangan ketahanan impuls peralatan yang relevan; evaluasi lengkap juga memperhitungkan jatuh tegangan pada sambungan dan tingkat tegangan lebih yang diharapkan. Tentukan zona, ikat layanan yang masuk, pilih SPD sesuai tugasnya, lalu verifikasi koordinasi dan pemasangan.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: bila peralatan mempunyai $U_w=2.500\ \mathrm{V}$ dan SPD memiliki $U_p=1.500\ \mathrm{V}$, margin nominalnya $2.500-1.500=1.000\ \mathrm{V}$ dan syarat dasar terpenuhi; jatuh tegangan sambungan tetap harus diperhitungkan. Latihan 3.4: Untuk $U_w=1{,}800$ V dan $U_p=2{,}000$ V, tentukan apakah syarat dasar terpenuhi dan hitung selisih tegangan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: bila peralatan mempunyai $U_w=2.500\ \mathrm{V}$ dan SPD memiliki $U_p=1.500\ \mathrm{V}$, margin nominalnya $2.500-1.500=1.000\ \mathrm{V}$ dan syarat dasar terpenuhi; jatuh tegangan sambungan tetap harus diperhitungkan. Latihan 3.4: Untuk $U_w=1.800\ \mathrm{V}$ dan $U_p=2.000\ \mathrm{V}$, tentukan apakah syarat dasar terpenuhi dan hitung selisih tegangan.</p>
 <h4>Batas Cakupan</h4><p>Pemilihan tipe SPD, rating, koordinasi, proteksi arus lebih, dan pemasangan harus mengikuti sistem tenaga serta edisi standar yang berlaku.</p>
 <h4>Keterkaitan</h4><p>Ikatan dan SPD meneruskan konsep LPZ ke perlindungan nyata pada kabel dan peralatan.</p>
 <h4>Kesalahan umum</h4><p>Mengandalkan SPD tanpa ikatan yang benar, atau memilih SPD hanya dari nilai $U_p$ tanpa memeriksa kondisi instalasi.</p>
@@ -626,7 +626,7 @@
 </ul>
 <h4>Definisi &amp; notasi</h4><p>Air terminal non-konvensional di sini merujuk pada perangkat yang mengklaim zona proteksi melampaui metode terminasi konvensional, termasuk ESE.</p>
 <h4>Rumus &amp; prosedur</h4><p>Untuk metode bola bergulir, jangkauan horizontal ideal pada bidang datar dari batang setinggi $h$ dapat dihitung dengan $r_p=\sqrt{2Rh-h^2}$, dengan $R$ jari-jari bola yang dipilih menurut kelas proteksi dan batas metode IEC.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Dengan $R=45$ m dan $h=6$ m, $r_p=\sqrt{2(20)(5)-5^2}=\sqrt{540-36}=\sqrt{175}=13{,}23$ m (pembulatan dua desimal). Latihan 7.3: Hitung jangkauan horizontal untuk $R=30$ m dan $h=4$ m.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Dengan $R=20$ m (LPL I) dan $h=5$ m, $r_p=\sqrt{2(20)(5)-5^2}=\sqrt{200-25}=\sqrt{175}\approx 13{,}23$ m (pembulatan dua desimal). Latihan 7.3: Hitung jangkauan horizontal untuk $R=30$ m dan $h=4$ m.</p>
 <h4>Batas Cakupan</h4><p>Rumus contoh mengidealkan bidang datar dan tidak menggantikan pemeriksaan geometri bangunan secara tiga dimensi.</p>
 <h4>Keterkaitan</h4><p>Perbedaan metode IEC dan metode ESE perlu dinyatakan jelas dalam spesifikasi, evaluasi teknis, serta dokumen persetujuan.</p>
 <h4>Kesalahan umum</h4><p>Menyatakan suatu radius proteksi ESE sebagai radius yang dihitung menurut IEC 62305-3.</p>
@@ -1312,8 +1312,8 @@
 </ul>
 <h4>Definisi &amp; notasi</h4><p>Pemuaian panjang diperkirakan dengan $\Delta L=\alpha L\Delta T$, dengan $\alpha$ koefisien muai panjang, $L$ panjang awal, dan $\Delta T$ perubahan suhu.</p>
 <h4>Rumus &amp; prosedur</h4><p>Untuk tembaga, ambil pendekatan $\alpha=17\times10^{-6}\,\mathrm{K^{-1}}$; hitung rentang suhu rancangan, lalu pastikan susunan klem atau kelonggaran sambungan mengakomodasi $\Delta L$ tanpa menimbulkan tarikan pada terminasi.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: penghantar tembaga sepanjang $12\,\mathrm{m}$ mengalami perubahan suhu $55\,\mathrm{K}$, sehingga $\Delta L=17\times10^{-6}\times12\times55=0{,}01122\,\mathrm{m}=11{,}22\,\mathrm{mm}$. Latihan 15.A: Hitung pemuaian penghantar tembaga sepanjang $8\,\mathrm{m}$ untuk perubahan suhu $40\,\mathrm{K}$ dengan koefisien yang sama.</p>
-<h4>Batas Cakupan</h4><p>Jarak klem dan detail kompensasi harus ditetapkan dari rancangan serta petunjuk produk, bukan dari contoh hitungan ini saja.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Untuk jalur down conductor vertikal sepanjang $L = 24\text{ m}$ dengan jarak spasi klem maksimum $s_{\text{klem}} = 1{,}0\text{ m}$, jumlah klem penyangga minimum adalah $N_{\text{klem}} = \lceil 24 / 1{,}0 \rceil + 1 = 25$ buah, dengan tambahan sambungan geser pada titik ekspansi. Latihan 15.1: Hitung jumlah klem penyangga untuk jalur vertikal sepanjang $18{,}5\text{ m}$ bila spasi klem ditetapkan $0{,}8\text{ m}$.</p>
+  <h4>Batas Cakupan</h4><p>Jarak klem dan detail kompensasi harus ditetapkan dari rancangan serta petunjuk produk, bukan dari contoh hitungan ini saja.</p>
 <h4>Keterkaitan</h4><p>Penataan penyangga memengaruhi keandalan sambungan dan kemudahan pemeriksaan jalur down conductor.</p>
 <h4>Kesalahan umum</h4><p>Mengencangkan semua titik tanpa mempertimbangkan pemuaian dapat memindahkan beban ke sambungan atau terminasi.</p>
 </details>
@@ -1419,7 +1419,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Tegangan langkah $U_S$ adalah beda potensial permukaan antara dua titik pijakan yang terpisah sejauh $s$; potensial permukaan dinyatakan sebagai $V(r)$ pada jarak $r$ dari titik acuan.</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk model ideal arus titik pada tanah homogen, $V(r)=\rho I/(2\pi r)$ dan $U_S=V(r)-V(r+s)=\rho I/(2\pi)(1/r-1/(r+s))$. Model ini hanya pendekatan konseptual; elektroda nyata, lapisan tanah, dan bentuk arus petir dapat menghasilkan distribusi berbeda.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Dengan asumsi model ideal, $\rho=120\ \Omega\cdot\mathrm{m}$, $I=900$ A, $r=1,5$ m, dan $s=0,8$ m, diperoleh $\rho I/(2\pi)=17.188,733\ \mathrm{V\,m}$; $1/r-1/(r+s)=0,666667-0,434783=0,231884\ \mathrm{m^{-1}}$; sehingga $U_S\approx3.985,5$ V. Ini ilustrasi model, bukan prediksi aman untuk lokasi nyata. Latihan 16.2: Dengan parameter yang sama, hitung perkiraan $U_S$ untuk $r=2,4$ m dan $s=0,7$ m.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Dengan asumsi model ideal, $\rho=120\ \Omega\cdot\mathrm{m}$, $I=900$ A, $r=1,5$ m, dan $s=0,8$ m, diperoleh $\rho I/(2\pi)=17.188,733\ \mathrm{V\,m}$; $1/r-1/(r+s)=0,666667-0,434783=0,231884\ \mathrm{m^{-1}}$; sehingga $U_S\approx3.985{,}8$ V. Ini ilustrasi model, bukan prediksi aman untuk lokasi nyata. Latihan 16.2: Dengan parameter yang sama, hitung perkiraan $U_S$ untuk $r=2,4$ m dan $s=0,7$ m.</p>
   <h4>Batas Cakupan</h4><p>Model arus titik tidak dapat menetapkan jarak aman universal, termasuk pada atau di luar radius 3 m.</p>
   <h4>Keterkaitan</h4><p>Pengendalian tegangan langkah berkaitan dengan rancangan elektroda bumi, lapisan permukaan, dan pengaturan jarak personel dari titik masuk arus.</p>
   <h4>Kesalahan umum</h4><p>Menganggap radius 3 m sebagai garis batas yang selalu memisahkan tanah berbahaya dari tanah aman.</p>
