@@ -162,7 +162,7 @@
     <li>Bab 15-20: skenario lintas industri, komunikasi & audit cepat, biaya tenaga kerja, studi kasus komparatif lintas aset, dan glosarium.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Struktur buku terbagi dalam empat blok: Komponen Biaya (<code>Bab 2-5</code>), Peringkat & Kelayakan (<code>Bab 6-9</code>), Keputusan Aset (<code>Bab 10-12</code>), dan Praktik-Sintesis (<code>Bab 13-20</code>).</p>
+  <p>Struktur buku terbagi dalam empat blok: Komponen Biaya (<code>Bab 2-3</code>), Peringkat & Kelayakan (<code>Bab 4-5</code>), Keputusan Aset, Pareto & Latihan (<code>Bab 6-9</code>), dan Tata Kelola, Risiko, Pendukung & Sintesis (<code>Bab 10-20</code>).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Pembaca yang baru menyusun proposal anggaran perbaikan dapat langsung menuju Bab 5 dan memakai templat Bab 10.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -384,7 +384,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Minta jumlah <em>reject/scrap</em> khusus pada jam terjadinya gangguan mesin dari laporan tim produksi/QC.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Gangguan tekanan pompa menyebabkan <code>150</code> produk rusak (<code>Rp120.000/unit</code>) dan <code>50</code> produk perlu <em>rework</em> (<code>Rp30.000/unit</code>). Total $C_{\text{mutu}} = (150 \times 120.000) + (50 \times 30.000) = \text{Rp}19{,}5\text{ juta}$. Latihan: Berapa persen kenaikan jumlah biaya mutu jika <em>scrap</em> naik menjadi <code>200</code> unit? Jawaban: Tambahan <code>50 × 120.000 = Rp6 juta</code> (total <code>Rp25,5 juta</code>).</p>
+  <p>Gangguan tekanan pompa menyebabkan <code>150</code> produk rusak (<code>Rp120.000/unit</code>) dan <code>50</code> produk perlu <em>rework</em> (<code>Rp30.000/unit</code>). Total $C_{\text{mutu}} = (150 \times 120.000) + (50 \times 30.000) = \text{Rp}19{,}5\text{ juta}$. Latihan: Berapa persen kenaikan jumlah biaya mutu jika <em>scrap</em> naik menjadi <code>200</code> unit? Jawaban: Kenaikan <code>6 / 19,5 × 100% ≈ 30,8%</code> (tambahan <code>50 × 120.000 = Rp6 juta</code>, total <code>Rp25,5 juta</code>).</p>
   <h4>Batas Cakupan</h4>
   <p>Metodologi <em>Cost of Poor Quality (COPQ)</em> penuh berada di disiplin Teknik Industri.</p>
   <h4>Keterkaitan</h4>
@@ -1104,7 +1104,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah prosedur: (1) hitung <code>B/C</code> setiap proyek, (2) urutkan menurun, (3) pilih secara bertahap sampai dana habis, dan (4) bandingkan total penghematannya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung: Pagu anggaran <code>Rp120 juta</code>. Tersedia: <code>Q1</code> (<code>I=60M, S=180M/thn, B/C=3,0</code>), <code>Q2</code> (<code>I=35M, S=140M/thn, B/C=4,0</code>), <code>Q3</code> (<code>I=25M, S=65M/thn, B/C=2,6</code>), <code>Q4</code> (<code>I=95M, S=190M/thn, B/C=2,0</code>). Pilih portofolio optimal! <strong>Jawaban:</strong> Urut <code>B/C</code>: <code>Q2 (4,0)</code> + <code>Q1 (3,0)</code> + <code>Q3 (2,6)</code> -> total investasi <code>35+60+25 = Rp120 juta</code>, total penghematan <code>140+180+65 = Rp385 juta/tahun</code> (mengalahkan <code>Q4+Q3</code> yang hanya <code>Rp255 juta/tahun</code>). Latihan mandiri: Berapa tambahan penghematan tahunan dibanding memilih <code>P4 + P3</code>? Jawaban: <code>320 - 210 = Rp110 juta/tahun</code>.</p>
+  <p>Hitung: Pagu anggaran <code>Rp120 juta</code>. Tersedia: <code>Q1</code> (<code>I=60M, S=180M/thn, B/C=3,0</code>), <code>Q2</code> (<code>I=35M, S=140M/thn, B/C=4,0</code>), <code>Q3</code> (<code>I=25M, S=65M/thn, B/C=2,6</code>), <code>Q4</code> (<code>I=95M, S=190M/thn, B/C=2,0</code>). Pilih portofolio optimal! <strong>Jawaban:</strong> Urut <code>B/C</code>: <code>Q2 (4,0)</code> + <code>Q1 (3,0)</code> + <code>Q3 (2,6)</code> -> total investasi <code>35+60+25 = Rp120 juta</code>, total penghematan <code>140+180+65 = Rp385 juta/tahun</code> (mengalahkan <code>Q4+Q3</code> yang hanya <code>Rp255 juta/tahun</code>). Latihan mandiri: Berapa tambahan penghematan tahunan dibanding memilih <code>P4 + P3</code>? Jawaban: <code>385 - 255 = Rp130 juta/tahun</code>.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup dependensi teknis antar proyek.</p>
   <h4>Keterkaitan</h4>
