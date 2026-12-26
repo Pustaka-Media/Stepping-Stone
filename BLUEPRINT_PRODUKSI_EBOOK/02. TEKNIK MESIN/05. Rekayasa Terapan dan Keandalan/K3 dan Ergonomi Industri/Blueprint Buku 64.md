@@ -2,6011 +2,1326 @@
 
 <h2>Daftar Bab Buku 64</h2>
 
-<p><strong>Batas Cakupan:</strong> Bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV [PERLU VERIFIKASI], kontrol engineering &amp; APD); getaran (lengan–tangan dan seluruh tubuh — teori getaran milik rumpun Getaran Mekanik di Konstruksi dan Perancangan Mekanikal); iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]); pencahayaan dan visibilitas; radiasi non-ion; pemantauan dan pengambilan sampel; pengendalian. TIDAK membahas desain akustik dan pengurangan kebisingan di sumber (milik rumpun Getaran Mekanik di Konstruksi dan Perancangan Mekanikal), tidak membahas radiasi pengion dan nuklir (di luar cakupan seri ini), dan tidak membahas penyakit kerja kronis dan diagnosis klinis (di luar cakupan seri ini)</p>
+<p><strong>Batas Cakupan:</strong> Bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, kontrol rekayasa dan APD); getaran lengan–tangan dan seluruh tubuh (bukan teori getaran mekanik); iklim kerja (ISBB/WBGT mengacu ISO 7243:2017); pencahayaan dan visibilitas; radiasi non-pengion (medan elektromagnetik, UV, inframerah, dan laser mengacu ICNIRP 2020); tekanan udara dan medan magnet statis; pemantauan dan pengambilan sampel; serta hierarki pengendalian. <strong>TIDAK</strong> membahas desain akustik dan pengurangan kebisingan di sumber (milik rumpun Getaran Mekanik di Konstruksi dan Perancangan Mekanikal), tidak membahas radiasi pengion dan nuklir (di luar cakupan seri ini), dan tidak membahas penyakit kerja kronis serta diagnosis klinis (di luar cakupan seri ini).</p>
+
+<p><strong>Daftar Pustaka Primer:</strong></p>
+<ul>
+<li><strong>[S1]</strong> Kementerian Ketenagakerjaan RI. (2018). <em>Peraturan Menteri Ketenagakerjaan Nomor 5 Tahun 2018 tentang Keselamatan dan Kesehatan Kerja Lingkungan Kerja</em> (mencabut PER.13/MEN/X/2011). Jakarta: JDIH Kemnaker. https://jdih.kemnaker.go.id/asset/data_puu/Permen_5_2018.pdf</li>
+<li><strong>[S2]</strong> OSHA. (2024). <em>29 CFR 1910.95 — Occupational Noise Exposure</em>. Washington, DC: U.S. Department of Labor. https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.95</li>
+<li><strong>[S3]</strong> ISO. (2017). <em>ISO 7243:2017 — Ergonomics of the thermal environment — Assessment of heat stress using the WBGT (wet bulb globe temperature) index</em>. Geneva: International Organization for Standardization.</li>
+<li><strong>[S4]</strong> ISO. (2001). <em>ISO 5349-1:2001 — Mechanical vibration — Measurement and evaluation of human exposure to hand-transmitted vibration — Part 1: General requirements</em>. Geneva: International Organization for Standardization.</li>
+<li><strong>[S5]</strong> ISO. (1997). <em>ISO 2631-1:1997 — Mechanical vibration and shock — Evaluation of human exposure to whole-body vibration — Part 1: General requirements</em>. Geneva: International Organization for Standardization.</li>
+<li><strong>[S6]</strong> ICNIRP. (2020). <em>Guidelines for Limiting Exposure to Electromagnetic Fields (100 kHz to 300 GHz)</em>. Health Physics, 118(5), 483–524. https://www.icnirp.org/cms/upload/publications/ICNIRPrfgdl2020.pdf</li>
+</ul>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini; Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah; Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini; Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam peta dan kedudukan bahasan: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja</li>
-    <li>Pokok hubungan dasar peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; dimensi hitung terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: penyakit akibat kerja dari pajanan berulang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja. Ruang subbab berikutnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja. Ke depan, hasilnya diteruskan ke "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem NAB kebisingan 85 dBA untuk 8 jam kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem penyakit akibat kerja dari pajanan berulang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme peta dalam peta dan kedudukan bahasan: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja</li>
-    <li>Pokok kedudukan bahasan buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; dimensi hitung terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem penyakit akibat kerja dari pajanan berulang pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem NAB kebisingan 85 dBA untuk 8 jam kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam peta dan kedudukan bahasan: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung peta pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; dimensi hitung terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: penyakit akibat kerja dari pajanan berulang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem NAB kebisingan 85 dBA untuk 8 jam kerja pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai peta dalam peta dan kedudukan bahasan: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; kerangka kerja terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: penyakit akibat kerja dari pajanan berulang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja dengan pakem NAB kebisingan 85 dBA untuk 8 jam kerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan peta dalam peta dan kedudukan bahasan: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: hierarki pengendalian: eliminasi sampai APD terakhir; dimensi hitung terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem penyakit akibat kerja dari pajanan berulang diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (NAB kebisingan 85 dBA untuk 8 jam kerja); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam peta dalam peta dan kedudukan bahasan: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; kerangka kerja terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sintesis sementara mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem penyakit akibat kerja dari pajanan berulang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai peta dalam peta dan kedudukan bahasan: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; dimensi hitung terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: NAB kebisingan 85 dBA untuk 8 jam kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem penyakit akibat kerja dari pajanan berulang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja untuk dipakai pada bab berikutnya, "Mekanisme di balik pemantauan dan pengambilan sampel". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja dengan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<summary><h2>Bab 1: Landasan Bahaya Fisik dan Regulasi Lingkungan Kerja</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membangun dasar untuk mengenali, menilai, dan mengendalikan bahaya fisik di tempat kerja dengan merujuk pada regulasi Indonesia dan standar teknis yang disebutkan. Pembahasan dibatasi pada prinsip, parameter, dan alur kerja awal; bab ini tidak menggantikan penilaian profesional, prosedur pengukuran lengkap, atau pemeriksaan peraturan terbaru.</p>
+
+<details>
+<summary><h3>A. Taksonomi Faktor Bahaya Fisik menurut Permenaker Nomor 5 Tahun 2018</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini memetakan kelompok bahaya fisik dan parameter lingkungan kerja yang perlu dikenali sebelum pengukuran dilakukan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca dapat mengelompokkan sumber bahaya fisik, menentukan parameter awal yang relevan bagi pekerjaan, dan membedakan keberadaan bahaya dari tingkat paparannya. Acuan utama ialah Permenaker Nomor 5 Tahun 2018, yang mencakup pengukuran dan pengendalian lingkungan kerja [S1].</p>
+<h4>Poin bahasan</h4><p>Bahaya fisik yang umum dalam proses industri mencakup kebisingan, getaran, iklim kerja panas atau dingin, pencahayaan, radiasi, serta medan elektromagnetik. Dalam praktik, jenis bahaya harus ditautkan dengan sumber, jalur rambat, pekerja yang terpapar, lama kegiatan, dan variasi antarshift. Satu mesin dapat menimbulkan lebih dari satu bahaya, misalnya kebisingan sekaligus getaran tangan-lengan. Penapisan awal mengidentifikasi keadaan yang memerlukan pengukuran, bukan menetapkan kepatuhan hanya dari pengamatan.</p>
+<h4>Definisi &amp; notasi</h4><p>Bahaya adalah sumber atau keadaan yang berpotensi menimbulkan gangguan kesehatan atau keselamatan. Paparan menjelaskan kontak pekerja dengan agen tersebut sepanjang waktu dan kondisi kerja tertentu. Kebisingan dinyatakan dalam dBA; getaran dalam m/s<sup>2</sup>; pencahayaan dalam lux; dan tekanan panas dapat dinilai menggunakan ISBB, yakni indeks suhu basah dan bola. Nilai yang terbaca alat bukan otomatis nilai paparan wakil pekerja: posisi, durasi, tugas, dan kondisi instrumen harus dicatat.</p>
+<h4>Rumus &amp; prosedur</h4><p>Mulai dengan inventarisasi proses, mesin, tugas, bahan, jadwal, dan keluhan pekerja. Tandai kelompok pekerja dengan tugas serupa, lalu susun matriks sumber-bahaya-jalur-pekerja. Tentukan parameter dan metode ukur sesuai bahaya; catat lokasi sensor, waktu, kondisi operasi, serta alat yang digunakan. Bandingkan hasil dengan nilai atau kriteria yang tepat untuk parameter dan durasinya. Permenaker memuat NAB kebisingan 85 dBA untuk 8 jam, ketentuan getaran lengan-tangan, ISBB, standar pencahayaan dalam lux, dan ketentuan uji eksternal minimal setahun sekali [S1].</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Operator gerinda bekerja 6 jam, dengan hasil kebisingan pribadi 88 dBA dan pencahayaan meja 320 lux. Catat dua bahaya terpisah: kebisingan perlu dinilai terhadap durasi paparan dan kriteria yang berlaku, sedangkan pencahayaan perlu dibandingkan dengan standar untuk jenis tugas; angka 320 lux saja belum membuktikan kepatuhan tanpa identifikasi tugas dan metode ukur. <strong>Latihan:</strong> Seorang pekerja menggunakan alat bergetar dan bekerja di area panas. Sebutkan dua parameter awal. <strong>Kunci:</strong> Percepatan getaran dalam m/s<sup>2</sup> dan ISBB untuk iklim kerja; catat pula durasi serta tugas.</p>
+<h4>Batas Cakupan</h4><p>Taksonomi ini tidak menentukan diagnosis penyakit akibat kerja, kelas risiko final, atau metode pengukuran rinci bagi setiap agen. Pemilihan metode harus mengikuti peraturan, standar teknis yang sesuai, dan karakter proses setempat. Sumber bahaya yang tidak tercantum dalam daftar pemeriksaan awal tetap perlu dinilai apabila ada alasan teknis atau keluhan pekerja.</p>
+<h4>Keterkaitan</h4><p>Hasil pengenalan bahaya menjadi masukan bagi pemilihan NAB atau kriteria paparan pada Subbab B, penjelasan dampak pada Subbab C, dan penyusunan urutan pemantauan serta pengendalian pada Subbab E.</p>
+</details>
+
+<details>
+<summary><h3>B. Konsep Nilai Ambang Batas, Action Level, dan Tingkat Paparan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membedakan nilai acuan regulasi, ambang pemicu tindakan, dan besaran paparan yang benar-benar dialami pekerja.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca dapat menjelaskan fungsi NAB dan action level tanpa menganggap keduanya sebagai batas yang dapat dipertukarkan, serta dapat menafsirkan angka paparan dengan mempertimbangkan durasi. Rujukan perbandingan mencakup ketentuan kebisingan Permenaker dan OSHA 29 CFR 1910.95 [S1][S2].</p>
+<h4>Poin bahasan</h4><p>NAB merupakan kriteria regulasi untuk menilai paparan menurut agen, satuan, dan periode rujukan yang ditetapkan. Action level adalah tingkat pemicu tindakan pencegahan atau pemantauan menurut kerangka tertentu; nilai ini tidak berarti paparan di bawahnya selalu bebas risiko. Tingkat paparan pekerja dapat berubah menurut tugas, lokasi, kondisi mesin, dan lama kerja. Karena itu, hasil sesaat tidak selalu mewakili paparan satu shift, dan angka tanpa metode serta periode rujukan tidak cukup untuk menyimpulkan kepatuhan.</p>
+<h4>Definisi &amp; notasi</h4><p>dBA adalah tingkat bunyi berbobot A. TWA adalah rerata berbobot waktu, sedangkan NAB dan action level harus disebut bersama regulasi yang mengaturnya. Permenaker menetapkan NAB kebisingan 85 dBA untuk 8 jam dengan exchange rate 3 dB [S1]. OSHA menetapkan PEL 90 dBA untuk TWA 8 jam, action level 85 dBA, serta exchange rate 5 dB [S2]. Exchange rate menunjukkan perubahan tingkat yang menggandakan atau membagi dua dosis kebisingan menurut model regulasi tersebut.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk ilustrasi pertukaran tingkat-waktu yang mengikuti model 3 dB, waktu rujukan dapat ditulis T = 8 jam x 2 pangkat ((85 - L)/3), dengan L dalam dBA. Rumus ini hanya ilustrasi untuk kriteria yang memakai exchange rate 3 dB; jangan gunakan untuk menghitung kepatuhan OSHA, yang menggunakan 5 dB dan metode regulasinya sendiri. Dalam penilaian, identifikasi standar yang berlaku, durasi tugas, alat dan konfigurasi ukur, lalu tentukan apakah hasil berupa pembacaan area, sampel tugas, atau dosimetri pribadi.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Untuk ilustrasi model 3 dB, pada 88 dBA waktu rujukan adalah 8 x 2 pangkat ((85 - 88)/3), yaitu 8 x 0,5 = 4 jam. Ini bukan pengganti evaluasi dosis shift atau prosedur kepatuhan. <strong>Latihan:</strong> Dengan ilustrasi model yang sama, berapa waktu rujukan pada 82 dBA? <strong>Kunci:</strong> 8 x 2 pangkat (3/3) = 16 jam; angka tersebut hanya hasil matematis model, bukan izin bekerja tanpa batas.</p>
+<h4>Batas Cakupan</h4><p>Rumus ilustrasi tidak menggantikan perhitungan dosis lengkap, ketentuan pengukuran, atau aturan setempat. Jangan mencampur PEL OSHA, action level OSHA, dan NAB Indonesia dalam satu perbandingan seolah-olah metode maupun akibat hukumnya sama. Penilaian harus memakai ketentuan yang berlaku bagi tempat kerja dan tujuan evaluasi.</p>
+<h4>Keterkaitan</h4><p>Konsep nilai acuan membantu menafsirkan hasil pemantauan pada Subbab E. Perbedaan durasi dan intensitas juga menjelaskan mengapa hubungan dosis-respons pada Subbab C tidak dapat disederhanakan menjadi satu angka batas yang berlaku untuk semua keadaan.</p>
+</details>
+
+<details>
+<summary><h3>C. Prinsip Hubungan Dosis-Respons pada Paparan Energi Fisik</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan bagaimana intensitas, durasi, frekuensi, dan karakter paparan berperan dalam penilaian dampak energi fisik.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca dapat membedakan dosis dari intensitas sesaat dan memahami bahwa respons kesehatan dipengaruhi oleh parameter serta kondisi paparan. Rujukan teknis meliputi standar getaran tangan-lengan dan seluruh tubuh, penilaian panas, serta pedoman medan elektromagnetik [S3][S4][S5][S6].</p>
+<h4>Poin bahasan</h4><p>Hubungan dosis-respons menggambarkan perubahan kemungkinan atau tingkat respons seiring perubahan paparan, tetapi tidak selalu berupa hubungan linear sederhana. Untuk kebisingan, lama paparan dan tingkat bunyi berkontribusi pada dosis. Untuk getaran, arah, frekuensi, percepatan, genggaman, postur, dan durasi dapat memengaruhi paparan. Pada panas, beban metabolik, pakaian, kelembapan, gerakan udara, dan aklimatisasi turut memengaruhi beban fisiologis. Pada medan elektromagnetik, frekuensi dan besaran yang relevan perlu dipilih sesuai pedoman.</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk getaran tangan-lengan, ISO 5349-1 menggunakan pengukuran triaksial pada rentang 8-1000 Hz dan besaran percepatan total a<sub>hv</sub> serta paparan harian A(8). Standar tersebut mencantumkan nilai tindakan paparan EAV 2,5 m/s<sup>2</sup> dan nilai batas ELV 5,0 m/s<sup>2</sup> [S4]. ISO 2631-1 membahas getaran seluruh tubuh pada 0,5-80 Hz untuk kesehatan dan kenyamanan serta 0,1-0,5 Hz untuk mabuk gerak, dengan percepatan r.m.s. terboboti frekuensi [S5].</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk paparan getaran tangan-lengan dengan percepatan a<sub>hv</sub> selama T jam, bentuk normalisasi harian yang lazim digunakan ialah A(8) = a<sub>hv</sub> x akar(T/8). Terapkan metode pengukuran dan pembobotan yang sesuai, serta pisahkan tugas jika tingkat getarannya berbeda. Penilaian panas menggunakan ISBB menurut kondisi kerja dan pakaian; ISO 7243:2017 menyatakan WBGT_eff = WBGT + CAV, dengan kondisi pakaian standar I<sub>cl</sub> = 0,6 clo dan i<sub>m</sub> = 0,38 [S3].</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Jika a<sub>hv</sub> = 4,0 m/s<sup>2</sup> selama 2 jam, A(8) = 4,0 x akar(2/8) = 4,0 x 0,5 = 2,0 m/s<sup>2</sup>. Bandingkan hasil dengan kriteria yang berlaku, dengan memperhatikan prosedur pengukuran. <strong>Latihan:</strong> Jika a<sub>hv</sub> = 3,0 m/s<sup>2</sup> selama 8 jam, berapa A(8)? <strong>Kunci:</strong> 3,0 x akar(8/8) = 3,0 m/s<sup>2</sup>.</p>
+<h4>Batas Cakupan</h4><p>Rumus normalisasi tidak meramalkan penyakit pada individu dan tidak menggantikan penilaian klinis. Nilai EAV, ELV, atau parameter lain harus ditafsirkan sesuai dokumen standar dan aturan yang dirujuk. Untuk paparan elektromagnetik, ICNIRP 2020 membahas 100 kHz-300 GHz; SAR seluruh tubuh 4 W/kg dikaitkan dengan kenaikan suhu inti 1 derajat Celsius selama 30 menit, dan pedoman juga menetapkan SAR lokal untuk 10 g jaringan [S6]. Jangan menyamakan besaran tersebut dengan pembacaan lapangan tanpa konteks.</p>
+<h4>Keterkaitan</h4><p>Subbab ini memberi dasar untuk memilih durasi dan parameter pada pemantauan. Prinsip dosis-respons melengkapi pembacaan NAB dan action level pada Subbab B, serta membantu menentukan prioritas kontrol pada Subbab E.</p>
+</details>
+
+<details>
+<summary><h3>D. Perbedaan Kerangka Regulasi K3 Indonesia dan OSHA Amerika Serikat</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membandingkan cara membaca kriteria kebisingan dan tata kelola pemantauan tanpa menyamakan daya berlaku kedua yurisdiksi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca dapat mengidentifikasi perbedaan angka dan konsep dalam ketentuan kebisingan Indonesia dan OSHA, serta menghindari pemindahan kewajiban hukum dari satu negara ke negara lain. Rujukan utama ialah Permenaker Nomor 5 Tahun 2018 dan OSHA 29 CFR 1910.95 [S1][S2].</p>
+<h4>Poin bahasan</h4><p>Perbandingan regulasi harus memisahkan nilai batas, periode rujukan, exchange rate, pemicu tindakan, prosedur pemantauan, dan kewajiban tindak lanjut. Dalam ketentuan Indonesia yang dirujuk di sini, NAB kebisingan adalah 85 dBA untuk 8 jam dengan exchange rate 3 dB [S1]. OSHA menetapkan PEL 90 dBA untuk TWA 8 jam, action level 85 dBA, dan exchange rate 5 dB [S2]. Angka yang sama, seperti 85 dBA, dapat memiliki fungsi berbeda di masing-masing kerangka.</p>
+<h4>Definisi &amp; notasi</h4><p>PEL adalah permissible exposure limit dalam regulasi OSHA; TWA adalah rerata berbobot waktu. Action level OSHA merupakan ambang pemicu ketentuan program terkait, bukan PEL. NAB merupakan istilah yang digunakan dalam peraturan Indonesia. OSHA juga mensyaratkan baseline audiogram dengan sekurangnya 14 jam bebas paparan bising sebelum pengujian, dengan ketentuan dan pengecualian sebagaimana diatur dalam 29 CFR 1910.95 [S2].</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun tabel perbandingan yang mencantumkan yurisdiksi, jenis batas, tingkat bunyi, periode rujukan, exchange rate, metode ukur, dan tindak lanjut. Jangan menghitung dosis dengan exchange rate 3 dB lalu menyatakannya sebagai hasil evaluasi OSHA, atau menerapkan PEL OSHA sebagai pengganti NAB Indonesia. Periksa teks aturan terkini, cakupan tempat kerja, dan prosedur yang berlaku sebelum membuat keputusan kepatuhan. Catat pula apakah hasil berasal dari dosimetri pribadi atau pengukuran area.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pekerja terpapar 88 dBA selama 4 jam. Dalam ilustrasi waktu rujukan 3 dB dari Subbab B, waktu rujukan pada 88 dBA adalah 4 jam. Namun, hasil ini tidak menyatakan kepatuhan OSHA: OSHA memakai exchange rate 5 dB, PEL 90 dBA TWA 8 jam, dan prosedur tersendiri. <strong>Latihan:</strong> Sebutkan action level OSHA dan PEL 8 jamnya. <strong>Kunci:</strong> Action level 85 dBA; PEL 90 dBA TWA 8 jam.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini merupakan perbandingan pengantar, bukan nasihat hukum dan bukan inventarisasi lengkap seluruh kewajiban OSHA atau peraturan Indonesia. Ketentuan audiometri, pencatatan, pelatihan, pelindung pendengaran, dan pemantauan memerlukan pembacaan dokumen resmi secara utuh. Persyaratan setempat tetap menjadi rujukan bagi keputusan kepatuhan.</p>
+<h4>Keterkaitan</h4><p>Perbandingan ini menguatkan disiplin pemilihan kriteria pada Subbab B. Pada Subbab E, pekerja K3 perlu menetapkan lebih dahulu kerangka regulasi yang berlaku sebelum memilih instrumen, metode pengumpulan data, dan tindakan pengendalian.</p>
+</details>
+
+<details>
+<summary><h3>E. Alur Kerja Dasar Pemantauan dan Pengendalian di Lantai Pabrik</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menyusun urutan praktis dari pengenalan sumber bahaya hingga pemeriksaan ulang efektivitas pengendalian di area produksi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca dapat menyusun alur kerja pemantauan yang tertelusur, menghubungkan hasil ukur dengan keputusan pengendalian, dan menetapkan pemeriksaan ulang setelah perubahan proses. Alur mengacu pada kewajiban lingkungan kerja dalam Permenaker dan metode teknis yang relevan bagi setiap agen [S1][S3][S4][S5][S6].</p>
+<h4>Poin bahasan</h4><p>Alur dimulai dengan konsultasi pekerja dan pengamatan proses, dilanjutkan inventarisasi bahaya, penentuan kelompok paparan serupa, pemilihan parameter, serta penyusunan rencana ukur. Pengukuran harus mewakili tugas dan kondisi operasi, bukan hanya lokasi yang paling mudah dijangkau. Setelah hasil ditafsirkan terhadap kriteria yang benar, pilih kontrol menurut hierarki: eliminasi atau substitusi bila layak, rekayasa teknis, pengaturan administratif, lalu alat pelindung diri sebagai lapisan tambahan. Dokumentasikan penanggung jawab, tenggat, dan verifikasi hasil.</p>
+<h4>Definisi &amp; notasi</h4><p>Kelompok paparan serupa adalah pekerja yang diperkirakan menerima pola paparan sebanding berdasarkan tugas, sumber, lokasi, dan jadwal. Pemantauan dasar menggabungkan observasi proses, pengukuran instrumen, catatan waktu, dan masukan pekerja. Untuk panas dapat digunakan ISBB atau WBGT sesuai metode yang dipilih; untuk getaran tangan-lengan gunakan besaran dan pembobotan yang sesuai ISO 5349-1, sedangkan getaran seluruh tubuh ditinjau menurut ISO 2631-1 [S3][S4][S5].</p>
+<h4>Rumus &amp; prosedur</h4><p>Tetapkan pertanyaan ukur dan kriteria sebelum memasang sensor. Periksa kalibrasi, baterai, rentang ukur, serta kondisi alat; catat nomor identifikasi, tanggal, lokasi, tugas, durasi, dan kondisi proses. Ambil sampel yang mewakili variasi tugas dan shift. Bandingkan hasil dengan kriteria yang sesuai, lalu prioritaskan kontrol menurut besarnya paparan, jumlah pekerja, lama kontak, dan keluhan. Permenaker mencantumkan uji eksternal minimal setahun sekali [S1]; jadwal serta ruang lingkup penerapannya perlu diperiksa terhadap ketentuan yang berlaku. Ulangi penilaian setelah kontrol atau perubahan proses.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Tiga operator menjalankan gerinda masing-masing 2, 3, dan 4 jam per shift. Waktu tugas gabungan yang perlu dipetakan ialah 2 + 3 + 4 = 9 jam-operator per shift. Angka ini membantu merencanakan cakupan observasi, tetapi tidak menggantikan pengukuran paparan pribadi atau penilaian dosis. <strong>Latihan:</strong> Satu tugas berlangsung 2 jam pada 4,0 m/s<sup>2</sup>; hitung A(8) menurut normalisasi getaran tangan-lengan. <strong>Kunci:</strong> 4,0 x akar(2/8) = 2,0 m/s<sup>2</sup>.</p>
+<h4>Batas Cakupan</h4><p>Alur ini adalah kerangka kerja, bukan prosedur operasi baku lengkap atau instruksi kalibrasi untuk model alat tertentu. Penanggung jawab harus memastikan kompetensi pengukur, metode yang sahih, mutu data, dan persyaratan administrasi. Pengendalian juga perlu ditinjau untuk dampak terhadap produksi, pemeliharaan, ergonomi, dan pekerja yang menjalankan tugas terkait.</p>
+<h4>Keterkaitan</h4><p>Alur ini menerapkan taksonomi Subbab A, pemilihan kriteria Subbab B, interpretasi dosis-respons Subbab C, dan pemilihan kerangka hukum Subbab D. Siklus pemantauan, tindakan, verifikasi, dan pencatatan menjadi dasar perbaikan berkelanjutan di lantai pabrik.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 2: Akustik Dasar untuk Pengukuran Kebisingan Kerja</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas besaran akustik, pengolahan tingkat bunyi, spektrum, pembobotan, serta pengaruh lingkungan terhadap pengukuran kebisingan kerja. Pembahasan dibatasi pada konsep dan perhitungan dasar untuk membantu perencanaan pengukuran; penilaian kepatuhan tetap memerlukan metode dan ketentuan yang berlaku.</p>
+
+<details>
+<summary><h3>A. Besaran Tekanan Bunyi, Daya Bunyi, dan Skala Desibel</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membedakan tekanan bunyi yang diukur di suatu titik dari daya bunyi yang menggambarkan keluaran sumber.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan tekanan bunyi, daya bunyi, dan intensitas, serta membaca tingkat bunyi dalam desibel. Dalam konteks K3, hasil pengukuran paparan dibandingkan dengan kriteria kebisingan kerja yang relevan; Permenaker RI No. 5/2018 mencantumkan NAB 85 dBA untuk 8 jam dan exchange rate 3 dB [S1].</p>
+<h4>Poin bahasan</h4><p>Tekanan bunyi adalah perubahan tekanan udara akibat gelombang bunyi, dinyatakan dalam pascal. Daya bunyi merupakan laju energi akustik yang dipancarkan sumber, dinyatakan dalam watt, sedangkan intensitas adalah daya per satuan luas, dalam watt per meter persegi. Tekanan di titik ukur dipengaruhi jarak, arah, pantulan, dan kondisi ruang; daya sumber tidak berubah hanya karena mikrofon dipindahkan. Tingkat bunyi memakai skala logaritmik karena rentang tekanan yang dijumpai sangat lebar.</p>
+<h4>Definisi &amp; notasi</h4><p><em>p</em> adalah tekanan bunyi efektif atau akar rata-rata kuadrat tekanan selama waktu ukur, dalam Pa; <em>p</em><sub>0</sub> adalah tekanan acuan udara sebesar 20 mikropascal. <em>W</em> menyatakan daya bunyi dan <em>W</em><sub>0</sub> adalah daya acuan 1 pikowatt. Tingkat tekanan bunyi <em>L</em><sub>p</sub> dan tingkat daya bunyi <em>L</em><sub>W</sub> dinyatakan dalam dB. dBA menandakan tingkat tekanan bunyi dengan pembobotan A, bukan satuan daya.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung <em>L</em><sub>p</sub> = 20 log<sub>10</sub>(<em>p</em>/<em>p</em><sub>0</sub>) dB dan <em>L</em><sub>W</sub> = 10 log<sub>10</sub>(<em>W</em>/<em>W</em><sub>0</sub>) dB. Faktor 20 pada tekanan muncul karena intensitas sebanding dengan kuadrat tekanan. Sebelum mencatat hasil, tetapkan posisi mikrofon dan durasi ukur, periksa kalibrasi lapangan, serta catat pembobotan dan kondisi operasi mesin. Jangan menyamakan nilai dB tanpa keterangan pembobotan atau besaran yang diukur.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika tekanan efektif di dekat mesin 0,020 Pa, maka <em>L</em><sub>p</sub> = 20 log<sub>10</sub>(0,020/0,000020) = 20 log<sub>10</sub>(1000) = 60,0 dB. <strong>Latihan:</strong> Daya bunyi sumber 10 mikrowatt. Berapa <em>L</em><sub>W</sub>? <strong>Kunci:</strong> 10 log<sub>10</sub>(10<sup>-5</sup>/10<sup>-12</sup>) = 70,0 dB.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menguraikan ketidakpastian alat, kalibrasi laboratorium, atau metode penetapan paparan harian. Angka tekanan dan daya acuan berlaku untuk besaran akustik terkait; jangan menerapkan acuan tekanan di air pada pengukuran udara kerja.</p>
+<h4>Keterkaitan</h4><p>Konsep tingkat logaritmik diperlukan untuk menjumlahkan beberapa sumber pada subbab B. Pemahaman tekanan bunyi juga menjadi dasar membaca spektrum dan hasil ukur berbobot pada subbab C dan D.</p>
+</details>
+
+<details>
+<summary><h3>B. Penjumlahan Sumber Bunyi Tidak Koheren dan Kebisingan Latar</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan penjumlahan tingkat bunyi dari sumber yang tidak berkorelasi serta pengaruh kebisingan latar pada hasil ukur.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung tingkat gabungan beberapa sumber tidak koheren dan memperkirakan kontribusi kebisingan latar. Langkah ini membantu memisahkan pengaruh mesin sasaran dari lingkungan kerja sebelum hasil dipakai untuk evaluasi kebisingan menurut kriteria yang sesuai, termasuk NAB 85 dBA untuk 8 jam dan exchange rate 3 dB dalam Permenaker RI No. 5/2018 [S1].</p>
+<h4>Poin bahasan</h4><p>Untuk sumber tidak koheren, tekanan efektif kuadrat atau intensitas dijumlahkan, bukan angka desibelnya. Dua sumber dengan tingkat sama menghasilkan tingkat gabungan sekitar 3 dB lebih tinggi daripada salah satunya. Perbedaan tingkat besar membuat sumber yang lebih kuat mendominasi, tetapi sumber lemah tetap menyumbang energi. Kebisingan latar adalah bunyi yang hadir selain sumber sasaran, misalnya kipas ventilasi, proses lain, atau lalu lintas dalam pabrik.</p>
+<h4>Definisi &amp; notasi</h4><p><em>L</em><sub>i</sub> adalah tingkat bunyi sumber ke-i pada titik ukur, dengan pembobotan dan kondisi pengukuran yang sama. <em>L</em><sub>tot</sub> adalah tingkat gabungan. <em>L</em><sub>on</sub> menyatakan pembacaan saat sumber sasaran dan latar menyala, sedangkan <em>L</em><sub>bg</sub> menyatakan latar saja. Penjumlahan energi mensyaratkan sumber tidak koheren atau tidak memiliki hubungan fase tetap selama pengamatan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan <em>L</em><sub>tot</sub> = 10 log<sub>10</sub>(jumlah 10<sup><em>L</em><sub>i</sub>/10</sup>). Untuk estimasi sumber sasaran, kurangkan energi latar: <em>L</em><sub>s</sub> = 10 log<sub>10</sub>(10<sup><em>L</em><sub>on</sub>/10</sup> - 10<sup><em>L</em><sub>bg</sub>/10</sup>). Ukur latar dengan konfigurasi mikrofon sama dan sumber sasaran dimatikan bila aman serta memungkinkan. Jika selisih pembacaan kecil, koreksi menjadi peka terhadap variasi; laporkan keterbatasannya dan jangan menyajikan hasil terkoreksi sebagai nilai pasti.</p>
+<h4>Contoh &amp; latihan</h4><p>Dua mesin tidak koheren masing-masing 80 dB menghasilkan 10 log<sub>10</sub>(10<sup>8</sup> + 10<sup>8</sup>) = 83,0 dB. <strong>Latihan:</strong> Pembacaan saat proses berjalan 90 dB dan latar 80 dB. Tentukan tingkat sumber sasaran. <strong>Kunci:</strong> 10 log<sub>10</sub>(10<sup>9</sup> - 10<sup>8</sup>) = 10 log<sub>10</sub>(9 x 10<sup>8</sup>) = 89,5 dB.</p>
+<h4>Batas Cakupan</h4><p>Rumus ini tidak digunakan untuk menjumlahkan bunyi koheren dengan fase tetap, yang memerlukan penanganan tekanan dan fase. Koreksi latar juga tidak menggantikan prosedur baku alat atau metode survei yang diwajibkan.</p>
+<h4>Keterkaitan</h4><p>Hasil penjumlahan perlu ditafsirkan bersama spektrum frekuensi pada subbab C, karena dua sumber dengan tingkat total sama dapat memiliki sebaran frekuensi berbeda. Pengaruh pantulan dan ruang dibahas pada subbab E.</p>
+</details>
+
+<details>
+<summary><h3>C. Spektrum Frekuensi Pita Oktaf dan Sepertiga Oktaf</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menerangkan pembagian frekuensi ke pita oktaf dan sepertiga oktaf untuk mengenali karakter bunyi mesin dan memilih pengendalian.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membaca frekuensi tengah pita, membedakan analisis pita oktaf dari sepertiga oktaf, dan menjelaskan manfaat spektrum dalam identifikasi sumber kebisingan. Data spektrum mendukung perencanaan pengendalian pada titik kerja; penilaian risiko paparan tetap harus memakai besaran dan kriteria yang berlaku, seperti NAB kebisingan 85 dBA untuk 8 jam dalam Permenaker RI No. 5/2018 [S1].</p>
+<h4>Poin bahasan</h4><p>Pita oktaf mencakup rentang frekuensi dengan rasio batas atas terhadap batas bawah sebesar dua. Setiap pita sepertiga oktaf membagi satu pita oktaf menjadi tiga bagian logaritmik. Karena pendengaran manusia dan banyak proses akustik bersifat logaritmik terhadap frekuensi, jarak antarpita ditetapkan berdasarkan rasio, bukan selisih tetap dalam hertz. Analisis spektrum dapat menunjukkan nada dominan, dengung, atau energi frekuensi rendah yang tersamarkan oleh satu angka tingkat keseluruhan.</p>
+<h4>Definisi &amp; notasi</h4><p><em>f</em><sub>c</sub> adalah frekuensi tengah nominal pita, sedangkan <em>f</em><sub>1</sub> dan <em>f</em><sub>2</sub> adalah batas bawah dan atas. Untuk pita oktaf ideal, <em>f</em><sub>2</sub>/<em>f</em><sub>1</sub> = 2. Untuk sepertiga oktaf, rasio batas ideal tiap pita berdekatan adalah 2<sup>1/3</sup>, sekitar 1,26. Tingkat per pita dinyatakan dalam dB untuk pita itu; tingkat total diperoleh dengan penjumlahan energi, bukan penjumlahan aritmetika.</p>
+<h4>Rumus &amp; prosedur</h4><p>Frekuensi tengah geometrik memenuhi <em>f</em><sub>c</sub> = akar(<em>f</em><sub>1</sub> x <em>f</em><sub>2</sub>). Dalam pita oktaf ideal, batas dapat diturunkan dari frekuensi tengah dengan faktor akar 2: <em>f</em><sub>1</sub> = <em>f</em><sub>c</sub>/akar(2) dan <em>f</em><sub>2</sub> = <em>f</em><sub>c</sub> x akar(2). Saat survei, catat pita, tingkat, pembobotan, posisi mikrofon, dan keadaan operasi mesin. Bandingkan pita antarwaktu dengan setelan alat dan kondisi proses yang sebanding.</p>
+<h4>Contoh &amp; latihan</h4><p>Pita oktaf dengan frekuensi tengah 1000 Hz memiliki batas ideal 1000/1,414 = 707 Hz dan 1000 x 1,414 = 1414 Hz. <strong>Latihan:</strong> Dua pita sepertiga oktaf berdekatan memiliki frekuensi tengah pertama 1000 Hz. Perkirakan frekuensi tengah berikutnya. <strong>Kunci:</strong> 1000 x 2<sup>1/3</sup> = 1259,9 Hz, atau sekitar 1260 Hz.</p>
+<h4>Batas Cakupan</h4><p>Nilai batas di atas bersifat ideal untuk menjelaskan rasio pita; alat mengikuti frekuensi nominal dan karakteristik filter yang ditetapkan standar terkait. Subbab ini tidak membahas analisis nada, emisi mesin, atau metode uji akustik laboratorium secara lengkap.</p>
+<h4>Keterkaitan</h4><p>Spektrum dapat menunjukkan pita yang dominan sebelum pemilihan penutup, peredam, atau perubahan proses. Perlu diingat bahwa pembobotan A dan respons waktu alat mengubah cara hasil disajikan, sebagaimana dibahas pada subbab D.</p>
+</details>
+
+<details>
+<summary><h3>D. Pembobotan Frekuensi A, C, dan Z serta Respon Waktu Slow dan Fast</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membandingkan pembobotan frekuensi dan respon waktu instrumen agar angka ukur dibaca bersama setelan yang benar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengenali perbedaan dBA, dBC, dan dBZ serta menjelaskan fungsi respon waktu Slow dan Fast. Pencatatan setelan yang konsisten diperlukan agar hasil dapat ditafsirkan dan dibandingkan dengan kriteria kebisingan kerja; Permenaker RI No. 5/2018 menggunakan NAB 85 dBA untuk 8 jam dengan exchange rate 3 dB [S1].</p>
+<h4>Poin bahasan</h4><p>Pembobotan A mengurangi kontribusi frekuensi rendah dan sangat tinggi dengan pola yang ditujukan untuk mendekati sensitivitas pendengaran pada tingkat tertentu. Pembobotan C lebih datar pada frekuensi rendah dibanding A dan berguna untuk melihat bunyi berenergi rendah atau puncak yang kuat. Pembobotan Z tidak menerapkan pembobotan frekuensi nominal, dalam batas respons instrumen. Slow dan Fast adalah konstanta waktu detektor, bukan jenis pembobotan frekuensi atau durasi paparan pekerja.</p>
+<h4>Definisi &amp; notasi</h4><p>dBA, dBC, dan dBZ menyatakan tingkat tekanan bunyi setelah pembobotan A, C, atau Z. Simbol <em>L</em><sub>A</sub> lazim dipakai untuk tingkat berbobot A. Respon waktu Fast memiliki konstanta waktu nominal sekitar 125 ms, sedangkan Slow sekitar 1 s. Konstanta ini menghaluskan perubahan tampilan; nilai yang terlihat dapat berbeda saat bunyi berfluktuasi, walaupun sumber dan posisi alat sama.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pembobotan spektral dilakukan instrumen dengan menerapkan koreksi sesuai frekuensi, kemudian menggabungkan kontribusi pita sebagai energi. Tidak ada satu faktor konversi tetap untuk mengubah dBC atau dBZ menjadi dBA tanpa informasi spektrum. Pilih pembobotan yang diminta metode pengukuran, catat setelannya, lalu pilih Slow atau Fast sesuai tujuan pengamatan. Untuk pemetaan tingkat stabil gunakan setelan yang konsisten; untuk kejadian singkat ikuti prosedur alat dan jangan menyamakan pembacaan Fast dengan tingkat puncak.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika hasil pada lokasi yang sama adalah 88 dBA dan 93 dBC, selisihnya 5 dB. Nilai tersebut menunjukkan hasil berbobot berbeda, bukan bahwa tingkat A dapat dihitung dengan mengurangi 5 dB dari C. <strong>Latihan:</strong> Bunyi berulang tiap 0,5 s diamati dengan detektor Slow berkonstanta 1 s. Apakah tampilan akan mengikuti setiap perubahan setajam Fast? <strong>Kunci:</strong> Tidak; konstanta Slow yang lebih panjang menghaluskan perubahan cepat, sehingga fluktuasi berulang dapat tampak lebih rata.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan setelan yang wajib untuk setiap jenis survei dan tidak menggantikan manual instrumen atau prosedur standar. Tingkat puncak, tingkat ekuivalen, dan paparan pribadi merupakan keluaran berbeda dan harus disebutkan secara jelas.</p>
+<h4>Keterkaitan</h4><p>Perbandingan spektrum pada subbab C membantu menjelaskan mengapa dBA dan dBC berbeda. Setelah pembobotan serta respon waktu dipastikan, pengaruh lingkungan terbuka atau ruang pabrik tertutup dapat dievaluasi sesuai subbab E.</p>
+</details>
+
+<details>
+<summary><h3>E. Perambatan Bunyi di Ruang Terbuka dan Ruang Tertutup Pabrik</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas perubahan tingkat bunyi terhadap jarak dan pantulan pada ruang kerja, serta dampaknya bagi penempatan mikrofon dan pengendalian.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memperkirakan perubahan tingkat bunyi di medan bebas dan menjelaskan mengapa ruang tertutup pabrik menyimpang dari perkiraan tersebut. Pemahaman perambatan membantu menentukan titik survei, menafsirkan sebaran paparan, dan memilih pengendalian yang sesuai; evaluasi paparan tetap perlu dibandingkan dengan ketentuan kebisingan kerja yang berlaku [S1].</p>
+<h4>Poin bahasan</h4><p>Di ruang terbuka, gelombang bunyi menyebar menjauhi sumber. Untuk sumber titik ideal di medan bebas, energi tersebar pada permukaan yang makin luas sehingga tingkat tekanan berkurang saat jarak bertambah. Dinding, lantai, langit-langit, mesin besar, dan sekat dapat memantulkan atau membelokkan bunyi. Ruang pabrik dengan permukaan keras dapat memiliki medan bunyi pantul; tingkat pada suatu titik kemudian dipengaruhi bunyi langsung dan bunyi pantul. Tirai penyerap atau panel hanya efektif jika sesuai frekuensi, luas, dan tata letak.</p>
+<h4>Definisi &amp; notasi</h4><p><em>r</em> adalah jarak dari sumber titik ke mikrofon. Medan bebas ideal berarti pantulan dan penghalang dapat diabaikan. Medan dekat adalah wilayah dekat sumber ketika distribusi bunyi belum dapat diperlakukan sebagai penyebaran sederhana dari sumber titik. Waktu dengung menggambarkan peluruhan bunyi setelah sumber berhenti; ruang dengan waktu dengung panjang cenderung mempertahankan energi pantul lebih lama, tetapi tidak menentukan sendiri tingkat di setiap lokasi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk sumber titik di medan bebas, perubahan tingkat antara jarak <em>r</em><sub>1</sub> dan <em>r</em><sub>2</sub> diperkirakan dengan <em>L</em><sub>2</sub> - <em>L</em><sub>1</sub> = 20 log<sub>10</sub>(<em>r</em><sub>1</sub>/<em>r</em><sub>2</sub>). Penggandaan jarak memberi penurunan sekitar 6 dB. Anggap persamaan sebagai pendekatan, bukan koreksi otomatis untuk ruang pabrik. Saat mengukur, catat jarak, tinggi mikrofon, orientasi, kondisi mesin, penghalang, dan permukaan pemantul. Bandingkan titik kerja yang mewakili posisi telinga pekerja, bukan hanya lokasi yang mudah dijangkau.</p>
+<h4>Contoh &amp; latihan</h4><p>Di medan bebas ideal, tingkat 94 dB pada jarak 2 m diperkirakan menjadi 94 + 20 log<sub>10</sub>(2/4) = 88,0 dB pada jarak 4 m. <strong>Latihan:</strong> Jika jarak dari sumber berubah dari 3 m menjadi 6 m, berapa perubahan tingkat ideal? <strong>Kunci:</strong> 20 log<sub>10</sub>(3/6) = 20 log<sub>10</sub>(0,5) = -6,0 dB.</p>
+<h4>Batas Cakupan</h4><p>Perkiraan medan bebas tidak berlaku langsung pada medan dekat, sumber berukuran besar, ruang bergema, atau lokasi dengan penghalang dan pantulan kuat. Persamaan juga tidak menilai daya sumber dan tidak menggantikan survei lapangan dengan instrumen terkalibrasi.</p>
+<h4>Keterkaitan</h4><p>Perubahan tingkat terhadap jarak memengaruhi kebisingan latar dan penjumlahan sumber pada subbab B. Pantulan dapat mengubah spektrum yang diterima dan membuat hasil pembobotan pada subbab D berbeda antartitik; karena itu, kondisi ruang perlu dicatat bersama hasil ukur.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 3: Instrumentasi Pengukuran dan Dosimetri Kebisingan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pemilihan instrumen, pemeriksaan kalibrasi, pengukuran paparan, dan evaluasi bunyi impulsif untuk keputusan K3 industri. Cakupannya adalah kebisingan kerja; pengendalian teknis, audiometri, dan bahaya fisik selain kebisingan dibahas di luar bab ini.</p>
+
+<details>
+<summary><h3>A. Spesifikasi Sound Level Meter Kelas 1 dan Kelas 2</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menetapkan dasar pemilihan dan penggunaan sound level meter sesuai kebutuhan pengukuran kebisingan kerja.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memilih sound level meter (SLM) menurut ketelitian, rentang ukur, respons waktu, dan besaran yang diperlukan untuk penilaian paparan. Perbedaan kelas mengacu pada toleransi kinerja alat, bukan pada nilai ambang batas paparan. Nilai acuan kerja 85 dBA selama 8 jam dan exchange rate 3 dB dirujuk pada [S1].</p>
+<h4>Poin bahasan</h4><p>Uraikan kelas 1 untuk pengukuran yang menuntut toleransi lebih ketat dan kelas 2 untuk survei lapangan umum, dengan tetap memeriksa kesesuaian alat terhadap tujuan ukur. Spesifikasi yang diperiksa meliputi rentang frekuensi dan tingkat bunyi, rentang dinamis, linearitas, respons frekuensi A dan C, pembobotan waktu Fast dan Slow, kemampuan mencatat Leq, Lmax, Lpeak, serta keluaran data. Mikrofon, kabel, pelindung angin, baterai, kapasitas penyimpanan, dan status kalibrasi juga memengaruhi mutu hasil.</p>
+<h4>Definisi &amp; notasi</h4><p>SLM adalah alat untuk mengukur tingkat tekanan bunyi. Lp menyatakan tingkat tekanan bunyi dalam dB terhadap tekanan acuan 20 mikropascal; dBA dan dBC menunjukkan pembobotan frekuensi. Leq adalah tingkat bunyi tetap ekuivalen energi selama interval ukur, sedangkan Lmax dan Lpeak adalah nilai maksimum dengan definisi detektor yang sesuai. Kelas alat menyatakan persyaratan kinerja dan toleransi, bukan jaminan bahwa penempatan atau teknik operator sudah benar.</p>
+<h4>Rumus &amp; prosedur</h4><p>Rumus tingkat tekanan bunyi: Lp = 20 log10(p/p0), dengan p sebagai tekanan efektif dan p0 = 20 mikropascal. Sebelum survei, tentukan besaran, rentang tingkat, pembobotan, durasi, dan lokasi; pasang mikrofon sesuai petunjuk produsen dan hindari menutup kapsul dengan tubuh. Pilih rentang yang tidak menyebabkan overload atau pembacaan terlalu rendah. Catat nomor seri, kelas, mikrofon, setelan, waktu, posisi, kondisi proses, serta hasil pemeriksaan kalibrasi. Untuk paparan personal sepanjang giliran, pertimbangkan dosimeter; SLM sesaat tidak otomatis mewakili paparan harian.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: bila p = 0,2 Pa, maka Lp = 20 log10(0,2/0,00002) = 80 dB. Untuk survei pemetaan area produksi yang memerlukan toleransi ketat, tim memilih SLM kelas 1 dan mencatat Leq serta Lmax; keputusan kelas tidak mengubah hasil hitung tingkat bunyi. Latihan: p = 0,02 Pa. Kunci: Lp = 20 log10(1000) = 60 dB.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menggantikan spesifikasi lengkap standar kinerja instrumen, verifikasi laboratorium, atau manual produsen. Jangan menganggap kelas 1 selalu wajib atau kelas 2 selalu memadai; tetapkan kebutuhan berdasarkan tujuan, ketidakpastian yang dapat diterima, persyaratan regulator, dan karakter sumber. Pengukuran yang sahih tetap memerlukan operator terlatih, konfigurasi benar, kalibrasi, serta catatan kondisi lapangan.</p>
+<h4>Keterkaitan</h4><p>Pemilihan instrumen menjadi prasyarat prosedur kalibrasi pada subbab B dan penentuan data dosis pada subbab C. Kemampuan mengukur puncak dan memilih pembobotan yang sesuai juga menentukan evaluasi bunyi impulsif pada subbab E. Nilai yang dihasilkan baru dapat dibandingkan dengan kriteria setelah durasi, pembobotan, dan metode hitung dipastikan.</p>
+</details>
+
+<details>
+<summary><h3>B. Kalibrasi Akustik Sebelum dan Sesudah Pengukuran Lapangan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menyusun pemeriksaan kalibrasi lapangan untuk mendeteksi perubahan respons alat selama pengukuran.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu melakukan pemeriksaan akustik sebelum dan sesudah pengukuran, mencatat hasilnya, dan menetapkan tindakan bila selisih melampaui batas prosedur. Pemeriksaan lapangan mendukung ketertelusuran data, tetapi tidak menggantikan kalibrasi laboratorium berkala. Kewajiban uji eksternal minimal setahun sekali untuk alat ukur lingkungan kerja dirujuk pada [S1]; penerapannya harus mengikuti ketentuan dan ruang lingkup alat yang berlaku.</p>
+<h4>Poin bahasan</h4><p>Gunakan kalibrator akustik yang sesuai dengan jenis mikrofon, diameter adaptor, dan rentang frekuensi alat. Periksa kondisi fisik, baterai, indikator overload, setelan pembobotan, tanggal sertifikat kalibrator, serta suhu dan kondisi lapangan. Pastikan mikrofon terpasang rapat tanpa celah dan operator tidak menekan atau menggoyangkan rangkaian. Rekam angka sebelum ukur, angka sesudah ukur, selisih, identitas alat, kalibrator, dan keputusan atas data. Nilai toleransi penerimaan harus ditetapkan dalam prosedur mutu atau petunjuk produsen; jangan menciptakan batas universal.</p>
+<h4>Definisi &amp; notasi</h4><p>Kalibrator akustik menghasilkan tingkat tekanan bunyi rujukan pada mikrofon untuk memeriksa respons sistem ukur. Pemeriksaan sebelum dan sesudah disebut pemeriksaan lapangan, bukan penyesuaian otomatis. Selisih kalibrasi, ΔL, adalah pembacaan sesudah dikurangi pembacaan sebelum, dalam dB. Kalibrasi metrologis laboratorium establece ketertelusuran melalui standar acuan; pemeriksaan lapangan hanya menunjukkan apakah respons alat tampak stabil pada titik uji tersebut.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung ΔL = Lsesudah - Lsebelum. Catat tingkat rujukan nominal kalibrator dan pembacaan aktual, lalu ikuti prosedur produsen untuk memasang kalibrator dan memilih setelan. Lakukan pemeriksaan sebelum pengukuran, catat hasil, ukur tanpa mengubah konfigurasi yang direncanakan, kemudian ulangi pemeriksaan sesudahnya. Jika selisih tidak memenuhi kriteria yang telah ditetapkan, tahan hasil terkait, periksa sambungan, baterai, mikrofon, dan kalibrator; ulangi pemeriksaan bila diizinkan prosedur. Jangan mengoreksi data secara retrospektif tanpa dasar terdokumentasi. Eskalasi untuk evaluasi teknis dan tentukan apakah pengukuran perlu diulang.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pembacaan sebelum 94,0 dB dan sesudah 94,4 dB menghasilkan ΔL = 94,4 - 94,0 = +0,4 dB. Bila prosedur internal menetapkan toleransi ±0,5 dB, pemeriksaan ini memenuhi kriteria; simpulan tersebut hanya berlaku untuk prosedur contoh. Latihan: sebelum 114,0 dB, sesudah 113,3 dB, toleransi ±0,5 dB. Kunci: ΔL = -0,7 dB; tidak memenuhi kriteria dan data harus ditahan untuk evaluasi.</p>
+<h4>Batas Cakupan</h4><p>Kalibrator satu titik tidak membuktikan kinerja instrumen pada seluruh frekuensi, rentang tingkat, atau fungsi pencatatan. Pemeriksaan lapangan bukan sertifikat akurasi dan tidak membuktikan ketidakpastian total. Subbab ini tidak menetapkan toleransi tunggal untuk semua kombinasi alat dan kalibrator; gunakan spesifikasi yang berlaku, catatan mutu, serta persyaratan regulator. Data yang gagal pemeriksaan tidak boleh diperlakukan seolah-olah sah tanpa keputusan teknis terdokumentasi.</p>
+<h4>Keterkaitan</h4><p>Hasil pemeriksaan menentukan tingkat kepercayaan pada survei SLM subbab A dan data paparan yang dihitung pada subbab C serta D. Pencatatan kalibrasi juga mendukung audit K3, investigasi perubahan proses, dan pembandingan antarwaktu. Untuk pengukuran puncak impulsif pada subbab E, pastikan rentang dan kemampuan deteksi puncak alat sesuai, karena pemeriksaan akustik biasa tidak menjamin respons puncaknya.</p>
+</details>
+
+<details>
+<summary><h3>C. Perhitungan Dosis Kebisingan dan TWA 8 Jam Sistem Exchange Rate 3 dB</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan penggabungan paparan pada beberapa tingkat bunyi menggunakan sistem energi dengan exchange rate 3 dB.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung dosis dari beberapa segmen kerja, mengubah dosis menjadi TWA 8 jam, dan mengenali asumsi yang menyertai perhitungan. Untuk kriteria Permenaker yang dirujuk di sini, nilai acuan adalah 85 dBA selama 8 jam dengan exchange rate 3 dB [S1]. Perhitungan harus memakai data representatif, waktu paparan aktual, pembobotan yang ditentukan, dan metode yang konsisten.</p>
+<h4>Poin bahasan</h4><p>Jelaskan bahwa peningkatan 3 dB menggandakan energi bunyi dan, dalam sistem ini, membagi dua waktu paparan yang diperkenankan. Dosis total merupakan jumlah kontribusi waktu dari setiap segmen, bukan rata-rata aritmetika tingkat dB. Bahas pencatatan pekerjaan, istirahat, perubahan sumber, penggunaan dosimeter, ketidakpastian, serta batas interpretasi angka. Pisahkan hasil ukur dan hasil hitung dari keputusan kepatuhan; keputusan harus memakai aturan yang berlaku dan memastikan alat disetel sesuai kriteria yang dinilai.</p>
+<h4>Definisi &amp; notasi</h4><p>D adalah dosis persen selama periode evaluasi. C_i adalah lama paparan aktual pada segmen i, sedangkan T_i adalah lama paparan rujukan yang diperkenankan pada tingkat tersebut. TWA 8 jam adalah tingkat ekuivalen terhitung untuk hari kerja acuan 8 jam. Exchange rate 3 dB berarti setiap kenaikan 3 dB mengurangi separuh waktu rujukan. Untuk perhitungan pedagogis, digunakan kriteria 85 dBA pada 8 jam; durasi, jeda, dan aturan pembulatan harus dinyatakan.</p>
+<h4>Rumus &amp; prosedur</h4><p>D = 100 × jumlah (C_i/T_i). Jika tingkat segmen L_i berbeda dari 85 dBA, T_i = 8 × 2^((85-L_i)/3) jam. Kemudian TWA 8 jam = 85 + 10 log10(D/100) dBA. Susun segmen yang tidak tumpang tindih, samakan satuan waktu, hitung T_i setiap segmen, jumlahkan kontribusi, lalu hitung TWA. Jangan menggandakan waktu yang sama pada dua segmen. Bila data berasal dari dosimeter yang menghitung dosis otomatis, cocokkan setelan ambang, exchange rate, kriteria, dan durasi sebelum memakai hasilnya.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pekerja terpapar 88 dBA selama 2 jam dan 85 dBA selama 2 jam. T untuk 88 dBA = 8 × 2^(-1) = 4 jam; T untuk 85 dBA = 8 jam. D = 100 × (2/4 + 2/8) = 75%. TWA = 85 + 10 log10(0,75) = 83,75 dBA. Latihan: 90 dBA selama 2 jam, kriteria 85 dBA/8 jam. Kunci: T = 2 jam, D = 100%, TWA = 85 dBA.</p>
+<h4>Batas Cakupan</h4><p>Rumus ini mengasumsikan sistem 3 dB dan tidak boleh dipakai untuk menggantikan metode yang memakai exchange rate berbeda. Hasil bergantung pada representativitas sampel, ketepatan durasi, pengaturan alat, dan kebijakan penanganan waktu di luar pengukuran. Nilai TWA hitung bukan rekonstruksi otomatis paparan personal bila posisi mikrofon atau pola tugas tidak mewakili pekerja. Jangan menyimpulkan risiko kesehatan individual hanya dari satu angka.</p>
+<h4>Keterkaitan</h4><p>Kalibrasi pada subbab B mendukung keandalan data dosis, sedangkan subbab D membandingkan sistem 3 dB dengan metode OSHA 5 dB. Subbab A membantu menentukan apakah instrumen mampu mencatat parameter yang diperlukan. Setelah paparan kontinu dihitung, puncak impulsif tetap harus dinilai tersendiri sesuai subbab E; dosis dan puncak menjawab pertanyaan yang berbeda.</p>
+</details>
+
+<details>
+<summary><h3>D. Perbandingan Perhitungan TWA OSHA Exchange Rate 5 dB dan Permenaker 3 dB</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membedakan dua sistem perhitungan agar hasil TWA tidak dibandingkan tanpa menyamakan asumsi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengenali perbedaan kriteria, exchange rate, dan konsekuensi hitung antara OSHA 29 CFR 1910.95 dan Permenaker RI No. 5/2018. OSHA menetapkan PEL 90 dBA untuk TWA 8 jam, action level 85 dBA, exchange rate 5 dB, dan audiogram dasar setelah 14 jam bebas bising [S2]. Permenaker menggunakan acuan 85 dBA selama 8 jam dan exchange rate 3 dB [S1].</p>
+<h4>Poin bahasan</h4><p>Terangkan bahwa exchange rate 5 dB mengizinkan waktu rujukan turun lebih lambat terhadap kenaikan tingkat dibanding sistem 3 dB. Karena kriteria awal OSHA juga berbeda, angka TWA atau dosis hasil satu sistem tidak boleh diberi label sebagai hasil sistem lain. Uraikan pencatatan setelan dosimeter, tingkat kriteria, durasi rujukan, pembobotan, dan tujuan kepatuhan. Tegaskan bahwa action level OSHA memicu program perlindungan pendengaran sesuai aturan, sedangkan PEL adalah batas paparan OSHA yang berbeda makna.</p>
+<h4>Definisi &amp; notasi</h4><p>Exchange rate adalah perubahan tingkat bunyi yang mengubah waktu paparan rujukan dengan faktor dua. TWA adalah rata-rata berbobot energi yang dinyatakan pada periode acuan 8 jam. Untuk perhitungan OSHA, D adalah dosis persen terhadap kriteria 90 dBA/8 jam, dengan exchange rate 5 dB; untuk Permenaker, D dihitung terhadap 85 dBA/8 jam dengan exchange rate 3 dB. Kriteria dan exchange rate harus dinyatakan bersama hasil.</p>
+<h4>Rumus &amp; prosedur</h4><p>OSHA: T_i = 8 × 2^((90-L_i)/5) jam; D = 100 × jumlah (C_i/T_i); TWA = 90 + 16,61 log10(D/100) dBA. Permenaker 3 dB: T_i = 8 × 2^((85-L_i)/3) jam; TWA = 85 + 10 log10(D/100) dBA. Hitung tiap metode secara terpisah dari segmen paparan yang sama. Verifikasi apakah alat mengintegrasikan semua tingkat, interval ukur mewakili giliran, dan setelan kriteria sesuai; jangan mengubah dosis dari satu metode dengan sekadar mengganti label.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: paparan 95 dBA selama 1 jam. OSHA: T = 8 × 2^(-1) = 4 jam; D = 25%; TWA = 90 + 16,61 log10(0,25) = 80,0 dBA. Permenaker: T = 8 × 2^(-10/3) = 0,7937 jam; D = 100 × 1/0,7937 = 126,0%; TWA = 85 + 10 log10(1,2599) = 86,0 dBA. Latihan: paparan 90 dBA selama 2 jam. Kunci: OSHA T = 8 jam, D = 25%, TWA = 80,0 dBA; Permenaker T = 2 jam, D = 100%, TWA = 85 dBA.</p>
+<h4>Batas Cakupan</h4><p>Contoh menunjukkan perbedaan metode, bukan penetapan kepatuhan hukum untuk semua keadaan kerja. Penerapan aktual perlu menelaah teks aturan lengkap, definisi paparan, prosedur sampling, dan program perlindungan yang berlaku. Jangan menganggap nilai OSHA dan Permenaker saling dapat dipertukarkan atau menyimpulkan satu metode lebih aman hanya dari angka hasilnya. Persyaratan audiometri OSHA dirangkum sesuai [S2], tetapi tata laksananya tidak dibahas sebagai prosedur klinis.</p>
+<h4>Keterkaitan</h4><p>Subbab C memberikan uraian rinci sistem 3 dB; subbab ini menambahkan pembanding OSHA untuk mencegah kesalahan pelaporan. Subbab A dan B mencakup mutu instrumen dan pemeriksaan lapangan yang diperlukan untuk kedua pendekatan. Evaluasi puncak impulsif pada subbab E tetap terpisah karena TWA 8 jam tidak menggambarkan besarnya tekanan bunyi puncak.</p>
+</details>
+
+<details>
+<summary><h3>E. Evaluasi Kebisingan Impulsif dan Puncak Tekanan Bunyi 140 dB</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini mengarahkan pemeriksaan bunyi impulsif dengan parameter puncak, rentang instrumen, dan dokumentasi kejadian.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan kebisingan impulsif dari paparan yang berubah lambat, memilih parameter puncak yang relevan, dan mengidentifikasi kondisi yang memerlukan investigasi segera. OSHA 29 CFR 1910.95 menyatakan tingkat bunyi impulsif atau benturan tidak boleh melampaui 140 dB peak [S2]. Angka puncak tidak boleh disamakan dengan tingkat dBA rata-rata atau TWA 8 jam.</p>
+<h4>Poin bahasan</h4><p>Bahas sumber seperti pukulan logam, pelepasan udara bertekanan, proses tempa, dan ledakan kecil proses industri. Bedakan Lpeak dari Lmax berbobot waktu: puncak merekam tekanan sesaat dengan deteksi yang sesuai, sedangkan Lmax mengikuti respons detektor dan pembobotan yang dipilih. Tinjau kemampuan rentang alat, mikrofon, laju pencuplikan, overload, respons puncak, jarak, orientasi, jumlah kejadian, dan kondisi proses. Catat apakah pengukuran berupa dBC peak atau parameter lain yang diwajibkan, tanpa menyamakan pembobotan yang berbeda.</p>
+<h4>Definisi &amp; notasi</h4><p>Lpeak adalah tingkat puncak tekanan bunyi yang terukur menurut respons alat dan pembobotan yang dipilih; dB peak menyatakan nilai puncak, bukan nilai rata-rata. dBA merupakan tingkat berbobot A dan tidak otomatis tepat untuk menyatakan puncak impulsif. Tekanan bunyi puncak adalah nilai tekanan maksimum selama kejadian, sedangkan Leq merangkum energi selama interval. Batas 140 dB peak dalam OSHA [S2] harus dibaca menurut istilah dan konteks peraturan, bukan sebagai target operasi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk tekanan puncak p_peak, tingkat puncak dihitung sebagai Lpeak = 20 log10(p_peak/p0), dengan p0 = 20 mikropascal, jika parameter tekanan dan respons alat mendukung perhitungan tersebut. Pilih instrumen yang mampu menangkap puncak tanpa overload; aktifkan fungsi peak dan pembobotan yang dipersyaratkan. Lakukan pemeriksaan kalibrasi sebelum dan sesudah, ukur pada posisi paparan yang mewakili, catat jarak dan arah mikrofon, jumlah kejadian, serta kondisi proses. Jika hasil mendekati atau melampaui batas yang berlaku, batasi paparan sesuai prosedur K3 dan lakukan penilaian teknis; jangan menunda tindakan hanya untuk mengulang pengukuran.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: p_peak = 20 Pa. Lpeak = 20 log10(20/0,00002) = 120 dB peak, yaitu 20 dB di bawah 140 dB peak sebagai perbandingan numerik; keputusan tetap mempertimbangkan aturan dan ketidakpastian alat. Latihan: p_peak = 2 Pa. Kunci: Lpeak = 20 log10(100000) = 100 dB peak.</p>
+<h4>Batas Cakupan</h4><p>Pengukuran puncak tunggal tidak mencakup dosis harian, jumlah kejadian, spektrum frekuensi, atau risiko pendengaran secara lengkap. Batas OSHA tidak otomatis menjadi batas hukum Indonesia; penilaian kepatuhan mengikuti peraturan yang berlaku di tempat kerja. Subbab ini tidak memberikan prosedur pengujian eksplosif atau metode pengukuran laboratorium. Keterbatasan mikrofon, overload, posisi, dan respons puncak wajib dinyatakan dalam laporan.</p>
+<h4>Keterkaitan</h4><p>Subbab A membahas kemampuan SLM dan subbab B mengatur pemeriksaan akustik; keduanya mendasari keandalan pengukuran puncak. Subbab C dan D menghitung paparan berbasis durasi, sementara subbab ini mengevaluasi kejadian singkat yang dapat hilang dalam nilai rata-rata. Laporan lapangan perlu menyajikan hasil puncak dan TWA secara terpisah beserta metode, setelan, dan kondisi ukur.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 4: Program Konservasi Pendengaran dan Pengendalian Kebisingan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini merancang pengelolaan paparan kebisingan kerja dari pengukuran hingga evaluasi kesehatan pendengaran. Batas bahasan mencakup program, pengendalian, pelindung telinga, pemetaan, dan audiometri; bahaya fisik lain hanya dibahas sebagai konteks koordinasi.</p>
+
+<details>
+<summary><h3>A. Struktur Program Konservasi Pendengaran pada Paparan 85 dBA</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menyusun unsur program konservasi pendengaran untuk pekerja yang terpapar kebisingan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Merancang program tertulis yang menetapkan tanggung jawab, identifikasi pekerja terpajan, pengukuran, pengendalian, pelatihan, pelindung telinga, dan evaluasi audiometri. Permenaker RI No. 5/2018 menetapkan NAB kebisingan 85 dBA untuk 8 jam dengan exchange rate 3 dB [S1]. OSHA 29 CFR 1910.95 memakai action level 85 dBA dan PEL 90 dBA untuk 8-hour TWA dengan exchange rate 5 dB [S2]. Kedua kriteria tidak boleh dicampur dalam satu perhitungan.</p>
+<h4>Poin bahasan</h4><p>Uraikan kebijakan tertulis, penanggung jawab K3 dan kesehatan kerja, inventaris sumber, survei paparan personal, pemilihan pengendalian, akses pekerja ke hasil, pelatihan penggunaan pelindung, serta tindak lanjut audiometri. Tetapkan pemicu evaluasi ulang setelah perubahan mesin, proses, tata letak, jadwal, keluhan pendengaran, atau hasil audiometri yang bergeser. Program harus mengutamakan pengendalian sumber sebelum mengandalkan pelindung telinga.</p>
+<h4>Definisi &amp; notasi</h4><p>NAB adalah batas paparan kerja menurut peraturan yang dirujuk. TWA adalah tingkat paparan rata-rata tertimbang waktu. Exchange rate adalah kenaikan tingkat kebisingan yang mengharuskan waktu paparan maksimum menjadi setengah. Action level OSHA memicu penerapan unsur konservasi pendengaran; PEL OSHA merupakan batas paparan yang berbeda. dBA adalah tingkat bunyi berbobot A.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk kriteria 3 dB, hitung dosis parsial D = jumlah 100 x C_i/T_i, dengan C_i waktu aktual dan T_i waktu izin pada tingkat tersebut; gabungkan seluruh segmen paparan. Catat alat, kalibrasi sebelum dan sesudah survei, tugas, lokasi, durasi, serta pelindung yang digunakan. Bandingkan hasil dengan kriteria yang dinyatakan secara eksplisit. OSHA menggunakan aturan 5 dB dan tabel durasi OSHA, bukan rumus waktu izin 3 dB Permenaker.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Dalam kriteria 3 dB, pekerja menerima 4 jam pada 88 dBA, dengan waktu izin 4 jam, dan 2 jam pada 85 dBA, dengan waktu izin 8 jam. Dosis = 100 x (4/4 + 2/8) = 125 persen; perlu pengendalian segera dan penelaahan jadwal. <strong>Latihan:</strong> Paparan 2 jam pada 91 dBA (izin 2 jam) dan 2 jam pada 85 dBA (izin 8 jam). Kunci: 100 x (2/2 + 2/8) = 125 persen.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan diagnosis gangguan pendengaran, kriteria kompensasi, atau ambang klinis individual. Nilai OSHA dan Permenaker disajikan sebagai kerangka berbeda, bukan sebagai nilai yang dapat dipertukarkan. Persyaratan hukum aktual perlu diverifikasi terhadap naskah resmi dan ketentuan perusahaan yang berlaku.</p>
+<h4>Keterkaitan</h4><p>Struktur program menjadi kerangka bagi pengendalian rekayasa pada subbab B, pembatasan durasi pada subbab C, pemilihan pelindung pada subbab D, dan penggabungan data survei dengan audiometri pada subbab E. Hasil audit program harus menelusuri bukti pelaksanaan dan penanggung jawab setiap tindakan.</p>
+</details>
+
+<details>
+<summary><h3>B. Pengendalian Rekayasa Kebisingan di Jalur Transmisi dan Penerima</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini memetakan pilihan rekayasa menurut sumber bunyi, jalur rambat, dan posisi pekerja.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memilih tindakan rekayasa yang menurunkan energi bunyi sebelum mencapai pekerja dan memverifikasi kinerjanya melalui pengukuran. NAB 85 dBA untuk 8 jam dengan exchange rate 3 dB menurut Permenaker RI No. 5/2018 menjadi salah satu tolok ukur desain [S1]. Jika perusahaan juga menilai kepatuhan terhadap OSHA, action level 85 dBA dan PEL 90 dBA TWA harus diperiksa terpisah memakai exchange rate OSHA 5 dB [S2].</p>
+<h4>Poin bahasan</h4><p>Bedakan pengendalian sumber, jalur transmisi, dan penerima. Pada sumber, pertimbangkan pemilihan mesin lebih senyap, penyeimbangan komponen berputar, penggantian bantalan, pelumasan, pengurangan tumbukan, serta perawatan. Pada jalur, gunakan penutup akustik, peredam, penyerap, penghalang, pemisahan ruang, atau isolasi getaran yang sesuai. Pada penerima, pertimbangkan kabin kedap bunyi, jarak aman, orientasi stasiun, dan kontrol jarak jauh. Periksa panas, ventilasi, akses perawatan, dan risiko baru akibat modifikasi.</p>
+<h4>Definisi &amp; notasi</h4><p>Sumber adalah elemen yang menghasilkan bunyi; jalur transmisi adalah medium atau lintasan rambat; penerima adalah pekerja atau titik ukur. Penurunan tingkat bunyi dinyatakan dalam dB. Kehilangan transmisi menggambarkan pengurangan energi bunyi saat melewati suatu penghalang, sedangkan waktu dengung menggambarkan peluruhan bunyi dalam ruang.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk sumber sejenis dan kondisi yang sebanding, perubahan tingkat dapat diperkirakan dengan L2 = L1 - R, dengan R sebagai reduksi terukur dalam dB. Pengukuran sebelum dan sesudah harus memakai posisi, kondisi operasi, beban, dan metode yang sebanding. Survei pita frekuensi membantu menemukan komponen dominan; ukur pula titik kerja dan sisi penghalang. Jangan menjumlahkan angka reduksi katalog dari beberapa tindakan tanpa verifikasi lapangan.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Tingkat pada stasiun kerja 94 dBA. Penutup mesin yang diuji menghasilkan reduksi lapangan 7 dB pada kondisi produksi yang sama. Tingkat setelah tindakan diperkirakan 94 - 7 = 87 dBA; hasil ini masih di atas tolok ukur 85 dBA dan memerlukan tindakan tambahan. <strong>Latihan:</strong> Penghalang menghasilkan reduksi terukur 5 dB dari 91 dBA. Kunci: tingkat sesudahnya 91 - 5 = 86 dBA.</p>
+<h4>Batas Cakupan</h4><p>Perkiraan reduksi tidak menggantikan pengukuran paparan personal atau penilaian ahli akustik. Pemasangan material penyerap saja tidak selalu menghentikan bunyi yang menembus celah atau struktur. Desain wajib menilai kestabilan mesin, keselamatan akses, kebakaran, ventilasi, dan kebutuhan komunikasi kerja.</p>
+<h4>Keterkaitan</h4><p>Data peta kebisingan pada subbab E membantu menentukan prioritas sumber dan lokasi tindakan. Jika rekayasa belum mencapai sasaran, pembatasan durasi pada subbab C dan pelindung telinga pada subbab D menjadi lapisan tambahan, bukan pengganti rekayasa yang layak.</p>
+</details>
+
+<details>
+<summary><h3>C. Pengendalian Administratif dan Pembatasan Durasi Kerja Harian</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas penjadwalan paparan sebagai lapisan pengendalian setelah evaluasi rekayasa.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengurangi paparan harian melalui jadwal, rotasi, pembatasan akses, zona bising, dan prosedur kerja yang dapat diaudit. Permenaker RI No. 5/2018 menetapkan 85 dBA untuk 8 jam dan exchange rate 3 dB [S1]. OSHA 29 CFR 1910.95 menetapkan PEL 90 dBA TWA, action level 85 dBA, serta exchange rate 5 dB [S2]. Pemilihan kerangka wajib dinyatakan pada setiap tabel jadwal agar durasi izin tidak tertukar.</p>
+<h4>Poin bahasan</h4><p>Susun daftar tugas menurut tingkat dan lama paparan, lalu jadwalkan pekerjaan bising saat jumlah pekerja di zona dapat dibatasi. Rotasi hanya mengurangi dosis individu jika pekerja pengganti tidak menerima dosis serupa dari tugas lain. Terapkan izin kerja, rambu, pembatas fisik, pembatasan waktu masuk, komunikasi perubahan tugas, dan pencatatan waktu aktual. Sediakan jeda di area yang benar-benar lebih tenang; jeda di ruang yang masih bising tidak menghapus paparan.</p>
+<h4>Definisi &amp; notasi</h4><p>C_i adalah durasi aktual pekerja pada tingkat kebisingan ke-i; T_i adalah durasi izin pada tingkat tersebut menurut kriteria yang dipakai. D adalah dosis gabungan dalam persen. TWA adalah rata-rata tertimbang waktu selama periode acuan, bukan rata-rata aritmetika sederhana dari angka dBA. Zona bising adalah wilayah dengan paparan yang memerlukan kontrol akses sesuai penilaian risiko.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk pendekatan dosis Permenaker dengan exchange rate 3 dB, gunakan D = jumlah 100 x C_i/T_i dan tentukan T_i dari tabel atau hubungan yang sesuai dengan NAB 85 dBA/8 jam. Dokumentasikan setiap tingkat dan segmen waktu, termasuk lembur serta tugas tambahan. Untuk evaluasi OSHA, gunakan tabel OSHA dengan exchange rate 5 dB dan metode TWA yang berlaku; jangan menggunakan durasi izin dari kriteria 3 dB. Tinjau ulang jadwal bila kondisi produksi berubah.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Dalam pendekatan 3 dB, seorang teknisi bekerja 1 jam pada 94 dBA (waktu izin 1 jam) dan 2 jam pada 85 dBA (izin 8 jam). Dosis = 100 x (1/1 + 2/8) = 125 persen. Memindahkan 30 menit dari tugas 94 dBA ke area tenang mengurangi dosis menjadi 100 x (0,5/1 + 2/8) = 75 persen, dengan asumsi paparan area tenang diabaikan setelah diverifikasi. <strong>Latihan:</strong> 2 jam pada 88 dBA (izin 4 jam), lalu 2 jam pada 85 dBA (izin 8 jam). Kunci: 100 x (2/4 + 2/8) = 75 persen.</p>
+<h4>Batas Cakupan</h4><p>Contoh mengasumsikan tingkat stabil dan durasi tercatat akurat. Rotasi tidak boleh dipakai untuk menyembunyikan paparan berlebih atau mengalihkan risiko kepada pekerja lain. Jadwal administratif tidak menghilangkan kewajiban mengupayakan pengendalian rekayasa yang layak maupun menyediakan pelindung telinga.</p>
+<h4>Keterkaitan</h4><p>Hasil dosimetri dari subbab A dan peta subbab E menentukan tugas yang perlu dibatasi. Pengurangan durasi harus dikoordinasikan dengan rekayasa pada subbab B dan penggunaan pelindung telinga pada subbab D, serta disampaikan melalui pelatihan dan pengawasan program.</p>
+</details>
+
+<details>
+<summary><h3>D. Pemilihan Alat Pelindung Telinga dan Perhitungan NRR Terkoreksi</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini memberi langkah penyaringan pelindung telinga dan pemeriksaan kecocokannya dengan tingkat paparan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memilih pelindung telinga dengan atenuasi yang sesuai, nyaman, kompatibel dengan pekerjaan, dan dapat dipakai konsisten. Permenaker RI No. 5/2018 menetapkan NAB kebisingan 85 dBA untuk 8 jam dengan exchange rate 3 dB [S1]; perhitungan NRR tidak menggantikan pengukuran paparan atau evaluasi dosis. OSHA 29 CFR 1910.95 juga mensyaratkan kerangka action level dan PEL tersendiri; metode koreksi harus sesuai metode yang diakui dan aturan yang diterapkan [S2].</p>
+<h4>Poin bahasan</h4><p>Bandingkan sumbat telinga, penutup telinga, dan kombinasi keduanya berdasarkan hasil uji atenuasi, kebersihan, ukuran, kompatibilitas dengan kacamata atau helm, kebutuhan komunikasi, panas, serta ketangkasan tangan. Pastikan pekerja mendapat pelatihan pemasangan dan pemeriksaan segel. Nilai kebocoran, rambut, pelipis kacamata, dan pergeseran alat selama kerja. Gunakan uji kecocokan individual bila tersedia; angka label bukan jaminan atenuasi aktual bagi setiap pekerja.</p>
+<h4>Definisi &amp; notasi</h4><p>NRR adalah Noise Reduction Rating yang dicantumkan untuk pelindung telinga berdasarkan metode uji tertentu. NRR terkoreksi adalah estimasi penyaringan setelah koreksi metode, bukan ukuran paparan pribadi. Tingkat lingkungan dinyatakan dalam dBA; selisih tingkat diperkirakan dalam dB. Prosedur OSHA tertentu menggunakan pengurangan 7 dB untuk mengubah NRR menjadi estimasi dBA, lalu menerapkan faktor koreksi yang sesuai.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk pendekatan penyaringan OSHA yang umum pada tingkat dBA, hitung tingkat terlindung perkiraan = tingkat lingkungan - (NRR - 7), lalu kurangi 50 persen dari atenuasi yang telah dikoreksi untuk memperhitungkan kondisi lapangan. Nyatakan asumsi, unit, dan dasar metode. Jangan memakai hasil ini sebagai jaminan; verifikasi dengan uji kecocokan atau pengukuran. Untuk dua pelindung sekaligus, jangan menjumlahkan NRR secara langsung; gunakan prosedur atau data uji kombinasi yang sah.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Tingkat lingkungan 96 dBA dan NRR sumbat 29 dB. Atenuasi terkoreksi awal = 29 - 7 = 22 dB; estimasi lapangan setelah koreksi 50 persen = 11 dB. Tingkat terlindung perkiraan = 96 - 11 = 85 dBA. Hasil ini tepat di angka acuan, sehingga kecocokan aktual dan paparan tugas lain tetap perlu dinilai. <strong>Latihan:</strong> Lingkungan 92 dBA, NRR 25 dB, gunakan metode sama. Kunci: (25 - 7) x 0,5 = 9 dB; tingkat perkiraan 92 - 9 = 83 dBA.</p>
+<h4>Batas Cakupan</h4><p>NRR tidak memprediksi atenuasi individu dengan kepastian dan tidak membenarkan paparan tanpa pengukuran. Metode koreksi di atas merupakan penyaringan, bukan pengganti ketentuan hukum atau uji kecocokan. Pemilihan akhir harus memeriksa petunjuk produsen, kondisi pemakaian, komunikasi keselamatan, dan kebersihan alat.</p>
+<h4>Keterkaitan</h4><p>Pemilihan pelindung mengikuti hasil penilaian paparan dan tindakan rekayasa serta administratif. Pelatihan dan pemeriksaan pemakaian masuk ke program pada subbab A; peta kebisingan dan audiometri subbab E membantu mengenali kebutuhan evaluasi ulang jika paparan atau ambang pendengaran berubah.</p>
+</details>
+
+<details>
+<summary><h3>E. Integrasi Pemetaan Kebisingan dan Pemantauan Audiometri Berkala</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menghubungkan hasil pengukuran lokasi dengan pemantauan perubahan pendengaran pekerja.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menggunakan peta kebisingan untuk memprioritaskan pengendalian dan audiometri untuk menilai perubahan pendengaran dalam program konservasi. Permenaker RI No. 5/2018 menetapkan NAB 85 dBA/8 jam dengan exchange rate 3 dB [S1]. OSHA 29 CFR 1910.95 menetapkan action level 85 dBA, PEL 90 dBA TWA, dan baseline audiogram setelah sekurangnya 14 jam bebas bising sesuai ketentuannya [S2]. Kedua sistem harus dicatat secara terpisah.</p>
+<h4>Poin bahasan</h4><p>Petakan titik ukur, jalur pekerja, sumber, tingkat bunyi, waktu operasi, dan status pengendalian pada denah berskala. Tandai area prioritas berdasarkan tingkat dan lama paparan, bukan warna semata. Gabungkan data dosimeter personal, pengukuran area, tugas kerja, dan hasil audiometri dengan pengenal rahasia. Tetapkan mekanisme peninjauan hasil yang menunjukkan perubahan ambang, verifikasi mutu alat, pemberitahuan kepada pekerja, rujukan klinis, dan tindak lanjut teknis. OSHA mensyaratkan baseline audiogram sesudah 14 jam bebas bising; perlindungan telinga dapat digunakan untuk memenuhi masa bebas bising menurut ketentuan OSHA.</p>
+<h4>Definisi &amp; notasi</h4><p>Peta kebisingan adalah gambaran spasial tingkat bunyi pada kondisi operasi yang dinyatakan. Audiometri adalah pemeriksaan ambang dengar pada frekuensi tertentu. Audiogram dasar menjadi pembanding untuk pemeriksaan berikutnya. Pergeseran ambang adalah perubahan hasil yang perlu ditinjau menurut kriteria medis dan hukum yang berlaku; penafsirannya bukan diagnosis otomatis.</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat tingkat dalam dBA, waktu, alat, kalibrasi, kondisi mesin, posisi mikrofon, serta ketidakpastian. Ulangi survei setelah perubahan proses atau keluhan. Untuk setiap hasil audiometri, verifikasi identitas, kondisi pemeriksaan, keandalan, dan riwayat paparan; bandingkan dengan baseline menggunakan prosedur klinis yang berlaku. Jaga kerahasiaan rekam medis dan batasi akses. Hubungkan temuan dengan lokasi dan tugas tanpa membuka informasi medis kepada pihak yang tidak berwenang.</p>
+<h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Peta menunjukkan area pemotongan 91 dBA dan area perakitan 84 dBA. Empat jam di pemotongan dan empat jam di perakitan, dengan waktu izin 2 jam pada 91 dBA dan 8 jam pada 85 dBA menurut pendekatan 3 dB, menghasilkan dosis 100 x (4/2 + 4/8) = 250 persen. Prioritaskan rekayasa di pemotongan; angka peta saja tidak menggantikan dosimetri personal. <strong>Latihan:</strong> Hasil pengukuran tugas 2 jam pada 88 dBA (izin 4 jam) dan 6 jam pada 85 dBA (izin 8 jam). Kunci: dosis = 100 x (2/4 + 6/8) = 125 persen.</p>
+<h4>Batas Cakupan</h4><p>Bab ini tidak menetapkan tata cara diagnosis, interpretasi klinis individual, atau perlindungan data menurut yurisdiksi tertentu. Jadwal audiometri, kriteria perubahan ambang, dan tindak lanjut wajib merujuk ketentuan yang berlaku serta tenaga kesehatan kompeten. Peta area bukan pengganti penilaian paparan personal ketika tugas dan mobilitas pekerja bervariasi.</p>
+<h4>Keterkaitan</h4><p>Peta mengarahkan pengendalian rekayasa subbab B, pembatasan akses dan durasi subbab C, serta pemilihan pelindung subbab D. Tren audiometri menjadi umpan balik untuk menilai efektivitas program A dan memicu pengukuran ulang, pemeriksaan pemasangan pelindung, atau peninjauan jadwal.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 5: Pengukuran dan Evaluasi Getaran Lengan-Tangan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pengukuran, perhitungan, dan pengendalian getaran yang diteruskan dari perkakas genggam ke tangan dan lengan. Pembahasan berfokus pada evaluasi paparan kerja; bab ini tidak menggantikan penilaian medis atau persyaratan peraturan yang berlaku.</p>
+
+<details>
+<summary><h3>A. Karakteristik Paparan Getaran pada Perkakas Genggam Industri</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini mengenalkan sumber, jalur transmisi, dan faktor kerja yang membentuk paparan getaran lengan-tangan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Jelaskan bagaimana getaran dari perkakas genggam diteruskan melalui titik kontak ke tangan dan lengan, serta mengapa paparannya perlu dinilai menurut besar percepatan dan lama penggunaan. Bedakan evaluasi getaran lengan-tangan dari evaluasi getaran seluruh tubuh; gunakan acuan pengukuran getaran tangan-lengan dari ISO 5349-1:2001 [S4].</p>
+<h4>Poin bahasan</h4><p>Uraikan sumber getaran seperti gerinda, bor, palu pahat, dan gergaji, lalu bahas pengaruh desain perkakas, mata alat, bahan kerja, beban, gaya genggam, postur, pemeliharaan, serta kondisi operasi terhadap getaran yang mencapai tangan. Tegaskan bahwa paparan dapat berubah antartugas dan antarpengguna, sehingga satu nilai katalog atau satu pengukuran sesaat belum tentu mewakili satu shift.</p>
+<h4>Definisi &amp; notasi</h4><p>Getaran lengan-tangan adalah getaran mekanis yang memasuki sistem tangan-lengan melalui permukaan kontak, umumnya genggaman perkakas atau benda kerja. Percepatan getaran dinyatakan dalam m/s², sedangkan lama paparan dinyatakan dalam jam atau detik; nilai paparan harus dikaitkan dengan kondisi kerja dan durasinya.</p>
+<h4>Rumus &amp; prosedur</h4><p>Identifikasi setiap perkakas, tugas, operator, bahan kerja, kondisi alat, dan durasi pemakaian aktual, lalu tentukan apakah genggaman berlangsung terus-menerus atau terputus oleh jeda. Rencanakan pengukuran pada keadaan operasi yang mewakili pekerjaan, catat kondisi tersebut, dan hindari menyamakan waktu alat menyala dengan waktu tangan benar-benar menerima getaran tanpa pemeriksaan lapangan.</p>
+<h4>Contoh &amp; latihan</h4><p>Seorang operator memakai gerinda selama 2,0 jam dan bor selama 1,0 jam dalam shift; total waktu kontak perkakas adalah 3,0 jam, tetapi evaluasi perlu mempertahankan durasi dan percepatan masing-masing tugas secara terpisah. Latihan: operator menggunakan gerinda 1,5 jam dan pahat pneumatik 0,5 jam; berapa total waktu kontak? Kunci jawaban: 2,0 jam.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan diagnosis gangguan kesehatan dan tidak membahas penilaian getaran seluruh tubuh. Nilai paparan aktual memerlukan prosedur pengukuran yang sesuai, bukan asumsi dari nama atau jenis perkakas saja.</p>
+<h4>Keterkaitan</h4><p>Karakteristik tugas yang dikenali di sini menentukan lokasi sensor, keadaan operasi, dan pemilihan interval pengukuran pada subbab B. Durasi setiap tugas menjadi masukan untuk pembobotan dan perhitungan paparan harian pada subbab C sampai E.</p>
+</details>
+
+<details>
+<summary><h3>B. Pengukuran Akselerasi Triaksial pada Zona Genggam sesuai ISO 5349-1</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini merangkum penempatan transduser dan pengumpulan data percepatan pada titik genggam yang mewakili transmisi ke tangan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Susun pengukuran tiga sumbu yang dapat ditelusuri, konsisten, dan mewakili kondisi operasi perkakas. Terapkan prinsip pengukuran getaran tangan-lengan dan rentang frekuensi 8–1000 Hz yang dirujuk ISO 5349-1:2001 [S4].</p>
+<h4>Poin bahasan</h4><p>Jelaskan transduser akselerasi, rantai ukur, pemasangan pada zona genggam, arah tiga sumbu ortogonal, pemeriksaan kalibrasi, dan pencatatan kondisi operasi. Sensor harus dipasang sedekat mungkin dengan area transmisi getaran ke tangan tanpa mengubah genggaman atau mengganggu fungsi alat; adaptor pemasangan tidak boleh menimbulkan resonansi atau gerak relatif yang merusak data.</p>
+<h4>Definisi &amp; notasi</h4><p>Akselerasi triaksial terdiri atas komponen pada tiga arah tegak lurus, yang lazim dinotasikan a<sub>hwx</sub>, a<sub>hwy</sub>, dan a<sub>hwz</sub> setelah pembobotan frekuensi. Nilai total getaran a<sub>hv</sub> adalah resultan ketiga komponen terboboti, bukan nilai rata-rata aritmetika ketiganya.</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa instrumen dan kalibrasi sebelum serta sesudah rangkaian pengukuran; pasang sensor dengan orientasi yang terdokumentasikan, lalu ukur pada tugas dan kondisi operasi yang mewakili paparan. Rekam ketiga sumbu, durasi, perkakas, bahan kerja, gaya atau cara genggam yang relevan, jeda, dan anomali; ulangi pengukuran bila data tidak stabil atau keadaan kerja berubah secara material.</p>
+<h4>Contoh &amp; latihan</h4><p>Pengukuran terboboti pada satu tugas menghasilkan komponen 2,0 m/s², 1,5 m/s², dan 1,0 m/s²; nilai resultannya ialah akar dari 4,00 + 2,25 + 1,00 = 2,69 m/s². Latihan: komponen 1,2; 1,6; dan 1,2 m/s² menghasilkan a<sub>hv</sub> berapa? Kunci jawaban: akar 5,44 = 2,33 m/s².</p>
+<h4>Batas Cakupan</h4><p>Rincian spesifikasi instrumen, ketidakpastian, dan metode pemasangan khusus harus mengikuti prosedur ukur yang berlaku serta petunjuk produsen sensor dan alat. Pengukuran di satu titik genggam tidak otomatis mewakili tangan lain atau semua mode operasi.</p>
+<h4>Keterkaitan</h4><p>Data triaksial yang sah menjadi masukan untuk pembobotan frekuensi dan penentuan a<sub>hv</sub> pada subbab C. Dokumentasi durasi tiap pengukuran mendukung perhitungan A(8) dan penggabungan tugas pada subbab D dan E.</p>
+</details>
+
+<details>
+<summary><h3>C. Pembobotan Frekuensi W_h dan Perhitungan Nilai Total Getaran a_hv</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan penerapan pembobotan frekuensi tangan-lengan dan penggabungan komponen sumbu menjadi nilai total.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Jelaskan mengapa percepatan yang diukur perlu dibobot menurut frekuensi sebelum dipakai untuk evaluasi getaran tangan-lengan, serta bagaimana nilai tiga sumbu digabungkan. Gunakan pembobotan W<sub>h</sub> dan konsep a<sub>hv</sub> menurut ISO 5349-1:2001 [S4].</p>
+<h4>Poin bahasan</h4><p>Bahas bahwa pembobotan frekuensi mengubah kontribusi spektral sesuai respons yang ditetapkan untuk evaluasi tangan-lengan, dan bahwa rentang acuan pengukuran ISO 5349-1 mencakup 8–1000 Hz. Tekankan agar pembobotan dilakukan pada data yang benar dan konsisten untuk ketiga sumbu; nilai tanpa pembobotan tidak boleh langsung dipertukarkan dengan hasil terboboti.</p>
+<h4>Definisi &amp; notasi</h4><p>W<sub>h</sub> adalah pembobotan frekuensi untuk evaluasi getaran tangan-lengan, sedangkan a<sub>hwx</sub>, a<sub>hwy</sub>, dan a<sub>hwz</sub> menyatakan percepatan r.m.s. terboboti pada tiga sumbu. a<sub>hv</sub> menyatakan resultan tiga komponen dalam m/s².</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk setiap sumbu, terapkan W<sub>h</sub> pada sinyal atau spektrum sesuai metode instrumen dan prosedur standar, kemudian hitung a<sub>hv</sub> = √(a<sub>hwx</sub>² + a<sub>hwy</sub>² + a<sub>hwz</sub>²). Pertahankan satuan dan kondisi pengukuran, serta jangan melakukan pembobotan ganda apabila keluaran instrumen telah menyajikan nilai terboboti.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika keluaran terboboti berturut-turut 3,0; 4,0; dan 2,0 m/s², maka a<sub>hv</sub> = √(9 + 16 + 4) = √29 = 5,39 m/s². Latihan: untuk komponen 2,4; 1,8; dan 1,0 m/s², hitung a<sub>hv</sub>; kunci jawaban: √10,00 = 3,16 m/s².</p>
+<h4>Batas Cakupan</h4><p>Rumus resultan hanya berlaku untuk tiga komponen yang telah dinyatakan dalam bentuk terboboti dan sepadan. Subbab ini tidak memberikan koefisien W<sub>h</sub> per frekuensi atau menggantikan algoritme pembobotan yang ditetapkan dalam standar dan instrumen.</p>
+<h4>Keterkaitan</h4><p>Nilai a<sub>hv</sub> untuk masing-masing tugas digunakan bersama durasinya guna menghitung A(8) pada subbab D. Nilai setiap alat juga menjadi unsur perhitungan paparan gabungan pada subbab E.</p>
+</details>
+
+<details>
+<summary><h3>D. Konversi Paparan Harian A(8) dan Perbandingan EAV 2,5 m/s² serta ELV 5,0 m/s²</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini mengubah paparan tugas menjadi paparan harian ternormalisasi delapan jam dan membandingkannya dengan nilai acuan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Hitung paparan harian A(8) dari nilai a<sub>hv</sub> dan durasi paparan, kemudian jelaskan pemaknaan EAV 2,5 m/s² dan ELV 5,0 m/s². Acuan EAV dan ELV untuk evaluasi getaran tangan-lengan dicantumkan dalam ISO 5349-1:2001 [S4]; penerapan hukum setempat tetap harus diperiksa.</p>
+<h4>Poin bahasan</h4><p>A(8) menormalkan energi paparan harian terhadap periode acuan delapan jam, sehingga durasi paparan berpengaruh secara kuadrat dalam penjumlahan energi. EAV adalah nilai tindakan paparan dan ELV adalah nilai batas paparan; keduanya merupakan nilai pembanding, bukan garis pemisah yang memastikan seseorang akan atau tidak akan mengalami dampak kesehatan.</p>
+<h4>Definisi &amp; notasi</h4><p>A(8) adalah percepatan harian ternormalisasi delapan jam dalam m/s², a<sub>hv</sub> adalah percepatan total terboboti untuk tugas, dan T adalah durasi paparan tugas dalam jam. T<sub>0</sub> adalah periode acuan 8 jam; EAV = 2,5 m/s² dan ELV = 5,0 m/s².</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk satu tugas, hitung A(8) = a<sub>hv</sub> × √(T/8); untuk beberapa tugas gunakan A(8) = √[Σ(a<sub>hv,i</sub>² × T<sub>i</sub>)/8]. Bandingkan hasil dengan EAV dan ELV, laporkan asumsi durasi dan kondisi kerja, serta jangan menyimpulkan kepatuhan dari pembulatan yang menyamarkan hasil dekat nilai acuan.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk a<sub>hv</sub> = 4,0 m/s² selama 2 jam, A(8) = 4,0 × √(2/8) = 2,00 m/s², yaitu di bawah EAV 2,5 m/s². Latihan: a<sub>hv</sub> = 6,0 m/s² selama 2 jam; hitung A(8) dan posisinya terhadap EAV serta ELV; kunci jawaban: 3,00 m/s², di atas EAV dan di bawah ELV.</p>
+<h4>Batas Cakupan</h4><p>Perbandingan numerik tidak menggantikan penilaian risiko, pengendalian, pencatatan, atau kewajiban hukum yang berlaku di yurisdiksi kerja. Hasil A(8) bergantung pada keterwakilan pengukuran serta ketepatan estimasi durasi paparan.</p>
+<h4>Keterkaitan</h4><p>Perhitungan untuk beberapa tugas pada rumus A(8) dijabarkan lebih lanjut sebagai penggabungan paparan multi-alat pada subbab E. Hasil perbandingan acuan membantu menentukan prioritas pengendalian pada subbab F.</p>
+</details>
+
+<details>
+<summary><h3>E. Penggabungan Paparan Multi-Alat dan Durasi Berbeda dalam Satu Shift</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menerapkan penjumlahan energi untuk tugas berbeda, bukan penjumlahan aritmetika nilai percepatan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Gabungkan paparan dari beberapa perkakas dan durasi dalam satu shift agar nilai A(8) mewakili keseluruhan paparan kerja harian. Terapkan hubungan antara a<sub>hv</sub>, waktu tiap tugas, dan A(8) sebagaimana digunakan dalam evaluasi menurut ISO 5349-1:2001 [S4].</p>
+<h4>Poin bahasan</h4><p>Identifikasi setiap kombinasi alat-tugas yang memiliki percepatan atau durasi berbeda, lalu catat waktu paparan nyata untuk masing-masing kombinasi. Jeda tanpa paparan tidak menambah energi getaran, tetapi harus dicatat agar durasi tugas dan total shift dapat diperiksa; jangan merata-ratakan percepatan beberapa alat tanpa pembobotan energi.</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk tugas ke-i, a<sub>hv,i</sub> adalah percepatan total terboboti dan T<sub>i</sub> adalah durasi paparannya dalam jam. Paparan gabungan A(8) dihitung dari jumlah a<sub>hv,i</sub>²T<sub>i</sub> yang dinormalisasi terhadap delapan jam.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan A(8) = √[(a<sub>hv,1</sub>²T<sub>1</sub> + a<sub>hv,2</sub>²T<sub>2</sub> + ... + a<sub>hv,n</sub>²T<sub>n</sub>)/8]. Verifikasi bahwa setiap durasi tidak dihitung ganda, setiap nilai percepatan sesuai dengan alat dan tugasnya, serta jumlah durasi konsisten dengan jadwal shift dan waktu penggunaan aktual.</p>
+<h4>Contoh &amp; latihan</h4><p>Alat pertama menghasilkan 3,0 m/s² selama 2 jam dan alat kedua 5,0 m/s² selama 1 jam; A(8) = √[(9 × 2 + 25 × 1)/8] = √5,375 = 2,32 m/s². Latihan: alat A sebesar 2,0 m/s² selama 4 jam dan alat B sebesar 4,0 m/s² selama 1 jam; hitung A(8); kunci jawaban: √[(16 + 16)/8] = 2,00 m/s².</p>
+<h4>Batas Cakupan</h4><p>Rumus mengasumsikan nilai tugas dan durasi yang dimasukkan mewakili paparan harian yang dinilai; variasi operasi dan ketidakpastian pengukuran perlu dipertimbangkan secara terpisah. Paparan dari shift atau hari lain tidak dijumlahkan ke satu A(8) tanpa dasar evaluasi yang sesuai.</p>
+<h4>Keterkaitan</h4><p>Nilai A(8) gabungan dibandingkan dengan EAV dan ELV pada subbab D untuk menentukan kebutuhan tindakan dan prioritas pengurangan paparan. Rincian alat dan tugas dengan kontribusi terbesar membantu memilih pengendalian pada subbab F.</p>
+</details>
+
+<details>
+<summary><h3>F. Pengendalian Paparan Getaran Tangan-Lengan dan Batas Sarung Tangan Anti-Getar</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini mengutamakan pengendalian pada sumber dan cara kerja serta menjelaskan keterbatasan sarung tangan anti-getar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Rancang urutan pengendalian yang menekan getaran atau waktu paparan, lalu jelaskan peran terbatas sarung tangan anti-getar dalam program pengendalian. Evaluasi paparan tetap mengacu pada pengukuran dan nilai A(8) menurut ISO 5349-1:2001 [S4].</p>
+<h4>Poin bahasan</h4><p>Utamakan penghilangan atau penggantian perkakas bergetar tinggi, pemilihan alat dan aksesori yang sesuai, pemeliharaan, penyeimbangan, serta pengaturan proses yang mengurangi paparan tanpa memindahkan risiko. Lengkapi dengan pembatasan durasi yang direncanakan, jeda, pelatihan genggaman yang tidak berlebihan, pemeriksaan gejala, dan pemantauan efektivitas; hindari menganggap rotasi kerja sebagai pengendalian bila paparan total tetap tinggi.</p>
+<h4>Definisi &amp; notasi</h4><p>Sarung tangan anti-getar adalah alat pelindung yang dirancang untuk mengurangi transmisi getaran pada kondisi tertentu, tetapi efektivitasnya bergantung pada frekuensi, model, ukuran, cara pakai, serta perkakas dan tugas. Nilai pengurangan yang diklaim tidak dapat langsung dipakai sebagai faktor koreksi a<sub>hv</sub> atau A(8) di tempat kerja tanpa bukti pengujian yang sesuai.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tetapkan tindakan menurut kontribusi tiap alat terhadap jumlah a<sub>hv,i</sub>²T<sub>i</sub>, lalu ulangi pengukuran dan perhitungan A(8) setelah perubahan penting. Pilih sarung tangan yang sesuai tugas dan risiko mekanis, pastikan ukuran serta ketangkasan memadai, dan jangan biarkan sarung tangan menggantikan perawatan alat, pengurangan waktu, atau verifikasi paparan.</p>
+<h4>Contoh &amp; latihan</h4><p>Sebuah proses memiliki kontribusi alat gerinda 36 (m/s²)² jam dan bor 9 (m/s²)² jam; pengurangan durasi gerinda sebesar 50% menurunkan jumlah kontribusi menjadi 18 + 9 = 27, atau 40% lebih rendah daripada 45 sebelum perubahan. Latihan: bila kontribusi awal 20 dan tindakan menurunkannya menjadi 12, berapa persentase penurunan? Kunci jawaban: 40%.</p>
+<h4>Batas Cakupan</h4><p>Sarung tangan anti-getar tidak menjamin perlindungan penuh dan dapat mengurangi ketangkasan atau memengaruhi genggaman; kecocokan perlu dinilai pada tugas nyata. Hindari penggunaan klaim pelemahan laboratorium sebagai pengurang langsung nilai paparan harian.</p>
+<h4>Keterkaitan</h4><p>Prioritas pengendalian ditetapkan dari hasil A(8) dan kontribusi masing-masing tugas pada subbab D dan E. Pengukuran ulang setelah tindakan menutup siklus evaluasi yang dimulai dari karakterisasi tugas pada subbab A.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 6: Pengukuran dan Evaluasi Getaran Seluruh Tubuh</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pengukuran dan evaluasi paparan getaran yang diteruskan ke tubuh operator alat berat melalui jok, lantai, atau bidang kontak lain. Penilaian difokuskan pada metode ISO 2631-1 dan tidak menggantikan penilaian risiko kerja menyeluruh atau ketentuan hukum yang berlaku.</p>
+
+<details>
+<summary><h3>A. Mekanisme Transmisi Getaran Seluruh Tubuh pada Operator Alat Berat</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan jalur masuk getaran ke tubuh dan faktor yang mengubah paparan selama pengoperasian alat berat.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan sumber, jalur transmisi, dan respons tubuh terhadap getaran seluruh tubuh (whole-body vibration, WBV) sebagai dasar penentuan titik ukur serta strategi evaluasi. ISO 2631-1 membahas WBV pada rentang 0,5–80 Hz untuk kesehatan dan kenyamanan serta 0,1–0,5 Hz untuk mabuk gerak [S5].</p>
+<h4>Poin bahasan</h4><p>Getaran dapat berasal dari mesin, roda atau rantai, ketidakrataan lintasan, sambungan jalan, serta gerak kerja alat; energi mekanis mencapai operator melalui jok, lantai kabin, pijakan, dan bagian tubuh yang berkontak. Besarnya paparan dipengaruhi spektrum frekuensi, amplitudo, arah, lama paparan, kecepatan, beban, kondisi suspensi, postur, dan cara operator mengemudikan alat.</p>
+<h4>Definisi &amp; notasi</h4><p>WBV adalah getaran mekanis yang diteruskan ke tubuh melalui permukaan penopang seperti jok atau lantai, sedangkan percepatan adalah perubahan kecepatan per satuan waktu dan dinyatakan dalam m/s². Sumbu x, y, dan z menunjukkan arah pengukuran terhadap tubuh atau bidang duduk; arah dan orientasi sensor harus dinyatakan agar hasil dapat ditafsirkan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Modelkan jalur transmisi sebagai sumber getaran → struktur alat → bidang kontak → tubuh, lalu catat kondisi alat, lintasan, kecepatan, beban, postur, dan durasi kerja. Bandingkan percepatan pada jok dengan pengukuran di lantai atau struktur hanya bila tujuan kajian memerlukan identifikasi transmisi, dan jangan menyamakan nilai di titik berbeda sebagai paparan tubuh yang setara.</p>
+<h4>Contoh &amp; latihan</h4><p>Dalam satu lintasan, pengukuran menunjukkan percepatan terboboti vertikal di jok 0,70 m/s² dan di lantai 1,10 m/s²; rasio jok terhadap lantai adalah 0,70/1,10 = 0,64. Latihan: jika kondisi lintasan berubah dan nilai jok menjadi 0,84 m/s², berapa kenaikannya terhadap 0,70 m/s²; kunci: 0,14 m/s² atau 20%.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini menjelaskan mekanisme dan faktor paparan, bukan diagnosis penyakit, prediksi respons individual, atau penetapan batas aman universal. Getaran lengan-tangan, kebisingan, iklim kerja, pencahayaan, serta paparan medan elektromagnetik memerlukan evaluasi tersendiri menurut ruang lingkup dan rujukan masing-masing.</p>
+<h4>Keterkaitan</h4><p>Pemahaman jalur transmisi membantu memilih lokasi sensor dan kondisi operasi yang representatif pada Subbab B. Variasi sumber dan kondisi kerja juga menjadi alasan untuk menyimpan data waktu, arah, serta spektrum sebelum menghitung nilai pada Subbab C dan D.</p>
+</details>
+
+<details>
+<summary><h3>B. Sistem Koordinat Basisentris dan Pemasangan Akselerometer Jok sesuai ISO 2631-1</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menetapkan orientasi sumbu, penempatan sensor, dan pencatatan kondisi pengukuran pada bidang duduk.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengarahkan pembaca memasang akselerometer agar komponen getaran pada tubuh operator dapat direkam secara konsisten dan dapat diulang. Sistem koordinat serta penilaian WBV mengacu pada ISO 2631-1 [S5].</p>
+<h4>Poin bahasan</h4><p>Gunakan sistem koordinat yang berpusat pada tubuh atau bidang duduk: sumbu x mengarah depan–belakang, sumbu y kiri–kanan, dan sumbu z vertikal sesuai orientasi yang ditetapkan dalam prosedur. Sensor jok ditempatkan pada antarmuka antara tubuh dan permukaan duduk, umumnya dengan bantalan sensor yang sesuai, tanpa lipatan, celah, atau perubahan posisi yang mengganggu kontak.</p>
+<h4>Definisi &amp; notasi</h4><p>a<sub>x</sub>, a<sub>y</sub>, dan a<sub>z</sub> adalah komponen percepatan sepanjang sumbu x, y, dan z; g adalah percepatan gravitasi dan tidak boleh tertukar dengan percepatan getaran yang diukur. Istilah basisentris di sini merujuk pada koordinat yang mengikuti orientasi tubuh atau basis duduk, sehingga arah positif, orientasi sensor, dan posisi operator perlu dicatat eksplisit.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pasang sensor triaksial pada titik kontak jok–operator, pastikan sumbu sensor sejajar dengan sumbu yang dipilih, kencangkan kabel, dan periksa kalibrasi serta rentang ukur sebelum akuisisi. Rekam identitas alat, jok, operator, posisi duduk, beban, lintasan, kecepatan, waktu, frekuensi pencuplikan, dan penyimpangan dari prosedur; ulangi pengukuran bila sensor bergeser atau sinyal terpotong.</p>
+<h4>Contoh &amp; latihan</h4><p>Sensor merekam komponen puncak a<sub>x</sub> = 0,30 m/s², a<sub>y</sub> = 0,40 m/s², dan a<sub>z</sub> = 0,50 m/s²; besar vektor sesaat adalah √(0,30² + 0,40² + 0,50²) = 0,71 m/s². Latihan: bila sensor diputar 90° di bidang duduk, apakah label sumbu tetap menggambarkan arah tubuh; kunci: tidak, orientasi harus diperiksa dan sumbu dilabel ulang atau sensor dipasang kembali.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan spesifikasi teknis universal untuk semua sensor, bantalan, pencuplikan, atau ketidakpastian alat; pilihan tersebut harus mengikuti tujuan ukur, karakteristik instrumen, dan prosedur tervalidasi. Pengukuran pada lantai kabin atau struktur alat tidak menggantikan pengukuran antarmuka jok–operator bila sasaran evaluasinya adalah paparan melalui jok.</p>
+<h4>Keterkaitan</h4><p>Orientasi sumbu dan mutu pemasangan menentukan keterandalan pembobotan frekuensi serta perhitungan nilai pada Subbab C. Catatan kondisi ukur juga memungkinkan pembandingan yang adil antara konfigurasi jok, lintasan, dan strategi pengendalian pada Subbab E.</p>
+</details>
+
+<details>
+<summary><h3>C. Akselerasi RMS Terboboti Frekuensi pada Rentang 0,5 hingga 80 Hz</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan pembobotan frekuensi dan perhitungan percepatan RMS untuk mengevaluasi WBV menurut arah pengukuran.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menerangkan cara memperoleh percepatan RMS terboboti frekuensi dari rekaman waktu dan cara menyajikan hasil agar dapat ditinjau bersama konteks paparan. ISO 2631-1 menetapkan cakupan evaluasi WBV kesehatan dan kenyamanan pada 0,5–80 Hz serta penggunaan nilai RMS terboboti frekuensi [S5].</p>
+<h4>Poin bahasan</h4><p>Pembobotan frekuensi menyesuaikan kontribusi komponen getaran terhadap metode evaluasi, sehingga RMS tanpa pembobotan tidak dapat langsung diperlakukan sebagai nilai RMS terboboti. Hasil dilaporkan per sumbu beserta durasi rekaman, filter atau pembobotan yang digunakan, kondisi operasi, dan informasi instrumen.</p>
+<h4>Definisi &amp; notasi</h4><p>a<sub>w</sub>(t) adalah percepatan sesaat setelah pembobotan frekuensi, dan a<sub>w,rms</sub> adalah nilai RMS terboboti selama interval T. Pembobotan arah dapat berbeda menurut tujuan penilaian dan sumbu; pemilihan faktor arah harus mengikuti metode standar yang relevan, bukan diasumsikan sama untuk setiap komponen.</p>
+<h4>Rumus &amp; prosedur</h4><p>Secara umum, a<sub>w,rms</sub> = √[(1/T) ∫<sub>0</sub><sup>T</sup> a<sub>w</sub>(t)² dt]; untuk data diskret dengan N sampel berjarak seragam, a<sub>w,rms</sub> = √[(Σ a<sub>w,i</sub>²)/N]. Terapkan pembobotan yang sesuai pada sinyal, periksa saturasi, gangguan, dan kestabilan kondisi ukur, lalu laporkan nilai tiap sumbu serta durasi dan metode pengolahan.</p>
+<h4>Contoh &amp; latihan</h4><p>Empat sampel percepatan yang sudah terboboti adalah 0,20; 0,40; 0,40; dan 0,60 m/s²; RMS = √[(0,04 + 0,16 + 0,16 + 0,36)/4] = √0,18 = 0,424 m/s². Latihan: hitung RMS untuk sampel 0,30; 0,30; 0,50; dan 0,50 m/s²; kunci: √0,17 = 0,412 m/s².</p>
+<h4>Batas Cakupan</h4><p>Persamaan RMS tidak dengan sendirinya menentukan tingkat risiko, kepatuhan, atau batas waktu kerja; interpretasi harus mempertimbangkan metode standar, pola paparan, durasi, dan konteks evaluasi. Rentang 0,5–80 Hz pada subbab ini tidak mencakup pembahasan khusus gerak frekuensi rendah 0,1–0,5 Hz terkait mabuk gerak secara mendalam.</p>
+<h4>Keterkaitan</h4><p>Nilai RMS terboboti dari subbab ini menjadi salah satu masukan untuk menilai paparan dan membandingkan kondisi operasi. Bila sinyal mengandung kejutan atau faktor puncak tinggi, evaluasi RMS perlu dilengkapi metode pada Subbab D.</p>
+</details>
+
+<details>
+<summary><h3>D. Penilaian Faktor Puncak, Dosis Getaran VDV, dan Getaran Kejut</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas ukuran tambahan untuk sinyal yang memiliki puncak tinggi, kejutan, atau paparan yang berubah-ubah sepanjang waktu.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membantu pembaca mengenali keterbatasan RMS ketika paparan bersifat tidak stabil atau memuat kejadian kejut, lalu menghitung ukuran pelengkap secara konsisten. Pengukuran tetap berada dalam kerangka evaluasi WBV ISO 2631-1 [S5].</p>
+<h4>Poin bahasan</h4><p>Faktor puncak membandingkan nilai absolut puncak sinyal dengan RMS, sedangkan vibration dose value (VDV) memberi bobot kuat pada bagian sinyal yang besar melalui pangkat empat. Keduanya membantu menggambarkan karakter paparan, tetapi tidak boleh dipakai sendirian untuk menyimpulkan akibat kesehatan atau menetapkan batas operasi tanpa konteks dan metode penilaian yang sesuai.</p>
+<h4>Definisi &amp; notasi</h4><p>Faktor puncak CF = |a<sub>w,puncak</sub>|/a<sub>w,rms</sub>, dengan pembilang dan penyebut berasal dari sinyal serta interval yang sama; VDV dihitung dari percepatan terboboti dan dinyatakan dalam m/s<sup>1,75</sup>. Kejutan adalah perubahan percepatan singkat atau impulsif yang dapat menghasilkan puncak besar, misalnya saat roda melewati sambungan atau alat membentur permukaan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk sinyal terboboti, VDV = [∫<sub>0</sub><sup>T</sup> a<sub>w</sub>(t)<sup>4</sup> dt]<sup>1/4</sup>; untuk sampel seragam berinterval Δt, VDV ≈ [Σ a<sub>w,i</sub><sup>4</sup> Δt]<sup>1/4</sup>. Hitung CF dari rekaman yang sama, tandai kejadian puncak, verifikasi bahwa puncak bukan artefak sensor, lalu laporkan durasi, arah, pembobotan, dan cara integrasi.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk rekaman terboboti berdurasi 2 s dengan percepatan konstan 0,50 m/s², VDV = [(0,50⁴)(2)]<sup>1/4</sup> = 0,595 m/s<sup>1,75</sup>, sedangkan CF = 0,50/0,50 = 1. Latihan: sinyal berdurasi 1 s konstan 0,40 m/s² memiliki VDV berapa; kunci: 0,40 m/s<sup>1,75</sup>.</p>
+<h4>Batas Cakupan</h4><p>Contoh hitung menganggap percepatan konstan dan tidak mewakili distribusi kejut nyata; data lapangan memerlukan rekaman dengan resolusi waktu dan rentang ukur yang memadai. Nilai CF atau VDV bukan ambang aman universal dan perlu ditafsirkan dalam kerangka standar serta kebijakan penilaian yang berlaku.</p>
+<h4>Keterkaitan</h4><p>Perbandingan RMS pada Subbab C dengan CF dan VDV di sini membantu menentukan apakah sinyal didominasi paparan berkelanjutan atau kejadian puncak. Hasil tersebut dapat mengarahkan pemeriksaan kondisi lintasan, jok, dan pembatasan paparan pada Subbab E.</p>
+</details>
+
+<details>
+<summary><h3>E. Strategi Pengendalian Getaran Kursi Suspensi dan Pembatasan Waktu Operasi</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menyusun pilihan pengendalian pada sumber, lintasan, jok, dan pengaturan kerja berdasarkan hasil ukur yang terdokumentasi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengarahkan pemilihan pengendalian yang mengurangi paparan tanpa mengandalkan satu tindakan saja, serta menjelaskan penggunaan data ukur untuk meninjau durasi operasi. Evaluasi dan pengukuran WBV merujuk pada ISO 2631-1 [S5].</p>
+<h4>Poin bahasan</h4><p>Prioritaskan pengurangan getaran pada sumber dan lintasan melalui perawatan mesin, roda atau rantai, perataan jalur, pengurangan kecepatan yang sesuai, serta penanganan sambungan dan lubang. Selanjutnya periksa kecocokan, kondisi, penyetelan beban, dan fungsi suspensi jok; dukung dengan prosedur kerja, pergiliran tugas yang layak, jeda pemulihan, dan pelatihan operator.</p>
+<h4>Definisi &amp; notasi</h4><p>Kursi suspensi adalah sistem yang dirancang mengurangi transmisi getaran dari struktur alat ke bidang duduk, sedangkan pembatasan waktu operasi adalah pengaturan durasi paparan berdasarkan penilaian risiko dan kondisi kerja yang terdokumentasi. Pengurangan getaran di satu rentang frekuensi tidak menjamin pengurangan pada semua frekuensi, sehingga hasil setelah perubahan harus diverifikasi dengan pengukuran.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ukur kondisi dasar, identifikasi arah dan kondisi operasi dominan, terapkan pengendalian yang dapat diuji, lalu ulangi pengukuran dengan metode, titik sensor, lintasan, beban, dan kondisi yang sebanding. Untuk paparan yang sebanding dan asumsi percepatan konstan, dosis VDV berubah menurut T<sup>1/4</sup>; hubungan ini hanya alat perbandingan sederhana, bukan pengganti penilaian paparan harian menurut metode yang berlaku.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika VDV pada 4 jam paparan sebanding adalah 0,80 m/s<sup>1,75</sup>, maka untuk 1 jam dengan asumsi sama nilainya 0,80 × (1/4)<sup>1/4</sup> = 0,566 m/s<sup>1,75</sup>. Latihan: jika durasi berubah dari 2 jam menjadi 8 jam pada kondisi setara, berapa rasio VDV; kunci: (8/2)<sup>1/4</sup> = 1,414.</p>
+<h4>Batas Cakupan</h4><p>Contoh skala waktu tidak menetapkan durasi kerja yang aman dan tidak berlaku bila lintasan, kecepatan, beban, jok, atau intensitas paparan berubah. Keputusan pembatasan operasi harus mempertimbangkan variasi tugas, ketidakpastian pengukuran, pengendalian teknis, dan ketentuan yang berlaku, bukan hanya satu nilai RMS atau VDV.</p>
+<h4>Keterkaitan</h4><p>Strategi pengendalian memanfaatkan identifikasi jalur transmisi pada Subbab A, pemasangan sensor pada Subbab B, serta hasil RMS dan VDV pada Subbab C dan D. Pengukuran ulang dan pencatatan perubahan memungkinkan evaluasi berkelanjutan atas efektivitas jok, perawatan alat, lintasan, dan pengaturan kerja.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 7: Dasar Termodinamika Iklim Kerja dan Keseimbangan Panas Tubuh</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas hubungan antara beban panas lingkungan, pakaian, aktivitas, dan respons termal pekerja. Penilaian paparan dan keputusan pengendalian harus mengacu pada peraturan serta standar yang berlaku, kondisi kerja aktual, dan penilaian tenaga ahli.</p>
+
+<details>
+<summary><h3>A. Persamaan Keseimbangan Panas Tubuh Manusia di Lingkungan Industri</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menyusun kerangka neraca panas untuk memahami bagaimana tubuh menerima, menyimpan, dan melepaskan panas selama bekerja.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Jelaskan komponen neraca panas tubuh, arah perpindahan energi, dan arti penyimpanan panas bagi risiko tekanan panas di tempat kerja [S1] [S3]. Bedakan kerangka fisiologis untuk memahami mekanisme tubuh dari prosedur penilaian kepatuhan terhadap batas paparan yang ditetapkan standar.</p>
+<h4>Poin bahasan</h4><p>Panas metabolik berasal dari proses tubuh dan aktivitas otot; sebagian energi menjadi kerja mekanis eksternal, sedangkan sisanya menambah beban panas. Pertukaran panas dengan lingkungan berlangsung melalui radiasi, konveksi, konduksi, serta penguapan dari kulit dan saluran pernapasan; arah dan besarnya dipengaruhi suhu, kelembapan, gerakan udara, pakaian, dan kondisi permukaan sekitar. Ketika panas yang masuk dan dihasilkan melebihi panas yang dilepas, tubuh menyimpan panas; kenaikan simpanan yang berkepanjangan dapat menaikkan suhu tubuh dan menimbulkan gangguan kesehatan. Respons seperti berkeringat dan perubahan aliran darah kulit membantu pengaturan suhu, tetapi efektivitasnya terbatas oleh dehidrasi, kelembapan tinggi, pakaian kedap, dan penyakit tertentu.</p>
+<h4>Definisi &amp; notasi</h4><p>Neraca panas dinyatakan dengan M − W = E<sub>res</sub> + C<sub>res</sub> + E<sub>sk</sub> + C + R + K + S, dengan M laju metabolik, W kerja mekanis eksternal, E<sub>res</sub> kehilangan panas evaporatif pernapasan, C<sub>res</sub> pertukaran konvektif pernapasan, E<sub>sk</sub> penguapan dari kulit, C konveksi kulit, R radiasi, K konduksi, dan S laju penyimpanan panas. Semua suku dapat dinyatakan dalam W/m² luas permukaan tubuh; dalam konvensi ini, pertukaran yang melepaskan panas dari tubuh bernilai positif dan pertukaran yang menambah panas tubuh bernilai negatif. Tanda tiap suku harus dipastikan sebelum perhitungan karena sebagian pustaka memakai konvensi tanda yang berbeda.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan persamaan tersebut sebagai kerangka konseptual, bukan sebagai pengganti pengukuran atau perhitungan indeks paparan kerja; bila S mendekati nol dalam jangka waktu memadai, tubuh berada pada keseimbangan panas dinamis, bukan berarti tidak ada pertukaran panas. Jika M − W lebih besar daripada jumlah kehilangan panas bersih, S positif dan panas tersimpan; jika pelepasan bersih melampaui beban panas, S negatif. Inventarisasi terlebih dahulu aktivitas, durasi, pakaian, sumber radiasi, kondisi udara, akses istirahat, dan keadaan pekerja, kemudian ukur variabel lingkungan dengan metode dan instrumen yang sesuai.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pekerja memiliki M = 180 W/m² dan W = 10 W/m²; jumlah kehilangan panas bersih dari empat mekanisme yang dihitung adalah 150 W/m², sehingga S = 180 − 10 − 150 = 20 W/m², yaitu panas tersimpan. Latihan: jika M − W = 160 W/m² dan kehilangan panas bersih = 160 W/m², tentukan S; kunci: 0 W/m², sehingga neraca panas seimbang dalam pendekatan tersebut.</p>
+<h4>Batas Cakupan</h4><p>Persamaan ini tidak menetapkan diagnosis medis, suhu inti individual, atau ambang aman universal karena respons bergantung pada variasi fisiologis, durasi, kondisi kesehatan, serta metode penilaian. Nilai S aktual sulit ditentukan langsung di lapangan dan tidak boleh disimpulkan hanya dari satu pengukuran suhu udara atau keluhan subjektif.</p>
+<h4>Keterkaitan</h4><p>Subbab B menguraikan parameter lingkungan yang membantu menilai pertukaran panas, sedangkan subbab C dan D membahas beban metabolik serta pengaruh pakaian terhadap neraca. Subbab E melengkapi kerangka ini dengan faktor aklimatisasi dan hidrasi yang memengaruhi toleransi pekerja.</p>
+</details>
+
+<details>
+<summary><h3>B. Parameter Iklim Kerja: Suhu Kering, Suhu Basah Alami, Suhu Bola, dan Kecepatan Angin</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menerangkan parameter pengukuran lingkungan panas dan cara menafsirkan kontribusinya tanpa menyamakan satu parameter dengan indeks paparan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Identifikasi suhu kering, suhu basah alami, suhu bola, dan kecepatan angin sebagai variabel yang mewakili aspek berbeda dari iklim kerja [S1] [S3]. Uraikan bahwa ISBB atau WBGT merupakan indeks penilaian yang menggunakan kombinasi pembacaan tertentu, bukan nama lain untuk satu suhu saja.</p>
+<h4>Poin bahasan</h4><p>Suhu kering menggambarkan suhu udara yang diukur dengan sensor terlindung dari radiasi langsung dan mempunyai ventilasi yang sesuai. Suhu basah alami dipengaruhi penguapan, kelembapan, radiasi, dan aliran udara; pembacaannya menggunakan sensor yang dibasahi dan dibiarkan terpapar kondisi lingkungan menurut prosedur alat. Suhu bola menunjukkan pengaruh gabungan suhu udara, radiasi, dan gerakan udara pada sensor bola hitam; ukuran bola dan respons alat memengaruhi hasil. Kecepatan angin memengaruhi perpindahan konvektif dan potensi penguapan, tetapi tidak selalu menurunkan tekanan panas, terutama ketika udara panas, tubuh berkeringat, atau pakaian membatasi pelepasan uap.</p>
+<h4>Definisi &amp; notasi</h4><p>Gunakan T<sub>db</sub> untuk suhu kering, T<sub>nwb</sub> untuk suhu basah alami, T<sub>g</sub> untuk suhu bola, dan v untuk kecepatan udara, lazimnya dalam m/s. Indeks WBGT di dalam ruang atau di luar ruang tanpa beban matahari langsung umumnya dihitung sebagai 0,7 T<sub>nwb</sub> + 0,3 T<sub>g</sub>; di luar ruang dengan beban matahari langsung, bentuk yang lazim adalah 0,7 T<sub>nwb</sub> + 0,2 T<sub>g</sub> + 0,1 T<sub>db</sub>. Pemilihan rumus, penempatan alat, waktu stabilisasi, dan penyesuaian pakaian harus mengikuti edisi standar serta prosedur yang berlaku; penyesuaian WBGT untuk pakaian dapat dinyatakan sebagai WBGT efektif = WBGT + CAV menurut kerangka yang dirujuk [S3].</p>
+<h4>Rumus &amp; prosedur</h4><p>Tempatkan alat pada zona kerja yang mewakili paparan pekerja, ukur pada ketinggian dan posisi yang relevan, serta pertimbangkan perubahan antarstasiun, tugas, waktu, dan paparan radiasi. Catat kondisi alat, kalibrasi, waktu pembacaan, suhu tiap sensor, kecepatan udara, lokasi, serta pola kerja dan istirahat; jangan menghitung WBGT dari pembacaan yang tidak mewakili satu kondisi paparan. Bila tugas berpindah lokasi, ukur atau hitung kontribusi waktu tiap lokasi dengan prosedur standar, kemudian bandingkan hasil dengan kriteria yang sesuai terhadap beban kerja, aklimatisasi, pakaian, dan durasi.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: di dalam ruang, T<sub>nwb</sub> = 26,0 °C dan T<sub>g</sub> = 32,0 °C; WBGT = 0,7 × 26,0 + 0,3 × 32,0 = 18,2 + 9,6 = 27,8 °C. Latihan: untuk kondisi luar ruang dengan matahari langsung, T<sub>nwb</sub> = 25,0 °C, T<sub>g</sub> = 35,0 °C, dan T<sub>db</sub> = 30,0 °C, hitung WBGT; kunci: 17,5 + 7,0 + 3,0 = 27,5 °C.</p>
+<h4>Batas Cakupan</h4><p>Contoh rumus WBGT di atas tidak menggantikan ketentuan standar tentang kategori lokasi, koreksi, alat, penempatan, dan evaluasi beban kerja. Nilai WBGT saja tidak membuktikan bahwa semua pekerja aman; penilaian perlu mempertimbangkan metabolisme, pakaian, lama paparan, aklimatisasi, dan respons kesehatan.</p>
+<h4>Keterkaitan</h4><p>Nilai parameter lingkungan menjadi masukan untuk menilai risiko iklim kerja, tetapi interpretasinya bergantung pada estimasi beban metabolik di subbab C dan isolasi pakaian di subbab D. Pengelolaan paparan serta pemantauan pekerja dibahas lebih lanjut pada subbab E.</p>
+</details>
+
+<details>
+<summary><h3>C. Estimasi Laju Metabolik Pekerjaan Ringan, Sedang, dan Berat</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini memberikan kerangka pengelompokan dan estimasi beban metabolik berdasarkan tugas, bukan angka baku yang berlaku untuk semua pekerja.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Jelaskan arti laju metabolik, perbedaan kategori pekerjaan ringan, sedang, dan berat, serta ketidakpastian estimasinya [S1] [S3]. Hubungkan estimasi yang terdokumentasi dengan evaluasi iklim kerja dan keputusan pengendalian yang dilakukan menurut pedoman yang berlaku.</p>
+<h4>Poin bahasan</h4><p>Laju metabolik mencerminkan energi yang digunakan tubuh per satuan waktu; besarnya dipengaruhi kelompok otot yang aktif, gaya yang dikerahkan, postur, kecepatan kerja, jarak angkut, frekuensi gerakan, dan waktu pemulihan. Pekerjaan ringan dapat mencakup perakitan halus atau pemeriksaan sambil berdiri, tetapi gerakan berulang atau postur janggal tetap dapat menambah tuntutan fisiologis. Pekerjaan sedang dapat mencakup berjalan atau penanganan beban ringan secara berulang, sedangkan pekerjaan berat dapat mencakup pengangkatan, dorongan kuat, atau aktivitas intensif dengan kelompok otot besar; label tugas tidak menggantikan pengukuran atau penilaian rinci. Estimasi berbasis tabel merupakan pendekatan awal dan perlu menguraikan tugas menjadi komponen, durasi, serta jeda agar variasi selama giliran kerja tidak hilang.</p>
+<h4>Definisi &amp; notasi</h4><p>Laju metabolik dapat dinyatakan sebagai M dalam W untuk daya total atau W/m² luas permukaan tubuh untuk kepadatan daya; jangan membandingkan kedua satuan tanpa konversi luas. Satu met dalam notasi ergonomi umum setara sekitar 58,2 W/m², tetapi nilai tugas nyata tidak otomatis sama dengan bilangan met tertentu. Kategori ringan, sedang, dan berat merupakan pengelompokan deskriptif yang harus ditautkan pada metode estimasi dan rentang yang dipakai, bukan batas fisiologis universal.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk beberapa komponen tugas, estimasi rerata berbobot waktu dapat dihitung sebagai M<sub>rata</sub> = Σ(M<sub>i</sub> × t<sub>i</sub>) / Σt<sub>i</sub>, dengan M<sub>i</sub> laju metabolik komponen ke-i dan t<sub>i</sub> durasinya. Uraikan satu siklus kerja menjadi kegiatan utama, pemulihan, dan perpindahan; pilih metode estimasi yang diakui, catat asumsi postur dan beban, lalu laporkan rentang ketidakpastian jika penilaian lapangan tidak cukup rinci. Bila pekerja melakukan tugas yang sangat bervariasi atau berintensitas tinggi, jangan menutupi puncak beban dengan rerata seluruh giliran kerja; evaluasi pula segmen kritis sesuai prosedur standar.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: suatu siklus berisi 20 menit tugas 150 W/m² dan 10 menit pemulihan 90 W/m²; rerata berbobotnya = (150 × 20 + 90 × 10) / 30 = 3.900 / 30 = 130 W/m². Latihan: pekerja menjalankan tugas 120 W/m² selama 15 menit dan tugas 180 W/m² selama 15 menit; hitung rerata berbobot; kunci: (1.800 + 2.700) / 30 = 150 W/m².</p>
+<h4>Batas Cakupan</h4><p>Contoh angka hanya ilustrasi aritmetika dan bukan nilai rujukan untuk pekerjaan atau kategori tertentu. Penilaian metabolik memerlukan metode yang tervalidasi dan informasi tugas aktual; kondisi kesehatan individu, kemampuan kerja, serta variasi antarpekerja tidak dapat ditetapkan dari estimasi kelompok semata.</p>
+<h4>Keterkaitan</h4><p>Beban metabolik menentukan banyaknya panas yang dihasilkan tubuh dan membantu menafsirkan indeks lingkungan pada subbab B. Nilai tersebut juga dipakai bersama karakteristik pakaian pada subbab D dan rencana kerja-istirahat serta aklimatisasi pada subbab E.</p>
+</details>
+
+<details>
+<summary><h3>D. Dampak Isolasi Termal Pakaian Kerja dalam Satuan clo</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan cara isolasi pakaian mengubah pertukaran panas dan keterbatasan satuan clo sebagai gambaran termal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Jelaskan satuan clo, nilai acuannya, dan mekanisme pakaian yang menghambat perpindahan panas serta uap air [S3]. Bedakan isolasi termal pakaian dari penyesuaian indeks paparan yang ditetapkan metode atau standar tertentu.</p>
+<h4>Poin bahasan</h4><p>Lapisan pakaian dapat mengurangi kehilangan panas melalui konveksi dan radiasi, tetapi susunan yang tebal, rapat, atau kedap dapat membatasi penguapan keringat. Kesesuaian pakaian dipengaruhi bahan, jumlah lapisan, kelonggaran, bukaan, kelembapan bahan, pergerakan udara di dalam pakaian, serta perlengkapan pelindung yang menutupi permukaan tubuh. Pakaian yang diperlukan untuk perlindungan kimia, biologis, mekanis, atau kebersihan tidak boleh dilepas tanpa penilaian bahaya terkait; pengendalian perlu menimbang perlindungan panas dan bahaya lain secara bersamaan. Nilai isolasi yang sama pun tidak menjamin tingkat kenyamanan atau penguapan yang sama karena permeabilitas uap dan kondisi pemakaian dapat berbeda.</p>
+<h4>Definisi &amp; notasi</h4><p>Satuan clo menyatakan isolasi termal pakaian; 1 clo setara 0,155 m²·K/W, sedangkan 0,6 clo adalah nilai pakaian standar yang digunakan dalam kerangka ISO 7243:2017 [S3]. I<sub>cl</sub> menyatakan isolasi pakaian dan dapat dilaporkan dalam clo atau m²·K/W setelah konversi yang konsisten. Faktor permeabilitas uap air pakaian, i<sub>m</sub>, merupakan besaran berbeda dari clo; nilai 0,38 yang disebut pada rujukan [S3] tidak boleh diperlakukan sebagai konversi clo atau dianggap berlaku untuk semua kombinasi pakaian.</p>
+<h4>Rumus &amp; prosedur</h4><p>Konversi isolasi dengan I<sub>cl</sub>(m²·K/W) = clo × 0,155; sebaliknya, clo = I<sub>cl</sub>(m²·K/W) / 0,155. Inventarisasi seluruh lapisan dan alat pelindung yang benar-benar dikenakan, gunakan nilai atau metode penilaian yang ditetapkan standar, lalu tentukan apakah koreksi pakaian atau indeks WBGT efektif diperlukan menurut prosedur yang berlaku; jangan menambah koreksi sendiri tanpa dasar. Penilaian juga perlu mencatat kondisi pakaian basah, ventilasi, perubahan pakaian selama tugas, serta keterbatasan mobilitas yang dapat mengubah beban kerja.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pakaian dengan isolasi 1,2 clo setara 1,2 × 0,155 = 0,186 m²·K/W. Latihan: ubah 0,8 clo menjadi m²·K/W; kunci: 0,8 × 0,155 = 0,124 m²·K/W.</p>
+<h4>Batas Cakupan</h4><p>Konversi clo hanya menyatakan isolasi termal nominal dan tidak menghitung sendiri penguapan, permeabilitas uap, radiasi, kerja fisik, atau suhu tubuh. Nilai acuan pakaian standar maupun koreksi indeks harus diterapkan sesuai edisi dan ruang lingkup standar, bukan dianggap sebagai deskripsi semua pakaian kerja.</p>
+<h4>Keterkaitan</h4><p>Isolasi dan permeabilitas pakaian memengaruhi pelepasan panas dalam neraca pada subbab A serta penafsiran WBGT pada subbab B. Pilihan pakaian juga perlu diselaraskan dengan intensitas tugas pada subbab C dan pengendalian paparan panas serta dehidrasi pada subbab E.</p>
+</details>
+
+<details>
+<summary><h3>E. Faktor Risiko Aklimatisasi Pekerja dan Dehidrasi di Area Panas</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas penyesuaian fisiologis terhadap panas, faktor yang menghambatnya, serta pencegahan kehilangan cairan di tempat kerja.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Uraikan peran aklimatisasi, pengenalan gejala tekanan panas, dan pengelolaan hidrasi sebagai bagian dari program keselamatan kerja [S1] [S3]. Bedakan tindakan pencegahan dan pertolongan awal di tempat kerja dari diagnosis serta terapi klinis.</p>
+<h4>Poin bahasan</h4><p>Aklimatisasi merupakan penyesuaian tubuh secara bertahap terhadap paparan panas yang berulang; proses ini dapat meningkatkan kemampuan berkeringat dan membantu pengaturan suhu, tetapi tidak menghilangkan risiko. Pekerja baru, pekerja yang kembali setelah jeda, paparan yang meningkat mendadak, beban kerja tinggi, pakaian pelindung, kurang tidur, sakit, serta obat atau kondisi kesehatan tertentu dapat meningkatkan kerentanan; faktor individu perlu ditinjau secara rahasia oleh tenaga kesehatan kerja. Dehidrasi terjadi ketika kehilangan cairan tidak diimbangi asupan yang memadai, dan dapat disertai haus, lemah, pusing, mual, atau penurunan kemampuan kerja; gejala berat seperti kebingungan, kolaps, kejang, atau perubahan kesadaran merupakan keadaan gawat darurat. Program pencegahan mencakup pengurangan sumber panas, pengaturan kerja-istirahat, akses air minum, pelatihan, pemantauan pekerja, prosedur tanggap darurat, dan pengawasan yang tidak bergantung hanya pada kemampuan pekerja mengenali gejala.</p>
+<h4>Definisi &amp; notasi</h4><p>Aklimatisasi adalah adaptasi fisiologis bertahap terhadap panas melalui paparan yang terkendali; jadwal penerapannya harus mengikuti prosedur keselamatan dan anjuran profesional, bukan diasumsikan sama untuk semua pekerja. Laju kehilangan keringat dapat diperkirakan sebagai perubahan massa tubuh selama periode kerja dengan memperhitungkan cairan yang diminum dan urine yang dikeluarkan; hasil merupakan perkiraan, bukan ukuran klinis langsung. Kehilangan cairan tidak boleh ditentukan hanya dari rasa haus atau warna urine, dan kebutuhan cairan berbeda menurut pekerja, tugas, kondisi kesehatan, serta lingkungan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk perkiraan sederhana, kehilangan keringat dalam kg ≈ massa tubuh sebelum kerja − massa tubuh sesudah kerja + cairan diminum − urine yang dikeluarkan, dengan massa dan volume air dalam kg atau L yang diperlakukan mendekati setara untuk perkiraan lapangan. Lakukan penimbangan dengan kondisi pakaian dan prosedur yang konsisten, catat durasi serta asupan, dan gunakan hasil untuk meninjau program hidrasi bersama tenaga kesehatan kerja; hindari pemaksaan minum berlebihan karena dapat menimbulkan gangguan keseimbangan elektrolit. Jika dicurigai penyakit akibat panas, hentikan paparan, pindahkan pekerja ke tempat lebih sejuk, mulai pendinginan yang sesuai, dan aktifkan layanan darurat bila gejala berat atau kesadaran terganggu; pekerja tidak boleh ditinggalkan sendirian.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: massa pekerja sebelum giliran kerja 70,0 kg, sesudah kerja 69,2 kg, asupan cairan 0,6 L, dan urine 0,1 L; perkiraan kehilangan keringat = 70,0 − 69,2 + 0,6 − 0,1 = 1,3 L. Latihan: massa sebelum kerja 82,0 kg, sesudah kerja 81,5 kg, minum 0,4 L, dan urine 0,2 L; hitung perkiraan kehilangan keringat; kunci: 82,0 − 81,5 + 0,4 − 0,2 = 0,7 L.</p>
+<h4>Batas Cakupan</h4><p>Perkiraan kehilangan keringat mengandung ketidakpastian akibat perubahan massa yang bukan cairan, ketelitian timbangan, pakaian basah, makanan, dan ketepatan pencatatan. Informasi ini bukan penetapan kebutuhan minum individual, jadwal aklimatisasi medis, atau diagnosis; keadaan darurat harus ditangani menurut prosedur pertolongan dan layanan kesehatan.</p>
+<h4>Keterkaitan</h4><p>Risiko aklimatisasi dan dehidrasi harus ditafsirkan bersama beban metabolik pada subbab C, kondisi lingkungan pada subbab B, serta pengaruh pakaian pada subbab D. Kerangka neraca panas subbab A menjelaskan mengapa produksi panas dan kemampuan tubuh melepaskannya perlu dikendalikan secara terpadu.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 8: Penilaian Tekanan Panas dengan Indeks ISBB dan ISO 7243</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas penilaian tekanan panas di tempat kerja menggunakan Indeks Suhu Basah dan Bola (ISBB) serta prinsip ISO 7243. Nilai ambang dan keputusan pengendalian harus diverifikasi terhadap peraturan yang berlaku, kondisi kerja aktual, serta petunjuk alat ukur.</p>
+
+<details>
+<summary><h3>A. Rumus Indeks Suhu Basah dan Bola dalam Ruangan dan Luar Ruangan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan pemilihan rumus ISBB menurut paparan radiasi matahari dan penggunaan hasil pengukuran untuk menggambarkan paparan panas.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Penulis menjelaskan komponen pengukuran, rumus ISBB untuk kondisi dalam ruang atau luar ruang, dan batas penafsiran hasil sesuai ISO 7243:2017 [S3]. Pembaca diarahkan membedakan kondisi dengan radiasi matahari langsung dari kondisi tanpa paparan matahari langsung, bukan sekadar membedakan lokasi dalam dan luar bangunan.</p>
+<h4>Poin bahasan</h4><p>Uraikan suhu bola basah alami, suhu bola hitam, dan suhu udara kering, termasuk makna masing-masing terhadap kelembapan, radiasi, dan suhu udara. Terangkan bahwa rumus dengan komponen suhu udara kering digunakan saat pekerja terpapar radiasi matahari langsung; kondisi dalam ruang atau luar ruang tanpa matahari langsung menggunakan rumus tanpa komponen tersebut.</p>
+<h4>Definisi &amp; notasi</h4><p>ISBB adalah indeks gabungan yang dinyatakan dalam derajat Celsius, dengan t<sub>nwb</sub> sebagai suhu bola basah alami, t<sub>g</sub> sebagai suhu bola hitam, dan t<sub>a</sub> sebagai suhu udara kering. WBGT merupakan istilah bahasa Inggris untuk indeks yang sama, sedangkan ISBB adalah singkatan yang lazim digunakan dalam peraturan Indonesia.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk dalam ruang atau luar ruang tanpa matahari langsung, hitung ISBB = 0,7 t<sub>nwb</sub> + 0,3 t<sub>g</sub>; untuk luar ruang dengan matahari langsung, hitung ISBB = 0,7 t<sub>nwb</sub> + 0,2 t<sub>g</sub> + 0,1 t<sub>a</sub>. Tempatkan sensor pada posisi paparan pekerja, biarkan alat mencapai kestabilan sesuai petunjuk produsen, catat kondisi kerja dan waktu, lalu hitung dengan rumus yang sesuai.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: dalam ruang, t<sub>nwb</sub> = 26,0 °C dan t<sub>g</sub> = 32,0 °C, sehingga ISBB = (0,7 × 26,0) + (0,3 × 32,0) = 18,2 + 9,6 = 27,8 °C. Latihan: di luar ruang dengan matahari langsung, t<sub>nwb</sub> = 25,0 °C, t<sub>g</sub> = 35,0 °C, dan t<sub>a</sub> = 30,0 °C; kunci: ISBB = 17,5 + 7,0 + 3,0 = 27,5 °C.</p>
+<h4>Batas Cakupan</h4><p>ISBB adalah alat penilaian paparan panas, bukan pengukuran langsung suhu inti tubuh atau diagnosis gangguan kesehatan akibat panas. Satu pembacaan sesaat tidak cukup untuk mewakili variasi paparan selama giliran kerja, perubahan tugas, dan perbedaan kondisi lingkungan.</p>
+<h4>Keterkaitan</h4><p>Nilai ISBB menjadi masukan untuk penilaian beban kerja, penyesuaian pakaian, dan penentuan pengaturan kerja-istirahat pada subbab berikutnya. Untuk menetapkan pengendalian, bandingkan paparan yang telah dinilai dengan NAB ISBB yang berlaku serta pertimbangkan aklimatisasi dan kondisi pekerja.</p>
+</details>
+
+<details>
+<summary><h3>B. Penyesuaian Pakaian Kerja Menggunakan Clothing Adjustment Value (CAV)</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menerangkan penggunaan nilai penyesuaian pakaian terhadap ISBB tanpa menganggap semua jenis pakaian memiliki efek termal yang sama.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Penulis menjelaskan konsep Clothing Adjustment Value (CAV) dan cara menggunakannya untuk menilai pengaruh pakaian pada paparan panas berdasarkan ISO 7243:2017 [S3]. Pembaca dapat membedakan ISBB terukur dari WBGT efektif yang telah disesuaikan dengan jenis pakaian.</p>
+<h4>Poin bahasan</h4><p>Bahas bahwa lapisan pakaian dapat menghambat pelepasan panas dan penguapan keringat, sedangkan jenis, susunan, dan permeabilitas pakaian memengaruhi besarnya penyesuaian. Terangkan bahwa pakaian standar dalam kerangka ISO memiliki nilai isolasi I<sub>cl</sub> = 0,6 clo dan indeks permeabilitas kelembapan i<sub>m</sub> = 0,38; angka tersebut merupakan acuan pakaian standar, bukan nilai universal bagi seluruh pakaian.</p>
+<h4>Definisi &amp; notasi</h4><p>CAV adalah nilai penyesuaian pakaian yang dinyatakan dalam derajat Celsius dan digunakan bersama WBGT terukur untuk memperoleh WBGT efektif. WBGT<sub>eff</sub> = WBGT + CAV; nilai CAV harus dipilih dari ketentuan atau tabel rujukan yang sesuai dengan jenis pakaian, bukan ditetapkan berdasarkan perkiraan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Identifikasi pakaian yang benar-benar dipakai, termasuk pakaian berlapis, baju pelindung, dan pakaian yang menghambat penguapan, lalu tentukan CAV dari rujukan ISO yang relevan. Tambahkan CAV pada WBGT terukur untuk mendapatkan WBGT<sub>eff</sub>, dan gunakan hasil tersebut saat membandingkan paparan dengan kriteria yang mensyaratkan penyesuaian pakaian.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: WBGT terukur 28,2 °C dan CAV pakaian yang telah ditetapkan dari rujukan adalah +2,0 °C, sehingga WBGT<sub>eff</sub> = 28,2 + 2,0 = 30,2 °C. Latihan: bila WBGT 27,4 °C dan CAV yang sah untuk pakaian terpilih +1,5 °C, kunci: WBGT<sub>eff</sub> = 28,9 °C.</p>
+<h4>Batas Cakupan</h4><p>Jangan menetapkan angka CAV tanpa dasar pada jenis pakaian yang digunakan dan edisi standar yang dirujuk. Rumus penyesuaian ini tidak menggantikan penilaian bahaya lain, seperti keterbatasan gerak, bahaya kimia, atau kewajiban penggunaan alat pelindung diri.</p>
+<h4>Keterkaitan</h4><p>WBGT<sub>eff</sub> menghubungkan hasil pengukuran lingkungan dengan karakteristik pakaian pekerja, sehingga membantu menentukan apakah pengaturan kerja perlu diperketat. Hasil penyesuaian menjadi masukan untuk evaluasi siklus kerja-istirahat dan pemilihan pengendalian rekayasa.</p>
+</details>
+
+<details>
+<summary><h3>C. Penentuan Siklus Kerja-Istirahat Berdasarkan NAB ISBB Permenaker 5/2018</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan alur penggunaan NAB ISBB untuk mengatur durasi kerja dan istirahat dengan mempertimbangkan beban kerja serta karakteristik paparan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Penulis menjelaskan cara membaca NAB iklim kerja dalam Permenaker RI No. 5/2018 dan menerapkannya secara hati-hati pada kondisi kerja yang dinilai [S1]. Pembaca memahami bahwa keputusan harus didasarkan pada beban kerja, proporsi kerja-istirahat, pengukuran representatif, dan kategori aklimatisasi yang sesuai.</p>
+<h4>Poin bahasan</h4><p>Jelaskan bahwa NAB ISBB dalam peraturan ditafsirkan bersama kategori beban kerja dan pengaturan kerja-istirahat; angka tidak boleh dipindahkan dari satu kategori ke kategori lain. Bedakan pekerja yang telah teraklimatisasi dari pekerja yang belum teraklimatisasi, dan jelaskan bahwa peningkatan durasi istirahat atau pengurangan beban kerja diperlukan bila hasil penilaian tidak memenuhi kriteria.</p>
+<h4>Definisi &amp; notasi</h4><p>NAB adalah nilai batas paparan yang menjadi acuan pengendalian dalam konteks peraturan, sedangkan siklus kerja-istirahat adalah pembagian waktu kerja dan pemulihan dalam suatu periode. Beban kerja ditetapkan berdasarkan tuntutan aktivitas dan pengeluaran energi menurut kategori yang dirujuk, bukan hanya berdasarkan jabatan atau nama tugas.</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat ISBB representatif, pakaian, aktivitas, beban kerja, durasi tugas, dan status aklimatisasi; kemudian pilih baris dan kolom yang tepat pada tabel iklim kerja Permenaker 5/2018. Bila tersedia beberapa tingkat paparan dalam satu siklus, gunakan rata-rata berbobot waktu ISBB = jumlah (ISBB<sub>i</sub> × t<sub>i</sub>) / jumlah t<sub>i</sub>, dengan t<sub>i</sub> sebagai lama paparan pada kondisi ke-i, lalu terapkan kategori NAB yang sesuai.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pekerja berada 45 menit pada ISBB 30,0 °C dan 15 menit pada ISBB 26,0 °C; rata-rata berbobot satu jam = [(30,0 × 45) + (26,0 × 15)] / 60 = 27,5 °C. Latihan: pekerja terpapar 30 menit pada 29,0 °C dan 30 menit pada 25,0 °C; kunci: rata-rata berbobot = [(29,0 × 30) + (25,0 × 30)] / 60 = 27,0 °C, lalu bandingkan dengan sel tabel yang sesuai.</p>
+<h4>Batas Cakupan</h4><p>Contoh hitungan tidak menetapkan bahwa nilai tertentu pasti memenuhi atau melampaui NAB; kesimpulan tersebut harus mengacu pada kategori dan tabel resmi Permenaker 5/2018 yang berlaku. Jadwal istirahat tidak menghapus kewajiban pengendalian sumber panas atau perlindungan pekerja yang mengalami gejala.</p>
+<h4>Keterkaitan</h4><p>Perhitungan berbobot waktu menghubungkan pengukuran lapangan dengan paparan selama satu siklus tugas, sementara penyesuaian pakaian dapat mengubah nilai yang digunakan dalam evaluasi. Hasilnya menentukan kebutuhan pengendalian rekayasa, pemantauan kesehatan, pelatihan, dan pengaturan rehidrasi.</p>
+</details>
+
+<details>
+<summary><h3>D. Prosedur Pengukuran Ketinggian Abdomen dan Koreksi Sensor Bola Non-Standar</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini memusatkan perhatian pada posisi sensor yang mewakili paparan pekerja dan keterbatasan koreksi ketika ukuran sensor bola berbeda dari ukuran standar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Penulis menjelaskan penempatan sensor di sekitar ketinggian abdomen dan pentingnya dokumentasi geometri alat untuk menghasilkan pengukuran yang dapat ditelusuri. Pembaca memahami bahwa ISO 7243:2017 menggunakan pendekatan pengukuran terstandar dan koreksi sensor bola non-standar tidak boleh dilakukan dengan faktor universal [S3].</p>
+<h4>Poin bahasan</h4><p>Bahas pemilihan posisi sensor menurut postur pekerja, letak sumber panas, dan prosedur standar; untuk pengukuran pada satu ketinggian, letakkan sensor sedekat mungkin dengan zona paparan tubuh yang diwakili, termasuk sekitar abdomen bila prosedur penilaian mensyaratkannya. Terangkan bahwa pengukuran pada beberapa ketinggian dapat diperlukan untuk mewakili paparan pekerja berdiri atau duduk, dan posisi, orientasi, serta jarak dari permukaan panas harus dicatat.</p>
+<h4>Definisi &amp; notasi</h4><p>t<sub>g</sub> adalah suhu yang ditunjukkan sensor bola hitam setelah mencapai kestabilan termal, sedangkan diameter bola dan karakteristik permukaannya memengaruhi respons terhadap radiasi dan aliran udara. Sensor bola non-standar adalah sensor yang ukuran atau konstruksinya berbeda dari konfigurasi rujukan, sehingga pembacaannya belum tentu setara langsung dengan sensor standar.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tempatkan sensor pada zona tubuh yang relevan tanpa menutupi, menyentuh, atau memindahkan sumber radiasi; catat tinggi sensor, postur, diameter bola, bahan dan lapisan permukaan, laju aliran udara bila tersedia, serta waktu stabilisasi. Utamakan sensor yang memenuhi spesifikasi standar atau gunakan koreksi yang divalidasi untuk konfigurasi dan kondisi pengukuran tersebut; jika validasi tidak tersedia, laporkan hasil sebagai pengukuran non-standar dan jangan menyatakan hasilnya setara dengan t<sub>g</sub> standar.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: sensor ditempatkan pada ketinggian abdomen 1,0 m dan menunjukkan t<sub>nwb</sub> 25,0 °C serta t<sub>g</sub> non-standar 34,0 °C; nilai hitung sementara ISBB tanpa matahari langsung adalah 0,7 × 25,0 + 0,3 × 34,0 = 17,5 + 10,2 = 27,7 °C, tetapi hasil harus ditandai non-standar sampai kesetaraan sensor divalidasi. Latihan: bila t<sub>nwb</sub> 24,0 °C dan t<sub>g</sub> terverifikasi 32,0 °C pada posisi yang sama, kunci: ISBB = 16,8 + 9,6 = 26,4 °C.</p>
+<h4>Batas Cakupan</h4><p>Ketinggian abdomen tidak otomatis mewakili semua zona tubuh atau seluruh variasi paparan selama bekerja, sehingga pemilihan titik ukur harus mengikuti protokol dan keadaan lapangan. Koreksi hasil tidak boleh dibuat hanya dengan mengalikan rasio diameter bola karena respons termal juga dipengaruhi aliran udara, emisivitas, dan waktu respons.</p>
+<h4>Keterkaitan</h4><p>Penempatan dan validitas sensor menentukan mutu t<sub>g</sub>, salah satu komponen utama perhitungan ISBB pada Subbab A. Catatan geometri alat dan lokasi ukur dibutuhkan saat menafsirkan paparan, membandingkan hasil antartugas, dan menetapkan tindakan pengendalian.</p>
+</details>
+
+<details>
+<summary><h3>E. Pengendalian Rekayasa Panas, Pendinginan Lokal, dan Pengaturan Rehidrasi</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas pengendalian panas berdasarkan urutan prioritas, penggunaan pendinginan lokal secara terarah, serta penyediaan cairan dan pemantauan pekerja.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Penulis menjelaskan pilihan pengendalian yang mengurangi sumber atau paparan panas, melengkapi pengaturan kerja-istirahat dan pemantauan risiko pekerja [S1]. Pembaca dapat menyusun langkah pengendalian yang mempertimbangkan kondisi proses, hasil ISBB, pakaian, beban kerja, dan akses terhadap air minum.</p>
+<h4>Poin bahasan</h4><p>Uraikan pengendalian rekayasa seperti isolasi atau pelindung radiasi, pengurangan kebocoran panas, ventilasi atau pembuangan panas, peneduhan, serta pemindahan pekerja dari sumber panas bila layak dan aman. Bahas pendinginan lokal sebagai dukungan yang tidak menggantikan pengendalian utama, dan jelaskan bahwa rehidrasi perlu direncanakan menurut durasi kerja, kondisi panas, kebijakan kesehatan kerja, serta kebutuhan individual.</p>
+<h4>Definisi &amp; notasi</h4><p>Pengendalian rekayasa mengubah sumber bahaya atau kondisi lingkungan, sedangkan pendinginan lokal memberi pelepasan panas pada area terbatas melalui cara yang sesuai dengan pekerjaan dan alat pelindung. Rehidrasi adalah penggantian cairan yang hilang selama aktivitas; programnya harus menyediakan akses minum yang mudah dan tidak boleh mengandalkan rasa haus sebagai satu-satunya petunjuk dalam semua kondisi kerja.</p>
+<h4>Rumus &amp; prosedur</h4><p>Mulai dengan memetakan sumber panas dan tugas, mengukur ISBB pada kondisi representatif, lalu memilih rekayasa yang paling efektif dan mengevaluasi ulang hasilnya setelah perubahan diterapkan. Tetapkan prosedur istirahat, air minum, pelatihan pengenalan gejala, dan respons darurat melalui penilaian risiko serta arahan tenaga kesehatan kerja; jangan membuat takaran cairan tunggal untuk semua pekerja tanpa dasar klinis dan operasional.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: setelah pemasangan pelindung radiasi, ISBB pada titik kerja turun dari 31,0 °C menjadi 29,5 °C; perubahan absolut = 31,0 − 29,5 = 1,5 °C, atau penurunan relatif = (1,5 / 31,0) × 100 = 4,84 persen, yang tetap harus dibandingkan dengan NAB dan kondisi kerja. Latihan: ISBB turun dari 30,0 °C menjadi 28,8 °C setelah ventilasi lokal dipasang; kunci: penurunan 1,2 °C atau 4,0 persen, lalu ukur ulang dan periksa efektivitas pada seluruh zona kerja.</p>
+<h4>Batas Cakupan</h4><p>Pendinginan lokal dan ketersediaan air tidak menjamin pencegahan gangguan panas apabila paparan tetap tinggi, pakaian menghambat pelepasan panas, atau waktu pemulihan tidak memadai. Bila muncul kebingungan, pingsan, gangguan koordinasi, atau gejala berat lain, hentikan paparan dan aktifkan pertolongan darurat sesuai prosedur tempat kerja.</p>
+<h4>Keterkaitan</h4><p>Pengendalian rekayasa dapat menurunkan ISBB sehingga hasil ukur perlu diperbarui dan siklus kerja-istirahat dinilai kembali berdasarkan tabel yang berlaku. Pilihan pakaian, posisi sensor, beban kerja, aklimatisasi, akses rehidrasi, dan pemantauan gejala harus dipadukan dalam program pengelolaan tekanan panas.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 9: Pencahayaan Industri dan Evaluasi Visibilitas Kerja</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pengukuran, evaluasi, dan pengelolaan pencahayaan untuk mendukung visibilitas serta keselamatan kerja. Penilaian harus mempertimbangkan tugas visual, kondisi ruang, karakteristik luminer, dan ketentuan yang berlaku.</p>
+
+<details>
+<summary><h3>A. Besaran Fotometri: Fluks Cahaya, Intensitas, Iluminansi, dan Luminansi</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membedakan besaran fotometri yang digunakan untuk menjelaskan keluaran sumber, cahaya pada bidang kerja, dan cahaya yang tampak dari permukaan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Penulis menjelaskan hubungan fluks cahaya, intensitas cahaya, iluminansi, dan luminansi agar pembaca dapat memilih besaran yang tepat untuk pengukuran pencahayaan kerja [S1]. Tekankan bahwa besaran tersebut tidak saling menggantikan dan bahwa persyaratan tempat kerja harus diperiksa pada ketentuan resmi yang berlaku.</p>
+<h4>Poin bahasan</h4><p>Uraikan fluks cahaya sebagai jumlah keluaran cahaya tampak, intensitas sebagai fluks per sudut ruang, iluminansi sebagai fluks yang jatuh pada permukaan, dan luminansi sebagai ukuran cahaya terarah yang dipancarkan atau dipantulkan permukaan menuju pengamat. Bedakan besaran, satuan, alat ukur, bidang pengukuran, serta pengaruh jarak, arah, reflektansi, dan kondisi permukaan.</p>
+<h4>Definisi &amp; notasi</h4><p>Gunakan Φ untuk fluks cahaya dalam lumen (lm), I untuk intensitas cahaya dalam kandela (cd), E untuk iluminansi dalam lux (lx), L untuk luminansi dalam kandela per meter persegi (cd/m²), dan Ω untuk sudut ruang dalam steradian (sr). Terangkan bahwa lux setara dengan lumen per meter persegi, sedangkan luminansi berkaitan dengan cahaya yang sampai ke mata dari arah tertentu.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tampilkan hubungan I = Φ/Ω untuk sumber yang distribusinya seragam pada sudut ruang yang ditinjau, serta E = Φ/A untuk fluks merata yang jatuh pada luas A; untuk sumber titik, gunakan E = I cos θ/r² pada bidang datar, dengan r sebagai jarak dan θ sebagai sudut datang terhadap garis normal. Jelaskan bahwa rumus tersebut memerlukan asumsi geometri yang sesuai, sedangkan pengukuran lapangan memakai luks meter pada bidang tugas, sensor menghadap arah yang ditetapkan, dan pembacaan dicatat bersama posisi, waktu, serta keadaan lampu.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: sumber titik berintensitas 240 cd berada 3 m dari bidang kerja dan sinarnya datang tegak lurus, sehingga E = 240/3² = 26,7 lx; hasil ini hanya kontribusi langsung sumber tersebut dan belum memasukkan pantulan atau sumber lain. Latihan: sumber 180 cd berada 2 m dari bidang dengan sudut datang 60 derajat; kunci: E = 180 × cos 60°/2² = 11,25 lx.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini membatasi pembahasan pada besaran fotometri dasar dan pengukuran iluminansi kerja, bukan perancangan optik sumber atau analisis spektral rinci. Nilai iluminansi hasil rumus ideal tidak boleh dianggap sebagai pengganti pengukuran atau pemeriksaan standar untuk jenis pekerjaan tertentu.</p>
+<h4>Keterkaitan</h4><p>Pemahaman besaran fotometri menjadi prasyarat untuk membandingkan hasil ukur dengan tingkat pencahayaan yang disyaratkan, memetakan iluminansi, dan menilai keseragaman. Luminansi juga menjadi landasan untuk memahami silau langsung, silau pantulan, serta kontras objek dengan latar.</p>
+</details>
+
+<details>
+<summary><h3>B. Standar Tingkat Pencahayaan Permenaker Nomor 5 Tahun 2018 per Jenis Pekerjaan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini mengarahkan pembaca untuk menilai tingkat pencahayaan berdasarkan jenis tugas dan ketentuan Permenaker yang relevan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Penulis memandu pembaca menemukan, membaca, dan menerapkan persyaratan pencahayaan dalam Permenaker RI Nomor 5 Tahun 2018 tanpa mencampuradukkan nilai untuk pekerjaan yang berbeda [S1]. Setiap angka yang dicantumkan dalam naskah harus dicocokkan dengan lampiran atau naskah resmi, termasuk satuan, cakupan, dan kondisi penerapannya.</p>
+<h4>Poin bahasan</h4><p>Jelaskan bahwa kebutuhan cahaya dipengaruhi ketelitian visual, ukuran objek, kontras, kecepatan kerja, lama paparan, serta kondisi pekerja dan lingkungan. Beri contoh kategori pekerjaan yang lazim dibedakan, seperti pekerjaan kasar, pekerjaan rutin, pekerjaan agak teliti, pekerjaan teliti, dan pekerjaan sangat teliti, lalu arahkan pembaca memeriksa kategori dan angka resmi yang sesuai.</p>
+<h4>Definisi &amp; notasi</h4><p>Tingkat pencahayaan pada konteks ini dinyatakan sebagai iluminansi pada bidang kerja dalam lux (lx), bukan keluaran lampu dalam lumen. Bedakan nilai persyaratan dari nilai rancangan, nilai hasil ukur, nilai minimum setempat, dan nilai rata-rata yang dihitung dari beberapa titik.</p>
+<h4>Rumus &amp; prosedur</h4><p>Identifikasi proses kerja dan bidang tugas, cari kategori yang cocok pada ketentuan resmi, lalu tentukan bidang serta kondisi pengukuran yang mewakili pekerjaan. Ukur iluminansi dengan alat terkalibrasi pada titik yang ditetapkan, catat keadaan operasi, bandingkan hasil dengan ketentuan yang berlaku, dan dokumentasikan tindakan koreksi bila terdapat kekurangan atau ketidakseragaman.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: jika persyaratan resmi untuk tugas yang telah diverifikasi adalah 300 lx dan hasil ukur rata-rata pada bidang tugas 276 lx, selisihnya 24 lx atau 8% di bawah persyaratan; lokasi dan titik minimum tetap harus diperiksa sebelum menetapkan koreksi. Latihan: persyaratan tugas terverifikasi 500 lx dan hasil ukur 540 lx; kunci: hasil rata-rata melebihi persyaratan sebesar 40 lx atau 8%, tetapi keseragaman dan silau masih perlu dinilai.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menyalin seluruh tabel regulasi dan tidak menetapkan kategori pekerjaan hanya berdasarkan nama jabatan. Angka persyaratan tidak boleh dikutip dari sumber sekunder tanpa pemeriksaan terhadap naskah resmi yang berlaku dan konteks tugas.</p>
+<h4>Keterkaitan</h4><p>Nilai acuan dari subbab ini digunakan sebagai pembanding untuk peta iluminansi dan evaluasi keseragaman pada subbab C. Pemenuhan nilai iluminansi saja belum membuktikan kenyamanan atau visibilitas baik karena silau, warna, kedipan, dan pemeliharaan juga berpengaruh.</p>
+</details>
+
+<details>
+<summary><h3>C. Pemetaan Iluminansi Grid Ruangan dan Perhitungan Keseragaman Cahaya</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas cara menyusun titik ukur agar distribusi cahaya pada bidang kerja dapat dievaluasi secara terukur.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Penulis mengajarkan pembuatan peta iluminansi berbasis grid dan perhitungan keseragaman untuk menemukan area kurang terang atau distribusi yang tidak merata [S1]. Pembaca diarahkan untuk menyatakan bidang ukur, susunan titik, keadaan operasi, dan metode pengolahan secara dapat diulang.</p>
+<h4>Poin bahasan</h4><p>Bahas penetapan batas area, tinggi bidang kerja, pembagian grid, titik ukur, penghindaran bayangan pengukur, dan pencatatan penghalang atau sumber cahaya siang. Terangkan bahwa grid lebih rapat diperlukan bila tugas sangat kritis atau distribusi cahaya berubah tajam, sedangkan peta kontur membantu mengenali gradien dan titik gelap.</p>
+<h4>Definisi &amp; notasi</h4><p>Nyatakan E_i sebagai iluminansi pada titik ke-i, E_ave sebagai rata-rata titik ukur, E_min sebagai nilai terendah, dan E_max sebagai nilai tertinggi. Keseragaman umum U_0 didefinisikan sebagai E_min/E_ave; jelaskan bahwa kriteria penerimaan harus diambil dari standar atau spesifikasi yang berlaku, bukan diasumsikan universal.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk n titik berbobot sama, hitung E_ave = (E_1 + E_2 + ... + E_n)/n dan U_0 = E_min/E_ave, lalu tandai nilai pada denah dengan satuan lux. Ukur setelah sistem mencapai keadaan operasi stabil, jaga sensor pada bidang tugas, hindari tubuh atau alat menimbulkan bayangan, dan ulangi pengukuran bila kondisi sumber cahaya berubah.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: lima titik menghasilkan 240, 260, 280, 300, dan 320 lx; E_ave = 280 lx, E_min = 240 lx, dan U_0 = 240/280 = 0,86 atau 86%. Latihan: empat titik bernilai 180, 200, 220, dan 200 lx; kunci: E_ave = 200 lx dan U_0 = 180/200 = 0,90 atau 90%.</p>
+<h4>Batas Cakupan</h4><p>Perhitungan sederhana ini menganggap setiap titik mewakili luasan yang sama; bila luas sel berbeda, gunakan pembobotan luas yang dinyatakan dengan jelas. Pemetaan iluminansi tidak dengan sendirinya mengukur luminansi, kontras objek, silau, atau mutu spektral sumber.</p>
+<h4>Keterkaitan</h4><p>Hasil peta dibandingkan dengan persyaratan yang sesuai pada subbab B dan dapat menjadi dasar penentuan lokasi tindakan koreksi. Area dengan iluminansi memadai tetapi kontras buruk atau luminansi sumber tinggi perlu dilanjutkan dengan evaluasi silau pada subbab D.</p>
+</details>
+
+<details>
+<summary><h3>D. Evaluasi Silau Langsung, Silau Pantulan, dan Indeks Kesilauan Terpadu</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menilai gangguan visual akibat sumber terang atau pantulan yang mengurangi kenyamanan dan kemampuan melihat.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Penulis menjelaskan cara mengenali sumber silau langsung dan pantulan serta merencanakan evaluasi terpadu berdasarkan tata letak, arah pandang, dan kondisi permukaan kerja [S1]. Penggunaan indeks kuantitatif harus disesuaikan dengan metode yang memang berlaku untuk ruang, jenis luminer, dan kondisi penilaian tersebut.</p>
+<h4>Poin bahasan</h4><p>Silau langsung berasal dari sumber terang yang berada dalam medan pandang, sedangkan silau pantulan terjadi ketika cahaya dipantulkan permukaan menuju mata atau menurunkan kontras objek. Bahas faktor luminansi sumber, ukuran sudut, posisi terhadap garis pandang, luminansi latar, reflektansi permukaan, arah kerja, dan adaptasi visual.</p>
+<h4>Definisi &amp; notasi</h4><p>Gunakan luminansi L dalam cd/m², sudut pandang, posisi pengamat, dan arah pandang sebagai unsur deskripsi kondisi silau. Indeks kesilauan terpadu adalah keluaran metode penilaian yang menggabungkan faktor relevan menurut standar atau prosedur yang dipilih; istilah ini tidak boleh diperlakukan sebagai satu rumus universal.</p>
+<h4>Rumus &amp; prosedur</h4><p>Lakukan inspeksi dari posisi kerja nyata, catat sumber terang yang masuk medan pandang, pantulan pada layar atau benda mengilap, dan keluhan pekerja pada waktu serta kondisi operasi tertentu. Bila memakai indeks, gunakan rumus, data luminansi, geometri, asumsi, dan batas penerimaan dari metode yang diakui secara konsisten; jangan mencampur nilai dari metode berbeda.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: lampu dengan luminansi 8.000 cd/m² tampak pada sudut kecil di atas monitor, dan luminansi pantulan pada layar terukur 120 cd/m²; temuan menunjukkan dua jalur potensi gangguan yang perlu ditangani dengan mengubah posisi lampu atau layar, bukan disimpulkan sebagai indeks tertentu tanpa metode. Latihan: pantulan layar turun dari 90 menjadi 30 cd/m² setelah layar dimiringkan; kunci: penurunan 60 cd/m² atau 66,7% dari nilai awal, tetapi silau langsung masih harus diperiksa.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan batas numerik indeks yang tidak disebutkan oleh standar atau metode yang dipilih. Penilaian subjektif pekerja berguna sebagai petunjuk, tetapi tidak menggantikan pemeriksaan kondisi visual dan data yang dapat ditelusuri.</p>
+<h4>Keterkaitan</h4><p>Temuan silau harus dibaca bersama peta iluminansi, kontras tugas, posisi pekerja, dan jenis permukaan. Koreksi yang mengurangi silau perlu diuji ulang agar tidak menimbulkan area gelap atau mengganggu keseragaman.</p>
+</details>
+
+<details>
+<summary><h3>E. Indeks Renderasi Warna, Suhu Warna Berkorelasi, dan Efek Kedipan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas karakteristik warna cahaya serta perubahan keluaran temporal yang dapat memengaruhi pengenalan objek dan kenyamanan visual.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Penulis membekali pembaca untuk menafsirkan indeks renderasi warna, suhu warna berkorelasi, dan kedipan sebagai karakteristik yang berbeda dari tingkat iluminansi [S1]. Jelaskan bahwa pemilihan sumber harus mempertimbangkan tugas, kondisi pengamatan, informasi produk, dan hasil evaluasi di tempat kerja.</p>
+<h4>Poin bahasan</h4><p>Uraikan renderasi warna sebagai kemampuan sumber menampilkan warna objek relatif terhadap kondisi acuan, serta suhu warna berkorelasi sebagai gambaran penampilan warna cahaya yang dinyatakan dalam kelvin. Bahas bahwa kedipan merupakan perubahan temporal keluaran cahaya, dapat menimbulkan gangguan atau efek visual pada keadaan tertentu, dan tidak selalu tampak oleh pengamat.</p>
+<h4>Definisi &amp; notasi</h4><p>Indeks renderasi warna umum ditulis Ra dan dinyatakan tanpa satuan; makin tinggi nilainya umumnya menunjukkan kesesuaian warna yang lebih baik menurut metode pengukuran tersebut, tetapi tidak menjamin mutu seluruh warna. Suhu warna berkorelasi ditulis CCT dalam kelvin (K), sedangkan kedipan dapat dijelaskan dengan frekuensi dalam hertz, kedalaman modulasi, dan metrik temporal yang dinyatakan oleh metode pengujian.</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat Ra dan CCT dari spesifikasi atau pengujian yang sesuai, lalu cocokkan dengan kebutuhan pengenalan warna dan kebijakan fasilitas; jangan menyimpulkan mutu warna hanya dari CCT. Untuk kedipan, gunakan alat dan metrik yang sesuai untuk mengukur variasi keluaran terhadap waktu pada kondisi operasi aktual, termasuk tingkat redup bila digunakan, dan dokumentasikan frekuensi serta kedalaman perubahan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: ruang inspeksi memiliki 500 lx, Ra 80, dan CCT 4.000 K; angka tersebut menggambarkan tingkat cahaya dan dua karakteristik sumber, tetapi belum membuktikan bahwa warna cacat produk tampak benar atau bahwa kedipan terkendali. Latihan: dua lampu sama-sama 4.000 K, dengan Ra 80 dan Ra 95; kunci: keduanya memiliki CCT sama, tetapi lampu Ra 95 memiliki indeks renderasi warna umum lebih tinggi, tanpa kesimpulan otomatis tentang kedipan.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menyamakan CCT dengan indeks renderasi warna dan tidak menguraikan seluruh metrik spektral atau temporal. Nilai katalog perlu dibedakan dari hasil pengukuran setelah pemasangan, terutama ketika sistem memakai pengendali atau peredup.</p>
+<h4>Keterkaitan</h4><p>Pemilihan warna cahaya dan renderasi warna melengkapi pemenuhan iluminansi untuk tugas inspeksi, identifikasi, dan pencocokan warna. Evaluasi kedipan melengkapi pemeriksaan visual serta pemeliharaan sistem, terutama bila gejala muncul pada keadaan operasi tertentu.</p>
+</details>
+
+<details>
+<summary><h3>F. Pemeliharaan Luminer, Faktor Depresiasi, dan Desain Penerangan Darurat</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas keberlanjutan kinerja sistem pencahayaan, pengaruh penurunan keluaran terhadap iluminansi, dan kebutuhan penerangan saat pasokan normal terganggu.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Penulis menjelaskan cara merencanakan pemeliharaan luminer, memperhitungkan penurunan kinerja, dan menetapkan rancangan penerangan darurat yang dapat diuji [S1]. Pembaca diarahkan untuk mencatat asumsi desain, jadwal pemeriksaan, hasil uji, serta tindakan koreksi secara konsisten.</p>
+<h4>Poin bahasan</h4><p>Bahas penurunan fluks sumber, kotoran pada lampu dan reflektor, kerusakan optik, kegagalan komponen, perubahan tata ruang, serta dampak lingkungan industri seperti debu atau uap. Uraikan pula tujuan penerangan darurat untuk membantu orientasi, perpindahan ke tempat aman, dan pelaksanaan tugas darurat sesuai persyaratan keselamatan yang berlaku.</p>
+<h4>Definisi &amp; notasi</h4><p>Faktor pemeliharaan MF adalah perbandingan iluminansi terpelihara terhadap iluminansi awal dalam kondisi yang ditetapkan, sedangkan faktor depresiasi dapat digunakan untuk menyatakan proporsi keluaran atau iluminansi yang tersisa. Penerangan darurat adalah pencahayaan yang bekerja ketika pasokan atau sistem penerangan normal gagal; fungsi, cakupan, durasi, dan tingkat kinerjanya harus ditetapkan menurut ketentuan yang berlaku.</p>
+<h4>Rumus &amp; prosedur</h4><p>Dalam pendekatan sederhana, iluminansi terpelihara dapat dihitung sebagai E_terpelihara = E_awal × MF, dengan faktor yang dipilih berdasarkan data sumber, kondisi ruang, interval pembersihan, dan metode desain; hindari menghitung faktor yang sama dua kali. Susun inventaris luminer, jadwal inspeksi serta pembersihan, pencatatan penggantian, dan uji fungsi penerangan darurat, kemudian ukur ulang iluminansi pada titik kritis setelah pekerjaan pemeliharaan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: rancangan menghasilkan 600 lx saat awal dan memakai MF 0,80, sehingga iluminansi terpelihara diperkirakan 600 × 0,80 = 480 lx; nilai itu perlu dibandingkan dengan persyaratan tugas dan dikonfirmasi melalui pengukuran berkala. Latihan: E_awal 450 lx dan MF 0,75; kunci: E_terpelihara = 337,5 lx.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan durasi, tingkat iluminansi darurat, atau konfigurasi catu daya sebagai angka universal karena penerapannya bergantung pada ketentuan dan fungsi lokasi. Nilai faktor pemeliharaan harus memiliki dasar teknis dan tidak menggantikan verifikasi lapangan atau uji fungsi.</p>
+<h4>Keterkaitan</h4><p>Pemeliharaan menjaga agar nilai iluminansi dan keseragaman yang dievaluasi pada subbab B dan C tidak merosot tanpa terdeteksi. Penerangan darurat melengkapi pengelolaan risiko tempat kerja, sedangkan pemeriksaan silau, warna, dan kedipan tetap diperlukan pada sistem normal maupun konfigurasi yang diuji.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 10: Pengantar Radiasi Non-Pengion dan Spektrum Elektromagnetik</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan konsep, sumber, dan prinsip proteksi radiasi non-pengion di lingkungan industri. Pembahasan bukan pengganti penilaian paparan terukur, ketentuan nasional yang berlaku, atau evaluasi oleh tenaga kompeten.</p>
+
+<details>
+<summary><h3>A. Klasifikasi Radiasi Non-Pengion dan Batas Energi terhadap Radiasi Pengion</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membedakan radiasi non-pengion dari radiasi pengion berdasarkan energi foton serta jenis medan yang terlibat.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengelompokkan radiasi non-pengion menurut wilayah spektrum dan menjelaskan bahwa batas antara pengion dan non-pengion bergantung pada energi foton serta bahan yang berinteraksi. Konteks kesehatan kerja mencakup pengenalan berbagai bahaya fisik, termasuk kebisingan, getaran, iklim kerja, pencahayaan, dan medan elektromagnetik [S1][S6].</p>
+<h4>Poin bahasan</h4><p>Radiasi non-pengion meliputi medan frekuensi rendah, frekuensi radio, gelombang mikro, inframerah, cahaya tampak, dan sebagian ultraviolet; batas kategorinya dapat berbeda menurut definisi teknis dan tujuan perlindungan. Radiasi pengion, seperti sinar-X dan gamma, memiliki energi foton yang cukup untuk mengionisasi atom atau molekul secara langsung, sedangkan radiasi non-pengion umumnya berinteraksi melalui arus terinduksi, eksitasi, atau pemanasan.</p>
+<h4>Definisi &amp; notasi</h4><p>Energi foton dinyatakan sebagai E, frekuensi sebagai f dalam hertz (Hz), dan konstanta Planck sebagai h, sehingga E = hf. Medan elektromagnetik mencakup komponen listrik E dalam volt per meter (V/m) dan komponen magnetik H dalam ampere per meter (A/m), atau rapat fluks magnetik B dalam tesla (T); simbol E untuk energi foton harus dibedakan dari E untuk kuat medan listrik berdasarkan konteks dan satuannya.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan E = hf dan, untuk foton di ruang hampa, E = hc/λ, dengan c sebagai laju cahaya dan λ sebagai panjang gelombang. Untuk membandingkan energi, pakai h = 6,626 × 10<sup>−34</sup> J·s dan 1 eV = 1,602 × 10<sup>−19</sup> J; klasifikasi praktis tetap perlu mencantumkan rentang frekuensi, bentuk sumber, durasi paparan, serta acuan proteksi yang sesuai.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: foton berfrekuensi 1,00 × 10<sup>15</sup> Hz memiliki energi E = 6,626 × 10<sup>−19</sup> J, atau sekitar 4,14 eV; nilai ini menunjukkan energi foton, tetapi klasifikasi dan potensi bahaya tetap bergantung pada konteks bahan serta panjang gelombang. Latihan: hitung energi foton pada 3,00 × 10<sup>14</sup> Hz dalam eV; kunci: 1,99 × 10<sup>−19</sup> J, sekitar 1,24 eV.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan garis batas universal untuk seluruh jenis radiasi optik dan tidak membahas dosis radiasi pengion secara rinci. Nilai energi foton tidak boleh ditafsirkan sendirian sebagai ukuran lengkap risiko biologis, sebab intensitas, durasi, geometri paparan, dan sifat jaringan juga berpengaruh.</p>
+<h4>Keterkaitan</h4><p>Energi foton memberi dasar bagi pembahasan frekuensi dan panjang gelombang pada subbab B. Pembedaan jenis radiasi juga membantu pembaca mengenali sumber industri dan memilih standar proteksi yang relevan pada subbab D dan E.</p>
+</details>
+
+<details>
+<summary><h3>B. Hubungan Frekuensi, Panjang Gelombang, dan Kedalaman Penetrasi Jaringan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menghubungkan sifat gelombang dengan pelemahan medan di jaringan tanpa menyederhanakan penetrasi menjadi fungsi frekuensi semata.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung hubungan dasar frekuensi dan panjang gelombang serta menjelaskan faktor yang memengaruhi penetrasi energi ke jaringan. Pemahaman pengukuran dan faktor paparan sejalan dengan pendekatan evaluasi bahaya fisik di tempat kerja [S1][S6].</p>
+<h4>Poin bahasan</h4><p>Dalam ruang hampa, frekuensi dan panjang gelombang berbanding terbalik; dalam bahan, laju rambat dan panjang gelombang berubah menurut sifat listrik serta magnetik bahan. Kedalaman penetrasi dipengaruhi oleh frekuensi, kadar air, konduktivitas, permitivitas, orientasi, bentuk tubuh, dan kondisi medan dekat atau medan jauh; karena itu, tidak ada satu aturan sederhana yang berlaku untuk semua jaringan dan semua sumber.</p>
+<h4>Definisi &amp; notasi</h4><p>Panjang gelombang λ adalah jarak antara dua titik sefase, frekuensi f adalah jumlah siklus per detik, dan laju rambat v memenuhi v = fλ. Kedalaman penetrasi atau kedalaman kulit δ adalah jarak ke dalam bahan ketika amplitudo medan turun menjadi 1/e dari nilai permukaan pada kondisi model tertentu; δ bukan batas anatomis universal.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk ruang hampa gunakan λ = c/f, dengan c sekitar 3,00 × 10<sup>8</sup> m/s; dalam bahan gunakan λ = v/f dan data sifat bahan yang sesuai. Untuk konduktor homogen pada model gelombang bidang, pendekatan kedalaman kulit ialah δ = √(2/(ωμσ)), dengan ω = 2πf, μ permeabilitas magnetik, dan σ konduktivitas; jaringan biologis memerlukan model serta parameter frekuensi-spesifik dan tidak selalu memenuhi asumsi sederhana tersebut.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pada f = 100 MHz di ruang hampa, λ = 3,00 × 10<sup>8</sup> / 1,00 × 10<sup>8</sup> = 3,00 m; angka ini adalah panjang gelombang, bukan ukuran langsung kedalaman penetrasi jaringan. Latihan: hitung λ pada 2,45 GHz di ruang hampa; kunci: 0,122 m, atau sekitar 12,2 cm.</p>
+<h4>Batas Cakupan</h4><p>Persamaan kedalaman kulit hanya pendekatan untuk kondisi dan bahan yang memenuhi asumsinya, bukan alat diagnosis paparan manusia. Pembahasan tidak menyediakan nilai penetrasi tetap untuk organ tertentu; penetapan kuantitatif memerlukan data jaringan, frekuensi, distribusi medan, dan metode dosimetri yang tervalidasi.</p>
+<h4>Keterkaitan</h4><p>Hubungan frekuensi dan panjang gelombang membantu membedakan sumber radiofrekuensi, gelombang mikro, dan optik pada subbab D. Sifat penetrasi juga menjadi salah satu pertimbangan dalam memahami pemanasan jaringan dan batasan proteksi pada subbab C dan E.</p>
+</details>
+
+<details>
+<summary><h3>C. Mekanisme Interaksi Termal dan Non-Termal Medan Elektromagnetik</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membedakan pemanasan akibat penyerapan energi dari interaksi non-termal yang memerlukan penilaian sesuai mekanisme dan bukti yang relevan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menerangkan mekanisme termal utama, mengenali kemungkinan interaksi non-termal, dan membedakan besaran dosimetri dari batas paparan. Acuan ICNIRP 2020 untuk 100 kHz–300 GHz menjadi konteks penting, sedangkan program higiene kerja yang lebih luas juga menilai bahaya seperti iklim kerja dan getaran [S1][S6].</p>
+<h4>Poin bahasan</h4><p>Medan listrik dan magnetik yang berubah terhadap waktu dapat menginduksi arus di dalam tubuh; pada frekuensi radio, penyerapan energi dapat menaikkan suhu jaringan. Mekanisme non-termal dapat mencakup stimulasi saraf atau otot pada rentang frekuensi tertentu serta interaksi lain yang diteliti, tetapi klaim bahaya harus ditopang bukti, kondisi paparan yang terukur, dan evaluasi ilmiah yang tepat.</p>
+<h4>Definisi &amp; notasi</h4><p>Specific absorption rate (SAR) adalah laju energi elektromagnetik yang diserap per satuan massa, dinyatakan dalam W/kg; SAR seluruh tubuh berbeda dari SAR lokal yang dirata-ratakan pada massa jaringan tertentu. Densitas daya S dinyatakan dalam W/m², sedangkan suhu jaringan dan medan terukur merupakan besaran berbeda yang tidak dapat saling menggantikan tanpa model atau pengukuran yang sesuai.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk media dengan konduktivitas σ dan kuat medan listrik rms E, pendekatan lokal SAR = σE²/ρ dapat digunakan pada asumsi yang sesuai, dengan ρ sebagai massa jenis jaringan dalam kg/m³. Penilaian mengikuti urutan identifikasi frekuensi dan sumber, pengukuran atau pemodelan medan, evaluasi besaran yang berlaku, pembandingan terhadap batas yang tepat, lalu pengendalian; angka 4 W/kg yang dikaitkan dengan kenaikan suhu inti sekitar 1 °C selama 30 menit adalah tolok ukur efek termal, bukan otomatis batas paparan pekerja.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: jika σ = 0,80 S/m, E = 10 V/m rms, dan ρ = 1.000 kg/m³, maka pendekatan SAR = 0,80 × 10² / 1.000 = 0,080 W/kg. Latihan: dengan parameter sama tetapi E = 15 V/m rms, hitung SAR; kunci: 0,180 W/kg.</p>
+<h4>Batas Cakupan</h4><p>Contoh hitung tersebut bukan hasil dosimetri tubuh dan tidak dapat dipakai untuk menyatakan paparan aman atau melampaui batas. Angka rujukan ICNIRP harus dibaca berdasarkan frekuensi, durasi, jenis jaringan, kondisi paparan, dan kategori batas yang ditetapkan dokumen; SAR 10 g lokal adalah perataan massa, bukan SAR seluruh tubuh [S6].</p>
+<h4>Keterkaitan</h4><p>Perbedaan mekanisme termal dan non-termal membantu menentukan besaran yang perlu diukur pada sumber industri dalam subbab D. Prinsip ini menjadi landasan untuk memahami penerapan pedoman ICNIRP dan IEEE pada subbab E.</p>
+</details>
+
+<details>
+<summary><h3>D. Identifikasi Sumber Radiasi Non-Pengion Utama di Fasilitas Industri</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini memberi kerangka inventarisasi sumber berdasarkan jenis emisi, lokasi, pola operasi, dan pekerja yang berpotensi terpapar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyusun inventaris awal sumber medan elektromagnetik dan radiasi optik serta mengidentifikasi informasi yang diperlukan sebelum pengukuran. Penilaian tersebut perlu ditempatkan dalam program bahaya fisik tempat kerja yang juga mencakup kebisingan, getaran, iklim kerja, dan pencahayaan [S1][S4][S5][S6].</p>
+<h4>Poin bahasan</h4><p>Sumber dapat meliputi transformator dan sistem distribusi listrik, pemanas induksi, pengelasan, pemancar radio, radar, pemanas gelombang mikro, laser, lampu ultraviolet, serta sumber inframerah dari proses panas. Inventarisasi mencatat frekuensi atau panjang gelombang, daya, siklus kerja, jarak, arah pancaran, pelindung, akses ruang, lama tugas, perubahan proses, dan kelompok pekerja yang berisiko.</p>
+<h4>Definisi &amp; notasi</h4><p>Sumber adalah peralatan atau proses yang menghasilkan medan atau radiasi; paparan adalah keadaan seseorang berada dalam medan tersebut selama periode tertentu. Medan dekat adalah wilayah dekat sumber tempat distribusi medan listrik dan magnetik belum dapat diperlakukan sebagai gelombang bidang sederhana, sedangkan medan jauh umumnya memungkinkan hubungan gelombang yang lebih teratur.</p>
+<h4>Rumus &amp; prosedur</h4><p>Mulai dengan telaah diagram fasilitas, spesifikasi pabrikan, catatan operasi, dan inspeksi lapangan; petakan sumber serta posisi pekerja, lalu lakukan pengukuran dengan instrumen yang sesuai rentang frekuensi dan besaran. Pengukuran harus mempertimbangkan kalibrasi, ketidakpastian, orientasi probe, kondisi beban puncak, pola kerja, serta akses publik atau pekerja; ulangi evaluasi jika proses, tata letak, atau pelindung berubah.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: operator berada 2 m dari sumber selama tiga giliran masing-masing 20 menit; total durasi kedekatan tercatat 60 menit, tetapi angka ini belum menentukan paparan tanpa tingkat medan dan variasi operasi. Latihan: sumber bekerja 25 menit per jam selama 8 jam; tentukan waktu aktif total; kunci: 200 menit, atau 3 jam 20 menit.</p>
+<h4>Batas Cakupan</h4><p>Inventarisasi bukan pengukuran kepatuhan dan tidak membuktikan bahwa suatu lokasi aman. Kebisingan, getaran, panas, dan pencahayaan merupakan bahaya fisik yang berbeda dari radiasi elektromagnetik; nilai batasnya tidak boleh dipertukarkan dengan batas EMF, termasuk ketentuan kebisingan OSHA atau Permenaker [S1][S2].</p>
+<h4>Keterkaitan</h4><p>Data sumber, pola operasi, dan posisi pekerja menentukan strategi pengukuran serta pemilihan acuan pada subbab E. Kaitan frekuensi dengan panjang gelombang pada subbab B membantu mengarahkan pemilihan alat ukur yang sesuai.</p>
+</details>
+
+<details>
+<summary><h3>E. Peran Standar Internasional ICNIRP dan IEEE dalam Proteksi Pekerja</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan fungsi pedoman paparan dan standar teknis dalam membangun program perlindungan pekerja yang dapat diverifikasi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menjelaskan peran ICNIRP dalam merumuskan pedoman proteksi dan peran IEEE dalam menetapkan standar konsensus, serta memahami perlunya memeriksa edisi dan ruang lingkup dokumen. ICNIRP 2020 mencakup EMF 100 kHz–300 GHz; rujukan higiene kerja lain, seperti ketentuan nasional dan standar getaran, memiliki cakupan bahaya yang berbeda [S1][S4][S5][S6].</p>
+<h4>Poin bahasan</h4><p>ICNIRP menerbitkan pedoman berbasis evaluasi ilmiah untuk membatasi paparan dan mencegah efek yang telah ditetapkan; IEEE menerbitkan standar konsensus teknis yang dapat mencakup pembatasan paparan dan praktik evaluasi. Pengguna harus memeriksa frekuensi, kategori pekerja, besaran dasar dan tingkat rujukan, durasi perataan, kondisi medan dekat, metode ukur, serta ketentuan hukum nasional yang berlaku.</p>
+<h4>Definisi &amp; notasi</h4><p>Batas dasar adalah besaran internal atau dosimetrik yang berkaitan dengan efek biologis, sedangkan tingkat rujukan adalah besaran eksternal yang dapat digunakan untuk penilaian praktis dalam kondisi tertentu. SAR seluruh tubuh, SAR lokal, kuat medan listrik, kuat medan magnet, dan densitas daya merupakan besaran berlainan; kesetaraan atau konversinya bergantung pada frekuensi, geometri, dan asumsi medan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tetapkan dahulu standar yang relevan menurut frekuensi serta yurisdiksi, kemudian identifikasi besaran ukur, kondisi operasional, metode instrumen, durasi perataan, dan ketidakpastian. Bandingkan hasil hanya dengan batas yang memiliki definisi serta kondisi sama; jika tingkat rujukan terlampaui, lakukan penilaian dosimetrik atau analisis lanjutan sesuai standar, bukan kesimpulan otomatis tentang cedera.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pada frekuensi yang memenuhi syarat penggunaan pendekatan gelombang bidang, medan listrik 60 V/m memberi perkiraan densitas daya S = E²/377 = 3.600/377 = 9,55 W/m²; hasil ini hanya perkiraan dan tidak boleh dibandingkan dengan batas yang tidak sepadan. Latihan: untuk medan 30 V/m pada asumsi yang sama, hitung S; kunci: 900/377 = 2,39 W/m².</p>
+<h4>Batas Cakupan</h4><p>Angka SAR 4 W/kg yang dikaitkan dengan kenaikan suhu inti sekitar 1 °C selama 30 menit bukan batas paparan pekerja; nilai batas aktual harus diambil dari pedoman yang sesuai, termasuk kategori dan aturan perataan yang berlaku [S6]. IEEE dan ICNIRP bukan pengganti peraturan nasional, dan sumber [S1]–[S5] dalam daftar rujukan terutama membahas bahaya kerja lain, bukan batas EMF.</p>
+<h4>Keterkaitan</h4><p>Penilaian standar memerlukan identifikasi sumber pada subbab D, pemahaman frekuensi dan penetrasi pada subbab B, serta pembedaan mekanisme interaksi pada subbab C. Hasil evaluasi menjadi dasar pengendalian teknik, pembatasan akses, prosedur kerja, pelatihan, dan peninjauan ulang ketika kondisi operasi berubah.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 11: Paparan Medan Elektromagnetik Frekuensi Radio dan Gelombang Mikro</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas penilaian dan pengendalian paparan frekuensi radio serta gelombang mikro di lingkungan kerja. Pembahasan berfokus pada pedoman ICNIRP 2020; penetapan kepatuhan hukum tetap memerlukan pemeriksaan terhadap peraturan yang berlaku dan karakteristik lokasi.</p>
+
+<details>
+<summary><h3>A. Kuantitas Dosimetri Dasar SAR Seluruh Tubuh dan SAR Lokal 10 Gram</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan cara membedakan ukuran paparan eksternal dari dosimetri yang menggambarkan penyerapan energi di dalam tubuh.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Jelaskan makna laju absorpsi spesifik (SAR), satuan, dan perbedaan nilai rata-rata seluruh tubuh dengan nilai lokal yang dirata-ratakan pada massa jaringan 10 g. Gunakan [S6] sebagai rujukan rentang frekuensi dan prinsip dosimetri, sambil memeriksa kembali nilai batas pada dokumen aslinya.</p>
+<h4>Poin bahasan</h4><p>Uraikan hubungan antara medan elektromagnetik yang mengenai tubuh, penyerapan energi, dan pemanasan jaringan; SAR dinyatakan dalam watt per kilogram (W/kg). Bedakan SAR seluruh tubuh yang dirata-ratakan atas massa tubuh dari SAR lokal yang dihitung untuk jaringan tertentu, serta jelaskan bahwa lokasi maksimum dan aturan perataan bergantung pada pedoman yang digunakan.</p>
+<h4>Definisi &amp; notasi</h4><p>SAR adalah daya elektromagnetik yang diserap per satuan massa jaringan; untuk jaringan dengan konduktivitas σ, massa jenis ρ, dan medan listrik internal rms E, bentuk lokalnya adalah SAR = σE²/ρ. SAR seluruh tubuh bukan nilai medan yang terukur langsung di udara, melainkan hasil dosimetri atau pemodelan yang mempertimbangkan kopling medan dengan tubuh.</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat frekuensi, polarisasi, geometri sumber, posisi tubuh, dan kondisi paparan sebelum menghitung atau mengukur SAR; hasil pemodelan harus menyatakan asumsi jaringan dan perataan massa. Jangan menyamakan angka 4 W/kg dengan batas SAR seluruh tubuh ICNIRP 2020: batasan dasar seluruh tubuh untuk pekerja adalah 0,4 W/kg, sedangkan angka 4 W/kg bukan batas tersebut dan tidak boleh dikutip tanpa konteks definisi serta sumbernya.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: jika daya terserap seluruh tubuh 24 W dan massa tubuh 60 kg, SAR rata-rata = 24/60 = 0,40 W/kg. Latihan: tubuh bermassa 75 kg menyerap 18 W; tentukan SAR rata-rata, dengan kunci jawaban 18/75 = 0,24 W/kg.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menggantikan perhitungan dosimetri berbasis model anatomi, validasi simulasi, atau evaluasi paparan kompleks yang dilakukan tenaga kompeten. Nilai SAR dari satu kondisi tidak dapat digeneralisasi ke frekuensi, postur, atau sumber lain.</p>
+<h4>Keterkaitan</h4><p>Konsep SAR menjadi penghubung antara batas dosimetri pada subbab C dan hasil pengukuran medan eksternal pada subbab D. Pengendalian jarak dan akses pada subbab E dapat mengurangi paparan, tetapi efektivitasnya perlu diverifikasi.</p>
+</details>
+
+<details>
+<summary><h3>B. Batas Referensi Kuat Medan Listrik, Kuat Medan Magnet, dan Kerapatan Daya</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini mengenalkan besaran medan yang dapat diukur untuk penyaringan paparan dan menjelaskan batas penggunaan batas referensi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Bedakan kuat medan listrik E dalam volt per meter (V/m), kuat medan magnet H dalam ampere per meter (A/m), dan kerapatan daya S dalam watt per meter persegi (W/m²). Rujuk [S6] untuk kerangka paparan 100 kHz hingga 300 GHz dan gunakan tabel resmi sesuai frekuensi, kondisi paparan, serta jenis pekerja.</p>
+<h4>Poin bahasan</h4><p>Jelaskan bahwa batas referensi merupakan besaran eksternal yang dirancang agar kepatuhan terhadap batasan dasar dapat dinilai secara lebih praktis dalam kondisi yang ditetapkan. Nilai ambang tidak selalu satu angka untuk seluruh spektrum; perbedaan frekuensi, durasi, ruang, dan penggabungan paparan dapat mengubah cara evaluasi.</p>
+<h4>Definisi &amp; notasi</h4><p>E dan H menggambarkan amplitudo medan listrik dan magnet, sedangkan S menggambarkan aliran daya elektromagnetik per satuan luas. Untuk gelombang bidang di ruang bebas, hubungan pendekatan S = E²/Z₀ dan S = H²Z₀ berlaku dengan impedansi ruang bebas Z₀ sekitar 377 ohm.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ukur E dan H secara terpisah bila berada di medan dekat; jangan menyimpulkan satu besaran dari besaran lain dengan hubungan gelombang bidang jika kondisi tersebut tidak terpenuhi. Di medan jauh, hitung S dari nilai rms E atau H dengan hubungan ruang bebas, lalu bandingkan hasil yang dirata-ratakan pada interval waktu dan ruang yang ditentukan pedoman.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: untuk E = 60 V/m di medan jauh, S = 60²/377 = 9,55 W/m². Latihan: jika E = 30 V/m, hitung S; kunci jawaban: 30²/377 = 2,39 W/m².</p>
+<h4>Batas Cakupan</h4><p>Rumus ruang bebas tidak berlaku otomatis di medan dekat, dalam ruang reflektif, atau pada geometri yang membuat medan tidak menyerupai gelombang bidang. Angka dalam standar harus dikutip bersama satuan, rentang frekuensi, kategori paparan, dan aturan perataannya.</p>
+<h4>Keterkaitan</h4><p>Subbab C menguraikan pemilihan pedoman dan evaluasi frekuensi, sedangkan subbab D membahas instrumen serta teknik pengukuran medan. Hasil pengukuran menjadi masukan untuk merancang jarak aman dan zona akses pada subbab E.</p>
+</details>
+
+<details>
+<summary><h3>C. Interpretasi Pedoman ICNIRP 2020 untuk Rentang 100 kHz hingga 300 GHz</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini memberi alur interpretasi pedoman, bukan pengganti pembacaan tabel dan ketentuan resmi ICNIRP 2020.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Jelaskan rentang cakupan pedoman ICNIRP 2020 dan perbedaan batasan dasar dengan tingkat referensi. Gunakan [S6] sebagai rujukan utama, dan tegaskan bahwa nilai SAR 4 W/kg tidak boleh dinyatakan sebagai batas SAR seluruh tubuh ICNIRP 2020.</p>
+<h4>Poin bahasan</h4><p>Bahas pemilihan besaran evaluasi menurut frekuensi: pada frekuensi lebih rendah, besaran internal dan stimulasi saraf menjadi pertimbangan, sedangkan efek termal penting pada rentang radiofrekuensi dan gelombang mikro. Jelaskan bahwa paparan dapat dievaluasi melalui tingkat referensi eksternal atau, bila syaratnya tidak terpenuhi, melalui batasan dasar yang relevan.</p>
+<h4>Definisi &amp; notasi</h4><p>Batasan dasar adalah pembatasan besaran internal yang terkait dengan efek biologis yang hendak dicegah; tingkat referensi adalah besaran eksternal yang membantu menunjukkan kepatuhan dalam kondisi yang dinyatakan. SAR seluruh tubuh dan SAR lokal 10 g merupakan besaran dosimetri yang berbeda dan tidak saling menggantikan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan frekuensi, kategori pekerja atau masyarakat, bentuk paparan, durasi, dan aturan perataan sebelum memilih tabel yang berlaku; kemudian evaluasi kontribusi seluruh sumber yang relevan menurut metode pedoman. Jika tingkat referensi terlampaui, hasil itu memerlukan evaluasi lanjutan terhadap batasan dasar, bukan kesimpulan otomatis bahwa batasan dasar telah terlampaui.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: dua sumber pada frekuensi berbeda menghasilkan rasio terhadap tingkat referensi masing-masing sebesar 0,30 dan 0,40; bila metode penggabungan yang berlaku mensyaratkan penjumlahan rasio, jumlahnya 0,70. Latihan: rasio tiga sumber adalah 0,20, 0,25, dan 0,15; kunci jawaban untuk jumlah rasio adalah 0,60, dengan catatan kriteria gabungan harus diperiksa pada pedoman.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menyajikan tabel lengkap batas ICNIRP, penilaian kepatuhan hukum Indonesia, atau keputusan medis atas dampak kesehatan. Parameter numerik wajib diverifikasi terhadap versi resmi pedoman dan peraturan nasional yang berlaku.</p>
+<h4>Keterkaitan</h4><p>Subbab A menerangkan besaran dosimetri, sedangkan subbab B menerangkan medan eksternal yang digunakan sebagai tingkat referensi. Teknik survei pada subbab D menyediakan data lapangan untuk evaluasi, dan subbab E menerapkan hasilnya dalam pengendalian.</p>
+</details>
+
+<details>
+<summary><h3>D. Teknik Survei Lapangan Medan Dekat dan Medan Jauh di Sekitar Antena</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menyusun prosedur survei yang aman dan dapat ditelusuri untuk lingkungan antena.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Jelaskan perbedaan medan dekat dan medan jauh serta pemilihan alat ukur yang sesuai dengan frekuensi, rentang, dan bentuk paparan. Rujuk [S6] untuk rentang kajian dan batas evaluasi, tanpa menganggap satu pengukuran lapangan selalu cukup untuk membuktikan kepatuhan.</p>
+<h4>Poin bahasan</h4><p>Uraikan peninjauan sumber, peta lokasi, akses pekerja, pola pancaran, pantulan, dan kemungkinan sumber lain sebelum pengukuran. Di medan dekat, E dan H dapat berubah tidak sebanding sehingga keduanya mungkin perlu diukur; di medan jauh, hubungan gelombang bidang dapat digunakan bila asumsi ruang bebas layak.</p>
+<h4>Definisi &amp; notasi</h4><p>Medan dekat adalah wilayah di sekitar sumber ketika distribusi medan dipengaruhi kuat oleh geometri antena dan komponen reaktif; medan jauh adalah wilayah ketika pola rambatan mendekati gelombang transversal dan rasio E terhadap H mendekati impedansi ruang bebas. Jarak batas kedua wilayah tidak ditetapkan dengan satu angka universal, melainkan bergantung pada frekuensi, ukuran antena, dan kondisi medan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun rencana ukur yang menetapkan titik, ketinggian, orientasi probe, rentang frekuensi, waktu perataan, dan aturan keselamatan; verifikasi kalibrasi serta batas rentang alat sebelum survei. Lakukan pemindaian awal pada daya aman, ukur titik yang mewakili posisi tubuh, catat ketidakpastian dan kondisi pemancar, lalu bandingkan hasil dengan kriteria yang sesuai.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: survei di medan jauh menghasilkan E = 90 V/m; kerapatan daya perkiraan adalah 90²/377 = 21,49 W/m². Latihan: pada titik lain E = 45 V/m; kunci jawaban: S = 45²/377 = 5,37 W/m², hanya sah sebagai pendekatan medan jauh.</p>
+<h4>Batas Cakupan</h4><p>Pengukuran tidak boleh dilakukan dengan memasuki zona berbahaya tanpa izin, pengendalian sumber, dan alat pelindung yang ditetapkan. Survei singkat tidak mewakili paparan jangka panjang bila pola kerja, daya pancar, atau posisi pekerja berubah.</p>
+<h4>Keterkaitan</h4><p>Interpretasi pada subbab C menentukan kriteria pembandingan hasil survei, sedangkan kuantitas pada subbab B menjelaskan besaran yang dicatat. Temuan survei digunakan untuk menetapkan jarak, perisai, dan pembatasan akses pada subbab E.</p>
+</details>
+
+<details>
+<summary><h3>E. Pengendalian Jarak Aman, Perisai Konduktif, dan Zona Larangan Akses</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini mengubah hasil penilaian paparan menjadi langkah pengendalian rekayasa dan administratif yang dapat diverifikasi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Jelaskan pengendalian melalui pemisahan jarak, perisai konduktif yang dirancang tepat, dan zona larangan akses yang diberi tanda. Gunakan [S6] untuk kerangka penilaian paparan dan verifikasi seluruh rancangan terhadap pedoman serta peraturan setempat.</p>
+<h4>Poin bahasan</h4><p>Prioritaskan pengurangan daya atau waktu paparan jika layak, lalu gunakan jarak, perisai, interlock, prosedur kerja, dan pengawasan sebagai lapisan kendali. Bahas bahwa perisai dapat memantulkan atau mengarahkan ulang energi, sehingga kebocoran, celah, sambungan, bukaan, dan pantulan harus diperiksa di lokasi.</p>
+<h4>Definisi &amp; notasi</h4><p>Jarak aman adalah jarak operasional yang ditetapkan berdasarkan pengukuran atau analisis untuk menjaga paparan di bawah kriteria yang berlaku, bukan angka generik untuk semua antena. Zona larangan akses adalah wilayah yang pembatasan masuknya diterapkan melalui rambu, penghalang, penguncian, atau prosedur izin kerja.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk sumber titik ideal di medan jauh, kerapatan daya berkurang kira-kira sebanding dengan kuadrat jarak; jika daya pancar isotropik efektif adalah P dan jarak r, perkiraan S = P/(4πr²). Gunakan hubungan ini hanya sebagai perkiraan awal, kemudian validasi dengan survei karena arah pancaran antena, refleksi, medan dekat, dan beberapa sumber dapat mengubah distribusi paparan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: untuk P = 100 W dan r = 10 m, model isotropik memberi S = 100/(4π × 100) = 0,0796 W/m². Latihan: pada jarak 20 m dengan daya sama, tentukan S; kunci jawaban: 100/(4π × 400) = 0,0199 W/m².</p>
+<h4>Batas Cakupan</h4><p>Persamaan sumber titik bukan rancangan final jarak aman dan tidak menggantikan pengukuran atau analisis antena terarah. Perisai buatan sendiri tanpa pengujian dapat meningkatkan paparan di lokasi lain atau menimbulkan bahaya listrik, mekanis, dan panas.</p>
+<h4>Keterkaitan</h4><p>Pengendalian yang dipilih harus merujuk pada kriteria ICNIRP di subbab C dan data survei pada subbab D. Perubahan tata letak, daya, antena, atau prosedur kerja memerlukan penilaian ulang dan pencatatan hasil.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 12: Radiasi Optik: Sinar Ultraviolet, Inframerah, dan Laser Industri</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pengenalan bahaya radiasi optik dan perencanaan pengendaliannya di lingkungan industri. Penilaian akhir harus memakai data alat, lama paparan, standar teknis yang berlaku, serta ketentuan keselamatan kerja setempat.</p>
+
+<details>
+<summary><h3>A. Klasifikasi Pita UV-A, UV-B, UV-C dan Bahaya pada Pengelasan Listrik</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan pita ultraviolet, jalur paparan, serta pengendalian radiasi dari busur pengelasan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Peserta mampu membedakan UV-A, UV-B, dan UV-C serta mengenali bahaya busur las pada mata dan kulit; [S1] menjadi rujukan umum kerangka pengendalian lingkungan kerja, bukan sumber batas paparan ultraviolet.</p>
+<h4>Poin bahasan</h4><p>UV-A lazim didefinisikan pada 315–400 nm, UV-B pada 280–315 nm, dan UV-C pada 100–280 nm; batas pita dapat sedikit berbeda menurut konvensi standar. Busur las menghasilkan radiasi optik yang intens, termasuk ultraviolet dan cahaya tampak, sementara komposisi spektrumnya dipengaruhi proses, arus, elektroda, bahan, dan geometri kerja; paparan dapat terjadi langsung maupun akibat pantulan.</p>
+<h4>Definisi &amp; notasi</h4><p>Panjang gelombang dinyatakan dengan λ dalam nanometer (nm), sedangkan iradiansi E adalah daya radiasi yang jatuh pada suatu luas, dinyatakan dalam watt per meter persegi (W/m²). Dosis radiasi merupakan iradiansi efektif yang terintegrasi terhadap waktu, tetapi penilaian bahaya UV harus mempertimbangkan pembobotan spektral dan batas paparan yang sesuai, bukan hanya daya total.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk iradiansi yang tetap, paparan radiasi tak berbobot dapat dihitung sebagai H = E × t, dengan H dalam joule per meter persegi dan t dalam detik; hasil tersebut tidak menggantikan evaluasi berbobot spektral. Petakan sumber dan posisi pekerja, tentukan durasi serta kemungkinan pantulan, ukur dengan instrumen terkalibrasi yang sesuai spektrum, bandingkan hasil dengan kriteria resmi yang berlaku, lalu terapkan pelindung, tirai, jarak, dan pembatasan akses.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pada titik ukur, iradiansi UV konstan 0,20 W/m² selama 30 detik menghasilkan H = 0,20 × 30 = 6,0 J/m², sebagai dosis tak berbobot yang belum dapat dinyatakan aman tanpa pembobotan dan kriteria paparan. Latihan: berapa H jika E = 0,15 W/m² selama 40 detik; kunci: 6,0 J/m².</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan batas paparan numerik UV, karena nilai yang sah bergantung pada spektrum, durasi, metode pembobotan, dan standar yang berlaku. Paparan dari matahari, lampu UV, serta proses fotokimia selain pengelasan tidak dibahas secara mendalam.</p>
+<h4>Keterkaitan</h4><p>Bahaya ultraviolet busur las menentukan kebutuhan filter pada Subbab D serta pembatas area dan pemeriksaan pada Subbab E. Prinsip pengukuran spektral dan durasi paparan juga menjadi landasan evaluasi inframerah pada Subbab B.</p>
+</details>
+
+<details>
+<summary><h3>B. Evaluasi Paparan Sinar Inframerah dari Tungku dan Logam Cair</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini berfokus pada sumber inframerah bersuhu tinggi, evaluasi pajanan, dan pemilihan pengendalian di area proses panas.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Peserta mampu menyusun survei paparan inframerah dari tungku dan logam cair serta membedakan pengukuran radiasi optik dari penilaian tekanan panas; [S1] memberi konteks umum pengelolaan lingkungan kerja, bukan batas pajanan inframerah.</p>
+<h4>Poin bahasan</h4><p>Tungku, permukaan logam panas, terak, dan logam cair dapat memancarkan inframerah dengan intensitas yang bergantung pada suhu, emisivitas, ukuran sumber, jarak, dan penghalang. Evaluasi perlu mengenali jalur ke mata dan kulit, lama kerja, sudut pandang, pantulan, perubahan kondisi proses, serta kemungkinan pancaran mendadak saat penuangan atau pembukaan tungku.</p>
+<h4>Definisi &amp; notasi</h4><p>Inframerah (IR) adalah radiasi optik dengan panjang gelombang lebih panjang daripada cahaya tampak; pembagian IR-A, IR-B, dan IR-C mengikuti konvensi spektral yang digunakan oleh standar terkait. Iradiansi E dinyatakan dalam W/m², paparan H dalam J/m², suhu dalam derajat Celsius atau kelvin, dan waktu paparan t dalam detik.</p>
+<h4>Rumus &amp; prosedur</h4><p>Jika iradiansi tetap dan terukur pada posisi pekerja, H = E × t dapat dipakai untuk menghitung paparan tak berbobot; penilaian keselamatan tetap harus memakai fungsi pembobotan, pita panjang gelombang, dan batas yang berlaku. Inventarisasi sumber, ukur pada posisi mata dan kulit dengan radiometer yang sesuai spektrum, catat kondisi operasi dan lama paparan, bandingkan dengan kriteria resmi yang relevan, lalu kendalikan melalui pelindung panas, jarak, layar, otomasi, dan waktu kerja.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: iradiansi IR terukur 120 W/m² selama 25 detik memberikan H = 120 × 25 = 3.000 J/m² untuk perhitungan tak berbobot; angka ini sendiri tidak menentukan kepatuhan terhadap batas paparan. Latihan: hitung H pada E = 80 W/m² selama 45 detik; kunci: 3.600 J/m².</p>
+<h4>Batas Cakupan</h4><p>Perhitungan sederhana tidak memperhitungkan pembobotan spektral, respons biologis, transmisi filter, maupun perubahan paparan terhadap waktu. Indeks tekanan panas seperti ISBB mengukur beban panas lingkungan dan bukan pengganti pengukuran radiasi inframerah optik.</p>
+<h4>Keterkaitan</h4><p>Hasil evaluasi menentukan perlindungan mata dan kulit yang dibahas pada Subbab D serta prioritas penandaan dan pembatasan akses pada Subbab E. Pengukuran yang terencana juga membantu membedakan bahaya inframerah dari bahaya UV pada Subbab A.</p>
+</details>
+
+<details>
+<summary><h3>C. Klasifikasi Bahaya Laser Industri dan Perhitungan Nominal Ocular Hazard Distance</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan kelas bahaya laser dan cara memperkirakan jarak bahaya okular nominal dengan asumsi yang dinyatakan secara eksplisit.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Peserta mampu mengenali kelas laser berdasarkan standar klasifikasi yang berlaku serta menghitung perkiraan NOHD untuk kondisi terbatas; [S1] dirujuk sebagai kerangka umum pengendalian bahaya di tempat kerja, bukan standar klasifikasi laser.</p>
+<h4>Poin bahasan</h4><p>Klasifikasi laser harus mengacu pada standar resmi yang berlaku untuk produk dan wilayah penggunaan, misalnya sistem kelas pada standar IEC 60825-1; label kelas tidak boleh ditentukan hanya dari warna berkas atau daya terukur. Bahaya bergantung pada panjang gelombang, daya atau energi pulsa, durasi, diameter dan divergensi berkas, optik pemfokus, serta aksesibilitas pancaran; pantulan spekular dapat mempertahankan bahaya berkas.</p>
+<h4>Definisi &amp; notasi</h4><p>NOHD (Nominal Ocular Hazard Distance) adalah jarak nominal tempat paparan berkas langsung turun ke tingkat paparan maksimum yang diizinkan bagi mata, berdasarkan parameter dan asumsi perhitungan tertentu. Untuk pendekatan sumber titik laser kontinu, P adalah daya dalam watt, θ adalah setengah sudut divergensi dalam radian, dan MPE adalah paparan maksimum yang diizinkan dalam W/m², yang nilainya bergantung pada panjang gelombang serta durasi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Dengan asumsi berkas melebar secara kerucut, profil seragam, sumber titik, dan diameter awal diabaikan, pendekatan NOHD = √(4P/(π × MPE)) / θ; rumus ini bukan pengganti perhitungan standar untuk berkas nyata. Tentukan MPE dari standar yang berlaku untuk panjang gelombang dan waktu paparan, gunakan data divergensi serta daya terburuk yang dapat dicapai, hitung jarak, lalu verifikasi dengan petugas kompeten; laser berpulsa, berkas elips, pantulan, dan optik pemfokus memerlukan evaluasi tersendiri.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: untuk P = 0,010 W, θ = 0,001 radian, dan MPE ilustratif 10 W/m², NOHD = √(0,040/(31,416))/0,001 = 35,7 m; MPE tersebut hanya nilai latihan, bukan kriteria keselamatan yang dapat dipakai di lapangan. Latihan: dengan P = 0,0025 W, θ = 0,001 radian, dan MPE ilustratif 10 W/m², tentukan NOHD; kunci: 17,8 m.</p>
+<h4>Batas Cakupan</h4><p>Contoh memakai parameter hipotetis dan tidak menyatakan laser tertentu aman atau memenuhi standar. Penetapan MPE, klasifikasi produk, evaluasi pulsa, pantulan difus, dan pengukuran laser wajib dilakukan menggunakan standar teknis yang berlaku serta kompetensi yang sesuai.</p>
+<h4>Keterkaitan</h4><p>NOHD membantu merancang zona terkendali, posisi penghalang, dan lokasi tanda peringatan yang dibahas pada Subbab E. Kebutuhan kacamata laser dan penghalang juga berkaitan dengan pemilihan perlindungan pada Subbab D.</p>
+</details>
+
+<details>
+<summary><h3>D. Pemilihan Filter Pelindung Mata dan Tirai Pengaman Pengelasan</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas kecocokan filter dan tirai terhadap jenis proses, panjang gelombang, serta tingkat bahaya yang telah dinilai.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Peserta mampu menetapkan spesifikasi perlindungan mata dan tirai berdasarkan sumber serta evaluasi paparan, bukan memilih hanya dari warna atau tingkat kegelapan; [S1] menjadi rujukan umum sistem keselamatan kerja, bukan standar pemilihan filter optik.</p>
+<h4>Poin bahasan</h4><p>Filter pengelasan perlu memberikan perlindungan yang sesuai terhadap radiasi UV, inframerah, dan cahaya tampak dari proses tertentu, serta memenuhi standar produk yang relevan; tingkat kegelapan harus dipilih sesuai proses, arus, dan petunjuk resmi. Kacamata laser harus memiliki rentang panjang gelombang dan optical density (OD) yang memadai untuk panjang gelombang serta paparan laser yang dinilai, tetap memungkinkan tugas dilakukan, dan kompatibel dengan pelindung lain.</p>
+<h4>Definisi &amp; notasi</h4><p>OD menyatakan atenuasi logaritmik, dengan OD = log<sub>10</sub>(1/T), di mana T adalah fraksi transmisi optik pada panjang gelombang yang ditentukan. Tirai pengelasan adalah penghalang yang dirancang dan diberi nilai transmisi sesuai pemakaian, bukan pengganti pelindung mata bagi pengelas atau pengamat yang tetap terpapar.</p>
+<h4>Rumus &amp; prosedur</h4><p>Transmisi dapat ditaksir dari T = 10<sup>−OD</sup>; misalnya OD 4 setara transmisi 0,0001 atau 0,01 persen pada panjang gelombang yang tercakup dalam spesifikasi. Identifikasi sumber dan panjang gelombang, tentukan tingkat paparan serta standar produk, pilih filter bersertifikat dengan cakupan yang tepat, periksa kerusakan dan kecocokan, lalu pasang tirai hingga menutup jalur pandang dan celah tanpa menghambat ventilasi atau jalur evakuasi.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: filter laser dengan OD 3 pada panjang gelombang yang diuji memiliki T = 10<sup>−3</sup> = 0,001, yaitu 0,1 persen; nilai ini belum membuktikan perlindungan memadai tanpa membandingkannya dengan kebutuhan paparan. Latihan: berapa persen transmisi untuk OD 2; kunci: 1 persen.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan nomor kegelapan las, nilai OD minimum, atau tingkat transmisi tirai untuk semua pekerjaan karena persyaratan bergantung pada sumber dan standar produk. Filter rusak, tidak tersertifikasi, tergores berat, atau tidak mencakup panjang gelombang berbahaya tidak boleh dianggap sebagai perlindungan yang memadai.</p>
+<h4>Keterkaitan</h4><p>Pemilihan perlindungan didasarkan pada penilaian UV dan inframerah pada Subbab A dan B serta klasifikasi dan NOHD pada Subbab C. Pemeriksaan berkala atas kondisi filter dan pemasangan tirai menjadi bagian dari inspeksi pada Subbab E.</p>
+</details>
+
+<details>
+<summary><h3>E. Prosedur Pemeriksaan Keselamatan Area Laser dan Penandaan Bahaya</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menyusun pemeriksaan lapangan untuk mencegah akses tidak terkendali dan memastikan penghalang serta tanda bahaya laser berfungsi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Peserta mampu melaksanakan pemeriksaan area laser sebelum operasi, ketika terjadi perubahan konfigurasi, dan setelah pekerjaan selesai; [S1] menjadi rujukan umum pengelolaan keselamatan kerja, bukan ketentuan khusus penandaan laser.</p>
+<h4>Poin bahasan</h4><p>Periksa kelas serta label perangkat, panjang gelombang dan sumber, kondisi interlock, penutup, beam stop, penghalang, kacamata yang ditetapkan, dan akses bagi personel. Evaluasi jalur berkas langsung dan pantulan, pintu serta jendela, benda reflektif, kondisi pencahayaan, kendali kunci, prosedur darurat, serta keterbacaan tanda dari arah masuk.</p>
+<h4>Definisi &amp; notasi</h4><p>Area terkendali adalah area yang akses dan operasinya diatur untuk mencegah paparan berbahaya, dengan tingkat kendali disesuaikan pada kelas dan konfigurasi laser. Interlock adalah perangkat yang menghentikan atau mencegah emisi ketika kondisi pengaman tertentu tidak terpenuhi; tanda peringatan harus menyampaikan bahaya dan tindakan pencegahan secara jelas.</p>
+<h4>Rumus &amp; prosedur</h4><p>Sebelum operasi, verifikasi inventaris dan dokumen, tentukan batas area dari evaluasi bahaya termasuk NOHD bila relevan, lalu uji fungsi interlock sesuai prosedur produsen tanpa mengalahkan pengaman. Amankan akses, pasang tanda yang sesuai standar setempat, singkirkan benda pemantul yang tidak diperlukan, pastikan beam stop menahan berkas, catat hasil inspeksi dan tindakan korektif, serta hentikan operasi bila pengendalian kritis gagal.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pemeriksaan menemukan NOHD terhitung 35,7 m, sedangkan area kerja yang dipagari hanya 20 m; selisih 15,7 m berarti batas terkendali belum mencakup jarak nominal, sehingga operasi harus ditunda sampai penghalang atau tata letak dievaluasi dan diperbaiki oleh petugas kompeten. Latihan: bila penghalang diperluas hingga 40 m, apakah jarak itu melampaui NOHD 35,7 m; kunci: ya, sebesar 4,3 m, tetapi kecukupan akhir tetap perlu menilai asumsi, pantulan, dan standar.</p>
+<h4>Batas Cakupan</h4><p>Daftar pemeriksaan ini tidak menggantikan penilaian risiko, manual produsen, audit keselamatan laser, atau persyaratan hukum setempat. Pengujian perangkat, penetapan kelas, dan penentuan zona untuk instalasi kompleks harus dilakukan oleh personel yang memiliki kompetensi sesuai.</p>
+<h4>Keterkaitan</h4><p>Hasil inspeksi menguji penerapan klasifikasi dan NOHD pada Subbab C serta efektivitas filter dan tirai pada Subbab D. Temuan paparan UV dan inframerah dari Subbab A dan B juga dapat memerlukan batas area, tanda tambahan, atau perubahan tata letak.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 13: Tekanan Udara Ekstrem dan Medan Magnet Statis</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas bahaya tekanan udara berbeda dan medan magnet statis dalam pekerjaan rekayasa, termasuk pengendalian paparan dan perlindungan alat medis. Nilai paparan dan batas operasi harus ditetapkan dari peraturan yang berlaku, data peralatan, serta penilaian risiko lokasi; rujukan [S1]–[S6] yang diwajibkan di sini tidak semuanya menetapkan batas untuk bahaya tersebut.</p>
+
+<details>
+<summary><h3>A. Kondisi Kerja Tekanan Udara Tinggi dan Rendah di Lingkungan Rekayasa</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menguraikan kondisi tekanan berbeda, mekanisme bahaya, dan unsur penilaian risiko untuk pekerjaan rekayasa.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Jelaskan tekanan absolut, tekanan ukur, tekanan parsial, serta dampak perubahan tekanan terhadap manusia, struktur, dan proses kerja. Gunakan [S1] sebagai rujukan umum higiene kerja, bukan sebagai penetap batas tekanan; penilaian tekanan memerlukan peraturan dan standar teknis khusus yang berlaku bagi jenis fasilitas.</p>
+<h4>Poin bahasan</h4><p>Bedakan kondisi bertekanan tinggi, seperti ruang tekan, caisson, dan pekerjaan udara tekan, dari kondisi tekanan rendah, seperti ruang hampa, kabin elevasi, dan sistem pengisapan; kaji sumber, durasi, laju perubahan tekanan, suhu, kelembapan, komposisi gas, akses keluar, serta kemungkinan kegagalan kendali. Bahas barotrauma telinga dan sinus, gangguan paru, penyakit dekompresi, hipoksia pada tekanan rendah, kebocoran, runtuhnya bejana, dan bahaya pelepasan energi, tanpa menganggap seluruh akibat tersebut muncul pada setiap tingkat tekanan.</p>
+<h4>Definisi &amp; notasi</h4><p>Tekanan absolut, P<sub>abs</sub>, diukur terhadap vakum; tekanan ukur, P<sub>g</sub>, diukur terhadap tekanan atmosfer setempat, sedangkan tekanan diferensial, ΔP, adalah selisih tekanan antara dua titik. Tekanan parsial gas i, P<sub>i</sub>, merupakan bagian tekanan campuran yang berkaitan dengan fraksi mol gas tersebut; semua nilai harus mencantumkan satuan, acuan, lokasi, dan waktu pengukuran.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk gas ideal pada keadaan setimbang, P<sub>abs</sub> = P<sub>g</sub> + P<sub>atm</sub> dan P<sub>i</sub> = x<sub>i</sub>P<sub>abs</sub>, dengan x<sub>i</sub> sebagai fraksi mol; hubungan ini tidak menggantikan analisis gas nyata atau persyaratan desain bejana. Sebelum kerja, verifikasi identitas ruang, kalibrasi dan rentang ukur sensor, batas desain, ventilasi, komunikasi, sumber energi, jalur evakuasi, serta rencana penyelamatan; catat tekanan awal, perubahan terhadap waktu, alarm, dan hasil pemeriksaan setelah kerja.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: ruang memiliki tekanan ukur 120 kPa dan tekanan atmosfer setempat 98 kPa, sehingga tekanan absolutnya 120 + 98 = 218 kPa; jika fraksi mol oksigen 0,21, tekanan parsial oksigen idealnya 0,21 × 218 = 45,78 kPa. Latihan: berapa tekanan absolut saat P<sub>g</sub> = 35 kPa dan P<sub>atm</sub> = 100 kPa; kunci: 135 kPa.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini bukan prosedur desain, sertifikasi, atau pengoperasian ruang hiperbarik, bejana tekan, pesawat, maupun sistem vakum. Penetapan tekanan kerja, laju kompresi dan dekompresi, pemilihan gas, serta kelayakan medis wajib mengikuti ketentuan khusus dan tenaga kompeten.</p>
+<h4>Keterkaitan</h4><p>Pengukuran tekanan dan identifikasi kondisi ruang menjadi masukan bagi analisis paparan pada subbab B serta pengaturan akses dan zona pada subbab D. Kendali kerja, izin masuk, komunikasi, dan kesiapsiagaan dibahas lebih lanjut pada subbab E.</p>
+</details>
+
+<details>
+<summary><h3>B. Risiko Fisik Paparan Medan Magnet Statis pada Instalasi Industri Berat</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menelaah bahaya medan magnet statis, gerak di dalam medan, serta benda feromagnetik pada instalasi industri berat.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Identifikasi sumber medan magnet statis, jalur paparan, dan bahaya sekunder yang dapat mencederai pekerja atau mengganggu proses. [S6] membahas rentang 100 kHz–300 GHz menurut keterangan rujukan yang diberikan, sehingga tidak boleh dipakai sebagai batas paparan medan statis; gunakan ketentuan khusus untuk medan statis yang berlaku di yurisdiksi dan tempat kerja.</p>
+<h4>Poin bahasan</h4><p>Sumber dapat mencakup magnet permanen, elektromagnet berarus searah, mesin khusus, sistem pengangkat magnetik, serta peralatan pencitraan; medan dan gradiennya berubah menurut geometri, arus, jarak, dan konfigurasi. Bahas gaya tarik mendadak pada perkakas atau komponen feromagnetik, jepitan dan benturan, gangguan perangkat medis implan, efek sensorik ketika bergerak dalam medan kuat, serta kemungkinan bahaya listrik atau mekanis yang menyertai sistem.</p>
+<h4>Definisi &amp; notasi</h4><p>Medan magnet dinyatakan sebagai induksi magnetik B dalam tesla (T) atau militesla (mT), dengan 1 mT = 0,001 T; kuat medan H dinyatakan dalam ampere per meter (A/m). Gradien medan menunjukkan perubahan B terhadap jarak, sedangkan paparan kerja ditentukan oleh medan di posisi tubuh, durasi, orientasi, gerakan, dan kondisi sumber, bukan semata-mata jarak nominal dari magnet.</p>
+<h4>Rumus &amp; prosedur</h4><p>Dalam vakum, hubungan ideal B = μ<sub>0</sub>H berlaku, sedangkan bahan magnetik dan geometri instalasi dapat mengubah hubungan lokal; gaya pada benda feromagnetik tidak dapat dipastikan hanya dari nilai B tanpa sifat bahan dan gradien. Petakan medan dengan gaussmeter atau teslameter yang sesuai untuk medan statis, lakukan pemeriksaan nol dan kalibrasi, ukur tiga sumbu bila diperlukan, catat posisi serta keadaan operasi sumber, dan evaluasi gerakan pekerja, benda yang dapat tertarik, serta akses bagi pemakai implan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: sensor membaca 0,018 T pada jarak 0,5 m dan 0,006 T pada jarak 1,0 m; selisih bacaan 0,012 T dalam 0,5 m memberi gradien rata-rata 0,024 T/m pada lintasan itu, bukan nilai gradien lokal di seluruh ruang. Latihan: konversikan 3,5 mT ke tesla; kunci: 0,0035 T.</p>
+<h4>Batas Cakupan</h4><p>Contoh pengukuran tidak menjadi ambang aman universal dan tidak menggantikan evaluasi gaya, kompatibilitas alat, atau persyaratan paparan yang berlaku. Penilaian medis individual dan kebijakan bagi pekerja dengan implan harus melibatkan tenaga kesehatan kerja serta pengelola keselamatan fasilitas.</p>
+<h4>Keterkaitan</h4><p>Temuan sumber dan profil medan menentukan kebutuhan zonasi, pemilihan alat ukur, dan rambu pada subbab D. Pengendalian benda feromagnetik dan tata kerja berhubungan dengan kendali teknis serta administratif pada subbab E.</p>
+</details>
+
+<details>
+<summary><h3>C. Batas Aman Pengoperasian Alat Elektronik Medis di Sekitar Magnet Kuat</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan cara mencegah gangguan fungsi alat medis dan risiko bagi pasien atau pengguna di sekitar magnet kuat.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Tetapkan proses pemeriksaan kompatibilitas alat medis berdasarkan petunjuk produsen, kondisi penggunaan, dan kekuatan medan di lokasi. [S6] tidak menetapkan batas kompatibilitas untuk medan magnet statis karena cakupan frekuensi yang dicantumkan adalah 100 kHz–300 GHz; jangan menafsirkan angka SAR dalam rujukan itu sebagai batas aman untuk magnet statis.</p>
+<h4>Poin bahasan</h4><p>Alat medis aktif, implan, sensor, pompa, monitor, alat bantu dengar, dan aksesori dapat mengalami gangguan, perubahan operasi, kerusakan, atau gaya tarik, bergantung pada desain dan batas kompatibilitas masing-masing. Bedakan batas penggunaan alat dari ambang batas pekerja, pasien, dan zona fasilitas; status kompatibel harus merujuk pada pelabelan, dokumentasi produsen, serta kondisi penggunaan yang dinyatakan, bukan pada dugaan berdasarkan ukuran alat.</p>
+<h4>Definisi &amp; notasi</h4><p>Kompatibilitas medan magnet adalah kesesuaian alat untuk berfungsi dan tetap aman dalam kondisi medan yang ditentukan produsen; istilah ini tidak menyatakan bahwa alat aman di semua magnet atau semua orientasi. Zona keselamatan alat merupakan batas operasional yang ditetapkan fasilitas dari pemetaan medan dan dokumentasi alat, sedangkan batas akses pasien ditentukan melalui prosedur klinis dan manajemen risiko setempat.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tidak ada rumus tunggal yang dapat menetapkan kompatibilitas; bandingkan medan terukur pada posisi alat dengan batas tertulis produsen untuk keadaan operasi yang relevan dan pertimbangkan gradien, orientasi, gerak, serta aksesori. Sebelum alat dibawa masuk, identifikasi model dan statusnya, periksa label serta petunjuk pemakaian, konfirmasi izin kepada penanggung jawab klinis, tetapkan rute dan zona, dan hentikan penggunaan serta amankan alat jika alarm, pembacaan, atau fungsi berubah.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: batas produsen suatu monitor adalah 3 mT, sementara hasil ukur pada lokasi yang direncanakan 2,4 mT; selisih nominal 3,0 − 2,4 = 0,6 mT, tetapi penggunaan hanya dapat dipertimbangkan setelah kondisi pengujian produsen, ketidakpastian ukur, orientasi, dan persetujuan fasilitas dipastikan. Latihan: alat berbatas 1,5 mT berada pada lokasi 1,8 mT; kunci: jangan operasikan di lokasi itu karena bacaan melampaui batas tertulis sebesar 0,3 mT.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan nilai medan yang aman untuk semua perangkat atau individu dan tidak memberi keputusan klinis. Produsen alat, tenaga klinis yang bertanggung jawab, ahli keselamatan fasilitas, serta aturan fasilitas harus menjadi rujukan keputusan akhir.</p>
+<h4>Keterkaitan</h4><p>Pemetaan medan dan penandaan batas pada subbab D menyediakan data lokasi untuk pemeriksaan kompatibilitas alat. Kendali akses, komunikasi, dan tindakan saat alarm dibahas pada subbab E.</p>
+</details>
+
+<details>
+<summary><h3>D. Prosedur Pengukuran dan Zonasi Area Terkendali Medan Magnet Statis</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menyusun langkah pemetaan medan magnet statis dan penetapan zona kendali yang dapat ditinjau ulang.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Rancang pengukuran yang dapat diulang untuk menunjukkan distribusi medan, ketidakpastian, dan batas akses yang relevan bagi pekerja, pasien, dan peralatan. [S6] bukan metode ukur atau dasar zonasi medan statis; gunakan instrumen dan pedoman yang memang mencakup frekuensi nol serta persyaratan lokal yang berlaku.</p>
+<h4>Poin bahasan</h4><p>Rencana ukur mencakup sumber, konfigurasi operasi maksimum yang wajar, jalur akses, posisi tubuh dan alat, keadaan lingkungan, serta titik pengukuran dekat batas dan lokasi kerja. Zonasi harus mempertimbangkan batas paparan yang berlaku, larangan benda feromagnetik, kebutuhan alat medis, rute evakuasi, ketidakpastian, perubahan konfigurasi, dan tata cara mengendalikan akses; warna atau nama zona harus dijelaskan melalui legenda tertulis.</p>
+<h4>Definisi &amp; notasi</h4><p>Peta medan adalah catatan nilai B pada titik berkoordinat dan keadaan sumber yang ditentukan; zona terkendali adalah area yang akses atau kegiatannya dibatasi melalui aturan yang dinyatakan. Ketidakpastian pengukuran mencakup instrumen, orientasi, posisi, resolusi, kalibrasi, dan variasi sumber, sehingga hasil dilaporkan bersama rentang ukur dan kondisi akuisisi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan alat ukur medan statis yang rentang dan resolusinya sesuai, periksa kalibrasi, pilih kisi ukur yang rapat di sekitar gradien besar dan batas akses, lalu rekam komponen sumbu atau besar resultan sesuai metode alat; ulangi pada kondisi sumber yang terdokumentasi. Tandai titik, tinggi sensor, jarak, orientasi, waktu, arus atau keadaan sumber, hasil, ketidakpastian, dan operator; tetapkan batas zona dari kriteria yang berlaku dengan margin yang dibenarkan, lalu pasang rambu, kendali akses, dan jadwal verifikasi setelah perubahan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pada kisi dengan titik x = 0,5 m, 1,0 m, dan 1,5 m, bacaan masing-masing 8,0 mT, 3,0 mT, dan 1,0 mT; perubahan rata-rata antara titik pertama dan kedua adalah (8,0 − 3,0) / 0,5 = 10 mT/m, sehingga kisi tambahan layak dipertimbangkan di bagian dengan perubahan cepat. Latihan: alat beresolusi 0,1 mT menunjukkan 2,3 mT; nyatakan bacaan dalam tesla; kunci: 0,0023 T.</p>
+<h4>Batas Cakupan</h4><p>Contoh kisi dan gradien hanya latihan hitung, bukan rekomendasi jarak aman atau kerapatan kisi universal. Penetapan zona formal memerlukan kriteria paparan yang berlaku, instrumen tervalidasi, kompetensi pengukur, serta persetujuan penanggung jawab keselamatan.</p>
+<h4>Keterkaitan</h4><p>Hasil peta menjadi dasar pengendalian alat medis pada subbab C dan pengaturan kerja pada subbab E. Perubahan sumber, tata letak, atau proses dapat mengubah peta sehingga pengukuran perlu ditinjau ulang.</p>
+</details>
+
+<details>
+<summary><h3>E. Kendali Teknis dan Administratif pada Pekerjaan Tekanan Udara Berbeda</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini merangkum hierarki kendali, perizinan, kesiapsiagaan, dan verifikasi untuk pekerjaan dengan perbedaan tekanan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Terapkan pengendalian yang mengurangi peluang pelepasan tekanan, paparan berbahaya, kegagalan komunikasi, dan keterlambatan penyelamatan. [S1] memuat ketentuan higiene kerja seperti kebisingan, getaran, iklim kerja, dan pencahayaan menurut keterangan yang diberikan, tetapi tidak menetapkan batas tekanan; pengendalian tekanan wajib mengikuti standar khusus dan aturan yurisdiksi.</p>
+<h4>Poin bahasan</h4><p>Utamakan penghapusan kebutuhan paparan atau pengurangan tekanan proses, disusul isolasi, rekayasa sistem, pengendalian administratif, dan alat pelindung yang sesuai; kendali harus mempertimbangkan kegagalan tunggal yang dapat menimbulkan bahaya berat. Masukkan izin kerja, penilaian risiko, kompetensi, pemantauan, pemeriksaan komunikasi, penguncian dan pelabelan sumber energi, pengendalian akses, rencana penyelamatan, kesiapsiagaan medis, pencatatan, serta pengarahan sebelum dan sesudah tugas.</p>
+<h4>Definisi &amp; notasi</h4><p>Isolasi adalah pemisahan fisik atau fungsional sumber tekanan dan energi dari ruang kerja; pelepasan tekanan adalah verifikasi bahwa energi tersimpan telah dikurangi secara aman sesuai prosedur. Izin kerja merupakan otorisasi terdokumentasi dengan ruang lingkup, bahaya, kendali, penanggung jawab, masa berlaku, dan syarat penghentian yang jelas.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan daftar periksa berurutan: identifikasi sistem dan batas tekanan; kaji perubahan tekanan, atmosfer, akses, serta konsekuensi kegagalan; isolasi dan verifikasi energi; uji alarm, komunikasi, dan alat ukur; pastikan personel kompeten, pengawas, pendamping, dan tim penyelamat tersedia; lalu otorisasi kerja. Hentikan pekerjaan bila tekanan atau komposisi gas menyimpang, alarm gagal, komunikasi terputus, kondisi medis berubah, atau kendali utama tidak tersedia; lakukan pemulihan terkendali, dokumentasikan kejadian, dan tinjau ulang risiko sebelum memulai kembali.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: rencana inspeksi memerlukan 6 jam paparan, tetapi pemeriksaan kesiapan tim penyelamat menunjukkan waktu tanggap 12 menit sementara prosedur setempat mensyaratkan kesiapan dalam 8 menit; selisih 12 − 8 = 4 menit, sehingga izin tidak diterbitkan sampai kesenjangan diperbaiki dan diverifikasi. Latihan: daftar periksa memiliki 18 butir dan 3 belum terverifikasi; berapa butir yang sudah terverifikasi; kunci: 15 butir.</p>
+<h4>Batas Cakupan</h4><p>Daftar ini adalah kerangka pengelolaan, bukan instruksi teknis untuk melakukan kompresi, dekompresi, masuk ruang bertekanan, atau penyelamatan. Prosedur rinci harus disahkan oleh personel kompeten sesuai peraturan, desain fasilitas, dan kondisi medis serta operasional yang relevan.</p>
+<h4>Keterkaitan</h4><p>Subbab A menyediakan identifikasi kondisi tekanan, sedangkan subbab B dan D memberi cara mengenali serta mengendalikan bahaya medan magnet di area kerja. Subbab C menambahkan pemeriksaan kompatibilitas alat medis ketika pekerjaan berlangsung di dekat magnet kuat.</p>
+</details>
+</details>
+
+<details>
+<summary><h2>Bab 14: Strategi Pemantauan dan Pengambilan Sampel Faktor Fisik</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas perencanaan survei, pengukuran, mutu data, dan jadwal pengujian faktor fisik di tempat kerja. Penilaian kepatuhan harus merujuk pada ketentuan dan metode yang berlaku untuk faktor, sektor, serta kondisi kerja yang dinilai.</p>
+
+<details>
+<summary><h3>A. Perumusan Similar Exposure Group untuk Efisiensi Survei Lingkungan Kerja</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini memandu pengelompokan pekerja berdasarkan kesamaan paparan agar survei terarah dan hasilnya dapat ditafsirkan secara tepat.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Jelaskan cara membentuk kelompok paparan sejenis atau Similar Exposure Group (SEG), memilih pekerja dan kondisi yang mewakili kelompok, serta menetapkan kapan pengelompokan perlu ditinjau ulang. Perencanaan mempertimbangkan faktor fisik dan ketentuan yang relevan, termasuk Permenaker RI No. 5/2018 [S1] dan metode khusus faktor terkait.</p>
+<h4>Poin bahasan</h4><p>Inventarisasi pekerjaan, tugas, durasi, lokasi, peralatan, bahan atau sumber energi, pola operasi, pengendalian, dan variasi antarshift; kesamaan jabatan saja tidak cukup untuk menyatakan paparan serupa. Bedakan SEG menurut faktor, misalnya kebisingan, getaran, iklim kerja, pencahayaan, atau medan elektromagnetik, lalu catat alasan penggabungan dan pengecualiannya.</p>
+<h4>Definisi &amp; notasi</h4><p>SEG adalah kelompok pekerja yang diperkirakan mengalami pola paparan sejenis berdasarkan tugas dan kondisi kerja, bukan pernyataan bahwa nilai paparan setiap orang identik. Gunakan N untuk jumlah anggota kelompok, n untuk jumlah sampel yang direncanakan, dan indeks i untuk pekerja atau pengukuran.</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun daftar tugas dan sumber paparan, amati satu siklus kerja yang relevan, lalu kelompokkan pekerja hanya jika sumber, jalur, durasi, dan pengendaliannya cukup sebanding. Pilih sampel yang mencakup variasi tugas, shift, lokasi, dan kondisi operasi; dokumentasikan alasan pemilihan, hasil awal, perubahan proses, serta kriteria penambahan atau pemisahan SEG.</p>
+<h4>Contoh &amp; latihan</h4><p>Di bengkel terdapat 12 operator pada satu proses pemotongan dengan mesin dan pola tugas sebanding; perencanaan memilih 4 pekerja untuk pengukuran awal, setara 4/12 = 33,3% anggota SEG, lalu meninjau kebutuhan sampel lanjutan dari variasi hasil dan kondisi kerja. Latihan: 8 pekerja memakai mesin berbeda dan hanya 3 melakukan tugas yang sama; berapa anggota kandidat SEG awal? Kunci: 3, dengan verifikasi kesamaan kondisi paparan.</p>
+<h4>Batas Cakupan</h4><p>Pengelompokan SEG tidak menggantikan pengukuran yang diwajibkan, penilaian risiko individu, atau pemeriksaan kesehatan. Jangan menyatukan kelompok hanya untuk mengurangi jumlah sampel jika perbedaan tugas atau pengendalian dapat mengubah paparan.</p>
+<h4>Keterkaitan</h4><p>Hasil perumusan SEG menjadi dasar pemilihan titik atau pekerja pada subbab B serta penetapan durasi dan cakupan pengambilan sampel pada subbab C. Perubahan proses dan hasil evaluasi mutu pada subbab D menjadi alasan untuk memperbarui SEG dan jadwal pengujian pada subbab E.</p>
+</details>
+
+<details>
+<summary><h3>B. Penentuan Titik Pengukuran Area versus Pengukuran Personal</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membedakan pengukuran yang menggambarkan kondisi lokasi dari pengukuran yang mengikuti paparan pekerja.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Uraikan pemilihan metode dan titik ukur menurut tujuan penilaian, pola gerak pekerja, sumber, serta faktor fisik yang diperiksa. Untuk acuan kebisingan, jelaskan hubungan ketentuan Indonesia [S1] dengan nilai pembanding OSHA 29 CFR 1910.95 [S2] tanpa menyamakan batasnya.</p>
+<h4>Poin bahasan</h4><p>Pengukuran area menggambarkan kondisi pada lokasi dan waktu tertentu, berguna untuk pemetaan, identifikasi sumber, dan evaluasi pengendalian; hasilnya dapat kurang mewakili paparan pekerja yang berpindah. Pengukuran personal mengikuti pekerja atau dipasang pada posisi yang ditentukan metode, sehingga lebih sesuai untuk paparan sepanjang tugas, tetapi memerlukan pemilihan pekerja dan pemeriksaan pemasangan alat yang cermat.</p>
+<h4>Definisi &amp; notasi</h4><p>Titik ukur area adalah lokasi yang ditetapkan untuk merekam besaran faktor fisik; sampel personal adalah pengukuran yang dikaitkan dengan pekerja dan periode kerjanya. Untuk kebisingan, dBA menyatakan tingkat tekanan suara berbobot A, sedangkan TWA adalah rerata berbobot waktu menurut kriteria dan periode acuan yang dinyatakan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tetapkan tujuan terlebih dahulu, petakan sumber dan posisi pekerja, kemudian pilih area, personal, atau kombinasi sesuai metode ukur dan pertanyaan penilaian. Permenaker RI No. 5/2018 menetapkan NAB kebisingan 85 dBA untuk 8 jam dengan exchange rate 3 dB, sedangkan OSHA menetapkan PEL 90 dBA untuk 8 jam, action level 85 dBA, dan exchange rate 5 dB; laporkan kriteria yang dipakai dan jangan mengonversi hasil tanpa dasar metode.</p>
+<h4>Contoh &amp; latihan</h4><p>Operator berpindah 2 jam di dekat mesin 92 dBA dan 6 jam di area 82 dBA; satu pembacaan area di sisi mesin tidak mewakili seluruh shift, sehingga dosimeter personal lebih sesuai untuk menilai paparan shift menurut kriteria yang dinyatakan. Latihan: untuk pemetaan kebisingan tetap di tiga stasiun, pilih metode awal. Kunci: pengukuran area pada tiga lokasi, dilengkapi pengukuran personal bila diperlukan untuk paparan pekerja sepanjang shift.</p>
+<h4>Batas Cakupan</h4><p>Angka batas dan metode pembobotan berbeda antarstandar, sehingga hasil harus dibandingkan dengan acuan hukum atau teknis yang dinyatakan secara eksplisit. Pemilihan titik ukur tidak dengan sendirinya membuktikan kepatuhan atau menentukan dampak kesehatan.</p>
+<h4>Keterkaitan</h4><p>Informasi tugas dan variasi dalam SEG pada subbab A menentukan apakah titik area cukup atau pengukuran personal diperlukan. Periode pengukuran dibahas pada subbab C, sedangkan ketertelusuran alat, hasil tidak sah, dan kriteria penerimaan dibahas pada subbab D.</p>
+</details>
+
+<details>
+<summary><h3>C. Strategi Durasi Pengambilan Sampel Representatif Satu Shift Kerja</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menyusun durasi dan waktu pengambilan sampel agar pengukuran mencakup variasi yang relevan selama shift.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Jelaskan cara merencanakan cakupan waktu, tugas, jeda, dan kondisi operasi agar hasil satu shift dapat ditafsirkan sebagai representatif terhadap kondisi yang dicatat. Kaitkan strategi dengan acuan faktor fisik, seperti NAB kebisingan 85 dBA selama 8 jam [S1], tanpa menganggap satu hasil otomatis mewakili shift lain.</p>
+<h4>Poin bahasan</h4><p>Catat lama shift, tugas rutin dan tidak rutin, jeda, perubahan beban kerja, pergantian alat, serta periode dengan potensi paparan tertinggi. Pengukuran sepanjang shift diprioritaskan bila metode dan alat memungkinkan; sampel sebagian shift perlu mencakup tugas utama dan variasi yang dapat memengaruhi paparan, dengan alasan pemilihan periode didokumentasikan.</p>
+<h4>Definisi &amp; notasi</h4><p>T adalah durasi acuan, t<sub>i</sub> adalah waktu untuk tugas ke-i, dan C<sub>i</sub> adalah tingkat atau konsentrasi terukur yang relevan menurut faktor dan metode. Nilai gabungan hanya dihitung dengan rumus yang sesuai untuk faktor tersebut, bukan dengan merata-ratakan sembarang angka atau satuan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Petakan shift menjadi segmen tugas, tentukan periode ukur yang mencakup variasi representatif, dan rekam waktu mulai, waktu selesai, tugas, kondisi proses, serta gangguan alat. Untuk paparan dengan tingkat yang dapat dijumlahkan sebagai dosis menurut kriteria yang dipilih, hitung kontribusi tiap segmen sesuai metode; untuk faktor lain, gunakan metrik dan prosedur khususnya, seperti WBGT untuk tekanan panas atau r.m.s. terboboti untuk getaran.</p>
+<h4>Contoh &amp; latihan</h4><p>Shift 8 jam terdiri atas 2 jam tugas A dan 6 jam tugas B; bila survei hanya merekam 2 jam tugas A, data tidak mencakup 75% waktu shift dan tidak dapat dianggap mewakili shift tanpa dasar tambahan. Latihan: dalam shift 8 jam, dua tugas berurutan berlangsung 3 jam dan 5 jam; berapa fraksi waktu yang dicakup pengukuran 5 jam terakhir? Kunci: 5/8 = 62,5%.</p>
+<h4>Batas Cakupan</h4><p>Contoh durasi tidak menetapkan durasi minimum universal untuk semua faktor fisik, instrumen, atau metode. Periode ukur harus mengikuti ketentuan yang berlaku, kemampuan alat, dan perubahan paparan selama kerja.</p>
+<h4>Keterkaitan</h4><p>SEG pada subbab A dan pemilihan area atau personal pada subbab B menentukan siapa atau lokasi mana yang diukur sepanjang shift. Kecukupan durasi, kelengkapan catatan, dan gangguan pengukuran diperiksa bersama kriteria mutu pada subbab D.</p>
+</details>
+
+<details>
+<summary><h3>D. Penanganan Ketidakpastian Pengukuran dan Kriteria Keberterimaan Data</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjelaskan sumber ketidakpastian, pemeriksaan mutu, dan keputusan menerima, mengulang, atau memberi batasan pada data.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Susun cara menilai kelayakan data berdasarkan kalibrasi, prosedur, kondisi ukur, kelengkapan rekaman, dan ketidakpastian yang dinyatakan. Pemilihan metrik wajib konsisten dengan standar faktor terkait, termasuk ISO 7243:2017 untuk WBGT [S3], ISO 5349-1:2001 untuk getaran lengan-tangan [S4], ISO 2631-1:1997 untuk getaran seluruh tubuh [S5], dan ICNIRP 2020 untuk rentang EMF yang dibahas [S6].</p>
+<h4>Poin bahasan</h4><p>Telusuri ketidakpastian dari alat, kalibrasi, pemasangan, orientasi sensor, posisi, waktu, kondisi proses, resolusi, dan variasi paparan; simpan bukti pemeriksaan sebelum dan sesudah pengukuran sesuai prosedur. Tetapkan kriteria penerimaan sebelum survei, termasuk rentang operasi alat, kelengkapan log, penyimpangan prosedur, hasil pemeriksaan fungsi, dan aturan pengulangan yang dapat diaudit.</p>
+<h4>Definisi &amp; notasi</h4><p>Ketidakpastian pengukuran menggambarkan rentang keraguan yang melekat pada hasil ukur, sedangkan keberterimaan data adalah keputusan mutu berdasarkan kriteria terdokumentasi. WBGT adalah indeks suhu bola basah dan bola hitam; a<sub>hv</sub> adalah besaran getaran triaksial lengan-tangan, A(8) adalah paparan harian ternormalisasi 8 jam, dan r.m.s. adalah akar kuadrat rerata kuadrat sinyal.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan anggaran ketidakpastian dan aturan keputusan yang sesuai metode; jangan mengurangi atau menambah ketidakpastian pada hasil secara sewenang-wenang. Pada iklim kerja, dokumentasikan WBGT dan koreksi pakaian bila metode mensyaratkan, dengan ISO 7243:2017 mencantumkan WBGT<sub>eff</sub> = WBGT + CAV, pakaian standar I<sub>cl</sub> = 0,6 clo, dan i<sub>m</sub> = 0,38; untuk getaran lengan-tangan, rekam sumbu triaksial dan frekuensi 8-1000 Hz sesuai ISO 5349-1:2001.</p>
+<h4>Contoh &amp; latihan</h4><p>Hasil A(8) sebesar 2,3 m/s² dibandingkan dengan EAV 2,5 m/s² dalam ISO 5349-1:2001 memiliki selisih 0,2 m/s²; bila ketidakpastian diperluas yang dilaporkan 0,3 m/s², rentang hasil 2,0-2,6 m/s² melintasi EAV sehingga keputusan perlu mempertimbangkan aturan keputusan dan mutu data, bukan hanya nilai tengah. Latihan: hasil A(8) 2,0 m/s² dengan ketidakpastian 0,2 m/s² menghasilkan rentang berapa? Kunci: 1,8-2,2 m/s².</p>
+<h4>Batas Cakupan</h4><p>Nilai EAV 2,5 m/s² dan ELV 5,0 m/s² untuk getaran lengan-tangan merupakan nilai acuan ISO 5349-1:2001, bukan pengganti evaluasi sesuai ketentuan hukum setempat [S4]. Acuan ISO 2631-1:1997 membahas getaran seluruh tubuh 0,5-80 Hz untuk kesehatan dan kenyamanan serta 0,1-0,5 Hz untuk mabuk gerak; hasilnya memakai r.m.s. terboboti frekuensi dan tidak dapat dipertukarkan dengan A(8) getaran lengan-tangan [S5].</p>
+<h4>Keterkaitan</h4><p>Strategi pengambilan sampel dari subbab B dan C menentukan sumber variasi serta kelengkapan data yang perlu diperiksa. Data yang tidak memenuhi kriteria harus memicu dokumentasi pembatasan atau pengukuran ulang dan dapat mengubah prioritas jadwal tahunan pada subbab E.</p>
+</details>
+
+<details>
+<summary><h3>E. Jadwal Pengujian Internal dan Eksternal Tahunan sesuai Permenaker 5/2018</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini merancang kalender pengujian dan pengendalian dokumen tahunan dengan membedakan pemantauan internal dari pengujian eksternal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Jelaskan penyusunan jadwal tahunan berbasis risiko, perubahan kondisi kerja, persyaratan pemantauan, dan tindak lanjut hasil pengukuran. Permenaker RI No. 5/2018 menjadi acuan pengujian faktor fisik yang relevan, termasuk uji eksternal minimal setahun sekali sebagaimana dirangkum dalam rujukan [S1].</p>
+<h4>Poin bahasan</h4><p>Kalender internal dapat mencakup pemeriksaan rutin kondisi kerja, pemeriksaan fungsi dan kalibrasi alat sesuai persyaratan, evaluasi perubahan proses, peninjauan hasil terdahulu, serta pemantauan setelah tindakan pengendalian. Jadwalkan pengujian eksternal sekurang-kurangnya sekali dalam setahun sesuai rujukan [S1], tentukan ruang lingkup faktor dan lokasi berdasarkan risiko, dan catat penanggung jawab, penyedia jasa, tenggat, serta tindak lanjut.</p>
+<h4>Definisi &amp; notasi</h4><p>Pengujian internal adalah kegiatan pemantauan atau pemeriksaan yang dikelola organisasi sesuai kompetensi, metode, dan kewenangannya; pengujian eksternal dilakukan melalui pihak luar yang memenuhi persyaratan yang berlaku. Kalender tahunan adalah rencana terdokumentasi yang menetapkan waktu, cakupan, penanggung jawab, keluaran, dan mekanisme eskalasi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun daftar faktor dan lokasi, petakan SEG, telaah hasil sebelumnya dan perubahan, tetapkan pengujian internal berkala serta jadwal eksternal tahunan, lalu verifikasi pelaksanaan dan penutupan tindakan korektif. Untuk setiap kegiatan, simpan metode, identitas alat, status kalibrasi, kondisi ukur, laporan, keputusan terhadap acuan, dan alasan penjadwalan ulang; jangan menyamakan pemeriksaan internal dengan pengujian eksternal yang disyaratkan.</p>
+<h4>Contoh &amp; latihan</h4><p>Organisasi menjadwalkan pemantauan internal pada Maret dan September serta pengujian eksternal pada Oktober; interval antarhasil eksternal tahunan berikutnya tidak boleh melampaui kebutuhan minimal setahun sekali yang dirujuk, sehingga tanggal pengujian selanjutnya perlu ditetapkan paling lambat sebelum lewat satu tahun dari Oktober. Latihan: jika pengujian eksternal dilakukan 15 Mei tahun ini, tanggal kalender batas satu tahun berikutnya adalah kapan? Kunci: 15 Mei tahun berikutnya, dengan mempertimbangkan persyaratan jadwal yang berlaku.</p>
+<h4>Batas Cakupan</h4><p>Jadwal contoh bukan penetapan frekuensi hukum untuk setiap faktor atau keadaan kerja; kewajiban yang lebih spesifik harus diperiksa pada naskah peraturan dan ketentuan pelaksana yang berlaku. Pemantauan tambahan dapat diperlukan setelah perubahan proses, hasil yang mendekati atau melampaui acuan, atau tindakan pengendalian.</p>
+<h4>Keterkaitan</h4><p>Prioritas tahunan menggunakan SEG dari subbab A, pilihan metode dari subbab B, cakupan waktu dari subbab C, serta status mutu dan ketidakpastian dari subbab D. Hasil pengujian menjadi masukan untuk tindakan pengendalian, pembaruan penilaian risiko, dan perencanaan kalender berikutnya.</p>
+</details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Mekanisme di balik pemantauan dan pengambilan sampel</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui besaran penentu dan hubungan dasar pemantauan dan pengambilan sampel; Mekanisme pemantauan dan pengambilan sampel langkah demi langkah; Bukti, data, dan contoh pendukung pemantauan dan pengambilan sampel; Penerapan pemantauan dan pengambilan sampel pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik pemantauan dan pengambilan sampel sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar pemantauan dan pengambilan sampel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemantauan dan pengambilan sampel secara tepat dalam rangkaian mekanisme di balik pemantauan dan pengambilan sampel. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemantauan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam mekanisme di balik pemantauan dan pengambilan sampel</li>
-    <li>Pokok hubungan dasar pemantauan pada subbab ini</li>
-    <li>Pokok pengambilan sampel pada subbab ini</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; kerangka kerja terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemantauan dan pengambilan sampel dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — NAB kebisingan 85 dBA untuk 8 jam kerja. Istilah penyusunnya — pemantauan; pengambilan sampel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik pemantauan dan pengambilan sampel. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemantauan dan pengambilan sampel bertumpu pada pakem kelompok ini: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemantauan dan pengambilan sampel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik pemantauan dan pengambilan sampel diambil kasus yang memuat pemantauan, lalu pemantauan dan pengambilan sampel dikerjakan mengikuti pakem hierarki pengendalian: eliminasi sampai APD terakhir sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemantauan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemantauan dan pengambilan sampel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik pemantauan dan pengambilan sampel. Ruang subbab berikutnya ("Mekanisme pemantauan dan pengambilan sampel langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pemantauan dan pengambilan sampel meletakkan bekal bagi seluruh rangkaian mekanisme di balik pemantauan dan pengambilan sampel. Ke depan, hasilnya diteruskan ke "Mekanisme pemantauan dan pengambilan sampel langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan mekanisme di balik pemantauan dan pengambilan sampel dengan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pemantauan dan pengambilan sampel, kekeliruan khas pembaca adalah tertukar antara pemantauan dan pengambilan sampel, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme pemantauan dan pengambilan sampel langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemantauan dan pengambilan sampel secara tepat dalam rangkaian mekanisme di balik pemantauan dan pengambilan sampel. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemantauan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme pemantauan dalam mekanisme di balik pemantauan dan pengambilan sampel</li>
-    <li>Pokok pengambilan sampel langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; dimensi hitung terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemantauan dan pengambilan sampel dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — antropometri memakai persentil 5-95 populasi pekerja. Pembaca dikenalkan pada kosakata pokoknya — pemantauan; pengambilan sampel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik pemantauan dan pengambilan sampel, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemantauan dan pengambilan sampel bertumpu pada pakem kelompok ini: hierarki pengendalian: eliminasi sampai APD terakhir. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemantauan dan pengambilan sampel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik pemantauan dan pengambilan sampel diambil kasus yang memuat pemantauan, lalu pemantauan dan pengambilan sampel dikerjakan mengikuti pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemantauan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemantauan dan pengambilan sampel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik pemantauan dan pengambilan sampel dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar pemantauan dan pengambilan sampel") dan subbab berikutnya ("Bukti, data, dan contoh pendukung pemantauan dan pengambilan sampel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar pemantauan dan pengambilan sampel" sebagai bekal masuk; tanpa bekal itu, pemantauan dan pengambilan sampel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung pemantauan dan pengambilan sampel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan mekanisme di balik pemantauan dan pengambilan sampel dengan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pemantauan dan pengambilan sampel, kekeliruan khas pembaca adalah tertukar antara pemantauan dan pengambilan sampel, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung pemantauan dan pengambilan sampel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemantauan dan pengambilan sampel secara tepat dalam rangkaian mekanisme di balik pemantauan dan pengambilan sampel. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemantauan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam mekanisme di balik pemantauan dan pengambilan sampel</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung pemantauan pada subbab ini</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; dimensi hitung terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemantauan dan pengambilan sampel, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Unsur istilah yang menyusunnya (pemantauan; pengambilan sampel) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik pemantauan dan pengambilan sampel umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemantauan dan pengambilan sampel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemantauan dan pengambilan sampel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik pemantauan dan pengambilan sampel yang memuat pemantauan: diketahui dan ditanyakan ditulis lebih dulu, pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi diterapkan pada pemantauan dan pengambilan sampel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemantauan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemantauan dan pengambilan sampel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik pemantauan dan pengambilan sampel. Ruang subbab sebelumnya ("Mekanisme pemantauan dan pengambilan sampel langkah demi langkah") dan subbab berikutnya ("Penerapan pemantauan dan pengambilan sampel pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pemantauan dan pengambilan sampel langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pemantauan dan pengambilan sampel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan pemantauan dan pengambilan sampel pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem NAB kebisingan 85 dBA untuk 8 jam kerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan pemantauan dan pengambilan sampel pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemantauan dan pengambilan sampel secara tepat dalam rangkaian mekanisme di balik pemantauan dan pengambilan sampel. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemantauan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan pemantauan dalam mekanisme di balik pemantauan dan pengambilan sampel</li>
-    <li>Pokok pengambilan sampel pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dimensi hitung terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemantauan dan pengambilan sampel, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: penyakit akibat kerja dari pajanan berulang. Pembaca dikenalkan pada kosakata pokoknya — pemantauan; pengambilan sampel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik pemantauan dan pengambilan sampel, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: hierarki pengendalian: eliminasi sampai APD terakhir. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemantauan dan pengambilan sampel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemantauan dan pengambilan sampel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik pemantauan dan pengambilan sampel yang memuat pemantauan: diketahui dan ditanyakan ditulis lebih dulu, pakem NAB kebisingan 85 dBA untuk 8 jam kerja diterapkan pada pemantauan dan pengambilan sampel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemantauan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemantauan dan pengambilan sampel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik pemantauan dan pengambilan sampel. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung pemantauan dan pengambilan sampel") dan subbab berikutnya ("Batas keabsahan dan kegagalan model pemantauan dan pengambilan sampel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung pemantauan dan pengambilan sampel" sebagai bekal masuk; tanpa bekal itu, pemantauan dan pengambilan sampel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model pemantauan dan pengambilan sampel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pemantauan dan pengambilan sampel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hierarki pengendalian: eliminasi sampai APD terakhir); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model pemantauan dan pengambilan sampel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemantauan dan pengambilan sampel secara tepat dalam rangkaian mekanisme di balik pemantauan dan pengambilan sampel. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemantauan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam mekanisme di balik pemantauan dan pengambilan sampel</li>
-    <li>Pokok kegagalan model pemantauan pada subbab ini</li>
-    <li>Pokok pengambilan sampel pada subbab ini</li>
-    <li>Kerangka: hierarki pengendalian: eliminasi sampai APD terakhir; dimensi hitung terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemantauan dan pengambilan sampel dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — penyakit akibat kerja dari pajanan berulang. Pembaca dikenalkan pada kosakata pokoknya — pemantauan; pengambilan sampel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik pemantauan dan pengambilan sampel, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemantauan dan pengambilan sampel bertumpu pada pakem kelompok ini: NAB kebisingan 85 dBA untuk 8 jam kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemantauan dan pengambilan sampel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik pemantauan dan pengambilan sampel diambil kasus yang memuat pemantauan, lalu pemantauan dan pengambilan sampel dikerjakan mengikuti pakem hierarki pengendalian: eliminasi sampai APD terakhir sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemantauan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemantauan dan pengambilan sampel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik pemantauan dan pengambilan sampel. Ruang subbab sebelumnya ("Penerapan pemantauan dan pengambilan sampel pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pemantauan dan pengambilan sampel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan pemantauan dan pengambilan sampel pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, pemantauan dan pengambilan sampel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pemantauan dan pengambilan sampel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan mekanisme di balik pemantauan dan pengambilan sampel dengan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang pemantauan dan pengambilan sampel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemantauan dan pengambilan sampel secara tepat dalam rangkaian mekanisme di balik pemantauan dan pengambilan sampel. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemantauan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang pemantauan dalam mekanisme di balik pemantauan dan pengambilan sampel</li>
-    <li>Pokok pengambilan sampel pada subbab ini</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; kerangka kerja terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemantauan dan pengambilan sampel dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — NAB kebisingan 85 dBA untuk 8 jam kerja. Istilah penyusunnya — pemantauan; pengambilan sampel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik pemantauan dan pengambilan sampel. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemantauan dan pengambilan sampel bertumpu pada pakem kelompok ini: penyakit akibat kerja dari pajanan berulang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemantauan dan pengambilan sampel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik pemantauan dan pengambilan sampel diambil kasus yang memuat pemantauan, lalu pemantauan dan pengambilan sampel dikerjakan mengikuti pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemantauan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemantauan dan pengambilan sampel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik pemantauan dan pengambilan sampel dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model pemantauan dan pengambilan sampel") dan subbab berikutnya ("Sintesis sementara mengenai pemantauan dan pengambilan sampel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model pemantauan dan pengambilan sampel" sebagai bekal masuk; tanpa bekal itu, pemantauan dan pengambilan sampel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai pemantauan dan pengambilan sampel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan mekanisme di balik pemantauan dan pengambilan sampel dengan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai pemantauan dan pengambilan sampel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemantauan dan pengambilan sampel secara tepat dalam rangkaian mekanisme di balik pemantauan dan pengambilan sampel. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemantauan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai pemantauan dalam mekanisme di balik pemantauan dan pengambilan sampel</li>
-    <li>Pokok pengambilan sampel pada subbab ini</li>
-    <li>Kerangka: SMK3 menurut PP 50/2012 untuk perusahaan berisiko; kerangka kerja terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemantauan dan pengambilan sampel, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: hierarki pengendalian: eliminasi sampai APD terakhir. Unsur istilah yang menyusunnya (pemantauan; pengambilan sampel) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik pemantauan dan pengambilan sampel umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemantauan dan pengambilan sampel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemantauan dan pengambilan sampel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik pemantauan dan pengambilan sampel yang memuat pemantauan: diketahui dan ditanyakan ditulis lebih dulu, pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko diterapkan pada pemantauan dan pengambilan sampel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemantauan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemantauan dan pengambilan sampel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik pemantauan dan pengambilan sampel. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang pemantauan dan pengambilan sampel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang pemantauan dan pengambilan sampel" sebagai bekal masuk; tanpa bekal itu, pemantauan dan pengambilan sampel kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik pemantauan dan pengambilan sampel untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<summary><h2>Bab 15: Analisis Statistik dan Pelaporan Hasil Pengukuran</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pengolahan statistik, penilaian kepatuhan, visualisasi, dan pelaporan hasil pengukuran lingkungan kerja. Nilai ambang, metode ukur, serta persyaratan hukum harus diverifikasi terhadap ketentuan resmi yang berlaku dan kondisi pengukuran.</p>
+
+<details>
+<summary><h3>A. Uji Normalitas dan Transformasi Log-Normal Data Paparan Industri</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini memandu pemeriksaan bentuk sebaran data paparan dan pemilihan transformasi yang tepat sebelum analisis statistik.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Penulis menjelaskan cara memeriksa kesesuaian data paparan dengan sebaran normal atau log-normal, termasuk keterbatasan uji statistik pada jumlah sampel kecil. Pengukuran kebisingan, getaran, iklim kerja, pencahayaan, dan faktor lain harus ditafsirkan dengan memperhatikan metode serta konteks pengukuran yang diatur dalam [S1].</p>
+<h4>Poin bahasan</h4><p>Bahas pemeriksaan data mentah, pencilan, data tersensor, keseragaman kelompok pajanan, histogram, plot probabilitas normal, plot probabilitas log-normal, serta uji Shapiro-Wilk pada data asli dan logaritmanya. Terangkan bahwa uji normalitas tidak membuktikan bentuk sebaran secara mutlak, nilai p dipengaruhi ukuran sampel, dan keputusan analisis perlu menggabungkan grafik, pengetahuan proses, dan rancangan pengambilan sampel.</p>
+<h4>Definisi &amp; notasi</h4><p>Sebaran normal dinyatakan untuk nilai X, sedangkan sebaran log-normal dinyatakan ketika Y = ln(X) mendekati normal dan X bernilai positif; ln adalah logaritma natural. Gunakan n untuk jumlah pengamatan, xᵢ untuk pengamatan ke-i, μ dan σ untuk rerata serta simpangan baku pada skala normal, dan p untuk nilai probabilitas uji.</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa satuan, nilai hilang, batas deteksi, dan keterwakilan kelompok sebelum uji; jangan menghapus pencilan tanpa alasan terdokumentasi. Hitung yᵢ = ln(xᵢ), tinjau grafik pada kedua skala, jalankan uji yang dipilih, lalu simpulkan bentuk sebaran dengan mempertimbangkan pola grafik dan nilai p; bila p ≤ 0,05, data tidak mendukung asumsi normal pada taraf 5 persen, tetapi hasil tersebut bukan bukti tunggal bahwa data log-normal.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk data paparan 1, 2, dan 4 mg/m³, transformasi ln menghasilkan 0,000; 0,693; dan 1,386, dengan rerata transformasi 0,693, sehingga nilai tengah geometrisnya exp(0,693) = 2,00 mg/m³. Latihan: jika pengamatan 2, 4, dan 8 mg/m³, tentukan rerata ln dan nilai tengah geometris; kunci: rerata ln = 1,386 dan nilai tengah geometris = 4,00 mg/m³.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan jumlah sampel minimum universal, metode pengukuran instrumen, ataupun perlakuan baku bagi data di bawah batas deteksi. Pembaca harus mencatat metode, batas deteksi, alasan transformasi, dan asumsi statistik agar hasil dapat ditelaah ulang.</p>
+<h4>Keterkaitan</h4><p>Hasil pemeriksaan sebaran menjadi dasar pemilihan ringkasan statistik pada Subbab B dan penilaian batas kepercayaan pada Subbab C. Kelompok paparan yang berbeda tidak boleh digabung hanya untuk memperoleh sebaran yang tampak sesuai.</p>
 </details>
 
 <details>
-<summary><h2>Bab 3: Batas keabsahan uraian tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui besaran penentu dan hubungan dasar bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV; Bukti, data, dan contoh pendukung bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV; Penerapan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada kasus nyata; Salah tafsir yang lazim mengenai bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV secara tepat dalam rangkaian batas keabsahan uraian tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok bahaya fisik di tempat kerja: kebisingan (pengukuran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam batas keabsahan uraian tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</li>
-    <li>Pokok hubungan dasar bahaya fisik di tempat kerja: kebisingan (pengukuran pada subbab ini</li>
-    <li>Pokok NAB/TLV pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; dimensi hitung terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Unsur istilah yang menyusunnya (bahaya fisik di tempat kerja: kebisingan (pengukuran; NAB/TLV) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV yang memuat bahaya fisik di tempat kerja: kebisingan (pengukuran: diketahui dan ditanyakan ditulis lebih dulu, pakem penyakit akibat kerja dari pajanan berulang diterapkan pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bahaya fisik di tempat kerja: kebisingan (pengukuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (NAB kebisingan 85 dBA untuk 8 jam kerja); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV secara tepat dalam rangkaian batas keabsahan uraian tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok bahaya fisik di tempat kerja: kebisingan (pengukuran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam batas keabsahan uraian tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung bahaya fisik di tempat kerja: kebisingan (pengukuran pada subbab ini</li>
-    <li>Kerangka: SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dimensi hitung terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: NAB kebisingan 85 dBA untuk 8 jam kerja. Pembaca dikenalkan pada kosakata pokoknya — bahaya fisik di tempat kerja: kebisingan (pengukuran; NAB/TLV — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV diringkas oleh pakem kelompok berikut: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bahaya fisik di tempat kerja: kebisingan (pengukuran dari awal sampai akhir: rumusan soal, penerapan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bahaya fisik di tempat kerja: kebisingan (pengukuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV") dan subbab berikutnya ("Penerapan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV" sebagai bekal masuk; tanpa bekal itu, bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem penyakit akibat kerja dari pajanan berulang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV secara tepat dalam rangkaian batas keabsahan uraian tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bahaya fisik di tempat kerja: kebisingan (pengukuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan bahaya fisik di tempat kerja: kebisingan (pengukuran dalam batas keabsahan uraian tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</li>
-    <li>Pokok NAB/TLV pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; kerangka kerja terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Unsur istilah yang menyusunnya (bahaya fisik di tempat kerja: kebisingan (pengukuran; NAB/TLV) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV yang memuat bahaya fisik di tempat kerja: kebisingan (pengukuran: diketahui dan ditanyakan ditulis lebih dulu, pakem penyakit akibat kerja dari pajanan berulang diterapkan pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bahaya fisik di tempat kerja: kebisingan (pengukuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV") dan subbab berikutnya ("Salah tafsir yang lazim mengenai bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV" sebagai bekal masuk; tanpa bekal itu, bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (NAB kebisingan 85 dBA untuk 8 jam kerja); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV secara tepat dalam rangkaian batas keabsahan uraian tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Pada akhir subbab, pembaca sanggup membedakan bahaya fisik di tempat kerja: kebisingan (pengukuran dari NAB/TLV dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai bahaya fisik di tempat kerja: kebisingan (pengukuran dalam batas keabsahan uraian tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</li>
-    <li>Pokok NAB/TLV pada subbab ini</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; kerangka kerja terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: NAB kebisingan 85 dBA untuk 8 jam kerja. Unsur istilah yang menyusunnya (bahaya fisik di tempat kerja: kebisingan (pengukuran; NAB/TLV) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV yang memuat bahaya fisik di tempat kerja: kebisingan (pengukuran: diketahui dan ditanyakan ditulis lebih dulu, pakem penyakit akibat kerja dari pajanan berulang diterapkan pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bahaya fisik di tempat kerja: kebisingan (pengukuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Ruang subbab sebelumnya ("Penerapan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada kasus nyata") dan subbab berikutnya ("Sintesis sementara mengenai bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV secara tepat dalam rangkaian batas keabsahan uraian tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok bahaya fisik di tempat kerja: kebisingan (pengukuran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai bahaya fisik di tempat kerja: kebisingan (pengukuran dalam batas keabsahan uraian tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</li>
-    <li>Pokok NAB/TLV pada subbab ini</li>
-    <li>Kerangka: SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dimensi hitung terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Pembaca dikenalkan pada kosakata pokoknya — bahaya fisik di tempat kerja: kebisingan (pengukuran; NAB/TLV — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV bertumpu pada pakem kelompok ini: NAB kebisingan 85 dBA untuk 8 jam kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV diambil kasus yang memuat bahaya fisik di tempat kerja: kebisingan (pengukuran, lalu bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dikerjakan mengikuti pakem penyakit akibat kerja dari pajanan berulang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bahaya fisik di tempat kerja: kebisingan (pengukuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV" sebagai bekal masuk; tanpa bekal itu, bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang radiasi non-ion". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dengan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h3>B. Perhitungan Rata-Rata Geometris, Simpangan Baku Geometris, dan Persentil ke-95</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menjabarkan ukuran ringkasan yang sesuai untuk data paparan positif dengan pola log-normal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Penulis membekali pembaca untuk menghitung rerata geometris, simpangan baku geometris, dan persentil ke-95 pada kelompok data yang layak dianalisis sebagai log-normal. Interpretasi hasil harus tetap dikaitkan dengan parameter dan ketentuan sektor terkait, termasuk NAB yang dirujuk dalam [S1].</p>
+<h4>Poin bahasan</h4><p>Uraikan alasan penggunaan transformasi logaritma, perbedaan rerata aritmetis dan geometris, serta arti simpangan baku geometris sebagai faktor multiplikatif. Jelaskan bahwa estimasi persentil dari sampel bergantung pada asumsi sebaran, ukuran sampel, dan rancangan sampling; tampilkan satuan hasil kembali pada skala asli.</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk xᵢ positif, yᵢ = ln(xᵢ), rerata log ȳ = jumlah yᵢ dibagi n, dan simpangan baku log sᵧ = akar dari jumlah (yᵢ − ȳ)² dibagi (n − 1). Rerata geometris G = exp(ȳ), simpangan baku geometris GSD = exp(sᵧ), dan persentil ke-95 model log-normal P95 = exp(ȳ + 1,645sᵧ).</p>
+<h4>Rumus &amp; prosedur</h4><p>Pastikan data positif dan kelompok pajanan sebanding, kemudian hitung log natural setiap nilai, ȳ, dan sᵧ menggunakan pembagi n − 1 untuk simpangan baku sampel. Eksponensialkan ȳ untuk memperoleh G, eksponensialkan sᵧ untuk memperoleh GSD, lalu gunakan kuantil normal baku 1,645 untuk estimasi P95; laporkan metode, jumlah sampel, satuan, dan bahwa P95 merupakan estimasi model.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk data 2, 4, dan 8 mg/m³, logaritmanya 0,693; 1,386; 2,079, sehingga ȳ = 1,386 dan sᵧ = 0,693; hasilnya G = 4,00 mg/m³, GSD = 2,00, dan P95 = exp(1,386 + 1,645 × 0,693) = 12,44 mg/m³. Latihan: untuk 1, 2, dan 4 mg/m³, tentukan G dan GSD; kunci: G = 2,00 mg/m³ dan GSD = 2,00.</p>
+<h4>Batas Cakupan</h4><p>Rumus P95 tersebut mengasumsikan sebaran log-normal dan bukan persentil empiris yang dibaca langsung dari urutan data. Rumus ini tidak menggantikan metode statistik khusus untuk sampel berulang, data tersensor, atau pengukuran yang memiliki struktur berkelompok.</p>
+<h4>Keterkaitan</h4><p>Uji pada Subbab A membantu menilai apakah ringkasan log-normal layak digunakan, sedangkan Subbab C menggunakan informasi sebaran untuk evaluasi berbasis batas kepercayaan. Peta pada Subbab D dan laporan pada Subbab E perlu memuat ukuran yang sama secara konsisten.</p>
 </details>
 
 <details>
-<summary><h2>Bab 4: Salah tafsir yang lazim tentang radiasi non-ion</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui pengertian radiasi non-ion dan kedudukannya dalam bab ini; Mekanisme radiasi non-ion langkah demi langkah; Bukti, data, dan contoh pendukung radiasi non-ion; Pertanyaan terbuka terkait radiasi non-ion. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang radiasi non-ion sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian radiasi non-ion dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan radiasi non-ion secara tepat dalam rangkaian salah tafsir yang lazim tentang radiasi non-ion. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai radiasi non-ion — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian radiasi non-ion dalam salah tafsir yang lazim tentang radiasi non-ion</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; kerangka kerja terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: radiasi non-ion dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — NAB kebisingan 85 dBA untuk 8 jam kerja. Unsur istilah yang menyusunnya (radiasi non-ion) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang radiasi non-ion umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada radiasi non-ion bertumpu pada pakem kelompok ini: hierarki pengendalian: eliminasi sampai APD terakhir. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal radiasi non-ion dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang radiasi non-ion diambil kasus yang memuat radiasi non-ion, lalu radiasi non-ion dikerjakan mengikuti pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data radiasi non-ion dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga radiasi non-ion harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang radiasi non-ion dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme radiasi non-ion langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, radiasi non-ion meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang radiasi non-ion. Ke depan, hasilnya diteruskan ke "Mekanisme radiasi non-ion langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang radiasi non-ion dengan pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme radiasi non-ion langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan radiasi non-ion secara tepat dalam rangkaian salah tafsir yang lazim tentang radiasi non-ion. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai radiasi non-ion — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme radiasi non-ion langkah demi langkah dalam salah tafsir yang lazim tentang radiasi non-ion</li>
-    <li>Kerangka: hierarki pengendalian: eliminasi sampai APD terakhir; dimensi hitung terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah radiasi non-ion, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: antropometri memakai persentil 5-95 populasi pekerja. Pembaca dikenalkan pada kosakata pokoknya — radiasi non-ion — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang radiasi non-ion, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: hierarki pengendalian: eliminasi sampai APD terakhir. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks radiasi non-ion.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada radiasi non-ion, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang radiasi non-ion yang memuat radiasi non-ion: diketahui dan ditanyakan ditulis lebih dulu, pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi diterapkan pada radiasi non-ion baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada radiasi non-ion diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada radiasi non-ion, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang radiasi non-ion dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian radiasi non-ion dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung radiasi non-ion") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian radiasi non-ion dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, radiasi non-ion kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung radiasi non-ion", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada radiasi non-ion ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hierarki pengendalian: eliminasi sampai APD terakhir); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung radiasi non-ion</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan radiasi non-ion secara tepat dalam rangkaian salah tafsir yang lazim tentang radiasi non-ion. Pada akhir subbab, pembaca sanggup membedakan radiasi non-ion dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang radiasi non-ion.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam salah tafsir yang lazim tentang radiasi non-ion</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung radiasi non-ion pada subbab ini</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; dimensi hitung terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti radiasi non-ion sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: antropometri memakai persentil 5-95 populasi pekerja. Unsur istilah yang menyusunnya (radiasi non-ion) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang radiasi non-ion umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur radiasi non-ion diringkas oleh pakem kelompok berikut: penyakit akibat kerja dari pajanan berulang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi radiasi non-ion pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus radiasi non-ion dari awal sampai akhir: rumusan soal, penerapan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi pada radiasi non-ion, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data radiasi non-ion yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang radiasi non-ion dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang radiasi non-ion. Ruang subbab sebelumnya ("Mekanisme radiasi non-ion langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait radiasi non-ion") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme radiasi non-ion langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, radiasi non-ion kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait radiasi non-ion", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem NAB kebisingan 85 dBA untuk 8 jam kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil radiasi non-ion sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait radiasi non-ion</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan radiasi non-ion secara tepat dalam rangkaian salah tafsir yang lazim tentang radiasi non-ion. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai radiasi non-ion — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait radiasi non-ion dalam salah tafsir yang lazim tentang radiasi non-ion</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; kerangka kerja terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah radiasi non-ion, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: hierarki pengendalian: eliminasi sampai APD terakhir. Istilah penyusunnya — radiasi non-ion — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang radiasi non-ion. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: antropometri memakai persentil 5-95 populasi pekerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks radiasi non-ion.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada radiasi non-ion, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang radiasi non-ion yang memuat radiasi non-ion: diketahui dan ditanyakan ditulis lebih dulu, pakem NAB kebisingan 85 dBA untuk 8 jam kerja diterapkan pada radiasi non-ion baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada radiasi non-ion diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada radiasi non-ion, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang radiasi non-ion. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung radiasi non-ion") dan subbab berikutnya ("Sejarah singkat pemahaman tentang radiasi non-ion") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung radiasi non-ion" sebagai bekal masuk; tanpa bekal itu, radiasi non-ion kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang radiasi non-ion", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem penyakit akibat kerja dari pajanan berulang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang radiasi non-ion</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan radiasi non-ion secara tepat dalam rangkaian salah tafsir yang lazim tentang radiasi non-ion. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil radiasi non-ion dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang radiasi non-ion dalam salah tafsir yang lazim tentang radiasi non-ion</li>
-    <li>Kerangka: SMK3 menurut PP 50/2012 untuk perusahaan berisiko; kerangka kerja terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti radiasi non-ion sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: penyakit akibat kerja dari pajanan berulang. Istilah penyusunnya — radiasi non-ion — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang radiasi non-ion. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur radiasi non-ion diringkas oleh pakem kelompok berikut: antropometri memakai persentil 5-95 populasi pekerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi radiasi non-ion pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus radiasi non-ion dari awal sampai akhir: rumusan soal, penerapan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi pada radiasi non-ion, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data radiasi non-ion yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang radiasi non-ion dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang radiasi non-ion. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait radiasi non-ion") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait radiasi non-ion" sebagai bekal masuk; tanpa bekal itu, radiasi non-ion kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang radiasi non-ion untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang pengendalian". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem hierarki pengendalian: eliminasi sampai APD terakhir; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil radiasi non-ion sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h3>C. Penentuan Status Kepatuhan terhadap NAB Menggunakan Batas Kepercayaan Atas</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membedakan perbandingan nilai ukur tunggal dengan penilaian statistik paparan kelompok.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Penulis menjelaskan penggunaan batas kepercayaan atas untuk menilai apakah estimasi paparan kelompok berada di bawah atau melampaui kriteria yang berlaku, tanpa menyamakan estimasi dengan kepastian. Rujukan NAB dan kondisi acuannya harus dinyatakan secara eksplisit; untuk kebisingan, misalnya, [S1] menetapkan 85 dBA untuk 8 jam dengan exchange rate 3 dB, yang berbeda dari PEL OSHA 90 dBA, 8 jam, exchange rate 5 dB dan action level 85 dBA [S2].</p>
+<h4>Poin bahasan</h4><p>Bahas perbedaan NAB, hasil pengukuran, rerata kelompok, persentil paparan, dan batas kepercayaan atas; jelaskan pula taraf kepercayaan, asumsi model, serta akibat ketidakpastian sampling. Tetapkan aturan klasifikasi yang transparan: batas atas di bawah NAB mendukung kepatuhan menurut metode yang dinyatakan, batas bawah di atas NAB menunjukkan pelampauan, dan rentang yang mencakup NAB memerlukan penilaian lanjutan, bukan kesimpulan pasti.</p>
+<h4>Definisi &amp; notasi</h4><p>NAB adalah nilai pembanding dari ketentuan yang berlaku untuk faktor, durasi, dan kondisi tertentu; UCL adalah batas kepercayaan atas untuk parameter yang ditaksir, bukan batas maksimum setiap pekerja. Untuk data log-normal, UCL bagi rerata geometris pada skala log dapat ditulis exp(ȳ + t × sᵧ/√n), dengan t sebagai kuantil distribusi t sesuai taraf kepercayaan dan derajat bebas.</p>
+<h4>Rumus &amp; prosedur</h4><p>Identifikasi faktor bahaya, kelompok pajanan, durasi, satuan, metode ukur, dan NAB yang tepat sebelum menghitung; untuk log-normal, bentuk batas atas rerata geometris memakai t pada taraf yang telah ditetapkan. Bandingkan UCL dengan NAB hanya jika estimand dan basis durasinya sepadan, jelaskan aturan keputusan dan ketidakpastian, lalu pisahkan status statistik dari kewajiban pengendalian risiko.</p>
+<h4>Contoh &amp; latihan</h4><p>Misalkan hasil estimasi rerata kebisingan setara untuk kelompok adalah 82 dBA dan UCL 84 dBA untuk 8 jam; jika pembanding yang dipilih adalah NAB 85 dBA per [S1] dan basis waktunya sesuai, UCL berada 1 dB di bawah NAB sehingga bukti statistik mendukung kepatuhan menurut aturan tersebut. Latihan: bila UCL 86 dBA dengan NAB 85 dBA, tentukan status; kunci: UCL melampaui NAB, sehingga kepatuhan tidak terbukti dan tindak lanjut diperlukan.</p>
+<h4>Batas Cakupan</h4><p>Contoh klasifikasi tidak menggantikan ketentuan hukum, evaluasi ahli higiene industri, atau pengendalian yang diwajibkan meskipun nilai ukur berada di bawah NAB. Jangan membandingkan angka dari standar yang berbeda tanpa menyebut durasi, exchange rate, metrik, dan yurisdiksi.</p>
+<h4>Keterkaitan</h4><p>Ringkasan dan asumsi sebaran dari Subbab A dan B menjadi masukan penilaian ini. Keputusan, dasar pembanding, serta ketidakpastian harus disajikan dalam laporan terstruktur sebagaimana Subbab E.</p>
 </details>
 
 <details>
-<summary><h2>Bab 5: Salah tafsir yang lazim tentang pengendalian</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui penerapan pengendalian pada kasus nyata; Batas keabsahan dan kegagalan model pengendalian; Salah tafsir yang lazim mengenai pengendalian; Pertanyaan terbuka terkait pengendalian. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang pengendalian sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Penerapan pengendalian pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengendalian secara tepat dalam rangkaian salah tafsir yang lazim tentang pengendalian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengendalian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan pengendalian pada kasus nyata dalam salah tafsir yang lazim tentang pengendalian</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; kerangka kerja terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengendalian sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Istilah penyusunnya — pengendalian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang pengendalian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengendalian diringkas oleh pakem kelompok berikut: hierarki pengendalian: eliminasi sampai APD terakhir. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengendalian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengendalian dari awal sampai akhir: rumusan soal, penerapan pakem NAB kebisingan 85 dBA untuk 8 jam kerja pada pengendalian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengendalian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengendalian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang pengendalian dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model pengendalian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pengendalian meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang pengendalian. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model pengendalian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem penyakit akibat kerja dari pajanan berulang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengendalian sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pengendalian rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang pengendalian. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem hierarki pengendalian: eliminasi sampai APD terakhir, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model pengendalian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengendalian secara tepat dalam rangkaian salah tafsir yang lazim tentang pengendalian. Pada akhir subbab, pembaca sanggup membedakan pengendalian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang pengendalian.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang pengendalian</li>
-    <li>Pokok kegagalan model pengendalian pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; kerangka kerja terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengendalian, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: hierarki pengendalian: eliminasi sampai APD terakhir. Istilah penyusunnya — pengendalian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang pengendalian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengendalian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengendalian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang pengendalian yang memuat pengendalian: diketahui dan ditanyakan ditulis lebih dulu, pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi diterapkan pada pengendalian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengendalian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengendalian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang pengendalian. Ruang subbab sebelumnya ("Penerapan pengendalian pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai pengendalian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan pengendalian pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, pengendalian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai pengendalian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai pengendalian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengendalian secara tepat dalam rangkaian salah tafsir yang lazim tentang pengendalian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengendalian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai pengendalian dalam salah tafsir yang lazim tentang pengendalian</li>
-    <li>Kerangka: SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dimensi hitung terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengendalian, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Istilah penyusunnya — pengendalian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang pengendalian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: hierarki pengendalian: eliminasi sampai APD terakhir. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengendalian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengendalian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang pengendalian yang memuat pengendalian: diketahui dan ditanyakan ditulis lebih dulu, pakem penyakit akibat kerja dari pajanan berulang diterapkan pada pengendalian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengendalian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengendalian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang pengendalian. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model pengendalian") dan subbab berikutnya ("Pertanyaan terbuka terkait pengendalian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model pengendalian" sebagai bekal masuk; tanpa bekal itu, pengendalian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait pengendalian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem antropometri memakai persentil 5-95 populasi pekerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pengendalian ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hierarki pengendalian: eliminasi sampai APD terakhir); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait pengendalian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengendalian secara tepat dalam rangkaian salah tafsir yang lazim tentang pengendalian. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengendalian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait pengendalian dalam salah tafsir yang lazim tentang pengendalian</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; kerangka kerja terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengendalian, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: hierarki pengendalian: eliminasi sampai APD terakhir. Pembaca dikenalkan pada kosakata pokoknya — pengendalian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang pengendalian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengendalian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengendalian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang pengendalian yang memuat pengendalian: diketahui dan ditanyakan ditulis lebih dulu, pakem antropometri memakai persentil 5-95 populasi pekerja diterapkan pada pengendalian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengendalian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengendalian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang pengendalian. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai pengendalian") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pengendalian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai pengendalian" sebagai bekal masuk; tanpa bekal itu, pengendalian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pengendalian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem NAB kebisingan 85 dBA untuk 8 jam kerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang pengendalian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengendalian secara tepat dalam rangkaian salah tafsir yang lazim tentang pengendalian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengendalian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang pengendalian dalam salah tafsir yang lazim tentang pengendalian</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; kerangka kerja terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengendalian sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Pembaca dikenalkan pada kosakata pokoknya — pengendalian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang pengendalian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengendalian diringkas oleh pakem kelompok berikut: hierarki pengendalian: eliminasi sampai APD terakhir. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengendalian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengendalian dari awal sampai akhir: rumusan soal, penerapan pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko pada pengendalian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengendalian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengendalian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang pengendalian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait pengendalian") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam pengendalian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait pengendalian" sebagai bekal masuk; tanpa bekal itu, pengendalian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam pengendalian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem NAB kebisingan 85 dBA untuk 8 jam kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengendalian sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam pengendalian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengendalian secara tepat dalam rangkaian salah tafsir yang lazim tentang pengendalian. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengendalian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam pengendalian dalam salah tafsir yang lazim tentang pengendalian</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; dimensi hitung terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengendalian sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Istilah penyusunnya — pengendalian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang pengendalian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengendalian diringkas oleh pakem kelompok berikut: hierarki pengendalian: eliminasi sampai APD terakhir. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengendalian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengendalian dari awal sampai akhir: rumusan soal, penerapan pakem NAB kebisingan 85 dBA untuk 8 jam kerja pada pengendalian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengendalian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengendalian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang pengendalian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang pengendalian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang pengendalian" sebagai bekal masuk; tanpa bekal itu, pengendalian kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang pengendalian untuk dipakai pada bab berikutnya, "Bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengendalian sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h3>D. Visualisasi Peta Kontur Kebisingan, Pencahayaan, dan Zona Panas</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menetapkan prinsip penyajian spasial hasil ukur agar pola lingkungan kerja dapat dibaca tanpa mengaburkan ketidakpastian.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Penulis menguraikan pemetaan titik ukur, interpolasi, legenda, dan batas interpretasi untuk kebisingan, pencahayaan, serta zona panas. Peta perlu menggunakan parameter dan kondisi ukur yang relevan dengan ketentuan faktor lingkungan, termasuk kebisingan, pencahayaan, dan iklim kerja dalam [S1]; untuk evaluasi WBGT, jelaskan kondisi pakaian dan koreksi yang digunakan menurut [S3].</p>
+<h4>Poin bahasan</h4><p>Bahas denah berskala, koordinat dan tinggi sensor, waktu pengukuran, kondisi operasi, satuan, metode interpolasi, kelas warna, area tanpa data, serta lokasi pekerja dan sumber bahaya. Bedakan titik hasil ukur dari permukaan hasil interpolasi, hindari ekstrapolasi di luar batas titik yang memadai, dan jangan gunakan palet warna yang menyiratkan presisi lebih tinggi daripada data.</p>
+<h4>Definisi &amp; notasi</h4><p>Peta kontur adalah penyajian garis atau bidang dengan nilai sebanding; titik sampel adalah lokasi pengukuran aktual, sedangkan nilai antar titik dapat berupa hasil estimasi. Kebisingan umumnya dinyatakan dalam dBA, pencahayaan dalam lux, dan tekanan panas dapat disajikan sebagai WBGT atau ISBB sesuai metode yang berlaku; parameter, satuan, periode, dan kondisi operasi wajib ditulis.</p>
+<h4>Rumus &amp; prosedur</h4><p>Siapkan denah dan sistem koordinat, tempatkan titik ukur berlabel, catat instrumen, waktu, keadaan proses, serta ketidakpastian, kemudian pilih interpolasi yang sesuai dengan kepadatan dan pola titik. Buat kontur hanya pada cakupan yang didukung data, tampilkan titik aktual, legenda, skala, arah utara, batas area, metode, dan versi peta; untuk WBGT, cantumkan apakah nilai terkoreksi pakaian digunakan, termasuk WBGT_eff = WBGT + CAV bila metode tersebut diterapkan menurut [S3].</p>
+<h4>Contoh &amp; latihan</h4><p>Di ruang kerja seluas 100 m², titik kebisingan terukur 78, 84, dan 90 dBA berjarak berurutan 5 m; titik kontur antara 84 dan 90 dBA dapat diberi perkiraan 87 dBA hanya sebagai interpolasi, bukan pembacaan instrumen. Latihan: pencahayaan terukur 300 dan 500 lux berjarak 4 m, berapa estimasi linear di titik tengah; kunci: 400 lux, dengan label bahwa nilainya hasil interpolasi.</p>
+<h4>Batas Cakupan</h4><p>Peta tidak menggantikan pengukuran personal, pemetaan temporal, atau penilaian paparan pekerja yang bergerak. Interpolasi tidak boleh digunakan untuk menetapkan kepatuhan pada lokasi yang tidak diukur tanpa pembenaran metode dan validasi.</p>
+<h4>Keterkaitan</h4><p>Nilai yang dipetakan harus berasal dari data tervalidasi dan analisis yang konsisten dengan Subbab A sampai C. Keterangan metode dan sumber data pada peta harus dapat ditelusuri kembali dalam laporan audit Subbab E.</p>
 </details>
 
 <details>
-<summary><h2>Bab 6: Bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui pengertian bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dan kedudukannya dalam bab ini; Mekanisme bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV langkah demi langkah; Penerapan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada kasus nyata; Batas keabsahan dan kegagalan model bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV secara tepat dalam rangkaian bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok bahaya fisik di tempat kerja: kebisingan (pengukuran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian bahaya fisik di tempat kerja: kebisingan (pengukuran dalam bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</li>
-    <li>Pokok NAB/TLV pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; kerangka kerja terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — NAB kebisingan 85 dBA untuk 8 jam kerja. Pembaca dikenalkan pada kosakata pokoknya — bahaya fisik di tempat kerja: kebisingan (pengukuran; NAB/TLV — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV bertumpu pada pakem kelompok ini: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV diambil kasus yang memuat bahaya fisik di tempat kerja: kebisingan (pengukuran, lalu bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dikerjakan mengikuti pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bahaya fisik di tempat kerja: kebisingan (pengukuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Ruang subbab berikutnya ("Mekanisme bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV meletakkan bekal bagi seluruh rangkaian bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Ke depan, hasilnya diteruskan ke "Mekanisme bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dengan pakem penyakit akibat kerja dari pajanan berulang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV secara tepat dalam rangkaian bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Pada akhir subbab, pembaca sanggup membedakan bahaya fisik di tempat kerja: kebisingan (pengukuran dari NAB/TLV dan memilih pendekatan yang tepat untuk masing-masing di dalam bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme bahaya fisik di tempat kerja: kebisingan (pengukuran dalam bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</li>
-    <li>Pokok NAB/TLV langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; dimensi hitung terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: NAB kebisingan 85 dBA untuk 8 jam kerja. Unsur istilah yang menyusunnya (bahaya fisik di tempat kerja: kebisingan (pengukuran; NAB/TLV) diurai lebih dulu, sebab kekeliruan pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV yang memuat bahaya fisik di tempat kerja: kebisingan (pengukuran: diketahui dan ditanyakan ditulis lebih dulu, pakem penyakit akibat kerja dari pajanan berulang diterapkan pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bahaya fisik di tempat kerja: kebisingan (pengukuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Ruang subbab sebelumnya ("Pengertian bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV secara tepat dalam rangkaian bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok bahaya fisik di tempat kerja: kebisingan (pengukuran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan bahaya fisik di tempat kerja: kebisingan (pengukuran dalam bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</li>
-    <li>Pokok NAB/TLV pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: hierarki pengendalian: eliminasi sampai APD terakhir; kerangka kerja terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: NAB kebisingan 85 dBA untuk 8 jam kerja. Unsur istilah yang menyusunnya (bahaya fisik di tempat kerja: kebisingan (pengukuran; NAB/TLV) diurai lebih dulu, sebab kekeliruan pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV diringkas oleh pakem kelompok berikut: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bahaya fisik di tempat kerja: kebisingan (pengukuran dari awal sampai akhir: rumusan soal, penerapan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bahaya fisik di tempat kerja: kebisingan (pengukuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem penyakit akibat kerja dari pajanan berulang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV secara tepat dalam rangkaian bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok bahaya fisik di tempat kerja: kebisingan (pengukuran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</li>
-    <li>Pokok kegagalan model bahaya fisik di tempat kerja: kebisingan (pengukuran pada subbab ini</li>
-    <li>Pokok NAB/TLV pada subbab ini</li>
-    <li>Kerangka: SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dimensi hitung terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — NAB kebisingan 85 dBA untuk 8 jam kerja. Istilah penyusunnya — bahaya fisik di tempat kerja: kebisingan (pengukuran; NAB/TLV — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV bertumpu pada pakem kelompok ini: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV diambil kasus yang memuat bahaya fisik di tempat kerja: kebisingan (pengukuran, lalu bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dikerjakan mengikuti pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bahaya fisik di tempat kerja: kebisingan (pengukuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Ruang subbab sebelumnya ("Penerapan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dengan pakem penyakit akibat kerja dari pajanan berulang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV secara tepat dalam rangkaian bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok bahaya fisik di tempat kerja: kebisingan (pengukuran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai bahaya fisik di tempat kerja: kebisingan (pengukuran dalam bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</li>
-    <li>Pokok NAB/TLV pada subbab ini</li>
-    <li>Kerangka: hierarki pengendalian: eliminasi sampai APD terakhir; dimensi hitung terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Pembaca dikenalkan pada kosakata pokoknya — bahaya fisik di tempat kerja: kebisingan (pengukuran; NAB/TLV — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV diringkas oleh pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bahaya fisik di tempat kerja: kebisingan (pengukuran dari awal sampai akhir: rumusan soal, penerapan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bahaya fisik di tempat kerja: kebisingan (pengukuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV") dan subbab berikutnya ("Pertanyaan terbuka terkait bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV" sebagai bekal masuk; tanpa bekal itu, bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem penyakit akibat kerja dari pajanan berulang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem NAB kebisingan 85 dBA untuk 8 jam kerja, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Pertanyaan terbuka terkait bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV secara tepat dalam rangkaian bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai bahaya fisik di tempat kerja: kebisingan (pengukuran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait bahaya fisik di tempat kerja: kebisingan (pengukuran dalam bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</li>
-    <li>Pokok NAB/TLV pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; kerangka kerja terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Pembaca dikenalkan pada kosakata pokoknya — bahaya fisik di tempat kerja: kebisingan (pengukuran; NAB/TLV — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV bertumpu pada pakem kelompok ini: NAB kebisingan 85 dBA untuk 8 jam kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV diambil kasus yang memuat bahaya fisik di tempat kerja: kebisingan (pengukuran, lalu bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dikerjakan mengikuti pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bahaya fisik di tempat kerja: kebisingan (pengukuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV" sebagai bekal masuk; tanpa bekal itu, bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dengan pakem penyakit akibat kerja dari pajanan berulang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h3>E. Struktur Laporan Pengujian Lingkungan Kerja yang Siap Audit Pengawas</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini merancang laporan yang dapat ditelusuri dari tujuan pengujian hingga kesimpulan dan rekomendasi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Penulis menyusun unsur laporan yang memungkinkan pengawas memeriksa metode, data, perhitungan, dan dasar kesimpulan secara efisien. Persyaratan pengujian eksternal minimal setahun sekali serta ketentuan faktor lingkungan harus diverifikasi dan dirujuk sesuai [S1].</p>
+<h4>Poin bahasan</h4><p>Masukkan identitas pemberi kerja dan lokasi, tujuan, ruang lingkup, tanggal, personel, kelompok pajanan, proses, instrumen, identifikasi dan status kalibrasi, metode, kondisi operasi, titik dan durasi ukur, hasil mentah, pengolahan statistik, ketidakpastian, peta, pembandingan dengan kriteria, kesimpulan, rekomendasi, dan lampiran bukti. Jelaskan keterlacakan perubahan data, satuan, batas deteksi, penyimpangan prosedur, keterbatasan, serta persetujuan penanggung jawab laporan.</p>
+<h4>Definisi &amp; notasi</h4><p>Laporan siap audit adalah rekaman teknis yang memungkinkan pihak lain menelusuri hubungan antara tujuan, data, metode, perhitungan, kriteria, dan keputusan; istilah ini bukan jaminan bahwa hasil otomatis memenuhi seluruh persyaratan hukum. Rekaman pendukung mencakup formulir lapangan, sertifikat kalibrasi, data instrumen, perhitungan, denah, foto yang relevan, serta riwayat revisi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun laporan dengan urutan identitas dan ringkasan, dasar hukum dan kriteria, metode, kondisi kerja, hasil, analisis, kesimpulan, rekomendasi, lalu lampiran; beri nomor unik pada setiap sampel dan titik ukur. Lakukan pemeriksaan silang satuan, pembulatan, rumus, versi instrumen, status kalibrasi, dan konsistensi antara tabel, grafik, peta, serta kesimpulan; simpan data mentah dan jejak revisi sesuai prosedur pengendalian dokumen.</p>
+<h4>Contoh &amp; latihan</h4><p>Sebuah laporan mencatat 8 titik pencahayaan dengan rerata 420 lux, tetapi tabel hasil hanya memuat 7 titik; ketidakcocokan ini membuat angka rerata tidak dapat ditelusuri dan harus dikoreksi sebelum laporan disahkan. Latihan: tiga hasil 200, 300, dan 400 lux memiliki rerata berapa; kunci: 300 lux, dan ketiga nilai harus tercantum atau tersedia pada lampiran data mentah.</p>
+<h4>Batas Cakupan</h4><p>Kerangka ini tidak menetapkan format wajib tunggal, masa simpan dokumen, atau kewenangan laboratorium; ikuti aturan regulator, kontrak, dan sistem mutu yang berlaku. Rekomendasi pengendalian harus ditautkan pada risiko dan tidak disajikan sebagai pengganti kewajiban perbaikan.</p>
+<h4>Keterkaitan</h4><p>Laporan menghimpun hasil uji sebaran, statistik ringkasan, penilaian kepatuhan, dan visualisasi yang dibahas pada Subbab A sampai D. Konsistensi antarbagian memungkinkan pengawas menelusuri keputusan dari bukti ukur hingga tindakan yang disarankan.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 7: Salah tafsir yang lazim tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui pengertian bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV; Mekanisme bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV langkah demi langkah; Bukti, data, dan contoh pendukung bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV secara tepat dalam rangkaian salah tafsir yang lazim tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai bahaya fisik di tempat kerja: kebisingan (pengukuran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian bahaya fisik di tempat kerja: kebisingan (pengukuran dalam salah tafsir yang lazim tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</li>
-    <li>Pokok NAB/TLV pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; kerangka kerja terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Istilah penyusunnya — bahaya fisik di tempat kerja: kebisingan (pengukuran; NAB/TLV — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV bertumpu pada pakem kelompok ini: NAB kebisingan 85 dBA untuk 8 jam kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV diambil kasus yang memuat bahaya fisik di tempat kerja: kebisingan (pengukuran, lalu bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dikerjakan mengikuti pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bahaya fisik di tempat kerja: kebisingan (pengukuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dengan pakem penyakit akibat kerja dari pajanan berulang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV secara tepat dalam rangkaian salah tafsir yang lazim tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai bahaya fisik di tempat kerja: kebisingan (pengukuran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</li>
-    <li>Pokok hubungan dasar bahaya fisik di tempat kerja: kebisingan (pengukuran pada subbab ini</li>
-    <li>Pokok NAB/TLV pada subbab ini</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; kerangka kerja terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: NAB kebisingan 85 dBA untuk 8 jam kerja. Pembaca dikenalkan pada kosakata pokoknya — bahaya fisik di tempat kerja: kebisingan (pengukuran; NAB/TLV — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV diringkas oleh pakem kelompok berikut: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bahaya fisik di tempat kerja: kebisingan (pengukuran dari awal sampai akhir: rumusan soal, penerapan pakem penyakit akibat kerja dari pajanan berulang pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bahaya fisik di tempat kerja: kebisingan (pengukuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Ruang subbab sebelumnya ("Pengertian bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mekanisme bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV secara tepat dalam rangkaian salah tafsir yang lazim tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok bahaya fisik di tempat kerja: kebisingan (pengukuran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme bahaya fisik di tempat kerja: kebisingan (pengukuran dalam salah tafsir yang lazim tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</li>
-    <li>Pokok NAB/TLV langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; dimensi hitung terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Unsur istilah yang menyusunnya (bahaya fisik di tempat kerja: kebisingan (pengukuran; NAB/TLV) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV diringkas oleh pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bahaya fisik di tempat kerja: kebisingan (pengukuran dari awal sampai akhir: rumusan soal, penerapan pakem penyakit akibat kerja dari pajanan berulang pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bahaya fisik di tempat kerja: kebisingan (pengukuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV") dan subbab berikutnya ("Bukti, data, dan contoh pendukung bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV" sebagai bekal masuk; tanpa bekal itu, bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem NAB kebisingan 85 dBA untuk 8 jam kerja, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV secara tepat dalam rangkaian salah tafsir yang lazim tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai bahaya fisik di tempat kerja: kebisingan (pengukuran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam salah tafsir yang lazim tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung bahaya fisik di tempat kerja: kebisingan (pengukuran pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; kerangka kerja terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: NAB kebisingan 85 dBA untuk 8 jam kerja. Pembaca dikenalkan pada kosakata pokoknya — bahaya fisik di tempat kerja: kebisingan (pengukuran; NAB/TLV — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV diringkas oleh pakem kelompok berikut: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bahaya fisik di tempat kerja: kebisingan (pengukuran dari awal sampai akhir: rumusan soal, penerapan pakem penyakit akibat kerja dari pajanan berulang pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bahaya fisik di tempat kerja: kebisingan (pengukuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Ruang subbab sebelumnya ("Mekanisme bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV secara tepat dalam rangkaian salah tafsir yang lazim tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bahaya fisik di tempat kerja: kebisingan (pengukuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</li>
-    <li>Pokok kegagalan model bahaya fisik di tempat kerja: kebisingan (pengukuran pada subbab ini</li>
-    <li>Pokok NAB/TLV pada subbab ini</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; dimensi hitung terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: NAB kebisingan 85 dBA untuk 8 jam kerja. Pembaca dikenalkan pada kosakata pokoknya — bahaya fisik di tempat kerja: kebisingan (pengukuran; NAB/TLV — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV diringkas oleh pakem kelompok berikut: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bahaya fisik di tempat kerja: kebisingan (pengukuran dari awal sampai akhir: rumusan soal, penerapan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bahaya fisik di tempat kerja: kebisingan (pengukuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV") dan subbab berikutnya ("Salah tafsir yang lazim mengenai bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV" sebagai bekal masuk; tanpa bekal itu, bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem penyakit akibat kerja dari pajanan berulang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Salah tafsir yang lazim mengenai bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV secara tepat dalam rangkaian salah tafsir yang lazim tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai bahaya fisik di tempat kerja: kebisingan (pengukuran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai bahaya fisik di tempat kerja: kebisingan (pengukuran dalam salah tafsir yang lazim tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</li>
-    <li>Pokok NAB/TLV pada subbab ini</li>
-    <li>Kerangka: SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dimensi hitung terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: NAB kebisingan 85 dBA untuk 8 jam kerja. Istilah penyusunnya — bahaya fisik di tempat kerja: kebisingan (pengukuran; NAB/TLV — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV diringkas oleh pakem kelompok berikut: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bahaya fisik di tempat kerja: kebisingan (pengukuran dari awal sampai akhir: rumusan soal, penerapan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bahaya fisik di tempat kerja: kebisingan (pengukuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV" sebagai bekal masuk; tanpa bekal itu, bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem penyakit akibat kerja dari pajanan berulang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV secara tepat dalam rangkaian salah tafsir yang lazim tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Pada akhir subbab, pembaca sanggup membedakan bahaya fisik di tempat kerja: kebisingan (pengukuran dari NAB/TLV dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam bahaya fisik di tempat kerja: kebisingan (pengukuran dalam salah tafsir yang lazim tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</li>
-    <li>Pokok NAB/TLV pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; kerangka kerja terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: NAB kebisingan 85 dBA untuk 8 jam kerja. Unsur istilah yang menyusunnya (bahaya fisik di tempat kerja: kebisingan (pengukuran; NAB/TLV) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV diringkas oleh pakem kelompok berikut: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bahaya fisik di tempat kerja: kebisingan (pengukuran dari awal sampai akhir: rumusan soal, penerapan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bahaya fisik di tempat kerja: kebisingan (pengukuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV" sebagai bekal masuk; tanpa bekal itu, bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem penyakit akibat kerja dari pajanan berulang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h2>Bab 16: Hierarki Pengendalian Risiko untuk Bahaya Fisik</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pemilihan dan evaluasi pengendalian bahaya fisik di tempat kerja, dari eliminasi hingga alat pelindung diri. Nilai ambang dan metode rujukan perlu diterapkan sesuai ketentuan yang berlaku, kondisi paparan, serta hasil penilaian kompeten.</p>
+
+<details>
+<summary><h3>A. Prioritas Eliminasi dan Substitusi Peralatan Berbahaya di Pabrik</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini memandu pengurangan bahaya fisik dengan menghilangkan sumbernya atau menggantinya dengan pilihan yang lebih aman.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Jelaskan cara menetapkan eliminasi atau substitusi sebagai pilihan awal dalam hierarki pengendalian, serta menilai dampaknya terhadap keselamatan, mutu, dan operasi. Gunakan Permenaker RI No. 5/2018 sebagai rujukan untuk pengukuran dan penilaian faktor fisik, termasuk kebisingan, getaran, iklim kerja, pencahayaan, dan pengujian eksternal berkala [S1].</p>
+<h4>Poin bahasan</h4><p>Uraikan identifikasi sumber bahaya pada mesin, proses, material, dan tata letak; bedakan eliminasi bahaya dari pengurangan paparan; dan tunjukkan bahwa penggantian harus menilai bahaya baru yang mungkin timbul. Prioritaskan perubahan yang mencegah paparan di semua shift, lalu rencanakan validasi sebelum operasi normal, pelibatan pekerja, persetujuan perubahan, serta pemantauan pascaperubahan.</p>
+<h4>Definisi &amp; notasi</h4><p>Eliminasi berarti menghapus sumber bahaya atau kebutuhan akan aktivitas yang menimbulkan paparan; substitusi berarti mengganti sumber, proses, atau peralatan dengan alternatif yang risikonya lebih rendah. Risiko dapat dipahami sebagai gabungan peluang kejadian dan tingkat keparahan akibat, sedangkan paparan adalah kontak pekerja dengan bahaya melalui intensitas, durasi, dan pola kerja.</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun inventaris bahaya, petakan pekerja dan tugas yang terpapar, ukur kondisi awal dengan metode yang sesuai, lalu tetapkan kriteria penerimaan sebelum memilih alternatif. Bandingkan pilihan dengan urutan eliminasi, substitusi, rekayasa, administratif, dan APD; dokumentasikan alasan apabila penghilangan sumber tidak layak, serta hitung risiko sisa setelah verifikasi lapangan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: mesin pemotong menghasilkan 92 dBA selama 8 jam; penggantian mata pisau dan proses menjadi sistem pemotongan tertutup menurunkan hasil ukur menjadi 80 dBA, sehingga penurunan intensitas terukur adalah 12 dB dan sumber paparan langsung berkurang. Latihan: jika alternatif lain hanya menurunkan tingkat dari 92 menjadi 86 dBA, berapa penurunannya; kunci: 6 dB, tetapi nilai akhir tetap harus dinilai terhadap kriteria yang berlaku.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan bahwa satu angka ukur menjamin keselamatan, dan tidak menggantikan penilaian risiko khusus untuk mesin, proses, atau kelompok pekerja. Penggantian alat wajib ditelaah terhadap bahaya sekunder, seperti panas, getaran, radiasi, bagian bergerak, dan kebutuhan pemeliharaan.</p>
+<h4>Keterkaitan</h4><p>Jika eliminasi atau substitusi tidak dapat mengendalikan risiko secara memadai, hasil penilaian menjadi dasar rekayasa pada Subbab B. Sisa risiko setelah rekayasa menentukan kebutuhan pengendalian administratif pada Subbab C, APD pada Subbab D, dan pembandingan biaya-manfaat pada Subbab E.</p>
 </details>
 
 <details>
-<summary><h2>Bab 8: Parameter penentu dan sensitivitasnya pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui mekanisme bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV langkah demi langkah; Bukti, data, dan contoh pendukung bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV; Penerapan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada kasus nyata; Batas keabsahan dan kegagalan model bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mekanisme bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Pada akhir subbab, pembaca sanggup membedakan bahaya fisik di tempat kerja: kebisingan (pengukuran dari NAB/TLV dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme bahaya fisik di tempat kerja: kebisingan (pengukuran dalam parameter penentu dan sensitivitasnya pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</li>
-    <li>Pokok NAB/TLV langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: hierarki pengendalian: eliminasi sampai APD terakhir; kerangka kerja terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — NAB kebisingan 85 dBA untuk 8 jam kerja. Unsur istilah yang menyusunnya (bahaya fisik di tempat kerja: kebisingan (pengukuran; NAB/TLV) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV bertumpu pada pakem kelompok ini: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV diambil kasus yang memuat bahaya fisik di tempat kerja: kebisingan (pengukuran, lalu bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dikerjakan mengikuti pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bahaya fisik di tempat kerja: kebisingan (pengukuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dengan pakem penyakit akibat kerja dari pajanan berulang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, kekeliruan khas pembaca adalah tertukar antara bahaya fisik di tempat kerja: kebisingan (pengukuran dan NAB/TLV, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bahaya fisik di tempat kerja: kebisingan (pengukuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam parameter penentu dan sensitivitasnya pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung bahaya fisik di tempat kerja: kebisingan (pengukuran pada subbab ini</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; kerangka kerja terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — NAB kebisingan 85 dBA untuk 8 jam kerja. Istilah penyusunnya — bahaya fisik di tempat kerja: kebisingan (pengukuran; NAB/TLV — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV bertumpu pada pakem kelompok ini: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV diambil kasus yang memuat bahaya fisik di tempat kerja: kebisingan (pengukuran, lalu bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dikerjakan mengikuti pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bahaya fisik di tempat kerja: kebisingan (pengukuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV langkah demi langkah") dan subbab berikutnya ("Penerapan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dengan pakem penyakit akibat kerja dari pajanan berulang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok bahaya fisik di tempat kerja: kebisingan (pengukuran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan bahaya fisik di tempat kerja: kebisingan (pengukuran dalam parameter penentu dan sensitivitasnya pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</li>
-    <li>Pokok NAB/TLV pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; dimensi hitung terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: NAB kebisingan 85 dBA untuk 8 jam kerja. Pembaca dikenalkan pada kosakata pokoknya — bahaya fisik di tempat kerja: kebisingan (pengukuran; NAB/TLV — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV diringkas oleh pakem kelompok berikut: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bahaya fisik di tempat kerja: kebisingan (pengukuran dari awal sampai akhir: rumusan soal, penerapan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bahaya fisik di tempat kerja: kebisingan (pengukuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV") dan subbab berikutnya ("Batas keabsahan dan kegagalan model bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV" sebagai bekal masuk; tanpa bekal itu, bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem penyakit akibat kerja dari pajanan berulang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai bahaya fisik di tempat kerja: kebisingan (pengukuran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</li>
-    <li>Pokok kegagalan model bahaya fisik di tempat kerja: kebisingan (pengukuran pada subbab ini</li>
-    <li>Pokok NAB/TLV pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; kerangka kerja terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Istilah penyusunnya — bahaya fisik di tempat kerja: kebisingan (pengukuran; NAB/TLV — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV diringkas oleh pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bahaya fisik di tempat kerja: kebisingan (pengukuran dari awal sampai akhir: rumusan soal, penerapan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bahaya fisik di tempat kerja: kebisingan (pengukuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Ruang subbab sebelumnya ("Penerapan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem penyakit akibat kerja dari pajanan berulang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bahaya fisik di tempat kerja: kebisingan (pengukuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan bahaya fisik di tempat kerja: kebisingan (pengukuran dalam parameter penentu dan sensitivitasnya pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</li>
-    <li>Pokok NAB/TLV pada subbab ini</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; dimensi hitung terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — NAB kebisingan 85 dBA untuk 8 jam kerja. Unsur istilah yang menyusunnya (bahaya fisik di tempat kerja: kebisingan (pengukuran; NAB/TLV) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV bertumpu pada pakem kelompok ini: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV diambil kasus yang memuat bahaya fisik di tempat kerja: kebisingan (pengukuran, lalu bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dikerjakan mengikuti pakem penyakit akibat kerja dari pajanan berulang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bahaya fisik di tempat kerja: kebisingan (pengukuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV" sebagai bekal masuk; tanpa bekal itu, bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dengan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, kekeliruan khas pembaca adalah tertukar antara bahaya fisik di tempat kerja: kebisingan (pengukuran dan NAB/TLV, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Pada akhir subbab, pembaca sanggup membedakan bahaya fisik di tempat kerja: kebisingan (pengukuran dari NAB/TLV dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam bahaya fisik di tempat kerja: kebisingan (pengukuran dalam parameter penentu dan sensitivitasnya pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</li>
-    <li>Pokok NAB/TLV pada subbab ini</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; dimensi hitung terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — NAB kebisingan 85 dBA untuk 8 jam kerja. Istilah penyusunnya — bahaya fisik di tempat kerja: kebisingan (pengukuran; NAB/TLV — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV bertumpu pada pakem kelompok ini: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV diambil kasus yang memuat bahaya fisik di tempat kerja: kebisingan (pengukuran, lalu bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dikerjakan mengikuti pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bahaya fisik di tempat kerja: kebisingan (pengukuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV") dan subbab berikutnya ("Sintesis sementara mengenai bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV" sebagai bekal masuk; tanpa bekal itu, bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dengan pakem penyakit akibat kerja dari pajanan berulang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Pada akhir subbab, pembaca sanggup membedakan bahaya fisik di tempat kerja: kebisingan (pengukuran dari NAB/TLV dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai bahaya fisik di tempat kerja: kebisingan (pengukuran dalam parameter penentu dan sensitivitasnya pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</li>
-    <li>Pokok NAB/TLV pada subbab ini</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; kerangka kerja terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Pembaca dikenalkan pada kosakata pokoknya — bahaya fisik di tempat kerja: kebisingan (pengukuran; NAB/TLV — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV yang memuat bahaya fisik di tempat kerja: kebisingan (pengukuran: diketahui dan ditanyakan ditulis lebih dulu, pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian diterapkan pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bahaya fisik di tempat kerja: kebisingan (pengukuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV" sebagai bekal masuk; tanpa bekal itu, bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV untuk dipakai pada bab berikutnya, "Model teoretis untuk radiasi non-ion". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem penyakit akibat kerja dari pajanan berulang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<summary><h3>B. Rekayasa Pengendalian Teknis: Isolasi, Peredaman, dan Pemisahan Jarak</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini merancang pengendalian teknis yang mengurangi energi bahaya atau memutus jalur paparan antara sumber dan pekerja.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Jelaskan prinsip isolasi, peredaman, dan pemisahan jarak beserta cara menguji kinerja rekayasa setelah pemasangan. Gunakan Permenaker RI No. 5/2018 untuk konteks NAB kebisingan 85 dBA selama 8 jam, exchange rate 3 dB, getaran lengan-tangan, iklim kerja dan pencahayaan; gunakan ISO 7243:2017 untuk penilaian WBGT [S1][S3].</p>
+<h4>Poin bahasan</h4><p>Bahas pelindung mesin, kabin tertutup, peredam akustik, isolator getaran, ventilasi atau pendinginan, pelindung radiasi, dan pengaturan jarak serta garis pandang. Jelaskan bahwa desain harus mempertahankan akses aman, ventilasi, visibilitas, pemeliharaan, dan fungsi darurat; penghalang yang mengurangi satu bahaya tidak boleh menimbulkan bahaya lain.</p>
+<h4>Definisi &amp; notasi</h4><p>Isolasi memisahkan pekerja dari sumber atau jalur rambat; peredaman mengurangi energi yang merambat; pemisahan jarak mengurangi paparan melalui tata letak atau kendali akses. WBGT adalah indeks suhu bola basah dan bola hitam yang dipakai untuk menilai tekanan panas; pada kondisi yang memerlukan koreksi pakaian, ISO 7243:2017 menyatakan WBGT_eff = WBGT + CAV, dengan pakaian standar I_cl = 0,6 clo dan i_m = 0,38.</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat kondisi dasar, termasuk titik ukur, beban proses, waktu, dan keberadaan pekerja; pilih metode pengukuran yang sesuai dengan bahaya, lalu tetapkan sasaran kinerja rekayasa. Pasang pengendalian, ukur kembali pada kondisi operasi yang sebanding, periksa kebocoran atau jalur rambat, dan jadwalkan inspeksi serta pengujian berkala; untuk kebisingan, periksa paparan harian dengan metode yang sesuai dan jangan menyamakan pengurangan dB dengan pengurangan linear energi.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: paparan kebisingan 90 dBA berlangsung 4 jam dan 84 dBA berlangsung 4 jam; dengan exchange rate 3 dB, dosis relatif adalah 100 × (4/8 × 2^((90−85)/3) + 4/8 × 2^((84−85)/3)) = sekitar 254%, sehingga peredaman yang menurunkan tiap periode 6 dB menghasilkan sekitar 64% pada asumsi durasi tetap. Latihan: dengan durasi dan penurunan yang sama, berapa dosis hasilnya; kunci: sekitar 64%, dan pengukuran lapangan tetap diperlukan untuk memvalidasi asumsi.</p>
+<h4>Batas Cakupan</h4><p>Perhitungan contoh merupakan ilustrasi dosis kebisingan berbasis asumsi exchange rate 3 dB, bukan pengganti pengukuran paparan atau penetapan kepatuhan. Nilai WBGT, batas paparan, dan kinerja rekayasa tidak boleh ditentukan hanya dari spesifikasi pemasok tanpa evaluasi kondisi aktual.</p>
+<h4>Keterkaitan</h4><p>Prioritas rekayasa ditetapkan setelah eliminasi dan substitusi ditelaah pada Subbab A. Setelah uji kinerja, prosedur kerja dan pembatasan paparan pada Subbab C mengelola risiko sisa, sedangkan Subbab E membantu membandingkan pilihan teknis dan kebutuhan pemeliharaannya.</p>
 </details>
 
 <details>
-<summary><h2>Bab 9: Model teoretis untuk radiasi non-ion</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui pengertian radiasi non-ion dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar radiasi non-ion; Bukti, data, dan contoh pendukung radiasi non-ion; Salah tafsir yang lazim mengenai radiasi non-ion. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk radiasi non-ion sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian radiasi non-ion dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan radiasi non-ion secara tepat dalam rangkaian model teoretis untuk radiasi non-ion. Pada akhir subbab, pembaca sanggup membedakan radiasi non-ion dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk radiasi non-ion.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian radiasi non-ion dalam model teoretis untuk radiasi non-ion</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; dimensi hitung terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti radiasi non-ion sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: penyakit akibat kerja dari pajanan berulang. Istilah penyusunnya — radiasi non-ion — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk radiasi non-ion. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur radiasi non-ion diringkas oleh pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi radiasi non-ion pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus radiasi non-ion dari awal sampai akhir: rumusan soal, penerapan pakem hierarki pengendalian: eliminasi sampai APD terakhir pada radiasi non-ion, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data radiasi non-ion yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang radiasi non-ion dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk radiasi non-ion. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar radiasi non-ion") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, radiasi non-ion meletakkan bekal bagi seluruh rangkaian model teoretis untuk radiasi non-ion. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar radiasi non-ion", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil radiasi non-ion sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar radiasi non-ion</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan radiasi non-ion secara tepat dalam rangkaian model teoretis untuk radiasi non-ion. Pada akhir subbab, pembaca sanggup membedakan radiasi non-ion dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk radiasi non-ion.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam model teoretis untuk radiasi non-ion</li>
-    <li>Pokok hubungan dasar radiasi non-ion pada subbab ini</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; kerangka kerja terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti radiasi non-ion sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: penyakit akibat kerja dari pajanan berulang. Istilah penyusunnya — radiasi non-ion — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk radiasi non-ion. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur radiasi non-ion diringkas oleh pakem kelompok berikut: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi radiasi non-ion pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus radiasi non-ion dari awal sampai akhir: rumusan soal, penerapan pakem hierarki pengendalian: eliminasi sampai APD terakhir pada radiasi non-ion, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data radiasi non-ion yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang radiasi non-ion dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk radiasi non-ion. Ruang subbab sebelumnya ("Pengertian radiasi non-ion dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung radiasi non-ion") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian radiasi non-ion dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, radiasi non-ion kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung radiasi non-ion", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil radiasi non-ion sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada radiasi non-ion rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk radiasi non-ion. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung radiasi non-ion</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan radiasi non-ion secara tepat dalam rangkaian model teoretis untuk radiasi non-ion. Pada akhir subbab, pembaca sanggup membedakan radiasi non-ion dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk radiasi non-ion.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam model teoretis untuk radiasi non-ion</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung radiasi non-ion pada subbab ini</li>
-    <li>Kerangka: hierarki pengendalian: eliminasi sampai APD terakhir; kerangka kerja terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah radiasi non-ion, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: penyakit akibat kerja dari pajanan berulang. Pembaca dikenalkan pada kosakata pokoknya — radiasi non-ion — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk radiasi non-ion, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks radiasi non-ion.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada radiasi non-ion, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk radiasi non-ion yang memuat radiasi non-ion: diketahui dan ditanyakan ditulis lebih dulu, pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko diterapkan pada radiasi non-ion baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada radiasi non-ion diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada radiasi non-ion, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk radiasi non-ion. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar radiasi non-ion") dan subbab berikutnya ("Salah tafsir yang lazim mengenai radiasi non-ion") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar radiasi non-ion" sebagai bekal masuk; tanpa bekal itu, radiasi non-ion kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai radiasi non-ion", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem antropometri memakai persentil 5-95 populasi pekerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai radiasi non-ion</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan radiasi non-ion secara tepat dalam rangkaian model teoretis untuk radiasi non-ion. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok radiasi non-ion tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai radiasi non-ion dalam model teoretis untuk radiasi non-ion</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; dimensi hitung terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: radiasi non-ion dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Unsur istilah yang menyusunnya (radiasi non-ion) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk radiasi non-ion umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada radiasi non-ion bertumpu pada pakem kelompok ini: NAB kebisingan 85 dBA untuk 8 jam kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal radiasi non-ion dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk radiasi non-ion diambil kasus yang memuat radiasi non-ion, lalu radiasi non-ion dikerjakan mengikuti pakem hierarki pengendalian: eliminasi sampai APD terakhir sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data radiasi non-ion dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga radiasi non-ion harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk radiasi non-ion dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung radiasi non-ion") dan subbab berikutnya ("Sejarah singkat pemahaman tentang radiasi non-ion") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung radiasi non-ion" sebagai bekal masuk; tanpa bekal itu, radiasi non-ion kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang radiasi non-ion", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan model teoretis untuk radiasi non-ion dengan pakem penyakit akibat kerja dari pajanan berulang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada radiasi non-ion, kekeliruan khas pembaca adalah tertukar antara radiasi non-ion dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang radiasi non-ion</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan radiasi non-ion secara tepat dalam rangkaian model teoretis untuk radiasi non-ion. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai radiasi non-ion — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang radiasi non-ion dalam model teoretis untuk radiasi non-ion</li>
-    <li>Kerangka: SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dimensi hitung terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: radiasi non-ion dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — identifikasi bahaya dan penilaian risiko mendahului pengendalian. Pembaca dikenalkan pada kosakata pokoknya — radiasi non-ion — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk radiasi non-ion, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada radiasi non-ion bertumpu pada pakem kelompok ini: NAB kebisingan 85 dBA untuk 8 jam kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal radiasi non-ion dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk radiasi non-ion diambil kasus yang memuat radiasi non-ion, lalu radiasi non-ion dikerjakan mengikuti pakem penyakit akibat kerja dari pajanan berulang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data radiasi non-ion dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga radiasi non-ion harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk radiasi non-ion dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai radiasi non-ion") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam radiasi non-ion") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai radiasi non-ion" sebagai bekal masuk; tanpa bekal itu, radiasi non-ion kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam radiasi non-ion", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan model teoretis untuk radiasi non-ion dengan pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam radiasi non-ion</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan radiasi non-ion secara tepat dalam rangkaian model teoretis untuk radiasi non-ion. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai radiasi non-ion — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam radiasi non-ion dalam model teoretis untuk radiasi non-ion</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; kerangka kerja terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti radiasi non-ion sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Unsur istilah yang menyusunnya (radiasi non-ion) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk radiasi non-ion umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur radiasi non-ion diringkas oleh pakem kelompok berikut: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi radiasi non-ion pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus radiasi non-ion dari awal sampai akhir: rumusan soal, penerapan pakem NAB kebisingan 85 dBA untuk 8 jam kerja pada radiasi non-ion, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data radiasi non-ion yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang radiasi non-ion dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk radiasi non-ion dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang radiasi non-ion") dan subbab berikutnya ("Sintesis sementara mengenai radiasi non-ion") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang radiasi non-ion" sebagai bekal masuk; tanpa bekal itu, radiasi non-ion kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai radiasi non-ion", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem penyakit akibat kerja dari pajanan berulang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil radiasi non-ion sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai radiasi non-ion</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan radiasi non-ion secara tepat dalam rangkaian model teoretis untuk radiasi non-ion. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai radiasi non-ion — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai radiasi non-ion dalam model teoretis untuk radiasi non-ion</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; dimensi hitung terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti radiasi non-ion sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Unsur istilah yang menyusunnya (radiasi non-ion) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk radiasi non-ion umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur radiasi non-ion diringkas oleh pakem kelompok berikut: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi radiasi non-ion pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus radiasi non-ion dari awal sampai akhir: rumusan soal, penerapan pakem hierarki pengendalian: eliminasi sampai APD terakhir pada radiasi non-ion, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data radiasi non-ion yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang radiasi non-ion dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk radiasi non-ion dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam radiasi non-ion") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam radiasi non-ion" sebagai bekal masuk; tanpa bekal itu, radiasi non-ion kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk radiasi non-ion untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada pemantauan dan pengambilan sampel". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem antropometri memakai persentil 5-95 populasi pekerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil radiasi non-ion sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h3>C. Desain Pengendalian Administratif: Rotasi Shift dan Prosedur Izin Kerja</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini mengatur paparan melalui pengaturan waktu, tata cara kerja, kompetensi, dan izin sebelum pekerjaan berisiko dilakukan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Jelaskan cara merancang rotasi dan izin kerja yang melengkapi pengendalian teknis, tanpa menjadikan pembatasan waktu sebagai pengganti penghilangan bahaya. Rujuk Permenaker RI No. 5/2018 untuk konteks NAB kebisingan dan pengukuran faktor fisik, serta OSHA 29 CFR 1910.95 untuk membedakan PEL, action level, exchange rate, dan persyaratan audiogram dalam kerangka aturan Amerika Serikat [S1][S2].</p>
+<h4>Poin bahasan</h4><p>Rancang rotasi berdasarkan dosis kumulatif pekerja, pola shift, masa pemulihan, kompetensi, dan konsistensi pengendalian; rotasi tidak boleh sekadar memindahkan paparan berbahaya kepada lebih banyak pekerja. Untuk izin kerja, tetapkan ruang lingkup, bahaya, pengendalian yang sudah diverifikasi, isolasi energi bila relevan, kewenangan pemberi izin, komunikasi, pemantauan, kondisi penghentian, serah terima shift, dan penutupan izin.</p>
+<h4>Definisi &amp; notasi</h4><p>Pengendalian administratif mengubah cara, urutan, waktu, atau durasi pekerjaan melalui aturan, pelatihan, pengawasan, dan izin. PEL adalah batas paparan yang digunakan dalam aturan OSHA tertentu, action level adalah tingkat pemicu tindakan dalam aturan tersebut, dan TWA adalah rerata tertimbang waktu; istilah dan angka dari yurisdiksi berbeda tidak boleh dianggap saling menggantikan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk beberapa periode bising, hitung dosis ilustratif D = 100 × jumlah(C_i/T_i), dengan C_i sebagai durasi paparan dan T_i sebagai durasi rujukan pada tingkat tersebut menurut skema yang dipilih; nyatakan skema dan yurisdiksinya. Rancang jadwal dengan memasukkan hasil ukur per pekerja, tugas tambahan, waktu pemulihan, serta pemeriksaan perubahan proses; dalam OSHA 29 CFR 1910.95, action level 85 dBA, PEL 90 dBA untuk TWA 8 jam, exchange rate 5 dB, dan audiogram dasar memerlukan 14 jam bebas bising sesuai ketentuan yang berlaku.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: menurut exchange rate OSHA 5 dB, 4 jam pada 90 dBA memiliki T_i = 8 jam dan 4 jam pada 85 dBA memiliki T_i = 16 jam; dosisnya 100 × (4/8 + 4/16) = 75%. Latihan: jika periode kedua berubah menjadi 8 jam pada 85 dBA sementara periode pertama tetap, berapa dosis; kunci: 100 × (4/8 + 8/16) = 100%, dengan penilaian kepatuhan tetap mengikuti aturan dan pengukuran yang berlaku.</p>
+<h4>Batas Cakupan</h4><p>Contoh dosis memakai model OSHA sebagai ilustrasi, bukan penetapan kepatuhan di Indonesia dan bukan anjuran memperpanjang paparan. Izin kerja tidak menghapus kewajiban pengendalian bahaya, dan rotasi tidak layak dipakai bila paparan dapat dihilangkan atau dikendalikan secara teknis.</p>
+<h4>Keterkaitan</h4><p>Rotasi dan izin kerja hanya diterapkan setelah pilihan eliminasi, substitusi, dan rekayasa dinilai pada Subbab A dan B. Paparan sisa menentukan kebutuhan APD pada Subbab D, sedangkan waktu administrasi dan biaya pelatihan perlu masuk ke evaluasi Subbab E.</p>
 </details>
 
 <details>
-<summary><h2>Bab 10: Parameter penentu dan sensitivitasnya pada pemantauan dan pengambilan sampel</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui pengertian pemantauan dan pengambilan sampel dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar pemantauan dan pengambilan sampel; Mekanisme pemantauan dan pengambilan sampel langkah demi langkah; Penerapan pemantauan dan pengambilan sampel pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada pemantauan dan pengambilan sampel sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian pemantauan dan pengambilan sampel dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemantauan dan pengambilan sampel secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada pemantauan dan pengambilan sampel. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemantauan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian pemantauan dalam parameter penentu dan sensitivitasnya pada pemantauan dan pengambilan sampel</li>
-    <li>Pokok pengambilan sampel pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; dimensi hitung terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemantauan dan pengambilan sampel sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: hierarki pengendalian: eliminasi sampai APD terakhir. Istilah penyusunnya — pemantauan; pengambilan sampel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada pemantauan dan pengambilan sampel. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemantauan dan pengambilan sampel diringkas oleh pakem kelompok berikut: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemantauan dan pengambilan sampel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemantauan dari awal sampai akhir: rumusan soal, penerapan pakem penyakit akibat kerja dari pajanan berulang pada pemantauan dan pengambilan sampel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemantauan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemantauan dan pengambilan sampel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada pemantauan dan pengambilan sampel. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar pemantauan dan pengambilan sampel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pemantauan dan pengambilan sampel meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada pemantauan dan pengambilan sampel. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar pemantauan dan pengambilan sampel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemantauan dan pengambilan sampel sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar pemantauan dan pengambilan sampel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemantauan dan pengambilan sampel secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada pemantauan dan pengambilan sampel. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemantauan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam parameter penentu dan sensitivitasnya pada pemantauan dan pengambilan sampel</li>
-    <li>Pokok hubungan dasar pemantauan pada subbab ini</li>
-    <li>Pokok pengambilan sampel pada subbab ini</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; kerangka kerja terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemantauan dan pengambilan sampel, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: antropometri memakai persentil 5-95 populasi pekerja. Pembaca dikenalkan pada kosakata pokoknya — pemantauan; pengambilan sampel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada pemantauan dan pengambilan sampel, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: hierarki pengendalian: eliminasi sampai APD terakhir. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemantauan dan pengambilan sampel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemantauan dan pengambilan sampel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada pemantauan dan pengambilan sampel yang memuat pemantauan: diketahui dan ditanyakan ditulis lebih dulu, pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko diterapkan pada pemantauan dan pengambilan sampel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemantauan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemantauan dan pengambilan sampel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada pemantauan dan pengambilan sampel dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian pemantauan dan pengambilan sampel dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme pemantauan dan pengambilan sampel langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian pemantauan dan pengambilan sampel dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, pemantauan dan pengambilan sampel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme pemantauan dan pengambilan sampel langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pemantauan dan pengambilan sampel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hierarki pengendalian: eliminasi sampai APD terakhir); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mekanisme pemantauan dan pengambilan sampel langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemantauan dan pengambilan sampel secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada pemantauan dan pengambilan sampel. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemantauan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme pemantauan dalam parameter penentu dan sensitivitasnya pada pemantauan dan pengambilan sampel</li>
-    <li>Pokok pengambilan sampel langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dimensi hitung terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemantauan dan pengambilan sampel sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Unsur istilah yang menyusunnya (pemantauan; pengambilan sampel) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada pemantauan dan pengambilan sampel umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemantauan dan pengambilan sampel diringkas oleh pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemantauan dan pengambilan sampel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemantauan dari awal sampai akhir: rumusan soal, penerapan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi pada pemantauan dan pengambilan sampel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemantauan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemantauan dan pengambilan sampel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada pemantauan dan pengambilan sampel dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar pemantauan dan pengambilan sampel") dan subbab berikutnya ("Penerapan pemantauan dan pengambilan sampel pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar pemantauan dan pengambilan sampel" sebagai bekal masuk; tanpa bekal itu, pemantauan dan pengambilan sampel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan pemantauan dan pengambilan sampel pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem penyakit akibat kerja dari pajanan berulang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemantauan dan pengambilan sampel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pemantauan dan pengambilan sampel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada pemantauan dan pengambilan sampel. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem NAB kebisingan 85 dBA untuk 8 jam kerja, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan pemantauan dan pengambilan sampel pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemantauan dan pengambilan sampel secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada pemantauan dan pengambilan sampel. Pada akhir subbab, pembaca sanggup membedakan pemantauan dari pengambilan sampel dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada pemantauan dan pengambilan sampel.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan pemantauan dalam parameter penentu dan sensitivitasnya pada pemantauan dan pengambilan sampel</li>
-    <li>Pokok pengambilan sampel pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; kerangka kerja terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemantauan dan pengambilan sampel, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: penyakit akibat kerja dari pajanan berulang. Istilah penyusunnya — pemantauan; pengambilan sampel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada pemantauan dan pengambilan sampel. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: antropometri memakai persentil 5-95 populasi pekerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemantauan dan pengambilan sampel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemantauan dan pengambilan sampel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada pemantauan dan pengambilan sampel yang memuat pemantauan: diketahui dan ditanyakan ditulis lebih dulu, pakem NAB kebisingan 85 dBA untuk 8 jam kerja diterapkan pada pemantauan dan pengambilan sampel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemantauan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemantauan dan pengambilan sampel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada pemantauan dan pengambilan sampel dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme pemantauan dan pengambilan sampel langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model pemantauan dan pengambilan sampel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pemantauan dan pengambilan sampel langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pemantauan dan pengambilan sampel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model pemantauan dan pengambilan sampel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pemantauan dan pengambilan sampel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (antropometri memakai persentil 5-95 populasi pekerja); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model pemantauan dan pengambilan sampel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemantauan dan pengambilan sampel secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada pemantauan dan pengambilan sampel. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemantauan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada pemantauan dan pengambilan sampel</li>
-    <li>Pokok kegagalan model pemantauan pada subbab ini</li>
-    <li>Pokok pengambilan sampel pada subbab ini</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; kerangka kerja terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemantauan dan pengambilan sampel, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: antropometri memakai persentil 5-95 populasi pekerja. Unsur istilah yang menyusunnya (pemantauan; pengambilan sampel) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada pemantauan dan pengambilan sampel umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemantauan dan pengambilan sampel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemantauan dan pengambilan sampel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada pemantauan dan pengambilan sampel yang memuat pemantauan: diketahui dan ditanyakan ditulis lebih dulu, pakem NAB kebisingan 85 dBA untuk 8 jam kerja diterapkan pada pemantauan dan pengambilan sampel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemantauan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemantauan dan pengambilan sampel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada pemantauan dan pengambilan sampel dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan pemantauan dan pengambilan sampel pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai pemantauan dan pengambilan sampel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan pemantauan dan pengambilan sampel pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, pemantauan dan pengambilan sampel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai pemantauan dan pengambilan sampel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem hierarki pengendalian: eliminasi sampai APD terakhir dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Salah tafsir yang lazim mengenai pemantauan dan pengambilan sampel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemantauan dan pengambilan sampel secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada pemantauan dan pengambilan sampel. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemantauan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai pemantauan dalam parameter penentu dan sensitivitasnya pada pemantauan dan pengambilan sampel</li>
-    <li>Pokok pengambilan sampel pada subbab ini</li>
-    <li>Kerangka: hierarki pengendalian: eliminasi sampai APD terakhir; dimensi hitung terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemantauan dan pengambilan sampel, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Istilah penyusunnya — pemantauan; pengambilan sampel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada pemantauan dan pengambilan sampel. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: antropometri memakai persentil 5-95 populasi pekerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemantauan dan pengambilan sampel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemantauan dan pengambilan sampel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada pemantauan dan pengambilan sampel yang memuat pemantauan: diketahui dan ditanyakan ditulis lebih dulu, pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian diterapkan pada pemantauan dan pengambilan sampel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemantauan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemantauan dan pengambilan sampel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada pemantauan dan pengambilan sampel dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model pemantauan dan pengambilan sampel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model pemantauan dan pengambilan sampel" sebagai bekal masuk; tanpa bekal itu, pemantauan dan pengambilan sampel kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada pemantauan dan pengambilan sampel untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan pemantauan dan pengambilan sampel". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem NAB kebisingan 85 dBA untuk 8 jam kerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pemantauan dan pengambilan sampel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (antropometri memakai persentil 5-95 populasi pekerja); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
+<summary><h3>D. Kriteria Pemilihan, Uji Kecocokan, dan Perawatan Alat Pelindung Diri</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas pemilihan, pemakaian, pengujian, dan pemeliharaan APD sebagai lapisan perlindungan terhadap risiko sisa.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Tetapkan kriteria APD berdasarkan bahaya, hasil pengukuran, kompatibilitas, kenyamanan, kemampuan pemakaian konsisten, dan kebutuhan pemeliharaan; tekankan bahwa APD bukan pengganti pengendalian yang lebih tinggi dalam hierarki. Gunakan ISO 5349-1:2001 untuk notasi penilaian getaran lengan-tangan dan ISO 2631-1:1997 untuk getaran seluruh tubuh; gunakan ICNIRP 2020 secara tepat sebagai rujukan paparan EMF pada rentang 100 kHz hingga 300 GHz [S4][S5][S6].</p>
+<h4>Poin bahasan</h4><p>Bahas kecocokan pelindung pendengaran dengan tingkat dan spektrum bising, ukuran dan kesesuaian respirator bila diperlukan, sarung tangan sesuai tugas, pelindung mata, pakaian panas, serta perlindungan terhadap radiasi yang relevan. Untuk pelindung pendengaran, nilai kebutuhan atenuasi dan komunikasi; untuk respirator, bedakan pemeriksaan segel setiap pemakaian dari uji kecocokan yang diwajibkan oleh program dan ketentuan yang berlaku.</p>
+<h4>Definisi &amp; notasi</h4><p>Uji kecocokan menilai kesesuaian ukuran dan model APD dengan pengguna melalui metode yang ditetapkan; inspeksi pemakaian memeriksa kondisi dan pemasangan saat digunakan. ISO 5349-1:2001 menetapkan pengukuran getaran lengan-tangan triaksial pada 8–1000 Hz dengan notasi a_hv dan A(8), EAV 2,5 m/s² serta ELV 5,0 m/s²; ISO 2631-1:1997 membahas getaran seluruh tubuh 0,5–80 Hz untuk kesehatan atau kenyamanan dan 0,1–0,5 Hz untuk mabuk gerak dengan r.m.s. terboboti frekuensi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pilih APD setelah mengidentifikasi bahaya dan paparan sisa, cocokkan spesifikasi dengan standar atau sertifikasi yang relevan, uji kecocokan bila dipersyaratkan, lalu latih pemakaian, pelepasan, penyimpanan, dan pelaporan kerusakan. Untuk paparan getaran lengan-tangan, A(8) = a_hv × akar kuadrat(T/8), dengan T dalam jam; catat durasi dan arah pengukuran, bandingkan hasil secara hati-hati dengan nilai rujukan ISO, serta jangan menganggap sarung tangan sebagai pengendalian getaran yang memadai tanpa bukti kinerja.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: alat menghasilkan a_hv = 4 m/s² selama 2 jam; A(8) = 4 × akar kuadrat(2/8) = 2 m/s², di bawah EAV 2,5 m/s² sebagai perbandingan nilai rujukan ISO, bukan kesimpulan bahwa risiko nol. Latihan: untuk a_hv = 5 m/s² selama 4 jam, berapa A(8); kunci: 5 × akar kuadrat(4/8) = sekitar 3,54 m/s², sehingga melampaui EAV dan memerlukan evaluasi pengendalian.</p>
+<h4>Batas Cakupan</h4><p>Angka rujukan ISO dan ICNIRP tidak otomatis menjadi batas hukum Indonesia atau kriteria pemilihan APD; verifikasi aturan, edisi, konteks penerapan, dan penilaian risiko setempat. SAR dalam rujukan ICNIRP 2020 mencakup SAR seluruh tubuh 4 W/kg yang dikaitkan dengan kenaikan suhu inti 1 °C pada 30 menit dan SAR lokal untuk 10 g jaringan; angka ini tidak boleh dipakai tanpa konteks batas paparan dan kondisi pengukuran.</p>
+<h4>Keterkaitan</h4><p>APD dipilih setelah pengendalian sumber dan jalur paparan ditelaah pada Subbab A dan B, serta prosedur pemakaian ditetapkan pada Subbab C. Biaya pembelian, uji kecocokan, penggantian, pembersihan, dan waktu pelatihan harus dimasukkan dalam perbandingan alternatif pada Subbab E.</p>
 </details>
 
 <details>
-<summary><h2>Bab 11: Contoh penerapan gagasan pemantauan dan pengambilan sampel</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui pengertian pemantauan dan pengambilan sampel dan kedudukannya dalam bab ini; Mekanisme pemantauan dan pengambilan sampel langkah demi langkah; Bukti, data, dan contoh pendukung pemantauan dan pengambilan sampel; Batas keabsahan dan kegagalan model pemantauan dan pengambilan sampel. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan pemantauan dan pengambilan sampel sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian pemantauan dan pengambilan sampel dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemantauan dan pengambilan sampel secara tepat dalam rangkaian contoh penerapan gagasan pemantauan dan pengambilan sampel. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemantauan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian pemantauan dalam contoh penerapan gagasan pemantauan dan pengambilan sampel</li>
-    <li>Pokok pengambilan sampel pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; dimensi hitung terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemantauan dan pengambilan sampel dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Unsur istilah yang menyusunnya (pemantauan; pengambilan sampel) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan pemantauan dan pengambilan sampel umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemantauan dan pengambilan sampel bertumpu pada pakem kelompok ini: hierarki pengendalian: eliminasi sampai APD terakhir. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemantauan dan pengambilan sampel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan pemantauan dan pengambilan sampel diambil kasus yang memuat pemantauan, lalu pemantauan dan pengambilan sampel dikerjakan mengikuti pakem antropometri memakai persentil 5-95 populasi pekerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemantauan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemantauan dan pengambilan sampel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan pemantauan dan pengambilan sampel. Ruang subbab berikutnya ("Mekanisme pemantauan dan pengambilan sampel langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pemantauan dan pengambilan sampel meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan pemantauan dan pengambilan sampel. Ke depan, hasilnya diteruskan ke "Mekanisme pemantauan dan pengambilan sampel langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan pemantauan dan pengambilan sampel dengan pakem penyakit akibat kerja dari pajanan berulang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme pemantauan dan pengambilan sampel langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemantauan dan pengambilan sampel secara tepat dalam rangkaian contoh penerapan gagasan pemantauan dan pengambilan sampel. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemantauan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme pemantauan dalam contoh penerapan gagasan pemantauan dan pengambilan sampel</li>
-    <li>Pokok pengambilan sampel langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: hierarki pengendalian: eliminasi sampai APD terakhir; kerangka kerja terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemantauan dan pengambilan sampel sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: hierarki pengendalian: eliminasi sampai APD terakhir. Unsur istilah yang menyusunnya (pemantauan; pengambilan sampel) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan pemantauan dan pengambilan sampel umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemantauan dan pengambilan sampel diringkas oleh pakem kelompok berikut: penyakit akibat kerja dari pajanan berulang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemantauan dan pengambilan sampel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemantauan dari awal sampai akhir: rumusan soal, penerapan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian pada pemantauan dan pengambilan sampel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemantauan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemantauan dan pengambilan sampel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan pemantauan dan pengambilan sampel. Ruang subbab sebelumnya ("Pengertian pemantauan dan pengambilan sampel dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung pemantauan dan pengambilan sampel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian pemantauan dan pengambilan sampel dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, pemantauan dan pengambilan sampel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung pemantauan dan pengambilan sampel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemantauan dan pengambilan sampel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pemantauan dan pengambilan sampel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan pemantauan dan pengambilan sampel. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem penyakit akibat kerja dari pajanan berulang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung pemantauan dan pengambilan sampel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemantauan dan pengambilan sampel secara tepat dalam rangkaian contoh penerapan gagasan pemantauan dan pengambilan sampel. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemantauan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan pemantauan dan pengambilan sampel</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung pemantauan pada subbab ini</li>
-    <li>Kerangka: hierarki pengendalian: eliminasi sampai APD terakhir; kerangka kerja terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemantauan dan pengambilan sampel, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: NAB kebisingan 85 dBA untuk 8 jam kerja. Pembaca dikenalkan pada kosakata pokoknya — pemantauan; pengambilan sampel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan pemantauan dan pengambilan sampel, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemantauan dan pengambilan sampel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemantauan dan pengambilan sampel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan pemantauan dan pengambilan sampel yang memuat pemantauan: diketahui dan ditanyakan ditulis lebih dulu, pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko diterapkan pada pemantauan dan pengambilan sampel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemantauan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemantauan dan pengambilan sampel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan pemantauan dan pengambilan sampel dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme pemantauan dan pengambilan sampel langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model pemantauan dan pengambilan sampel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pemantauan dan pengambilan sampel langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pemantauan dan pengambilan sampel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model pemantauan dan pengambilan sampel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model pemantauan dan pengambilan sampel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemantauan dan pengambilan sampel secara tepat dalam rangkaian contoh penerapan gagasan pemantauan dan pengambilan sampel. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemantauan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam contoh penerapan gagasan pemantauan dan pengambilan sampel</li>
-    <li>Pokok kegagalan model pemantauan pada subbab ini</li>
-    <li>Pokok pengambilan sampel pada subbab ini</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; kerangka kerja terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemantauan dan pengambilan sampel sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: penyakit akibat kerja dari pajanan berulang. Pembaca dikenalkan pada kosakata pokoknya — pemantauan; pengambilan sampel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan pemantauan dan pengambilan sampel, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemantauan dan pengambilan sampel diringkas oleh pakem kelompok berikut: hierarki pengendalian: eliminasi sampai APD terakhir. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemantauan dan pengambilan sampel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemantauan dari awal sampai akhir: rumusan soal, penerapan pakem NAB kebisingan 85 dBA untuk 8 jam kerja pada pemantauan dan pengambilan sampel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemantauan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemantauan dan pengambilan sampel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan pemantauan dan pengambilan sampel. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung pemantauan dan pengambilan sampel") dan subbab berikutnya ("Salah tafsir yang lazim mengenai pemantauan dan pengambilan sampel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung pemantauan dan pengambilan sampel" sebagai bekal masuk; tanpa bekal itu, pemantauan dan pengambilan sampel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai pemantauan dan pengambilan sampel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemantauan dan pengambilan sampel sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai pemantauan dan pengambilan sampel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemantauan dan pengambilan sampel secara tepat dalam rangkaian contoh penerapan gagasan pemantauan dan pengambilan sampel. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemantauan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai pemantauan dalam contoh penerapan gagasan pemantauan dan pengambilan sampel</li>
-    <li>Pokok pengambilan sampel pada subbab ini</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; kerangka kerja terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemantauan dan pengambilan sampel dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — identifikasi bahaya dan penilaian risiko mendahului pengendalian. Pembaca dikenalkan pada kosakata pokoknya — pemantauan; pengambilan sampel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan pemantauan dan pengambilan sampel, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemantauan dan pengambilan sampel bertumpu pada pakem kelompok ini: antropometri memakai persentil 5-95 populasi pekerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemantauan dan pengambilan sampel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan pemantauan dan pengambilan sampel diambil kasus yang memuat pemantauan, lalu pemantauan dan pengambilan sampel dikerjakan mengikuti pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemantauan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemantauan dan pengambilan sampel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan pemantauan dan pengambilan sampel. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model pemantauan dan pengambilan sampel") dan subbab berikutnya ("Pertanyaan terbuka terkait pemantauan dan pengambilan sampel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model pemantauan dan pengambilan sampel" sebagai bekal masuk; tanpa bekal itu, pemantauan dan pengambilan sampel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait pemantauan dan pengambilan sampel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan pemantauan dan pengambilan sampel dengan pakem penyakit akibat kerja dari pajanan berulang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pemantauan dan pengambilan sampel, kekeliruan khas pembaca adalah tertukar antara pemantauan dan pengambilan sampel, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Pertanyaan terbuka terkait pemantauan dan pengambilan sampel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemantauan dan pengambilan sampel secara tepat dalam rangkaian contoh penerapan gagasan pemantauan dan pengambilan sampel. Pada akhir subbab, pembaca sanggup membedakan pemantauan dari pengambilan sampel dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan pemantauan dan pengambilan sampel.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait pemantauan dalam contoh penerapan gagasan pemantauan dan pengambilan sampel</li>
-    <li>Pokok pengambilan sampel pada subbab ini</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; dimensi hitung terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemantauan dan pengambilan sampel sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Unsur istilah yang menyusunnya (pemantauan; pengambilan sampel) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan pemantauan dan pengambilan sampel umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemantauan dan pengambilan sampel diringkas oleh pakem kelompok berikut: penyakit akibat kerja dari pajanan berulang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemantauan dan pengambilan sampel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemantauan dari awal sampai akhir: rumusan soal, penerapan pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko pada pemantauan dan pengambilan sampel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemantauan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemantauan dan pengambilan sampel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan pemantauan dan pengambilan sampel dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai pemantauan dan pengambilan sampel") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pemantauan dan pengambilan sampel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai pemantauan dan pengambilan sampel" sebagai bekal masuk; tanpa bekal itu, pemantauan dan pengambilan sampel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pemantauan dan pengambilan sampel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem NAB kebisingan 85 dBA untuk 8 jam kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemantauan dan pengambilan sampel sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sejarah singkat pemahaman tentang pemantauan dan pengambilan sampel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemantauan dan pengambilan sampel secara tepat dalam rangkaian contoh penerapan gagasan pemantauan dan pengambilan sampel. Pada akhir subbab, pembaca sanggup membedakan pemantauan dari pengambilan sampel dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan pemantauan dan pengambilan sampel.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang pemantauan dalam contoh penerapan gagasan pemantauan dan pengambilan sampel</li>
-    <li>Pokok pengambilan sampel pada subbab ini</li>
-    <li>Kerangka: hierarki pengendalian: eliminasi sampai APD terakhir; kerangka kerja terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemantauan dan pengambilan sampel dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — identifikasi bahaya dan penilaian risiko mendahului pengendalian. Pembaca dikenalkan pada kosakata pokoknya — pemantauan; pengambilan sampel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan pemantauan dan pengambilan sampel, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemantauan dan pengambilan sampel bertumpu pada pakem kelompok ini: NAB kebisingan 85 dBA untuk 8 jam kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemantauan dan pengambilan sampel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan pemantauan dan pengambilan sampel diambil kasus yang memuat pemantauan, lalu pemantauan dan pengambilan sampel dikerjakan mengikuti pakem penyakit akibat kerja dari pajanan berulang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemantauan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemantauan dan pengambilan sampel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan pemantauan dan pengambilan sampel. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait pemantauan dan pengambilan sampel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait pemantauan dan pengambilan sampel" sebagai bekal masuk; tanpa bekal itu, pemantauan dan pengambilan sampel kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan pemantauan dan pengambilan sampel untuk dipakai pada bab berikutnya, "Teknik analisis terkait pemantauan dan pengambilan sampel". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan pemantauan dan pengambilan sampel dengan pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h3>E. Evaluasi Efektivitas Biaya-Manfaat dari Alternatif Intervensi Pengendalian</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini menyusun perbandingan alternatif pengendalian dengan memasukkan efektivitas, biaya siklus hidup, kelayakan, dan ketidakpastian.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Jelaskan cara membandingkan pilihan tanpa mengutamakan biaya terendah di atas kewajiban mengendalikan risiko secara memadai. Gunakan hasil pengukuran dan kriteria Permenaker RI No. 5/2018 sebagai dasar konteks penilaian faktor fisik serta perhatikan kebutuhan pengujian eksternal minimal setahun sekali sebagaimana dirujuk dalam ketentuan tersebut [S1].</p>
+<h4>Poin bahasan</h4><p>Bandingkan eliminasi, substitusi, rekayasa, administratif, dan APD berdasarkan besarnya pengurangan risiko, jumlah pekerja terlindungi, waktu penerapan, keandalan, pemeliharaan, dampak produksi, penerimaan pekerja, dan risiko sisa. Gunakan biaya siklus hidup, bukan hanya biaya pembelian; dokumentasikan asumsi, horizon waktu, tingkat harga, manfaat yang dapat diukur, dampak yang belum dapat dinilai dalam uang, serta alasan pemilihan akhir.</p>
+<h4>Definisi &amp; notasi</h4><p>Biaya siklus hidup adalah keseluruhan biaya penerapan, operasi, inspeksi, pemeliharaan, pelatihan, penggantian, dan penghentian selama masa evaluasi. Efektivitas biaya membandingkan biaya dengan hasil pengendalian yang dicapai, sedangkan analisis biaya-manfaat membandingkan nilai biaya dan manfaat dalam satuan yang sebanding; kedua metode tidak menghapus kewajiban keselamatan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung biaya kini setiap alternatif sebagai jumlah biaya tahun ke-t dibagi (1 + r)^t, dengan r sebagai tingkat diskonto dan t sebagai tahun; nyatakan pula asumsi umur pakai dan nilai sisa. Perkirakan manfaat hanya dengan data yang dapat dipertanggungjawabkan, lakukan analisis sensitivitas untuk biaya dan kinerja, lalu singkirkan pilihan yang tidak memenuhi persyaratan hukum atau tidak menurunkan risiko ke tingkat yang dapat diterima.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: penghalang mesin berbiaya awal Rp40 juta dan pemeliharaan Rp5 juta per tahun selama 3 tahun memiliki biaya nominal Rp55 juta; alternatif APD berbiaya awal Rp4 juta per tahun dan pelatihan Rp2 juta per tahun selama 3 tahun berjumlah Rp18 juta, tetapi melindungi hanya pengguna yang memakainya dengan benar. Latihan: bila biaya awal penghalang menjadi Rp34 juta dengan biaya pemeliharaan tetap, berapa total nominal 3 tahun; kunci: Rp49 juta, lalu efektivitas dan jumlah pekerja terlindungi tetap harus dibandingkan sebelum memilih.</p>
+<h4>Batas Cakupan</h4><p>Contoh tidak memasukkan inflasi, diskonto, kehilangan produksi, manfaat kesehatan jangka panjang, atau nilai sisa, sehingga bukan hasil analisis investasi final. Manfaat kesehatan tidak boleh direduksi menjadi angka uang saja, dan alternatif berbiaya rendah tidak dapat diterima bila pengendaliannya tidak memadai.</p>
+<h4>Keterkaitan</h4><p>Data biaya dan kinerja berasal dari alternatif yang disaring melalui Subbab A hingga D, termasuk hasil pengukuran, kecocokan teknis, dan risiko sisa. Hasil evaluasi menjadi dasar rekomendasi, anggaran, jadwal pelaksanaan, dan pemantauan ulang efektivitas pengendalian.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 12: Teknik analisis terkait pemantauan dan pengambilan sampel</h2></summary>
+<summary><h2>Bab 17: Integrasi Pemantauan Kesehatan Kerja dan Rekam Medis Dasar</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pengaitan hasil pemantauan lingkungan kerja dengan pemantauan kesehatan, pencatatan dasar, dan komunikasi hasil. Bab ini bukan panduan diagnosis atau pengganti penilaian tenaga kesehatan kerja, ketentuan hukum yang berlaku, maupun prosedur tanggap darurat.</p>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui besaran penentu dan hubungan dasar pemantauan dan pengambilan sampel; Mekanisme pemantauan dan pengambilan sampel langkah demi langkah; Bukti, data, dan contoh pendukung pemantauan dan pengambilan sampel; Pertanyaan terbuka terkait pemantauan dan pengambilan sampel. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait pemantauan dan pengambilan sampel sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar pemantauan dan pengambilan sampel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemantauan dan pengambilan sampel secara tepat dalam rangkaian teknik analisis terkait pemantauan dan pengambilan sampel. Pada akhir subbab, pembaca sanggup membedakan pemantauan dari pengambilan sampel dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait pemantauan dan pengambilan sampel.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam teknik analisis terkait pemantauan dan pengambilan sampel</li>
-    <li>Pokok hubungan dasar pemantauan pada subbab ini</li>
-    <li>Pokok pengambilan sampel pada subbab ini</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; dimensi hitung terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemantauan dan pengambilan sampel, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Unsur istilah yang menyusunnya (pemantauan; pengambilan sampel) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait pemantauan dan pengambilan sampel umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemantauan dan pengambilan sampel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemantauan dan pengambilan sampel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait pemantauan dan pengambilan sampel yang memuat pemantauan: diketahui dan ditanyakan ditulis lebih dulu, pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian diterapkan pada pemantauan dan pengambilan sampel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemantauan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemantauan dan pengambilan sampel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait pemantauan dan pengambilan sampel. Ruang subbab berikutnya ("Mekanisme pemantauan dan pengambilan sampel langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pemantauan dan pengambilan sampel meletakkan bekal bagi seluruh rangkaian teknik analisis terkait pemantauan dan pengambilan sampel. Ke depan, hasilnya diteruskan ke "Mekanisme pemantauan dan pengambilan sampel langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem antropometri memakai persentil 5-95 populasi pekerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pemantauan dan pengambilan sampel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (SMK3 menurut PP 50/2012 untuk perusahaan berisiko); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme pemantauan dan pengambilan sampel langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemantauan dan pengambilan sampel secara tepat dalam rangkaian teknik analisis terkait pemantauan dan pengambilan sampel. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemantauan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme pemantauan dalam teknik analisis terkait pemantauan dan pengambilan sampel</li>
-    <li>Pokok pengambilan sampel langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; dimensi hitung terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemantauan dan pengambilan sampel sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Istilah penyusunnya — pemantauan; pengambilan sampel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait pemantauan dan pengambilan sampel. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemantauan dan pengambilan sampel diringkas oleh pakem kelompok berikut: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemantauan dan pengambilan sampel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemantauan dari awal sampai akhir: rumusan soal, penerapan pakem antropometri memakai persentil 5-95 populasi pekerja pada pemantauan dan pengambilan sampel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemantauan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemantauan dan pengambilan sampel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait pemantauan dan pengambilan sampel. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar pemantauan dan pengambilan sampel") dan subbab berikutnya ("Bukti, data, dan contoh pendukung pemantauan dan pengambilan sampel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar pemantauan dan pengambilan sampel" sebagai bekal masuk; tanpa bekal itu, pemantauan dan pengambilan sampel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung pemantauan dan pengambilan sampel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem penyakit akibat kerja dari pajanan berulang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemantauan dan pengambilan sampel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pemantauan dan pengambilan sampel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait pemantauan dan pengambilan sampel. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung pemantauan dan pengambilan sampel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemantauan dan pengambilan sampel secara tepat dalam rangkaian teknik analisis terkait pemantauan dan pengambilan sampel. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemantauan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam teknik analisis terkait pemantauan dan pengambilan sampel</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung pemantauan pada subbab ini</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; kerangka kerja terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemantauan dan pengambilan sampel, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Unsur istilah yang menyusunnya (pemantauan; pengambilan sampel) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait pemantauan dan pengambilan sampel umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: antropometri memakai persentil 5-95 populasi pekerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemantauan dan pengambilan sampel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemantauan dan pengambilan sampel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait pemantauan dan pengambilan sampel yang memuat pemantauan: diketahui dan ditanyakan ditulis lebih dulu, pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian diterapkan pada pemantauan dan pengambilan sampel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemantauan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemantauan dan pengambilan sampel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait pemantauan dan pengambilan sampel dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme pemantauan dan pengambilan sampel langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait pemantauan dan pengambilan sampel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pemantauan dan pengambilan sampel langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pemantauan dan pengambilan sampel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait pemantauan dan pengambilan sampel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem penyakit akibat kerja dari pajanan berulang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait pemantauan dan pengambilan sampel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemantauan dan pengambilan sampel secara tepat dalam rangkaian teknik analisis terkait pemantauan dan pengambilan sampel. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemantauan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait pemantauan dalam teknik analisis terkait pemantauan dan pengambilan sampel</li>
-    <li>Pokok pengambilan sampel pada subbab ini</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; dimensi hitung terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemantauan dan pengambilan sampel sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Istilah penyusunnya — pemantauan; pengambilan sampel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait pemantauan dan pengambilan sampel. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemantauan dan pengambilan sampel diringkas oleh pakem kelompok berikut: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemantauan dan pengambilan sampel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemantauan dari awal sampai akhir: rumusan soal, penerapan pakem antropometri memakai persentil 5-95 populasi pekerja pada pemantauan dan pengambilan sampel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemantauan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemantauan dan pengambilan sampel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait pemantauan dan pengambilan sampel. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung pemantauan dan pengambilan sampel") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pemantauan dan pengambilan sampel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung pemantauan dan pengambilan sampel" sebagai bekal masuk; tanpa bekal itu, pemantauan dan pengambilan sampel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pemantauan dan pengambilan sampel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemantauan dan pengambilan sampel sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang pemantauan dan pengambilan sampel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemantauan dan pengambilan sampel secara tepat dalam rangkaian teknik analisis terkait pemantauan dan pengambilan sampel. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemantauan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang pemantauan dalam teknik analisis terkait pemantauan dan pengambilan sampel</li>
-    <li>Pokok pengambilan sampel pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; dimensi hitung terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemantauan dan pengambilan sampel sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: penyakit akibat kerja dari pajanan berulang. Pembaca dikenalkan pada kosakata pokoknya — pemantauan; pengambilan sampel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait pemantauan dan pengambilan sampel, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemantauan dan pengambilan sampel diringkas oleh pakem kelompok berikut: hierarki pengendalian: eliminasi sampai APD terakhir. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemantauan dan pengambilan sampel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemantauan dari awal sampai akhir: rumusan soal, penerapan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi pada pemantauan dan pengambilan sampel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemantauan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemantauan dan pengambilan sampel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait pemantauan dan pengambilan sampel dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait pemantauan dan pengambilan sampel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait pemantauan dan pengambilan sampel" sebagai bekal masuk; tanpa bekal itu, pemantauan dan pengambilan sampel kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait pemantauan dan pengambilan sampel untuk dipakai pada bab berikutnya, "Pendalaman: getaran (lengan–tangan dan seluruh tubuh — teori getaran milik". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemantauan dan pengambilan sampel sebagai bahan mentahnya.</p>
-
-  </details>
-
+<details>
+<summary><h3>A. Keterkaitan Data Pengukuran Lingkungan Kerja dengan Pemeriksaan Kesehatan Berkala</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini berfokus pada penggunaan data paparan lingkungan kerja untuk merencanakan dan menafsirkan pemantauan kesehatan berkala.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Jelaskan cara menghubungkan hasil pengukuran paparan, riwayat tugas, dan pemeriksaan kesehatan berkala untuk mengenali pola risiko serta menentukan tindak lanjut yang sesuai [S1]. Tekankan bahwa hasil pengukuran lingkungan menunjukkan kondisi paparan, bukan diagnosis individu.</p>
+<h4>Poin bahasan</h4><p>Uraikan pencatatan identitas area dan tugas, durasi serta waktu pengukuran, metode, alat, kalibrasi, kondisi operasi, dan pekerja atau kelompok yang terpapar; bandingkan kondisi representatif dan kondisi puncak. Hubungkan paparan kebisingan, iklim kerja, getaran, pencahayaan, dan faktor lain yang relevan dengan riwayat kerja, keluhan, hasil pemeriksaan, pengendalian, serta tindak lanjut; nilai kepatuhan menggunakan ketentuan yang berlaku.</p>
+<h4>Definisi &amp; notasi</h4><p>Paparan adalah kontak pekerja dengan faktor lingkungan kerja menurut intensitas, durasi, frekuensi, dan jalur pajanan; pemeriksaan berkala adalah pemantauan kesehatan berulang sesuai risiko kerja dan program yang ditetapkan. NAB adalah nilai ambang batas menurut rujukan dan ruang lingkupnya, sedangkan ISBB adalah indeks suhu basah dan bola untuk penilaian iklim kerja panas.</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun tabel penghubung berisi pekerja atau kelompok, tugas, lokasi, faktor bahaya, hasil ukur beserta satuan dan waktu, tindakan pengendalian, keluhan, hasil pemeriksaan yang relevan, serta status tindak lanjut. Verifikasi metode dan keterwakilan pengukuran, bandingkan dengan kriteria yang tepat, telaah tren bersama tenaga kesehatan kerja, lalu dokumentasikan keputusan, penanggung jawab, dan tanggal peninjauan; jangan menyimpulkan sebab-akibat dari satu hasil ukur saja.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pengukuran kebisingan representatif di stasiun kerja menunjukkan 88 dBA selama giliran 8 jam, lebih tinggi 3 dB daripada NAB kebisingan 85 dBA untuk 8 jam menurut Permenaker RI No. 5/2018; data tersebut memicu peninjauan pengendalian dan pemantauan kesehatan pendengaran, bukan diagnosis gangguan dengar [S1]. Latihan: bila hasil ulang di area yang sama 83 dBA untuk giliran 8 jam, berapa selisih terhadap NAB 85 dBA? Kunci: 2 dB di bawah NAB; tetap catat metode dan kondisi pengukuran.</p>
+<h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan diagnosis, kelayakan kerja individual, atau jadwal pemeriksaan universal, karena penentuannya memerlukan tenaga kesehatan dan pertimbangan ketentuan yang berlaku. Hasil pemantauan tidak boleh digunakan sebagai pengganti pengendalian bahaya di sumber, jalur, dan pekerja.</p>
+<h4>Keterkaitan</h4><p>Data paparan yang tertata menjadi masukan bagi skrining audiometri pada Subbab B serta pemantauan gejala pada Subbab C. Tata kelola akses, penyampaian hasil, dan komunikasi pengendalian dibahas lebih lanjut pada Subbab D dan E.</p>
 </details>
 
 <details>
-<summary><h2>Bab 13: Pendalaman: getaran (lengan–tangan dan seluruh tubuh — teori getaran milik</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui pengertian getaran (lengan–tangan dan seluruh tubuh — teori getaran milik dan kedudukannya dalam bab ini; Mekanisme getaran (lengan–tangan dan seluruh tubuh — teori getaran milik langkah demi langkah; Penerapan getaran (lengan–tangan dan seluruh tubuh — teori getaran milik pada kasus nyata; Pertanyaan terbuka terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: getaran (lengan–tangan dan seluruh tubuh — teori getaran milik sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian getaran (lengan–tangan dan seluruh tubuh — teori getaran milik dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan getaran (lengan–tangan dan seluruh tubuh — teori getaran milik secara tepat dalam rangkaian pendalaman: getaran (lengan–tangan dan seluruh tubuh — teori getaran milik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok getaran (lengan–tangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian getaran (lengan–tangan dalam pendalaman: getaran (lengan–tangan dan seluruh tubuh — teori getaran milik</li>
-    <li>Pokok seluruh tubuh — teori getaran milik pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; kerangka kerja terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: getaran (lengan–tangan dan seluruh tubuh — teori getaran milik dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Pembaca dikenalkan pada kosakata pokoknya — getaran (lengan–tangan; seluruh tubuh — teori getaran milik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: getaran (lengan–tangan dan seluruh tubuh — teori getaran milik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada getaran (lengan–tangan dan seluruh tubuh — teori getaran milik bertumpu pada pakem kelompok ini: NAB kebisingan 85 dBA untuk 8 jam kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal getaran (lengan–tangan dan seluruh tubuh — teori getaran milik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: getaran (lengan–tangan dan seluruh tubuh — teori getaran milik diambil kasus yang memuat getaran (lengan–tangan, lalu getaran (lengan–tangan dan seluruh tubuh — teori getaran milik dikerjakan mengikuti pakem antropometri memakai persentil 5-95 populasi pekerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data getaran (lengan–tangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga getaran (lengan–tangan dan seluruh tubuh — teori getaran milik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: getaran (lengan–tangan dan seluruh tubuh — teori getaran milik dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme getaran (lengan–tangan dan seluruh tubuh — teori getaran milik langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, getaran (lengan–tangan dan seluruh tubuh — teori getaran milik meletakkan bekal bagi seluruh rangkaian pendalaman: getaran (lengan–tangan dan seluruh tubuh — teori getaran milik. Ke depan, hasilnya diteruskan ke "Mekanisme getaran (lengan–tangan dan seluruh tubuh — teori getaran milik langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pendalaman: getaran (lengan–tangan dan seluruh tubuh — teori getaran milik dengan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme getaran (lengan–tangan dan seluruh tubuh — teori getaran milik langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan getaran (lengan–tangan dan seluruh tubuh — teori getaran milik secara tepat dalam rangkaian pendalaman: getaran (lengan–tangan dan seluruh tubuh — teori getaran milik. Pada akhir subbab, pembaca sanggup membedakan getaran (lengan–tangan dari seluruh tubuh — teori getaran milik dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: getaran (lengan–tangan dan seluruh tubuh — teori getaran milik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme getaran (lengan–tangan dalam pendalaman: getaran (lengan–tangan dan seluruh tubuh — teori getaran milik</li>
-    <li>Pokok seluruh tubuh — teori getaran milik langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; dimensi hitung terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: getaran (lengan–tangan dan seluruh tubuh — teori getaran milik dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — identifikasi bahaya dan penilaian risiko mendahului pengendalian. Istilah penyusunnya — getaran (lengan–tangan; seluruh tubuh — teori getaran milik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: getaran (lengan–tangan dan seluruh tubuh — teori getaran milik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada getaran (lengan–tangan dan seluruh tubuh — teori getaran milik bertumpu pada pakem kelompok ini: antropometri memakai persentil 5-95 populasi pekerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal getaran (lengan–tangan dan seluruh tubuh — teori getaran milik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: getaran (lengan–tangan dan seluruh tubuh — teori getaran milik diambil kasus yang memuat getaran (lengan–tangan, lalu getaran (lengan–tangan dan seluruh tubuh — teori getaran milik dikerjakan mengikuti pakem hierarki pengendalian: eliminasi sampai APD terakhir sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data getaran (lengan–tangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga getaran (lengan–tangan dan seluruh tubuh — teori getaran milik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: getaran (lengan–tangan dan seluruh tubuh — teori getaran milik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian getaran (lengan–tangan dan seluruh tubuh — teori getaran milik dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan getaran (lengan–tangan dan seluruh tubuh — teori getaran milik pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian getaran (lengan–tangan dan seluruh tubuh — teori getaran milik dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, getaran (lengan–tangan dan seluruh tubuh — teori getaran milik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan getaran (lengan–tangan dan seluruh tubuh — teori getaran milik pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pendalaman: getaran (lengan–tangan dan seluruh tubuh — teori getaran milik dengan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada getaran (lengan–tangan dan seluruh tubuh — teori getaran milik, kekeliruan khas pembaca adalah tertukar antara getaran (lengan–tangan dan seluruh tubuh — teori getaran milik, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan getaran (lengan–tangan dan seluruh tubuh — teori getaran milik pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan getaran (lengan–tangan dan seluruh tubuh — teori getaran milik secara tepat dalam rangkaian pendalaman: getaran (lengan–tangan dan seluruh tubuh — teori getaran milik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil getaran (lengan–tangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan getaran (lengan–tangan dalam pendalaman: getaran (lengan–tangan dan seluruh tubuh — teori getaran milik</li>
-    <li>Pokok seluruh tubuh — teori getaran milik pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; dimensi hitung terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti getaran (lengan–tangan dan seluruh tubuh — teori getaran milik sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: NAB kebisingan 85 dBA untuk 8 jam kerja. Istilah penyusunnya — getaran (lengan–tangan; seluruh tubuh — teori getaran milik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: getaran (lengan–tangan dan seluruh tubuh — teori getaran milik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur getaran (lengan–tangan dan seluruh tubuh — teori getaran milik diringkas oleh pakem kelompok berikut: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi getaran (lengan–tangan dan seluruh tubuh — teori getaran milik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus getaran (lengan–tangan dari awal sampai akhir: rumusan soal, penerapan pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko pada getaran (lengan–tangan dan seluruh tubuh — teori getaran milik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data getaran (lengan–tangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang getaran (lengan–tangan dan seluruh tubuh — teori getaran milik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: getaran (lengan–tangan dan seluruh tubuh — teori getaran milik. Ruang subbab sebelumnya ("Mekanisme getaran (lengan–tangan dan seluruh tubuh — teori getaran milik langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme getaran (lengan–tangan dan seluruh tubuh — teori getaran milik langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, getaran (lengan–tangan dan seluruh tubuh — teori getaran milik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem hierarki pengendalian: eliminasi sampai APD terakhir; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil getaran (lengan–tangan dan seluruh tubuh — teori getaran milik sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada getaran (lengan–tangan dan seluruh tubuh — teori getaran milik rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: getaran (lengan–tangan dan seluruh tubuh — teori getaran milik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan getaran (lengan–tangan dan seluruh tubuh — teori getaran milik secara tepat dalam rangkaian pendalaman: getaran (lengan–tangan dan seluruh tubuh — teori getaran milik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai getaran (lengan–tangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait getaran (lengan–tangan dalam pendalaman: getaran (lengan–tangan dan seluruh tubuh — teori getaran milik</li>
-    <li>Pokok seluruh tubuh — teori getaran milik pada subbab ini</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; dimensi hitung terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti getaran (lengan–tangan dan seluruh tubuh — teori getaran milik sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: penyakit akibat kerja dari pajanan berulang. Pembaca dikenalkan pada kosakata pokoknya — getaran (lengan–tangan; seluruh tubuh — teori getaran milik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: getaran (lengan–tangan dan seluruh tubuh — teori getaran milik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur getaran (lengan–tangan dan seluruh tubuh — teori getaran milik diringkas oleh pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi getaran (lengan–tangan dan seluruh tubuh — teori getaran milik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus getaran (lengan–tangan dari awal sampai akhir: rumusan soal, penerapan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian pada getaran (lengan–tangan dan seluruh tubuh — teori getaran milik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data getaran (lengan–tangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang getaran (lengan–tangan dan seluruh tubuh — teori getaran milik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: getaran (lengan–tangan dan seluruh tubuh — teori getaran milik. Ruang subbab sebelumnya ("Penerapan getaran (lengan–tangan dan seluruh tubuh — teori getaran milik pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang getaran (lengan–tangan dan seluruh tubuh — teori getaran milik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan getaran (lengan–tangan dan seluruh tubuh — teori getaran milik pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, getaran (lengan–tangan dan seluruh tubuh — teori getaran milik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang getaran (lengan–tangan dan seluruh tubuh — teori getaran milik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil getaran (lengan–tangan dan seluruh tubuh — teori getaran milik sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang getaran (lengan–tangan dan seluruh tubuh — teori getaran milik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan getaran (lengan–tangan dan seluruh tubuh — teori getaran milik secara tepat dalam rangkaian pendalaman: getaran (lengan–tangan dan seluruh tubuh — teori getaran milik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai getaran (lengan–tangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang getaran (lengan–tangan dalam pendalaman: getaran (lengan–tangan dan seluruh tubuh — teori getaran milik</li>
-    <li>Pokok seluruh tubuh — teori getaran milik pada subbab ini</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; kerangka kerja terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti getaran (lengan–tangan dan seluruh tubuh — teori getaran milik sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Unsur istilah yang menyusunnya (getaran (lengan–tangan; seluruh tubuh — teori getaran milik) diurai lebih dulu, sebab kekeliruan pada pendalaman: getaran (lengan–tangan dan seluruh tubuh — teori getaran milik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur getaran (lengan–tangan dan seluruh tubuh — teori getaran milik diringkas oleh pakem kelompok berikut: penyakit akibat kerja dari pajanan berulang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi getaran (lengan–tangan dan seluruh tubuh — teori getaran milik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus getaran (lengan–tangan dari awal sampai akhir: rumusan soal, penerapan pakem NAB kebisingan 85 dBA untuk 8 jam kerja pada getaran (lengan–tangan dan seluruh tubuh — teori getaran milik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data getaran (lengan–tangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang getaran (lengan–tangan dan seluruh tubuh — teori getaran milik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: getaran (lengan–tangan dan seluruh tubuh — teori getaran milik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam getaran (lengan–tangan dan seluruh tubuh — teori getaran milik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik" sebagai bekal masuk; tanpa bekal itu, getaran (lengan–tangan dan seluruh tubuh — teori getaran milik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam getaran (lengan–tangan dan seluruh tubuh — teori getaran milik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil getaran (lengan–tangan dan seluruh tubuh — teori getaran milik sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam getaran (lengan–tangan dan seluruh tubuh — teori getaran milik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan getaran (lengan–tangan dan seluruh tubuh — teori getaran milik secara tepat dalam rangkaian pendalaman: getaran (lengan–tangan dan seluruh tubuh — teori getaran milik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok getaran (lengan–tangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam getaran (lengan–tangan dalam pendalaman: getaran (lengan–tangan dan seluruh tubuh — teori getaran milik</li>
-    <li>Pokok seluruh tubuh — teori getaran milik pada subbab ini</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; kerangka kerja terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti getaran (lengan–tangan dan seluruh tubuh — teori getaran milik sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: hierarki pengendalian: eliminasi sampai APD terakhir. Pembaca dikenalkan pada kosakata pokoknya — getaran (lengan–tangan; seluruh tubuh — teori getaran milik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: getaran (lengan–tangan dan seluruh tubuh — teori getaran milik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur getaran (lengan–tangan dan seluruh tubuh — teori getaran milik diringkas oleh pakem kelompok berikut: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi getaran (lengan–tangan dan seluruh tubuh — teori getaran milik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus getaran (lengan–tangan dari awal sampai akhir: rumusan soal, penerapan pakem penyakit akibat kerja dari pajanan berulang pada getaran (lengan–tangan dan seluruh tubuh — teori getaran milik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data getaran (lengan–tangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang getaran (lengan–tangan dan seluruh tubuh — teori getaran milik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: getaran (lengan–tangan dan seluruh tubuh — teori getaran milik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang getaran (lengan–tangan dan seluruh tubuh — teori getaran milik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang getaran (lengan–tangan dan seluruh tubuh — teori getaran milik" sebagai bekal masuk; tanpa bekal itu, getaran (lengan–tangan dan seluruh tubuh — teori getaran milik kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: getaran (lengan–tangan dan seluruh tubuh — teori getaran milik untuk dipakai pada bab berikutnya, "Teknik analisis terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil getaran (lengan–tangan dan seluruh tubuh — teori getaran milik sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h3>B. Prinsip Skrining Audiometri dan Identifikasi Standard Threshold Shift</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini berfokus pada prinsip skrining pendengaran, mutu audiogram, dan penapisan perubahan ambang dengar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Jelaskan fungsi audiometri sebagai pemantauan pendengaran pekerja yang berisiko bising, termasuk arti pembandingan hasil dasar dengan hasil tindak lanjut. Bedakan persyaratan OSHA tentang Standard Threshold Shift dari nilai ambang kebisingan Indonesia dan prosedur yang ditetapkan program atau peraturan yang berlaku [S1][S2].</p>
+<h4>Poin bahasan</h4><p>Bahas audiogram dasar dan tindak lanjut, konsistensi kondisi pengujian, kompetensi petugas, kalibrasi audiometer, pencatatan telinga dan frekuensi, serta peninjauan hasil yang tidak andal. OSHA 29 CFR 1910.95 menetapkan action level 85 dBA sebagai 8-hour TWA dan PEL 90 dBA sebagai 8-hour TWA dengan exchange rate 5 dB; untuk audiogram dasar, ketentuan tersebut mensyaratkan 14 jam tanpa paparan bising di tempat kerja dan memperbolehkan perlindungan pendengaran sebagai pengganti [S2].</p>
+<h4>Definisi &amp; notasi</h4><p>Audiogram mencatat ambang dengar pada frekuensi tertentu, biasanya dalam dB hearing level (dB HL), untuk tiap telinga; perubahan perlu dibandingkan dengan hasil dasar yang sah serta ditafsirkan oleh tenaga yang berwenang. Dalam OSHA, Standard Threshold Shift (STS) adalah perubahan rata-rata 10 dB atau lebih pada 2.000, 3.000, dan 4.000 Hz di salah satu telinga dibandingkan audiogram dasar atau audiogram yang disesuaikan [S2].</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk tiap telinga, hitung perubahan pada setiap frekuensi sebagai ambang tindak lanjut dikurangi ambang dasar, lalu hitung rata-rata perubahan pada 2.000, 3.000, dan 4.000 Hz; nilai rata-rata 10 dB atau lebih memenuhi kriteria penapisan STS OSHA. Periksa mutu tes, riwayat paparan dan kondisi pengujian, minta evaluasi tenaga kesehatan yang berwenang, terapkan prosedur pemberitahuan serta tindak lanjut OSHA bila berlaku, dan jangan menyamakan kriteria STS OSHA dengan diagnosis atau ketentuan Indonesia [S1][S2].</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pada satu telinga, perubahan ambang dari audiogram dasar ke tindak lanjut adalah 5 dB pada 2.000 Hz, 10 dB pada 3.000 Hz, dan 15 dB pada 4.000 Hz; rata-ratanya (5 + 10 + 15) / 3 = 10 dB, sehingga memenuhi kriteria penapisan STS OSHA, dengan asumsi audiogram sah [S2]. Latihan: perubahan pada tiga frekuensi tersebut adalah 4, 8, dan 12 dB; berapa rata-ratanya dan apakah memenuhi kriteria? Kunci: 8 dB; tidak memenuhi ambang rata-rata STS 10 dB OSHA.</p>
+<h4>Batas Cakupan</h4><p>Kriteria STS ini dipaparkan sebagai kriteria OSHA, bukan sebagai ambang diagnosis universal atau pengganti peraturan Indonesia. Keputusan klinis, penyesuaian audiogram, dan pemberitahuan resmi harus mengikuti yurisdiksi, prosedur program, serta kewenangan tenaga kesehatan yang berlaku.</p>
+<h4>Keterkaitan</h4><p>Interpretasi audiogram perlu dibaca bersama data kebisingan dan riwayat tugas dalam Subbab A, bukan sebagai angka yang berdiri sendiri. Hasil individu hanya disampaikan melalui saluran rahasia, sedangkan informasi agregat dapat mendukung komunikasi risiko pada Subbab D dan E.</p>
 </details>
 
 <details>
-<summary><h2>Bab 14: Teknik analisis terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui pengertian getaran (lengan–tangan dan seluruh tubuh — teori getaran milik dan kedudukannya dalam bab ini; Mekanisme getaran (lengan–tangan dan seluruh tubuh — teori getaran milik langkah demi langkah; Batas keabsahan dan kegagalan model getaran (lengan–tangan dan seluruh tubuh — teori getaran milik; Salah tafsir yang lazim mengenai getaran (lengan–tangan dan seluruh tubuh — teori getaran milik. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian getaran (lengan–tangan dan seluruh tubuh — teori getaran milik dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan getaran (lengan–tangan dan seluruh tubuh — teori getaran milik secara tepat dalam rangkaian teknik analisis terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik. Pada akhir subbab, pembaca sanggup membedakan getaran (lengan–tangan dari seluruh tubuh — teori getaran milik dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian getaran (lengan–tangan dalam teknik analisis terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik</li>
-    <li>Pokok seluruh tubuh — teori getaran milik pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; kerangka kerja terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti getaran (lengan–tangan dan seluruh tubuh — teori getaran milik sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: antropometri memakai persentil 5-95 populasi pekerja. Pembaca dikenalkan pada kosakata pokoknya — getaran (lengan–tangan; seluruh tubuh — teori getaran milik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur getaran (lengan–tangan dan seluruh tubuh — teori getaran milik diringkas oleh pakem kelompok berikut: penyakit akibat kerja dari pajanan berulang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi getaran (lengan–tangan dan seluruh tubuh — teori getaran milik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus getaran (lengan–tangan dari awal sampai akhir: rumusan soal, penerapan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian pada getaran (lengan–tangan dan seluruh tubuh — teori getaran milik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data getaran (lengan–tangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang getaran (lengan–tangan dan seluruh tubuh — teori getaran milik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik. Ruang subbab berikutnya ("Mekanisme getaran (lengan–tangan dan seluruh tubuh — teori getaran milik langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, getaran (lengan–tangan dan seluruh tubuh — teori getaran milik meletakkan bekal bagi seluruh rangkaian teknik analisis terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik. Ke depan, hasilnya diteruskan ke "Mekanisme getaran (lengan–tangan dan seluruh tubuh — teori getaran milik langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil getaran (lengan–tangan dan seluruh tubuh — teori getaran milik sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme getaran (lengan–tangan dan seluruh tubuh — teori getaran milik langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan getaran (lengan–tangan dan seluruh tubuh — teori getaran milik secara tepat dalam rangkaian teknik analisis terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil getaran (lengan–tangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme getaran (lengan–tangan dalam teknik analisis terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik</li>
-    <li>Pokok seluruh tubuh — teori getaran milik langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; kerangka kerja terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah getaran (lengan–tangan dan seluruh tubuh — teori getaran milik, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: hierarki pengendalian: eliminasi sampai APD terakhir. Istilah penyusunnya — getaran (lengan–tangan; seluruh tubuh — teori getaran milik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks getaran (lengan–tangan dan seluruh tubuh — teori getaran milik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada getaran (lengan–tangan dan seluruh tubuh — teori getaran milik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik yang memuat getaran (lengan–tangan: diketahui dan ditanyakan ditulis lebih dulu, pakem penyakit akibat kerja dari pajanan berulang diterapkan pada getaran (lengan–tangan dan seluruh tubuh — teori getaran milik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada getaran (lengan–tangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada getaran (lengan–tangan dan seluruh tubuh — teori getaran milik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik. Ruang subbab sebelumnya ("Pengertian getaran (lengan–tangan dan seluruh tubuh — teori getaran milik dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model getaran (lengan–tangan dan seluruh tubuh — teori getaran milik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian getaran (lengan–tangan dan seluruh tubuh — teori getaran milik dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, getaran (lengan–tangan dan seluruh tubuh — teori getaran milik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model getaran (lengan–tangan dan seluruh tubuh — teori getaran milik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada getaran (lengan–tangan dan seluruh tubuh — teori getaran milik ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (NAB kebisingan 85 dBA untuk 8 jam kerja); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model getaran (lengan–tangan dan seluruh tubuh — teori getaran milik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan getaran (lengan–tangan dan seluruh tubuh — teori getaran milik secara tepat dalam rangkaian teknik analisis terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai getaran (lengan–tangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam teknik analisis terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik</li>
-    <li>Pokok kegagalan model getaran (lengan–tangan pada subbab ini</li>
-    <li>Pokok seluruh tubuh — teori getaran milik pada subbab ini</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; dimensi hitung terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: getaran (lengan–tangan dan seluruh tubuh — teori getaran milik dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — penyakit akibat kerja dari pajanan berulang. Pembaca dikenalkan pada kosakata pokoknya — getaran (lengan–tangan; seluruh tubuh — teori getaran milik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada getaran (lengan–tangan dan seluruh tubuh — teori getaran milik bertumpu pada pakem kelompok ini: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal getaran (lengan–tangan dan seluruh tubuh — teori getaran milik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik diambil kasus yang memuat getaran (lengan–tangan, lalu getaran (lengan–tangan dan seluruh tubuh — teori getaran milik dikerjakan mengikuti pakem antropometri memakai persentil 5-95 populasi pekerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data getaran (lengan–tangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga getaran (lengan–tangan dan seluruh tubuh — teori getaran milik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik. Ruang subbab sebelumnya ("Mekanisme getaran (lengan–tangan dan seluruh tubuh — teori getaran milik langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai getaran (lengan–tangan dan seluruh tubuh — teori getaran milik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme getaran (lengan–tangan dan seluruh tubuh — teori getaran milik langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, getaran (lengan–tangan dan seluruh tubuh — teori getaran milik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai getaran (lengan–tangan dan seluruh tubuh — teori getaran milik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan teknik analisis terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik dengan pakem NAB kebisingan 85 dBA untuk 8 jam kerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai getaran (lengan–tangan dan seluruh tubuh — teori getaran milik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan getaran (lengan–tangan dan seluruh tubuh — teori getaran milik secara tepat dalam rangkaian teknik analisis terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai getaran (lengan–tangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai getaran (lengan–tangan dalam teknik analisis terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik</li>
-    <li>Pokok seluruh tubuh — teori getaran milik pada subbab ini</li>
-    <li>Kerangka: SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dimensi hitung terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah getaran (lengan–tangan dan seluruh tubuh — teori getaran milik, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Istilah penyusunnya — getaran (lengan–tangan; seluruh tubuh — teori getaran milik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: hierarki pengendalian: eliminasi sampai APD terakhir. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks getaran (lengan–tangan dan seluruh tubuh — teori getaran milik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada getaran (lengan–tangan dan seluruh tubuh — teori getaran milik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik yang memuat getaran (lengan–tangan: diketahui dan ditanyakan ditulis lebih dulu, pakem NAB kebisingan 85 dBA untuk 8 jam kerja diterapkan pada getaran (lengan–tangan dan seluruh tubuh — teori getaran milik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada getaran (lengan–tangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada getaran (lengan–tangan dan seluruh tubuh — teori getaran milik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model getaran (lengan–tangan dan seluruh tubuh — teori getaran milik") dan subbab berikutnya ("Pertanyaan terbuka terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model getaran (lengan–tangan dan seluruh tubuh — teori getaran milik" sebagai bekal masuk; tanpa bekal itu, getaran (lengan–tangan dan seluruh tubuh — teori getaran milik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem antropometri memakai persentil 5-95 populasi pekerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada getaran (lengan–tangan dan seluruh tubuh — teori getaran milik ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hierarki pengendalian: eliminasi sampai APD terakhir); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan getaran (lengan–tangan dan seluruh tubuh — teori getaran milik secara tepat dalam rangkaian teknik analisis terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok getaran (lengan–tangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait getaran (lengan–tangan dalam teknik analisis terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik</li>
-    <li>Pokok seluruh tubuh — teori getaran milik pada subbab ini</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; dimensi hitung terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti getaran (lengan–tangan dan seluruh tubuh — teori getaran milik sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: penyakit akibat kerja dari pajanan berulang. Unsur istilah yang menyusunnya (getaran (lengan–tangan; seluruh tubuh — teori getaran milik) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur getaran (lengan–tangan dan seluruh tubuh — teori getaran milik diringkas oleh pakem kelompok berikut: hierarki pengendalian: eliminasi sampai APD terakhir. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi getaran (lengan–tangan dan seluruh tubuh — teori getaran milik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus getaran (lengan–tangan dari awal sampai akhir: rumusan soal, penerapan pakem NAB kebisingan 85 dBA untuk 8 jam kerja pada getaran (lengan–tangan dan seluruh tubuh — teori getaran milik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data getaran (lengan–tangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang getaran (lengan–tangan dan seluruh tubuh — teori getaran milik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai getaran (lengan–tangan dan seluruh tubuh — teori getaran milik") dan subbab berikutnya ("Sejarah singkat pemahaman tentang getaran (lengan–tangan dan seluruh tubuh — teori getaran milik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai getaran (lengan–tangan dan seluruh tubuh — teori getaran milik" sebagai bekal masuk; tanpa bekal itu, getaran (lengan–tangan dan seluruh tubuh — teori getaran milik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang getaran (lengan–tangan dan seluruh tubuh — teori getaran milik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil getaran (lengan–tangan dan seluruh tubuh — teori getaran milik sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang getaran (lengan–tangan dan seluruh tubuh — teori getaran milik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan getaran (lengan–tangan dan seluruh tubuh — teori getaran milik secara tepat dalam rangkaian teknik analisis terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil getaran (lengan–tangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang getaran (lengan–tangan dalam teknik analisis terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik</li>
-    <li>Pokok seluruh tubuh — teori getaran milik pada subbab ini</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; kerangka kerja terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: getaran (lengan–tangan dan seluruh tubuh — teori getaran milik dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — NAB kebisingan 85 dBA untuk 8 jam kerja. Istilah penyusunnya — getaran (lengan–tangan; seluruh tubuh — teori getaran milik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada getaran (lengan–tangan dan seluruh tubuh — teori getaran milik bertumpu pada pakem kelompok ini: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal getaran (lengan–tangan dan seluruh tubuh — teori getaran milik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik diambil kasus yang memuat getaran (lengan–tangan, lalu getaran (lengan–tangan dan seluruh tubuh — teori getaran milik dikerjakan mengikuti pakem hierarki pengendalian: eliminasi sampai APD terakhir sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data getaran (lengan–tangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga getaran (lengan–tangan dan seluruh tubuh — teori getaran milik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan getaran (lengan–tangan dan seluruh tubuh — teori getaran milik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik" sebagai bekal masuk; tanpa bekal itu, getaran (lengan–tangan dan seluruh tubuh — teori getaran milik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan getaran (lengan–tangan dan seluruh tubuh — teori getaran milik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan teknik analisis terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik dengan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan getaran (lengan–tangan dan seluruh tubuh — teori getaran milik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan getaran (lengan–tangan dan seluruh tubuh — teori getaran milik secara tepat dalam rangkaian teknik analisis terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil getaran (lengan–tangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan getaran (lengan–tangan dalam teknik analisis terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik</li>
-    <li>Pokok seluruh tubuh — teori getaran milik pada subbab ini</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; kerangka kerja terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah getaran (lengan–tangan dan seluruh tubuh — teori getaran milik, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: hierarki pengendalian: eliminasi sampai APD terakhir. Pembaca dikenalkan pada kosakata pokoknya — getaran (lengan–tangan; seluruh tubuh — teori getaran milik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks getaran (lengan–tangan dan seluruh tubuh — teori getaran milik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada getaran (lengan–tangan dan seluruh tubuh — teori getaran milik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik yang memuat getaran (lengan–tangan: diketahui dan ditanyakan ditulis lebih dulu, pakem antropometri memakai persentil 5-95 populasi pekerja diterapkan pada getaran (lengan–tangan dan seluruh tubuh — teori getaran milik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada getaran (lengan–tangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada getaran (lengan–tangan dan seluruh tubuh — teori getaran milik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang getaran (lengan–tangan dan seluruh tubuh — teori getaran milik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang getaran (lengan–tangan dan seluruh tubuh — teori getaran milik" sebagai bekal masuk; tanpa bekal itu, getaran (lengan–tangan dan seluruh tubuh — teori getaran milik kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait getaran (lengan–tangan dan seluruh tubuh — teori getaran milik untuk dipakai pada bab berikutnya, "Studi kasus: iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada sistem nyata". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada getaran (lengan–tangan dan seluruh tubuh — teori getaran milik ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (identifikasi bahaya dan penilaian risiko mendahului pengendalian); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
+<summary><h3>C. Pemantauan Gejala Dini Paparan Panas dan Getaran pada Pekerja</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini berfokus pada pengenalan gejala dini, pencatatan paparan panas dan getaran, serta eskalasi sesuai tingkat risiko.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Bekali pembaca untuk mengaitkan gejala yang dilaporkan pekerja dengan kondisi kerja panas atau penggunaan alat bergetar, lalu menjalankan respons awal tanpa menunda bantuan yang diperlukan. Gunakan batas paparan yang relevan dan pemantauan gejala sebagai bagian dari pengendalian, bukan pengganti penilaian tenaga kesehatan [S1][S3][S4][S5].</p>
+<h4>Poin bahasan</h4><p>Untuk panas, catat kondisi lingkungan, beban kerja, pakaian, lama paparan, istirahat, hidrasi, aklimatisasi, dan gejala seperti pusing, lemah, mual, kram, kebingungan, atau pingsan; gejala berat memerlukan respons segera sesuai prosedur darurat. Untuk getaran lengan-tangan, tanyakan paparan alat, durasi, kebas, kesemutan, nyeri, perubahan sensasi, dan keluhan fungsi tangan; untuk getaran seluruh tubuh, catat sumber, postur, durasi, ketidaknyamanan, serta gejala terkait gerak.</p>
+<h4>Definisi &amp; notasi</h4><p>ISBB adalah indeks untuk penilaian tekanan panas; ISO 7243:2017 menguraikan WBGT dan, dalam kondisi penerapannya, WBGT_eff = WBGT + CAV, dengan pakaian standar I_cl = 0,6 clo dan i_m = 0,38 [S3]. ISO 5349-1:2001 membahas getaran lengan-tangan triaksial pada 8-1.000 Hz, a_hv dan paparan harian A(8), dengan EAV 2,5 m/s² serta ELV 5,0 m/s²; ISO 2631-1:1997 membahas getaran seluruh tubuh 0,5-80 Hz untuk kesehatan dan kenyamanan serta 0,1-0,5 Hz untuk mabuk gerak menggunakan r.m.s. terboboti frekuensi [S4][S5].</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk getaran lengan-tangan, tentukan percepatan terboboti frekuensi pada tiga sumbu, hitung a_hv = √(a_hw,x² + a_hw,y² + a_hw,z²), lalu hitung paparan harian A(8) = a_hv × √(T/8 jam), dengan T sebagai durasi paparan harian; dokumentasikan alat, tugas, dan dasar penilaian [S4]. Untuk panas, ukur dan nilai ISBB atau WBGT menurut metode serta kondisi kerja yang berlaku, pertimbangkan pakaian dan beban kerja, kemudian catat gejala, kendali, respons, dan eskalasi; jangan menyimpulkan bahwa satu rumus menggantikan ambang atau prosedur khusus.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pengukuran getaran lengan-tangan memberi a_hv 4,0 m/s² selama 2 jam; A(8) = 4,0 × √(2/8) = 2,0 m/s², di bawah EAV 2,5 m/s², tetapi keluhan kebas tetap perlu dicatat dan dinilai [S4]. Latihan: jika a_hv 3,0 m/s² selama 8 jam, berapa A(8) dan bagaimana posisinya terhadap EAV? Kunci: 3,0 m/s²; di atas EAV 2,5 m/s² dan di bawah ELV 5,0 m/s².</p>
+<h4>Batas Cakupan</h4><p>Subbab ini bukan alat diagnosis penyakit akibat panas atau getaran dan tidak menetapkan ambang aman berdasarkan gejala saja. Keluhan akut, pingsan, kebingungan, nyeri dada, atau gangguan fungsi yang berat harus ditangani sesuai prosedur darurat dan dirujuk kepada tenaga kesehatan.</p>
+<h4>Keterkaitan</h4><p>Pengukuran lingkungan dan durasi tugas dari Subbab A membantu menafsirkan catatan gejala, sedangkan pencatatan paparan getaran mengarahkan evaluasi sesuai jenis getaran yang relevan. Informasi yang dibagikan untuk pencegahan perlu melindungi identitas dan rincian medis pekerja sebagaimana dibahas pada Subbab D.</p>
 </details>
 
 <details>
-<summary><h2>Bab 15: Studi kasus: iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada sistem nyata</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui pengertian iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) dan kedudukannya dalam bab ini; Penerapan iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada kasus nyata; Batas keabsahan dan kegagalan model iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]); Salah tafsir yang lazim mengenai iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada sistem nyata sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) secara tepat dalam rangkaian studi kasus: iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) dalam studi kasus: iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada sistem nyata</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: hierarki pengendalian: eliminasi sampai APD terakhir; kerangka kerja terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]), dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: NAB kebisingan 85 dBA untuk 8 jam kerja. Pembaca dikenalkan pada kosakata pokoknya — iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyakit akibat kerja dari pajanan berulang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada sistem nyata yang memuat iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]): diketahui dan ditanyakan ditulis lebih dulu, pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi diterapkan pada iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) meletakkan bekal bagi seluruh rangkaian studi kasus: iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada sistem nyata. Ke depan, hasilnya diteruskan ke "Penerapan iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) secara tepat dalam rangkaian studi kasus: iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada kasus nyata dalam studi kasus: iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada sistem nyata</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; kerangka kerja terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]), dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: penyakit akibat kerja dari pajanan berulang. Istilah penyusunnya — iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada sistem nyata yang memuat iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]): diketahui dan ditanyakan ditulis lebih dulu, pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko diterapkan pada iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada sistem nyata. Ruang subbab sebelumnya ("Pengertian iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI])") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI])", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (NAB kebisingan 85 dBA untuk 8 jam kerja); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI])</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) secara tepat dalam rangkaian studi kasus: iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam studi kasus: iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada sistem nyata</li>
-    <li>Pokok kegagalan model iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada subbab ini</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; dimensi hitung terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]), dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: penyakit akibat kerja dari pajanan berulang. Istilah penyusunnya — iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada sistem nyata yang memuat iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]): diketahui dan ditanyakan ditulis lebih dulu, pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko diterapkan pada iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada sistem nyata. Ruang subbab sebelumnya ("Penerapan iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI])") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI])", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem hierarki pengendalian: eliminasi sampai APD terakhir dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI])</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) secara tepat dalam rangkaian studi kasus: iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) dalam studi kasus: iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada sistem nyata</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; dimensi hitung terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — NAB kebisingan 85 dBA untuk 8 jam kerja. Unsur istilah yang menyusunnya (iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI])) diurai lebih dulu, sebab kekeliruan pada studi kasus: iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) bertumpu pada pakem kelompok ini: penyakit akibat kerja dari pajanan berulang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada sistem nyata diambil kasus yang memuat iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]), lalu iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) dikerjakan mengikuti pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI])") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI])") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI])" sebagai bekal masuk; tanpa bekal itu, iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI])", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan studi kasus: iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada sistem nyata dengan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]), kekeliruan khas pembaca adalah tertukar antara iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI])</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) secara tepat dalam rangkaian studi kasus: iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) dalam studi kasus: iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada sistem nyata</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; dimensi hitung terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — NAB kebisingan 85 dBA untuk 8 jam kerja. Istilah penyusunnya — iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) bertumpu pada pakem kelompok ini: penyakit akibat kerja dari pajanan berulang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada sistem nyata diambil kasus yang memuat iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]), lalu iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) dikerjakan mengikuti pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada sistem nyata. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI])") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI])") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI])" sebagai bekal masuk; tanpa bekal itu, iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI])", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan studi kasus: iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada sistem nyata dengan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]), kekeliruan khas pembaca adalah tertukar antara iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI])</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) secara tepat dalam rangkaian studi kasus: iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) dalam studi kasus: iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada sistem nyata</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; kerangka kerja terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]), dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: penyakit akibat kerja dari pajanan berulang. Unsur istilah yang menyusunnya (iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI])) diurai lebih dulu, sebab kekeliruan pada studi kasus: iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada sistem nyata yang memuat iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]): diketahui dan ditanyakan ditulis lebih dulu, pakem hierarki pengendalian: eliminasi sampai APD terakhir diterapkan pada iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI])") dan subbab berikutnya ("Sintesis sementara mengenai iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI])") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI])" sebagai bekal masuk; tanpa bekal itu, iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI])", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI])</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) secara tepat dalam rangkaian studi kasus: iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) dalam studi kasus: iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada sistem nyata</li>
-    <li>Kerangka: SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dimensi hitung terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]), dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: penyakit akibat kerja dari pajanan berulang. Unsur istilah yang menyusunnya (iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI])) diurai lebih dulu, sebab kekeliruan pada studi kasus: iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada sistem nyata yang memuat iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]): diketahui dan ditanyakan ditulis lebih dulu, pakem hierarki pengendalian: eliminasi sampai APD terakhir diterapkan pada iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada sistem nyata. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI])") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI])" sebagai bekal masuk; tanpa bekal itu, iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: iklim kerja (WBGT — ISO 7243 [PERLU VERIFIKASI]) pada sistem nyata untuk dipakai pada bab berikutnya, "Studi kasus: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada sistem nyata". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<summary><h3>D. Kerahasiaan Data Medis dan Pelaporan Hasil Pemantauan kepada Tenaga Kerja</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini berfokus pada perlindungan catatan medis dan penyampaian hasil pemantauan dengan cara yang dapat dipahami pekerja.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Tetapkan prinsip pencatatan, akses, penyimpanan, penggunaan, dan penyampaian hasil pemantauan secara terbatas, aman, dan dapat ditelusuri. Bedakan informasi medis individu dari data kelompok yang digunakan untuk perbaikan pencegahan, serta terapkan kewajiban hukum yang berlaku.</p>
+<h4>Poin bahasan</h4><p>Catat hanya informasi yang relevan dengan tujuan program, identitas dan tanggal secara terkendali, sumber data, petugas pencatat, persetujuan atau dasar pemrosesan yang berlaku, serta koreksi dan riwayat akses; gunakan kontrol akses berbasis peran dan sarana penyimpanan yang aman. Sampaikan hasil individu kepada pekerja melalui saluran yang layak, jelaskan makna dan keterbatasan hasil, pilihan tindak lanjut, serta pihak yang dapat dihubungi; laporan manajemen sedapat mungkin menggunakan ringkasan agregat tanpa pengenal langsung.</p>
+<h4>Definisi &amp; notasi</h4><p>Data medis individu adalah informasi kesehatan yang dapat dikaitkan dengan pekerja tertentu, termasuk hasil pemeriksaan, keluhan, dan catatan tindak lanjut; data lingkungan kerja dapat mengandung informasi pribadi bila dipasangkan dengan identitas atau jadwal kerja. Kerahasiaan berarti pembatasan pengungkapan kepada pihak berwenang dan berkepentingan sesuai dasar yang sah, bukan penghalangan pelaporan bahaya atau tindakan darurat yang diwajibkan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan alur: verifikasi identitas dan tujuan, pastikan kewenangan penerima, sampaikan hasil dengan bahasa jelas, catat tanggal serta saluran penyampaian, dan rujuk pertanyaan klinis kepada tenaga kesehatan yang berwenang. Pisahkan penyimpanan rekam medis dari berkas operasional yang tidak memerlukan rincian klinis, tetapkan masa retensi dan pemusnahan sesuai ketentuan, serta dokumentasikan akses, insiden kerahasiaan, dan tindakan korektif.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: klinik menerima 20 hasil skrining, terdiri atas 3 pekerja yang memerlukan tindak lanjut dan 17 yang tidak; laporan rapat mencatat 3 dari 20 atau 15% memerlukan tindak lanjut, tanpa mencantumkan nama, nomor pekerja, atau diagnosis, sedangkan tiap pekerja menerima hasilnya secara pribadi. Latihan: dari 12 pekerja, 2 memerlukan tindak lanjut; berapa persentase untuk ringkasan agregat? Kunci: 2 / 12 × 100% = 16,7% setelah pembulatan satu desimal; jangan menyertakan identitas.</p>
+<h4>Batas Cakupan</h4><p>Contoh tata kelola ini tidak menggantikan ketentuan perlindungan data, rekam medis, keselamatan kerja, retensi, atau pelaporan yang berlaku pada organisasi dan yurisdiksi terkait. Pengecualian kerahasiaan hanya dilakukan sesuai dasar hukum dan prosedur yang sah, dengan pengungkapan seminimal mungkin.</p>
+<h4>Keterkaitan</h4><p>Penyampaian hasil audiometri dan keluhan paparan pada Subbab B dan C harus menggunakan perlindungan privasi yang sama. Ringkasan yang tidak mengidentifikasi pekerja dapat menjadi dasar komunikasi risiko dan pelatihan operator pada Subbab E.</p>
 </details>
 
 <details>
-<summary><h2>Bab 16: Studi kasus: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada sistem nyata</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui besaran penentu dan hubungan dasar bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV; Sejarah singkat pemahaman tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV; Teknik pengukuran yang terkait dengan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV; Perbandingan dengan pendekatan lain dalam bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada sistem nyata sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV secara tepat dalam rangkaian studi kasus: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan bahaya fisik di tempat kerja: kebisingan (pengukuran dari NAB/TLV dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam studi kasus: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada sistem nyata</li>
-    <li>Pokok hubungan dasar bahaya fisik di tempat kerja: kebisingan (pengukuran pada subbab ini</li>
-    <li>Pokok NAB/TLV pada subbab ini</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; kerangka kerja terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Unsur istilah yang menyusunnya (bahaya fisik di tempat kerja: kebisingan (pengukuran; NAB/TLV) diurai lebih dulu, sebab kekeliruan pada studi kasus: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV bertumpu pada pakem kelompok ini: NAB kebisingan 85 dBA untuk 8 jam kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada sistem nyata diambil kasus yang memuat bahaya fisik di tempat kerja: kebisingan (pengukuran, lalu bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dikerjakan mengikuti pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bahaya fisik di tempat kerja: kebisingan (pengukuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada sistem nyata. Ruang subbab berikutnya ("Sejarah singkat pemahaman tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV meletakkan bekal bagi seluruh rangkaian studi kasus: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada sistem nyata. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan studi kasus: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada sistem nyata dengan pakem penyakit akibat kerja dari pajanan berulang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, kekeliruan khas pembaca adalah tertukar antara bahaya fisik di tempat kerja: kebisingan (pengukuran dan NAB/TLV, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Sejarah singkat pemahaman tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV secara tepat dalam rangkaian studi kasus: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok bahaya fisik di tempat kerja: kebisingan (pengukuran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang bahaya fisik di tempat kerja: kebisingan (pengukuran dalam studi kasus: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada sistem nyata</li>
-    <li>Pokok NAB/TLV pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; kerangka kerja terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Pembaca dikenalkan pada kosakata pokoknya — bahaya fisik di tempat kerja: kebisingan (pengukuran; NAB/TLV — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV bertumpu pada pakem kelompok ini: NAB kebisingan 85 dBA untuk 8 jam kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada sistem nyata diambil kasus yang memuat bahaya fisik di tempat kerja: kebisingan (pengukuran, lalu bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dikerjakan mengikuti pakem penyakit akibat kerja dari pajanan berulang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bahaya fisik di tempat kerja: kebisingan (pengukuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV" sebagai bekal masuk; tanpa bekal itu, bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan studi kasus: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada sistem nyata dengan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Teknik pengukuran yang terkait dengan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV secara tepat dalam rangkaian studi kasus: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan bahaya fisik di tempat kerja: kebisingan (pengukuran dari NAB/TLV dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan bahaya fisik di tempat kerja: kebisingan (pengukuran dalam studi kasus: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada sistem nyata</li>
-    <li>Pokok NAB/TLV pada subbab ini</li>
-    <li>Kerangka: hierarki pengendalian: eliminasi sampai APD terakhir; dimensi hitung terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — NAB kebisingan 85 dBA untuk 8 jam kerja. Pembaca dikenalkan pada kosakata pokoknya — bahaya fisik di tempat kerja: kebisingan (pengukuran; NAB/TLV — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV bertumpu pada pakem kelompok ini: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada sistem nyata diambil kasus yang memuat bahaya fisik di tempat kerja: kebisingan (pengukuran, lalu bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dikerjakan mengikuti pakem penyakit akibat kerja dari pajanan berulang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bahaya fisik di tempat kerja: kebisingan (pengukuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV" sebagai bekal masuk; tanpa bekal itu, bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan studi kasus: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada sistem nyata dengan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, kekeliruan khas pembaca adalah tertukar antara bahaya fisik di tempat kerja: kebisingan (pengukuran dan NAB/TLV, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV secara tepat dalam rangkaian studi kasus: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bahaya fisik di tempat kerja: kebisingan (pengukuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam bahaya fisik di tempat kerja: kebisingan (pengukuran dalam studi kasus: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada sistem nyata</li>
-    <li>Pokok NAB/TLV pada subbab ini</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; kerangka kerja terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Istilah penyusunnya — bahaya fisik di tempat kerja: kebisingan (pengukuran; NAB/TLV — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada sistem nyata yang memuat bahaya fisik di tempat kerja: kebisingan (pengukuran: diketahui dan ditanyakan ditulis lebih dulu, pakem penyakit akibat kerja dari pajanan berulang diterapkan pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bahaya fisik di tempat kerja: kebisingan (pengukuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV") dan subbab berikutnya ("Sintesis sementara mengenai bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV" sebagai bekal masuk; tanpa bekal itu, bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV secara tepat dalam rangkaian studi kasus: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan bahaya fisik di tempat kerja: kebisingan (pengukuran dari NAB/TLV dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai bahaya fisik di tempat kerja: kebisingan (pengukuran dalam studi kasus: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada sistem nyata</li>
-    <li>Pokok NAB/TLV pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; dimensi hitung terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Unsur istilah yang menyusunnya (bahaya fisik di tempat kerja: kebisingan (pengukuran; NAB/TLV) diurai lebih dulu, sebab kekeliruan pada studi kasus: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada sistem nyata yang memuat bahaya fisik di tempat kerja: kebisingan (pengukuran: diketahui dan ditanyakan ditulis lebih dulu, pakem penyakit akibat kerja dari pajanan berulang diterapkan pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bahaya fisik di tempat kerja: kebisingan (pengukuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada sistem nyata. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV" sebagai bekal masuk; tanpa bekal itu, bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada sistem nyata untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<summary><h3>E. Peran Komunikasi Risiko dan Pelatihan K3 Lingkungan Kerja bagi Operator</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini berfokus pada komunikasi risiko dan pelatihan operator agar pengendalian bahaya dipahami serta diterapkan secara konsisten.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Rancang komunikasi dan pelatihan yang membantu operator mengenali bahaya, menjalankan pengendalian, melaporkan gejala atau kegagalan alat, serta memahami hasil pemantauan yang relevan. Kaitkan materi dengan hasil pengukuran, prosedur kerja, dan kewajiban K3; paparkan nilai rujukan secara kontekstual, bukan sebagai pesan bahwa paparan di bawah nilai tertentu selalu bebas risiko [S1][S2][S3][S4][S5][S6].</p>
+<h4>Poin bahasan</h4><p>Sesuaikan bahasa, media, dan praktik dengan tugas operator; bahas kebisingan, panas, getaran, pencahayaan, serta bahaya lain yang terukur, termasuk tanda awal, cara memakai pengendalian, pelaporan kondisi tidak aman, dan langkah darurat. Uji pemahaman melalui demonstrasi dan tanya jawab, catat peserta, materi, tanggal, hasil evaluasi, serta kebutuhan pengulangan; perbarui materi saat proses, alat, paparan, atau prosedur berubah.</p>
+<h4>Definisi &amp; notasi</h4><p>Komunikasi risiko adalah pertukaran informasi tentang bahaya, tingkat paparan, ketidakpastian, pengendalian, dan tindakan yang harus dilakukan; pelatihan K3 adalah pembelajaran terencana yang membangun pengetahuan dan keterampilan kerja aman. CAV adalah nilai penyesuaian pakaian yang digunakan dalam penerapan WBGT_eff menurut ISO 7243:2017; SAR adalah laju penyerapan energi elektromagnetik spesifik yang dinyatakan dalam W/kg [S3][S6].</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun materi dari profil tugas dan data pemantauan yang telah ditinjau, tetapkan tujuan belajar yang terukur, demonstrasikan pengendalian, minta operator mempraktikkan langkah, lalu evaluasi dan catat hasilnya. Untuk komunikasi teknis, nyatakan nilai, satuan, durasi, metode, kriteria pembanding, dan ketidakpastian; Permenaker RI No. 5/2018 memuat NAB kebisingan 85 dBA untuk 8 jam dengan exchange rate 3 dB, getaran lengan-tangan 5 m/s² untuk 6-8 jam, serta persyaratan terkait iklim kerja, pencahayaan, dan uji eksternal minimal setahun sekali [S1].</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: survei pemahaman terhadap 24 operator menunjukkan 18 mampu menjawab benar semua langkah pemeriksaan pelindung alat sebelum operasi; tingkat keberhasilan awal adalah 18 / 24 × 100% = 75%, sehingga pelatih menjadwalkan demonstrasi ulang bagi kelompok yang belum mencapai kriteria pelatihan yang ditetapkan. Latihan: dari 30 operator, 27 menunjukkan cara pelaporan bahaya dengan benar; berapa tingkat keberhasilannya? Kunci: 27 / 30 × 100% = 90%.</p>
+<h4>Batas Cakupan</h4><p>Pelatihan tidak menggantikan eliminasi atau pengendalian bahaya, pemeriksaan kesehatan, pengukuran lingkungan, atau evaluasi kompetensi yang diwajibkan. Angka rujukan perlu disampaikan menurut konteks dan ketentuan yang berlaku; nilai dari standar berbeda tidak boleh dipertukarkan tanpa menjelaskan perbedaan metode dan ruang lingkup.</p>
+<h4>Keterkaitan</h4><p>Gunakan hasil teragregasi dari Subbab A sampai D untuk memilih prioritas materi, tanpa membuka data medis yang dapat mengidentifikasi pekerja. Umpan balik operator dapat mengarahkan pengukuran ulang, perbaikan pengendalian, dan peninjauan program pemantauan kesehatan.</p>
+</details>
 </details>
 
 <details>
-<summary><h2>Bab 17: Contoh penerapan gagasan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui besaran penentu dan hubungan dasar bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV; Mekanisme bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV langkah demi langkah; Bukti, data, dan contoh pendukung bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV; Penerapan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV secara tepat dalam rangkaian contoh penerapan gagasan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bahaya fisik di tempat kerja: kebisingan (pengukuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</li>
-    <li>Pokok hubungan dasar bahaya fisik di tempat kerja: kebisingan (pengukuran pada subbab ini</li>
-    <li>Pokok NAB/TLV pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; dimensi hitung terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: NAB kebisingan 85 dBA untuk 8 jam kerja. Istilah penyusunnya — bahaya fisik di tempat kerja: kebisingan (pengukuran; NAB/TLV — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV diringkas oleh pakem kelompok berikut: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bahaya fisik di tempat kerja: kebisingan (pengukuran dari awal sampai akhir: rumusan soal, penerapan pakem penyakit akibat kerja dari pajanan berulang pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bahaya fisik di tempat kerja: kebisingan (pengukuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Ruang subbab berikutnya ("Mekanisme bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Ke depan, hasilnya diteruskan ke "Mekanisme bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV secara tepat dalam rangkaian contoh penerapan gagasan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai bahaya fisik di tempat kerja: kebisingan (pengukuran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme bahaya fisik di tempat kerja: kebisingan (pengukuran dalam contoh penerapan gagasan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</li>
-    <li>Pokok NAB/TLV langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; kerangka kerja terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Pembaca dikenalkan pada kosakata pokoknya — bahaya fisik di tempat kerja: kebisingan (pengukuran; NAB/TLV — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV bertumpu pada pakem kelompok ini: NAB kebisingan 85 dBA untuk 8 jam kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV diambil kasus yang memuat bahaya fisik di tempat kerja: kebisingan (pengukuran, lalu bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dikerjakan mengikuti pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bahaya fisik di tempat kerja: kebisingan (pengukuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV") dan subbab berikutnya ("Bukti, data, dan contoh pendukung bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV" sebagai bekal masuk; tanpa bekal itu, bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dengan pakem penyakit akibat kerja dari pajanan berulang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, kekeliruan khas pembaca adalah tertukar antara bahaya fisik di tempat kerja: kebisingan (pengukuran dan NAB/TLV, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV secara tepat dalam rangkaian contoh penerapan gagasan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok bahaya fisik di tempat kerja: kebisingan (pengukuran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung bahaya fisik di tempat kerja: kebisingan (pengukuran pada subbab ini</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; dimensi hitung terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: NAB kebisingan 85 dBA untuk 8 jam kerja. Istilah penyusunnya — bahaya fisik di tempat kerja: kebisingan (pengukuran; NAB/TLV — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV diringkas oleh pakem kelompok berikut: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bahaya fisik di tempat kerja: kebisingan (pengukuran dari awal sampai akhir: rumusan soal, penerapan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bahaya fisik di tempat kerja: kebisingan (pengukuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV langkah demi langkah") dan subbab berikutnya ("Penerapan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem penyakit akibat kerja dari pajanan berulang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV secara tepat dalam rangkaian contoh penerapan gagasan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bahaya fisik di tempat kerja: kebisingan (pengukuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan bahaya fisik di tempat kerja: kebisingan (pengukuran dalam contoh penerapan gagasan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</li>
-    <li>Pokok NAB/TLV pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; kerangka kerja terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: NAB kebisingan 85 dBA untuk 8 jam kerja. Pembaca dikenalkan pada kosakata pokoknya — bahaya fisik di tempat kerja: kebisingan (pengukuran; NAB/TLV — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV yang memuat bahaya fisik di tempat kerja: kebisingan (pengukuran: diketahui dan ditanyakan ditulis lebih dulu, pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian diterapkan pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bahaya fisik di tempat kerja: kebisingan (pengukuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV") dan subbab berikutnya ("Pertanyaan terbuka terkait bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV" sebagai bekal masuk; tanpa bekal itu, bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem penyakit akibat kerja dari pajanan berulang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV secara tepat dalam rangkaian contoh penerapan gagasan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok bahaya fisik di tempat kerja: kebisingan (pengukuran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait bahaya fisik di tempat kerja: kebisingan (pengukuran dalam contoh penerapan gagasan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</li>
-    <li>Pokok NAB/TLV pada subbab ini</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; dimensi hitung terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Unsur istilah yang menyusunnya (bahaya fisik di tempat kerja: kebisingan (pengukuran; NAB/TLV) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV yang memuat bahaya fisik di tempat kerja: kebisingan (pengukuran: diketahui dan ditanyakan ditulis lebih dulu, pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian diterapkan pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bahaya fisik di tempat kerja: kebisingan (pengukuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Ruang subbab sebelumnya ("Penerapan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem penyakit akibat kerja dari pajanan berulang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV secara tepat dalam rangkaian contoh penerapan gagasan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV. Pada akhir subbab, pembaca sanggup membedakan bahaya fisik di tempat kerja: kebisingan (pengukuran dari NAB/TLV dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam bahaya fisik di tempat kerja: kebisingan (pengukuran dalam contoh penerapan gagasan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV</li>
-    <li>Pokok NAB/TLV pada subbab ini</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; kerangka kerja terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Unsur istilah yang menyusunnya (bahaya fisik di tempat kerja: kebisingan (pengukuran; NAB/TLV) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV yang memuat bahaya fisik di tempat kerja: kebisingan (pengukuran: diketahui dan ditanyakan ditulis lebih dulu, pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian diterapkan pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bahaya fisik di tempat kerja: kebisingan (pengukuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV" sebagai bekal masuk; tanpa bekal itu, bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan bahaya fisik di tempat kerja: kebisingan (pengukuran, NAB/TLV untuk dipakai pada bab berikutnya, "Mekanisme di balik pencahayaan dan visibilitas". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem penyakit akibat kerja dari pajanan berulang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<summary><h2>Bab 18: Audit Kepatuhan, Studi Kasus Terpadu, dan Peningkatan Berkelanjutan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyajikan kerangka audit faktor lingkungan kerja fisik dan penerapan temuan melalui studi kasus serta tindakan korektif. Penilaian harus merujuk pada peraturan yang berlaku, metode ukur yang sesuai, dan kompetensi personel; contoh hitungan bersifat edukatif, bukan pengganti pengukuran lapangan.</p>
+
+<details>
+<summary><h3>A. Checklist Audit Lingkungan Kerja Fisik Mengacu Permenaker 5/2018</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membantu auditor menyiapkan bukti, memeriksa pengendalian, dan menyusun temuan yang dapat ditindaklanjuti.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyusun checklist audit yang mencakup kebisingan, iklim kerja, getaran, pencahayaan, radiasi, dokumentasi, dan tindak lanjut sesuai konteks tempat kerja. Acuan utama ialah Permenaker RI No. 5/2018 [S1]; persyaratan setiap faktor harus diverifikasi terhadap ketentuan dan lampiran yang berlaku.</p>
+<h4>Poin bahasan</h4><p>Audit dimulai dengan penetapan ruang lingkup, identifikasi area dan kelompok pekerja terpajan, telaah dokumen, observasi, wawancara, serta pemeriksaan hasil pengukuran. Checklist memuat kondisi sumber, jalur pajanan, durasi dan pola kerja, kontrol teknik, administrasi, alat pelindung diri, pemeliharaan, kompetensi petugas, kalibrasi, dan rekaman.</p>
+<p>Untuk kebisingan, catat tugas, lama pajanan, tingkat bunyi, posisi ukur, kondisi operasi, dan kesesuaian program konservasi pendengaran. Untuk iklim kerja, catat beban kerja, siklus kerja-istirahat, lokasi, kondisi termal, dan kecukupan air minum; untuk getaran dan pencahayaan, cocokkan pengukuran serta kondisi aktual dengan jenis pekerjaan dan nilai yang dipersyaratkan.</p>
+<p>Periksa apakah pengujian lingkungan kerja dilakukan oleh pihak yang memenuhi ketentuan, termasuk pengujian eksternal sekurang-kurangnya setahun sekali sesuai [S1]. Catat ketidaksesuaian sebagai temuan berbasis bukti, tetapkan tingkat risiko, pemilik tindakan, tenggat, dan metode verifikasi penutupan.</p>
+<h4>Definisi &amp; notasi</h4><p>NAB adalah nilai batas pajanan yang ditetapkan dalam peraturan untuk kondisi dan faktor tertentu; interpretasinya mengikuti satuan, durasi rujukan, dan ketentuan pengukuran yang relevan. Temuan adalah kesenjangan terverifikasi antara persyaratan atau kriteria audit dan bukti kondisi nyata.</p>
+<p>Checklist ialah instrumen pencatatan, bukan bukti tunggal bahwa tempat kerja patuh atau aman. Bukti audit dapat berupa dokumen, hasil pengukuran, pengamatan, wawancara, foto yang diizinkan, dan rekaman pemeliharaan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk penapisan dosis kebisingan dengan exchange rate 3 dB, tingkat yang setara pada durasi 8 jam dapat dihitung dengan L<sub>eq,8h</sub> = L + 10 log<sub>10</sub>(T/8), dengan L dalam dBA dan T dalam jam untuk satu tingkat pajanan yang berkelanjutan. Untuk beberapa periode, jumlahkan kontribusi energi: L<sub>eq,8h</sub> = 10 log<sub>10</sub>[Σ(T<sub>i</sub>/8) × 10<sup>L<sub>i</sub>/10</sup>]; gunakan prosedur ukur dan kriteria resmi yang sesuai.</p>
+<p>Susun audit dalam urutan: tetapkan kriteria dan area; telaah dokumen; lakukan inspeksi dan pengukuran yang diperlukan; bandingkan hasil dengan kriteria; klasifikasikan risiko; keluarkan tindakan korektif; lalu verifikasi efektivitas. Jangan membandingkan angka dari metode, satuan, atau durasi rujukan berbeda tanpa penyesuaian yang sah.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: pekerja terpajan 88 dBA selama 2 jam dan 82 dBA selama 6 jam; dosis energi rujukan 8 jam ialah (2/8 × 10<sup>0,8</sup>) + (6/8 × 10<sup>0,2</sup>) = 2,119, sehingga L<sub>eq,8h</sub> = 10 log<sub>10</sub>(2,119 × 10<sup>8</sup>) = 83,26 dBA. Nilai ini merupakan estimasi terhitung dan tidak menggantikan dosimetri atau penilaian kepatuhan sesuai prosedur.</p>
+<p>Latihan: hitung L<sub>eq,8h</sub> untuk 90 dBA selama 1 jam dan 80 dBA selama 7 jam. Kunci: dosis energi = 0,125 × 10 + 0,875 × 1 = 2,125; hasilnya sekitar 83,27 dBA.</p>
+<h4>Batas Cakupan</h4><p>Checklist ini merupakan kerangka umum dan tidak memuat seluruh pasal, pengecualian, tata cara teknis, atau NAB setiap faktor dalam Permenaker 5/2018. Auditor wajib memakai naskah resmi terkini, metode yang diakui, dan tenaga berwenang untuk pengukuran yang dipersyaratkan.</p>
+<h4>Keterkaitan</h4><p>Hasil audit menjadi masukan untuk prioritas studi kasus pada subbab B sampai D serta rencana tindakan korektif pada subbab E. Format bukti, penanggung jawab, tenggat, dan verifikasi harus konsisten agar tren kepatuhan dapat ditinjau berulang.</p>
 </details>
 
 <details>
-<summary><h2>Bab 18: Mekanisme di balik pencahayaan dan visibilitas</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui pengertian pencahayaan dan visibilitas dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar pencahayaan dan visibilitas; Bukti, data, dan contoh pendukung pencahayaan dan visibilitas; Batas keabsahan dan kegagalan model pencahayaan dan visibilitas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik pencahayaan dan visibilitas sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian pencahayaan dan visibilitas dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan visibilitas secara tepat dalam rangkaian mekanisme di balik pencahayaan dan visibilitas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pencahayaan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian pencahayaan dalam mekanisme di balik pencahayaan dan visibilitas</li>
-    <li>Pokok visibilitas pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; dimensi hitung terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pencahayaan dan visibilitas sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: NAB kebisingan 85 dBA untuk 8 jam kerja. Istilah penyusunnya — pencahayaan; visibilitas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik pencahayaan dan visibilitas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pencahayaan dan visibilitas diringkas oleh pakem kelompok berikut: penyakit akibat kerja dari pajanan berulang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pencahayaan dan visibilitas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pencahayaan dari awal sampai akhir: rumusan soal, penerapan pakem antropometri memakai persentil 5-95 populasi pekerja pada pencahayaan dan visibilitas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pencahayaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pencahayaan dan visibilitas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik pencahayaan dan visibilitas. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar pencahayaan dan visibilitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pencahayaan dan visibilitas meletakkan bekal bagi seluruh rangkaian mekanisme di balik pencahayaan dan visibilitas. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar pencahayaan dan visibilitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pencahayaan dan visibilitas sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar pencahayaan dan visibilitas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan visibilitas secara tepat dalam rangkaian mekanisme di balik pencahayaan dan visibilitas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pencahayaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam mekanisme di balik pencahayaan dan visibilitas</li>
-    <li>Pokok hubungan dasar pencahayaan pada subbab ini</li>
-    <li>Pokok visibilitas pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; kerangka kerja terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pencahayaan dan visibilitas sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: antropometri memakai persentil 5-95 populasi pekerja. Pembaca dikenalkan pada kosakata pokoknya — pencahayaan; visibilitas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik pencahayaan dan visibilitas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pencahayaan dan visibilitas diringkas oleh pakem kelompok berikut: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pencahayaan dan visibilitas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pencahayaan dari awal sampai akhir: rumusan soal, penerapan pakem hierarki pengendalian: eliminasi sampai APD terakhir pada pencahayaan dan visibilitas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pencahayaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pencahayaan dan visibilitas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik pencahayaan dan visibilitas. Ruang subbab sebelumnya ("Pengertian pencahayaan dan visibilitas dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung pencahayaan dan visibilitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian pencahayaan dan visibilitas dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, pencahayaan dan visibilitas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung pencahayaan dan visibilitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem NAB kebisingan 85 dBA untuk 8 jam kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pencahayaan dan visibilitas sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pencahayaan dan visibilitas rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik pencahayaan dan visibilitas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung pencahayaan dan visibilitas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan visibilitas secara tepat dalam rangkaian mekanisme di balik pencahayaan dan visibilitas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pencahayaan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam mekanisme di balik pencahayaan dan visibilitas</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung pencahayaan pada subbab ini</li>
-    <li>Kerangka: hierarki pengendalian: eliminasi sampai APD terakhir; kerangka kerja terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pencahayaan dan visibilitas sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: hierarki pengendalian: eliminasi sampai APD terakhir. Pembaca dikenalkan pada kosakata pokoknya — pencahayaan; visibilitas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik pencahayaan dan visibilitas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pencahayaan dan visibilitas diringkas oleh pakem kelompok berikut: penyakit akibat kerja dari pajanan berulang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pencahayaan dan visibilitas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pencahayaan dari awal sampai akhir: rumusan soal, penerapan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian pada pencahayaan dan visibilitas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pencahayaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pencahayaan dan visibilitas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik pencahayaan dan visibilitas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar pencahayaan dan visibilitas") dan subbab berikutnya ("Batas keabsahan dan kegagalan model pencahayaan dan visibilitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar pencahayaan dan visibilitas" sebagai bekal masuk; tanpa bekal itu, pencahayaan dan visibilitas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model pencahayaan dan visibilitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem antropometri memakai persentil 5-95 populasi pekerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pencahayaan dan visibilitas sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model pencahayaan dan visibilitas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan visibilitas secara tepat dalam rangkaian mekanisme di balik pencahayaan dan visibilitas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pencahayaan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam mekanisme di balik pencahayaan dan visibilitas</li>
-    <li>Pokok kegagalan model pencahayaan pada subbab ini</li>
-    <li>Pokok visibilitas pada subbab ini</li>
-    <li>Kerangka: SMK3 menurut PP 50/2012 untuk perusahaan berisiko; kerangka kerja terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pencahayaan dan visibilitas dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — hierarki pengendalian: eliminasi sampai APD terakhir. Istilah penyusunnya — pencahayaan; visibilitas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik pencahayaan dan visibilitas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pencahayaan dan visibilitas bertumpu pada pakem kelompok ini: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pencahayaan dan visibilitas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik pencahayaan dan visibilitas diambil kasus yang memuat pencahayaan, lalu pencahayaan dan visibilitas dikerjakan mengikuti pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pencahayaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pencahayaan dan visibilitas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik pencahayaan dan visibilitas. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung pencahayaan dan visibilitas") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam pencahayaan dan visibilitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung pencahayaan dan visibilitas" sebagai bekal masuk; tanpa bekal itu, pencahayaan dan visibilitas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam pencahayaan dan visibilitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan mekanisme di balik pencahayaan dan visibilitas dengan pakem NAB kebisingan 85 dBA untuk 8 jam kerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam pencahayaan dan visibilitas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan visibilitas secara tepat dalam rangkaian mekanisme di balik pencahayaan dan visibilitas. Pada akhir subbab, pembaca sanggup membedakan pencahayaan dari visibilitas dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik pencahayaan dan visibilitas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam pencahayaan dalam mekanisme di balik pencahayaan dan visibilitas</li>
-    <li>Pokok visibilitas pada subbab ini</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; dimensi hitung terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pencahayaan dan visibilitas, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: antropometri memakai persentil 5-95 populasi pekerja. Unsur istilah yang menyusunnya (pencahayaan; visibilitas) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik pencahayaan dan visibilitas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyakit akibat kerja dari pajanan berulang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pencahayaan dan visibilitas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pencahayaan dan visibilitas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik pencahayaan dan visibilitas yang memuat pencahayaan: diketahui dan ditanyakan ditulis lebih dulu, pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko diterapkan pada pencahayaan dan visibilitas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pencahayaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pencahayaan dan visibilitas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik pencahayaan dan visibilitas. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model pencahayaan dan visibilitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model pencahayaan dan visibilitas" sebagai bekal masuk; tanpa bekal itu, pencahayaan dan visibilitas kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik pencahayaan dan visibilitas untuk dipakai pada bab berikutnya, "Studi kasus: pencahayaan dan visibilitas pada sistem nyata". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<summary><h3>B. Studi Kasus Terpadu: Area Kompresor dan Ruang Genset Berbising Tinggi</h3></summary>
+<p><strong>Catatan:</strong> Kasus ini menghubungkan pemetaan pajanan kebisingan dengan pengendalian sumber, jalur rambat, dan pekerja.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Melatih pembaca menilai pajanan kebisingan di area kompresor dan ruang genset, memilih data yang diperlukan, serta mengurutkan pengendalian berdasarkan efektivitas. Acuan pembandingan mencakup Permenaker 5/2018 dengan NAB 85 dBA untuk 8 jam dan exchange rate 3 dB [S1], sedangkan OSHA 29 CFR 1910.95 menetapkan PEL 90 dBA untuk TWA 8 jam, action level 85 dBA, exchange rate 5 dB, dan audiogram dasar setelah 14 jam bebas bising [S2].</p>
+<h4>Poin bahasan</h4><p>Tim menemukan kompresor beroperasi terus-menerus, pintu ruang genset sering terbuka, dan pekerja melakukan pemeriksaan berulang di dekat mesin. Pengukuran awal perlu mewakili kondisi operasi, posisi pekerja, variasi tugas, dan durasi; pembacaan sesaat saja tidak cukup untuk menyimpulkan pajanan satu giliran kerja.</p>
+<p>Periksa kebocoran udara tekan, ketidakseimbangan atau kelonggaran komponen, peredam, isolasi getaran mesin, kebocoran akustik pintu, serta kebutuhan ventilasi. Pengendalian berurutan dimulai dari eliminasi atau pengurangan sumber, rekayasa jalur rambat, pembatasan akses dan waktu, prosedur kerja, lalu pelindung pendengaran yang dipilih dan dipakai dengan benar.</p>
+<p>Bedakan kriteria regulasi yang berlaku di Indonesia dari kriteria OSHA. Nilai OSHA tidak menggantikan NAB nasional; perbedaan exchange rate juga menyebabkan estimasi durasi berbeda, sehingga dasar penilaian harus dinyatakan dalam laporan.</p>
+<h4>Definisi &amp; notasi</h4><p>dBA adalah tingkat bunyi berbobot frekuensi A; TWA adalah rata-rata berbobot waktu dalam periode rujukan. Exchange rate menyatakan perubahan tingkat bunyi yang mengubah durasi pajanan yang diizinkan menjadi setengah atau dua kali lipat menurut kriteria tertentu.</p>
+<p>PEL dan action level pada OSHA merupakan istilah regulasi Amerika Serikat, bukan nama ambang Permenaker. Dosimeter mengintegrasikan pajanan selama waktu pemakaian, sedangkan sound level meter mengukur tingkat bunyi pada lokasi dan waktu tertentu.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk tingkat tetap dan exchange rate 3 dB, durasi ekuivalen terhadap 85 dBA selama 8 jam ialah T = 8 × 2<sup>(85−L)/3</sup> jam; rumus ini digunakan sebagai penapisan matematis, bukan pengganti evaluasi menurut prosedur resmi. Untuk campuran tingkat, hitung kontribusi setiap periode dengan penjumlahan energi atau metode dosis yang sesuai dengan alat dan kriteria yang dipakai.</p>
+<p>Lakukan pemetaan sumber dan pekerja; pastikan alat ukur terkalibrasi; catat konfigurasi mesin, pintu, beban, lokasi mikrofon, dan durasi; ukur tugas representatif; lalu bandingkan hasil berdasarkan kriteria yang dinyatakan. Terapkan kontrol, ulangi pengukuran pada kondisi sebanding, dan dokumentasikan komunikasi risiko serta pemeriksaan efektivitas pelindung pendengaran.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: dosimeter menunjukkan 88 dBA selama 2 jam dan 82 dBA selama 6 jam; perhitungan energi memberikan L<sub>eq,8h</sub> = 83,26 dBA. Angka tersebut berada di bawah 85 dBA sebagai hasil hitung contoh, tetapi keputusan kepatuhan tetap memerlukan metode pengukuran, ketidakpastian, dan kriteria resmi yang berlaku.</p>
+<p>Latihan: menurut rumus penapisan exchange rate 3 dB, berapa durasi ekuivalen pada 91 dBA terhadap 85 dBA selama 8 jam? Kunci: selisih 6 dB, sehingga T = 8 × 2<sup>−2</sup> = 2 jam.</p>
+<h4>Batas Cakupan</h4><p>Contoh tidak menetapkan kepatuhan aktual, efektivitas pelindung, atau diagnosis gangguan pendengaran. Program audiometri, pemilihan pelindung, dan kewajiban pemberi kerja harus mengikuti peraturan Indonesia; ketentuan OSHA hanya digunakan sebagai pembanding sesuai [S2].</p>
+<h4>Keterkaitan</h4><p>Temuan kebisingan masuk ke checklist subbab A dan menjadi prioritas tindakan korektif subbab E. Prinsip pemisahan sumber dan penerima juga berguna untuk mengendalikan panas, getaran, dan faktor fisik lain pada subbab C dan D.</p>
 </details>
 
 <details>
-<summary><h2>Bab 19: Studi kasus: pencahayaan dan visibilitas pada sistem nyata</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui besaran penentu dan hubungan dasar pencahayaan dan visibilitas; Mekanisme pencahayaan dan visibilitas langkah demi langkah; Pertanyaan terbuka terkait pencahayaan dan visibilitas; Sejarah singkat pemahaman tentang pencahayaan dan visibilitas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: pencahayaan dan visibilitas pada sistem nyata sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar pencahayaan dan visibilitas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan visibilitas secara tepat dalam rangkaian studi kasus: pencahayaan dan visibilitas pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pencahayaan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam studi kasus: pencahayaan dan visibilitas pada sistem nyata</li>
-    <li>Pokok hubungan dasar pencahayaan pada subbab ini</li>
-    <li>Pokok visibilitas pada subbab ini</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; kerangka kerja terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pencahayaan dan visibilitas, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Pembaca dikenalkan pada kosakata pokoknya — pencahayaan; visibilitas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: pencahayaan dan visibilitas pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pencahayaan dan visibilitas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pencahayaan dan visibilitas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: pencahayaan dan visibilitas pada sistem nyata yang memuat pencahayaan: diketahui dan ditanyakan ditulis lebih dulu, pakem NAB kebisingan 85 dBA untuk 8 jam kerja diterapkan pada pencahayaan dan visibilitas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pencahayaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pencahayaan dan visibilitas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: pencahayaan dan visibilitas pada sistem nyata. Ruang subbab berikutnya ("Mekanisme pencahayaan dan visibilitas langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pencahayaan dan visibilitas meletakkan bekal bagi seluruh rangkaian studi kasus: pencahayaan dan visibilitas pada sistem nyata. Ke depan, hasilnya diteruskan ke "Mekanisme pencahayaan dan visibilitas langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pencahayaan dan visibilitas ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (SMK3 menurut PP 50/2012 untuk perusahaan berisiko); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme pencahayaan dan visibilitas langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan visibilitas secara tepat dalam rangkaian studi kasus: pencahayaan dan visibilitas pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pencahayaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme pencahayaan dalam studi kasus: pencahayaan dan visibilitas pada sistem nyata</li>
-    <li>Pokok visibilitas langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; dimensi hitung terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pencahayaan dan visibilitas dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — identifikasi bahaya dan penilaian risiko mendahului pengendalian. Istilah penyusunnya — pencahayaan; visibilitas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: pencahayaan dan visibilitas pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pencahayaan dan visibilitas bertumpu pada pakem kelompok ini: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pencahayaan dan visibilitas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: pencahayaan dan visibilitas pada sistem nyata diambil kasus yang memuat pencahayaan, lalu pencahayaan dan visibilitas dikerjakan mengikuti pakem antropometri memakai persentil 5-95 populasi pekerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pencahayaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pencahayaan dan visibilitas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: pencahayaan dan visibilitas pada sistem nyata. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar pencahayaan dan visibilitas") dan subbab berikutnya ("Pertanyaan terbuka terkait pencahayaan dan visibilitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar pencahayaan dan visibilitas" sebagai bekal masuk; tanpa bekal itu, pencahayaan dan visibilitas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait pencahayaan dan visibilitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan studi kasus: pencahayaan dan visibilitas pada sistem nyata dengan pakem hierarki pengendalian: eliminasi sampai APD terakhir; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pencahayaan dan visibilitas, kekeliruan khas pembaca adalah tertukar antara pencahayaan dan visibilitas, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pertanyaan terbuka terkait pencahayaan dan visibilitas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan visibilitas secara tepat dalam rangkaian studi kasus: pencahayaan dan visibilitas pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan pencahayaan dari visibilitas dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: pencahayaan dan visibilitas pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait pencahayaan dalam studi kasus: pencahayaan dan visibilitas pada sistem nyata</li>
-    <li>Pokok visibilitas pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; kerangka kerja terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pencahayaan dan visibilitas dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — NAB kebisingan 85 dBA untuk 8 jam kerja. Unsur istilah yang menyusunnya (pencahayaan; visibilitas) diurai lebih dulu, sebab kekeliruan pada studi kasus: pencahayaan dan visibilitas pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pencahayaan dan visibilitas bertumpu pada pakem kelompok ini: antropometri memakai persentil 5-95 populasi pekerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pencahayaan dan visibilitas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: pencahayaan dan visibilitas pada sistem nyata diambil kasus yang memuat pencahayaan, lalu pencahayaan dan visibilitas dikerjakan mengikuti pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pencahayaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pencahayaan dan visibilitas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: pencahayaan dan visibilitas pada sistem nyata. Ruang subbab sebelumnya ("Mekanisme pencahayaan dan visibilitas langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pencahayaan dan visibilitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pencahayaan dan visibilitas langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pencahayaan dan visibilitas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pencahayaan dan visibilitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan studi kasus: pencahayaan dan visibilitas pada sistem nyata dengan pakem penyakit akibat kerja dari pajanan berulang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang pencahayaan dan visibilitas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan visibilitas secara tepat dalam rangkaian studi kasus: pencahayaan dan visibilitas pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pencahayaan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang pencahayaan dalam studi kasus: pencahayaan dan visibilitas pada sistem nyata</li>
-    <li>Pokok visibilitas pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; kerangka kerja terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pencahayaan dan visibilitas sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Unsur istilah yang menyusunnya (pencahayaan; visibilitas) diurai lebih dulu, sebab kekeliruan pada studi kasus: pencahayaan dan visibilitas pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pencahayaan dan visibilitas diringkas oleh pakem kelompok berikut: antropometri memakai persentil 5-95 populasi pekerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pencahayaan dan visibilitas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pencahayaan dari awal sampai akhir: rumusan soal, penerapan pakem NAB kebisingan 85 dBA untuk 8 jam kerja pada pencahayaan dan visibilitas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pencahayaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pencahayaan dan visibilitas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: pencahayaan dan visibilitas pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait pencahayaan dan visibilitas") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan pencahayaan dan visibilitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait pencahayaan dan visibilitas" sebagai bekal masuk; tanpa bekal itu, pencahayaan dan visibilitas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan pencahayaan dan visibilitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pencahayaan dan visibilitas sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan pencahayaan dan visibilitas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan visibilitas secara tepat dalam rangkaian studi kasus: pencahayaan dan visibilitas pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pencahayaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan pencahayaan dalam studi kasus: pencahayaan dan visibilitas pada sistem nyata</li>
-    <li>Pokok visibilitas pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; kerangka kerja terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pencahayaan dan visibilitas sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Pembaca dikenalkan pada kosakata pokoknya — pencahayaan; visibilitas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: pencahayaan dan visibilitas pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pencahayaan dan visibilitas diringkas oleh pakem kelompok berikut: antropometri memakai persentil 5-95 populasi pekerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pencahayaan dan visibilitas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pencahayaan dari awal sampai akhir: rumusan soal, penerapan pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko pada pencahayaan dan visibilitas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pencahayaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pencahayaan dan visibilitas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: pencahayaan dan visibilitas pada sistem nyata. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang pencahayaan dan visibilitas") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam pencahayaan dan visibilitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang pencahayaan dan visibilitas" sebagai bekal masuk; tanpa bekal itu, pencahayaan dan visibilitas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam pencahayaan dan visibilitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem penyakit akibat kerja dari pajanan berulang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pencahayaan dan visibilitas sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pencahayaan dan visibilitas rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: pencahayaan dan visibilitas pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem antropometri memakai persentil 5-95 populasi pekerja, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam pencahayaan dan visibilitas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pencahayaan dan visibilitas secara tepat dalam rangkaian studi kasus: pencahayaan dan visibilitas pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pencahayaan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam pencahayaan dalam studi kasus: pencahayaan dan visibilitas pada sistem nyata</li>
-    <li>Pokok visibilitas pada subbab ini</li>
-    <li>Kerangka: SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dimensi hitung terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pencahayaan dan visibilitas dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Pembaca dikenalkan pada kosakata pokoknya — pencahayaan; visibilitas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: pencahayaan dan visibilitas pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pencahayaan dan visibilitas bertumpu pada pakem kelompok ini: NAB kebisingan 85 dBA untuk 8 jam kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pencahayaan dan visibilitas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: pencahayaan dan visibilitas pada sistem nyata diambil kasus yang memuat pencahayaan, lalu pencahayaan dan visibilitas dikerjakan mengikuti pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pencahayaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pencahayaan dan visibilitas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: pencahayaan dan visibilitas pada sistem nyata. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan pencahayaan dan visibilitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan pencahayaan dan visibilitas" sebagai bekal masuk; tanpa bekal itu, pencahayaan dan visibilitas kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: pencahayaan dan visibilitas pada sistem nyata untuk dipakai pada bab berikutnya, "Keterkaitan pengendalian dengan bahasan lain di buku ini". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan studi kasus: pencahayaan dan visibilitas pada sistem nyata dengan pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h3>C. Studi Kasus Terpadu: Pabrik Pengecoran dengan Beban Panas dan Radiasi Inframerah</h3></summary>
+<p><strong>Catatan:</strong> Kasus ini menekankan pengukuran tekanan panas, pengendalian sumber radiasi inframerah, dan verifikasi kondisi kerja nyata.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengidentifikasi pajanan panas pada proses pengecoran serta menyusun pengendalian yang mempertimbangkan beban kerja, pakaian, siklus kerja-istirahat, dan kondisi lingkungan. Permenaker 5/2018 menjadi acuan iklim kerja [S1], sedangkan ISO 7243:2017 menjelaskan WBGT, penyesuaian pakaian WBGT<sub>eff</sub> = WBGT + CAV, pakaian standar I<sub>cl</sub> = 0,6 clo, dan i<sub>m</sub> = 0,38 [S3].</p>
+<h4>Poin bahasan</h4><p>Area tungku dan penuangan logam menghasilkan panas konvektif dan radiasi inframerah; beban panas berubah menurut jarak, orientasi, laju produksi, ventilasi, dan lamanya pekerja berada di dekat sumber. Petakan tugas panas, lokasi pemulihan, akses air, aklimatisasi, gejala yang dilaporkan, serta kondisi pekerja rentan tanpa mengungkap data pribadi.</p>
+<p>WBGT digunakan sebagai indeks penapisan tekanan panas, bukan pengukuran suhu inti tubuh. Catat konfigurasi ukur dalam atau luar ruang, keberadaan radiasi matahari, suhu basah alami, suhu globe, suhu udara yang diperlukan metode, pakaian, beban metabolik, dan siklus kerja-istirahat; gunakan tabel atau prosedur evaluasi yang sesuai untuk keputusan.</p>
+<p>Pengendalian mencakup penghalang atau pelindung radiasi, isolasi dan pemeliharaan tungku, pengaturan jarak serta otomasi, ventilasi yang dirancang aman, area sejuk untuk pemulihan, hidrasi, pengaturan kerja, dan pakaian pelindung panas yang kompatibel dengan tugas. Evaluasi juga harus memastikan pengendalian tidak meningkatkan beban panas akibat pakaian atau mengganggu kemampuan pekerja bergerak dan melihat.</p>
+<h4>Definisi &amp; notasi</h4><p>WBGT adalah indeks suhu bola basah alami dan suhu globe, dengan komponen yang bergantung pada kondisi dalam atau luar ruang; rumus dan prosedur pengukuran harus mengikuti standar. CAV adalah penyesuaian nilai pakaian, I<sub>cl</sub> menyatakan insulasi pakaian, dan i<sub>m</sub> menyatakan indeks permeabilitas uap air pakaian.</p>
+<p>Radiasi inframerah merupakan energi elektromagnetik yang dapat memanaskan permukaan dan jaringan; pengendaliannya perlu mempertimbangkan spektrum, intensitas, jarak, durasi, serta sifat permukaan. Nilai WBGT tidak menggantikan penilaian bahaya radiasi optik atau evaluasi medis.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk kondisi dalam ruang atau luar ruang tanpa beban matahari, bentuk WBGT yang lazim ialah 0,7 T<sub>nwb</sub> + 0,3 T<sub>g</sub>; untuk kondisi dengan beban matahari langsung, bentuknya 0,7 T<sub>nwb</sub> + 0,2 T<sub>g</sub> + 0,1 T<sub>a</sub>. Gunakan WBGT<sub>eff</sub> = WBGT + CAV hanya dengan nilai penyesuaian pakaian dan prosedur yang sesuai ISO 7243:2017 [S3].</p>
+<p>Ukur di lokasi kerja dan pemulihan yang representatif, pada ketinggian serta waktu sesuai metode; rekam perubahan proses dan keadaan alat. Tentukan beban kerja dan jadwal pajanan, bandingkan dengan kriteria yang berlaku, terapkan kontrol, lalu ulangi pengukuran dan tinjau gejala, kepatuhan prosedur, serta kecukupan waktu pemulihan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: untuk tugas dalam ruang, T<sub>nwb</sub> = 28,0 °C dan T<sub>g</sub> = 40,0 °C; WBGT = 0,7 × 28 + 0,3 × 40 = 31,6 °C. Jika penyesuaian pakaian yang sah untuk kasus itu adalah CAV = 2,0 °C, WBGT<sub>eff</sub> = 33,6 °C; keputusan risiko memerlukan pembandingan dengan kriteria kerja yang relevan.</p>
+<p>Latihan: hitung WBGT luar ruang dengan beban matahari langsung jika T<sub>nwb</sub> = 27 °C, T<sub>g</sub> = 39 °C, dan T<sub>a</sub> = 34 °C. Kunci: 0,7 × 27 + 0,2 × 39 + 0,1 × 34 = 30,1 °C.</p>
+<h4>Batas Cakupan</h4><p>Contoh tidak menyediakan ambang kerja-istirahat universal karena keputusan bergantung pada beban metabolik, aklimatisasi, pakaian, dan kriteria yang berlaku. Penilaian radiasi inframerah memerlukan metode dan instrumen khusus; WBGT saja tidak mencukupi untuk menyatakan pajanan radiasi aman.</p>
+<h4>Keterkaitan</h4><p>Catatan lokasi, proses, dan hasil pengukuran masuk ke audit subbab A, sedangkan perubahan ventilasi, pelindung, atau jadwal kerja harus dicatat dalam rencana subbab E. Prinsip evaluasi ulang pada kondisi representatif juga berlaku untuk getaran dan pencahayaan pada subbab D.</p>
 </details>
 
 <details>
-<summary><h2>Bab 20: Keterkaitan pengendalian dengan bahasan lain di buku ini</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui pengertian pengendalian dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar pengendalian; Penerapan pengendalian pada kasus nyata; Salah tafsir yang lazim mengenai pengendalian. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan pengendalian dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian pengendalian dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengendalian secara tepat dalam rangkaian keterkaitan pengendalian dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan pengendalian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan pengendalian dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian pengendalian dalam keterkaitan pengendalian dengan bahasan lain di buku ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; kerangka kerja terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengendalian dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — identifikasi bahaya dan penilaian risiko mendahului pengendalian. Pembaca dikenalkan pada kosakata pokoknya — pengendalian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan pengendalian dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengendalian bertumpu pada pakem kelompok ini: hierarki pengendalian: eliminasi sampai APD terakhir. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengendalian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan pengendalian dengan bahasan lain di buku ini diambil kasus yang memuat pengendalian, lalu pengendalian dikerjakan mengikuti pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengendalian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengendalian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan pengendalian dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar pengendalian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pengendalian meletakkan bekal bagi seluruh rangkaian keterkaitan pengendalian dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar pengendalian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan keterkaitan pengendalian dengan bahasan lain di buku ini dengan pakem NAB kebisingan 85 dBA untuk 8 jam kerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar pengendalian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengendalian secara tepat dalam rangkaian keterkaitan pengendalian dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengendalian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam keterkaitan pengendalian dengan bahasan lain di buku ini</li>
-    <li>Pokok hubungan dasar pengendalian pada subbab ini</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; kerangka kerja terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengendalian sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: hierarki pengendalian: eliminasi sampai APD terakhir. Istilah penyusunnya — pengendalian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan pengendalian dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengendalian diringkas oleh pakem kelompok berikut: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengendalian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengendalian dari awal sampai akhir: rumusan soal, penerapan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi pada pengendalian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengendalian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengendalian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan pengendalian dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pengertian pengendalian dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan pengendalian pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian pengendalian dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, pengendalian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan pengendalian pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem NAB kebisingan 85 dBA untuk 8 jam kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengendalian sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pengendalian rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan pengendalian dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan pengendalian pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengendalian secara tepat dalam rangkaian keterkaitan pengendalian dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengendalian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan pengendalian pada kasus nyata dalam keterkaitan pengendalian dengan bahasan lain di buku ini</li>
-    <li>Kerangka: hierarki pengendalian: eliminasi sampai APD terakhir; dimensi hitung terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengendalian dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — identifikasi bahaya dan penilaian risiko mendahului pengendalian. Pembaca dikenalkan pada kosakata pokoknya — pengendalian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan pengendalian dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengendalian bertumpu pada pakem kelompok ini: hierarki pengendalian: eliminasi sampai APD terakhir. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengendalian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan pengendalian dengan bahasan lain di buku ini diambil kasus yang memuat pengendalian, lalu pengendalian dikerjakan mengikuti pakem penyakit akibat kerja dari pajanan berulang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengendalian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengendalian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan pengendalian dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar pengendalian") dan subbab berikutnya ("Salah tafsir yang lazim mengenai pengendalian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar pengendalian" sebagai bekal masuk; tanpa bekal itu, pengendalian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai pengendalian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan keterkaitan pengendalian dengan bahasan lain di buku ini dengan pakem NAB kebisingan 85 dBA untuk 8 jam kerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pengendalian, kekeliruan khas pembaca adalah tertukar antara pengendalian dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai pengendalian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengendalian secara tepat dalam rangkaian keterkaitan pengendalian dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan pengendalian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan pengendalian dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai pengendalian dalam keterkaitan pengendalian dengan bahasan lain di buku ini</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; dimensi hitung terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengendalian, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Istilah penyusunnya — pengendalian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan pengendalian dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: hierarki pengendalian: eliminasi sampai APD terakhir. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengendalian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengendalian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan pengendalian dengan bahasan lain di buku ini yang memuat pengendalian: diketahui dan ditanyakan ditulis lebih dulu, pakem antropometri memakai persentil 5-95 populasi pekerja diterapkan pada pengendalian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengendalian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengendalian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan pengendalian dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Penerapan pengendalian pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pengendalian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan pengendalian pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, pengendalian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pengendalian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pengendalian ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hierarki pengendalian: eliminasi sampai APD terakhir); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang pengendalian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengendalian secara tepat dalam rangkaian keterkaitan pengendalian dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengendalian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang pengendalian dalam keterkaitan pengendalian dengan bahasan lain di buku ini</li>
-    <li>Kerangka: SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dimensi hitung terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengendalian, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: hierarki pengendalian: eliminasi sampai APD terakhir. Unsur istilah yang menyusunnya (pengendalian) diurai lebih dulu, sebab kekeliruan pada keterkaitan pengendalian dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengendalian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengendalian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan pengendalian dengan bahasan lain di buku ini yang memuat pengendalian: diketahui dan ditanyakan ditulis lebih dulu, pakem NAB kebisingan 85 dBA untuk 8 jam kerja diterapkan pada pengendalian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengendalian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengendalian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan pengendalian dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai pengendalian") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan pengendalian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai pengendalian" sebagai bekal masuk; tanpa bekal itu, pengendalian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan pengendalian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan pengendalian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengendalian secara tepat dalam rangkaian keterkaitan pengendalian dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengendalian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan pengendalian dalam keterkaitan pengendalian dengan bahasan lain di buku ini</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; dimensi hitung terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengendalian, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: hierarki pengendalian: eliminasi sampai APD terakhir. Istilah penyusunnya — pengendalian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan pengendalian dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengendalian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengendalian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan pengendalian dengan bahasan lain di buku ini yang memuat pengendalian: diketahui dan ditanyakan ditulis lebih dulu, pakem NAB kebisingan 85 dBA untuk 8 jam kerja diterapkan pada pengendalian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengendalian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengendalian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan pengendalian dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang pengendalian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang pengendalian" sebagai bekal masuk; tanpa bekal itu, pengendalian kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan pengendalian dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem antropometri memakai persentil 5-95 populasi pekerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pengendalian ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (identifikasi bahaya dan penilaian risiko mendahului pengendalian); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
+<summary><h3>D. Studi Kasus Terpadu: Bengkel Manufaktur dengan Getaran dan Pencahayaan Kurang</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini membahas penilaian getaran alat tangan dan seluruh tubuh sekaligus kecukupan pencahayaan tugas kerja.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengarahkan pembaca menghubungkan karakteristik alat dan tugas dengan pajanan getaran, serta mengidentifikasi kekurangan pencahayaan yang dapat meningkatkan kesalahan kerja. Acuan meliputi Permenaker 5/2018 untuk getaran lengan-tangan dan standar pencahayaan [S1], ISO 5349-1:2001 untuk getaran lengan-tangan triaksial 8–1000 Hz, a<sub>hv</sub>, A(8), EAV 2,5 m/s², dan ELV 5,0 m/s² [S4], serta ISO 2631-1:1997 untuk getaran seluruh tubuh [S5].</p>
+<h4>Poin bahasan</h4><p>Pada bengkel, operator menggunakan gerinda dan mesin amplas dengan genggaman berulang, sementara operator forklift menerima getaran melalui tempat duduk dan lantai. Bedakan pajanan lengan-tangan dari seluruh tubuh; rekam jenis alat atau kendaraan, kondisi, durasi aktual, frekuensi pemakaian, material, gaya genggam, dan posisi pekerja.</p>
+<p>Periksa pemeliharaan, keseimbangan, keausan, pemilihan alat rendah getaran, metode kerja, waktu pemulihan, kursi dan permukaan lintasan. Untuk pencahayaan, identifikasi tugas visual, bayangan, silau, kontras, kondisi lampu, keseragaman, dan hasil ukur pada bidang kerja; cocokkan nilai lux dengan persyaratan untuk jenis pekerjaan.</p>
+<p>Pengukuran illuminansi harus dilakukan dengan alat yang sesuai dan pada bidang tugas; angka lux tidak menggambarkan seluruh mutu visual. Penataan lampu, pembersihan armatur, penggantian sumber cahaya, pengurangan silau, serta pemeliharaan dapat memperbaiki kondisi, tetapi perlu diverifikasi saat pekerjaan berlangsung.</p>
+<h4>Definisi &amp; notasi</h4><p>a<sub>hv</sub> adalah jumlah vektor percepatan getaran triaksial berbobot frekuensi untuk pajanan lengan-tangan; A(8) adalah pajanan harian ternormalisasi delapan jam. EAV 2,5 m/s² dan ELV 5,0 m/s² pada [S4] merupakan nilai rujukan standar, bukan pengganti NAB atau ketentuan nasional.</p>
+<p>ISO 2631-1:1997 membahas getaran seluruh tubuh pada 0,5–80 Hz untuk kesehatan dan kenyamanan serta 0,1–0,5 Hz untuk mabuk gerak, menggunakan percepatan r.m.s. berbobot frekuensi [S5]. Illuminansi adalah fluks cahaya per satuan luas pada bidang ukur dan dinyatakan dalam lux.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk satu tugas dengan percepatan a<sub>hv</sub> dan durasi T, A(8) = a<sub>hv</sub> × √(T/8), dengan T dalam jam; untuk beberapa tugas, A(8) = √[Σ(a<sub>hv,i</sub><sup>2</sup> × T<sub>i</sub>/8)]. Gunakan sensor dan pemasangan sesuai metode, lalu bandingkan hasil dengan ketentuan yang berlaku; untuk seluruh tubuh, gunakan pembobotan dan prosedur ISO 2631-1:1997 [S5].</p>
+<p>Ukur pencahayaan pada bidang kerja dan titik yang mewakili tugas, dengan kondisi lampu stabil; catat titik ukur, keadaan armatur, dan sumber cahaya alami. Bandingkan hasil dengan standar pencahayaan Permenaker 5/2018 [S1], tentukan tindakan, lalu ukur ulang dengan tata letak dan kondisi operasi yang terdokumentasi.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: operator memakai gerinda dengan a<sub>hv</sub> = 4,0 m/s² selama 2 jam; A(8) = 4,0 × √(2/8) = 2,0 m/s². Hasil berada di bawah EAV 2,5 m/s² pada [S4], tetapi bukan bukti otomatis kepatuhan nasional atau ketiadaan risiko.</p>
+<p>Latihan: illuminansi terukur pada bidang tugas ialah 240 lux, sedangkan nilai acuan pekerjaan yang ditetapkan dalam dokumen proyek ialah 300 lux; berapa kekurangannya? Kunci: 300 − 240 = 60 lux, atau 20% dari nilai acuan.</p>
+<h4>Batas Cakupan</h4><p>Contoh hitung tidak mencakup ketidakpastian, arah sumbu, faktor alat, variasi harian, atau faktor kesehatan pekerja. Nilai iluminansi acuan latihan bukan penetapan nilai regulasi untuk semua pekerjaan; rujuk tabel resmi sesuai jenis tugas.</p>
+<h4>Keterkaitan</h4><p>Temuan getaran dan pencahayaan dilaporkan dalam checklist subbab A dengan metode dan kondisi ukur yang jelas. Pemilihan pengendalian, penanggung jawab, jadwal, serta pemeriksaan efektivitas dibakukan dalam rencana tindakan subbab E.</p>
 </details>
 
 <details>
-<summary><h2>Bab 21: Sintesis dan pertanyaan terbuka: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah; Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini; Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata; Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme sintesis dalam sintesis dan pertanyaan terbuka: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja</li>
-    <li>Pokok pertanyaan terbuka buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: hierarki pengendalian: eliminasi sampai APD terakhir; dimensi hitung terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyakit akibat kerja dari pajanan berulang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem NAB kebisingan 85 dBA untuk 8 jam kerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (penyakit akibat kerja dari pajanan berulang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sintesis dan pertanyaan terbuka: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sintesis pada subbab ini</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; dimensi hitung terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: penyakit akibat kerja dari pajanan berulang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem NAB kebisingan 85 dBA untuk 8 jam kerja pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja. Ruang subbab sebelumnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") dan subbab berikutnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan sintesis dalam sintesis dan pertanyaan terbuka: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja</li>
-    <li>Pokok pertanyaan terbuka buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; dimensi hitung terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem penyakit akibat kerja dari pajanan berulang diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (NAB kebisingan 85 dBA untuk 8 jam kerja); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan sintesis dalam sintesis dan pertanyaan terbuka: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: SMK3 menurut PP 50/2012 untuk perusahaan berisiko; kerangka kerja terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem penyakit akibat kerja dari pajanan berulang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja dengan pakem NAB kebisingan 85 dBA untuk 8 jam kerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sintesis dalam sintesis dan pertanyaan terbuka: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; dimensi hitung terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem penyakit akibat kerja dari pajanan berulang pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem NAB kebisingan 85 dBA untuk 8 jam kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai sintesis dalam sintesis dan pertanyaan terbuka: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; dimensi hitung terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem penyakit akibat kerja dari pajanan berulang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok K3 dan Ergonomi Industri. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: bahaya yang Tidak Terlihat: Fisik dan Kesehatan Kerja dengan pakem NAB kebisingan 85 dBA untuk 8 jam kerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h3>E. Penyusunan Rencana Tindakan Korektif dan Evaluasi Pasca-Implementasi</h3></summary>
+<p><strong>Catatan:</strong> Subbab ini mengubah temuan audit menjadi tindakan yang memiliki prioritas, bukti penyelesaian, dan ukuran efektivitas.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyusun rencana tindakan korektif yang mengatasi penyebab temuan, membatasi pajanan selama perbaikan, serta memastikan hasilnya bertahan. Rencana harus merujuk pada kriteria resmi dan dokumentasi audit Permenaker 5/2018 [S1], dengan pemilihan metode ukur yang sejalan dengan standar faktor terkait.</p>
+<h4>Poin bahasan</h4><p>Setiap tindakan mencantumkan identitas temuan, area dan kelompok terpajan, bukti, risiko, penyebab, tindakan sementara, tindakan permanen, pemilik, sumber daya, tenggat, indikator keberhasilan, dan bukti penutupan. Prioritaskan eliminasi dan rekayasa sebelum ketergantungan pada prosedur atau alat pelindung diri.</p>
+<p>Analisis penyebab dapat menggunakan pemetaan proses, lima mengapa, atau diagram sebab-akibat, tetapi kesimpulan harus dibuktikan. Jangan menutup temuan hanya karena pembelian alat atau penerbitan prosedur telah dilakukan; pastikan kontrol terpasang, digunakan, dipelihara, dan menurunkan pajanan atau kesenjangan sesuai kriteria.</p>
+<p>Evaluasi pasca-implementasi membandingkan kondisi sebelum dan sesudah dengan metode, lokasi, operasi, serta kelompok pekerja yang sebanding. Tinjau keluhan, insiden, hasil pengukuran, kepatuhan pemakaian kontrol, mutu pemeliharaan, dan dampak tak diinginkan; buka kembali temuan bila hasil belum efektif.</p>
+<h4>Definisi &amp; notasi</h4><p>Tindakan korektif menghilangkan penyebab ketidaksesuaian agar kejadian tidak berulang, sedangkan tindakan sementara mengurangi risiko sebelum kontrol permanen tersedia. Indikator efektivitas adalah ukuran terverifikasi yang menunjukkan tindakan mencapai kriteria hasil yang ditetapkan.</p>
+<p>Prioritas risiko mempertimbangkan tingkat pajanan, jumlah pekerja, durasi, potensi dampak, dan ketidakpastian data. Status tindakan dapat berupa terbuka, berjalan, menunggu verifikasi, efektif, atau dibuka kembali.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk indikator persentase penyelesaian, tingkat penutupan = jumlah tindakan terverifikasi selesai ÷ jumlah tindakan yang jatuh tempo × 100%. Untuk indikator perubahan, penurunan relatif = (nilai awal − nilai setelah tindakan) ÷ nilai awal × 100%; rumus hanya bermakna jika satuan dan kondisi ukur dapat dibandingkan.</p>
+<p>Tetapkan kriteria dan kondisi dasar; lakukan analisis penyebab; pilih kontrol dan pengamanan sementara; tetapkan pemilik serta tenggat; implementasikan dan latih pekerja; verifikasi pemasangan dan penggunaan; ukur ulang; tinjau hasil terhadap kriteria; lalu putuskan penutupan, tambahan tindakan, atau pembukaan kembali. Simpan rekaman pengukuran, kalibrasi, foto yang diizinkan, persetujuan, dan notulen tinjauan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: tingkat kebisingan awal di titik kerja ialah 92 dBA dan setelah pemasangan enklosur akustik menjadi 83 dBA pada kondisi operasi sebanding; penurunan relatif = (92 − 83) ÷ 92 × 100% = 9,78%. Perbedaan desibel bersifat logaritmik, sehingga persentase ini hanya perubahan relatif angka dBA, bukan persentase pengurangan energi bunyi.</p>
+<p>Latihan: dari 12 tindakan yang jatuh tempo, 9 telah diverifikasi selesai; berapa tingkat penutupan? Kunci: 9 ÷ 12 × 100% = 75%.</p>
+<h4>Batas Cakupan</h4><p>Persentase penutupan tidak membuktikan efektivitas atau kepatuhan bila bukti verifikasi tidak memadai. Penurunan hasil ukur harus ditafsirkan dengan memperhatikan ketidakpastian, kondisi operasi, metode, serta kriteria hukum yang relevan.</p>
+<h4>Keterkaitan</h4><p>Subbab ini menutup siklus audit yang dimulai pada subbab A dan menerapkan pelajaran dari studi kasus kebisingan, panas, getaran, serta pencahayaan pada subbab B sampai D. Tren temuan, keterlambatan, dan efektivitas menjadi masukan bagi audit berikutnya dan peningkatan berkelanjutan.</p>
+</details>
 </details>
