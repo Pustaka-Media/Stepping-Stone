@@ -2,6094 +2,2268 @@
 
 <h2>Daftar Bab Buku 78</h2>
 
-<p><strong>Batas Cakupan:</strong> Fleet management kendaraan jalan raya: perencanaan perawatan armada (PM berbasis km/interval); dispatch dan koordinasi operasi; telematics sekilas; diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan Keandalan) di Konversi Energi dan Termofluida); biaya per km dan pembentukan biaya; replacement analysis dengan LCC (milik Buku 43 (Rekayasa Terapan dan Keandalan)); KPI armada (availability, cost/km, downtime). Armada alat berat dan pemeliharaannya ada di Buku 80 (Rekayasa Terapan dan Keandalan); di sini armada kendaraan jalan raya. TIDAK membahas sistem telematics dan GPS detail (di luar cakupan seri ini), tidak membahas pemrograman ECU dan remapping (milik Buku 22 (Rekayasa Terapan dan Keandalan) di Konversi Energi dan Termofluida), dan tidak membahas manajemen kontrak sewa kendaraan (di luar cakupan seri ini)</p>
+<p><strong>Identitas &amp; Kedudukan Buku:</strong> Bidang 02. TEKNIK MESIN › 05. Rekayasa Terapan dan Keandalan › Otomotif dan Mesin Alat Berat › Buku 78. Buku ini berfokus pada manajemen perawatan armada kendaraan jalan raya (truk niaga, bus, dan kendaraan niaga ringan) dari perencanaan jadwal preventif berbasis kilometer/waktu, koordinasi <em>dispatch</em>, pemanfaatan telematika dasar, triase keselamatan, pengendalian biaya per kilometer (<em>cost/km</em>), hingga pencapaian ketersediaan operasional (<em>availability</em>).</p>
+
+<p><strong>Batas Cakupan Seri:</strong> Buku ini secara khusus membahas armada kendaraan jalan raya. Materi mengenai <em>drivetrain</em>/kopling/transmisi mekanik berada di Buku 77; mesin dan pemeliharaan alat berat pekerjaan tanah berada di Buku 79 dan Buku 80; analisis <em>replacement</em> berbasis LCC teoretis mendalam berada di Buku 43; diagnostik DTC/OBD mendalam, pemrograman ECU, dan <em>remapping</em> berada di Buku 22 (Konversi Energi dan Termofluida); sedangkan perawatan prediktif laboratorium (getaran, termografi, tribologi) berada pada rumpun Perawatan Prediktif (Buku 32–41). Buku ini tidak membahas sistem GPS/telematika secara rekayasa perangkat keras maupun manajemen kontrak sewa kendaraan secara hukum.</p>
+
+<h2>Daftar Pustaka Kunci</h2>
+<ul>
+  <li><strong>FMCSA (U.S. Department of Transportation).</strong> <em>49 CFR Part 396 — Inspection, Repair, and Maintenance</em> (§396.3, §396.7, §396.9, §396.11 DVIR, §396.17 Annual Inspection). Tersedia di: https://www.fmcsa.dot.gov/safety/passenger-safety/inspection-repair-and-maintenance-motor-carriers-passengers-part-396</li>
+  <li><strong>Burnham, A., Gohlke, D., Rush, L., Stephens, T., Zhou, Y., Delucchi, M. A., Birky, A., Hunter, C., Lin, Z., Ou, S., Xie, F., Proctor, C., Wiryadinata, S., Liu, N., &amp; Boloor, M. (2021).</strong> <em>Comprehensive Total Cost of Ownership Quantification for Vehicles with Different Size Classes and Powertrains.</em> Argonne National Laboratory (ANL/ESD-21/4), U.S. Department of Energy. Tersedia di: https://publications.anl.gov/anlpubs/2021/05/167399.pdf</li>
+  <li><strong>U.S. Department of Energy — Alternative Fuels Data Center (AFDC).</strong> <em>Vehicle Cost Calculator Assumptions and Methodology.</em> Tersedia di: https://afdc.energy.gov/calc/cost_calculator_methodology.html</li>
+  <li><strong>ISO 55001:2014.</strong> <em>Asset management — Management systems — Requirements.</em> International Organization for Standardization.</li>
+  <li><strong>EN 15341:2019 (NF EN 15341+A1:2022).</strong> <em>Maintenance — Maintenance Key Performance Indicators.</em> European Committee for Standardization (CEN).</li>
+  <li><strong>SAE International (2017).</strong> <em>SAE J1455 — Recommended Environmental Practices for Electronic Equipment Design in Heavy-Duty Vehicle Applications.</em> Tersedia di: https://www.sae.org/standards/j1455-recommended-environmental-practices-electronic-equipment-design-heavy-duty-vehicle-applications</li>
+  <li><strong>Republik Indonesia.</strong> <em>Undang-Undang Nomor 22 Tahun 2009 tentang Lalu Lintas dan Angkutan Jalan</em> (ketentuan uji berkala/KIR kendaraan bermotor wajib).</li>
+</ul>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Otomotif dan Mesin Alat Berat). Isi bab bergerak melalui pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini; Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini; Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 1: Arsitektur dan Kedudukan Manajemen Armada Kendaraan Jalan Raya</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memetakan ruang lingkup perawatan armada kendaraan jalan raya, pemisahan tegas dari alat berat dan sistem kendaraan individual, serta alur nilai dari penjadwalan menuju ketersediaan operasi.</p>
   <details>
-  <summary><h3>A. Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Peta ekosistem armada kendaraan jalan raya vs alat berat</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan profil operasi, metrik jarak tempuh, dan struktur regulasi armada jalan raya dibandingkan alat berat tambang/konstruksi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu mengklasifikasikan armada berdasarkan basis penggunaan (km vs jam mesin) dan memetakan regulasi inspeksi yang berlaku.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian peta dalam peta dan kedudukan bahasan: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: pengecekan harian mencegah kerusakan berantai; kerangka kerja terkait: undercarriage menyerap porsi biaya perawatan terbesar</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Karakteristik armada angkutan barang (truk kelas sedang/berat), bus penumpang, dan kendaraan niaga ringan (LCV); perbedaan rezim PM berbasis kilometer vs *hour-meter*; kerangka regulasi FMCSA 49 CFR Part 396 untuk angkutan jalan raya komersial dan uji berkala (KIR) sesuai UU No. 22/2009.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Kendaraan bermotor komersial (CMV); *preventive maintenance* (PM) berbasis jarak $d$ (km) vs berbasis jam operasi $t_{\text{hm}}$ (jam); *gross vehicle weight rating* (GVWR, kg).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ketegangan track memengaruhi umur sprocket dan roller. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah klasifikasi: (1) identifikasi jenis layanan (jalan raya vs *off-highway*); (2) tentukan pemicu interval utama (km tempuh atau rasio idle tinggi); (3) cocokkan dengan kewajiban inspeksi berkala; (4) tetapkan batas pemisahan CMMS.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem mesin diesel adalah jantung semua alat berat diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Armada distribusi berisi 40 truk boks dengan jarak rata-rata 90.000 km/tahun dan 8% jam idle memakai PM berbasis km (tiap 15.000 km = 6 kali/tahun). Jika truk beton (*mixer*) bekerja dengan 45% jam idle di proyek, pemicu wajib digeser ke *hour-meter*. Latihan: Hitung jumlah siklus PM/tahun untuk truk rute jarak jauh 144.000 km/tahun pada interval 18.000 km. Jawaban: $144.000 / 18.000 = 8$ siklus/tahun.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas konstruksi mesin atau pemeliharaan alat berat pekerjaan tanah (milik Buku 79 dan Buku 80), serta tidak mengulas rincian kontrak sewa atau *leasing* armada.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem sistem hidrolik diperiksa tekanannya tiap 500 jam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam peta dan kedudukan bahasan: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan</li>
-    <li>Pokok hubungan dasar peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: pengecekan harian mencegah kerusakan berantai; dimensi hitung terkait: mesin diesel adalah jantung semua alat berat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mesin diesel adalah jantung semua alat berat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem ketegangan track memengaruhi umur sprocket dan roller diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem interval servis alat berat: 250, 500, 1000, 2000 jam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi fondasi klasifikasi aset bagi Bab 2 (strategi PM) dan Bab 4 (dispatch).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (mesin diesel adalah jantung semua alat berat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menyamakan jadwal perawatan truk jalan raya dengan alat berat tanpa memperhitungkan porsi jam idle yang mempercepat degradasi oli.</p>
+  <p><strong>Sumber:</strong> FMCSA 49 CFR Part 396 (§396.3, §396.7, §396.11, §396.17); UU No. 22/2009 tentang LLAJ; ISO 55001:2014.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>B. Siklus hidup nilai dari penjadwalan hingga ketersediaan operasi</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan rantai kausal antara akurasi jadwal PM, kesiapan bengkel, dan ketersediaan armada siap jalan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca dapat memetakan lima simpul rantai nilai perawatan armada dan mengukur titik kebocoran ketersediaan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam peta dan kedudukan bahasan: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung peta pada subbab ini</li>
-    <li>Kerangka: sistem hidrolik diperiksa tekanannya tiap 500 jam; kerangka kerja terkait: radiator kotor memicu overheat dan konsumsi boros</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Lima simpul utama: perencanaan PM → penerbitan *work order* (WO) → eksekusi & suku cadang → inspeksi pelepasan (*release-to-service*) → pencatatan umpan balik *odometer* dan KPI *availability*.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Ketersediaan operasional $A_o$ (%); *planned downtime* $T_p$ (jam); *unplanned downtime* $T_u$ (jam); *work order* (WO); *mean time to repair* (MTTR, jam).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: interval servis alat berat: 250, 500, 1000, 2000 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Rantai verifikasi ketersediaan: $A_o = \frac{T_{\text{req}} - (T_p + T_u)}{T_{\text{req}}} \times 100\%$, dengan $T_{\text{req}}$ adalah total jam wajib operasi armada. Identifikasi simpul penyumbang terbesar $T_u$ melalui stratifikasi log WO.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem ketegangan track memengaruhi umur sprocket dan roller pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Sebuah unit dijadwalkan beroperasi $T_{\text{req}} = 600$ jam/bulan, mengalami $T_p = 12$ jam PM dan $T_u = 18$ jam kerusakan mendadak. Ketersediaan operasional: $A_o = \frac{600 - 30}{600} \times 100\% = 95{,}0\%$. Latihan: Jika $T_u$ turun menjadi 6 jam tanpa mengubah $T_p$, berapa $A_o$ baru? Jawaban: $\frac{600 - 18}{600} \times 100\% = 97{,}0\%$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pemrograman perangkat lunak ERP/CMMS maupun desain alur bengkel otomotif berskala pabrik perakitan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem pengecekan harian mencegah kerusakan berantai; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan peta dalam peta dan kedudukan bahasan: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan</li>
-    <li>Pokok kedudukan bahasan buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: radiator kotor memicu overheat dan konsumsi boros; dimensi hitung terkait: mesin diesel adalah jantung semua alat berat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pengecekan harian mencegah kerusakan berantai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem interval servis alat berat: 250, 500, 1000, 2000 jam diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem mesin diesel adalah jantung semua alat berat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Terhubung langsung ke Bab 13 (KPI ketersediaan) dan Bab 14 (perhitungan *downtime*).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pengecekan harian mencegah kerusakan berantai); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Hanya mengukur *uptime* dari laporan pengemudi tanpa memasukkan waktu tunggu suku cadang dan waktu administrasi pelepasan unit.</p>
+  <p><strong>Sumber:</strong> FMCSA 49 CFR Part 396 (§396.3, §396.7, §396.11, §396.17); UU No. 22/2009 tentang LLAJ; ISO 55001:2014.</p>
   </details>
-
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>C. Struktur organisasi armada: peran manajer, dispatcher, mekanik, dan pengemudi</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan matriks tanggung jawab (RACI) antara fungsi operasi, pemeliharaan, dan kepatuhan keselamatan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan.</p>
-
+  <p>Pembaca mampu menyusun pembagian kewenangan yang mencegah pelepasan kendaraan cacat keselamatan ke jalan raya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam peta dan kedudukan bahasan: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan</li>
-    <li>Pokok kegagalan model peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: ketegangan track memengaruhi umur sprocket dan roller; kerangka kerja terkait: interval servis alat berat: 250, 500, 1000, 2000 jam</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Peran *fleet manager*, *dispatcher*, *lead mechanic*, pengemudi (*pre-trip/post-trip inspection*), dan pengawas suku cadang; mekanisme *stop-work authority* untuk cacat rem, kemudi, dan ban kritis.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — undercarriage menyerap porsi biaya perawatan terbesar. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>RACI (*Responsible, Accountable, Consulted, Informed*); *Driver Vehicle Inspection Report* (DVIR) sesuai FMCSA 49 CFR §396.11.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: pengecekan harian mencegah kerusakan berantai. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur eskalasi cacat: (1) pengemudi mencatat temuan DVIR saat *post-trip*; (2) *dispatcher* mengunci status unit menjadi *Out-of-Service* (OOS) bila menyangkut keselamatan kritis; (3) mekanik memperbaiki dan menandatangani sertifikasi; (4) *lead mechanic* memverifikasi sebelum status kembali *Ready*.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem radiator kotor memicu overheat dan konsumsi boros sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada armada 30 bus antarkota, 1 unit dilaporkan tekanan udara rem lambat pulih saat *post-trip*. Sesuai 49 CFR §396.7, unit wajib ditahan sebelum keberangkatan pagi. Latihan: Jika 2 dari 30 unit ditahan OOS pada hari yang sama, berapa persen armada terdampak? Jawaban: $(2/30) \times 100\% = 6{,}67\%$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas struktur penggajian, hubungan industrial, maupun teknik negosiasi serikat pekerja pengemudi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan dengan pakem ketegangan track memengaruhi umur sprocket dan roller; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mendukung Bab 4 (koordinasi *dispatch*) dan Bab 10 (DVIR dan inspeksi keselamatan).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memberi kewenangan tunggal kepada *dispatcher* untuk menimpa larangan jalan mekanik demi mengejar ketepatan jadwal pengiriman.</p>
+  <p><strong>Sumber:</strong> FMCSA 49 CFR Part 396 (§396.3, §396.7, §396.11, §396.17); UU No. 22/2009 tentang LLAJ; ISO 55001:2014.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>D. Taksonomi aset armada dan pengodean komponen standar</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan struktur hierarki kode aset agar riwayat perawatan dan biaya per sistem dapat dibandingkan lintas unit.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan.</p>
-
+  <p>Pembaca mampu menerapkan hierarki pengodean komponen armada untuk melacak biaya dan kerusakan berulang secara konsisten.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang peta dalam peta dan kedudukan bahasan: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: pengecekan harian mencegah kerusakan berantai; dimensi hitung terkait: interval servis alat berat: 250, 500, 1000, 2000 jam</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Struktur taksonomi berbasis sistem kendaraan (mesin, kelistrikan, rem, suspensi, ban, bodi/kabin, *drivetrain*); penggunaan *Vehicle Maintenance Reporting Standards* (VMRS) kode 9-digit (system-assembly-component); pemetaan nomor VIN, nomor lambung, dan ukuran ban sesuai 49 CFR §396.3(b).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>VMRS (*Vehicle Maintenance Reporting Standards*); VIN (*Vehicle Identification Number*, 17 karakter); kode kategori kerusakan (*reason for repair*).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sistem hidrolik diperiksa tekanannya tiap 500 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur standardisasi katalog: (1) kunci nomor lambung unik untuk setiap unit; (2) petakan tiap WO minimal ke 3 digit kode sistem VMRS; (3) wajibkan kode *cause* (keausan normal, kecelakaan, kelalaian PM) pada setiap penutupan WO.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem radiator kotor memicu overheat dan konsumsi boros diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Armada mencatat 120 WO dalam satu kuartal, di mana 36 WO berkode sistem `013` (rem). Proporsi gangguan sistem rem adalah $36/120 = 30{,}0\%$. Latihan: Jika biaya total 36 WO tersebut Rp 54.000.000, berapa biaya rata-rata per WO rem? Jawaban: Rp 54.000.000 / 36 = Rp 1.500.000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas katalog komponen internal gearbox/gardan (milik Buku 77) atau prosedur pembongkaran mesin.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang dispatch dan koordinasi operasi". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem mesin diesel adalah jantung semua alat berat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi prasyarat kualitas data untuk Bab 11 (biaya per km) dan Bab 15 (analitik Pareto kerusakan).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan deskripsi teks bebas tanpa kode sistem baku sehingga biaya rem dan ban tidak dapat diagregasi secara otomatis.</p>
+  <p><strong>Sumber:</strong> FMCSA 49 CFR Part 396 (§396.3, §396.7, §396.11, §396.17); UU No. 22/2009 tentang LLAJ; ISO 55001:2014.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Standar acuan internasional dan nasional untuk kelaikan armada</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum standar primer yang mengikat praktik pemeliharaan armada, pelaporan KPI, dan keselamatan operasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih standar acuan yang relevan untuk audit internal pemeliharaan dan kepatuhan regulasi.</p>
+  <h4>Poin bahasan</h4>
+  <p>FMCSA 49 CFR Part 396 (inspeksi, perbaikan, pemeliharaan, retensi dokumen 12–14 bulan); ISO 55001:2014 (manajemen aset); EN 15341:2019 (indikator KPI pemeliharaan); SAE J1455 (lingkungan kelistrikan kendaraan berat); UU No. 22/2009 tentang LLAJ (uji berkala KIR).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Retensi arsip inspeksi tahunan $t_{\text{ret,ann}} = 14$ bulan (§396.17); retensi laporan inspeksi jalan raya $t_{\text{ret,rs}} = 12$ bulan (§396.9); masa berlaku uji KIR Indonesia = 6 bulan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Audit kepatuhan 4 langkah: (1) periksa kelengkapan berkas unit (§396.3(b)); (2) cocokkan masa berlaku inspeksi tahunan dan uji KIR; (3) verifikasi sertifikasi perbaikan temuan DVIR; (4) simpan arsip fisik/digital minimal 14 bulan untuk inspeksi berkala.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Armada 25 truk wajib menjalani uji KIR 2 kali per tahun di Indonesia, sehingga total jadwal uji berkala adalah $25 \times 2 = 50$ pengujian/tahun. Latihan: Jika 1 pengujian rata-rata menghabiskan 4 jam waktu tidak beroperasi, berapa total jam *planned downtime* uji KIR setahun? Jawaban: $50 \times 4 = 200$ jam/tahun.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas interpretasi hukum sengketa kecelakaan lalu lintas atau sertifikasi manufaktur komponen OEM.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi seluruh bab operasional, khususnya Bab 10 (inspeksi) dan Bab 19 (audit sistem manajemen).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghapus berkas inspeksi lama segera setelah inspeksi baru terbit, padahal regulasi mewajibkan masa retensi historis.</p>
+  <p><strong>Sumber:</strong> FMCSA 49 CFR Part 396 (§396.3, §396.7, §396.11, §396.17); UU No. 22/2009 tentang LLAJ; ISO 55001:2014.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 2: Sejarah perkembangan pemahaman tentang dispatch dan koordinasi operasi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Otomotif dan Mesin Alat Berat). Isi bab bergerak melalui besaran penentu dan hubungan dasar dispatch dan koordinasi operasi; Mekanisme dispatch dan koordinasi operasi langkah demi langkah; Bukti, data, dan contoh pendukung dispatch dan koordinasi operasi; Salah tafsir yang lazim mengenai dispatch dan koordinasi operasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang dispatch dan koordinasi operasi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 2: Strategi Perawatan Preventif Berbasis Jarak, Waktu, dan Kondisi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas perancangan program PM bertingkat (A/B/C/D) yang diselaraskan dengan siklus tugas kendaraan dan keparahan rute jalan raya.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar dispatch dan koordinasi operasi</h3></summary>
-
+  <summary><h3>A. Matriks PM bertingkat (PM-A, PM-B, PM-C, dan PM-D)</h3></summary>
+  <p><strong>Catatan:</strong> Merancang struktur paket servis berulang dari inspeksi ringan hingga servis besar sistemik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu dispatch dan koordinasi operasi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang dispatch dan koordinasi operasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil dispatch dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menyusun paket PM-A hingga PM-D dengan interval bersarang yang tidak tumpang tindih.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang dispatch dan koordinasi operasi</li>
-    <li>Pokok hubungan dasar dispatch pada subbab ini</li>
-    <li>Pokok koordinasi operasi pada subbab ini</li>
-    <li>Kerangka: ketegangan track memengaruhi umur sprocket dan roller; dimensi hitung terkait: undercarriage menyerap porsi biaya perawatan terbesar</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Pembagian lingkup: PM-A (keselamatan, pelumasan sasis, cairan, tekanan ban); PM-B (ganti oli mesin, filter oli/bahan bakar, setel rem); PM-C (filter udara, oli transmisi/gardan, inspeksi suspensi mendalam); PM-D (*overhaul* minor, pendingin, *drivetrain* utama).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah dispatch dan koordinasi operasi, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: pengecekan harian mencegah kerusakan berantai. Unsur istilah yang menyusunnya (dispatch; koordinasi operasi) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang dispatch dan koordinasi operasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Interval dasar $I_A$ (km); kelipatan paket $k_B, k_C, k_D$; rasio cakupan PM.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interval servis alat berat: 250, 500, 1000, 2000 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks dispatch dan koordinasi operasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada dispatch dan koordinasi operasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Susun kelipatan bilangan bulat: misal $I_A = 10.000$ km, $I_B = 2 I_A = 20.000$ km, $I_C = 4 I_A = 40.000$ km, $I_D = 12 I_A = 120.000$ km. Pada titik 120.000 km dijalankan paket gabungan tertinggi untuk mencegah bongkar ulang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang dispatch dan koordinasi operasi yang memuat dispatch: diketahui dan ditanyakan ditulis lebih dulu, pakem sistem hidrolik diperiksa tekanannya tiap 500 jam diterapkan pada dispatch dan koordinasi operasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada dispatch diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada dispatch dan koordinasi operasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Truk berjarak tempuh 120.000 km/tahun dengan skema $I_A=10.000$, $I_B=20.000$, $I_C=40.000$, $I_D=120.000$ km menjalani: 1 PM-D (120k), 2 PM-C (40k, 80k), 3 PM-B (20k, 60k, 100k), dan 6 PM-A (10k, 30k, 50k, 70k, 90k, 110k). Total kunjungan servis = $1+2+3+6 = 12$ kali/tahun. Latihan: Hitung jumlah kunjungan PM-A murni bila interval $I_A=15.000$ km dan $I_B=30.000$ km dalam 120.000 km/tahun. Jawaban: 4 kali PM-A (15k, 45k, 75k, 105k).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang dispatch dan koordinasi operasi. Ruang subbab berikutnya ("Mekanisme dispatch dan koordinasi operasi langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menguraikan torsi pengencangan komponen internal transmisi/gardan (milik Buku 77) atau prosedur *overhaul* mesin alat berat (Buku 79).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, dispatch dan koordinasi operasi meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang dispatch dan koordinasi operasi. Ke depan, hasilnya diteruskan ke "Mekanisme dispatch dan koordinasi operasi langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem ketegangan track memengaruhi umur sprocket dan roller dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi acuan langsung bagi Bab 3 (penjadwalan CMMS) dan Bab 12 (anggaran biaya PM).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada dispatch dan koordinasi operasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (interval servis alat berat: 250, 500, 1000, 2000 jam); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menjalankan PM-A terpisah di minggu yang sama dengan PM-B sehingga menimbulkan kunjungan bengkel ganda dan *downtime* ekstra.</p>
+  <p><strong>Sumber:</strong> ISO 55001:2014; EN 15341:2019; FMCSA 49 CFR Part 396 (§396.3(b)).</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme dispatch dan koordinasi operasi langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Penentuan interval PM berbasis kilometer vs jam mesin (idle factor)</h3></summary>
+  <p><strong>Catatan:</strong> Mengkuantifikasi penyesuaian interval oli dan servis ketika kendaraan mengalami kemacetan perkotaan atau beban *idle* tinggi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu dispatch dan koordinasi operasi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang dispatch dan koordinasi operasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai dispatch — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca dapat mengonversi jam mesin menjadi jarak ekuivalen untuk menentukan pemicu servis yang konservatif dan akurat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme dispatch dalam sejarah perkembangan pemahaman tentang dispatch dan koordinasi operasi</li>
-    <li>Pokok koordinasi operasi langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: undercarriage menyerap porsi biaya perawatan terbesar; dimensi hitung terkait: mesin diesel adalah jantung semua alat berat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Fenomena keausan termal dan kontaminasi bahan bakar saat *idle*; aturan praktis konversi 1 jam *idle* setara beban jarak jalan raya; metode *whichever comes first* (km atau hari kalender atau jam mesin).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti dispatch dan koordinasi operasi sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: radiator kotor memicu overheat dan konsumsi boros. Istilah penyusunnya — dispatch; koordinasi operasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang dispatch dan koordinasi operasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Jarak tempuh aktual $d$ (km); jam *idle* $t_{\text{idle}}$ (jam); faktor ekuivalensi $k_{\text{idle}}$ (km/jam, tipikal 25–40 km/jam untuk truk diesel jalan raya); jarak ekuivalen $d_{\text{eq}}$ (km).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur dispatch dan koordinasi operasi diringkas oleh pakem kelompok berikut: interval servis alat berat: 250, 500, 1000, 2000 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi dispatch dan koordinasi operasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Hitung jarak ekuivalen: $d_{\text{eq}} = d + k_{\text{idle}} \cdot t_{\text{idle}}$. Bandingkan $d_{\text{eq}}$ terhadap batas interval PM-B pabrikan; picu servis saat nilai pertama (km, jam, atau bulan) tercapai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus dispatch dari awal sampai akhir: rumusan soal, penerapan pakem ketegangan track memengaruhi umur sprocket dan roller pada dispatch dan koordinasi operasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data dispatch yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang dispatch dan koordinasi operasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Truk pengiriman kota menempuh $d = 12.000$ km dalam 4 bulan dengan $t_{\text{idle}} = 200$ jam dan $k_{\text{idle}} = 30$ km/jam. Maka $d_{\text{eq}} = 12.000 + (30 \times 200) = 18.000$ km. Jika interval PM-B ditetapkan 15.000 km, servis sudah terlambat 3.000 km ekuivalen. Latihan: Dengan $d = 10.000$ km, $t_{\text{idle}} = 150$ jam, dan $k_{\text{idle}} = 35$ km/jam, berapa $d_{\text{eq}}$? Jawaban: $10.000 + 5.250 = 15.250$ km.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang dispatch dan koordinasi operasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar dispatch dan koordinasi operasi") dan subbab berikutnya ("Bukti, data, dan contoh pendukung dispatch dan koordinasi operasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas kimia aditif pelumas atau uji laboratorium tribologi rinci (ranah perawatan prediktif di Buku 32–41).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar dispatch dan koordinasi operasi" sebagai bekal masuk; tanpa bekal itu, dispatch dan koordinasi operasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung dispatch dan koordinasi operasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem undercarriage menyerap porsi biaya perawatan terbesar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil dispatch dan koordinasi operasi sebagai bahan mentahnya.</p>
-
+  <p>Terkait dengan Bab 6 (pemanfaatan *odometer* dan jam mesin dari telematika).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada dispatch dan koordinasi operasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang dispatch dan koordinasi operasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem interval servis alat berat: 250, 500, 1000, 2000 jam, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menunda penggantian oli hanya karena angka *odometer* rendah meski mesin beroperasi berjam-jam saat antre bongkar muat.</p>
+  <p><strong>Sumber:</strong> ISO 55001:2014; EN 15341:2019; FMCSA 49 CFR Part 396 (§396.3(b)).</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung dispatch dan koordinasi operasi</h3></summary>
-
+  <summary><h3>C. Klasifikasi keparahan rute dan faktor koreksi interval servis</h3></summary>
+  <p><strong>Catatan:</strong> Menyesuaikan jadwal perawatan berdasarkan kondisi geografis, beban angkut, debu, dan kemiringan rute.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu dispatch dan koordinasi operasi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang dispatch dan koordinasi operasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil dispatch dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menetapkan faktor koreksi (*severity factor*) yang terukur untuk sub-armada di rute ekstrem.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang dispatch dan koordinasi operasi</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung dispatch pada subbab ini</li>
-    <li>Kerangka: interval servis alat berat: 250, 500, 1000, 2000 jam; dimensi hitung terkait: mesin diesel adalah jantung semua alat berat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Tiga kelas siklus tugas (*duty cycle*): ringan/jalan tol datar, sedang/campuran antar-kota, berat/tanjakan, muatan penuh konstan, debu tinggi, atau suhu ambien ekstrem (>35 °C); dampaknya terhadap filter udara, oli mesin, dan kampas rem.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah dispatch dan koordinasi operasi, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: radiator kotor memicu overheat dan konsumsi boros. Pembaca dikenalkan pada kosakata pokoknya — dispatch; koordinasi operasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang dispatch dan koordinasi operasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Interval nominal $I_{\text{nom}}$ (km); faktor keparahan $f_s \in (0{,}5; 1{,}0]$; interval terkoreksi $I_{\text{adj}}$ (km).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: undercarriage menyerap porsi biaya perawatan terbesar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks dispatch dan koordinasi operasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada dispatch dan koordinasi operasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Terapkan koreksi: $I_{\text{adj}} = I_{\text{nom}} \times f_s$. Lakukan validasi ulang setiap 6 bulan berdasarkan tren tingkat kegagalan antar-servis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang dispatch dan koordinasi operasi yang memuat dispatch: diketahui dan ditanyakan ditulis lebih dulu, pakem pengecekan harian mencegah kerusakan berantai diterapkan pada dispatch dan koordinasi operasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada dispatch diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada dispatch dan koordinasi operasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Interval nominal ganti filter udara truk adalah $I_{\text{nom}} = 40.000$ km. Untuk sub-armada rute quarry/tanah berdebu dengan $f_s = 0{,}60$, interval disesuaikan menjadi $I_{\text{adj}} = 40.000 \times 0{,}60 = 24.000$ km. Latihan: Bila $I_{\text{nom}} = 30.000$ km dan $f_s = 0{,}75$ untuk rute pegunungan, berapa $I_{\text{adj}}$? Jawaban: $22.500$ km.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang dispatch dan koordinasi operasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme dispatch dan koordinasi operasi langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai dispatch dan koordinasi operasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas desain struktur rangka jalan raya atau perhitungan traksi tanjakan kendaraan (milik Buku 74–77).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme dispatch dan koordinasi operasi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, dispatch dan koordinasi operasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai dispatch dan koordinasi operasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem mesin diesel adalah jantung semua alat berat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi masukan langsung untuk Bab 3 (penjadwalan *staggered*) dan Bab 11 (variasi biaya per km antar-rute).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada dispatch dan koordinasi operasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (undercarriage menyerap porsi biaya perawatan terbesar); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menerapkan satu interval seragam untuk armada jalan tol dan armada rute tambang berdebu tanpa koreksi keparahan.</p>
+  <p><strong>Sumber:</strong> ISO 55001:2014; EN 15341:2019; FMCSA 49 CFR Part 396 (§396.3(b)).</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai dispatch dan koordinasi operasi</h3></summary>
-
+  <summary><h3>D. Perawatan berbasis waktu (kalender) untuk komponen berdegradasi usia</h3></summary>
+  <p><strong>Catatan:</strong> Menangani komponen armada berutilisasi rendah yang rusak akibat oksidasi, kelembapan, atau penuaan elastomer.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu dispatch dan koordinasi operasi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang dispatch dan koordinasi operasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil dispatch dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca dapat mengidentifikasi komponen kritis yang wajib dijadwalkan berdasarkan kalender meskipun target kilometer belum tercapai.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai dispatch dalam sejarah perkembangan pemahaman tentang dispatch dan koordinasi operasi</li>
-    <li>Pokok koordinasi operasi pada subbab ini</li>
-    <li>Kerangka: sistem hidrolik diperiksa tekanannya tiap 500 jam; dimensi hitung terkait: mesin diesel adalah jantung semua alat berat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Degradasi elastomer ban dan selang rem akibat ozon/UV; penyerapan uap air oleh minyak rem DOT-3/DOT-4; penurunan kapasitas baterai 12V/24V saat kendaraan jarang beroperasi; penggantian pengering udara (*air dryer*) sistem rem angin.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah dispatch dan koordinasi operasi, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: sistem hidrolik diperiksa tekanannya tiap 500 jam. Pembaca dikenalkan pada kosakata pokoknya — dispatch; koordinasi operasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang dispatch dan koordinasi operasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Batas kalender $t_{\text{cal}}$ (bulan); *minimum mileage threshold*; usia simpan maksimum ban komersial.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interval servis alat berat: 250, 500, 1000, 2000 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks dispatch dan koordinasi operasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada dispatch dan koordinasi operasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan aturan logika `OR`: picu servis bila `(km_since_last >= I_adj) OR (months_since_last >= t_cal)`. Audit daftar kendaraan *low-mileage* (<2.000 km/bulan) tiap akhir triwulan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang dispatch dan koordinasi operasi yang memuat dispatch: diketahui dan ditanyakan ditulis lebih dulu, pakem ketegangan track memengaruhi umur sprocket dan roller diterapkan pada dispatch dan koordinasi operasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada dispatch diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada dispatch dan koordinasi operasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Sebuah truk tangki cadangan hanya menempuh 4.800 km/tahun. Bila batas oli mesin adalah 15.000 km atau 6 bulan, maka dalam 1 tahun wajib dilakukan 2 kali penggantian oli berdasarkan waktu, bukan menunggu 3 tahun untuk mencapai 15.000 km. Latihan: Berapa kali penggantian minyak rem dilakukan dalam 6 tahun jika batas kalendernya 24 bulan? Jawaban: $6 \times 12 / 24 = 3$ kali.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang dispatch dan koordinasi operasi. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung dispatch dan koordinasi operasi") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan dispatch dan koordinasi operasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas mekanisme kimia polimerisasi karet atau korosi logam secara mikroskopis.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung dispatch dan koordinasi operasi" sebagai bekal masuk; tanpa bekal itu, dispatch dan koordinasi operasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan dispatch dan koordinasi operasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem pengecekan harian mencegah kerusakan berantai dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Melengkapi logika pemicu di Bab 2.B dan Bab 3 (kalender bengkel).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada dispatch dan koordinasi operasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (interval servis alat berat: 250, 500, 1000, 2000 jam); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Membiarkan truk cadangan tanpa servis selama lebih dari 12 bulan dengan alasan kilometer masih sangat rendah.</p>
+  <p><strong>Sumber:</strong> ISO 55001:2014; EN 15341:2019; FMCSA 49 CFR Part 396 (§396.3(b)).</p>
   </details>
-
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan dispatch dan koordinasi operasi</h3></summary>
-
+  <summary><h3>E. Kepatuhan jendela servis (PM window) dan metrik ketepatan PM</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan toleransi batas awal dan akhir pelaksanaan PM agar penjadwalan fleksibel tanpa meningkatkan risiko kegagalan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu dispatch dan koordinasi operasi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang dispatch dan koordinasi operasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai dispatch — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menghitung persentase *PM Compliance* secara ketat menggunakan jendela toleransi $\pm 10\%$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan dispatch dalam sejarah perkembangan pemahaman tentang dispatch dan koordinasi operasi</li>
-    <li>Pokok koordinasi operasi pada subbab ini</li>
-    <li>Kerangka: interval servis alat berat: 250, 500, 1000, 2000 jam; dimensi hitung terkait: sistem hidrolik diperiksa tekanannya tiap 500 jam</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Definisi *PM window* (biasanya $\pm 10\%$ dari interval atau $\pm 7$ hari kalender); pemisahan *on-time*, *early*, dan *overdue*; efek *overdue PM* terhadap validitas garansi pabrikan dan tingkat kerusakan jalan raya.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah dispatch dan koordinasi operasi, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Pembaca dikenalkan pada kosakata pokoknya — dispatch; koordinasi operasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang dispatch dan koordinasi operasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Interval servis $I$; toleransi bawah $0{,}9 I$; toleransi atas $1{,}1 I$; *PM Compliance* ($C_{\text{PM}}$, %).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pengecekan harian mencegah kerusakan berantai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks dispatch dan koordinasi operasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada dispatch dan koordinasi operasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Hitung $C_{\text{PM}} = \frac{N_{\text{on-time}}}{N_{\text{total PM}}} \times 100\%$. Setiap unit yang melebihi $1{,}1 I$ otomatis dikategorikan *overdue* dan diberi prioritas masuk bengkel pada rotasi berikutnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang dispatch dan koordinasi operasi yang memuat dispatch: diketahui dan ditanyakan ditulis lebih dulu, pakem interval servis alat berat: 250, 500, 1000, 2000 jam diterapkan pada dispatch dan koordinasi operasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada dispatch diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada dispatch dan koordinasi operasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Untuk interval PM-B 20.000 km, jendela toleransi $\pm 10\%$ adalah 18.000–22.000 km. Dari 50 WO PM-B bulan ini, 44 diselesaikan di rentang 18.000–22.000 km, 3 dilakukan di bawah 18.000 km, dan 3 melewati 22.000 km. Maka $C_{\text{PM}} = (44/50) \times 100\% = 88{,}0\%$. Latihan: Jika 2 WO yang *overdue* berhasil ditarik masuk ke jendela tepat waktu, berapa $C_{\text{PM}}$ baru? Jawaban: $(46/50) \times 100\% = 92{,}0\%$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang dispatch dan koordinasi operasi. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai dispatch dan koordinasi operasi") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam dispatch dan koordinasi operasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas negosiasi klaim garansi OEM secara hukum.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai dispatch dan koordinasi operasi" sebagai bekal masuk; tanpa bekal itu, dispatch dan koordinasi operasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam dispatch dan koordinasi operasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem ketegangan track memengaruhi umur sprocket dan roller dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi KPI utama pada dasbor eksekutif Bab 13.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada dispatch dan koordinasi operasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pengecekan harian mencegah kerusakan berantai); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memasukkan servis yang terlambat 5.000 km sebagai "selesai" dalam laporan bulanan sehingga *PM Compliance* tampak palsu mendekati 100%.</p>
+  <p><strong>Sumber:</strong> ISO 55001:2014; EN 15341:2019; FMCSA 49 CFR Part 396 (§396.3(b)).</p>
   </details>
-
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam dispatch dan koordinasi operasi</h3></summary>
-
+  <summary><h3>F. Transisi dari PM berbasis interval tetap ke penyesuaian berbasis kondisi awal</h3></summary>
+  <p><strong>Catatan:</strong> Mengintegrasikan temuan inspeksi visual, uji oli dasar, dan kode peringatan dini untuk menyempurnakan interval PM.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu dispatch dan koordinasi operasi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang dispatch dan koordinasi operasi. Pada akhir subbab, pembaca sanggup membedakan dispatch dari koordinasi operasi dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang dispatch dan koordinasi operasi.</p>
-
+  <p>Pembaca mampu mengevaluasi apakah suatu interval PM perlu diperpanjang, dipertahankan, atau diperpendek berbasis bukti kegagalan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam dispatch dalam sejarah perkembangan pemahaman tentang dispatch dan koordinasi operasi</li>
-    <li>Pokok koordinasi operasi pada subbab ini</li>
-    <li>Kerangka: sistem hidrolik diperiksa tekanannya tiap 500 jam; kerangka kerja terkait: pengecekan harian mencegah kerusakan berantai</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Perbedaan PM (*time/mileage-based*) dan *condition-based maintenance* (CBM) tingkat operasional armada; penggunaan sampel oli berkala sebagai validasi perpanjangan interval oli; ambang keputusan perubahan interval berbasis data minimal 12 bulan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah dispatch dan koordinasi operasi, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: pengecekan harian mencegah kerusakan berantai. Unsur istilah yang menyusunnya (dispatch; koordinasi operasi) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang dispatch dan koordinasi operasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Tingkat kegagalan antara PM $\lambda_{\text{PM}}$ (kejadian per 100.000 km); *PM yield* (jumlah cacat ditemukan saat PM vs saat mogok di jalan).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sistem hidrolik diperiksa tekanannya tiap 500 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks dispatch dan koordinasi operasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada dispatch dan koordinasi operasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Jika lebih dari 20% kerusakan mendadak terjadi pada rentang 75–95% interval PM, perpendek interval sebesar 10–15%. Jika kondisi komponen secara konsisten masih memiliki sisa umur $>40\%$ dengan $\lambda_{\text{PM}} \approx 0$, uji coba perpanjangan 10% pada sampel 10% armada.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang dispatch dan koordinasi operasi yang memuat dispatch: diketahui dan ditanyakan ditulis lebih dulu, pakem mesin diesel adalah jantung semua alat berat diterapkan pada dispatch dan koordinasi operasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada dispatch diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada dispatch dan koordinasi operasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Dalam 1.000.000 km operasi, tercatat 6 kegagalan filter bahan bakar terjadi di antara km 16.000–19.000 pada interval ganti 20.000 km. Tingkat kegagalan $0{,}6$ per 100.000 km mendorong penyesuaian interval menjadi $20.000 \times 0{,}85 = 17.000$ km. Latihan: Bila interval awal 15.000 km diperpendek 10%, berapa interval barunya? Jawaban: $15.000 \times 0{,}90 = 13.500$ km.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang dispatch dan koordinasi operasi. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan dispatch dan koordinasi operasi") dan subbab berikutnya ("Sintesis sementara mengenai dispatch dan koordinasi operasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas metode analisis spektrum getaran, termografi inframerah lanjutan, atau tribologi laboratorium (milik rumpun Perawatan Prediktif Buku 32–41).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan dispatch dan koordinasi operasi" sebagai bekal masuk; tanpa bekal itu, dispatch dan koordinasi operasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai dispatch dan koordinasi operasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem radiator kotor memicu overheat dan konsumsi boros dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghubungkan Bab 2 dengan Bab 8 (penggunaan sinyal peringatan telematika/OBD tingkat armada).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada dispatch dan koordinasi operasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sistem hidrolik diperiksa tekanannya tiap 500 jam); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memperpanjang interval PM secara sepihak demi penghematan anggaran jangka pendek tanpa validasi tren kegagalan.</p>
+  <p><strong>Sumber:</strong> ISO 55001:2014; EN 15341:2019; FMCSA 49 CFR Part 396 (§396.3(b)).</p>
   </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai dispatch dan koordinasi operasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu dispatch dan koordinasi operasi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang dispatch dan koordinasi operasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil dispatch dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai dispatch dalam sejarah perkembangan pemahaman tentang dispatch dan koordinasi operasi</li>
-    <li>Pokok koordinasi operasi pada subbab ini</li>
-    <li>Kerangka: pengecekan harian mencegah kerusakan berantai; dimensi hitung terkait: interval servis alat berat: 250, 500, 1000, 2000 jam</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah dispatch dan koordinasi operasi, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Unsur istilah yang menyusunnya (dispatch; koordinasi operasi) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang dispatch dan koordinasi operasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ketegangan track memengaruhi umur sprocket dan roller. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks dispatch dan koordinasi operasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada dispatch dan koordinasi operasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang dispatch dan koordinasi operasi yang memuat dispatch: diketahui dan ditanyakan ditulis lebih dulu, pakem mesin diesel adalah jantung semua alat berat diterapkan pada dispatch dan koordinasi operasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada dispatch diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada dispatch dan koordinasi operasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang dispatch dan koordinasi operasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam dispatch dan koordinasi operasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam dispatch dan koordinasi operasi" sebagai bekal masuk; tanpa bekal itu, dispatch dan koordinasi operasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang dispatch dan koordinasi operasi untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada biaya per km dan pembentukan biaya". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem sistem hidrolik diperiksa tekanannya tiap 500 jam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada dispatch dan koordinasi operasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ketegangan track memengaruhi umur sprocket dan roller); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 3: Besaran dan hubungan kunci pada biaya per km dan pembentukan biaya</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Otomotif dan Mesin Alat Berat). Isi bab bergerak melalui besaran penentu dan hubungan dasar biaya per km dan pembentukan biaya; Penerapan biaya per km dan pembentukan biaya pada kasus nyata; Batas keabsahan dan kegagalan model biaya per km dan pembentukan biaya; Salah tafsir yang lazim mengenai biaya per km dan pembentukan biaya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada biaya per km dan pembentukan biaya sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 3: Perencanaan Kapasitas Bengkel, Penjadwalan Staggered, dan Backlog</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengonversi rencana PM menjadi jadwal kerja mingguan bengkel yang seimbang terhadap kapasitas mekanik, jumlah *bay*, dan suku cadang.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar biaya per km dan pembentukan biaya</h3></summary>
-
+  <summary><h3>A. Perhitungan beban kerja PM tahunan dan kebutuhan jam teknisi (FTE)</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung total *wrench hours* tahunan yang diperlukan untuk seluruh armada dan jumlah mekanik efektif.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya per km dan pembentukan biaya secara tepat dalam rangkaian besaran dan hubungan kunci pada biaya per km dan pembentukan biaya. Pada akhir subbab, pembaca sanggup membedakan biaya per km dari pembentukan biaya dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada biaya per km dan pembentukan biaya.</p>
-
+  <p>Pembaca mampu menghitung kebutuhan jumlah teknisi *full-time equivalent* (FTE) berdasarkan jarak tempuh tahunan armada dan jam produktif.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam besaran dan hubungan kunci pada biaya per km dan pembentukan biaya</li>
-    <li>Pokok hubungan dasar biaya per km pada subbab ini</li>
-    <li>Pokok pembentukan biaya pada subbab ini</li>
-    <li>Kerangka: radiator kotor memicu overheat dan konsumsi boros; dimensi hitung terkait: ketegangan track memengaruhi umur sprocket dan roller</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Estimasi *Standard Repair Time* (SRT) per paket PM-A/B/C/D; alokasi jam kerja korektif (*unscheduled work*); perhitungan rasio pemanfaatan mekanik (*wrench time* efektif, umumnya 70–80% dari jam bayar).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah biaya per km dan pembentukan biaya, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Istilah penyusunnya — biaya per km; pembentukan biaya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada biaya per km dan pembentukan biaya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Total jam PM tahunan $H_{\text{PM}}$; porsi jam korektif $p_c$; jam kerja tersedia per FTE/tahun $H_{\text{FTE}}$ (misal 1.600–1.750 jam produktif).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sistem hidrolik diperiksa tekanannya tiap 500 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks biaya per km dan pembentukan biaya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada biaya per km dan pembentukan biaya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Hitung total beban jam kerja: $H_{\text{tot}} = H_{\text{PM}} / (1 - p_c)$ bila rasio korektif diketahui terhadap total jam. Kebutuhan teknisi: $\text{FTE} = H_{\text{tot}} / H_{\text{FTE}}$, dibulatkan ke atas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada biaya per km dan pembentukan biaya yang memuat biaya per km: diketahui dan ditanyakan ditulis lebih dulu, pakem ketegangan track memengaruhi umur sprocket dan roller diterapkan pada biaya per km dan pembentukan biaya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada biaya per km diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada biaya per km dan pembentukan biaya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Armada 50 truk menghasilkan kebutuhan $H_{\text{PM}} = 2.400$ jam/tahun. Dengan porsi kerja korektif $p_c = 0{,}40$ (40% dari total jam), maka $H_{\text{tot}} = 2.400 / 0{,}60 = 4.000$ jam/tahun. Jika $H_{\text{FTE}} = 1.600$ jam produktif/teknisi/tahun, dibutuhkan $\text{FTE} = 4.000 / 1.600 = 2{,}5 \rightarrow 3$ teknisi. Latihan: Bila $p_c$ berhasil ditekan ke 25%, berapa $H_{\text{tot}}$ baru? Jawaban: $2.400 / 0{,}75 = 3.200$ jam/tahun (2 teknisi).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada biaya per km dan pembentukan biaya dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan biaya per km dan pembentukan biaya pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas ergonomi ruang bengkel atau desain konstruksi gedung *workshop*.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, biaya per km dan pembentukan biaya meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada biaya per km dan pembentukan biaya. Ke depan, hasilnya diteruskan ke "Penerapan biaya per km dan pembentukan biaya pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem mesin diesel adalah jantung semua alat berat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mendasari perencanaan kapasitas *bay* di Bab 3.B dan penganggaran tenaga kerja di Bab 12.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada biaya per km dan pembentukan biaya ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sistem hidrolik diperiksa tekanannya tiap 500 jam); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Membagi total jam kerja dengan 2.080 jam bayar kotor per tahun tanpa mengurangi waktu cuti, pelatihan, dan jeda administrasi.</p>
+  <p><strong>Sumber:</strong> EN 15341:2019; ISO 55001:2014; Burnham et al. (2021), ANL/ESD-21/4.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan biaya per km dan pembentukan biaya pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Penjadwalan staggered (pemerataan beban) untuk menghindari puncak antrean</h3></summary>
+  <p><strong>Catatan:</strong> Mendistribusikan jatuh tempo PM armada agar tidak menumpuk pada akhir bulan atau awal kuartal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya per km dan pembentukan biaya secara tepat dalam rangkaian besaran dan hubungan kunci pada biaya per km dan pembentukan biaya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok biaya per km tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca dapat merancang jadwal *staggered* mingguan yang menjaga okupansi *bay* bengkel stabil sepanjang tahun.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan biaya per km dalam besaran dan hubungan kunci pada biaya per km dan pembentukan biaya</li>
-    <li>Pokok pembentukan biaya pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: ketegangan track memengaruhi umur sprocket dan roller; kerangka kerja terkait: mesin diesel adalah jantung semua alat berat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Masalah *clumping* akibat pembelian armada serentak (*batch acquisition*); teknik pergeseran fase (*phase shifting*) dengan menarik maju 5–10% jadwal PM pertama; penentuan kapasitas maksimum *bay* harian.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah biaya per km dan pembentukan biaya, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Istilah penyusunnya — biaya per km; pembentukan biaya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada biaya per km dan pembentukan biaya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Jumlah kendaraan $N$; frekuensi PM/tahun $f$; beban rata-rata mingguan $L_w = (N \cdot f) / 52$ (kunjungan/minggu).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pengecekan harian mencegah kerusakan berantai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks biaya per km dan pembentukan biaya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada biaya per km dan pembentukan biaya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Hitung beban rata-rata mingguan dan tetapkan batas atas mingguan $L_{\text{max}} = \lceil 1{,}2 L_w \rceil$. Bagi armada ke dalam kohort mingguan berdasarkan digit terakhir nomor lambung atau tanggal jatuh tempo digeser maju bertahap.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada biaya per km dan pembentukan biaya yang memuat biaya per km: diketahui dan ditanyakan ditulis lebih dulu, pakem sistem hidrolik diperiksa tekanannya tiap 500 jam diterapkan pada biaya per km dan pembentukan biaya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada biaya per km diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada biaya per km dan pembentukan biaya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Sebanyak 52 truk masing-masing memerlukan 6 kali PM/tahun ($N \cdot f = 312$ kunjungan/tahun). Beban rata-rata merata adalah $L_w = 312 / 52 = 6$ kunjungan/minggu. Dengan penjadwalan *staggered*, bengkel cukup menyiapkan kapasitas 1 unit per hari kerja (6 hari/minggu). Latihan: Jika 24 unit dibeli bersamaan pada Januari dengan interval 2 bulan, berapa puncak kunjungan bila tidak digeser? Jawaban: 24 unit serentak setiap 2 bulan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada biaya per km dan pembentukan biaya dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar biaya per km dan pembentukan biaya") dan subbab berikutnya ("Batas keabsahan dan kegagalan model biaya per km dan pembentukan biaya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas algoritma optimasi *job-shop scheduling* berbasis kecerdasan buatan tingkat lanjut.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar biaya per km dan pembentukan biaya" sebagai bekal masuk; tanpa bekal itu, biaya per km dan pembentukan biaya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model biaya per km dan pembentukan biaya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem ketegangan track memengaruhi umur sprocket dan roller dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Berdampak langsung pada stabilitas kesiapan armada untuk *dispatch* di Bab 4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada biaya per km dan pembentukan biaya ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pengecekan harian mencegah kerusakan berantai); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menunda servis unit untuk mengurai antrean alih-alih menarik maju jadwal unit yang siap lebih awal.</p>
+  <p><strong>Sumber:</strong> EN 15341:2019; ISO 55001:2014; Burnham et al. (2021), ANL/ESD-21/4.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model biaya per km dan pembentukan biaya</h3></summary>
-
+  <summary><h3>C. Manajemen backlog perawatan dan klasifikasi prioritas WO</h3></summary>
+  <p><strong>Catatan:</strong> Memisahkan tunggakan kerja terencana yang sehat dari penumpukan WO kritis yang mengancam keselamatan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya per km dan pembentukan biaya secara tepat dalam rangkaian besaran dan hubungan kunci pada biaya per km dan pembentukan biaya. Pada akhir subbab, pembaca sanggup membedakan biaya per km dari pembentukan biaya dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada biaya per km dan pembentukan biaya.</p>
-
+  <p>Pembaca mampu menghitung *ready-to-schedule backlog* dalam satuan minggu-teknisi dan menetapkan prioritas eksekusi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada biaya per km dan pembentukan biaya</li>
-    <li>Pokok kegagalan model biaya per km pada subbab ini</li>
-    <li>Pokok pembentukan biaya pada subbab ini</li>
-    <li>Kerangka: ketegangan track memengaruhi umur sprocket dan roller; kerangka kerja terkait: interval servis alat berat: 250, 500, 1000, 2000 jam</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Klasifikasi prioritas WO (P1: keselamatan/mogok darurat; P2: risiko *downtime* <7 hari; P3: korektif terencana <30 hari; P4: kosmetik/peningkatan); perbedaan *total backlog* dan *ready backlog* (suku cadang tersedia).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: biaya per km dan pembentukan biaya dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — undercarriage menyerap porsi biaya perawatan terbesar. Unsur istilah yang menyusunnya (biaya per km; pembentukan biaya) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada biaya per km dan pembentukan biaya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Total jam *ready backlog* $H_{\text{bl}}$ (jam); kapasitas bersih mingguan tim $C_w$ (jam/minggu); *backlog weeks* $B_w = H_{\text{bl}} / C_w$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada biaya per km dan pembentukan biaya bertumpu pada pakem kelompok ini: pengecekan harian mencegah kerusakan berantai. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal biaya per km dan pembentukan biaya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung $B_w = H_{\text{bl}} / C_w$. Rentang sehat manajemen pemeliharaan umumnya 2–4 minggu kerja *ready backlog*; bila $<1{,}5$ minggu risiko *idle* mekanik meningkat, bila $>6$ minggu kapasitas kurang atau perencanaan macet.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada biaya per km dan pembentukan biaya diambil kasus yang memuat biaya per km, lalu biaya per km dan pembentukan biaya dikerjakan mengikuti pakem interval servis alat berat: 250, 500, 1000, 2000 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data biaya per km dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga biaya per km dan pembentukan biaya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Tim 4 teknisi menyediakan $C_w = 4 \times 32 = 128$ jam produktif/minggu. Total *ready backlog* P2–P4 saat ini adalah $H_{\text{bl}} = 384$ jam. Maka $B_w = 384 / 128 = 3{,}0$ minggu (sehat). Latihan: Jika 128 jam dari backlog tersebut ternyata belum tersedia suku cadangnya, berapa *ready backlog* yang sebenarnya? Jawaban: $(384 - 128) / 128 = 2{,}0$ minggu.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada biaya per km dan pembentukan biaya. Ruang subbab sebelumnya ("Penerapan biaya per km dan pembentukan biaya pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai biaya per km dan pembentukan biaya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas manajemen stok gudang rinci atau rumus EOQ.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan biaya per km dan pembentukan biaya pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, biaya per km dan pembentukan biaya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai biaya per km dan pembentukan biaya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada biaya per km dan pembentukan biaya dengan pakem mesin diesel adalah jantung semua alat berat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai biaya per km dan pembentukan biaya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya per km dan pembentukan biaya secara tepat dalam rangkaian besaran dan hubungan kunci pada biaya per km dan pembentukan biaya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil biaya per km dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai biaya per km dalam besaran dan hubungan kunci pada biaya per km dan pembentukan biaya</li>
-    <li>Pokok pembentukan biaya pada subbab ini</li>
-    <li>Kerangka: mesin diesel adalah jantung semua alat berat; kerangka kerja terkait: pengecekan harian mencegah kerusakan berantai</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah biaya per km dan pembentukan biaya, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Pembaca dikenalkan pada kosakata pokoknya — biaya per km; pembentukan biaya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada biaya per km dan pembentukan biaya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interval servis alat berat: 250, 500, 1000, 2000 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks biaya per km dan pembentukan biaya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada biaya per km dan pembentukan biaya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada biaya per km dan pembentukan biaya yang memuat biaya per km: diketahui dan ditanyakan ditulis lebih dulu, pakem mesin diesel adalah jantung semua alat berat diterapkan pada biaya per km dan pembentukan biaya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada biaya per km diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada biaya per km dan pembentukan biaya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada biaya per km dan pembentukan biaya dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model biaya per km dan pembentukan biaya") dan subbab berikutnya ("Sejarah singkat pemahaman tentang biaya per km dan pembentukan biaya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model biaya per km dan pembentukan biaya" sebagai bekal masuk; tanpa bekal itu, biaya per km dan pembentukan biaya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang biaya per km dan pembentukan biaya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem ketegangan track memengaruhi umur sprocket dan roller dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Berhubungan dengan Bab 4 (*dispatch* unit dengan *backlog* P3/P4 yang aman).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada biaya per km dan pembentukan biaya ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (interval servis alat berat: 250, 500, 1000, 2000 jam); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memasukkan pekerjaan yang masih menunggu suku cadang impor ke dalam jadwal harian mekanik.</p>
+  <p><strong>Sumber:</strong> EN 15341:2019; ISO 55001:2014; Burnham et al. (2021), ANL/ESD-21/4.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang biaya per km dan pembentukan biaya</h3></summary>
-
+  <summary><h3>D. Kesiapan suku cadang (kitting) untuk meminimalkan waktu servis di bay</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan penyiapan paket suku cadang sebelum unit masuk bengkel guna memangkas waktu tunggu di dalam *bay*.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya per km dan pembentukan biaya secara tepat dalam rangkaian besaran dan hubungan kunci pada biaya per km dan pembentukan biaya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai biaya per km — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca dapat mengkuantifikasi penghematan waktu *downtime* armada akibat penerapan *PM kitting*.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang biaya per km dalam besaran dan hubungan kunci pada biaya per km dan pembentukan biaya</li>
-    <li>Pokok pembentukan biaya pada subbab ini</li>
-    <li>Kerangka: undercarriage menyerap porsi biaya perawatan terbesar; dimensi hitung terkait: mesin diesel adalah jantung semua alat berat</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Konsep *kitting* filter/oli/seal 48 jam sebelum jadwal PM; pemisahan *fast-moving parts* dari suku cadang lambat; pengukuran *parts wait time* sebagai komponen MTTR.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah biaya per km dan pembentukan biaya, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Unsur istilah yang menyusunnya (biaya per km; pembentukan biaya) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada biaya per km dan pembentukan biaya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Waktu servis tanpa *kitting* $t_{\text{no-kit}}$ (jam); waktu tunggu gudang $t_{\text{wait}}$ (jam); waktu servis dengan *kitting* $t_{\text{kit}}$ (jam).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interval servis alat berat: 250, 500, 1000, 2000 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks biaya per km dan pembentukan biaya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada biaya per km dan pembentukan biaya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Hitung penghematan jam *bay* per siklus: $\Delta t = t_{\text{wait}}$. Kalikan dengan jumlah kunjungan PM tahunan untuk memperoleh jam operasional armada yang dipulihkan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada biaya per km dan pembentukan biaya yang memuat biaya per km: diketahui dan ditanyakan ditulis lebih dulu, pakem pengecekan harian mencegah kerusakan berantai diterapkan pada biaya per km dan pembentukan biaya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada biaya per km diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada biaya per km dan pembentukan biaya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Rata-rata teknisi kehilangan $t_{\text{wait}} = 0{,}75$ jam/WO berjalan bolak-balik ke gudang saat PM. Pada 300 kunjungan PM/tahun, kehilangan mencapai $300 \times 0{,}75 = 225$ jam/tahun. Dengan tarif biaya peluang armada Rp 250.000/jam, nilai pemulihan *kitting* mencapai Rp 56.250.000/tahun. Latihan: Jika waktu tunggu turun 80% berkat *kitting*, berapa jam yang masih terpakai untuk urusan gudang? Jawaban: $225 \times 0{,}20 = 45$ jam/tahun.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada biaya per km dan pembentukan biaya dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai biaya per km dan pembentukan biaya") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam biaya per km dan pembentukan biaya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas tata letak rak gudang atau sistem pemindaian RFID tingkat lanjut.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai biaya per km dan pembentukan biaya" sebagai bekal masuk; tanpa bekal itu, biaya per km dan pembentukan biaya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam biaya per km dan pembentukan biaya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem radiator kotor memicu overheat dan konsumsi boros dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menopang penurunan MTTR pada Bab 13 dan efisiensi biaya tenaga kerja di Bab 12.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menempatkan kendaraan di *bay* hidrolik terlebih dahulu baru memeriksa ketersediaan filter dan seal di gudang.</p>
+  <p><strong>Sumber:</strong> EN 15341:2019; ISO 55001:2014; Burnham et al. (2021), ANL/ESD-21/4.</p>
   </details>
-
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam biaya per km dan pembentukan biaya</h3></summary>
-
+  <summary><h3>E. Kebijakan perawatan internal (in-house) vs bengkel eksternal (outsourcing)</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun kriteria keputusan teknis dan finansial untuk menentukan pekerjaan yang dikerjakan sendiri atau dialihdayakan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya per km dan pembentukan biaya secara tepat dalam rangkaian besaran dan hubungan kunci pada biaya per km dan pembentukan biaya. Pada akhir subbab, pembaca sanggup membedakan biaya per km dari pembentukan biaya dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada biaya per km dan pembentukan biaya.</p>
-
+  <p>Pembaca mampu membandingkan biaya *in-house* dan *outsourced* per pekerjaan menggunakan titik impas jam tahunan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam biaya per km dalam besaran dan hubungan kunci pada biaya per km dan pembentukan biaya</li>
-    <li>Pokok pembentukan biaya pada subbab ini</li>
-    <li>Kerangka: mesin diesel adalah jantung semua alat berat; kerangka kerja terkait: pengecekan harian mencegah kerusakan berantai</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Faktor penentu: frekuensi pekerjaan, investasi alat khusus (kalibrasi injektor, *wheel alignment* berat), jarak tempuh *deadhead* ke bengkel luar, dan SLA waktu selesai; risiko kontrol mutu pihak ketiga.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti biaya per km dan pembentukan biaya sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Pembaca dikenalkan pada kosakata pokoknya — biaya per km; pembentukan biaya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada biaya per km dan pembentukan biaya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Biaya tetap peralatan tahunan $C_f$ (Rp/tahun); biaya variabel internal per pekerjaan $c_{\text{in}}$; tarif bengkel luar per pekerjaan $c_{\text{out}}$; volume impas $Q_{\text{BE}}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur biaya per km dan pembentukan biaya diringkas oleh pakem kelompok berikut: pengecekan harian mencegah kerusakan berantai. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi biaya per km dan pembentukan biaya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Hitung titik impas volume pekerjaan: $Q_{\text{BE}} = \frac{C_f}{c_{\text{out}} - c_{\text{in}}}$ dengan syarat $c_{\text{out}} > c_{\text{in}}$. Pekerjaan dengan volume tahunan $< Q_{\text{BE}}$ lebih ekonomis dialihdayakan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus biaya per km dari awal sampai akhir: rumusan soal, penerapan pakem interval servis alat berat: 250, 500, 1000, 2000 jam pada biaya per km dan pembentukan biaya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data biaya per km yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang biaya per km dan pembentukan biaya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Investasi mesin *spooring/alignment* truk menimbulkan biaya tetap $C_f = \text{Rp } 120.000.000$/tahun. Biaya internal per unit $c_{\text{in}} = \text{Rp } 150.000$ sedangkan tarif bengkel luar $c_{\text{out}} = \text{Rp } 450.000$. Titik impas: $Q_{\text{BE}} = \frac{120.000.000}{450.000 - 150.000} = 400$ pekerjaan/tahun. Latihan: Jika armada hanya memerlukan 220 pekerjaan/tahun, opsi mana yang lebih murah dan berapa selisihnya? Jawaban: *Outsource* lebih murah. Total *outsource* Rp 99.000.000 vs *in-house* Rp 153.000.000 (selisih Rp 54.000.000/tahun).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada biaya per km dan pembentukan biaya dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang biaya per km dan pembentukan biaya") dan subbab berikutnya ("Sintesis sementara mengenai biaya per km dan pembentukan biaya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas penyusunan klausul hukum kontrak SLA vendor secara rinci.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang biaya per km dan pembentukan biaya" sebagai bekal masuk; tanpa bekal itu, biaya per km dan pembentukan biaya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai biaya per km dan pembentukan biaya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem ketegangan track memengaruhi umur sprocket dan roller; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil biaya per km dan pembentukan biaya sebagai bahan mentahnya.</p>
-
+  <p>Melengkapi analisis struktur biaya bengkel pada Bab 11 dan Bab 12.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan biaya bahan bakar dan jam kerja pengemudi (*deadhead cost*) saat mengantar truk ke bengkel eksternal.</p>
+  <p><strong>Sumber:</strong> EN 15341:2019; ISO 55001:2014; Burnham et al. (2021), ANL/ESD-21/4.</p>
   </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai biaya per km dan pembentukan biaya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya per km dan pembentukan biaya secara tepat dalam rangkaian besaran dan hubungan kunci pada biaya per km dan pembentukan biaya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok biaya per km tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai biaya per km dalam besaran dan hubungan kunci pada biaya per km dan pembentukan biaya</li>
-    <li>Pokok pembentukan biaya pada subbab ini</li>
-    <li>Kerangka: mesin diesel adalah jantung semua alat berat; dimensi hitung terkait: undercarriage menyerap porsi biaya perawatan terbesar</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah biaya per km dan pembentukan biaya, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Pembaca dikenalkan pada kosakata pokoknya — biaya per km; pembentukan biaya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada biaya per km dan pembentukan biaya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mesin diesel adalah jantung semua alat berat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks biaya per km dan pembentukan biaya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada biaya per km dan pembentukan biaya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada biaya per km dan pembentukan biaya yang memuat biaya per km: diketahui dan ditanyakan ditulis lebih dulu, pakem radiator kotor memicu overheat dan konsumsi boros diterapkan pada biaya per km dan pembentukan biaya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada biaya per km diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada biaya per km dan pembentukan biaya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada biaya per km dan pembentukan biaya. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam biaya per km dan pembentukan biaya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam biaya per km dan pembentukan biaya" sebagai bekal masuk; tanpa bekal itu, biaya per km dan pembentukan biaya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada biaya per km dan pembentukan biaya untuk dipakai pada bab berikutnya, "Pendalaman: diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem ketegangan track memengaruhi umur sprocket dan roller dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 4: Pendalaman: diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Otomotif dan Mesin Alat Berat). Isi bab bergerak melalui pengertian diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan; Pertanyaan terbuka terkait diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan; Teknik pengukuran yang terkait dengan diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 4: Dispatch dan Koordinasi Operasi dengan Jadwal Perawatan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengintegrasikan penugasan rute kendaraan (*dispatch*) dengan jendela perawatan sehingga target pengiriman dan kelaikan jalan tidak saling berbenturan.</p>
   <details>
-  <summary><h3>A. Pengertian diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Sinkronisasi window PM dengan siklus dispatch dan jadwal rute</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan sistem penugasan harian *dispatcher* dengan jadwal jatuh tempo PM dari tim pemeliharaan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan secara tepat dalam rangkaian pendalaman: diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan. Pada akhir subbab, pembaca sanggup membedakan diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan.</p>
-
+  <p>Pembaca mampu merancang alur *handoff* 72 jam antara bengkel dan *dispatch* agar unit tiba di depot sesuai jadwal servis.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dalam pendalaman: diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan</li>
-    <li>Pokok dan kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: pengecekan harian mencegah kerusakan berantai; kerangka kerja terkait: mesin diesel adalah jantung semua alat berat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Protokol pemberitahuan H-7 (proyeksi jarak), H-3 (kunci rute pendek), dan H-0 (penyerahan kunci ke bengkel); penempatan unit *return-to-base* sebelum melewati batas atas *PM window*.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: ketegangan track memengaruhi umur sprocket dan roller. Istilah penyusunnya — diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Jarak tersisa menuju PM $d_{\text{rem}}$ (km); panjang rute penugasan $d_{\text{trip}}$ (km); batas atas toleransi $d_{\text{max}} = 1{,}1 I$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mesin diesel adalah jantung semua alat berat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Aturan persetujuan *dispatch*: izinkan penugasan bila $d_{\text{odo}} + d_{\text{trip}} \le d_{\text{max}}$. Jika terlampaui, alihkan ke rute pendek pulang-pergi depot atau tukar unit cadangan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan yang memuat diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan: diketahui dan ditanyakan ditulis lebih dulu, pakem undercarriage menyerap porsi biaya perawatan terbesar diterapkan pada diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Truk berjarak *odometer* 19.600 km dengan jadwal PM-B di 20.000 km ($d_{\text{max}} = 22.000$ km). Rute A sepanjang 1.800 km menghasilkan $21.400 \le 22.000$ km (diizinkan), sedangkan Rute B sepanjang 2.800 km menghasilkan $22.400 > 22.000$ km (ditolak). Latihan: Berapa sisa margin jarak menuju $d_{\text{max}}$ setelah Rute A selesai? Jawaban: $22.000 - 21.400 = 600$ km.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas algoritma *Vehicle Routing Problem* (VRP) matematis atau optimasi muatan kontainer.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan meletakkan bekal bagi seluruh rangkaian pendalaman: diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem pengecekan harian mencegah kerusakan berantai dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan secara tepat dalam rangkaian pendalaman: diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pendalaman: diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan pada subbab ini</li>
-    <li>Kerangka: sistem hidrolik diperiksa tekanannya tiap 500 jam; dimensi hitung terkait: mesin diesel adalah jantung semua alat berat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: pengecekan harian mencegah kerusakan berantai. Istilah penyusunnya — diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ketegangan track memengaruhi umur sprocket dan roller. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan yang memuat diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan: diketahui dan ditanyakan ditulis lebih dulu, pakem radiator kotor memicu overheat dan konsumsi boros diterapkan pada diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan. Ruang subbab sebelumnya ("Pengertian diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dan kedudukannya dalam bab ini") dan subbab berikutnya ("Pertanyaan terbuka terkait diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem undercarriage menyerap porsi biaya perawatan terbesar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pertanyaan terbuka terkait diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan secara tepat dalam rangkaian pendalaman: diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dalam pendalaman: diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan</li>
-    <li>Kerangka: undercarriage menyerap porsi biaya perawatan terbesar; dimensi hitung terkait: sistem hidrolik diperiksa tekanannya tiap 500 jam</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — sistem hidrolik diperiksa tekanannya tiap 500 jam. Pembaca dikenalkan pada kosakata pokoknya — diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan bertumpu pada pakem kelompok ini: mesin diesel adalah jantung semua alat berat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan diambil kasus yang memuat diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan, lalu diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dikerjakan mengikuti pakem interval servis alat berat: 250, 500, 1000, 2000 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan" sebagai bekal masuk; tanpa bekal itu, diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pendalaman: diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dengan pakem ketegangan track memengaruhi umur sprocket dan roller; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan secara tepat dalam rangkaian pendalaman: diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan. Pada akhir subbab, pembaca sanggup membedakan diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dalam pendalaman: diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan</li>
-    <li>Kerangka: undercarriage menyerap porsi biaya perawatan terbesar; dimensi hitung terkait: sistem hidrolik diperiksa tekanannya tiap 500 jam</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: sistem hidrolik diperiksa tekanannya tiap 500 jam. Istilah penyusunnya — diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ketegangan track memengaruhi umur sprocket dan roller. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan yang memuat diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan: diketahui dan ditanyakan ditulis lebih dulu, pakem pengecekan harian mencegah kerusakan berantai diterapkan pada diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan" sebagai bekal masuk; tanpa bekal itu, diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem undercarriage menyerap porsi biaya perawatan terbesar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menerapkan aturan jendela servis Bab 2.E ke operasi harian Bab 4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ketegangan track memengaruhi umur sprocket dan roller); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Membiarkan *dispatcher* mengirim unit dengan sisa jarak PM hanya 200 km pada rute lintas pulau 2.500 km.</p>
+  <p><strong>Sumber:</strong> FMCSA 49 CFR Part 396 (§396.7, §396.11); ISO 55001:2014.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan</h3></summary>
-
+  <summary><h3>B. Penentuan jumlah unit cadangan (spare fleet ratio) terhadap target layanan</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung ukuran armada cadangan optimal agar perawatan terjadwal dan kerusakan mendadak tidak membatalkan pengiriman.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan secara tepat dalam rangkaian pendalaman: diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca dapat menentukan rasio armada cadangan yang dibutuhkan untuk mempertahankan tingkat pemenuhan pesanan (*fill rate*).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dalam pendalaman: diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan</li>
-    <li>Kerangka: pengecekan harian mencegah kerusakan berantai; kerangka kerja terkait: sistem hidrolik diperiksa tekanannya tiap 500 jam</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Komponen kebutuhan armada total: unit aktif operasi, unit dalam PM terjadwal, dan unit penyangga gangguan mendadak; kurva biaya unit menganggur vs penalti keterlambatan pengiriman.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: sistem hidrolik diperiksa tekanannya tiap 500 jam. Istilah penyusunnya — diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kebutuhan unit aktif harian $N_{\text{act}}$; ketersediaan operasional target $A_o$; jumlah total armada $N_{\text{tot}}$; *spare ratio* $r_s$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan diringkas oleh pakem kelompok berikut: radiator kotor memicu overheat dan konsumsi boros. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Hitung armada minimum untuk menjamin $N_{\text{act}}$ unit siap jalan: $N_{\text{tot}} = \lceil N_{\text{act}} / A_o \rceil$, dengan $r_s = \frac{N_{\text{tot}} - N_{\text{act}}}{N_{\text{act}}} \times 100\%$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dari awal sampai akhir: rumusan soal, penerapan pakem interval servis alat berat: 250, 500, 1000, 2000 jam pada diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Operasi membutuhkan $N_{\text{act}} = 38$ truk aktif setiap hari dengan rata-rata ketersediaan $A_o = 0{,}92$. Maka $N_{\text{tot}} = \lceil 38 / 0{,}92 \rceil = \lceil 41{,}30 \rceil = 42$ unit, sehingga dibutuhkan 4 unit cadangan ($r_s = 10{,}5\%$). Latihan: Jika peningkatan PM menaikkan $A_o$ menjadi $0{,}95$, berapa $N_{\text{tot}}$ baru? Jawaban: $\lceil 38 / 0{,}95 \rceil = 40$ unit (hemat 2 unit cadangan).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan") dan subbab berikutnya ("Sintesis sementara mengenai diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pemodelan simulasi antrean stokastik Monte Carlo multi-depot.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan" sebagai bekal masuk; tanpa bekal itu, diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem ketegangan track memengaruhi umur sprocket dan roller; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan sebagai bahan mentahnya.</p>
-
+  <p>Menunjukkan dampak finansial langsung dari peningkatan KPI *availability* pada Bab 13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menetapkan rasio cadangan 0% (*lean* semu) sehingga satu gangguan mendadak langsung menggagalkan kontrak pengiriman.</p>
+  <p><strong>Sumber:</strong> FMCSA 49 CFR Part 396 (§396.7, §396.11); ISO 55001:2014.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sintesis sementara mengenai diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan</h3></summary>
-
+  <summary><h3>C. Protokol respons gangguan di jalan raya (breakdown triage dan towing)</h3></summary>
+  <p><strong>Catatan:</strong> Mengatur alur keputusan cepat saat armada mogok di jalan antara perbaikan di lokasi, *service car*, atau derek (*towing*).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan secara tepat dalam rangkaian pendalaman: diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu memilih opsi pemulihan jalan raya dengan meminimalkan total biaya henti dan risiko keselamatan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dalam pendalaman: diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan</li>
-    <li>Kerangka: interval servis alat berat: 250, 500, 1000, 2000 jam; kerangka kerja terkait: ketegangan track memengaruhi umur sprocket dan roller</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Triase keselamatan lokasi (segitiga pengaman, jalur bahu tol); klasifikasi perbaikan ringan (<2 jam di lokasi) vs berat (wajib *towing*); koordinasi penggantian unit muatan (*transloading*) untuk kargo sensitif waktu/suhu.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — radiator kotor memicu overheat dan konsumsi boros. Pembaca dikenalkan pada kosakata pokoknya — diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Biaya *service car* $C_{\text{sc}}$; biaya *towing* $C_{\text{tow}}$; biaya keterlambatan per jam $c_{\text{delay}}$; waktu tempuh pemulihan $t_{\text{rec}}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan bertumpu pada pakem kelompok ini: interval servis alat berat: 250, 500, 1000, 2000 jam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pilih opsi dengan total ekspektasi biaya terendah $C_{\text{tot}} = C_{\text{rec}} + c_{\text{delay}} \cdot t_{\text{rec}}$ selama memenuhi syarat keselamatan kerja di bahu jalan (bukan di tikungan buta atau malam tanpa rambu memadai).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan diambil kasus yang memuat diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan, lalu diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dikerjakan mengikuti pakem ketegangan track memengaruhi umur sprocket dan roller sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Truk mengalami kebocoran selang radiator 40 km dari depot. Opsi 1 (*service car*): $C_{\text{sc}} = \text{Rp } 800.000$, $t_{\text{rec}} = 3$ jam; Opsi 2 (*towing*): $C_{\text{tow}} = \text{Rp } 2.200.000$, $t_{\text{rec}} = 2$ jam. Dengan $c_{\text{delay}} = \text{Rp } 400.000$/jam, Opsi 1 bernilai $\text{Rp } 2.000.000$ sedangkan Opsi 2 bernilai $\text{Rp } 3.000.000$ → pilih Opsi 1 bila aman. Latihan: Pada $c_{\text{delay}}$ berapa kedua opsi menjadi impas? Jawaban: $800.000 + 3c = 2.200.000 + 2c \Rightarrow c = \text{Rp } 1.400.000$/jam.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teknik pengikatan beban derek atau prosedur mekanis bongkar pasang di jalan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan" sebagai bekal masuk; tanpa bekal itu, diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan untuk dipakai pada bab berikutnya, "Teknik analisis terkait biaya per km dan pembentukan biaya". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pendalaman: diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dengan pakem pengecekan harian mencegah kerusakan berantai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Terkait dengan Bab 14 (klasifikasi *roadside breakdown* dalam KPI *downtime*).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksa mekanik memperbaiki kopling atau transmisi di bahu jalan tol aktif tanpa perlindungan kendaraan pengawal.</p>
+  <p><strong>Sumber:</strong> FMCSA 49 CFR Part 396 (§396.7, §396.11); ISO 55001:2014.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Rotasi kendaraan untuk menyeimbangkan akumulasi kilometer (fleet leveling)</h3></summary>
+  <p><strong>Catatan:</strong> Meratakan distribusi jarak tempuh antar-unit agar nilai sisa dan jatuh tempo penggantian armada tetap terkendali.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat menerapkan kebijakan penukaran rute tinggi-rendah untuk menekan disparitas kilometer tahunan armada.</p>
+  <h4>Poin bahasan</h4>
+  <p>Dampak ketidakseimbangan kilometer terhadap garansi yang habis dini di unit tertentu; penukaran berkala unit rute jauh dan rute lokal setiap triwulan; pelacakan deviasi standar kilometer armada.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jarak rata-rata armada $\bar{d}$; batas deviasi toleransi $\pm 15\%$; selisih ekstrem $d_{\text{max}} - d_{\text{min}}$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Setiap akhir triwulan, urutkan unit berdasarkan kilometer tahunan yang diproyeksikan; pasangkan 10% unit tertinggi dengan 10% unit terendah pada penugasan rute kuartal berikutnya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Lima truk baru mulai beroperasi bersamaan. Setelah 6 bulan, Unit A menempuh 60.000 km sementara Unit E baru 24.000 km (rata-rata 42.000 km; rentang ekstrem 36.000 km). Jika keduanya bertukar rute selama 6 bulan ke depan, masing-masing akan berakhir di $60.000 + 24.000 = 84.000$ km/tahun secara seimbang. Latihan: Berapa persen penyimpangan awal Unit A terhadap rata-rata 42.000 km? Jawaban: $(60.000 - 42.000)/42.000 \times 100\% = +42{,}9\%$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas pengaturan kontrak pengemudi tetap (*dedicated driver*) yang terikat alasan psikologis.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menunjang Bab 16 (keseragaman umur pakai saat *replacement analysis*).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Selalu menugaskan truk terbaru hanya pada rute terjauh sehingga habis garansi dan *overhaul* dalam 2 tahun pertama.</p>
+  <p><strong>Sumber:</strong> FMCSA 49 CFR Part 396 (§396.7, §396.11); ISO 55001:2014.</p>
+  </details>
+  <details>
+  <summary><h3>E. Komunikasi perubahan status armada waktu nyata (ready/hold/in-shop)</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan kode status kendaraan tunggal yang menjadi sumber kebenaran bersama (*single source of truth*) antara bengkel dan *dispatch*.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun definisi status armada yang menghilangkan miskomunikasi saat jam sibuk pelepasan unit.</p>
+  <h4>Poin bahasan</h4>
+  <p>Lima status baku: `RDY` (siap jalan), `DIS` (sedang beroperasi), `PM` (perawatan terjadwal), `CM` (perbaikan korektif), `OOS` (ditahan karena cacat keselamatan/tunggu suku cadang); aturan SLA pembaruan status <15 menit.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Waktu henti status `OOS` ($T_{\text{OOS}}$); *status mismatch rate* (persentase unit berstatus `RDY` di sistem tetapi masih di bengkel).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Terapkan aturan gerbang digital: unit hanya boleh berubah dari `PM`/`CM`/`OOS` ke `RDY` melalui tanda tangan elektronik *lead mechanic* setelah uji jalan singkat bila relevan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dari 120 kali pelepasan unit bulan lalu, 6 kali *dispatcher* mengira unit sudah `RDY` padahal masih menunggu uji rem. *Status mismatch rate* adalah $6/120 = 5{,}0\%$. Latihan: Jika tiap kejadian menunda keberangkatan 45 menit, berapa total jam keterlambatan bulanan? Jawaban: $6 \times 0{,}75 = 4{,}5$ jam.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas pengembangan antarmuka perangkat lunak aplikasi seluler.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi landasan akurasi pencatatan jam pada Bab 13 dan Bab 14.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan bengkel menyimpan daftar status di papan tulis manual terpisah dari sistem *dispatch* utama.</p>
+  <p><strong>Sumber:</strong> FMCSA 49 CFR Part 396 (§396.7, §396.11); ISO 55001:2014.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 5: Teknik analisis terkait biaya per km dan pembentukan biaya</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Otomotif dan Mesin Alat Berat). Isi bab bergerak melalui pengertian biaya per km dan pembentukan biaya dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung biaya per km dan pembentukan biaya; Penerapan biaya per km dan pembentukan biaya pada kasus nyata; Pertanyaan terbuka terkait biaya per km dan pembentukan biaya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait biaya per km dan pembentukan biaya sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 5: Manajemen Bahan Bakar, Pelumas, dan Ban sebagai Biaya Variabel Utama</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pengendalian operasional tiga pos biaya variabel terbesar armada jalan raya di luar biaya tenaga kerja pengemudi.</p>
   <details>
-  <summary><h3>A. Pengertian biaya per km dan pembentukan biaya dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Pemantauan efisiensi bahan bakar (km/L) dan anomali konsumsi</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung konsumsi bahan bakar spesifik armada serta mengenali indikasi perawatan buruk atau pemborosan operasi dari tren km/L.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya per km dan pembentukan biaya secara tepat dalam rangkaian teknik analisis terkait biaya per km dan pembentukan biaya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok biaya per km tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca dapat membedakan penurunan efisiensi akibat faktor teknis (filter kotor, tekanan ban kurang) dari perilaku mengemudi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian biaya per km dalam teknik analisis terkait biaya per km dan pembentukan biaya</li>
-    <li>Pokok pembentukan biaya pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: ketegangan track memengaruhi umur sprocket dan roller; dimensi hitung terkait: undercarriage menyerap porsi biaya perawatan terbesar</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Metode *full-to-full refueling*; pengaruh *idle* berlebihan, tekanan ban kurang, filter udara tersumbat, dan kelebihan muatan terhadap konsumsi solar; grafik kontrol tren km/L per kelompok tipe kendaraan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti biaya per km dan pembentukan biaya sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Unsur istilah yang menyusunnya (biaya per km; pembentukan biaya) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait biaya per km dan pembentukan biaya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Konsumsi bahan bakar $V_f$ (L); jarak tempuh $d$ (km); rasio efisiensi $E_f = d / V_f$ (km/L); biaya bahan bakar per km $c_f = p_f / E_f$ (Rp/km).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur biaya per km dan pembentukan biaya diringkas oleh pakem kelompok berikut: pengecekan harian mencegah kerusakan berantai. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi biaya per km dan pembentukan biaya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Hitung $E_f = \frac{\text{odo}_{t} - \text{odo}_{t-1}}{V_{f,t}}$ pada setiap pengisian penuh. Tandai unit untuk inspeksi teknis bila $E_f$ turun $>8\%$ di bawah rata-rata sub-armada selama dua pengisian berturut-turut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus biaya per km dari awal sampai akhir: rumusan soal, penerapan pakem interval servis alat berat: 250, 500, 1000, 2000 jam pada biaya per km dan pembentukan biaya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data biaya per km yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang biaya per km dan pembentukan biaya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Truk menempuh 1.200 km dan mengisi penuh $V_f = 300$ L solar dengan harga Rp 13.000/L. Maka $E_f = 1.200/300 = 4{,}0$ km/L dan $c_f = 13.000/4{,}0 = \text{Rp } 3.250$/km. Bila terjadi penurunan efisiensi 10% menjadi 3,6 km/L, biaya naik menjadi Rp 3.611/km. Latihan: Berapa penghematan tahunan (100.000 km) jika $E_f$ naik dari 4,0 menjadi 4,2 km/L pada harga solar Rp 13.000/L? Jawaban: $(100.000/4{,}0 - 100.000/4{,}2) \times 13.000 = 1.190{,}48 \times 13.000 \approx \text{Rp } 15.476.190$/tahun.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait biaya per km dan pembentukan biaya. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung biaya per km dan pembentukan biaya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas kimia pembakaran diesel atau desain injektor *common rail*.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, biaya per km dan pembentukan biaya meletakkan bekal bagi seluruh rangkaian teknik analisis terkait biaya per km dan pembentukan biaya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung biaya per km dan pembentukan biaya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem radiator kotor memicu overheat dan konsumsi boros; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil biaya per km dan pembentukan biaya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung biaya per km dan pembentukan biaya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya per km dan pembentukan biaya secara tepat dalam rangkaian teknik analisis terkait biaya per km dan pembentukan biaya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok biaya per km tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam teknik analisis terkait biaya per km dan pembentukan biaya</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung biaya per km pada subbab ini</li>
-    <li>Kerangka: ketegangan track memengaruhi umur sprocket dan roller; dimensi hitung terkait: undercarriage menyerap porsi biaya perawatan terbesar</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah biaya per km dan pembentukan biaya, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Unsur istilah yang menyusunnya (biaya per km; pembentukan biaya) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait biaya per km dan pembentukan biaya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ketegangan track memengaruhi umur sprocket dan roller. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks biaya per km dan pembentukan biaya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada biaya per km dan pembentukan biaya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait biaya per km dan pembentukan biaya yang memuat biaya per km: diketahui dan ditanyakan ditulis lebih dulu, pakem sistem hidrolik diperiksa tekanannya tiap 500 jam diterapkan pada biaya per km dan pembentukan biaya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada biaya per km diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada biaya per km dan pembentukan biaya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait biaya per km dan pembentukan biaya. Ruang subbab sebelumnya ("Pengertian biaya per km dan pembentukan biaya dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan biaya per km dan pembentukan biaya pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian biaya per km dan pembentukan biaya dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, biaya per km dan pembentukan biaya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan biaya per km dan pembentukan biaya pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem radiator kotor memicu overheat dan konsumsi boros dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan biaya per km dan pembentukan biaya pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya per km dan pembentukan biaya secara tepat dalam rangkaian teknik analisis terkait biaya per km dan pembentukan biaya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai biaya per km — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan biaya per km dalam teknik analisis terkait biaya per km dan pembentukan biaya</li>
-    <li>Pokok pembentukan biaya pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: pengecekan harian mencegah kerusakan berantai; kerangka kerja terkait: sistem hidrolik diperiksa tekanannya tiap 500 jam</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: biaya per km dan pembentukan biaya dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — undercarriage menyerap porsi biaya perawatan terbesar. Istilah penyusunnya — biaya per km; pembentukan biaya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait biaya per km dan pembentukan biaya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada biaya per km dan pembentukan biaya bertumpu pada pakem kelompok ini: ketegangan track memengaruhi umur sprocket dan roller. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal biaya per km dan pembentukan biaya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait biaya per km dan pembentukan biaya diambil kasus yang memuat biaya per km, lalu biaya per km dan pembentukan biaya dikerjakan mengikuti pakem pengecekan harian mencegah kerusakan berantai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data biaya per km dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga biaya per km dan pembentukan biaya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait biaya per km dan pembentukan biaya dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung biaya per km dan pembentukan biaya") dan subbab berikutnya ("Pertanyaan terbuka terkait biaya per km dan pembentukan biaya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung biaya per km dan pembentukan biaya" sebagai bekal masuk; tanpa bekal itu, biaya per km dan pembentukan biaya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait biaya per km dan pembentukan biaya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan teknik analisis terkait biaya per km dan pembentukan biaya dengan pakem mesin diesel adalah jantung semua alat berat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Memberikan komponen biaya terbesar bagi struktur biaya per km di Bab 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada biaya per km dan pembentukan biaya, kekeliruan khas pembaca adalah tertukar antara biaya per km dan pembentukan biaya, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menghitung efisiensi dari perkiraan jarak tempuh tanpa mengonfirmasi catatan pengisian *full-to-full*.</p>
+  <p><strong>Sumber:</strong> U.S. DOE AFDC Vehicle Cost Calculator Methodology; Burnham et al. (2021), ANL/ESD-21/4.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait biaya per km dan pembentukan biaya</h3></summary>
-
+  <summary><h3>B. Manajemen tekanan, rotasi, dan umur tapak ban komersial</h3></summary>
+  <p><strong>Catatan:</strong> Mengendalikan keausan ban armada melalui jadwal pengecekan tekanan dingin, rotasi sumbu, dan batas kedalaman alur.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya per km dan pembentukan biaya secara tepat dalam rangkaian teknik analisis terkait biaya per km dan pembentukan biaya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok biaya per km tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung biaya ban per km (*CPK ban*) dan dampak tekanan ban kurang terhadap umur tapak serta konsumsi bahan bakar.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait biaya per km dalam teknik analisis terkait biaya per km dan pembentukan biaya</li>
-    <li>Pokok pembentukan biaya pada subbab ini</li>
-    <li>Kerangka: pengecekan harian mencegah kerusakan berantai; kerangka kerja terkait: ketegangan track memengaruhi umur sprocket dan roller</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Pengukuran tekanan ban saat dingin; pola keausan abnormal (*feathering*, keausan bahu akibat kurang angin, keausan tengah akibat berlebih angin); rotasi ban kemudi (*steer*) ke penggerak (*drive*) dan *trailer*; kebijakan vulkanisir (*retreading*) untuk karkas sehat.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti biaya per km dan pembentukan biaya sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Pembaca dikenalkan pada kosakata pokoknya — biaya per km; pembentukan biaya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait biaya per km dan pembentukan biaya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Harga ban baru $P_{\text{tire}}$; umur pakai $L_{\text{tire}}$ (km); biaya vulkanisir $P_{\text{ret}}$; *cost per km* ban $\text{CPK}_t$ (Rp/km).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur biaya per km dan pembentukan biaya diringkas oleh pakem kelompok berikut: pengecekan harian mencegah kerusakan berantai. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi biaya per km dan pembentukan biaya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Hitung $\text{CPK}_t = \frac{P_{\text{tire}} + n_r P_{\text{ret}}}{L_{\text{tire}} + n_r L_{\text{ret}}}$, dengan $n_r$ adalah jumlah siklus vulkanisir. Periksa kedalaman alur minimum (umumnya 1,6–3,0 mm untuk truk berat tergantung posisi sumbu).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus biaya per km dari awal sampai akhir: rumusan soal, penerapan pakem ketegangan track memengaruhi umur sprocket dan roller pada biaya per km dan pembentukan biaya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data biaya per km yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang biaya per km dan pembentukan biaya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Ban truk berharga Rp 4.500.000 dengan umur karkas pertama 80.000 km. Jika divulkanisir 1 kali seharga Rp 1.500.000 untuk tambahan 60.000 km, maka $\text{CPK}_t = \frac{4.500.000 + 1.500.000}{80.000 + 60.000} = \frac{6.000.000}{140.000} = \text{Rp } 42{,}86$/km (dibandingkan tanpa vulkanisir Rp 56,25/km, hemat 23,8%). Latihan: Jika tekanan kurang mengurangi umur ban pertama sebesar 20% (menjadi 64.000 km) tanpa vulkanisir, berapa $\text{CPK}_t$? Jawaban: $4.500.000 / 64.000 = \text{Rp } 70{,}31$/km.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait biaya per km dan pembentukan biaya. Ruang subbab sebelumnya ("Penerapan biaya per km dan pembentukan biaya pada kasus nyata") dan subbab berikutnya ("Sintesis sementara mengenai biaya per km dan pembentukan biaya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas kimia kompon karet atau desain struktur *radial steel belt* pabrikan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan biaya per km dan pembentukan biaya pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, biaya per km dan pembentukan biaya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai biaya per km dan pembentukan biaya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem radiator kotor memicu overheat dan konsumsi boros; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil biaya per km dan pembentukan biaya sebagai bahan mentahnya.</p>
-
+  <p>Terkait dengan Bab 10 (inspeksi kelaikan ban) dan Bab 11 (biaya variabel CPK).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memeriksa tekanan angin ban dalam keadaan panas setelah truk baru tiba dari jalan tol sehingga pembacaan tampak terlalu tinggi.</p>
+  <p><strong>Sumber:</strong> U.S. DOE AFDC Vehicle Cost Calculator Methodology; Burnham et al. (2021), ANL/ESD-21/4.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai biaya per km dan pembentukan biaya</h3></summary>
-
+  <summary><h3>C. Konsolidasi jenis pelumas dan kontrol kebocoran cairan armada</h3></summary>
+  <p><strong>Catatan:</strong> Menyederhanakan variasi spesifikasi oli (*SKU rationalization*) dan memantau tingkat penambahan oli (*top-up rate*).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya per km dan pembentukan biaya secara tepat dalam rangkaian teknik analisis terkait biaya per km dan pembentukan biaya. Pada akhir subbab, pembaca sanggup membedakan biaya per km dari pembentukan biaya dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait biaya per km dan pembentukan biaya.</p>
-
+  <p>Pembaca mampu menghitung rasio konsumsi oli terhadap bahan bakar untuk mendeteksi kebocoran atau keausan mesin dini.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai biaya per km dalam teknik analisis terkait biaya per km dan pembentukan biaya</li>
-    <li>Pokok pembentukan biaya pada subbab ini</li>
-    <li>Kerangka: interval servis alat berat: 250, 500, 1000, 2000 jam; kerangka kerja terkait: ketegangan track memengaruhi umur sprocket dan roller</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Konsolidasi spesifikasi API/ACEA/viskositas SAE untuk menekan risiko salah tuang; pencatatan seluruh volume *top-up* di luar jadwal ganti oli; pemantauan oli mesin, cairan pendingin, dan minyak transmisi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: biaya per km dan pembentukan biaya dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — undercarriage menyerap porsi biaya perawatan terbesar. Unsur istilah yang menyusunnya (biaya per km; pembentukan biaya) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait biaya per km dan pembentukan biaya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Volume *top-up* $V_{\text{top}}$ (L); volume bahan bakar $V_f$ (L); rasio konsumsi oli $R_{\text{oil}} = (V_{\text{top}} / V_f) \times 100\%$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada biaya per km dan pembentukan biaya bertumpu pada pakem kelompok ini: ketegangan track memengaruhi umur sprocket dan roller. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal biaya per km dan pembentukan biaya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung $R_{\text{oil}}$ bulanan per unit. Peringatan investigasi diterbitkan bila $R_{\text{oil}} > 0{,}5\%$ (atau melampaui batas pabrikan mesin).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait biaya per km dan pembentukan biaya diambil kasus yang memuat biaya per km, lalu biaya per km dan pembentukan biaya dikerjakan mengikuti pakem interval servis alat berat: 250, 500, 1000, 2000 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data biaya per km dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga biaya per km dan pembentukan biaya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Sebuah truk mengonsumsi $V_f = 3.000$ L solar dalam satu bulan dan memerlukan $V_{\text{top}} = 18$ L penambahan oli mesin di luar PM. Rasio konsumsi: $R_{\text{oil}} = (18 / 3.000) \times 100\% = 0{,}60\%$ → melewati ambang investigasi kebocoran/ring piston. Latihan: Berapa batas maksimum *top-up* aman pada 3.000 L solar jika ambangnya 0,3%? Jawaban: $3.000 \times 0{,}003 = 9$ L.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait biaya per km dan pembentukan biaya. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait biaya per km dan pembentukan biaya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas proses penyulingan oli bekas atau perancangan laboratorium kimia pelumas.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait biaya per km dan pembentukan biaya" sebagai bekal masuk; tanpa bekal itu, biaya per km dan pembentukan biaya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait biaya per km dan pembentukan biaya untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang fleet management kendaraan jalan raya: perencanaan perawatan". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan teknik analisis terkait biaya per km dan pembentukan biaya dengan pakem sistem hidrolik diperiksa tekanannya tiap 500 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mendukung Bab 2.B dan Bab 15 (diagnosis dini kebocoran sebelum mogok).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Tidak mencatat oli *top-up* harian pengemudi dalam WO sehingga pemborosan pelumas dan kerusakan mesin tersembunyi.</p>
+  <p><strong>Sumber:</strong> U.S. DOE AFDC Vehicle Cost Calculator Methodology; Burnham et al. (2021), ANL/ESD-21/4.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Pengelolaan limbah bengkel armada (oli bekas, aki, dan ban afkir)</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan pembuangan dan penyimpanan limbah berbahaya bengkel armada mematuhi kaidah keselamatan lingkungan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat menyusun prosedur pencatatan neraca limbah B3 bengkel yang siap diaudit.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pemisahan penampungan oli bekas (*secondary containment* 110% kapasitas tangki), aki bekas asam-timbal, filter oli bekas (*crushed/drained*), dan ban afkir; pelacakan manifes pengangkut berizin resmi.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Volume oli keluar PM $V_{\text{out}}$ (L); faktor pemulihan *drain* (tipikal 85–90% dari kapasitas *sump*); kapasitas tanggul penampung 110%.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Neraca massa bulanan: bandingkan volume oli bekas terkumpul dengan $0{,}85 \times V_{\text{oli baru PM}}$. Selisih >15% mengindikasikan kebocoran lapangan, salah catat, atau kehilangan tak tercatat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Bengkel melakukan 20 kali PM-B dengan kapasitas *sump* 25 L/unit ($V_{\text{baru}} = 500$ L). Volume oli bekas yang seharusnya terkumpul minimal $0{,}85 \times 500 = 425$ L. Jika drum penyimpanan berkapasitas 1.000 L, tanggul *secondary containment* minimal menampung $1{,}10 \times 1.000 = 1.100$ L. Latihan: Jika terkumpul hanya 360 L dari 500 L oli baru, berapa persen rasio pemulihannya? Jawaban: $(360/500) \times 100\% = 72\%$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas prosedur daur ulang industri atau pengolahan limbah cair terpadu (milik Bidang 09 Ilmu Lingkungan).</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi kepatuhan regulasi lingkungan pada Bab 19.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur cairan pendingin (*coolant*/glikol) ke dalam drum oli bekas sehingga ditolak pengolah limbah berizin.</p>
+  <p><strong>Sumber:</strong> U.S. DOE AFDC Vehicle Cost Calculator Methodology; Burnham et al. (2021), ANL/ESD-21/4.</p>
+  </details>
+  <details>
+  <summary><h3>E. Pengendalian sistem pendingin dan baterai armada (penyebab mogok tertinggi)</h3></summary>
+  <p><strong>Catatan:</strong> Memfokuskan pencegahan pada dua subsistem penyumbang terbesar kerusakan jalan raya di luar ban.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun protokol uji beban baterai dan inspeksi sabuk/selang pendingin berkala.</p>
+  <h4>Poin bahasan</h4>
+  <p>Uji tegangan istirahat dan *Cold Cranking Amps* (CCA) baterai 12V/24V; pembersihan kisi radiator dan inspeksi *viscous fan*, *thermostat*, dan tutup radiator bertekanan; penggantian selang sebelum mengeras/retak.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tegangan istirahat aki 12V sehat ($\ge 12{,}6$ V); ambang wajib ganti aki saat CCA terukur $<75\%$ dari rating nominal; suhu kerja normal mesin diesel jalan raya (82–95 °C).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji CCA setiap siklus PM-B (terutama sebelum musim hujan/dingin); beri tanda `GANTI TERENCANA` bila CCA $<75\%$ rating meskipun mesin masih bisa distarter pagi hari.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Aki truk memiliki rating 800 CCA. Pengukuran saat PM-B menunjukkan 560 CCA ($560/800 = 70\%$). Karena berada di bawah ambang 75%, aki wajib diganti terencana di bengkel (biaya Rp 2.200.000) ketimbang membiarkan mogok di tol. Latihan: Berapa nilai ambang CCA minimum untuk aki 1.000 CCA? Jawaban: $0{,}75 \times 1.000 = 750$ CCA.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas desain alternator atau regulasi tegangan pengisian secara teoretis (milik Bidang 04 Kelistrikan).</p>
+  <h4>Keterkaitan</h4>
+  <p>Terkait langsung dengan pencegahan *breakdown* di Bab 4.C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menunggu aki benar-benar mati total saat mengantar muatan sebelum melakukan penggantian.</p>
+  <p><strong>Sumber:</strong> U.S. DOE AFDC Vehicle Cost Calculator Methodology; Burnham et al. (2021), ANL/ESD-21/4.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 6: Salah tafsir yang lazim tentang fleet management kendaraan jalan raya: perencanaan perawatan</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Otomotif dan Mesin Alat Berat). Isi bab bergerak melalui pengertian fleet management kendaraan jalan raya: perencanaan perawatan dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar fleet management kendaraan jalan raya: perencanaan perawatan; Penerapan fleet management kendaraan jalan raya: perencanaan perawatan pada kasus nyata; Batas keabsahan dan kegagalan model fleet management kendaraan jalan raya: perencanaan perawatan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang fleet management kendaraan jalan raya: perencanaan perawatan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 6: Telematika Armada Tingkat Operasional (Sekilas)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan cara memanfaatkan data telematika dasar (*odometer*, *engine hours*, GPS dasar, dan peringatan dini) untuk menggerakkan penjadwalan perawatan secara otomatis.</p>
   <details>
-  <summary><h3>A. Pengertian fleet management kendaraan jalan raya: perencanaan perawatan dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Arsitektur ringkas aliran data kendaraan ke sistem manajemen perawatan</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan bagaimana data *odometer*, jam mesin, dan kode kerusakan berpindah dari bus kendaraan ke CMMS.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fleet management kendaraan jalan raya: perencanaan perawatan secara tepat dalam rangkaian salah tafsir yang lazim tentang fleet management kendaraan jalan raya: perencanaan perawatan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fleet management kendaraan jalan raya: perencanaan perawatan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menjelaskan komponen utama rantai data telematika untuk kebutuhan penjadwalan PM.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian fleet management kendaraan jalan raya: perencanaan perawatan dalam salah tafsir yang lazim tentang fleet management kendaraan jalan raya: perencanaan perawatan</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: undercarriage menyerap porsi biaya perawatan terbesar; dimensi hitung terkait: radiator kotor memicu overheat dan konsumsi boros</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Pengambilan sinyal dasar dari *vehicle bus* (misal J1939/CAN pada truk berat atau OBD-II pada LCV); pengiriman paket ringkas ke server *fleet*; integrasi ke pemicu WO otomatis di CMMS.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fleet management kendaraan jalan raya: perencanaan perawatan, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Istilah penyusunnya — fleet management kendaraan jalan raya: perencanaan perawatan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang fleet management kendaraan jalan raya: perencanaan perawatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Frekuensi pengiriman (*polling interval*); latensi pembaruan *odometer*; akurasi selisih jarak GPS vs *odometer* ECU ($\pm 2\%$).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mesin diesel adalah jantung semua alat berat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fleet management kendaraan jalan raya: perencanaan perawatan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fleet management kendaraan jalan raya: perencanaan perawatan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Validasi integrasi: (1) bandingkan pembacaan *odometer* telematika vs foto dasbor saat PM tiap bulan; (2) kalibrasi bila selisih $>2\%$; (3) konfigurasikan *rule engine* CMMS untuk membuat peringatan otomatis saat sisa jarak PM $\le 1.500$ km.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang fleet management kendaraan jalan raya: perencanaan perawatan yang memuat fleet management kendaraan jalan raya: perencanaan perawatan: diketahui dan ditanyakan ditulis lebih dulu, pakem ketegangan track memengaruhi umur sprocket dan roller diterapkan pada fleet management kendaraan jalan raya: perencanaan perawatan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fleet management kendaraan jalan raya: perencanaan perawatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fleet management kendaraan jalan raya: perencanaan perawatan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Sebuah armada 40 unit membutuhkan rata-rata 5 menit/minggu per unit untuk pencatatan *odometer* manual ($40 \times 5 / 60 = 3{,}33$ jam/minggu atau 173,3 jam/tahun). Integrasi otomatis menghilangkan waktu ini dan memangkas kesalahan ketik angka. Latihan: Jika ada 5% unit yang *odometer* telematikanya menyimpang dari foto dasbor, berapa unit yang perlu dikalibrasi pada armada 60 unit? Jawaban: $0{,}05 \times 60 = 3$ unit.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang fleet management kendaraan jalan raya: perencanaan perawatan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar fleet management kendaraan jalan raya: perencanaan perawatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas protokol jaringan seluler, desain perangkat keras GPS, enkripsi keamanan siber telematika, atau *geofencing* detail (di luar cakupan seri ini).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, fleet management kendaraan jalan raya: perencanaan perawatan meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang fleet management kendaraan jalan raya: perencanaan perawatan. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar fleet management kendaraan jalan raya: perencanaan perawatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem radiator kotor memicu overheat dan konsumsi boros dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar fleet management kendaraan jalan raya: perencanaan perawatan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fleet management kendaraan jalan raya: perencanaan perawatan secara tepat dalam rangkaian salah tafsir yang lazim tentang fleet management kendaraan jalan raya: perencanaan perawatan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fleet management kendaraan jalan raya: perencanaan perawatan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang fleet management kendaraan jalan raya: perencanaan perawatan</li>
-    <li>Pokok hubungan dasar fleet management kendaraan jalan raya: perencanaan perawatan pada subbab ini</li>
-    <li>Kerangka: interval servis alat berat: 250, 500, 1000, 2000 jam; kerangka kerja terkait: ketegangan track memengaruhi umur sprocket dan roller</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fleet management kendaraan jalan raya: perencanaan perawatan dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — undercarriage menyerap porsi biaya perawatan terbesar. Istilah penyusunnya — fleet management kendaraan jalan raya: perencanaan perawatan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang fleet management kendaraan jalan raya: perencanaan perawatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fleet management kendaraan jalan raya: perencanaan perawatan bertumpu pada pakem kelompok ini: sistem hidrolik diperiksa tekanannya tiap 500 jam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fleet management kendaraan jalan raya: perencanaan perawatan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang fleet management kendaraan jalan raya: perencanaan perawatan diambil kasus yang memuat fleet management kendaraan jalan raya: perencanaan perawatan, lalu fleet management kendaraan jalan raya: perencanaan perawatan dikerjakan mengikuti pakem mesin diesel adalah jantung semua alat berat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fleet management kendaraan jalan raya: perencanaan perawatan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fleet management kendaraan jalan raya: perencanaan perawatan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang fleet management kendaraan jalan raya: perencanaan perawatan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian fleet management kendaraan jalan raya: perencanaan perawatan dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan fleet management kendaraan jalan raya: perencanaan perawatan pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian fleet management kendaraan jalan raya: perencanaan perawatan dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, fleet management kendaraan jalan raya: perencanaan perawatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan fleet management kendaraan jalan raya: perencanaan perawatan pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang fleet management kendaraan jalan raya: perencanaan perawatan dengan pakem interval servis alat berat: 250, 500, 1000, 2000 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi sumber data otomatis bagi Bab 2.B (PM berbasis km/jam) dan Bab 13 (KPI).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada fleet management kendaraan jalan raya: perencanaan perawatan, kekeliruan khas pembaca adalah tertukar antara fleet management kendaraan jalan raya: perencanaan perawatan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menganggap data jarak GPS selalu identik dengan *odometer* kendaraan padahal terowongan dan *multipath* dapat menggeser perhitungan.</p>
+  <p><strong>Sumber:</strong> SAE J1455 (2017); U.S. DOE AFDC Vehicle Cost Calculator Methodology.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan fleet management kendaraan jalan raya: perencanaan perawatan pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Pemanfaatan data jam idle dan perilaku mengemudi untuk perawatan</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan metrik *idle ratio*, pengereman keras, dan akselerasi berlebih untuk memprediksi beban perawatan rem dan mesin.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fleet management kendaraan jalan raya: perencanaan perawatan secara tepat dalam rangkaian salah tafsir yang lazim tentang fleet management kendaraan jalan raya: perencanaan perawatan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fleet management kendaraan jalan raya: perencanaan perawatan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca dapat mengidentifikasi unit berisiko keausan rem dan kopling lebih cepat dari ringkasan data telematika.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan fleet management kendaraan jalan raya: perencanaan perawatan pada kasus nyata dalam salah tafsir yang lazim tentang fleet management kendaraan jalan raya: perencanaan perawatan</li>
-    <li>Kerangka: ketegangan track memengaruhi umur sprocket dan roller; kerangka kerja terkait: radiator kotor memicu overheat dan konsumsi boros</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Definisi *idle ratio* (jam *idle* / total jam mesin); hubungan *harsh braking* per 100 km terhadap umur kampas rem; korelasi *overspeed* dan pengereman mendadak dengan konsumsi bahan bakar.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fleet management kendaraan jalan raya: perencanaan perawatan, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Pembaca dikenalkan pada kosakata pokoknya — fleet management kendaraan jalan raya: perencanaan perawatan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang fleet management kendaraan jalan raya: perencanaan perawatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Rasio *idle* $R_{\text{idle}} = (t_{\text{idle}} / t_{\text{tot}}) \times 100\%$; indeks pengereman keras $I_{\text{hb}}$ (kejadian per 100 km).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mesin diesel adalah jantung semua alat berat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fleet management kendaraan jalan raya: perencanaan perawatan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fleet management kendaraan jalan raya: perencanaan perawatan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Bandingkan nilai setiap unit terhadap kuartil atas (persentil ke-75) sub-armada. Prioritaskan inspeksi kampas rem pada unit dengan $I_{\text{hb}} > 2 \times$ median armada.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang fleet management kendaraan jalan raya: perencanaan perawatan yang memuat fleet management kendaraan jalan raya: perencanaan perawatan: diketahui dan ditanyakan ditulis lebih dulu, pakem radiator kotor memicu overheat dan konsumsi boros diterapkan pada fleet management kendaraan jalan raya: perencanaan perawatan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fleet management kendaraan jalan raya: perencanaan perawatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fleet management kendaraan jalan raya: perencanaan perawatan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Truk beroperasi $t_{\text{tot}} = 250$ jam/bulan dengan $t_{\text{idle}} = 65$ jam. Maka $R_{\text{idle}} = (65/250) \times 100\% = 26\%$. Jika konsumsi solar saat *idle* adalah 2,5 L/jam pada harga Rp 13.000/L, biaya *idle* bulanan mencapai $65 \times 2{,}5 \times 13.000 = \text{Rp } 2.112.500$/unit. Latihan: Bila $R_{\text{idle}}$ ditekan menjadi 10% (25 jam), berapa penghematan per unit per bulan? Jawaban: $(65 - 25) \times 2{,}5 \times 13.000 = \text{Rp } 1.300.000$/unit/bulan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang fleet management kendaraan jalan raya: perencanaan perawatan. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar fleet management kendaraan jalan raya: perencanaan perawatan") dan subbab berikutnya ("Batas keabsahan dan kegagalan model fleet management kendaraan jalan raya: perencanaan perawatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas sistem penilaian bonus pengemudi atau psikologi perilaku berkendara (ranah SDM/Psikologi).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar fleet management kendaraan jalan raya: perencanaan perawatan" sebagai bekal masuk; tanpa bekal itu, fleet management kendaraan jalan raya: perencanaan perawatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model fleet management kendaraan jalan raya: perencanaan perawatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem sistem hidrolik diperiksa tekanannya tiap 500 jam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menunjang koreksi interval servis di Bab 2.B dan efisiensi BBM di Bab 5.A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada fleet management kendaraan jalan raya: perencanaan perawatan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (mesin diesel adalah jantung semua alat berat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menindak pengemudi berdasarkan satu kejadian *harsh braking* akibat menghindari bahaya tanpa melihat pola tren bulanan.</p>
+  <p><strong>Sumber:</strong> SAE J1455 (2017); U.S. DOE AFDC Vehicle Cost Calculator Methodology.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model fleet management kendaraan jalan raya: perencanaan perawatan</h3></summary>
-
+  <summary><h3>C. Otomasi pemicu Work Order (WO) dari jarak tempuh dan peringatan dini</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun aturan otomasi yang mengubah peringatan jarak dan kode lampu indikator menjadi draf WO siap dijadwalkan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fleet management kendaraan jalan raya: perencanaan perawatan secara tepat dalam rangkaian salah tafsir yang lazim tentang fleet management kendaraan jalan raya: perencanaan perawatan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fleet management kendaraan jalan raya: perencanaan perawatan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu merancang ambang peringatan berjenjang (H-1.500 km, H-500 km, *overdue*) tanpa memicu *alert fatigue*.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang fleet management kendaraan jalan raya: perencanaan perawatan</li>
-    <li>Pokok kegagalan model fleet management kendaraan jalan raya: perencanaan perawatan pada subbab ini</li>
-    <li>Kerangka: radiator kotor memicu overheat dan konsumsi boros; dimensi hitung terkait: undercarriage menyerap porsi biaya perawatan terbesar</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Ambang peringatan 3 tingkat: kuning (rencana & *kitting*), oranye (kunci slot bengkel), merah (*overdue*/prioritas tinggi); mekanisme *deduplication* agar satu kendaraan tidak mengirim puluhan notifikasi identik.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fleet management kendaraan jalan raya: perencanaan perawatan, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Pembaca dikenalkan pada kosakata pokoknya — fleet management kendaraan jalan raya: perencanaan perawatan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang fleet management kendaraan jalan raya: perencanaan perawatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Jarak tersisa $d_{\text{rem}}$; batas *deduplication* $t_{\text{dedup}}$ (misal 24 jam per kode peringatan yang sama).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interval servis alat berat: 250, 500, 1000, 2000 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fleet management kendaraan jalan raya: perencanaan perawatan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fleet management kendaraan jalan raya: perencanaan perawatan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Terapkan saringan *alert*: kirim peringatan kuning sekali ke perencana (*planner*), oranye ke *planner* + *dispatcher*, dan merah ke *fleet manager*. Wajib tutup peringatan hanya setelah WO PM ditandatangani.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang fleet management kendaraan jalan raya: perencanaan perawatan yang memuat fleet management kendaraan jalan raya: perencanaan perawatan: diketahui dan ditanyakan ditulis lebih dulu, pakem mesin diesel adalah jantung semua alat berat diterapkan pada fleet management kendaraan jalan raya: perencanaan perawatan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fleet management kendaraan jalan raya: perencanaan perawatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fleet management kendaraan jalan raya: perencanaan perawatan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Armada 80 unit menghasilkan 15 peringatan harian rata-rata tanpa penyaringan (450/bulan). Setelah penerapan pengelompokan 24 jam dan batas tingkat urgensi, peringatan yang benar-benar memerlukan tindakan harian turun menjadi 4/hari (turun 73,3%). Latihan: Berapa penghematan waktu peninjauan notifikasi per bulan bila 1 notifikasi memerlukan 3 menit? Jawaban: $(450 - 120) \times 3 / 60 = 16{,}5$ jam/bulan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang fleet management kendaraan jalan raya: perencanaan perawatan. Ruang subbab sebelumnya ("Penerapan fleet management kendaraan jalan raya: perencanaan perawatan pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai fleet management kendaraan jalan raya: perencanaan perawatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pemrograman API *webhook* atau arsitektur *cloud messaging*.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan fleet management kendaraan jalan raya: perencanaan perawatan pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, fleet management kendaraan jalan raya: perencanaan perawatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai fleet management kendaraan jalan raya: perencanaan perawatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem pengecekan harian mencegah kerusakan berantai dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai fleet management kendaraan jalan raya: perencanaan perawatan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fleet management kendaraan jalan raya: perencanaan perawatan secara tepat dalam rangkaian salah tafsir yang lazim tentang fleet management kendaraan jalan raya: perencanaan perawatan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fleet management kendaraan jalan raya: perencanaan perawatan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai fleet management kendaraan jalan raya: perencanaan perawatan dalam salah tafsir yang lazim tentang fleet management kendaraan jalan raya: perencanaan perawatan</li>
-    <li>Kerangka: radiator kotor memicu overheat dan konsumsi boros; dimensi hitung terkait: undercarriage menyerap porsi biaya perawatan terbesar</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fleet management kendaraan jalan raya: perencanaan perawatan sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Istilah penyusunnya — fleet management kendaraan jalan raya: perencanaan perawatan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang fleet management kendaraan jalan raya: perencanaan perawatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fleet management kendaraan jalan raya: perencanaan perawatan diringkas oleh pakem kelompok berikut: pengecekan harian mencegah kerusakan berantai. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fleet management kendaraan jalan raya: perencanaan perawatan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fleet management kendaraan jalan raya: perencanaan perawatan dari awal sampai akhir: rumusan soal, penerapan pakem ketegangan track memengaruhi umur sprocket dan roller pada fleet management kendaraan jalan raya: perencanaan perawatan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fleet management kendaraan jalan raya: perencanaan perawatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fleet management kendaraan jalan raya: perencanaan perawatan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang fleet management kendaraan jalan raya: perencanaan perawatan. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model fleet management kendaraan jalan raya: perencanaan perawatan") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan fleet management kendaraan jalan raya: perencanaan perawatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model fleet management kendaraan jalan raya: perencanaan perawatan" sebagai bekal masuk; tanpa bekal itu, fleet management kendaraan jalan raya: perencanaan perawatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan fleet management kendaraan jalan raya: perencanaan perawatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem radiator kotor memicu overheat dan konsumsi boros; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fleet management kendaraan jalan raya: perencanaan perawatan sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan data operasional dengan siklus eksekusi Bab 3 dan Bab 4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada fleet management kendaraan jalan raya: perencanaan perawatan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang fleet management kendaraan jalan raya: perencanaan perawatan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pengecekan harian mencegah kerusakan berantai, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengirim semua peringatan non-kritis ke ponsel *fleet manager* secara waktu nyata sehingga pesan kritis ikut terabaikan.</p>
+  <p><strong>Sumber:</strong> SAE J1455 (2017); U.S. DOE AFDC Vehicle Cost Calculator Methodology.</p>
   </details>
-
   <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan fleet management kendaraan jalan raya: perencanaan perawatan</h3></summary>
-
+  <summary><h3>D. Validitas data telematika dan penanganan celah sinyal (data gap)</h3></summary>
+  <p><strong>Catatan:</strong> Mengatasi hilangnya sinyal GPS/seluler, pergantian modul, dan *reset odometer* agar tren jarak tetap akurat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fleet management kendaraan jalan raya: perencanaan perawatan secara tepat dalam rangkaian salah tafsir yang lazim tentang fleet management kendaraan jalan raya: perencanaan perawatan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fleet management kendaraan jalan raya: perencanaan perawatan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menerapkan rekonsiliasi *odometer* sederhana ketika data telematika terputus.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan fleet management kendaraan jalan raya: perencanaan perawatan dalam salah tafsir yang lazim tentang fleet management kendaraan jalan raya: perencanaan perawatan</li>
-    <li>Kerangka: pengecekan harian mencegah kerusakan berantai; kerangka kerja terkait: sistem hidrolik diperiksa tekanannya tiap 500 jam</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Penyebab celah data: unit berada di area tanpa sinyal, baterai utama dilepas saat perbaikan, atau modul rusak; pencatatan *manual odometer override* saat pemeriksaan bengkel.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fleet management kendaraan jalan raya: perencanaan perawatan, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Istilah penyusunnya — fleet management kendaraan jalan raya: perencanaan perawatan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang fleet management kendaraan jalan raya: perencanaan perawatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Durasi celah sinyal $\Delta t_{\text{gap}}$ (hari); rata-rata jarak harian historis $\bar{d}_d$ (km/hari).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ketegangan track memengaruhi umur sprocket dan roller. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fleet management kendaraan jalan raya: perencanaan perawatan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fleet management kendaraan jalan raya: perencanaan perawatan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Jika sinyal terputus $>48$ jam, tandai unit `DATA-OFF` dan gunakan estimasi konservatif $d_{\text{est}} = d_{\text{last}} + \bar{d}_d \cdot \Delta t_{\text{gap}}$ sementara, lalu rekonsiliasi segera saat unit masuk depot.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang fleet management kendaraan jalan raya: perencanaan perawatan yang memuat fleet management kendaraan jalan raya: perencanaan perawatan: diketahui dan ditanyakan ditulis lebih dulu, pakem interval servis alat berat: 250, 500, 1000, 2000 jam diterapkan pada fleet management kendaraan jalan raya: perencanaan perawatan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fleet management kendaraan jalan raya: perencanaan perawatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fleet management kendaraan jalan raya: perencanaan perawatan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Truk dengan rata-rata jarak harian $\bar{d}_d = 350$ km/hari terputus sinyalnya selama 3 hari dari *odometer* terakhir 14.200 km. Estimasi sementara: $d_{\text{est}} = 14.200 + (350 \times 3) = 15.250$ km. Saat sinyal pulih terbaca 15.400 km, selisihnya hanya $+150$ km ($0{,}97\%$ deviasi). Latihan: Berapa selisih absolut jika pembacaan aktual ternyata 14.900 km? Jawaban: $15.250 - 14.900 = 350$ km.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang fleet management kendaraan jalan raya: perencanaan perawatan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai fleet management kendaraan jalan raya: perencanaan perawatan") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam fleet management kendaraan jalan raya: perencanaan perawatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas perbaikan perangkat keras modem seluler atau antena kendaraan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai fleet management kendaraan jalan raya: perencanaan perawatan" sebagai bekal masuk; tanpa bekal itu, fleet management kendaraan jalan raya: perencanaan perawatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam fleet management kendaraan jalan raya: perencanaan perawatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem pengecekan harian mencegah kerusakan berantai dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjaga keandalan perhitungan *PM Compliance* di Bab 2.E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada fleet management kendaraan jalan raya: perencanaan perawatan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ketegangan track memengaruhi umur sprocket dan roller); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengasumsikan kendaraan berhenti beroperasi selama sinyal hilang sehingga jadwal PM tidak terhitung.</p>
+  <p><strong>Sumber:</strong> SAE J1455 (2017); U.S. DOE AFDC Vehicle Cost Calculator Methodology.</p>
   </details>
-
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam fleet management kendaraan jalan raya: perencanaan perawatan</h3></summary>
-
+  <summary><h3>E. Evaluasi nilai tambah (ROI) telematika untuk manajemen perawatan</h3></summary>
+  <p><strong>Catatan:</strong> Menilai kelayakan biaya langganan telematika berdasarkan penurunan biaya pemeliharaan, *idle*, dan keterlambatan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fleet management kendaraan jalan raya: perencanaan perawatan secara tepat dalam rangkaian salah tafsir yang lazim tentang fleet management kendaraan jalan raya: perencanaan perawatan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fleet management kendaraan jalan raya: perencanaan perawatan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca dapat menghitung waktu balik modal (*payback period*) langganan telematika tingkat operasional armada.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam fleet management kendaraan jalan raya: perencanaan perawatan dalam salah tafsir yang lazim tentang fleet management kendaraan jalan raya: perencanaan perawatan</li>
-    <li>Kerangka: interval servis alat berat: 250, 500, 1000, 2000 jam; dimensi hitung terkait: sistem hidrolik diperiksa tekanannya tiap 500 jam</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Biaya langganan per unit/bulan dan biaya perangkat/instalasi awal; manfaat langsung pada perawatan (penurunan *roadside breakdown*, penghematan BBM dari kontrol *idle*, pengurangan kerja administrasi *odometer*).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fleet management kendaraan jalan raya: perencanaan perawatan dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — undercarriage menyerap porsi biaya perawatan terbesar. Pembaca dikenalkan pada kosakata pokoknya — fleet management kendaraan jalan raya: perencanaan perawatan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang fleet management kendaraan jalan raya: perencanaan perawatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Biaya perangkat awal $C_{\text{hw}}$; biaya langganan bulanan $c_{\text{sub}}$; penghematan bulanan $s_m$; *payback period* $T_{\text{pb}}$ (bulan).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fleet management kendaraan jalan raya: perencanaan perawatan bertumpu pada pakem kelompok ini: sistem hidrolik diperiksa tekanannya tiap 500 jam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fleet management kendaraan jalan raya: perencanaan perawatan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung arus kas bersih bulanan $s_{\text{net}} = s_m - c_{\text{sub}}$, lalu $T_{\text{pb}} = C_{\text{hw}} / s_{\text{net}}$ (dengan syarat $s_{\text{net}} > 0$).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang fleet management kendaraan jalan raya: perencanaan perawatan diambil kasus yang memuat fleet management kendaraan jalan raya: perencanaan perawatan, lalu fleet management kendaraan jalan raya: perencanaan perawatan dikerjakan mengikuti pakem interval servis alat berat: 250, 500, 1000, 2000 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fleet management kendaraan jalan raya: perencanaan perawatan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fleet management kendaraan jalan raya: perencanaan perawatan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pemasangan modul dasar berbiaya $C_{\text{hw}} = \text{Rp } 3.600.000$/unit dengan langganan $c_{\text{sub}} = \text{Rp } 250.000$/bulan. Penghematan *idle* dan *breakdown* terukur konservatif sebesar $s_m = \text{Rp } 650.000$/bulan. Arus bersih: $s_{\text{net}} = \text{Rp } 400.000$/bulan, sehingga $T_{\text{pb}} = 3.600.000 / 400.000 = 9{,}0$ bulan. Latihan: Jika $s_m$ hanya Rp 550.000/bulan, berapa $T_{\text{pb}}$? Jawaban: $3.600.000 / (550.000 - 250.000) = 12{,}0$ bulan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang fleet management kendaraan jalan raya: perencanaan perawatan. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan fleet management kendaraan jalan raya: perencanaan perawatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas skema pembiayaan leasing perangkat atau negosiasi lisensi perangkat lunak skala korporat.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan fleet management kendaraan jalan raya: perencanaan perawatan" sebagai bekal masuk; tanpa bekal itu, fleet management kendaraan jalan raya: perencanaan perawatan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang fleet management kendaraan jalan raya: perencanaan perawatan untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar KPI armada (availability, cost/km, downtime). Armada alat berat". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang fleet management kendaraan jalan raya: perencanaan perawatan dengan pakem mesin diesel adalah jantung semua alat berat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melengkapi analisis biaya armada di Bab 11 dan Bab 12.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggabungkan klaim penghematan ideal dari brosur vendor tanpa memperhitungkan biaya langganan tahunan berulang.</p>
+  <p><strong>Sumber:</strong> SAE J1455 (2017); U.S. DOE AFDC Vehicle Cost Calculator Methodology.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 7: Pertanyaan terbuka seputar KPI armada (availability, cost/km, downtime). Armada alat berat</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Otomotif dan Mesin Alat Berat). Isi bab bergerak melalui pengertian KPI armada (availability, cost/km, downtime). Armada alat berat dan kedudukannya dalam bab ini; Mekanisme KPI armada (availability, cost/km, downtime). Armada alat berat langkah demi langkah; Bukti, data, dan contoh pendukung KPI armada (availability, cost/km, downtime). Armada alat berat; Batas keabsahan dan kegagalan model KPI armada (availability, cost/km, downtime). Armada alat berat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar KPI armada (availability, cost/km, downtime). Armada alat berat sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 7: Diagnostik DTC/OBD Tingkat Triase Armada (Rujukan Ringkas)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membatasi pembahasan diagnostik kode kerusakan (*Diagnostic Trouble Codes*/DTC) hanya pada triase keputusan operasional armada (lanjut jalan, jadwalkan ke bengkel, atau berhenti darurat), tanpa menggantikan buku diagnostik mesin.</p>
   <details>
-  <summary><h3>A. Pengertian KPI armada (availability, cost/km, downtime). Armada alat berat dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Pengertian triase DTC/OBD dalam keputusan dispatch harian</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan batas peran kode lampu indikator (*MIL/Check Engine*) untuk menentukan apakah kendaraan masih aman diberangkatkan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan KPI armada (availability, cost/km, downtime). Armada alat berat secara tepat dalam rangkaian pertanyaan terbuka seputar KPI armada (availability, cost/km, downtime). Armada alat berat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok KPI armada (availability tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu membedakan respons operasional antara lampu kuning (*amber/warning*) dan lampu merah (*red/stop engine*).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian KPI armada (availability dalam pertanyaan terbuka seputar KPI armada (availability, cost/km, downtime). Armada alat berat</li>
-    <li>Pokok cost/km pada subbab ini</li>
-    <li>Pokok downtime). Armada alat berat pada subbab ini</li>
-    <li>Kerangka: pengecekan harian mencegah kerusakan berantai; dimensi hitung terkait: ketegangan track memengaruhi umur sprocket dan roller</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Konsep ringkas DTC sebagai penunjuk awal subsistem bermasalah; tiga tingkat triase armada: informasi (*log only*), peringatan (*kembali ke bengkel dalam 1–3 hari*), dan kritis (*stop immediately*).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: KPI armada (availability, cost/km, downtime). Armada alat berat dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — interval servis alat berat: 250, 500, 1000, 2000 jam. Pembaca dikenalkan pada kosakata pokoknya — KPI armada (availability; cost/km; downtime). Armada alat berat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar KPI armada (availability, cost/km, downtime). Armada alat berat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>MIL (*Malfunction Indicator Lamp*); kode *active* (sedang terjadi) vs *inactive/historic* (tercatat sebelumnya).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada KPI armada (availability, cost/km, downtime). Armada alat berat bertumpu pada pakem kelompok ini: mesin diesel adalah jantung semua alat berat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal KPI armada (availability, cost/km, downtime). Armada alat berat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pohon keputusan triase: (1) periksa warna lampu & pesan *derate*; (2) lampu merah / suara ketukan abnormal / tekanan oli rendah = `OOS` seketika; (3) lampu kuning tanpa gejala = konfirmasi *scanner* ringan dan jadwalkan WO P2; (4) catat riwayat kode *inactive* untuk pantauan tren.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar KPI armada (availability, cost/km, downtime). Armada alat berat diambil kasus yang memuat KPI armada (availability, lalu KPI armada (availability, cost/km, downtime). Armada alat berat dikerjakan mengikuti pakem pengecekan harian mencegah kerusakan berantai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data KPI armada (availability dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga KPI armada (availability, cost/km, downtime). Armada alat berat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Dari 20 peringatan lampu indikator dalam satu bulan, 14 adalah *amber* tanpa *derate* (diizinkan menyelesaikan rute pendek menuju bengkel) dan 6 adalah *red stop* (wajib berhenti aman). Latihan: Berapa persen kejadian yang memerlukan penghentian darurat langsung? Jawaban: $(6/20) \times 100\% = 30\%$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar KPI armada (availability, cost/km, downtime). Armada alat berat. Ruang subbab berikutnya ("Mekanisme KPI armada (availability, cost/km, downtime). Armada alat berat langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas tabel pengodean heksadesimal internal ECU, pemrograman *firmware*, *remapping*, atau prosedur *troubleshooting* mendalam (milik Buku 22 Konversi Energi dan Termofluida).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, KPI armada (availability, cost/km, downtime). Armada alat berat meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar KPI armada (availability, cost/km, downtime). Armada alat berat. Ke depan, hasilnya diteruskan ke "Mekanisme KPI armada (availability, cost/km, downtime). Armada alat berat langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar KPI armada (availability, cost/km, downtime). Armada alat berat dengan pakem ketegangan track memengaruhi umur sprocket dan roller; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme KPI armada (availability, cost/km, downtime). Armada alat berat langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan KPI armada (availability, cost/km, downtime). Armada alat berat secara tepat dalam rangkaian pertanyaan terbuka seputar KPI armada (availability, cost/km, downtime). Armada alat berat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai KPI armada (availability — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme KPI armada (availability dalam pertanyaan terbuka seputar KPI armada (availability, cost/km, downtime). Armada alat berat</li>
-    <li>Pokok cost/km pada subbab ini</li>
-    <li>Pokok downtime). Armada alat berat langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: sistem hidrolik diperiksa tekanannya tiap 500 jam; kerangka kerja terkait: pengecekan harian mencegah kerusakan berantai</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti KPI armada (availability, cost/km, downtime). Armada alat berat sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: interval servis alat berat: 250, 500, 1000, 2000 jam. Pembaca dikenalkan pada kosakata pokoknya — KPI armada (availability; cost/km; downtime). Armada alat berat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar KPI armada (availability, cost/km, downtime). Armada alat berat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur KPI armada (availability, cost/km, downtime). Armada alat berat diringkas oleh pakem kelompok berikut: mesin diesel adalah jantung semua alat berat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi KPI armada (availability, cost/km, downtime). Armada alat berat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus KPI armada (availability dari awal sampai akhir: rumusan soal, penerapan pakem pengecekan harian mencegah kerusakan berantai pada KPI armada (availability, cost/km, downtime). Armada alat berat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data KPI armada (availability yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang KPI armada (availability, cost/km, downtime). Armada alat berat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar KPI armada (availability, cost/km, downtime). Armada alat berat. Ruang subbab sebelumnya ("Pengertian KPI armada (availability, cost/km, downtime). Armada alat berat dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung KPI armada (availability, cost/km, downtime). Armada alat berat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian KPI armada (availability, cost/km, downtime). Armada alat berat dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, KPI armada (availability, cost/km, downtime). Armada alat berat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung KPI armada (availability, cost/km, downtime). Armada alat berat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem ketegangan track memengaruhi umur sprocket dan roller; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil KPI armada (availability, cost/km, downtime). Armada alat berat sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan informasi telematika Bab 6 dengan keputusan *dispatch* Bab 4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada KPI armada (availability, cost/km, downtime). Armada alat berat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar KPI armada (availability, cost/km, downtime). Armada alat berat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem mesin diesel adalah jantung semua alat berat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menghapus (*clear*) kode kerusakan agar lampu mati di dasbor tanpa memperbaiki akar penyebab masalah.</p>
+  <p><strong>Sumber:</strong> SAE J1455 (2017); ISO 55001:2014; rujukan diagnostik lanjutan: Buku 22 (Konversi Energi dan Termofluida).</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung KPI armada (availability, cost/km, downtime). Armada alat berat</h3></summary>
-
+  <summary><h3>B. Prioritas triase berdasarkan dampak keselamatan dan risiko kerusakan berlanjut</h3></summary>
+  <p><strong>Catatan:</strong> Mengelompokkan gejala dan kode kategori utama berdasarkan potensi kerusakan katastropik mesin atau rem.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan KPI armada (availability, cost/km, downtime). Armada alat berat secara tepat dalam rangkaian pertanyaan terbuka seputar KPI armada (availability, cost/km, downtime). Armada alat berat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok KPI armada (availability tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca dapat memprioritaskan antrean inspeksi bengkel berdasarkan tingkat risiko kegagalan sistem kendaraan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pertanyaan terbuka seputar KPI armada (availability, cost/km, downtime). Armada alat berat</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung KPI armada (availability pada subbab ini</li>
-    <li>Kerangka: sistem hidrolik diperiksa tekanannya tiap 500 jam; dimensi hitung terkait: interval servis alat berat: 250, 500, 1000, 2000 jam</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Kategori risiko tinggi (ABS/rem, tekanan oli, suhu *coolant* tinggi, tegangan pengisian rendah); kategori risiko sedang (sensor emisi/DPF/*check engine* ringan); kategori rendah (lampu kabin, sensor pintu).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah KPI armada (availability, cost/km, downtime). Armada alat berat, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: mesin diesel adalah jantung semua alat berat. Unsur istilah yang menyusunnya (KPI armada (availability; cost/km; downtime). Armada alat berat) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar KPI armada (availability, cost/km, downtime). Armada alat berat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Skor prioritas $S_p = \text{Dampak Keselamatan} \times \text{Urgensi Waktu}$; klasifikasi WO P1–P4.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interval servis alat berat: 250, 500, 1000, 2000 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks KPI armada (availability, cost/km, downtime). Armada alat berat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada KPI armada (availability, cost/km, downtime). Armada alat berat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Berikan bobot 1–3 untuk dampak keselamatan dan 1–3 untuk risiko kerusakan berlanjut. Skor 9 atau 6 dengan faktor keselamatan $\ge 2$ langsung naik ke P1 (`OOS`).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar KPI armada (availability, cost/km, downtime). Armada alat berat yang memuat KPI armada (availability: diketahui dan ditanyakan ditulis lebih dulu, pakem ketegangan track memengaruhi umur sprocket dan roller diterapkan pada KPI armada (availability, cost/km, downtime). Armada alat berat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada KPI armada (availability diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada KPI armada (availability, cost/km, downtime). Armada alat berat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Indikasi gangguan tekanan oli memiliki skor dampak keselamatan 2 dan kerusakan mesin 3 ($S_p = 6$, P1). Gangguan sensor suhu udara luar memiliki skor $1 \times 1 = 1$ (P4, ditangani saat PM berikutnya). Latihan: Jika ada 3 antrean unit masuk bengkel dengan skor $S_p = 2, 9, 4$, urutkan prioritas pengerjaannya. Jawaban: 9 (P1), lalu 4, lalu 2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar KPI armada (availability, cost/km, downtime). Armada alat berat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme KPI armada (availability, cost/km, downtime). Armada alat berat langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model KPI armada (availability, cost/km, downtime). Armada alat berat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas prosedur perbaikan internal modul ABS atau sistem *aftertreatment* SCR/DPF (milik Buku 22).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme KPI armada (availability, cost/km, downtime). Armada alat berat langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, KPI armada (availability, cost/km, downtime). Armada alat berat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model KPI armada (availability, cost/km, downtime). Armada alat berat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem pengecekan harian mencegah kerusakan berantai dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model KPI armada (availability, cost/km, downtime). Armada alat berat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan KPI armada (availability, cost/km, downtime). Armada alat berat secara tepat dalam rangkaian pertanyaan terbuka seputar KPI armada (availability, cost/km, downtime). Armada alat berat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil KPI armada (availability dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pertanyaan terbuka seputar KPI armada (availability, cost/km, downtime). Armada alat berat</li>
-    <li>Pokok kegagalan model KPI armada (availability pada subbab ini</li>
-    <li>Pokok cost/km pada subbab ini</li>
-    <li>Kerangka: pengecekan harian mencegah kerusakan berantai; dimensi hitung terkait: sistem hidrolik diperiksa tekanannya tiap 500 jam</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah KPI armada (availability, cost/km, downtime). Armada alat berat, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: interval servis alat berat: 250, 500, 1000, 2000 jam. Unsur istilah yang menyusunnya (KPI armada (availability; cost/km; downtime). Armada alat berat) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar KPI armada (availability, cost/km, downtime). Armada alat berat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mesin diesel adalah jantung semua alat berat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks KPI armada (availability, cost/km, downtime). Armada alat berat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada KPI armada (availability, cost/km, downtime). Armada alat berat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar KPI armada (availability, cost/km, downtime). Armada alat berat yang memuat KPI armada (availability: diketahui dan ditanyakan ditulis lebih dulu, pakem sistem hidrolik diperiksa tekanannya tiap 500 jam diterapkan pada KPI armada (availability, cost/km, downtime). Armada alat berat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada KPI armada (availability diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada KPI armada (availability, cost/km, downtime). Armada alat berat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar KPI armada (availability, cost/km, downtime). Armada alat berat. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung KPI armada (availability, cost/km, downtime). Armada alat berat") dan subbab berikutnya ("Pertanyaan terbuka terkait KPI armada (availability, cost/km, downtime). Armada alat berat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung KPI armada (availability, cost/km, downtime). Armada alat berat" sebagai bekal masuk; tanpa bekal itu, KPI armada (availability, cost/km, downtime). Armada alat berat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait KPI armada (availability, cost/km, downtime). Armada alat berat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem radiator kotor memicu overheat dan konsumsi boros dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait KPI armada (availability, cost/km, downtime). Armada alat berat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan KPI armada (availability, cost/km, downtime). Armada alat berat secara tepat dalam rangkaian pertanyaan terbuka seputar KPI armada (availability, cost/km, downtime). Armada alat berat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok KPI armada (availability tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait KPI armada (availability dalam pertanyaan terbuka seputar KPI armada (availability, cost/km, downtime). Armada alat berat</li>
-    <li>Pokok cost/km pada subbab ini</li>
-    <li>Pokok downtime). Armada alat berat pada subbab ini</li>
-    <li>Kerangka: pengecekan harian mencegah kerusakan berantai; dimensi hitung terkait: undercarriage menyerap porsi biaya perawatan terbesar</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: KPI armada (availability, cost/km, downtime). Armada alat berat dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — interval servis alat berat: 250, 500, 1000, 2000 jam. Unsur istilah yang menyusunnya (KPI armada (availability; cost/km; downtime). Armada alat berat) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar KPI armada (availability, cost/km, downtime). Armada alat berat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada KPI armada (availability, cost/km, downtime). Armada alat berat bertumpu pada pakem kelompok ini: mesin diesel adalah jantung semua alat berat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal KPI armada (availability, cost/km, downtime). Armada alat berat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar KPI armada (availability, cost/km, downtime). Armada alat berat diambil kasus yang memuat KPI armada (availability, lalu KPI armada (availability, cost/km, downtime). Armada alat berat dikerjakan mengikuti pakem radiator kotor memicu overheat dan konsumsi boros sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data KPI armada (availability dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga KPI armada (availability, cost/km, downtime). Armada alat berat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar KPI armada (availability, cost/km, downtime). Armada alat berat. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model KPI armada (availability, cost/km, downtime). Armada alat berat") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan KPI armada (availability, cost/km, downtime). Armada alat berat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model KPI armada (availability, cost/km, downtime). Armada alat berat" sebagai bekal masuk; tanpa bekal itu, KPI armada (availability, cost/km, downtime). Armada alat berat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan KPI armada (availability, cost/km, downtime). Armada alat berat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar KPI armada (availability, cost/km, downtime). Armada alat berat dengan pakem pengecekan harian mencegah kerusakan berantai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan KPI armada (availability, cost/km, downtime). Armada alat berat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan KPI armada (availability, cost/km, downtime). Armada alat berat secara tepat dalam rangkaian pertanyaan terbuka seputar KPI armada (availability, cost/km, downtime). Armada alat berat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok KPI armada (availability tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan KPI armada (availability dalam pertanyaan terbuka seputar KPI armada (availability, cost/km, downtime). Armada alat berat</li>
-    <li>Pokok cost/km pada subbab ini</li>
-    <li>Pokok downtime). Armada alat berat pada subbab ini</li>
-    <li>Kerangka: radiator kotor memicu overheat dan konsumsi boros; dimensi hitung terkait: undercarriage menyerap porsi biaya perawatan terbesar</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah KPI armada (availability, cost/km, downtime). Armada alat berat, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: mesin diesel adalah jantung semua alat berat. Pembaca dikenalkan pada kosakata pokoknya — KPI armada (availability; cost/km; downtime). Armada alat berat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar KPI armada (availability, cost/km, downtime). Armada alat berat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interval servis alat berat: 250, 500, 1000, 2000 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks KPI armada (availability, cost/km, downtime). Armada alat berat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada KPI armada (availability, cost/km, downtime). Armada alat berat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar KPI armada (availability, cost/km, downtime). Armada alat berat yang memuat KPI armada (availability: diketahui dan ditanyakan ditulis lebih dulu, pakem undercarriage menyerap porsi biaya perawatan terbesar diterapkan pada KPI armada (availability, cost/km, downtime). Armada alat berat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada KPI armada (availability diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada KPI armada (availability, cost/km, downtime). Armada alat berat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar KPI armada (availability, cost/km, downtime). Armada alat berat. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait KPI armada (availability, cost/km, downtime). Armada alat berat") dan subbab berikutnya ("Sintesis sementara mengenai KPI armada (availability, cost/km, downtime). Armada alat berat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait KPI armada (availability, cost/km, downtime). Armada alat berat" sebagai bekal masuk; tanpa bekal itu, KPI armada (availability, cost/km, downtime). Armada alat berat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai KPI armada (availability, cost/km, downtime). Armada alat berat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem radiator kotor memicu overheat dan konsumsi boros dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menyelaraskan triase gangguan dengan prioritas *backlog* Bab 3.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada KPI armada (availability, cost/km, downtime). Armada alat berat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (interval servis alat berat: 250, 500, 1000, 2000 jam); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menjadwalkan perbaikan berdasarkan urutan kedatangan unit (*FIFO*) sehingga unit P1 keselamatan menunggu di belakang perbaikan kosmetik.</p>
+  <p><strong>Sumber:</strong> SAE J1455 (2017); ISO 55001:2014; rujukan diagnostik lanjutan: Buku 22 (Konversi Energi dan Termofluida).</p>
   </details>
-
   <details>
-  <summary><h3>G. Sintesis sementara mengenai KPI armada (availability, cost/km, downtime). Armada alat berat</h3></summary>
-
+  <summary><h3>C. Pencatatan kode berulang (*repeat codes*) sebagai indikator perbaikan tidak tuntas</h3></summary>
+  <p><strong>Catatan:</strong> Melacak kemunculan ulang kode peringatan yang sama pada unit yang sama dalam waktu singkat setelah WO ditutup.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan KPI armada (availability, cost/km, downtime). Armada alat berat secara tepat dalam rangkaian pertanyaan terbuka seputar KPI armada (availability, cost/km, downtime). Armada alat berat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok KPI armada (availability tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung *repeat repair rate* armada untuk mengevaluasi mutu pengerjaan bengkel.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai KPI armada (availability dalam pertanyaan terbuka seputar KPI armada (availability, cost/km, downtime). Armada alat berat</li>
-    <li>Pokok cost/km pada subbab ini</li>
-    <li>Pokok downtime). Armada alat berat pada subbab ini</li>
-    <li>Kerangka: undercarriage menyerap porsi biaya perawatan terbesar; dimensi hitung terkait: ketegangan track memengaruhi umur sprocket dan roller</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Definisi perbaikan ulang (*comeback*): kerusakan atau kode peringatan identik muncul kembali dalam 30 hari atau 5.000 km setelah servis; pemisahan *comeback* akibat kesalahan diagnosis dari cacat suku cadang baru.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti KPI armada (availability, cost/km, downtime). Armada alat berat sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: interval servis alat berat: 250, 500, 1000, 2000 jam. Unsur istilah yang menyusunnya (KPI armada (availability; cost/km; downtime). Armada alat berat) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar KPI armada (availability, cost/km, downtime). Armada alat berat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Jumlah *comeback* $N_{\text{cb}}$; total WO perbaikan selesai $N_{\text{WO}}$; *repeat repair rate* $R_{\text{cb}}$ (%).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur KPI armada (availability, cost/km, downtime). Armada alat berat diringkas oleh pakem kelompok berikut: mesin diesel adalah jantung semua alat berat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi KPI armada (availability, cost/km, downtime). Armada alat berat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Hitung $R_{\text{cb}} = \frac{N_{\text{cb}}}{N_{\text{WO}}} \times 100\%$. Target praktik baik armada berada di bawah $3\%$; angka $>5\%$ mewajibkan tinjauan proses diagnosis bersama *lead mechanic*.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus KPI armada (availability dari awal sampai akhir: rumusan soal, penerapan pakem undercarriage menyerap porsi biaya perawatan terbesar pada KPI armada (availability, cost/km, downtime). Armada alat berat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data KPI armada (availability yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang KPI armada (availability, cost/km, downtime). Armada alat berat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Bengkel menutup $N_{\text{WO}} = 150$ WO korektif dalam satu bulan, dan 6 unit kembali dengan keluhan serta kode sistem yang sama dalam waktu <30 hari. Maka $R_{\text{cb}} = (6/150) \times 100\% = 4{,}0\%$. Latihan: Berapa batas maksimum *comeback* yang masih diperbolehkan bila targetnya $R_{\text{cb}} \le 2{,}0\%$ pada 150 WO? Jawaban: $0{,}02 \times 150 = 3$ kejadian.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar KPI armada (availability, cost/km, downtime). Armada alat berat. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan KPI armada (availability, cost/km, downtime). Armada alat berat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teknik *oscilloscope* untuk menguji kebisingan sinyal sensor.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan KPI armada (availability, cost/km, downtime). Armada alat berat" sebagai bekal masuk; tanpa bekal itu, KPI armada (availability, cost/km, downtime). Armada alat berat kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar KPI armada (availability, cost/km, downtime). Armada alat berat untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang fleet management kendaraan jalan raya: perencanaan perawatan". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem ketegangan track memengaruhi umur sprocket dan roller; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil KPI armada (availability, cost/km, downtime). Armada alat berat sebagai bahan mentahnya.</p>
-
+  <p>Berhubungan erat dengan mutu bengkel dan analisis akar masalah pada Bab 15.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membuka WO baru untuk keluhan berulang tanpa menautkannya ke WO sebelumnya sehingga tingkat *comeback* tampak nol.</p>
+  <p><strong>Sumber:</strong> SAE J1455 (2017); ISO 55001:2014; rujukan diagnostik lanjutan: Buku 22 (Konversi Energi dan Termofluida).</p>
   </details>
-
+  <details>
+  <summary><h3>D. Batas kewenangan bengkel internal vs bengkel spesialis / agen pemegang merek (APM)</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan titik serah ketika gejala elektronik kendaraan melampaui kapabilitas alat diagnosis bengkel armada.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat membuat aturan eskalasi objektif agar mekanik internal tidak membuang waktu berhari-hari pada kasus elektronik rumit.</p>
+  <h4>Poin bahasan</h4>
+  <p>Aturan batas jam diagnosis internal (misal maksimal 2–4 jam); jenis pekerjaan wajib eskalasi (kalibrasi ECU, pembaruan perangkat lunak resmi OEM, garansi mesin); dokumentasi kode *snapshot* sebelum unit dikirim keluar.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Batas jam diagnosis $t_{\text{diag,max}}$; biaya jam mekanik internal vs tarif paket diagnosis spesialis.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika akar masalah belum teridentifikasi setelah $t_{\text{diag,max}}$ jam atau memerlukan alat *proprietary* OEM, terbitkan rujukan eskalasi ke spesialis/APM beserta cetakan daftar kode aktif dan riwayat perbaikan terakhir.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah truk modern mengalami *derate* daya akibat gangguan komunikasi antar-modul. Setelah 3 jam diagnosis awal tanpa hasil konklusif, unit dieskalasi ke bengkel APM (biaya *scan* Rp 1.500.000) dan selesai dalam 1 hari, dibandingkan menahan unit 4 hari di bengkel sendiri. Latihan: Jika tarif internal Rp 250.000/jam dan biaya berhenti Rp 1.000.000/hari, berapa nilai kerugian total bila menunda eskalasi selama 2 hari (8 jam kerja)? Jawaban: $(8 \times 250.000) + (2 \times 1.000.000) = \text{Rp } 4.000.000$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas teknik *reverse engineering* protokol jaringan kendaraan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Selaras dengan keputusan *in-house* vs *outsource* di Bab 3.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghabiskan waktu berminggu-minggu mengganti sensor satu per satu (*parts cannon*) tanpa alat diagnosis resmi.</p>
+  <p><strong>Sumber:</strong> SAE J1455 (2017); ISO 55001:2014; rujukan diagnostik lanjutan: Buku 22 (Konversi Energi dan Termofluida).</p>
+  </details>
+  <details>
+  <summary><h3>E. Pemanfaatan ringkasan riwayat kode dalam evaluasi pembelian unit baru</h3></summary>
+  <p><strong>Catatan:</strong> Mengagregasi tren gangguan elektronik antar-merek dan tahun pembuatan armada untuk masukan spesifikasi pengadaan berikutnya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membandingkan tingkat keandalan subsistem elektronik antar-kelompok model armada secara adil.</p>
+  <h4>Poin bahasan</h4>
+  <p>Normalisasi frekuensi peringatan per 100.000 km; pengelompokan per model/tahun produksi; integrasi temuan dengan keputusan *replacement* dan *vendor selection*.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Indeks kejadian kode per 100.000 km $I_k = \frac{N_k}{D_{\text{tot}} / 100.000}$, dengan $D_{\text{tot}}$ total jarak tempuh kelompok model (km).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan nilai $I_k$ hanya untuk kelompok kendaraan pada rentang umur dan rute serupa agar tidak bias terhadap armada tua.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Model X (total 1.500.000 km) mencatat 30 kejadian peringatan sensor emisi, sehingga $I_k = 30 / 15 = 2{,}0$ kejadian/100.000 km. Model Y (total 800.000 km) mencatat 24 kejadian, sehingga $I_k = 24 / 8 = 3{,}0$ kejadian/100.000 km. Model Y 50% lebih sering mengalami peringatan dibandingkan Model X. Latihan: Berapa $I_k$ bila Model Z menempuh 2.000.000 km dengan 25 kejadian? Jawaban: $25 / 20 = 1{,}25$ kejadian/100.000 km.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas pengujian homologasi kendaraan baru di balai uji pemerintah.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi masukan data historis untuk Bab 16 (penggantian unit).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menilai keandalan berdasarkan jumlah total kejadian mentah tanpa menormalisasi terhadap total jarak tempuh masing-masing merek.</p>
+  <p><strong>Sumber:</strong> SAE J1455 (2017); ISO 55001:2014; rujukan diagnostik lanjutan: Buku 22 (Konversi Energi dan Termofluida).</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 8: Batas keabsahan uraian tentang fleet management kendaraan jalan raya: perencanaan perawatan</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Otomotif dan Mesin Alat Berat). Isi bab bergerak melalui pengertian fleet management kendaraan jalan raya: perencanaan perawatan dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar fleet management kendaraan jalan raya: perencanaan perawatan; Pertanyaan terbuka terkait fleet management kendaraan jalan raya: perencanaan perawatan; Sejarah singkat pemahaman tentang fleet management kendaraan jalan raya: perencanaan perawatan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang fleet management kendaraan jalan raya: perencanaan perawatan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 8: Sistem Rem, Kemudi, Suspensi, dan Kelaikan Jalan (Aspek Perawatan)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memfokuskan program inspeksi dan perawatan berkala pada subsistem keselamatan kritis kendaraan jalan raya sesuai kaidah inspeksi tahunan dan regulasi jalan raya.</p>
   <details>
-  <summary><h3>A. Pengertian fleet management kendaraan jalan raya: perencanaan perawatan dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Inspeksi dan perawatan berkala sistem rem angin (*air brake*) dan hidrolik</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga jarak henti dan stabilitas pengereman melalui uji kebocoran udara, pengukuran tebal kampas, dan penyetelan celah.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fleet management kendaraan jalan raya: perencanaan perawatan secara tepat dalam rangkaian batas keabsahan uraian tentang fleet management kendaraan jalan raya: perencanaan perawatan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fleet management kendaraan jalan raya: perencanaan perawatan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menerapkan checklist kuantitatif uji sistem rem angin dan mengidentifikasi kondisi wajib tahan operasi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian fleet management kendaraan jalan raya: perencanaan perawatan dalam batas keabsahan uraian tentang fleet management kendaraan jalan raya: perencanaan perawatan</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: undercarriage menyerap porsi biaya perawatan terbesar; dimensi hitung terkait: mesin diesel adalah jantung semua alat berat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Uji laju penurunan tekanan udara (*applied air loss rate*), pengurasan uap air tangki udara harian, pemeriksaan *slack adjuster* otomatis, dan batas keausan ketebalan kampas rem serta piringan/tromol.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fleet management kendaraan jalan raya: perencanaan perawatan, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Istilah penyusunnya — fleet management kendaraan jalan raya: perencanaan perawatan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang fleet management kendaraan jalan raya: perencanaan perawatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Penurunan tekanan udara maksimum (uji 1 menit setelah tekanan stabil pada sistem rem angin kendaraan tunggal/gandeng); tebal minimum kampas rem $t_{\text{min}}$ (tipikal 6,4 mm / 1/4 inci untuk sepatu rem drum berat atau sesuai OEM).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sistem hidrolik diperiksa tekanannya tiap 500 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fleet management kendaraan jalan raya: perencanaan perawatan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fleet management kendaraan jalan raya: perencanaan perawatan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Lakukan uji kebocoran statis: (1) bangun tekanan penuh; (2) matikan mesin & tahan pedal rem; (3) catat penurunan psi per menit (rujukan praktis FMCSA/CDL: maks 3 psi/menit unit tunggal, maks 4 psi/menit kombinasi); (4) tolak rilis unit bila melampaui batas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang fleet management kendaraan jalan raya: perencanaan perawatan yang memuat fleet management kendaraan jalan raya: perencanaan perawatan: diketahui dan ditanyakan ditulis lebih dulu, pakem ketegangan track memengaruhi umur sprocket dan roller diterapkan pada fleet management kendaraan jalan raya: perencanaan perawatan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fleet management kendaraan jalan raya: perencanaan perawatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fleet management kendaraan jalan raya: perencanaan perawatan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pada uji rem angin truk tunggal selama 1 menit, tekanan turun dari 110 psi ke 105 psi ($\Delta P = 5$ psi/menit). Karena melampaui batas 3 psi/menit, unit langsung ditahan `OOS` untuk perbaikan kebocoran katup/selang. Latihan: Bila kampas rem baru setebal 18 mm dan batas ganti $t_{\text{min}} = 6$ mm mengalami keausan rata-rata 0,25 mm per 1.000 km, berapa estimasi umur pakai kampas? Jawaban: $(18 - 6) / 0{,}25 = 48$ ribu km.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang fleet management kendaraan jalan raya: perencanaan perawatan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar fleet management kendaraan jalan raya: perencanaan perawatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas kalkulasi desain termodinamika perpindahan panas tromol rem atau perancangan katup ABS.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, fleet management kendaraan jalan raya: perencanaan perawatan meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang fleet management kendaraan jalan raya: perencanaan perawatan. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar fleet management kendaraan jalan raya: perencanaan perawatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem interval servis alat berat: 250, 500, 1000, 2000 jam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar fleet management kendaraan jalan raya: perencanaan perawatan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fleet management kendaraan jalan raya: perencanaan perawatan secara tepat dalam rangkaian batas keabsahan uraian tentang fleet management kendaraan jalan raya: perencanaan perawatan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fleet management kendaraan jalan raya: perencanaan perawatan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam batas keabsahan uraian tentang fleet management kendaraan jalan raya: perencanaan perawatan</li>
-    <li>Pokok hubungan dasar fleet management kendaraan jalan raya: perencanaan perawatan pada subbab ini</li>
-    <li>Kerangka: undercarriage menyerap porsi biaya perawatan terbesar; kerangka kerja terkait: pengecekan harian mencegah kerusakan berantai</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fleet management kendaraan jalan raya: perencanaan perawatan sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Istilah penyusunnya — fleet management kendaraan jalan raya: perencanaan perawatan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang fleet management kendaraan jalan raya: perencanaan perawatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fleet management kendaraan jalan raya: perencanaan perawatan diringkas oleh pakem kelompok berikut: ketegangan track memengaruhi umur sprocket dan roller. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fleet management kendaraan jalan raya: perencanaan perawatan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fleet management kendaraan jalan raya: perencanaan perawatan dari awal sampai akhir: rumusan soal, penerapan pakem pengecekan harian mencegah kerusakan berantai pada fleet management kendaraan jalan raya: perencanaan perawatan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fleet management kendaraan jalan raya: perencanaan perawatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fleet management kendaraan jalan raya: perencanaan perawatan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang fleet management kendaraan jalan raya: perencanaan perawatan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian fleet management kendaraan jalan raya: perencanaan perawatan dan kedudukannya dalam bab ini") dan subbab berikutnya ("Pertanyaan terbuka terkait fleet management kendaraan jalan raya: perencanaan perawatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian fleet management kendaraan jalan raya: perencanaan perawatan dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, fleet management kendaraan jalan raya: perencanaan perawatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait fleet management kendaraan jalan raya: perencanaan perawatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem sistem hidrolik diperiksa tekanannya tiap 500 jam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fleet management kendaraan jalan raya: perencanaan perawatan sebagai bahan mentahnya.</p>
-
+  <p>Terhubung dengan Bab 10 (inspeksi tahunan) dan Bab 1 (kewenangan *stop-work*).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada fleet management kendaraan jalan raya: perencanaan perawatan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang fleet management kendaraan jalan raya: perencanaan perawatan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ketegangan track memengaruhi umur sprocket dan roller, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menyetel manual *automatic slack adjuster* yang sudah aus alih-alih menggantinya sehingga celah rem kembali melebar di jalan.</p>
+  <p><strong>Sumber:</strong> FMCSA 49 CFR Part 396 (§396.3, §396.11, §396.17); UU No. 22/2009 tentang LLAJ.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait fleet management kendaraan jalan raya: perencanaan perawatan</h3></summary>
-
+  <summary><h3>B. Pemeriksaan sistem kemudi, kelonggaran sendi (*play*), dan kesejajaran roda</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah getaran kemudi, keausan ban tidak merata, dan risiko kehilangan kendali di kecepatan tinggi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fleet management kendaraan jalan raya: perencanaan perawatan secara tepat dalam rangkaian batas keabsahan uraian tentang fleet management kendaraan jalan raya: perencanaan perawatan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fleet management kendaraan jalan raya: perencanaan perawatan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menerapkan toleransi gerak bebas kemudi (*steering lash*) dan jadwal inspeksi *wheel alignment*.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait fleet management kendaraan jalan raya: perencanaan perawatan dalam batas keabsahan uraian tentang fleet management kendaraan jalan raya: perencanaan perawatan</li>
-    <li>Kerangka: radiator kotor memicu overheat dan konsumsi boros; kerangka kerja terkait: interval servis alat berat: 250, 500, 1000, 2000 jam</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Pengukuran gerak bebas lingkar kemudi sesuai diameter roda kemudi; pemeriksaan *tie-rod end*, *kingpin*, *ball joint*, dan selang *power steering*; jadwal *alignment* pasca-penggantian suspensi atau setiap muncul keausan bahu ban.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fleet management kendaraan jalan raya: perencanaan perawatan dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — undercarriage menyerap porsi biaya perawatan terbesar. Istilah penyusunnya — fleet management kendaraan jalan raya: perencanaan perawatan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang fleet management kendaraan jalan raya: perencanaan perawatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Gerak bebas kemudi $\Delta L$ (mm); sudut *toe*, *camber*, dan *caster* (dalam derajat atau mm).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fleet management kendaraan jalan raya: perencanaan perawatan bertumpu pada pakem kelompok ini: sistem hidrolik diperiksa tekanannya tiap 500 jam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fleet management kendaraan jalan raya: perencanaan perawatan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Periksa kelonggaran visual dan torsi pada sambungan kemudi setiap PM-B; lakukan *alignment* bila terjadi deviasi keausan tapak $>1{,}5$ mm antara sisi dalam dan luar ban.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang fleet management kendaraan jalan raya: perencanaan perawatan diambil kasus yang memuat fleet management kendaraan jalan raya: perencanaan perawatan, lalu fleet management kendaraan jalan raya: perencanaan perawatan dikerjakan mengikuti pakem radiator kotor memicu overheat dan konsumsi boros sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fleet management kendaraan jalan raya: perencanaan perawatan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fleet management kendaraan jalan raya: perencanaan perawatan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Sebuah truk memiliki keausan ban kemudi 3 mm lebih cepat di sisi dalam dibanding sisi luar pada jarak 25.000 km. Inspeksi menunjukkan *toe-out* berlebih; koreksi *alignment* (Rp 450.000) menyelamatkan dua ban kemudi senilai Rp 9.000.000 dari penggantian dini. Latihan: Jika koreksi memperpanjang umur ban depan dari 50.000 km menjadi 80.000 km, berapa persen kenaikan umur pakai? Jawaban: $(80.000 - 50.000)/50.000 \times 100\% = 60\%$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang fleet management kendaraan jalan raya: perencanaan perawatan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar fleet management kendaraan jalan raya: perencanaan perawatan") dan subbab berikutnya ("Sejarah singkat pemahaman tentang fleet management kendaraan jalan raya: perencanaan perawatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas dinamika stabilitas lateral kendaraan (milik Buku 74–76).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar fleet management kendaraan jalan raya: perencanaan perawatan" sebagai bekal masuk; tanpa bekal itu, fleet management kendaraan jalan raya: perencanaan perawatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang fleet management kendaraan jalan raya: perencanaan perawatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang fleet management kendaraan jalan raya: perencanaan perawatan dengan pakem ketegangan track memengaruhi umur sprocket dan roller; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang fleet management kendaraan jalan raya: perencanaan perawatan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fleet management kendaraan jalan raya: perencanaan perawatan secara tepat dalam rangkaian batas keabsahan uraian tentang fleet management kendaraan jalan raya: perencanaan perawatan. Pada akhir subbab, pembaca sanggup membedakan fleet management kendaraan jalan raya: perencanaan perawatan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang fleet management kendaraan jalan raya: perencanaan perawatan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang fleet management kendaraan jalan raya: perencanaan perawatan dalam batas keabsahan uraian tentang fleet management kendaraan jalan raya: perencanaan perawatan</li>
-    <li>Kerangka: pengecekan harian mencegah kerusakan berantai; dimensi hitung terkait: ketegangan track memengaruhi umur sprocket dan roller</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fleet management kendaraan jalan raya: perencanaan perawatan, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Unsur istilah yang menyusunnya (fleet management kendaraan jalan raya: perencanaan perawatan) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang fleet management kendaraan jalan raya: perencanaan perawatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: radiator kotor memicu overheat dan konsumsi boros. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fleet management kendaraan jalan raya: perencanaan perawatan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fleet management kendaraan jalan raya: perencanaan perawatan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang fleet management kendaraan jalan raya: perencanaan perawatan yang memuat fleet management kendaraan jalan raya: perencanaan perawatan: diketahui dan ditanyakan ditulis lebih dulu, pakem sistem hidrolik diperiksa tekanannya tiap 500 jam diterapkan pada fleet management kendaraan jalan raya: perencanaan perawatan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fleet management kendaraan jalan raya: perencanaan perawatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fleet management kendaraan jalan raya: perencanaan perawatan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang fleet management kendaraan jalan raya: perencanaan perawatan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait fleet management kendaraan jalan raya: perencanaan perawatan") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan fleet management kendaraan jalan raya: perencanaan perawatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait fleet management kendaraan jalan raya: perencanaan perawatan" sebagai bekal masuk; tanpa bekal itu, fleet management kendaraan jalan raya: perencanaan perawatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan fleet management kendaraan jalan raya: perencanaan perawatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem mesin diesel adalah jantung semua alat berat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan fleet management kendaraan jalan raya: perencanaan perawatan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fleet management kendaraan jalan raya: perencanaan perawatan secara tepat dalam rangkaian batas keabsahan uraian tentang fleet management kendaraan jalan raya: perencanaan perawatan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fleet management kendaraan jalan raya: perencanaan perawatan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan fleet management kendaraan jalan raya: perencanaan perawatan dalam batas keabsahan uraian tentang fleet management kendaraan jalan raya: perencanaan perawatan</li>
-    <li>Kerangka: undercarriage menyerap porsi biaya perawatan terbesar; kerangka kerja terkait: radiator kotor memicu overheat dan konsumsi boros</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fleet management kendaraan jalan raya: perencanaan perawatan sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Pembaca dikenalkan pada kosakata pokoknya — fleet management kendaraan jalan raya: perencanaan perawatan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang fleet management kendaraan jalan raya: perencanaan perawatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fleet management kendaraan jalan raya: perencanaan perawatan diringkas oleh pakem kelompok berikut: radiator kotor memicu overheat dan konsumsi boros. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fleet management kendaraan jalan raya: perencanaan perawatan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fleet management kendaraan jalan raya: perencanaan perawatan dari awal sampai akhir: rumusan soal, penerapan pakem mesin diesel adalah jantung semua alat berat pada fleet management kendaraan jalan raya: perencanaan perawatan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fleet management kendaraan jalan raya: perencanaan perawatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fleet management kendaraan jalan raya: perencanaan perawatan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang fleet management kendaraan jalan raya: perencanaan perawatan. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang fleet management kendaraan jalan raya: perencanaan perawatan") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam fleet management kendaraan jalan raya: perencanaan perawatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang fleet management kendaraan jalan raya: perencanaan perawatan" sebagai bekal masuk; tanpa bekal itu, fleet management kendaraan jalan raya: perencanaan perawatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam fleet management kendaraan jalan raya: perencanaan perawatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem sistem hidrolik diperiksa tekanannya tiap 500 jam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fleet management kendaraan jalan raya: perencanaan perawatan sebagai bahan mentahnya.</p>
-
+  <p>Berinteraksi langsung dengan manajemen ban pada Bab 5.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada fleet management kendaraan jalan raya: perencanaan perawatan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang fleet management kendaraan jalan raya: perencanaan perawatan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem radiator kotor memicu overheat dan konsumsi boros, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Melakukan *alignment* roda tanpa terlebih dahulu mengganti *tie-rod end* atau *kingpin* yang sudah kocak.</p>
+  <p><strong>Sumber:</strong> FMCSA 49 CFR Part 396 (§396.3, §396.11, §396.17); UU No. 22/2009 tentang LLAJ.</p>
   </details>
-
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam fleet management kendaraan jalan raya: perencanaan perawatan</h3></summary>
-
+  <summary><h3>C. Perawatan pegas daun, suspensi udara, dan peredam kejut</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan distribusi beban sumbu tetap simetris dan menjaga keawetan ban serta kenyamanan muatan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fleet management kendaraan jalan raya: perencanaan perawatan secara tepat dalam rangkaian batas keabsahan uraian tentang fleet management kendaraan jalan raya: perencanaan perawatan. Pada akhir subbab, pembaca sanggup membedakan fleet management kendaraan jalan raya: perencanaan perawatan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang fleet management kendaraan jalan raya: perencanaan perawatan.</p>
-
+  <p>Pembaca dapat mengenali tanda kelelahan suspensi dan menetapkan kriteria penggantian berpasangan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam fleet management kendaraan jalan raya: perencanaan perawatan dalam batas keabsahan uraian tentang fleet management kendaraan jalan raya: perencanaan perawatan</li>
-    <li>Kerangka: pengecekan harian mencegah kerusakan berantai; kerangka kerja terkait: ketegangan track memengaruhi umur sprocket dan roller</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Pemeriksaan retak daun pegas (*leaf spring*), kekencangan baut-U (*U-bolt*), kebocoran kantung udara (*air bag*) dan *height leveling valve*, serta kebocoran oli pada *shock absorber*.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fleet management kendaraan jalan raya: perencanaan perawatan, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Istilah penyusunnya — fleet management kendaraan jalan raya: perencanaan perawatan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang fleet management kendaraan jalan raya: perencanaan perawatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Torsi pengencangan *U-bolt*; perbedaan ketinggian bodi kiri-kanan $\Delta h$ (mm).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pengecekan harian mencegah kerusakan berantai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fleet management kendaraan jalan raya: perencanaan perawatan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fleet management kendaraan jalan raya: perencanaan perawatan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Periksa visual pegas dan baut-U tiap PM-A/B; lakukan *retorque U-bolt* pada 1.500–3.000 km pertama setelah pemasangan baru; ganti peredam kejut selalu secara berpasangan kiri-kanan pada satu sumbu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang fleet management kendaraan jalan raya: perencanaan perawatan yang memuat fleet management kendaraan jalan raya: perencanaan perawatan: diketahui dan ditanyakan ditulis lebih dulu, pakem interval servis alat berat: 250, 500, 1000, 2000 jam diterapkan pada fleet management kendaraan jalan raya: perencanaan perawatan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fleet management kendaraan jalan raya: perencanaan perawatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fleet management kendaraan jalan raya: perencanaan perawatan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pada inspeksi sumbu depan kanan ditemukan *shock absorber* bocor basah dengan oli. Penggantian berpasangan kiri-kanan membutuhkan Rp 1.800.000 (2 unit), mencegah ketidakseimbangan redaman yang dapat memicu ban mengalami *cupping* dini. Latihan: Bila tinggi rangka kiri 1.020 mm dan kanan 995 mm, berapa $\Delta h$? Jawaban: $25$ mm.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang fleet management kendaraan jalan raya: perencanaan perawatan. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan fleet management kendaraan jalan raya: perencanaan perawatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas perhitungan kekakuan pegas dan frekuensi pribadi kendaraan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan fleet management kendaraan jalan raya: perencanaan perawatan" sebagai bekal masuk; tanpa bekal itu, fleet management kendaraan jalan raya: perencanaan perawatan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang fleet management kendaraan jalan raya: perencanaan perawatan untuk dipakai pada bab berikutnya, "Mekanisme di balik di sini armada kendaraan jalan raya". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem mesin diesel adalah jantung semua alat berat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mendukung stabilitas keausan ban Bab 5.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya mengganti satu peredam kejut atau satu sisi pegas daun pada sumbu yang sama sehingga kekakuan kiri dan kanan timpang.</p>
+  <p><strong>Sumber:</strong> FMCSA 49 CFR Part 396 (§396.3, §396.11, §396.17); UU No. 22/2009 tentang LLAJ.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Inspeksi struktur rangka, baut roda, dan perangkat gandeng (*fifth wheel*)</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah kecelakaan katastropik akibat roda lepas atau terputusnya trailer pada truk gandeng/semitrailer.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memverifikasi prosedur *retorque* baut roda dan celah penguncian *fifth wheel*.</p>
+  <h4>Poin bahasan</h4>
+  <p>Penggunaan indikator penunjuk putaran baut roda (*wheel nut indicators*); prosedur *retorque* setelah pelepasan roda; inspeksi keausan *kingpin trailer*, *locking jaw*, dan pelumasan pelat *fifth wheel*; pemeriksaan retak lelah pada las rangka.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jarak *retorque* baut roda (umumnya 100–200 km pasca-ganti ban); pola pengencangan silang (*star pattern*).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Terapkan aturan wajib: (1) kencangkan baut roda dengan kunci torsi terkalibrasi pola silang; (2) pasang indikator posisi mur; (3) wajibkan pemeriksaan ulang torsi setelah 100–200 km jalan pertama; (4) uji tarik (*tug test*) setelah pengaitan trailer.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Armada mencatat 120 kali bongkar pasang ban setiap bulan. Dengan waktu *retorque* terstandar 5 menit per unit setelah 150 km pertama, beban kerja tambahannya hanya $120 \times 5 / 60 = 10$ jam/bulan. Latihan: Jika kunci torsi memiliki toleransi kalibrasi $\pm 4\%$ pada target 600 Nm, berapa rentang torsi yang diterima? Jawaban: $576$–$624$ Nm.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas analisis elemen hingga (FEA) tegangan rangka sasis.</p>
+  <h4>Keterkaitan</h4>
+  <p>Terkait langsung dengan protokol keselamatan pelepasan unit Bab 1.C dan Bab 10.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengencangkan baut roda menggunakan *impact wrench* penuh tanpa verifikasi akhir kunci torsi sehingga baut meregang atau patah.</p>
+  <p><strong>Sumber:</strong> FMCSA 49 CFR Part 396 (§396.3, §396.11, §396.17); UU No. 22/2009 tentang LLAJ.</p>
+  </details>
+  <details>
+  <summary><h3>E. Penerangan, visibilitas, dan kelengkapan keselamatan wajib jalan raya</h3></summary>
+  <p><strong>Catatan:</strong> Menjamin fungsi lampu sinyal, *wiper*, kaca spion, dan perangkat darurat sebelum kendaraan beroperasi malam atau hujan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat menyusun pemeriksaan cepat (*walk-around*) kelengkapan keselamatan yang terukur.</p>
+  <h4>Poin bahasan</h4>
+  <p>Lampu utama, rem, sein, lampu dimensi samping, klakson, *wiper*/cairan pembersih, reflektor, segitiga pengaman, dan APAR; integrasi dengan *check-list* pre-trip DVIR.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Persyaratan APAR sesuai kelas muatan; daftar item *walk-around* 10 menit.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Laksanakan uji keliling 360° searah jarum jam sebelum setiap keberangkatan; lampu rem/utama mati pada jam operasi malam otomatis menahan keberangkatan hingga diganti.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada armada 25 truk boks, inspeksi bulanan menemukan 5 lampu rem mati dan 2 APAR melewati masa kedaluwarsa. Seluruh item diselesaikan dalam waktu rata-rata 20 menit per unit (total 2,33 jam). Latihan: Berapa persen unit armada yang memiliki temuan keselamatan minor pada bulan tersebut bila setiap temuan berasal dari unit berbeda? Jawaban: $(7/25) \times 100\% = 28\%$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas perancangan optik lampu LED atau sistem kabel *harness*.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi daftar periksa DVIR Bab 10.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan uji lampu rem dan lampu sein saat pemeriksaan siang hari.</p>
+  <p><strong>Sumber:</strong> FMCSA 49 CFR Part 396 (§396.3, §396.11, §396.17); UU No. 22/2009 tentang LLAJ.</p>
+  </details>
+  <details>
+  <summary><h3>F. Uji kelaikan emisi gas buang dan perawatan dasar sistem bahan bakar</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga kepatuhan baku mutu emisi uji berkala (KIR) serta mencegah penumpukan jelaga yang menurunkan tenaga mesin.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjadwalkan pemeriksaan filter udara, *fuel-water separator*, dan uji opasitas asap menjelang uji KIR.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pengurasan rutin *water separator*; penggantian filter bahan bakar sesuai interval; uji opasitas asap (*smoke meter*) internal pra-KIR untuk mencegah gagal uji resmi.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tingkat opasitas asap (%); rasio kegagalan uji emisi pertama (*first-pass yield*, %).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Lakukan uji opasitas internal 14 hari sebelum tanggal jatuh tempo uji KIR resmi; jika mendekati ambang batas regulasi, bersihkan filter udara dan periksa kebocoran selang *intercooler*/*intake* sebelum dikirim ke penguji.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Armada 30 truk diesel menjalani uji KIR. Sebelum ada pra-uji internal, 6 unit gagal emisi pertama (*first-pass yield* 80%) sehingga memerlukan pengujian ulang dan 2 hari *downtime* ekstra per unit (12 hari-truk hilang). Latihan: Jika pra-uji menaikkan *first-pass yield* menjadi 96,7% (hanya 1 gagal), berapa hari-truk *downtime* yang dihemat? Jawaban: $(6 - 1) \times 2 = 10$ hari-truk.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas reaksi kimia katalis SCR atau regenerasi paksa DPF tingkat ECU (milik Buku 22).</p>
+  <h4>Keterkaitan</h4>
+  <p>Mendukung kepatuhan uji berkala Bab 1.E dan Bab 10.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan air menumpuk di *fuel-water separator* hingga merusak pompa dan injektor bahan bakar bertekanan tinggi.</p>
+  <p><strong>Sumber:</strong> FMCSA 49 CFR Part 396 (§396.3, §396.11, §396.17); UU No. 22/2009 tentang LLAJ.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 9: Mekanisme di balik di sini armada kendaraan jalan raya</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Otomotif dan Mesin Alat Berat). Isi bab bergerak melalui pengertian di sini armada kendaraan jalan raya dan kedudukannya dalam bab ini; Mekanisme di sini armada kendaraan jalan raya langkah demi langkah; Bukti, data, dan contoh pendukung di sini armada kendaraan jalan raya; Batas keabsahan dan kegagalan model di sini armada kendaraan jalan raya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik di sini armada kendaraan jalan raya sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 9: Manajemen Sistem Kelistrikan Dasar dan Pendinginan Kabin Armada</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas perawatan preventif kelistrikan dasar (baterai, pengisian, starter) dan AC kabin guna menjaga keandalan start pagi serta keselamatan/kebugaran pengemudi.</p>
   <details>
-  <summary><h3>A. Pengertian di sini armada kendaraan jalan raya dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Pemeliharaan preventif sistem pengisian dan starter kendaraan</h3></summary>
+  <p><strong>Catatan:</strong> Memantau tegangan alternator, kekencangan sabuk (*belt*), dan kondisi terminal untuk mencegah kegagalan start.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini armada kendaraan jalan raya secara tepat dalam rangkaian mekanisme di balik di sini armada kendaraan jalan raya. Pada akhir subbab, pembaca sanggup membedakan di sini armada kendaraan jalan raya dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik di sini armada kendaraan jalan raya.</p>
-
+  <p>Pembaca dapat membedakan gejala kerusakan baterai, alternator lemah, dan kebocoran arus (*parasitic draw*).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian di sini armada kendaraan jalan raya dalam mekanisme di balik di sini armada kendaraan jalan raya</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: mesin diesel adalah jantung semua alat berat; dimensi hitung terkait: ketegangan track memengaruhi umur sprocket dan roller</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Uji tegangan beban pengisian pada putaran kerja (tipikal 13,8–14,5 V untuk sistem 12V atau 27,6–29,0 V untuk 24V); pemeriksaan keausan sabuk *serpentine* dan *tensioner*; pembersihan korosi terminal aki.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: di sini armada kendaraan jalan raya dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — ketegangan track memengaruhi umur sprocket dan roller. Pembaca dikenalkan pada kosakata pokoknya — di sini armada kendaraan jalan raya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik di sini armada kendaraan jalan raya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Tegangan pengisian nominal $V_{\text{chg}}$; arus bocor diam (*parasitic draw*) maksimum $I_{\text{par}}$ (umumnya $\le 50$ mA untuk kendaraan niaga ringan tanpa perangkat *aftermarket* aktif).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada di sini armada kendaraan jalan raya bertumpu pada pakem kelompok ini: sistem hidrolik diperiksa tekanannya tiap 500 jam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal di sini armada kendaraan jalan raya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Uji pada setiap PM-B: (1) tegangan istirahat; (2) tegangan jatuh saat *cranking*; (3) tegangan pengisian dengan lampu dan AC menyala; (4) bersihkan dan lapisi terminal dengan pelindung korosi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik di sini armada kendaraan jalan raya diambil kasus yang memuat di sini armada kendaraan jalan raya, lalu di sini armada kendaraan jalan raya dikerjakan mengikuti pakem mesin diesel adalah jantung semua alat berat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data di sini armada kendaraan jalan raya dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga di sini armada kendaraan jalan raya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Sebuah sistem 24V terbaca 25,8 V saat mesin menyala dengan beban lampu dan AC aktif. Nilai ini di bawah batas sehat 27,6 V, menandakan alternator gagal mengisi optimal sehingga baterai akan habis di tengah rute malam. Latihan: Jika arus bocor diam terukur 0,25 A (250 mA) pada baterai 100 Ah, berapa lama teoritis hingga kapasitas baterai turun 50% (50 Ah)? Jawaban: $50 / 0{,}25 = 200$ jam ($\approx 8{,}3$ hari).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik di sini armada kendaraan jalan raya. Ruang subbab berikutnya ("Mekanisme di sini armada kendaraan jalan raya langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas perbaikan internal gulungan stator/dioda alternator atau teori rangkaian listrik (milik Bidang 04).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, di sini armada kendaraan jalan raya meletakkan bekal bagi seluruh rangkaian mekanisme di balik di sini armada kendaraan jalan raya. Ke depan, hasilnya diteruskan ke "Mekanisme di sini armada kendaraan jalan raya langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan mekanisme di balik di sini armada kendaraan jalan raya dengan pakem pengecekan harian mencegah kerusakan berantai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme di sini armada kendaraan jalan raya langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini armada kendaraan jalan raya secara tepat dalam rangkaian mekanisme di balik di sini armada kendaraan jalan raya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai di sini armada kendaraan jalan raya — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme di sini armada kendaraan jalan raya langkah demi langkah dalam mekanisme di balik di sini armada kendaraan jalan raya</li>
-    <li>Kerangka: undercarriage menyerap porsi biaya perawatan terbesar; kerangka kerja terkait: ketegangan track memengaruhi umur sprocket dan roller</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti di sini armada kendaraan jalan raya sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: pengecekan harian mencegah kerusakan berantai. Istilah penyusunnya — di sini armada kendaraan jalan raya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik di sini armada kendaraan jalan raya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur di sini armada kendaraan jalan raya diringkas oleh pakem kelompok berikut: interval servis alat berat: 250, 500, 1000, 2000 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi di sini armada kendaraan jalan raya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus di sini armada kendaraan jalan raya dari awal sampai akhir: rumusan soal, penerapan pakem mesin diesel adalah jantung semua alat berat pada di sini armada kendaraan jalan raya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data di sini armada kendaraan jalan raya yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang di sini armada kendaraan jalan raya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik di sini armada kendaraan jalan raya. Ruang subbab sebelumnya ("Pengertian di sini armada kendaraan jalan raya dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung di sini armada kendaraan jalan raya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian di sini armada kendaraan jalan raya dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, di sini armada kendaraan jalan raya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung di sini armada kendaraan jalan raya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem undercarriage menyerap porsi biaya perawatan terbesar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil di sini armada kendaraan jalan raya sebagai bahan mentahnya.</p>
-
+  <p>Melengkapi Bab 5.E dalam menekan gangguan *no-start* pagi hari.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada di sini armada kendaraan jalan raya rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik di sini armada kendaraan jalan raya. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem interval servis alat berat: 250, 500, 1000, 2000 jam, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengganti baterai baru berulang kali pada unit yang bermasalah tanpa menguji tegangan pengisian alternator dan arus bocor diam.</p>
+  <p><strong>Sumber:</strong> SAE J1455 (2017); FMCSA 49 CFR Part 396 (§396.3(a)).</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung di sini armada kendaraan jalan raya</h3></summary>
-
+  <summary><h3>B. Perawatan sabuk penggerak (*belt*), puli, dan tensioner</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah putusnya sabuk di jalan raya yang melumpuhkan pengisian baterai, pompa air, dan *power steering* sekaligus.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini armada kendaraan jalan raya secara tepat dalam rangkaian mekanisme di balik di sini armada kendaraan jalan raya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil di sini armada kendaraan jalan raya dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menerapkan kriteria inspeksi retak dan penggantian preventif sabuk sebelum putus.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam mekanisme di balik di sini armada kendaraan jalan raya</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung di sini armada kendaraan jalan raya pada subbab ini</li>
-    <li>Kerangka: undercarriage menyerap porsi biaya perawatan terbesar; dimensi hitung terkait: ketegangan track memengaruhi umur sprocket dan roller</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Perbedaan sabuk V dan *serpentine/multi-rib*; indikasi keausan (*glazing*, retak alur, tepi berserabut); pemeriksaan kelurusan puli (*alignment*) dan keausan *bearing tensioner*.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti di sini armada kendaraan jalan raya sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: radiator kotor memicu overheat dan konsumsi boros. Pembaca dikenalkan pada kosakata pokoknya — di sini armada kendaraan jalan raya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik di sini armada kendaraan jalan raya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Batas jumlah retak melintang per satuan panjang; batas usia/jarak penggantian preventif (misal 80.000–120.000 km sesuai spesifikasi OEM).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur di sini armada kendaraan jalan raya diringkas oleh pakem kelompok berikut: sistem hidrolik diperiksa tekanannya tiap 500 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi di sini armada kendaraan jalan raya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Inspeksi visual tiap PM-B menggunakan senter; dengarkan bunyi *chirp/squeal* saat start dingin; simpan sabuk baru cadangan hanya untuk pemulihan darurat jangka pendek.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus di sini armada kendaraan jalan raya dari awal sampai akhir: rumusan soal, penerapan pakem ketegangan track memengaruhi umur sprocket dan roller pada di sini armada kendaraan jalan raya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data di sini armada kendaraan jalan raya yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang di sini armada kendaraan jalan raya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Truk mengalami putus sabuk *serpentine* di jarak 95.000 km yang memicu *overheating* dan biaya derek + perbaikan Rp 6.500.000. Penggantian preventif pada PM-C 80.000 km hanya menelan biaya Rp 650.000. Latihan: Berapa rasio biaya korektif terhadap preventif pada kasus ini? Jawaban: $6.500.000 / 650.000 = 10\times$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik di sini armada kendaraan jalan raya dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme di sini armada kendaraan jalan raya langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model di sini armada kendaraan jalan raya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas perhitungan mekanika gesek sabuk atau desain puli industri.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme di sini armada kendaraan jalan raya langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, di sini armada kendaraan jalan raya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model di sini armada kendaraan jalan raya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem mesin diesel adalah jantung semua alat berat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil di sini armada kendaraan jalan raya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model di sini armada kendaraan jalan raya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini armada kendaraan jalan raya secara tepat dalam rangkaian mekanisme di balik di sini armada kendaraan jalan raya. Pada akhir subbab, pembaca sanggup membedakan di sini armada kendaraan jalan raya dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik di sini armada kendaraan jalan raya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam mekanisme di balik di sini armada kendaraan jalan raya</li>
-    <li>Pokok kegagalan model di sini armada kendaraan jalan raya pada subbab ini</li>
-    <li>Kerangka: interval servis alat berat: 250, 500, 1000, 2000 jam; dimensi hitung terkait: undercarriage menyerap porsi biaya perawatan terbesar</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti di sini armada kendaraan jalan raya sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: sistem hidrolik diperiksa tekanannya tiap 500 jam. Istilah penyusunnya — di sini armada kendaraan jalan raya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik di sini armada kendaraan jalan raya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur di sini armada kendaraan jalan raya diringkas oleh pakem kelompok berikut: radiator kotor memicu overheat dan konsumsi boros. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi di sini armada kendaraan jalan raya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus di sini armada kendaraan jalan raya dari awal sampai akhir: rumusan soal, penerapan pakem ketegangan track memengaruhi umur sprocket dan roller pada di sini armada kendaraan jalan raya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data di sini armada kendaraan jalan raya yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang di sini armada kendaraan jalan raya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik di sini armada kendaraan jalan raya. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung di sini armada kendaraan jalan raya") dan subbab berikutnya ("Salah tafsir yang lazim mengenai di sini armada kendaraan jalan raya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung di sini armada kendaraan jalan raya" sebagai bekal masuk; tanpa bekal itu, di sini armada kendaraan jalan raya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai di sini armada kendaraan jalan raya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem mesin diesel adalah jantung semua alat berat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil di sini armada kendaraan jalan raya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai di sini armada kendaraan jalan raya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini armada kendaraan jalan raya secara tepat dalam rangkaian mekanisme di balik di sini armada kendaraan jalan raya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil di sini armada kendaraan jalan raya dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai di sini armada kendaraan jalan raya dalam mekanisme di balik di sini armada kendaraan jalan raya</li>
-    <li>Kerangka: radiator kotor memicu overheat dan konsumsi boros; dimensi hitung terkait: sistem hidrolik diperiksa tekanannya tiap 500 jam</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti di sini armada kendaraan jalan raya sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: sistem hidrolik diperiksa tekanannya tiap 500 jam. Istilah penyusunnya — di sini armada kendaraan jalan raya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik di sini armada kendaraan jalan raya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur di sini armada kendaraan jalan raya diringkas oleh pakem kelompok berikut: undercarriage menyerap porsi biaya perawatan terbesar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi di sini armada kendaraan jalan raya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus di sini armada kendaraan jalan raya dari awal sampai akhir: rumusan soal, penerapan pakem pengecekan harian mencegah kerusakan berantai pada di sini armada kendaraan jalan raya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data di sini armada kendaraan jalan raya yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang di sini armada kendaraan jalan raya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik di sini armada kendaraan jalan raya. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model di sini armada kendaraan jalan raya") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan di sini armada kendaraan jalan raya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model di sini armada kendaraan jalan raya" sebagai bekal masuk; tanpa bekal itu, di sini armada kendaraan jalan raya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan di sini armada kendaraan jalan raya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem ketegangan track memengaruhi umur sprocket dan roller; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil di sini armada kendaraan jalan raya sebagai bahan mentahnya.</p>
-
+  <p>Terhubung dengan perawatan sistem pendingin di Bab 5.E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada di sini armada kendaraan jalan raya rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik di sini armada kendaraan jalan raya. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem undercarriage menyerap porsi biaya perawatan terbesar, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Membiarkan sabuk baru terpasang di atas puli *tensioner* yang sudah miring atau *bearing*-nya macet.</p>
+  <p><strong>Sumber:</strong> SAE J1455 (2017); FMCSA 49 CFR Part 396 (§396.3(a)).</p>
   </details>
-
   <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan di sini armada kendaraan jalan raya</h3></summary>
-
+  <summary><h3>C. Pemeliharaan AC kabin dan sistem ventilasi untuk keselamatan pengemudi</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga suhu kabin dan kejelasan *defogger* kaca agar fokus pengemudi tidak menurun di iklim tropis/lembap.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini armada kendaraan jalan raya secara tepat dalam rangkaian mekanisme di balik di sini armada kendaraan jalan raya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai di sini armada kendaraan jalan raya — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menyusun perawatan berkala kondensor, filter kabin, dan verifikasi tekanan refrigeran AC.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan di sini armada kendaraan jalan raya dalam mekanisme di balik di sini armada kendaraan jalan raya</li>
-    <li>Kerangka: ketegangan track memengaruhi umur sprocket dan roller; kerangka kerja terkait: mesin diesel adalah jantung semua alat berat</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Pembersihan debu kisi kondensor depan; penggantian filter kabin (*cabin air filter*); pemeriksaan kebocoran selang refrigeran dan pengering (*receiver-drier*); hubungan kualitas kabin terhadap kelelahan pengemudi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah di sini armada kendaraan jalan raya, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: mesin diesel adalah jantung semua alat berat. Istilah penyusunnya — di sini armada kendaraan jalan raya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik di sini armada kendaraan jalan raya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Suhu hembusan keluar ventilasi (*vent temperature*) sehat saat beban normal (umumnya 6–10 °C pada kabin sudah stabil); tekanan sisi rendah dan tinggi sesuai grafik suhu ambien.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pengecekan harian mencegah kerusakan berantai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks di sini armada kendaraan jalan raya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada di sini armada kendaraan jalan raya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Bersihkan kondensor dengan semprotan air bertekanan rendah saat PM-B; ganti filter kabin tiap 20.000–30.000 km (lebih cepat di rute berdebu); lakukan *leak test* sebelum isi ulang refrigeran.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik di sini armada kendaraan jalan raya yang memuat di sini armada kendaraan jalan raya: diketahui dan ditanyakan ditulis lebih dulu, pakem undercarriage menyerap porsi biaya perawatan terbesar diterapkan pada di sini armada kendaraan jalan raya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada di sini armada kendaraan jalan raya diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada di sini armada kendaraan jalan raya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Dari 40 pengemudi armada pengiriman tropis, keluhan AC kurang dingin mencapai 12 kejadian di kuartal panas. Inspeksi menunjukkan 9 unit hanya tersumbat debu pada kondensor dan filter kabin (biaya bersih Rp 150.000/unit) bukan kekurangan freon. Latihan: Berapa total biaya pembersihan dibanding pengisian ulang refrigeran penuh Rp 850.000/unit pada 9 unit tersebut? Jawaban: Rp 1.350.000 vs Rp 7.650.000 (hemat Rp 6.300.000).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik di sini armada kendaraan jalan raya. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai di sini armada kendaraan jalan raya") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam di sini armada kendaraan jalan raya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas desain siklus termodinamika refrigerasi atau perancangan kompresor AC.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai di sini armada kendaraan jalan raya" sebagai bekal masuk; tanpa bekal itu, di sini armada kendaraan jalan raya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam di sini armada kendaraan jalan raya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem sistem hidrolik diperiksa tekanannya tiap 500 jam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mendukung aspek ergonomi dan keselamatan pengemudi pada Bab 8.E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada di sini armada kendaraan jalan raya ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pengecekan harian mencegah kerusakan berantai); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menambah refrigeran terus-menerus pada sistem yang bocor tanpa mencari titik kebocoran dan mengganti *O-ring*.</p>
+  <p><strong>Sumber:</strong> SAE J1455 (2017); FMCSA 49 CFR Part 396 (§396.3(a)).</p>
   </details>
-
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam di sini armada kendaraan jalan raya</h3></summary>
-
+  <summary><h3>D. Perlindungan perangkat kelistrikan terhadap air, getaran, dan korosi jalan</h3></summary>
+  <p><strong>Catatan:</strong> Menekan gangguan kelistrikan intermiten akibat kelembapan, pencucian bertekanan tinggi, dan gesekan kabel sasis.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini armada kendaraan jalan raya secara tepat dalam rangkaian mekanisme di balik di sini armada kendaraan jalan raya. Pada akhir subbab, pembaca sanggup membedakan di sini armada kendaraan jalan raya dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik di sini armada kendaraan jalan raya.</p>
-
+  <p>Pembaca mampu mengidentifikasi titik rawan abrasi *wiring harness* dan menerapkan standar penyegelan konektor sesuai rujukan SAE J1455.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam di sini armada kendaraan jalan raya dalam mekanisme di balik di sini armada kendaraan jalan raya</li>
-    <li>Kerangka: radiator kotor memicu overheat dan konsumsi boros; dimensi hitung terkait: undercarriage menyerap porsi biaya perawatan terbesar</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Dampak getaran jalan, suhu ekstrem, lumpur, dan pencucian uap/bertekanan tinggi pada konektor (*environmental factors* SAE J1455); pemasangan *loom*/pelindung kabel dan *grommet* pada lintasan tajam; penggunaan sambungan kedap air (*heat-shrink butt connector*).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti di sini armada kendaraan jalan raya sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Pembaca dikenalkan pada kosakata pokoknya — di sini armada kendaraan jalan raya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik di sini armada kendaraan jalan raya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Peringkat proteksi debu/air (IP67/IP69K pada konektor eksterior); titik pengikatan kabel maksimum per jarak bentang sasis.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur di sini armada kendaraan jalan raya diringkas oleh pakem kelompok berikut: mesin diesel adalah jantung semua alat berat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi di sini armada kendaraan jalan raya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Audit jalur kabel area sasis/trailer setiap PM-C: (1) pastikan tidak ada kabel menggantung atau bergesekan dengan baut/rangka; (2) hindari mengarahkan *pressure washer* langsung ke konektor sensor dan kotak sekring; (3) ganti selotip hitam biasa dengan *heat-shrink* berlem.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus di sini armada kendaraan jalan raya dari awal sampai akhir: rumusan soal, penerapan pakem sistem hidrolik diperiksa tekanannya tiap 500 jam pada di sini armada kendaraan jalan raya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data di sini armada kendaraan jalan raya yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang di sini armada kendaraan jalan raya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Sebanyak 8 kasus lampu trailer mati mendadak disebabkan sambungan kabel yang hanya dililit selotip listrik dan kemasukan air hujan. Perbaikan ulang dengan konektor kedap air membutuhkan Rp 180.000/trailer namun menghentikan keluhan berulang sepanjang tahun. Latihan: Bila rata-rata gangguan lama menyita 1,5 jam perbaikan per kejadian, berapa jam kerja mekanik yang dihemat dari 8 kejadian tersebut? Jawaban: $8 \times 1{,}5 = 12$ jam.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik di sini armada kendaraan jalan raya. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan di sini armada kendaraan jalan raya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pengujian laboratorium lingkungan SAE J1455 untuk perancang komponen elektronik OEM.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan di sini armada kendaraan jalan raya" sebagai bekal masuk; tanpa bekal itu, di sini armada kendaraan jalan raya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik di sini armada kendaraan jalan raya untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami KPI armada (availability, cost/km, downtime). Armada alat berat". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem radiator kotor memicu overheat dan konsumsi boros; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil di sini armada kendaraan jalan raya sebagai bahan mentahnya.</p>
-
+  <p>Terkait dengan pengurangan *repeat codes* kelistrikan di Bab 7.C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyemprot langsung bagian alternator, modul ECU, dan kotak relai dengan air bertekanan tinggi saat mencuci ruang mesin.</p>
+  <p><strong>Sumber:</strong> SAE J1455 (2017); FMCSA 49 CFR Part 396 (§396.3(a)).</p>
   </details>
-
+  <details>
+  <summary><h3>E. Manajemen sistem kelistrikan aksesoris (*aftermarket load*)</h3></summary>
+  <p><strong>Catatan:</strong> Mengendalikan penambahan beban listrik tambahan seperti lampu kerja, pendingin makanan, GPS, atau kamera kabin.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat memverifikasi kecukupan margin kapasitas alternator terhadap total beban aksesoris tambahan.</p>
+  <h4>Poin bahasan</h4>
+  <p>Risiko pembebanan berlebih akibat pemasangan aksesoris tanpa sekring khusus atau *relay*; perhitungan neraca arus dasar; aturan integrasi kabel tanpa mengupas *harness* pabrik utama.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kapasitas alternator $I_{\text{alt}}$ (A); beban standar kendaraan $I_{\text{std}}$ (A); beban aksesoris $I_{\text{acc}}$ (A); margin cadangan minimum $\ge 15\%$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung total beban $I_{\text{tot}} = I_{\text{std}} + I_{\text{acc}}$. Pastikan $I_{\text{tot}} \le 0{,}85 \cdot I_{\text{alt}}$. Wajibkan pemasangan sekring terpisah sedekat mungkin dengan sumber daya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Truk memakai alternator $I_{\text{alt}} = 100$ A dengan beban operasi malam standar $I_{\text{std}} = 65$ A. Batas aman beban total adalah $0{,}85 \times 100 = 85$ A, sehingga sisa kapasitas aksesoris maksimal $85 - 65 = 20$ A. Penambahan lampu sorot dan *inverter* sebesar 28 A akan menyebabkan defisit pengisian. Latihan: Jika tegangan sistem 12 V, berapa daya maksimum (Watt) untuk sisa kapasitas 20 A? Jawaban: $12 \times 20 = 240$ W.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas desain *power electronics* atau konverter DC-DC kendaraan listrik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjaga kesehatan pengisian pada Bab 9.A dan mencegah korsleting kebakaran armada.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyambung beban daya tinggi langsung ke jalur kabel lampu rem atau pemantik rokok bawaan kabin.</p>
+  <p><strong>Sumber:</strong> SAE J1455 (2017); FMCSA 49 CFR Part 396 (§396.3(a)).</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 10: Perbandingan pendekatan dalam memahami KPI armada (availability, cost/km, downtime). Armada alat berat</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Otomotif dan Mesin Alat Berat). Isi bab bergerak melalui pengertian KPI armada (availability, cost/km, downtime). Armada alat berat dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar KPI armada (availability, cost/km, downtime). Armada alat berat; Bukti, data, dan contoh pendukung KPI armada (availability, cost/km, downtime). Armada alat berat; Penerapan KPI armada (availability, cost/km, downtime). Armada alat berat pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami KPI armada (availability, cost/km, downtime). Armada alat berat sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 10: Inspeksi Keselamatan, DVIR, dan Kepatuhan Regulasi Jalan Raya</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengoperasionalkan sistem inspeksi berlapis dari pengemudi (*pre-trip/post-trip*) hingga inspeksi tahunan resmi serta retensi bukti hukum.</p>
   <details>
-  <summary><h3>A. Pengertian KPI armada (availability, cost/km, downtime). Armada alat berat dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Pelaksanaan Driver Vehicle Inspection Report (DVIR) pre-trip dan post-trip</h3></summary>
+  <p><strong>Catatan:</strong> Menjadikan pengemudi sebagai lini deteksi pertama cacat keselamatan sebelum dan sesudah operasi harian.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan KPI armada (availability, cost/km, downtime). Armada alat berat secara tepat dalam rangkaian perbandingan pendekatan dalam memahami KPI armada (availability, cost/km, downtime). Armada alat berat. Pada akhir subbab, pembaca sanggup membedakan KPI armada (availability dari cost/km dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami KPI armada (availability, cost/km, downtime). Armada alat berat.</p>
-
+  <p>Pembaca mampu menerapkan siklus DVIR tertutup (catat → nilai → perbaiki → verifikasi) sesuai praktik 49 CFR §396.11.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian KPI armada (availability dalam perbandingan pendekatan dalam memahami KPI armada (availability, cost/km, downtime). Armada alat berat</li>
-    <li>Pokok cost/km pada subbab ini</li>
-    <li>Pokok downtime). Armada alat berat pada subbab ini</li>
-    <li>Kerangka: pengecekan harian mencegah kerusakan berantai; kerangka kerja terkait: radiator kotor memicu overheat dan konsumsi boros</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Perbedaan pemeriksaan *pre-trip* (memastikan siap jalan) dan *post-trip* (melaporkan cacat untuk perbaikan malam hari); daftar komponen wajib periksa (rem servis/parkir, kemudi, lampu, ban, *coupling*, wiper, perlengkapan darurat); tanda tangan mekanik dan pengemudi berikutnya.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah KPI armada (availability, cost/km, downtime). Armada alat berat, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: interval servis alat berat: 250, 500, 1000, 2000 jam. Istilah penyusunnya — KPI armada (availability; cost/km; downtime). Armada alat berat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami KPI armada (availability, cost/km, downtime). Armada alat berat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>DVIR (*Driver Vehicle Inspection Report*); cacat *safety-sensitive* (wajib diperbaiki sebelum berangkat) vs non-kritis.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mesin diesel adalah jantung semua alat berat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks KPI armada (availability, cost/km, downtime). Armada alat berat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada KPI armada (availability, cost/km, downtime). Armada alat berat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Siklus 4 langkah: (1) pengemudi mengisi DVIR akhir trip; (2) temuan kritis mengunci status `OOS`; (3) mekanik memperbaiki & menandatangani sertifikasi selesai; (4) pengemudi shift berikutnya membaca & memverifikasi perbaikan sebelum jalan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami KPI armada (availability, cost/km, downtime). Armada alat berat yang memuat KPI armada (availability: diketahui dan ditanyakan ditulis lebih dulu, pakem undercarriage menyerap porsi biaya perawatan terbesar diterapkan pada KPI armada (availability, cost/km, downtime). Armada alat berat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada KPI armada (availability diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada KPI armada (availability, cost/km, downtime). Armada alat berat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Dalam satu minggu (240 trip), armada mengumpulkan 240 DVIR: 210 bersih (*no defect*), 22 temuan ringan, dan 8 temuan keselamatan kritis (tingkat temuan kritis $8/240 = 3{,}33\%$). Latihan: Berapa persen kepatuhan pengisian jika hanya 228 dari 240 trip yang menyetor DVIR? Jawaban: $(228/240) \times 100\% = 95{,}0\%$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami KPI armada (availability, cost/km, downtime). Armada alat berat dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar KPI armada (availability, cost/km, downtime). Armada alat berat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas aplikasi perangkat lunak DVIR komersial tertentu.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, KPI armada (availability, cost/km, downtime). Armada alat berat meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami KPI armada (availability, cost/km, downtime). Armada alat berat. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar KPI armada (availability, cost/km, downtime). Armada alat berat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem radiator kotor memicu overheat dan konsumsi boros dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar KPI armada (availability, cost/km, downtime). Armada alat berat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan KPI armada (availability, cost/km, downtime). Armada alat berat secara tepat dalam rangkaian perbandingan pendekatan dalam memahami KPI armada (availability, cost/km, downtime). Armada alat berat. Pada akhir subbab, pembaca sanggup membedakan KPI armada (availability dari cost/km dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami KPI armada (availability, cost/km, downtime). Armada alat berat.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami KPI armada (availability, cost/km, downtime). Armada alat berat</li>
-    <li>Pokok hubungan dasar KPI armada (availability pada subbab ini</li>
-    <li>Pokok cost/km pada subbab ini</li>
-    <li>Kerangka: sistem hidrolik diperiksa tekanannya tiap 500 jam; dimensi hitung terkait: mesin diesel adalah jantung semua alat berat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: KPI armada (availability, cost/km, downtime). Armada alat berat dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — interval servis alat berat: 250, 500, 1000, 2000 jam. Pembaca dikenalkan pada kosakata pokoknya — KPI armada (availability; cost/km; downtime). Armada alat berat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami KPI armada (availability, cost/km, downtime). Armada alat berat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada KPI armada (availability, cost/km, downtime). Armada alat berat bertumpu pada pakem kelompok ini: mesin diesel adalah jantung semua alat berat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal KPI armada (availability, cost/km, downtime). Armada alat berat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami KPI armada (availability, cost/km, downtime). Armada alat berat diambil kasus yang memuat KPI armada (availability, lalu KPI armada (availability, cost/km, downtime). Armada alat berat dikerjakan mengikuti pakem sistem hidrolik diperiksa tekanannya tiap 500 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data KPI armada (availability dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga KPI armada (availability, cost/km, downtime). Armada alat berat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami KPI armada (availability, cost/km, downtime). Armada alat berat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian KPI armada (availability, cost/km, downtime). Armada alat berat dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung KPI armada (availability, cost/km, downtime). Armada alat berat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian KPI armada (availability, cost/km, downtime). Armada alat berat dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, KPI armada (availability, cost/km, downtime). Armada alat berat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung KPI armada (availability, cost/km, downtime). Armada alat berat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami KPI armada (availability, cost/km, downtime). Armada alat berat dengan pakem undercarriage menyerap porsi biaya perawatan terbesar; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Terkait langsung dengan peran RACI Bab 1.C dan status unit Bab 4.E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada KPI armada (availability, cost/km, downtime). Armada alat berat, kekeliruan khas pembaca adalah tertukar antara KPI armada (availability dan cost/km, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Membiarkan pengemudi mencentang seluruh item "Baik" dalam 15 detik tanpa benar-benar turun mengelilingi kendaraan (*pencil whipping*).</p>
+  <p><strong>Sumber:</strong> FMCSA 49 CFR Part 396 (§396.3, §396.9, §396.11, §396.17); UU No. 22/2009 tentang LLAJ.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung KPI armada (availability, cost/km, downtime). Armada alat berat</h3></summary>
-
+  <summary><h3>B. Prosedur inspeksi tahunan resmi dan uji berkala (KIR)</h3></summary>
+  <p><strong>Catatan:</strong> Mengelola kalender pengujian kelaikan tahunan/semesteran agar seluruh unit legal beroperasi tanpa jeda.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan KPI armada (availability, cost/km, downtime). Armada alat berat secara tepat dalam rangkaian perbandingan pendekatan dalam memahami KPI armada (availability, cost/km, downtime). Armada alat berat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai KPI armada (availability — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menyusun daftar periksa pra-uji dan mengelola masa retensi dokumen inspeksi resmi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami KPI armada (availability, cost/km, downtime). Armada alat berat</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung KPI armada (availability pada subbab ini</li>
-    <li>Kerangka: sistem hidrolik diperiksa tekanannya tiap 500 jam; dimensi hitung terkait: pengecekan harian mencegah kerusakan berantai</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Kewajiban inspeksi tahunan kendaraan komersial (FMCSA §396.17) dan masa berlaku uji berkala KIR 6 bulan di Indonesia (UU No. 22/2009); penyusunan berkas kendaraan (§396.3(b)); persiapan unit 2 minggu sebelum masa berlaku habis.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti KPI armada (availability, cost/km, downtime). Armada alat berat sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: mesin diesel adalah jantung semua alat berat. Istilah penyusunnya — KPI armada (availability; cost/km; downtime). Armada alat berat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami KPI armada (availability, cost/km, downtime). Armada alat berat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Masa retensi arsip inspeksi tahunan ($14$ bulan sejak tanggal laporan pada §396.17); jadwal pengingat H-30 dan H-14.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur KPI armada (availability, cost/km, downtime). Armada alat berat diringkas oleh pakem kelompok berikut: interval servis alat berat: 250, 500, 1000, 2000 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi KPI armada (availability, cost/km, downtime). Armada alat berat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Kalender kepatuhan: (1) tandai tanggal kedaluwarsa tiap unit pada CMMS; (2) kirim peringatan H-30 ke perencana untuk slot pra-inspeksi internal; (3) laksanakan pengujian resmi pada H-7 agar tersedia penyangga perbaikan jika diperlukan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus KPI armada (availability dari awal sampai akhir: rumusan soal, penerapan pakem sistem hidrolik diperiksa tekanannya tiap 500 jam pada KPI armada (availability, cost/km, downtime). Armada alat berat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data KPI armada (availability yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang KPI armada (availability, cost/km, downtime). Armada alat berat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Armada 36 unit memiliki uji berkala setiap 6 bulan ($36 \times 2 = 72$ uji/tahun). Jika 3 unit terlewat tanggal berlakunya, unit dilarang beroperasi dengan potensi denda serta kehilangan pendapatan Rp 2.500.000/hari/unit. Latihan: Berapa minimum bulan retensi arsip untuk 1 berkas inspeksi tahunan sesuai 49 CFR §396.17? Jawaban: 14 bulan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami KPI armada (availability, cost/km, downtime). Armada alat berat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar KPI armada (availability, cost/km, downtime). Armada alat berat") dan subbab berikutnya ("Penerapan KPI armada (availability, cost/km, downtime). Armada alat berat pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas prosedur perizinan trayek angkutan penumpang/barang dari dinas perhubungan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar KPI armada (availability, cost/km, downtime). Armada alat berat" sebagai bekal masuk; tanpa bekal itu, KPI armada (availability, cost/km, downtime). Armada alat berat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan KPI armada (availability, cost/km, downtime). Armada alat berat pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem ketegangan track memengaruhi umur sprocket dan roller; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil KPI armada (availability, cost/km, downtime). Armada alat berat sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan KPI armada (availability, cost/km, downtime). Armada alat berat pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan KPI armada (availability, cost/km, downtime). Armada alat berat secara tepat dalam rangkaian perbandingan pendekatan dalam memahami KPI armada (availability, cost/km, downtime). Armada alat berat. Pada akhir subbab, pembaca sanggup membedakan KPI armada (availability dari cost/km dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami KPI armada (availability, cost/km, downtime). Armada alat berat.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan KPI armada (availability dalam perbandingan pendekatan dalam memahami KPI armada (availability, cost/km, downtime). Armada alat berat</li>
-    <li>Pokok cost/km pada subbab ini</li>
-    <li>Pokok downtime). Armada alat berat pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: radiator kotor memicu overheat dan konsumsi boros; kerangka kerja terkait: sistem hidrolik diperiksa tekanannya tiap 500 jam</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: KPI armada (availability, cost/km, downtime). Armada alat berat dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — interval servis alat berat: 250, 500, 1000, 2000 jam. Istilah penyusunnya — KPI armada (availability; cost/km; downtime). Armada alat berat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami KPI armada (availability, cost/km, downtime). Armada alat berat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada KPI armada (availability, cost/km, downtime). Armada alat berat bertumpu pada pakem kelompok ini: mesin diesel adalah jantung semua alat berat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal KPI armada (availability, cost/km, downtime). Armada alat berat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami KPI armada (availability, cost/km, downtime). Armada alat berat diambil kasus yang memuat KPI armada (availability, lalu KPI armada (availability, cost/km, downtime). Armada alat berat dikerjakan mengikuti pakem ketegangan track memengaruhi umur sprocket dan roller sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data KPI armada (availability dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga KPI armada (availability, cost/km, downtime). Armada alat berat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami KPI armada (availability, cost/km, downtime). Armada alat berat. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung KPI armada (availability, cost/km, downtime). Armada alat berat") dan subbab berikutnya ("Pertanyaan terbuka terkait KPI armada (availability, cost/km, downtime). Armada alat berat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung KPI armada (availability, cost/km, downtime). Armada alat berat" sebagai bekal masuk; tanpa bekal itu, KPI armada (availability, cost/km, downtime). Armada alat berat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait KPI armada (availability, cost/km, downtime). Armada alat berat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami KPI armada (availability, cost/km, downtime). Armada alat berat dengan pakem sistem hidrolik diperiksa tekanannya tiap 500 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Meneruskan standar kepatuhan Bab 1.E dan pra-uji emisi Bab 8.F.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada KPI armada (availability, cost/km, downtime). Armada alat berat, kekeliruan khas pembaca adalah tertukar antara KPI armada (availability dan cost/km, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menunggu tepat di hari kedaluwarsa untuk mendaftarkan uji berkala sehingga unit menganggur saat ada antrean di balai uji.</p>
+  <p><strong>Sumber:</strong> FMCSA 49 CFR Part 396 (§396.3, §396.9, §396.11, §396.17); UU No. 22/2009 tentang LLAJ.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait KPI armada (availability, cost/km, downtime). Armada alat berat</h3></summary>
-
+  <summary><h3>C. Manajemen inspeksi pinggir jalan (*roadside inspection*) dan koreksi temuan</h3></summary>
+  <p><strong>Catatan:</strong> Menangani laporan pemeriksaan otoritas di jalan raya dan menutup sertifikasi perbaikan tepat waktu.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan KPI armada (availability, cost/km, downtime). Armada alat berat secara tepat dalam rangkaian perbandingan pendekatan dalam memahami KPI armada (availability, cost/km, downtime). Armada alat berat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil KPI armada (availability dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu memproses dokumen *roadside inspection* dan memastikan tenggat sertifikasi 15 hari serta retensi 12 bulan dipenuhi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait KPI armada (availability dalam perbandingan pendekatan dalam memahami KPI armada (availability, cost/km, downtime). Armada alat berat</li>
-    <li>Pokok cost/km pada subbab ini</li>
-    <li>Pokok downtime). Armada alat berat pada subbab ini</li>
-    <li>Kerangka: sistem hidrolik diperiksa tekanannya tiap 500 jam; dimensi hitung terkait: pengecekan harian mencegah kerusakan berantai</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Klasifikasi pelanggaran *driver* vs *vehicle maintenance*; batas waktu penandatanganan sertifikasi perbaikan dan pengembalian salinan ke instansi (15 hari sesuai 49 CFR §396.9); kewajiban penyimpanan salinan di depot selama 12 bulan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah KPI armada (availability, cost/km, downtime). Armada alat berat, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: mesin diesel adalah jantung semua alat berat. Pembaca dikenalkan pada kosakata pokoknya — KPI armada (availability; cost/km; downtime). Armada alat berat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami KPI armada (availability, cost/km, downtime). Armada alat berat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Tenggat sertifikasi perbaikan $t_{\text{cert}} = 15$ hari; retensi arsip $t_{\text{ret,rs}} = 12$ bulan; *out-of-service rate* kendaraan (%).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interval servis alat berat: 250, 500, 1000, 2000 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks KPI armada (availability, cost/km, downtime). Armada alat berat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada KPI armada (availability, cost/km, downtime). Armada alat berat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur tanggap cepat: (1) terima foto laporan dari pengemudi pada hari pemeriksaan; (2) jika berstatus `OOS`, perbaiki di tempat sebelum unit bergerak; (3) selesaikan perbaikan non-OOS dalam $<7$ hari; (4) kirim bukti sertifikasi sebelum hari ke-15.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami KPI armada (availability, cost/km, downtime). Armada alat berat yang memuat KPI armada (availability: diketahui dan ditanyakan ditulis lebih dulu, pakem pengecekan harian mencegah kerusakan berantai diterapkan pada KPI armada (availability, cost/km, downtime). Armada alat berat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada KPI armada (availability diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada KPI armada (availability, cost/km, downtime). Armada alat berat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Dari 20 inspeksi pinggir jalan dalam setahun, 2 unit mendapat status `OOS` karena masalah lampu dan kebocoran rem. *Vehicle OOS rate* adalah $(2/20) \times 100\% = 10\%$. Latihan: Bila 10 unit lain lulus tanpa catatan sama sekali, berapa rasio inspeksi bersih (*clean inspection rate*)? Jawaban: $(10/20) \times 100\% = 50\%$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami KPI armada (availability, cost/km, downtime). Armada alat berat. Ruang subbab sebelumnya ("Penerapan KPI armada (availability, cost/km, downtime). Armada alat berat pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam KPI armada (availability, cost/km, downtime). Armada alat berat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pembelaan hukum sengketa tilang di pengadilan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan KPI armada (availability, cost/km, downtime). Armada alat berat pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, KPI armada (availability, cost/km, downtime). Armada alat berat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam KPI armada (availability, cost/km, downtime). Armada alat berat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem sistem hidrolik diperiksa tekanannya tiap 500 jam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Terkait dengan analisis akar masalah temuan berulang di Bab 15.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpan lembar inspeksi di laci dasbor truk hingga hilang sehingga perusahaan melewati tenggat pelaporan 15 hari.</p>
+  <p><strong>Sumber:</strong> FMCSA 49 CFR Part 396 (§396.3, §396.9, §396.11, §396.17); UU No. 22/2009 tentang LLAJ.</p>
   </details>
-
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam KPI armada (availability, cost/km, downtime). Armada alat berat</h3></summary>
-
+  <summary><h3>D. Keselamatan kerja di bengkel armada (LOTO, dongkrak, dan penyangga)</h3></summary>
+  <p><strong>Catatan:</strong> Melindungi mekanik dari cedera serius saat bekerja di bawah kendaraan berat dan sistem bertekanan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan KPI armada (availability, cost/km, downtime). Armada alat berat secara tepat dalam rangkaian perbandingan pendekatan dalam memahami KPI armada (availability, cost/km, downtime). Armada alat berat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil KPI armada (availability dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca dapat menerapkan protokol penopang mekanis (*jack stands*) dan penguncian energi sebelum masuk ke kolong kendaraan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam KPI armada (availability dalam perbandingan pendekatan dalam memahami KPI armada (availability, cost/km, downtime). Armada alat berat</li>
-    <li>Pokok cost/km pada subbab ini</li>
-    <li>Pokok downtime). Armada alat berat pada subbab ini</li>
-    <li>Kerangka: mesin diesel adalah jantung semua alat berat; kerangka kerja terkait: pengecekan harian mencegah kerusakan berantai</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Larangan keras bekerja di bawah kendaraan yang hanya ditopang dongkrak hidrolik; penggunaan *wheel chock* (ganjal ban); prosedur *Lockout-Tagout* (LOTO) saat bekerja di area kipas radiator, sabuk, atau suspensi udara; pembuangan tekanan tangki udara sebelum membuka saluran rem.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti KPI armada (availability, cost/km, downtime). Armada alat berat sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: interval servis alat berat: 250, 500, 1000, 2000 jam. Unsur istilah yang menyusunnya (KPI armada (availability; cost/km; downtime). Armada alat berat) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami KPI armada (availability, cost/km, downtime). Armada alat berat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Kapasitas aman kerja (*Working Load Limit*/WLL) dongkrak dan *jack stand*; faktor keamanan penopang $\ge 2$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur KPI armada (availability, cost/km, downtime). Armada alat berat diringkas oleh pakem kelompok berikut: mesin diesel adalah jantung semua alat berat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi KPI armada (availability, cost/km, downtime). Armada alat berat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Lima aturan wajib kolong: (1) parkir di lantai datar & rem parkir aktif; (2) ganjal roda depan/belakang; (3) lepaskan kunci kontak/LOTO; (4) angkat di titik resmi rangka dan pasang *jack stand* berkekuatan memadai; (5) goyangkan ringan unit untuk uji stabilitas sebelum masuk kolong.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus KPI armada (availability dari awal sampai akhir: rumusan soal, penerapan pakem ketegangan track memengaruhi umur sprocket dan roller pada KPI armada (availability, cost/km, downtime). Armada alat berat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data KPI armada (availability yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang KPI armada (availability, cost/km, downtime). Armada alat berat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Sebuah truk bermuatan kosong memiliki berat sumbu depan 4.500 kg (4,5 ton). Dua buah *jack stand* masing-masing berkapasitas 6 ton dipasang di bawah sumbu depan (kapasitas gabungan 12 ton), memberikan rasio keamanan $12 / 4{,}5 = 2{,}67$. Latihan: Apakah aman menggunakan 2 buah *jack stand* masing-masing 2 ton untuk sumbu seberat 4,5 ton? Jawaban: Tidak aman, karena kapasitas gabungan 4 ton < 4,5 ton.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami KPI armada (availability, cost/km, downtime). Armada alat berat. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait KPI armada (availability, cost/km, downtime). Armada alat berat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas sistem K3 manufaktur pabrik besar (dibahas pada rumpun K3 dan Ergonomi Industri Buku 66–72).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait KPI armada (availability, cost/km, downtime). Armada alat berat" sebagai bekal masuk; tanpa bekal itu, KPI armada (availability, cost/km, downtime). Armada alat berat kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami KPI armada (availability, cost/km, downtime). Armada alat berat untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada KPI armada (availability, cost/km, downtime). Armada alat berat". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem radiator kotor memicu overheat dan konsumsi boros; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil KPI armada (availability, cost/km, downtime). Armada alat berat sebagai bahan mentahnya.</p>
-
+  <p>Menopang kesiapan bengkel aman di Bab 3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Masuk ke kolong truk saat mesin masih hidup untuk mendengarkan bunyi kebocoran udara atau oli.</p>
+  <p><strong>Sumber:</strong> FMCSA 49 CFR Part 396 (§396.3, §396.9, §396.11, §396.17); UU No. 22/2009 tentang LLAJ.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Audit dokumentasi dan kesiapan arsip pemeliharaan (maintenance file)</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan seluruh riwayat perawatan per unit tersusun kronologis dan siap diperiksa regulator atau calon pembeli unit bekas.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu melakukan audit sampel acak kelengkapan berkas pemeliharaan armada.</p>
+  <h4>Poin bahasan</h4>
+  <p>Isi berkas induk tiap unit: identitas teknis (§396.3(b)), jadwal PM jatuh tempo, riwayat WO perbaikan/PM, laporan inspeksi tahunan & uji KIR, serta catatan recall/kampanye pabrikan; manfaat kelengkapan arsip terhadap nilai jual kembali (*resale value*).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Skor kelengkapan arsip $C_{\text{doc}} = \frac{\text{Dokumen lengkap}}{\text{Total dokumen wajib}} \times 100\%$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pilih sampel acak 20% armada setiap kuartal (minimal 5 unit); periksa 5 kategori dokumen wajib; terbitkan tindakan perbaikan dalam 7 hari bila skor $<95\%$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Audit kuartal memeriksa 10 unit masing-masing 5 dokumen wajib (total 50 dokumen). Ditemukan 3 dokumen WO belum dilampirkan tanda tangan pengesahan dan 1 laporan inspeksi tahunan belum dipindai. Maka $C_{\text{doc}} = (46/50) \times 100\% = 92{,}0\%$. Latihan: Berapa banyak dokumen yang wajib dipenuhi agar mencapai target minimum $96\%$ pada sampel 50 dokumen? Jawaban: $0{,}96 \times 50 = 48$ dokumen.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas sistem penyimpanan arsip berbasis *blockchain*.</p>
+  <h4>Keterkaitan</h4>
+  <p>Berhubungan dengan penilaian nilai jual kembali di Bab 16.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpan faktur perbaikan hanya di folder akuntansi tanpa menautkannya ke nomor lambung unit di berkas pemeliharaan.</p>
+  <p><strong>Sumber:</strong> FMCSA 49 CFR Part 396 (§396.3, §396.9, §396.11, §396.17); UU No. 22/2009 tentang LLAJ.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 11: Parameter penentu dan sensitivitasnya pada KPI armada (availability, cost/km, downtime). Armada alat berat</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Otomotif dan Mesin Alat Berat). Isi bab bergerak melalui mekanisme KPI armada (availability, cost/km, downtime). Armada alat berat langkah demi langkah; Bukti, data, dan contoh pendukung KPI armada (availability, cost/km, downtime). Armada alat berat; Pertanyaan terbuka terkait KPI armada (availability, cost/km, downtime). Armada alat berat; Sejarah singkat pemahaman tentang KPI armada (availability, cost/km, downtime). Armada alat berat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada KPI armada (availability, cost/km, downtime). Armada alat berat sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 11: Pembentukan Biaya per Kilometer (Cost/km) dan Struktur TCO Armada</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan komponen biaya tetap dan variabel kendaraan jalan raya serta metode penghitungan biaya per kilometer (*cost/km*) sebagai dasar penetapan tarif dan efisiensi operasi.</p>
   <details>
-  <summary><h3>A. Mekanisme KPI armada (availability, cost/km, downtime). Armada alat berat langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Pemisahan biaya tetap (fixed) vs biaya variabel (variable) armada</h3></summary>
+  <p><strong>Catatan:</strong> Mengelompokkan seluruh pos pengeluaran armada agar analisis utilisasi dan penetapan harga angkut tidak bias.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan KPI armada (availability, cost/km, downtime). Armada alat berat secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada KPI armada (availability, cost/km, downtime). Armada alat berat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai KPI armada (availability — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu mengklasifikasikan pos biaya armada ke dalam kelompok tetap per tahun dan variabel per kilometer.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme KPI armada (availability dalam parameter penentu dan sensitivitasnya pada KPI armada (availability, cost/km, downtime). Armada alat berat</li>
-    <li>Pokok cost/km pada subbab ini</li>
-    <li>Pokok downtime). Armada alat berat langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: ketegangan track memengaruhi umur sprocket dan roller; dimensi hitung terkait: undercarriage menyerap porsi biaya perawatan terbesar</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Biaya tetap: depresiasi, asuransi, pajak kendaraan/STNK, uji KIR, bunga modal, gaji tetap pengemudi; biaya variabel: bahan bakar, ban, oli/filter PM, perbaikan korektif, tol; rujukan metodologi TCO Argonne National Laboratory (2021) dan U.S. DOE AFDC.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti KPI armada (availability, cost/km, downtime). Armada alat berat sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: mesin diesel adalah jantung semua alat berat. Pembaca dikenalkan pada kosakata pokoknya — KPI armada (availability; cost/km; downtime). Armada alat berat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada KPI armada (availability, cost/km, downtime). Armada alat berat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Biaya tetap tahunan $C_F$ (Rp/tahun); biaya variabel per km $c_V$ (Rp/km); jarak tempuh tahunan $D$ (km/tahun); total biaya per km $c_{\text{tot}}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur KPI armada (availability, cost/km, downtime). Armada alat berat diringkas oleh pakem kelompok berikut: interval servis alat berat: 250, 500, 1000, 2000 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi KPI armada (availability, cost/km, downtime). Armada alat berat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Hitung total biaya per km: $c_{\text{tot}} = \frac{C_F}{D} + c_V$. Semakin tinggi utilisasi $D$, semakin kecil beban biaya tetap per kilometer.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus KPI armada (availability dari awal sampai akhir: rumusan soal, penerapan pakem undercarriage menyerap porsi biaya perawatan terbesar pada KPI armada (availability, cost/km, downtime). Armada alat berat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data KPI armada (availability yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang KPI armada (availability, cost/km, downtime). Armada alat berat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Truk memiliki biaya tetap $C_F = \text{Rp } 240.000.000$/tahun dan biaya variabel $c_V = \text{Rp } 4.500$/km. Pada $D = 80.000$ km/tahun: $c_{\text{tot}} = \frac{240.000.000}{80.000} + 4.500 = 3.000 + 4.500 = \text{Rp } 7.500$/km. Latihan: Jika utilisasi naik menjadi $D = 120.000$ km/tahun, berapa $c_{\text{tot}}$ baru? Jawaban: $2.000 + 4.500 = \text{Rp } 6.500$/km (turun Rp 1.000/km).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada KPI armada (availability, cost/km, downtime). Armada alat berat dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung KPI armada (availability, cost/km, downtime). Armada alat berat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pelaporan pajak korporat, skema leasing akuntansi PSAK, atau pemodelan depresiasi fiskal mendalam.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, KPI armada (availability, cost/km, downtime). Armada alat berat meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada KPI armada (availability, cost/km, downtime). Armada alat berat. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung KPI armada (availability, cost/km, downtime). Armada alat berat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem ketegangan track memengaruhi umur sprocket dan roller; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil KPI armada (availability, cost/km, downtime). Armada alat berat sebagai bahan mentahnya.</p>
-
+  <p>Menggunakan input biaya BBM dan ban dari Bab 5 serta menjadi dasar Bab 12 dan Bab 16.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada KPI armada (availability, cost/km, downtime). Armada alat berat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada KPI armada (availability, cost/km, downtime). Armada alat berat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem interval servis alat berat: 250, 500, 1000, 2000 jam, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memasukkan biaya asuransi dan pajak tahunan sebagai biaya variabel per kilometer sehingga terlihat seolah-olah bisa dihilangkan saat unit diam.</p>
+  <p><strong>Sumber:</strong> Burnham et al. (2021), ANL/ESD-21/4; U.S. DOE AFDC Vehicle Cost Calculator Methodology.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung KPI armada (availability, cost/km, downtime). Armada alat berat</h3></summary>
-
+  <summary><h3>B. Perhitungan biaya pemeliharaan dan perbaikan per km (CPK M&R)</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur efisiensi murni tim bengkel dan kesehatan armada melalui biaya pemeliharaan dan perbaikan per km.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan KPI armada (availability, cost/km, downtime). Armada alat berat secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada KPI armada (availability, cost/km, downtime). Armada alat berat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil KPI armada (availability dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca dapat memisahkan CPK pemeliharaan dari bahan bakar dan ban agar kinerja bengkel mudah dibandingkan antar-unit.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam parameter penentu dan sensitivitasnya pada KPI armada (availability, cost/km, downtime). Armada alat berat</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung KPI armada (availability pada subbab ini</li>
-    <li>Kerangka: radiator kotor memicu overheat dan konsumsi boros; dimensi hitung terkait: ketegangan track memengaruhi umur sprocket dan roller</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Cakupan M&R (*Maintenance & Repair*): suku cadang PM/CM, oli/cairan, jam kerja mekanik internal, dan faktur bengkel eksternal; normalisasi lintas kelas kendaraan (LCV vs truk sedang vs truk berat).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: KPI armada (availability, cost/km, downtime). Armada alat berat dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — interval servis alat berat: 250, 500, 1000, 2000 jam. Unsur istilah yang menyusunnya (KPI armada (availability; cost/km; downtime). Armada alat berat) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada KPI armada (availability, cost/km, downtime). Armada alat berat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Total biaya M&R tahunan $C_{\text{MR}}$ (Rp/tahun); jarak tempuh $D$ (km/tahun); $\text{CPK}_{\text{MR}} = C_{\text{MR}} / D$ (Rp/km).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada KPI armada (availability, cost/km, downtime). Armada alat berat bertumpu pada pakem kelompok ini: mesin diesel adalah jantung semua alat berat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal KPI armada (availability, cost/km, downtime). Armada alat berat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung $\text{CPK}_{\text{MR}}$ bulanan dan *rolling 12-month* untuk meredam lonjakan sesaat akibat penggantian komponen besar (seperti kopling atau ban).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada KPI armada (availability, cost/km, downtime). Armada alat berat diambil kasus yang memuat KPI armada (availability, lalu KPI armada (availability, cost/km, downtime). Armada alat berat dikerjakan mengikuti pakem undercarriage menyerap porsi biaya perawatan terbesar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data KPI armada (availability dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga KPI armada (availability, cost/km, downtime). Armada alat berat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Armada 10 truk berat menempuh total $D = 1.000.000$ km/tahun dengan pengeluaran M&R total $C_{\text{MR}} = \text{Rp } 950.000.000$. Maka $\text{CPK}_{\text{MR}} = \text{Rp } 950$/km. Jika dibandingkan model truk serupa pada *benchmark* Rp 800/km, terdapat potensi efisiensi Rp 150/km ($\text{Rp } 150.000.000$/tahun). Latihan: Bila satu unit menempuh 90.000 km dengan biaya M&R Rp 108.000.000, berapa $\text{CPK}_{\text{MR}}$ unit tersebut? Jawaban: $\text{Rp } 1.200$/km.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada KPI armada (availability, cost/km, downtime). Armada alat berat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme KPI armada (availability, cost/km, downtime). Armada alat berat langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait KPI armada (availability, cost/km, downtime). Armada alat berat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas penetapan tarif angkutan logistik pasar atau margin keuntungan perusahaan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme KPI armada (availability, cost/km, downtime). Armada alat berat langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, KPI armada (availability, cost/km, downtime). Armada alat berat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait KPI armada (availability, cost/km, downtime). Armada alat berat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada KPI armada (availability, cost/km, downtime). Armada alat berat dengan pakem ketegangan track memengaruhi umur sprocket dan roller; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pertanyaan terbuka terkait KPI armada (availability, cost/km, downtime). Armada alat berat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan KPI armada (availability, cost/km, downtime). Armada alat berat secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada KPI armada (availability, cost/km, downtime). Armada alat berat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok KPI armada (availability tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait KPI armada (availability dalam parameter penentu dan sensitivitasnya pada KPI armada (availability, cost/km, downtime). Armada alat berat</li>
-    <li>Pokok cost/km pada subbab ini</li>
-    <li>Pokok downtime). Armada alat berat pada subbab ini</li>
-    <li>Kerangka: radiator kotor memicu overheat dan konsumsi boros; kerangka kerja terkait: pengecekan harian mencegah kerusakan berantai</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti KPI armada (availability, cost/km, downtime). Armada alat berat sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: mesin diesel adalah jantung semua alat berat. Pembaca dikenalkan pada kosakata pokoknya — KPI armada (availability; cost/km; downtime). Armada alat berat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada KPI armada (availability, cost/km, downtime). Armada alat berat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur KPI armada (availability, cost/km, downtime). Armada alat berat diringkas oleh pakem kelompok berikut: interval servis alat berat: 250, 500, 1000, 2000 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi KPI armada (availability, cost/km, downtime). Armada alat berat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus KPI armada (availability dari awal sampai akhir: rumusan soal, penerapan pakem sistem hidrolik diperiksa tekanannya tiap 500 jam pada KPI armada (availability, cost/km, downtime). Armada alat berat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data KPI armada (availability yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang KPI armada (availability, cost/km, downtime). Armada alat berat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada KPI armada (availability, cost/km, downtime). Armada alat berat. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung KPI armada (availability, cost/km, downtime). Armada alat berat") dan subbab berikutnya ("Sejarah singkat pemahaman tentang KPI armada (availability, cost/km, downtime). Armada alat berat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung KPI armada (availability, cost/km, downtime). Armada alat berat" sebagai bekal masuk; tanpa bekal itu, KPI armada (availability, cost/km, downtime). Armada alat berat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang KPI armada (availability, cost/km, downtime). Armada alat berat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem ketegangan track memengaruhi umur sprocket dan roller; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil KPI armada (availability, cost/km, downtime). Armada alat berat sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang KPI armada (availability, cost/km, downtime). Armada alat berat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan KPI armada (availability, cost/km, downtime). Armada alat berat secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada KPI armada (availability, cost/km, downtime). Armada alat berat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil KPI armada (availability dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang KPI armada (availability dalam parameter penentu dan sensitivitasnya pada KPI armada (availability, cost/km, downtime). Armada alat berat</li>
-    <li>Pokok cost/km pada subbab ini</li>
-    <li>Pokok downtime). Armada alat berat pada subbab ini</li>
-    <li>Kerangka: undercarriage menyerap porsi biaya perawatan terbesar; dimensi hitung terkait: pengecekan harian mencegah kerusakan berantai</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: KPI armada (availability, cost/km, downtime). Armada alat berat dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — mesin diesel adalah jantung semua alat berat. Istilah penyusunnya — KPI armada (availability; cost/km; downtime). Armada alat berat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada KPI armada (availability, cost/km, downtime). Armada alat berat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada KPI armada (availability, cost/km, downtime). Armada alat berat bertumpu pada pakem kelompok ini: interval servis alat berat: 250, 500, 1000, 2000 jam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal KPI armada (availability, cost/km, downtime). Armada alat berat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada KPI armada (availability, cost/km, downtime). Armada alat berat diambil kasus yang memuat KPI armada (availability, lalu KPI armada (availability, cost/km, downtime). Armada alat berat dikerjakan mengikuti pakem ketegangan track memengaruhi umur sprocket dan roller sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data KPI armada (availability dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga KPI armada (availability, cost/km, downtime). Armada alat berat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada KPI armada (availability, cost/km, downtime). Armada alat berat. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait KPI armada (availability, cost/km, downtime). Armada alat berat") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan KPI armada (availability, cost/km, downtime). Armada alat berat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait KPI armada (availability, cost/km, downtime). Armada alat berat" sebagai bekal masuk; tanpa bekal itu, KPI armada (availability, cost/km, downtime). Armada alat berat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan KPI armada (availability, cost/km, downtime). Armada alat berat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada KPI armada (availability, cost/km, downtime). Armada alat berat dengan pakem sistem hidrolik diperiksa tekanannya tiap 500 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan KPI armada (availability, cost/km, downtime). Armada alat berat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan KPI armada (availability, cost/km, downtime). Armada alat berat secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada KPI armada (availability, cost/km, downtime). Armada alat berat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok KPI armada (availability tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan KPI armada (availability dalam parameter penentu dan sensitivitasnya pada KPI armada (availability, cost/km, downtime). Armada alat berat</li>
-    <li>Pokok cost/km pada subbab ini</li>
-    <li>Pokok downtime). Armada alat berat pada subbab ini</li>
-    <li>Kerangka: undercarriage menyerap porsi biaya perawatan terbesar; dimensi hitung terkait: ketegangan track memengaruhi umur sprocket dan roller</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti KPI armada (availability, cost/km, downtime). Armada alat berat sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: mesin diesel adalah jantung semua alat berat. Istilah penyusunnya — KPI armada (availability; cost/km; downtime). Armada alat berat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada KPI armada (availability, cost/km, downtime). Armada alat berat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur KPI armada (availability, cost/km, downtime). Armada alat berat diringkas oleh pakem kelompok berikut: interval servis alat berat: 250, 500, 1000, 2000 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi KPI armada (availability, cost/km, downtime). Armada alat berat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus KPI armada (availability dari awal sampai akhir: rumusan soal, penerapan pakem ketegangan track memengaruhi umur sprocket dan roller pada KPI armada (availability, cost/km, downtime). Armada alat berat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data KPI armada (availability yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang KPI armada (availability, cost/km, downtime). Armada alat berat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada KPI armada (availability, cost/km, downtime). Armada alat berat. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang KPI armada (availability, cost/km, downtime). Armada alat berat") dan subbab berikutnya ("Sintesis sementara mengenai KPI armada (availability, cost/km, downtime). Armada alat berat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang KPI armada (availability, cost/km, downtime). Armada alat berat" sebagai bekal masuk; tanpa bekal itu, KPI armada (availability, cost/km, downtime). Armada alat berat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai KPI armada (availability, cost/km, downtime). Armada alat berat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem sistem hidrolik diperiksa tekanannya tiap 500 jam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil KPI armada (availability, cost/km, downtime). Armada alat berat sebagai bahan mentahnya.</p>
-
+  <p>Terhubung dengan Bab 13 (KPI biaya) dan Bab 15 (investigasi unit boros biaya).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada KPI armada (availability, cost/km, downtime). Armada alat berat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada KPI armada (availability, cost/km, downtime). Armada alat berat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem interval servis alat berat: 250, 500, 1000, 2000 jam, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Hanya mencatat biaya suku cadang yang dibeli dari luar tanpa membebankan biaya jam kerja mekanik internal.</p>
+  <p><strong>Sumber:</strong> Burnham et al. (2021), ANL/ESD-21/4; U.S. DOE AFDC Vehicle Cost Calculator Methodology.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sintesis sementara mengenai KPI armada (availability, cost/km, downtime). Armada alat berat</h3></summary>
-
+  <summary><h3>C. Dampak utilisasi rendah terhadap lonjakan biaya per kilometer</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan mengapa kendaraan jarang dipakai tetap menjadi beban finansial tinggi pada neraca armada.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan KPI armada (availability, cost/km, downtime). Armada alat berat secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada KPI armada (availability, cost/km, downtime). Armada alat berat. Pada akhir subbab, pembaca sanggup membedakan KPI armada (availability dari cost/km dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada KPI armada (availability, cost/km, downtime). Armada alat berat.</p>
-
+  <p>Pembaca mampu mengidentifikasi unit *underutilized* yang sebaiknya direlokasi atau dilepas (*right-sizing*).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai KPI armada (availability dalam parameter penentu dan sensitivitasnya pada KPI armada (availability, cost/km, downtime). Armada alat berat</li>
-    <li>Pokok cost/km pada subbab ini</li>
-    <li>Pokok downtime). Armada alat berat pada subbab ini</li>
-    <li>Kerangka: pengecekan harian mencegah kerusakan berantai; kerangka kerja terkait: ketegangan track memengaruhi umur sprocket dan roller</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Kurva hiperbolik $C_F / D$; definisi ambang utilisasi minimum per kelas kendaraan; opsi *pooling* atau sewa jangka pendek untuk kebutuhan musiman.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: KPI armada (availability, cost/km, downtime). Armada alat berat dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — mesin diesel adalah jantung semua alat berat. Unsur istilah yang menyusunnya (KPI armada (availability; cost/km; downtime). Armada alat berat) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada KPI armada (availability, cost/km, downtime). Armada alat berat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Rasio utilisasi aktual terhadap target $U = D_{\text{act}} / D_{\text{target}}$; biaya tetap per km pada kondisi aktual.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada KPI armada (availability, cost/km, downtime). Armada alat berat bertumpu pada pakem kelompok ini: interval servis alat berat: 250, 500, 1000, 2000 jam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal KPI armada (availability, cost/km, downtime). Armada alat berat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung $C_F / D_{\text{act}}$ setiap akhir semester; tandai unit dengan $U < 60\%$ untuk dievaluasi kemungkinan penggabungan rute atau pelepasan aset.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada KPI armada (availability, cost/km, downtime). Armada alat berat diambil kasus yang memuat KPI armada (availability, lalu KPI armada (availability, cost/km, downtime). Armada alat berat dikerjakan mengikuti pakem sistem hidrolik diperiksa tekanannya tiap 500 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data KPI armada (availability dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga KPI armada (availability, cost/km, downtime). Armada alat berat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Dua mobil niaga sama-sama memiliki $C_F = \text{Rp } 90.000.000$/tahun. Unit 1 menempuh 60.000 km/tahun ($C_F/D = \text{Rp } 1.500$/km), sedangkan Unit 2 hanya 15.000 km/tahun ($C_F/D = \text{Rp } 6.000$/km, empat kali lebih mahal). Latihan: Berapa kilometer minimum agar beban biaya tetap tidak melebihi Rp 2.000/km? Jawaban: $90.000.000 / 2.000 = 45.000$ km/tahun.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada KPI armada (availability, cost/km, downtime). Armada alat berat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan KPI armada (availability, cost/km, downtime). Armada alat berat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas strategi kontrak sewa harian/bulanan pihak ketiga secara hukum.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan KPI armada (availability, cost/km, downtime). Armada alat berat" sebagai bekal masuk; tanpa bekal itu, KPI armada (availability, cost/km, downtime). Armada alat berat kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada KPI armada (availability, cost/km, downtime). Armada alat berat untuk dipakai pada bab berikutnya, "Bukti dan data mengenai dispatch dan koordinasi operasi". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada KPI armada (availability, cost/km, downtime). Armada alat berat dengan pakem undercarriage menyerap porsi biaya perawatan terbesar; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melengkapi keputusan *spare fleet ratio* pada Bab 4.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mempertahankan kendaraan cadangan tua berbiaya pajak dan asuransi tinggi hanya karena "suatu saat mungkin dibutuhkan".</p>
+  <p><strong>Sumber:</strong> Burnham et al. (2021), ANL/ESD-21/4; U.S. DOE AFDC Vehicle Cost Calculator Methodology.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Alokasi biaya tidak langsung (*overhead*) bengkel armada</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung tarif jam kerja mekanik *fully loaded* agar perbandingan biaya internal dan bengkel luar berlangsung adil.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun tarif per jam bengkel internal (*shop labor rate*) yang mencakup *overhead* operasional.</p>
+  <h4>Poin bahasan</h4>
+  <p>Komponen tarif mekanik: upah dasar + tunjangan/lembur + *overhead* fasilitas (listrik, sewa, kalibrasi alat, perangkat lunak CMMS) dibagi total jam *billable* produktif.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Total biaya bengkel tahunan $C_{\text{shop}}$ (tanpa suku cadang); total jam produktif terjual ke WO $H_{\text{bill}}$; tarif jam kerja $r_{\text{lab}} = C_{\text{shop}} / H_{\text{bill}}$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pastikan penyebut memakai jam produktif yang benar-benar dibebankan ke WO (umumnya 70–80% dari jam hadir), bukan jam kerja kotor.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah bengkel internal memiliki gaji + tunjangan 4 mekanik Rp 480.000.000/tahun serta *overhead* gedung/alat Rp 240.000.000/tahun ($C_{\text{shop}} = \text{Rp } 720.000.000$). Total jam produktif tercatat $H_{\text{bill}} = 6.000$ jam/tahun. Maka $r_{\text{lab}} = 720.000.000 / 6.000 = \text{Rp } 120.000$/jam. Latihan: Bila satu WO PM-B memakan 3,5 jam mekanik, berapa biaya tenaga kerja yang wajib dibebankan? Jawaban: $3{,}5 \times 120.000 = \text{Rp } 420.000$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas akuntansi biaya pabrik manufaktur (*activity-based costing* lintas departemen).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyempurnakan akurasi perbandingan *in-house* vs *outsource* pada Bab 3.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membandingkan tarif bengkel luar (yang sudah mencakup *overhead* dan laba) hanya dengan gaji pokok mekanik internal.</p>
+  <p><strong>Sumber:</strong> Burnham et al. (2021), ANL/ESD-21/4; U.S. DOE AFDC Vehicle Cost Calculator Methodology.</p>
+  </details>
+  <details>
+  <summary><h3>E. Rekonsiliasi biaya WO terhadap buku besar keuangan (GL)</h3></summary>
+  <p><strong>Catatan:</strong> Menghindari selisih antara laporan biaya dari tim pemeliharaan (CMMS) dan pembukuan departemen keuangan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat menjalankan rekonsiliasi bulanan untuk menemukan biaya perawatan yang luput tercatat pada WO.</p>
+  <h4>Poin bahasan</h4>
+  <p>Sumber selisih umum: pembelian darurat tunai di jalan (*petty cash*), faktur bengkel luar yang belum dimasukkan ke CMMS, selisih stok gudang (*shrinkage*), dan beda waktu pencatatan (*accrual*).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Total biaya CMMS $C_{\text{CMMS}}$; total biaya *General Ledger* $C_{\text{GL}}$; varians rekonsiliasi $V_r = \frac{|C_{\text{GL}} - C_{\text{CMMS}}|}{C_{\text{GL}}} \times 100\%$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Targetkan varians $V_r < 3\%$ setiap tutup buku bulanan; telusuri setiap transaksi GL $> \text{Rp } 1.000.000$ yang belum memiliki nomor WO padanan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada tutup buku Oktober, $C_{\text{GL}} = \text{Rp } 150.000.000$ sementara $C_{\text{CMMS}} = \text{Rp } 138.000.000$. Varians sebesar $V_r = \frac{12.000.000}{150.000.000} \times 100\% = 8{,}0\%$ (melewati batas 3%). Penelusuran menemukan faktur vulkanisir ban Rp 12.000.000 belum diinput ke CMMS. Latihan: Berapa batas maksimum selisih rupiah yang dapat diterima untuk $V_r < 3\%$ pada $C_{\text{GL}} = \text{Rp } 200.000.000$? Jawaban: $< \text{Rp } 6.000.000$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas audit keuangan eksternal atau standar akuntansi internasional.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjamin keandalan angka biaya pada Bab 13 dan Bab 16.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membuat keputusan penggantian armada hanya dari data CMMS parsial tanpa mencocokkannya dengan catatan pengeluaran aktual keuangan.</p>
+  <p><strong>Sumber:</strong> Burnham et al. (2021), ANL/ESD-21/4; U.S. DOE AFDC Vehicle Cost Calculator Methodology.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 12: Bukti dan data mengenai dispatch dan koordinasi operasi</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Otomotif dan Mesin Alat Berat). Isi bab bergerak melalui pengertian dispatch dan koordinasi operasi dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar dispatch dan koordinasi operasi; Mekanisme dispatch dan koordinasi operasi langkah demi langkah; Batas keabsahan dan kegagalan model dispatch dan koordinasi operasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai dispatch dan koordinasi operasi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 12: Penganggaran Pemeliharaan, Pengendalian Suku Cadang, dan Kontrak Vendor</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengonversi rencana aktivitas PM dan proyeksi umur armada menjadi anggaran tahunan yang realistis serta mengatur pengadaan suku cadang utama.</p>
   <details>
-  <summary><h3>A. Pengertian dispatch dan koordinasi operasi dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Penyusunan anggaran pemeliharaan berbasis aktivitas (driver-based budget)</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung anggaran tahunan berdasarkan proyeksi kilometer dan umur armada, bukan sekadar menaikkan angka tahun lalu.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu dispatch dan koordinasi operasi secara tepat dalam rangkaian bukti dan data mengenai dispatch dan koordinasi operasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai dispatch — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu membangun anggaran M&R tahunan yang memisahkan PM terjadwal, korektif terduga, ban, dan *major overhaul*.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian dispatch dalam bukti dan data mengenai dispatch dan koordinasi operasi</li>
-    <li>Pokok koordinasi operasi pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: sistem hidrolik diperiksa tekanannya tiap 500 jam; dimensi hitung terkait: mesin diesel adalah jantung semua alat berat</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Pendekatan *zero-based/driver-based* (jumlah unit × proyeksi km × biaya standar per km + daftar komponen besar jatuh tempo); cadangan kontingensi untuk kerusakan tak terduga (umumnya 5–10% dari pos korektif).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: dispatch dan koordinasi operasi dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — mesin diesel adalah jantung semua alat berat. Istilah penyusunnya — dispatch; koordinasi operasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai dispatch dan koordinasi operasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Anggaran PM $B_{\text{PM}}$; anggaran korektif $B_{\text{CM}}$; anggaran ban $B_T$; cadangan *overhaul* $B_O$; total anggaran $B_{\text{tot}}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada dispatch dan koordinasi operasi bertumpu pada pakem kelompok ini: undercarriage menyerap porsi biaya perawatan terbesar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal dispatch dan koordinasi operasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung tiap pos berdasarkan volume kilometer masing-masing kelompok umur unit (armada baru di bawah garansi vs armada >5 tahun).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai dispatch dan koordinasi operasi diambil kasus yang memuat dispatch, lalu dispatch dan koordinasi operasi dikerjakan mengikuti pakem sistem hidrolik diperiksa tekanannya tiap 500 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data dispatch dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga dispatch dan koordinasi operasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Armada 20 truk menempuh 100.000 km/unit/tahun (total 2.000.000 km). Biaya standar: PM Rp 250/km, korektif Rp 350/km, ban Rp 200/km, plus 2 unit dijadwalkan *overhaul* kopling/suspensi masing-masing Rp 25.000.000. Maka $B_{\text{PM}} = \text{Rp } 500\text{ jt}$, $B_{\text{CM}} = \text{Rp } 700\text{ jt}$, $B_T = \text{Rp } 400\text{ jt}$, $B_O = \text{Rp } 50\text{ jt}$; total $B_{\text{tot}} = \text{Rp } 1.650.000.000$. Latihan: Bila rata-rata jarak tempuh tahun depan naik 10%, berapa anggaran PM baru? Jawaban: $\text{Rp } 550.000.000$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai dispatch dan koordinasi operasi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar dispatch dan koordinasi operasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas penganggaran belanja modal (CapEx) pembelian unit baru secara korporat.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, dispatch dan koordinasi operasi meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai dispatch dan koordinasi operasi. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar dispatch dan koordinasi operasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai dispatch dan koordinasi operasi dengan pakem pengecekan harian mencegah kerusakan berantai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi tolok ukur analisis varians bulanan pada Bab 12.B dan Bab 13.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada dispatch dan koordinasi operasi, kekeliruan khas pembaca adalah tertukar antara dispatch dan koordinasi operasi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menganggarkan biaya perawatan armada berusia 6 tahun sama persis dengan saat armada masih dalam masa garansi pabrik.</p>
+  <p><strong>Sumber:</strong> Burnham et al. (2021), ANL/ESD-21/4; ISO 55001:2014.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar dispatch dan koordinasi operasi</h3></summary>
-
+  <summary><h3>B. Analisis varians anggaran dan rasio biaya PM terhadap biaya korektif</h3></summary>
+  <p><strong>Catatan:</strong> Mengevaluasi apakah pembengkakan biaya berasal dari lonjakan volume operasi atau penurunan efisiensi perawatan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu dispatch dan koordinasi operasi secara tepat dalam rangkaian bukti dan data mengenai dispatch dan koordinasi operasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai dispatch — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca dapat memisahkan varians volume (kilometer) dari varians tarif/efisiensi (Rp/km) serta menghitung rasio PM:CM.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam bukti dan data mengenai dispatch dan koordinasi operasi</li>
-    <li>Pokok hubungan dasar dispatch pada subbab ini</li>
-    <li>Pokok koordinasi operasi pada subbab ini</li>
-    <li>Kerangka: ketegangan track memengaruhi umur sprocket dan roller; dimensi hitung terkait: radiator kotor memicu overheat dan konsumsi boros</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Pemisahan varians volume vs efisiensi; rasio sehat pengeluaran biaya PM terhadap total M&R (umumnya makin tinggi porsi PM terencana, makin terkendali biaya darurat); pelacakan *unplanned repair spend*.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah dispatch dan koordinasi operasi, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Pembaca dikenalkan pada kosakata pokoknya — dispatch; koordinasi operasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai dispatch dan koordinasi operasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Rasio pengeluaran terencana $R_{\text{plan}} = \frac{C_{\text{PM}}}{C_{\text{PM}} + C_{\text{CM}}} \times 100\%$; varians total $V = C_{\text{act}} - B$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: mesin diesel adalah jantung semua alat berat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks dispatch dan koordinasi operasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada dispatch dan koordinasi operasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Bila anggaran bulanan terlampaui $>5\%$, hitung terlebih dahulu anggaran fleksibel $B_{\text{flex}} = D_{\text{act}} \times c_{\text{std}}$. Selisih $C_{\text{act}} - B_{\text{flex}}$ menunjukkan varians efisiensi murni.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai dispatch dan koordinasi operasi yang memuat dispatch: diketahui dan ditanyakan ditulis lebih dulu, pakem ketegangan track memengaruhi umur sprocket dan roller diterapkan pada dispatch dan koordinasi operasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada dispatch diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada dispatch dan koordinasi operasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Anggaran bulanan ditetapkan Rp 100.000.000 untuk target 100.000 km (tarif standar Rp 1.000/km). Realisasi: 115.000 km dengan biaya Rp 118.000.000. Maka $B_{\text{flex}} = \text{Rp } 115.000.000$. Dari total varians Rp 18.000.000, sebesar Rp 15.000.000 adalah varians volume dan hanya Rp 3.000.000 (2,6%) adalah varians efisiensi murni. Latihan: Jika $C_{\text{PM}} = \text{Rp } 45\text{ jt}$ dan $C_{\text{CM}} = \text{Rp } 55\text{ jt}$, berapa rasio $R_{\text{plan}}$? Jawaban: $45\%$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai dispatch dan koordinasi operasi. Ruang subbab sebelumnya ("Pengertian dispatch dan koordinasi operasi dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme dispatch dan koordinasi operasi langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas analisis varians laporan laba rugi perusahaan secara makro.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian dispatch dan koordinasi operasi dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, dispatch dan koordinasi operasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme dispatch dan koordinasi operasi langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem sistem hidrolik diperiksa tekanannya tiap 500 jam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mengarahkan penyelidikan akar masalah di Bab 15.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada dispatch dan koordinasi operasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (mesin diesel adalah jantung semua alat berat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Langsung memangkas anggaran PM ketika biaya korektif membengkak sehingga memicu kerusakan lebih parah di kuartal berikutnya.</p>
+  <p><strong>Sumber:</strong> Burnham et al. (2021), ANL/ESD-21/4; ISO 55001:2014.</p>
   </details>
-
   <details>
-  <summary><h3>C. Mekanisme dispatch dan koordinasi operasi langkah demi langkah</h3></summary>
-
+  <summary><h3>C. Pengendalian stok suku cadang kritis dan klasifikasi ABC-VED</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan suku cadang apa yang wajib tersedia di gudang depot guna mencegah *downtime* panjang tanpa menumpuk modal mati.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu dispatch dan koordinasi operasi secara tepat dalam rangkaian bukti dan data mengenai dispatch dan koordinasi operasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai dispatch — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menggabungkan nilai konsumsi (ABC) dengan tingkat kekritisan keselamatan/operasi (VED) dalam penentuan stok.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme dispatch dalam bukti dan data mengenai dispatch dan koordinasi operasi</li>
-    <li>Pokok koordinasi operasi langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: mesin diesel adalah jantung semua alat berat; kerangka kerja terkait: interval servis alat berat: 250, 500, 1000, 2000 jam</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Klasifikasi ABC (nilai penggunaan tahunan) dan VED (*Vital, Essential, Desirable*); penetapan *reorder point* (ROP) sederhana berdasarkan waktu tunggu pemasok (*lead time*) dan stok pengaman (*safety stock*).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah dispatch dan koordinasi operasi, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: interval servis alat berat: 250, 500, 1000, 2000 jam. Unsur istilah yang menyusunnya (dispatch; koordinasi operasi) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai dispatch dan koordinasi operasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pemakaian harian rata-rata $d_u$ (unit/hari); *lead time* $L$ (hari); *safety stock* $SS$; titik pesan ulang $\text{ROP} = d_u \cdot L + SS$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: radiator kotor memicu overheat dan konsumsi boros. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks dispatch dan koordinasi operasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada dispatch dan koordinasi operasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Simpan stok pengaman lebih ketat untuk suku cadang kelas `V` (*Vital* bagi keselamatan/operasi, misal kampas rem, filter solar, relay utama); terapkan pemesanan *on-demand* untuk suku cadang kelas `CD` (*low value, desirable*).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai dispatch dan koordinasi operasi yang memuat dispatch: diketahui dan ditanyakan ditulis lebih dulu, pakem ketegangan track memengaruhi umur sprocket dan roller diterapkan pada dispatch dan koordinasi operasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada dispatch diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada dispatch dan koordinasi operasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Bengkel menggunakan filter oli rata-rata $d_u = 2$ buah/hari, *lead time* pemasok $L = 5$ hari, dan stok pengaman $SS = 6$ buah. Maka titik pesan ulang $\text{ROP} = (2 \times 5) + 6 = 16$ buah. Latihan: Jika pemasok terlambat sehingga $L$ naik menjadi 8 hari, berapa nilai ROP baru yang aman? Jawaban: $(2 \times 8) + 6 = 22$ buah.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai dispatch dan koordinasi operasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar dispatch dan koordinasi operasi") dan subbab berikutnya ("Batas keabsahan dan kegagalan model dispatch dan koordinasi operasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas perancangan perangkat lunak WMS atau optimasi multi-echelon tingkat rantai pasok nasional.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar dispatch dan koordinasi operasi" sebagai bekal masuk; tanpa bekal itu, dispatch dan koordinasi operasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model dispatch dan koordinasi operasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem mesin diesel adalah jantung semua alat berat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mendukung kesiapan *kitting* pada Bab 3.D dan penurunan MTTR pada Bab 13.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada dispatch dan koordinasi operasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (radiator kotor memicu overheat dan konsumsi boros); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menghabiskan anggaran gudang untuk suku cadang mahal yang jarang rusak sementara filter PM harian sering kehabisan stok.</p>
+  <p><strong>Sumber:</strong> Burnham et al. (2021), ANL/ESD-21/4; ISO 55001:2014.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model dispatch dan koordinasi operasi</h3></summary>
-
+  <summary><h3>D. Evaluasi kinerja vendor suku cadang dan bengkel mitra (SLA)</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur kepatuhan waktu kirim, ketepatan harga, dan mutu garansi pengerjaan bengkel pihak ketiga.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu dispatch dan koordinasi operasi secara tepat dalam rangkaian bukti dan data mengenai dispatch dan koordinasi operasi. Pada akhir subbab, pembaca sanggup membedakan dispatch dari koordinasi operasi dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai dispatch dan koordinasi operasi.</p>
-
+  <p>Pembaca mampu membuat kartu skor (*scorecard*) vendor suku cadang dan bengkel eksternal berbasis data objektif.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam bukti dan data mengenai dispatch dan koordinasi operasi</li>
-    <li>Pokok kegagalan model dispatch pada subbab ini</li>
-    <li>Pokok koordinasi operasi pada subbab ini</li>
-    <li>Kerangka: mesin diesel adalah jantung semua alat berat; kerangka kerja terkait: undercarriage menyerap porsi biaya perawatan terbesar</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Metrik SLA: *On-Time In-Full* (OTIF) pemasok suku cadang; *turnaround time* (TAT) bengkel luar; rasio klaim garansi/*rework*; perbandingan harga pasar tahunan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah dispatch dan koordinasi operasi, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: mesin diesel adalah jantung semua alat berat. Unsur istilah yang menyusunnya (dispatch; koordinasi operasi) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai dispatch dan koordinasi operasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>$\text{OTIF} = \frac{\text{Pesanan tepat waktu \& lengkap}}{\text{Total pesanan}} \times 100\%$; rata-rata waktu selesai bengkel luar (hari).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sistem hidrolik diperiksa tekanannya tiap 500 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks dispatch dan koordinasi operasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada dispatch dan koordinasi operasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Evaluasi pemasok utama setiap kuartal dengan bobot 40% mutu/garansi, 30% ketepatan waktu (OTIF/TAT), dan 30% harga; alihkan sebagian volume bila skor $<75\%$ selama dua kuartal berturut-turut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai dispatch dan koordinasi operasi yang memuat dispatch: diketahui dan ditanyakan ditulis lebih dulu, pakem pengecekan harian mencegah kerusakan berantai diterapkan pada dispatch dan koordinasi operasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada dispatch diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada dispatch dan koordinasi operasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pemasok A mengirim 40 pesanan suku cadang dalam satu kuartal, di mana 34 tepat waktu dan lengkap ($\text{OTIF} = 85\%$). Pemasok B mengirim 40 pesanan dengan 38 tepat waktu dan lengkap ($\text{OTIF} = 95\%$). Latihan: Berapa selisih jumlah keterlambatan antara Pemasok A dan Pemasok B? Jawaban: $6 - 2 = 4$ pesanan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai dispatch dan koordinasi operasi. Ruang subbab sebelumnya ("Mekanisme dispatch dan koordinasi operasi langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai dispatch dan koordinasi operasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas proses tender hukum pengadaan publik.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme dispatch dan koordinasi operasi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, dispatch dan koordinasi operasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai dispatch dan koordinasi operasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem undercarriage menyerap porsi biaya perawatan terbesar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mendukung keputusan *outsource* di Bab 3.E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada dispatch dan koordinasi operasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sistem hidrolik diperiksa tekanannya tiap 500 jam); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memilih vendor suku cadang termurah semata tanpa menghitung kerugian *downtime* akibat keterlambatan kirim atau komponen palsu.</p>
+  <p><strong>Sumber:</strong> Burnham et al. (2021), ANL/ESD-21/4; ISO 55001:2014.</p>
   </details>
-
   <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai dispatch dan koordinasi operasi</h3></summary>
-
+  <summary><h3>E. Kebijakan suku cadang OEM vs aftermarket berkualitas setara</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun aturan teknis pemilihan suku cadang asli pabrikan versus alternatif *aftermarket* berdasarkan tingkat risiko sistem.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu dispatch dan koordinasi operasi secara tepat dalam rangkaian bukti dan data mengenai dispatch dan koordinasi operasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil dispatch dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca dapat membedakan sistem kendaraan yang wajib memakai OEM dari komponen yang aman memakai *aftermarket* terverifikasi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai dispatch dalam bukti dan data mengenai dispatch dan koordinasi operasi</li>
-    <li>Pokok koordinasi operasi pada subbab ini</li>
-    <li>Kerangka: mesin diesel adalah jantung semua alat berat; kerangka kerja terkait: ketegangan track memengaruhi umur sprocket dan roller</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Zona wajib OEM/Tier-1 (komponen keselamatan rem/kemudi, sensor manajemen mesin kritis, *seal* internal transmisi); zona *aftermarket* teruji (filter udara kabin, bohlam, wiper, bodi minor); uji coba terukur (*pilot test*) sebelum adopsi massal.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti dispatch dan koordinasi operasi sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: pengecekan harian mencegah kerusakan berantai. Istilah penyusunnya — dispatch; koordinasi operasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai dispatch dan koordinasi operasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Biaya per kilometer komponen $c_{\text{part}} = P / L$ (Rp/km), dengan $P$ harga beli dan $L$ umur pakai aktual.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur dispatch dan koordinasi operasi diringkas oleh pakem kelompok berikut: mesin diesel adalah jantung semua alat berat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi dispatch dan koordinasi operasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Selalu bandingkan $c_{\text{part}}$, bukan harga beli satuan $P$. Sebuah suku cadang lebih murah 30% tetapi berumur 50% lebih pendek sebenarnya jauh lebih mahal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus dispatch dari awal sampai akhir: rumusan soal, penerapan pakem sistem hidrolik diperiksa tekanannya tiap 500 jam pada dispatch dan koordinasi operasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data dispatch yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang dispatch dan koordinasi operasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Filter bahan bakar OEM berharga Rp 300.000 dengan umur aman 20.000 km ($c_{\text{part}} = \text{Rp } 15$/km). Filter murah tanpa merek berharga Rp 180.000 tetapi harus diganti tiap 10.000 km ($c_{\text{part}} = \text{Rp } 18$/km), belum termasuk tambahan jam kerja mekanik dan risiko injektor rusak. Latihan: Berapa biaya per km jika *aftermarket* Tier-1 berharga Rp 240.000 dan terbukti tahan 20.000 km? Jawaban: $\text{Rp } 12$/km (hemat 20% dibanding OEM).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai dispatch dan koordinasi operasi. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model dispatch dan koordinasi operasi") dan subbab berikutnya ("Pertanyaan terbuka terkait dispatch dan koordinasi operasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas uji metalurgi keaslian suku cadang di laboratorium.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model dispatch dan koordinasi operasi" sebagai bekal masuk; tanpa bekal itu, dispatch dan koordinasi operasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait dispatch dan koordinasi operasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem radiator kotor memicu overheat dan konsumsi boros; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil dispatch dan koordinasi operasi sebagai bahan mentahnya.</p>
-
+  <p>Menekan biaya variabel M&R pada Bab 11.B tanpa mengorbankan keselamatan.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada dispatch dan koordinasi operasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai dispatch dan koordinasi operasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem mesin diesel adalah jantung semua alat berat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Membeli kampas rem dan selang hidrolik berharga sangat murah tanpa sertifikasi mutu untuk menghemat anggaran bulanan.</p>
+  <p><strong>Sumber:</strong> Burnham et al. (2021), ANL/ESD-21/4; ISO 55001:2014.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Pertanyaan terbuka terkait dispatch dan koordinasi operasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu dispatch dan koordinasi operasi secara tepat dalam rangkaian bukti dan data mengenai dispatch dan koordinasi operasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok dispatch tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait dispatch dalam bukti dan data mengenai dispatch dan koordinasi operasi</li>
-    <li>Pokok koordinasi operasi pada subbab ini</li>
-    <li>Kerangka: radiator kotor memicu overheat dan konsumsi boros; dimensi hitung terkait: ketegangan track memengaruhi umur sprocket dan roller</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti dispatch dan koordinasi operasi sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Istilah penyusunnya — dispatch; koordinasi operasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai dispatch dan koordinasi operasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur dispatch dan koordinasi operasi diringkas oleh pakem kelompok berikut: pengecekan harian mencegah kerusakan berantai. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi dispatch dan koordinasi operasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus dispatch dari awal sampai akhir: rumusan soal, penerapan pakem interval servis alat berat: 250, 500, 1000, 2000 jam pada dispatch dan koordinasi operasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data dispatch yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang dispatch dan koordinasi operasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai dispatch dan koordinasi operasi. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai dispatch dan koordinasi operasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai dispatch dan koordinasi operasi" sebagai bekal masuk; tanpa bekal itu, dispatch dan koordinasi operasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai dispatch dan koordinasi operasi untuk dipakai pada bab berikutnya, "Teknik analisis terkait diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem sistem hidrolik diperiksa tekanannya tiap 500 jam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil dispatch dan koordinasi operasi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada dispatch dan koordinasi operasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai dispatch dan koordinasi operasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pengecekan harian mencegah kerusakan berantai, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 13: Teknik analisis terkait diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Otomotif dan Mesin Alat Berat). Isi bab bergerak melalui besaran penentu dan hubungan dasar diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan; Bukti, data, dan contoh pendukung diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan; Salah tafsir yang lazim mengenai diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan; Pertanyaan terbuka terkait diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 13: KPI Ketersediaan Armada: Availability, MTBF, dan MTTR</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mendefinisikan formula baku, aturan pencatatan jam, dan cara membaca indikator ketersediaan armada sesuai rujukan ISO 55001 dan EN 15341.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan</h3></summary>
-
+  <summary><h3>A. Ketersediaan inheren ($A_i$) vs ketersediaan operasional ($A_o$)</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan ketersediaan murni peralatan dari ketersediaan nyata yang dialami departemen operasi/pengiriman.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan secara tepat dalam rangkaian teknik analisis terkait diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menghitung dan membedakan $A_i$ dan $A_o$ dengan konsisten menggunakan aturan jam yang tepat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam teknik analisis terkait diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan</li>
-    <li>Pokok hubungan dasar diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan pada subbab ini</li>
-    <li>Kerangka: mesin diesel adalah jantung semua alat berat; kerangka kerja terkait: interval servis alat berat: 250, 500, 1000, 2000 jam</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Perbedaan mendasar: $A_i$ hanya menghitung perbaikan aktif korektif (mengabaikan PM dan waktu tunggu suku cadang); $A_o$ mencakup seluruh kehilangan waktu (PM, korektif, tunggu suku cadang, administrasi).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — radiator kotor memicu overheat dan konsumsi boros. Istilah penyusunnya — diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$\text{MTBF}$ (jam); $\text{MTTR}$ (jam perbaikan aktif); $\text{MDT}$ (*mean downtime* total per kejadian termasuk tunggu); $T_{\text{req}}$ (jam wajib operasi).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan bertumpu pada pakem kelompok ini: undercarriage menyerap porsi biaya perawatan terbesar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung $A_i = \frac{\text{MTBF}}{\text{MTBF} + \text{MTTR}} \times 100\%$ dan $A_o = \frac{T_{\text{req}} - T_{\text{down,tot}}}{T_{\text{req}}} \times 100\%$. Laporkan keduanya berdampingan agar terlihat jelas apakah masalah ada di keandalan unit atau di kelambatan logistik bengkel.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan diambil kasus yang memuat diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan, lalu diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dikerjakan mengikuti pakem ketegangan track memengaruhi umur sprocket dan roller sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Truk dijadwalkan beroperasi $T_{\text{req}} = 600$ jam/bulan, mengalami 2 kali kerusakan mendadak dengan waktu perbaikan aktif masing-masing 3 jam (total 6 jam) serta waktu tunggu suku cadang 12 jam (total korektif 18 jam), ditambah PM terjadwal 6 jam. Waktu operasi nyata: $600 - 24 = 576$ jam. Maka $\text{MTBF} = 576/2 = 288$ jam, $\text{MTTR} = 6/2 = 3$ jam. Diperoleh $A_i = \frac{288}{288 + 3} = 98{,}97\%$, sedangkan $A_o = \frac{576}{600} = 96{,}00\%$. Latihan: Jika waktu tunggu suku cadang dipangkas dari 12 jam menjadi 0 jam, berapa $A_o$ baru? Jawaban: $(600 - 12)/600 = 98{,}00\%$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas model ketersediaan *achieved* ($A_a$) untuk sistem militer/penerbangan.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan meletakkan bekal bagi seluruh rangkaian teknik analisis terkait diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan teknik analisis terkait diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dengan pakem pengecekan harian mencegah kerusakan berantai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan langsung target armada Bab 1.B dengan ukuran *spare fleet* Bab 4.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan, kekeliruan khas pembaca adalah tertukar antara diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Melaporkan angka $A_i$ kepada manajemen operasi sebagai bukti bahwa armada hampir 99% siap jalan padahal truk sering tertahan menunggu suku cadang.</p>
+  <p><strong>Sumber:</strong> ISO 55001:2014; EN 15341:2019 (NF EN 15341+A1:2022).</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan</h3></summary>
-
+  <summary><h3>B. Perhitungan MTBF berbasis jam operasi dan jarak antar-kegagalan (MDBF)</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur keandalan armada jalan raya baik dalam basis jam operasi maupun kilometer tempuh (*Mean Distance Between Failures*).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan secara tepat dalam rangkaian teknik analisis terkait diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung MTBF dan MDBF serta memahami aturan pengecualian kejadian kegagalan yang sah.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam teknik analisis terkait diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan pada subbab ini</li>
-    <li>Kerangka: undercarriage menyerap porsi biaya perawatan terbesar; kerangka kerja terkait: radiator kotor memicu overheat dan konsumsi boros</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Definisi kegagalan yang dihitung (*qualifying failure*): penghentian tidak terencana yang mengharuskan perbaikan sebelum unit dapat melanjutkan tugas; perbandingan MTBF (jam) vs MDBF (km) untuk truk jarak jauh.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: ketegangan track memengaruhi umur sprocket dan roller. Unsur istilah yang menyusunnya (diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Total jam operasi aktual $T_{\text{op}}$; total jarak operasi $D_{\text{op}}$ (km); jumlah kegagalan $N_f$; $\text{MTBF} = T_{\text{op}}/N_f$; $\text{MDBF} = D_{\text{op}}/N_f$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan diringkas oleh pakem kelompok berikut: mesin diesel adalah jantung semua alat berat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tetapkan definisi tunggal *qualifying failure* sebelum membandingkan antar-bulan; apabila $N_f = 0$, laporkan jam eksposur beserta jumlah kegagalan nol (jangan membagi dengan nol).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dari awal sampai akhir: rumusan soal, penerapan pakem pengecekan harian mencegah kerusakan berantai pada diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Sub-armada 10 truk menempuh total $D_{\text{op}} = 100.000$ km ($T_{\text{op}} = 2.000$ jam) dalam satu bulan dan mengalami $N_f = 4$ kerusakan mendadak. Maka $\text{MTBF} = 2.000/4 = 500$ jam dan $\text{MDBF} = 100.000/4 = 25.000$ km. Latihan: Jika jumlah kerusakan turun menjadi 2 pada jarak tempuh sama, berapa MDBF baru? Jawaban: $100.000 / 2 = 50.000$ km.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan") dan subbab berikutnya ("Salah tafsir yang lazim mengenai diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pemodelan probabilistik distribusi Weibull mendalam (ranah Teknik Keandalan Buku 01–10).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan" sebagai bekal masuk; tanpa bekal itu, diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem radiator kotor memicu overheat dan konsumsi boros; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan secara tepat dalam rangkaian teknik analisis terkait diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dalam teknik analisis terkait diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan</li>
-    <li>Kerangka: radiator kotor memicu overheat dan konsumsi boros; kerangka kerja terkait: interval servis alat berat: 250, 500, 1000, 2000 jam</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: mesin diesel adalah jantung semua alat berat. Istilah penyusunnya — diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: undercarriage menyerap porsi biaya perawatan terbesar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan yang memuat diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan: diketahui dan ditanyakan ditulis lebih dulu, pakem interval servis alat berat: 250, 500, 1000, 2000 jam diterapkan pada diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan") dan subbab berikutnya ("Pertanyaan terbuka terkait diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan" sebagai bekal masuk; tanpa bekal itu, diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem pengecekan harian mencegah kerusakan berantai dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi dasar evaluasi tren keandalan di Bab 15.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (undercarriage menyerap porsi biaya perawatan terbesar); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memasukkan kecelakaan lalu lintas atau ban tertusuk paku sebagai kegagalan keandalan mekanis saat menilai performa PM.</p>
+  <p><strong>Sumber:</strong> ISO 55001:2014; EN 15341:2019 (NF EN 15341+A1:2022).</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan</h3></summary>
-
+  <summary><h3>C. Dekomposisi MTTR dan Mean Downtime (MDT) untuk menemukan hambatan bengkel</h3></summary>
+  <p><strong>Catatan:</strong> Memecah total waktu henti perbaikan menjadi fase diagnosis, tunggu suku cadang, perbaikan aktif, dan uji pelepasan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan secara tepat dalam rangkaian teknik analisis terkait diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca dapat mengidentifikasi komponen waktu perbaikan mana yang menyumbang porsi terbesar terhadap keterlambatan rilis unit.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dalam teknik analisis terkait diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan</li>
-    <li>Kerangka: ketegangan track memengaruhi umur sprocket dan roller; dimensi hitung terkait: sistem hidrolik diperiksa tekanannya tiap 500 jam</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Empat fase pemulihan: *diagnostic time*, *parts/approval wait*, *active wrench time*, dan *inspection/release time*; selisih antara MTTR (aktif) dan MDT (total).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — interval servis alat berat: 250, 500, 1000, 2000 jam. Unsur istilah yang menyusunnya (diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Total waktu henti perbaikan $T_{\text{mdt}}$ (jam); waktu perbaikan aktif $T_{\text{act}}$ (jam); jumlah perbaikan selesai $N_r$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan bertumpu pada pakem kelompok ini: sistem hidrolik diperiksa tekanannya tiap 500 jam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung $\text{MTTR} = T_{\text{act}} / N_r$ dan $\text{MDT} = T_{\text{mdt}} / N_r$. Bila $\text{MDT} / \text{MTTR} > 2{,}0$, masalah utama ada pada logistik suku cadang atau birokrasi persetujuan, bukan kecepatan tangan mekanik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan diambil kasus yang memuat diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan, lalu diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dikerjakan mengikuti pakem mesin diesel adalah jantung semua alat berat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Satu truk mogok membutuhkan 1 jam diagnosis, 8 jam tunggu persetujuan PO dan kirim suku cadang, 2,5 jam bongkar-pasang, dan 0,5 jam uji jalan. Maka waktu aktif = $3{,}5$ jam (diagnosis+kerja+uji), sedangkan total *downtime* = $12{,}0$ jam (rasio $12/3{,}5 = 3{,}4\times$). Latihan: Jika persetujuan PO dipercepat sehingga tunggu turun jadi 2 jam, berapa persen penurunan total *downtime*? Jawaban: $6 / 12 \times 100\% = 50\%$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan") dan subbab berikutnya ("Sintesis sementara mengenai diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas studi waktu-dan-gerak (*time-and-motion study*) pergerakan mekanik di bengkel.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan" sebagai bekal masuk; tanpa bekal itu, diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan teknik analisis terkait diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dengan pakem pengecekan harian mencegah kerusakan berantai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Terkait langsung dengan manfaat *kitting* di Bab 3.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menekan mekanik agar bekerja lebih cepat (mengorbankan mutu) saat 70% waktu henti justru habis menunggu tanda tangan pembelian suku cadang.</p>
+  <p><strong>Sumber:</strong> ISO 55001:2014; EN 15341:2019 (NF EN 15341+A1:2022).</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan</h3></summary>
-
+  <summary><h3>D. Tingkat pemanfaatan (*utilization*) vs ketersediaan (*availability*)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan perbedaan antara unit siap pakai (*available*) dan unit yang benar-benar digunakan oleh operasi (*utilized*).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan secara tepat dalam rangkaian teknik analisis terkait diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu mendeteksi apakah kekurangan armada disebabkan kinerja bengkel buruk atau penjadwalan rute yang tidak efisien.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dalam teknik analisis terkait diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan</li>
-    <li>Kerangka: pengecekan harian mencegah kerusakan berantai; kerangka kerja terkait: mesin diesel adalah jantung semua alat berat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Matriks 4 kuadran: tersedia tinggi & utilisasi tinggi (ideal); tersedia tinggi & utilisasi rendah (kelebihan unit/permintaan kurang); tersedia rendah (masalah perawatan); utilisasi melebihi kapasitas aman (risiko PM terlewati).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: mesin diesel adalah jantung semua alat berat. Pembaca dikenalkan pada kosakata pokoknya — diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Rasio utilisasi $U = \frac{T_{\text{used}}}{T_{\text{avail}}} \times 100\%$, dengan $T_{\text{avail}} = T_{\text{req}} - T_{\text{down}}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan diringkas oleh pakem kelompok berikut: sistem hidrolik diperiksa tekanannya tiap 500 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Hitung $A_o$ dan $U$ secara terpisah agar tim bengkel bertanggung jawab atas $A_o$ sementara tim operasi/komersial bertanggung jawab atas $U$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dari awal sampai akhir: rumusan soal, penerapan pakem pengecekan harian mencegah kerusakan berantai pada diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Dalam sebulan ($T_{\text{req}} = 500$ jam), truk siap pakai selama $T_{\text{avail}} = 460$ jam ($A_o = 92\%$), tetapi hanya ditugaskan beroperasi $T_{\text{used}} = 345$ jam. Maka $U = (345/460) \times 100\% = 75{,}0\%$. Latihan: Jika operasi berhasil menaikkan $T_{\text{used}}$ menjadi 414 jam tanpa mengubah waktu henti bengkel, berapa $U$ baru? Jawaban: $(414/460) \times 100\% = 90{,}0\%$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas strategi pemasaran komersial untuk mencari muatan balik (*backhaul*).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan" sebagai bekal masuk; tanpa bekal itu, diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan untuk dipakai pada bab berikutnya, "Model teoretis untuk biaya per km dan pembentukan biaya". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem interval servis alat berat: 250, 500, 1000, 2000 jam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil diagnostik DTC/OBD (milik Buku 22 (Rekayasa Terapan dan sebagai bahan mentahnya.</p>
-
+  <p>Melengkapi analisis utilisasi rendah pada Bab 11.C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyalahkan bengkel atas rendahnya pendapatan armada padahal ketersediaan unit sudah >95% dan truk hanya menganggur menunggu muatan.</p>
+  <p><strong>Sumber:</strong> ISO 55001:2014; EN 15341:2019 (NF EN 15341+A1:2022).</p>
   </details>
-
+  <details>
+  <summary><h3>E. Hierarki papan skor KPI (Leading vs Lagging Indicators)</h3></summary>
+  <p><strong>Catatan:</strong> Memisahkan indikator prediktif harian (*leading*) dari indikator hasil bulanan (*lagging*) dalam laporan manajemen.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun dasbor KPI armada berisi kombinasi seimbang antara indikator pemicu dan hasil.</p>
+  <h4>Poin bahasan</h4>
+  <p>Indikator *leading*: *PM Compliance* (%), *DVIR submission rate* (%), *ready backlog* (minggu), *kitting rate* (%); indikator *lagging*: *Availability* ($A_o$), *Cost/km*, *roadside breakdowns*, *vehicle OOS rate*.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Target *benchmark* indikatif (*leading*): $C_{\text{PM}} \ge 95\%$, *kitting* $\ge 90\%$; (*lagging*): $A_o \ge 92\%$, *comeback* $<3\%$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tinjau indikator *leading* dalam rapat operasional mingguan untuk koreksi cepat; tinjau indikator *lagging* dalam evaluasi bulanan bersama direksi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Saat *PM Compliance* turun dari 95% ke 82% di bulan Januari (*leading*), *roadside breakdown* baru melonjak di bulan Maret (*lagging*). Menindak penurunan indikator *leading* lebih awal mencegah krisis dua bulan kemudian. Latihan: Kelompokkan metrik berikut ke *leading* atau *lagging*: (a) *Cost/km*, (b) *Kepatuhan DVIR*, (c) *MTTR*. Jawaban: (a) *lagging*, (b) *leading*, (c) *lagging*.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas perancangan visualisasi *Business Intelligence* (BI) tingkat pemrograman SQL/DAX.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan KPI dari Bab 2, 3, 7, 10, dan 11 dalam satu kerangka tata kelola.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya memantau *availability* dan biaya akhir bulan tanpa pernah melacak apakah jadwal PM benar-benar ditepati.</p>
+  <p><strong>Sumber:</strong> ISO 55001:2014; EN 15341:2019 (NF EN 15341+A1:2022).</p>
+  </details>
+  <details>
+  <summary><h3>F. Normalisasi KPI lintas sub-armada dan pencegahan distorsi metrik</h3></summary>
+  <p><strong>Catatan:</strong> Menghindari perbandingan tidak adil antara armada baru rute tol dengan armada tua rute ekstrem.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat membuat perbandingan *apples-to-apples* menggunakan pengelompokan kohort umur dan siklus tugas.</p>
+  <h4>Poin bahasan</h4>
+  <p>Segmentasi berdasarkan kelas GVWR, umur kendaraan (0–2, 3–5, >5 tahun), dan keparahan rute; bahaya *Goodhart's Law* ketika bonus mekanik dikaitkan langsung pada satu angka KPI tanpa penyeimbang mutu.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>KPI dinormalisasi per kelompok kohort; pasangan KPI penyeimbang (misal *PM Compliance* vs *Repeat Repair Rate*).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Sajikan setiap tabel KPI dengan minimal dua dimensi (kohort umur dan kelas kendaraan) serta pasangkan indikator kecepatan dengan indikator kualitas.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Cabang A mengoperasikan truk baru (rata-rata 1,5 tahun) dengan $\text{CPK}_{\text{MR}} = \text{Rp } 550$/km, sedangkan Cabang B mengoperasikan truk tua (rata-rata 6,5 tahun) dengan $\text{CPK}_{\text{MR}} = \text{Rp } 1.050$/km. Menyimpulkan Cabang B buruk tanpa mempertimbangkan umur adalah keliru. Latihan: Sebutkan 1 indikator penyeimbang yang wajib dipasangkan jika teknisi diberi target mempercepat waktu servis PM. Jawaban: *Repeat repair rate* atau *roadside breakdown* dalam 30 hari pasca-PM.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas desain skema bonus SDM berbasis kompensasi eksekutif.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup kerangka KPI Bab 13 sebelum masuk ke analisis mendalam *downtime* di Bab 14.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghukum manajer bengkel atas kenaikan biaya per km pada unit yang sudah melewati umur ekonomisnya.</p>
+  <p><strong>Sumber:</strong> ISO 55001:2014; EN 15341:2019 (NF EN 15341+A1:2022).</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 14: Model teoretis untuk biaya per km dan pembentukan biaya</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Otomotif dan Mesin Alat Berat). Isi bab bergerak melalui bukti, data, dan contoh pendukung biaya per km dan pembentukan biaya; Batas keabsahan dan kegagalan model biaya per km dan pembentukan biaya; Salah tafsir yang lazim mengenai biaya per km dan pembentukan biaya; Pertanyaan terbuka terkait biaya per km dan pembentukan biaya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk biaya per km dan pembentukan biaya sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 14: Analisis Downtime dan Kerugian Ekonomi Armada</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengkuantifikasi jenis-jenis *downtime*, metode penghitungan biaya peluang kehilangan pendapatan, dan strategi pemangkasan waktu henti tak terencana.</p>
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung biaya per km dan pembentukan biaya</h3></summary>
-
+  <summary><h3>A. Taksonomi downtime: terjadwal, tidak terjadwal, tunggu suku cadang, dan kecelakaan</h3></summary>
+  <p><strong>Catatan:</strong> Memisahkan penyebab *downtime* agar tindakan perbaikan tepat sasaran ke unit penanggung jawab.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya per km dan pembentukan biaya secara tepat dalam rangkaian model teoretis untuk biaya per km dan pembentukan biaya. Pada akhir subbab, pembaca sanggup membedakan biaya per km dari pembentukan biaya dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk biaya per km dan pembentukan biaya.</p>
-
+  <p>Pembaca mampu mengklasifikasikan setiap jam henti kendaraan ke dalam kategori kode penyebab yang saling lepas (*mutually exclusive*).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam model teoretis untuk biaya per km dan pembentukan biaya</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung biaya per km pada subbab ini</li>
-    <li>Kerangka: pengecekan harian mencegah kerusakan berantai; kerangka kerja terkait: radiator kotor memicu overheat dan konsumsi boros</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Empat kelompok utama: *planned PM/KIR*, *unplanned mechanical breakdown*, *parts/approval/bay wait*, dan *accident/external*; aturan tidak menghitung ganda saat PM dikerjakan bersamaan dengan perbaikan korektif.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti biaya per km dan pembentukan biaya sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Pembaca dikenalkan pada kosakata pokoknya — biaya per km; pembentukan biaya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk biaya per km dan pembentukan biaya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Total *downtime* $T_d = T_{\text{plan}} + T_{\text{mech}} + T_{\text{wait}} + T_{\text{ext}}$ (jam).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur biaya per km dan pembentukan biaya diringkas oleh pakem kelompok berikut: sistem hidrolik diperiksa tekanannya tiap 500 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi biaya per km dan pembentukan biaya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Catat waktu mulai (*check-in*) hingga waktu selesai (*ready-to-dispatch*) dengan pemisah status tiap kali unit berpindah dari tunggu suku cadang ke pengerjaan aktif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus biaya per km dari awal sampai akhir: rumusan soal, penerapan pakem mesin diesel adalah jantung semua alat berat pada biaya per km dan pembentukan biaya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data biaya per km yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang biaya per km dan pembentukan biaya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Satu armada mencatat total 400 jam henti dalam sebulan: 120 jam PM terjadwal, 100 jam perbaikan mekanis aktif, 140 jam tunggu suku cadang, dan 40 jam perbaikan kecelakaan. Porsi terbesar justru waktu tunggu ($140/400 = 35\%$). Latihan: Jika waktu tunggu dipangkas separuhnya, berapa persen total *downtime* armada berkurang? Jawaban: $70 / 400 \times 100\% = 17{,}5\%$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk biaya per km dan pembentukan biaya. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model biaya per km dan pembentukan biaya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas prosedur klaim asuransi tabrakan lalu lintas.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, biaya per km dan pembentukan biaya meletakkan bekal bagi seluruh rangkaian model teoretis untuk biaya per km dan pembentukan biaya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model biaya per km dan pembentukan biaya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem pengecekan harian mencegah kerusakan berantai; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil biaya per km dan pembentukan biaya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model biaya per km dan pembentukan biaya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya per km dan pembentukan biaya secara tepat dalam rangkaian model teoretis untuk biaya per km dan pembentukan biaya. Pada akhir subbab, pembaca sanggup membedakan biaya per km dari pembentukan biaya dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk biaya per km dan pembentukan biaya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam model teoretis untuk biaya per km dan pembentukan biaya</li>
-    <li>Pokok kegagalan model biaya per km pada subbab ini</li>
-    <li>Pokok pembentukan biaya pada subbab ini</li>
-    <li>Kerangka: mesin diesel adalah jantung semua alat berat; kerangka kerja terkait: radiator kotor memicu overheat dan konsumsi boros</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: biaya per km dan pembentukan biaya dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — undercarriage menyerap porsi biaya perawatan terbesar. Pembaca dikenalkan pada kosakata pokoknya — biaya per km; pembentukan biaya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk biaya per km dan pembentukan biaya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada biaya per km dan pembentukan biaya bertumpu pada pakem kelompok ini: radiator kotor memicu overheat dan konsumsi boros. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal biaya per km dan pembentukan biaya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk biaya per km dan pembentukan biaya diambil kasus yang memuat biaya per km, lalu biaya per km dan pembentukan biaya dikerjakan mengikuti pakem pengecekan harian mencegah kerusakan berantai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data biaya per km dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga biaya per km dan pembentukan biaya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk biaya per km dan pembentukan biaya. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung biaya per km dan pembentukan biaya") dan subbab berikutnya ("Salah tafsir yang lazim mengenai biaya per km dan pembentukan biaya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung biaya per km dan pembentukan biaya" sebagai bekal masuk; tanpa bekal itu, biaya per km dan pembentukan biaya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai biaya per km dan pembentukan biaya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan model teoretis untuk biaya per km dan pembentukan biaya dengan pakem sistem hidrolik diperiksa tekanannya tiap 500 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai biaya per km dan pembentukan biaya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya per km dan pembentukan biaya secara tepat dalam rangkaian model teoretis untuk biaya per km dan pembentukan biaya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai biaya per km — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai biaya per km dalam model teoretis untuk biaya per km dan pembentukan biaya</li>
-    <li>Pokok pembentukan biaya pada subbab ini</li>
-    <li>Kerangka: sistem hidrolik diperiksa tekanannya tiap 500 jam; dimensi hitung terkait: radiator kotor memicu overheat dan konsumsi boros</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti biaya per km dan pembentukan biaya sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Istilah penyusunnya — biaya per km; pembentukan biaya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk biaya per km dan pembentukan biaya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur biaya per km dan pembentukan biaya diringkas oleh pakem kelompok berikut: pengecekan harian mencegah kerusakan berantai. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi biaya per km dan pembentukan biaya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus biaya per km dari awal sampai akhir: rumusan soal, penerapan pakem ketegangan track memengaruhi umur sprocket dan roller pada biaya per km dan pembentukan biaya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data biaya per km yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang biaya per km dan pembentukan biaya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk biaya per km dan pembentukan biaya dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model biaya per km dan pembentukan biaya") dan subbab berikutnya ("Pertanyaan terbuka terkait biaya per km dan pembentukan biaya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model biaya per km dan pembentukan biaya" sebagai bekal masuk; tanpa bekal itu, biaya per km dan pembentukan biaya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait biaya per km dan pembentukan biaya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem radiator kotor memicu overheat dan konsumsi boros; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil biaya per km dan pembentukan biaya sebagai bahan mentahnya.</p>
-
+  <p>Meneruskan struktur status armada Bab 4.E dan KPI Bab 13.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada biaya per km dan pembentukan biaya rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk biaya per km dan pembentukan biaya. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pengecekan harian mencegah kerusakan berantai, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menyatukan semua jam kendaraan di bengkel ke dalam satu angka "*downtime*" tanpa memisahkan PM terjadwal dari kerusakan mendadak.</p>
+  <p><strong>Sumber:</strong> EN 15341:2019; Burnham et al. (2021), ANL/ESD-21/4.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait biaya per km dan pembentukan biaya</h3></summary>
-
+  <summary><h3>B. Menghitung biaya langsung vs biaya peluang (opportunity cost) per hari downtime</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur dampak finansial nyata setiap hari truk tidak beroperasi di luar tagihan bengkel.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya per km dan pembentukan biaya secara tepat dalam rangkaian model teoretis untuk biaya per km dan pembentukan biaya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok biaya per km tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca dapat menghitung total kerugian ekonomi harian armada akibat kerusakan mendadak.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait biaya per km dalam model teoretis untuk biaya per km dan pembentukan biaya</li>
-    <li>Pokok pembentukan biaya pada subbab ini</li>
-    <li>Kerangka: interval servis alat berat: 250, 500, 1000, 2000 jam; dimensi hitung terkait: mesin diesel adalah jantung semua alat berat</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Biaya langsung (suku cadang, jasa derek, lembur mekanik, sewa truk pengganti); biaya tidak langsung/peluang (margin kontribusi pengiriman hilang, penalti keterlambatan SLA, biaya tetap harian yang tetap berjalan).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: biaya per km dan pembentukan biaya dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — undercarriage menyerap porsi biaya perawatan terbesar. Unsur istilah yang menyusunnya (biaya per km; pembentukan biaya) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk biaya per km dan pembentukan biaya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Biaya tetap harian $c_{F,d} = C_F / 365$; margin hilang harian $m_d$; biaya sewa pengganti $c_{\text{rent}}$; total kerugian harian $L_d$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada biaya per km dan pembentukan biaya bertumpu pada pakem kelompok ini: sistem hidrolik diperiksa tekanannya tiap 500 jam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal biaya per km dan pembentukan biaya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung $L_d = c_{F,d} + \min(c_{\text{rent}}, m_d + \text{penalti})$ (pilih biaya sewa pengganti bila truk benar-benar disewa untuk menutup pengiriman, agar tidak menghitung ganda).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk biaya per km dan pembentukan biaya diambil kasus yang memuat biaya per km, lalu biaya per km dan pembentukan biaya dikerjakan mengikuti pakem mesin diesel adalah jantung semua alat berat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data biaya per km dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga biaya per km dan pembentukan biaya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Truk memiliki biaya tetap $C_F = \text{Rp } 219.000.000$/tahun ($c_{F,d} = \text{Rp } 600.000$/hari). Untuk mengganti truk yang mogok selama 3 hari, perusahaan menyewa truk luar seharga Rp 1.800.000/hari. Kerugian total *downtime* 3 hari (di luar biaya bengkel) adalah $3 \times (600.000 + 1.800.000) = \text{Rp } 7.200.000$. Latihan: Jika sewa pengganti Rp 1.500.000/hari dan *downtime* berlangsung 4 hari, berapa total biaya tetap + sewa? Jawaban: $4 \times (600.000 + 1.500.000) = \text{Rp } 8.400.000$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk biaya per km dan pembentukan biaya. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai biaya per km dan pembentukan biaya") dan subbab berikutnya ("Sejarah singkat pemahaman tentang biaya per km dan pembentukan biaya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas valuasi kerugian reputasi merek jangka panjang.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai biaya per km dan pembentukan biaya" sebagai bekal masuk; tanpa bekal itu, biaya per km dan pembentukan biaya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang biaya per km dan pembentukan biaya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan model teoretis untuk biaya per km dan pembentukan biaya dengan pakem ketegangan track memengaruhi umur sprocket dan roller; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang biaya per km dan pembentukan biaya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya per km dan pembentukan biaya secara tepat dalam rangkaian model teoretis untuk biaya per km dan pembentukan biaya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok biaya per km tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang biaya per km dalam model teoretis untuk biaya per km dan pembentukan biaya</li>
-    <li>Pokok pembentukan biaya pada subbab ini</li>
-    <li>Kerangka: interval servis alat berat: 250, 500, 1000, 2000 jam; dimensi hitung terkait: pengecekan harian mencegah kerusakan berantai</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah biaya per km dan pembentukan biaya, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Unsur istilah yang menyusunnya (biaya per km; pembentukan biaya) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk biaya per km dan pembentukan biaya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: radiator kotor memicu overheat dan konsumsi boros. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks biaya per km dan pembentukan biaya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada biaya per km dan pembentukan biaya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk biaya per km dan pembentukan biaya yang memuat biaya per km: diketahui dan ditanyakan ditulis lebih dulu, pakem mesin diesel adalah jantung semua alat berat diterapkan pada biaya per km dan pembentukan biaya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada biaya per km diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada biaya per km dan pembentukan biaya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk biaya per km dan pembentukan biaya. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait biaya per km dan pembentukan biaya") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan biaya per km dan pembentukan biaya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait biaya per km dan pembentukan biaya" sebagai bekal masuk; tanpa bekal itu, biaya per km dan pembentukan biaya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan biaya per km dan pembentukan biaya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem interval servis alat berat: 250, 500, 1000, 2000 jam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan biaya per km dan pembentukan biaya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya per km dan pembentukan biaya secara tepat dalam rangkaian model teoretis untuk biaya per km dan pembentukan biaya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil biaya per km dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan biaya per km dalam model teoretis untuk biaya per km dan pembentukan biaya</li>
-    <li>Pokok pembentukan biaya pada subbab ini</li>
-    <li>Kerangka: ketegangan track memengaruhi umur sprocket dan roller; kerangka kerja terkait: sistem hidrolik diperiksa tekanannya tiap 500 jam</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah biaya per km dan pembentukan biaya, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Istilah penyusunnya — biaya per km; pembentukan biaya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk biaya per km dan pembentukan biaya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interval servis alat berat: 250, 500, 1000, 2000 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks biaya per km dan pembentukan biaya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada biaya per km dan pembentukan biaya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk biaya per km dan pembentukan biaya yang memuat biaya per km: diketahui dan ditanyakan ditulis lebih dulu, pakem pengecekan harian mencegah kerusakan berantai diterapkan pada biaya per km dan pembentukan biaya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada biaya per km diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada biaya per km dan pembentukan biaya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk biaya per km dan pembentukan biaya. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang biaya per km dan pembentukan biaya") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam biaya per km dan pembentukan biaya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang biaya per km dan pembentukan biaya" sebagai bekal masuk; tanpa bekal itu, biaya per km dan pembentukan biaya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam biaya per km dan pembentukan biaya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem radiator kotor memicu overheat dan konsumsi boros dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjustifikasi investasi suku cadang kritis Bab 12.C dan *kitting* Bab 3.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada biaya per km dan pembentukan biaya ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (interval servis alat berat: 250, 500, 1000, 2000 jam); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menganggap biaya menganggurnya satu truk hanya sebatas nilai faktur suku cadang yang diganti.</p>
+  <p><strong>Sumber:</strong> EN 15341:2019; Burnham et al. (2021), ANL/ESD-21/4.</p>
   </details>
-
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam biaya per km dan pembentukan biaya</h3></summary>
-
+  <summary><h3>C. Analisis beban kerja bengkel malam (*shift 2*) untuk menekan downtime siang</h3></summary>
+  <p><strong>Catatan:</strong> Memindahkan jadwal PM dan perbaikan ringan ke luar jam puncak pengiriman guna meningkatkan ketersediaan operasional.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya per km dan pembentukan biaya secara tepat dalam rangkaian model teoretis untuk biaya per km dan pembentukan biaya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok biaya per km tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu mengevaluasi kelayakan finansial pembukaan *shift* malam atau akhir pekan dibandingkan kerugian *downtime* siang.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam biaya per km dalam model teoretis untuk biaya per km dan pembentukan biaya</li>
-    <li>Pokok pembentukan biaya pada subbab ini</li>
-    <li>Kerangka: mesin diesel adalah jantung semua alat berat; kerangka kerja terkait: sistem hidrolik diperiksa tekanannya tiap 500 jam</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Perbandingan premi lembur/*shift* malam terhadap jam operasi siang yang berhasil diselamatkan; jenis pekerjaan cocok untuk *shift* malam (PM-A/B, penggantian lampu, ban, inspeksi DVIR).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: biaya per km dan pembentukan biaya dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — undercarriage menyerap porsi biaya perawatan terbesar. Istilah penyusunnya — biaya per km; pembentukan biaya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk biaya per km dan pembentukan biaya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Biaya tambahan *shift* malam per bulan $\Delta C_{\text{shift}}$; nilai jam operasi siang yang dipulihkan $S_{\text{day}}$; rasio manfaat-biaya $\text{BCR} = S_{\text{day}} / \Delta C_{\text{shift}}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada biaya per km dan pembentukan biaya bertumpu pada pakem kelompok ini: pengecekan harian mencegah kerusakan berantai. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal biaya per km dan pembentukan biaya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Lakukan uji coba *shift* malam bila lebih dari 30% kendaraan kembali ke depot pada pukul 18.00–05.00 dan kerugian *downtime* siang melampaui biaya premi tenaga kerja malam.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk biaya per km dan pembentukan biaya diambil kasus yang memuat biaya per km, lalu biaya per km dan pembentukan biaya dikerjakan mengikuti pakem radiator kotor memicu overheat dan konsumsi boros sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data biaya per km dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga biaya per km dan pembentukan biaya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Membuka 1 tim kecil (2 mekanik) *shift* malam menambah biaya Rp 12.000.000/bulan. Kebijakan ini memindahkan 20 PM-B per bulan ke malam hari, memulihkan 20 hari-truk produktif (margin Rp 1.500.000/hari = Rp 30.000.000/bulan). Maka $\text{BCR} = 30.000.000 / 12.000.000 = 2{,}5\times$. Latihan: Pada berapa hari-truk yang dipulihkan *shift* malam tersebut mencapai titik impas? Jawaban: $12.000.000 / 1.500.000 = 8$ hari-truk/bulan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk biaya per km dan pembentukan biaya. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan biaya per km dan pembentukan biaya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas hukum ketenagakerjaan mengenai batas jam lembur.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan biaya per km dan pembentukan biaya" sebagai bekal masuk; tanpa bekal itu, biaya per km dan pembentukan biaya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk biaya per km dan pembentukan biaya untuk dipakai pada bab berikutnya, "Mekanisme di balik dispatch dan koordinasi operasi". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan model teoretis untuk biaya per km dan pembentukan biaya dengan pakem mesin diesel adalah jantung semua alat berat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menerapkan optimalisasi kapasitas Bab 3 untuk meningkatkan $A_o$ Bab 13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjalankan *shift* malam penuh tanpa menyiapkan dukungan *kitting* suku cadang dan otoritas pengambilan barang gudang.</p>
+  <p><strong>Sumber:</strong> EN 15341:2019; Burnham et al. (2021), ANL/ESD-21/4.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Prioritas pemulihan saat antrean multi-unit (*triage bay allocation*)</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan aturan objektif urutan pengerjaan ketika beberapa truk mengalami gangguan di hari yang sama.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat meminimalkan total jam *downtime* armada menggunakan aturan *Shortest Processing Time* (SPT) yang dikombinasikan dengan urgensi muatan.</p>
+  <h4>Poin bahasan</h4>
+  <p>Aturan *quick-win* (kerjakan perbaikan <1 jam terlebih dahulu untuk segera melepaskan unit ke jalan); prioritas kargo sensitif waktu/dingin (*reefer*); eskalasi ke bengkel luar bila seluruh *bay* terisi penuh.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Waktu pengerjaan $t_i$ (jam); bobot penalti per jam $w_i$; rasio prioritas $r_i = w_i / t_i$ (WSPT — *Weighted Shortest Processing Time*).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Urutkan pekerjaan dengan nilai $w_i / t_i$ tertinggi terlebih dahulu (setelah seluruh cacat keselamatan darurat P1 ditangani).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Tiga truk menunggu di satu *bay* tersedia: Truk A ($t=1$ jam, $w=\text{Rp } 500\text{ rb/jam}$, $r=500$), Truk B ($t=4$ jam, $w=\text{Rp } 800\text{ rb/jam}$, $r=200$), Truk C ($t=2$ jam, $w=\text{Rp } 600\text{ rb/jam}$, $r=300$). Urutan optimal adalah **A → C → B** karena melepaskan 2 unit dalam 3 jam pertama. Latihan: Berapa total jam tunggu akumulatif (*flow time*) untuk urutan A→C→B dibanding B→C→A? Jawaban: A→C→B: $1 + (1+2) + (1+2+4) = 11$ jam vs B→C→A: $4 + 6 + 7 = 17$ jam.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas teori penjadwalan operasional *operations research* multi-mesin.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperkuat keputusan alokasi kapasitas Bab 3.C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengerjakan perbaikan besar 2 hari terlebih dahulu sementara 3 truk dengan kerusakan lampu 30 menit tertahan sepanjang hari.</p>
+  <p><strong>Sumber:</strong> EN 15341:2019; Burnham et al. (2021), ANL/ESD-21/4.</p>
+  </details>
+  <details>
+  <summary><h3>E. Pemanfaatan catatan downtime dalam negosiasi perpanjangan garansi dan SLA</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan bukti log *downtime* terverifikasi untuk menuntut kompensasi unit pengganti atau percepatan suku cadang dari APM.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun laporan kronologi *downtime* yang kuat saat berhadapan dengan keterlambatan suku cadang pemasok.</p>
+  <h4>Poin bahasan</h4>
+  <p>Bukti timestamp *order* suku cadang vs tanggal tiba; pemisahan *downtime* akibat cacat pabrik dari kesalahan operasi; syarat kontrak *uptime guarantee* pada pengadaan armada baru.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Total jam tunggu suku cadang OEM $T_{\text{oem}}$; batas SLA waktu tiba kontrak $t_{\text{sla}}$; keterlambatan bersih $\Delta t = T_{\text{oem}} - t_{\text{sla}}$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Dokumentasikan setiap permintaan suku cadang garansi dengan nomor PO, waktu konfirmasi stok, dan nomor tiket resmi APM agar dapat diaudit pada evaluasi kontrak tahunan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Kontrak SLA menjanjikan ketersediaan suku cadang kritis dalam 48 jam. Satu unit menunggu modul transmisi selama 144 jam (terlambat 96 jam = 4 hari). Dengan klausul kompensasi Rp 1.000.000/hari keterlambatan, armada berhak mengklaim Rp 4.000.000. Latihan: Jika ada 3 kasus serupa dengan total keterlambatan 10 hari dalam setahun, berapa total nilai klaim? Jawaban: Rp 10.000.000.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas litigasi hukum kontrak dagang internasional.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi pengelolaan vendor pada Bab 12.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya menyampaikan keluhan lisan kepada penjual kendaraan tanpa bukti pencatatan waktu tunggu terverifikasi.</p>
+  <p><strong>Sumber:</strong> EN 15341:2019; Burnham et al. (2021), ANL/ESD-21/4.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 15: Mekanisme di balik dispatch dan koordinasi operasi</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Otomotif dan Mesin Alat Berat). Isi bab bergerak melalui besaran penentu dan hubungan dasar dispatch dan koordinasi operasi; Penerapan dispatch dan koordinasi operasi pada kasus nyata; Sejarah singkat pemahaman tentang dispatch dan koordinasi operasi; Teknik pengukuran yang terkait dengan dispatch dan koordinasi operasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik dispatch dan koordinasi operasi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 15: Analisis Pareto Kerusakan, Bad Actors, dan Akar Masalah (RCA)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengubah tumpukan riwayat WO menjadi prioritas perbaikan terfokus pada 20% sistem dan unit penyumbang terbesar biaya serta *downtime*.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar dispatch dan koordinasi operasi</h3></summary>
-
+  <summary><h3>A. Analisis Pareto 80/20 berdasarkan biaya dan frekuensi downtime</h3></summary>
+  <p><strong>Catatan:</strong> Mengurutkan kode sistem VMRS untuk menemukan sedikit jenis gangguan yang menyebabkan mayoritas kerugian armada.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu dispatch dan koordinasi operasi secara tepat dalam rangkaian mekanisme di balik dispatch dan koordinasi operasi. Pada akhir subbab, pembaca sanggup membedakan dispatch dari koordinasi operasi dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik dispatch dan koordinasi operasi.</p>
-
+  <p>Pembaca mampu menyusun tabel Pareto sederhana dan memilih 2–3 sistem prioritas perbaikan triwulan berikutnya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam mekanisme di balik dispatch dan koordinasi operasi</li>
-    <li>Pokok hubungan dasar dispatch pada subbab ini</li>
-    <li>Pokok koordinasi operasi pada subbab ini</li>
-    <li>Kerangka: radiator kotor memicu overheat dan konsumsi boros; dimensi hitung terkait: undercarriage menyerap porsi biaya perawatan terbesar</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Pembangunan tabel Pareto ganda (frekuensi kejadian vs total jam *downtime* vs total biaya); contoh klasik armada jalan raya (ban, rem, sistem pendingin/selang, kelistrikan/aki).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: dispatch dan koordinasi operasi dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — mesin diesel adalah jantung semua alat berat. Istilah penyusunnya — dispatch; koordinasi operasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik dispatch dan koordinasi operasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kontribusi relatif $p_i = (x_i / \sum x) \times 100\%$; persentase kumulatif $P_k = \sum_{i=1}^k p_i$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada dispatch dan koordinasi operasi bertumpu pada pakem kelompok ini: sistem hidrolik diperiksa tekanannya tiap 500 jam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal dispatch dan koordinasi operasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutkan kategori dari nilai terbesar ke terkecil, hitung kumulatifnya, dan fokuskan tim RCA hanya pada kategori pembentuk 70–80% kerugian pertama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik dispatch dan koordinasi operasi diambil kasus yang memuat dispatch, lalu dispatch dan koordinasi operasi dikerjakan mengikuti pakem interval servis alat berat: 250, 500, 1000, 2000 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data dispatch dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga dispatch dan koordinasi operasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Total biaya korektif Rp 200.000.000 terbagi pada: Sistem Rem (Rp 76 jt, 38%), Ban (Rp 54 jt, 27%), Pendingin (Rp 30 jt, 15%), Kelistrikan (Rp 20 jt, 10%), Lain-lain (Rp 20 jt, 10%). Tiga sistem teratas menyumbang $38+27+15 = 80\%$ biaya. Latihan: Jika perbaikan prosedur menurunkan biaya Sistem Rem sebesar 25%, berapa rupiah penghematan total? Jawaban: $0{,}25 \times 76.000.000 = \text{Rp } 19.000.000$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik dispatch dan koordinasi operasi. Ruang subbab berikutnya ("Penerapan dispatch dan koordinasi operasi pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teknik analisis data statistik multivariat.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, dispatch dan koordinasi operasi meletakkan bekal bagi seluruh rangkaian mekanisme di balik dispatch dan koordinasi operasi. Ke depan, hasilnya diteruskan ke "Penerapan dispatch dan koordinasi operasi pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan mekanisme di balik dispatch dan koordinasi operasi dengan pakem ketegangan track memengaruhi umur sprocket dan roller; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Memanfaatkan pengodean VMRS dari Bab 1.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada dispatch dan koordinasi operasi, kekeliruan khas pembaca adalah tertukar antara dispatch dan koordinasi operasi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengalokasikan sumber daya perbaikan sama rata ke semua keluhan tanpa mengurutkan dampak biaya atau keselamatan.</p>
+  <p><strong>Sumber:</strong> ISO 55001:2014; EN 15341:2019; FMCSA 49 CFR Part 396.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan dispatch dan koordinasi operasi pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Identifikasi unit 'Bad Actors' (lemons) pada populasi armada</h3></summary>
+  <p><strong>Catatan:</strong> Menemukan unit-unit spesifik yang menguras biaya dan waktu bengkel jauh di atas rata-rata rekan sekelasnya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu dispatch dan koordinasi operasi secara tepat dalam rangkaian mekanisme di balik dispatch dan koordinasi operasi. Pada akhir subbab, pembaca sanggup membedakan dispatch dari koordinasi operasi dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik dispatch dan koordinasi operasi.</p>
-
+  <p>Pembaca mampu mengidentifikasi unit *bad actor* menggunakan ambang deviasi biaya per km dan frekuensi kunjungan bengkel.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan dispatch dalam mekanisme di balik dispatch dan koordinasi operasi</li>
-    <li>Pokok koordinasi operasi pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: radiator kotor memicu overheat dan konsumsi boros; dimensi hitung terkait: sistem hidrolik diperiksa tekanannya tiap 500 jam</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Kriteria *bad actor*: unit dengan $\text{CPK}_{\text{MR}} > 2 \times$ median kohort atau $>3$ kali mogok dalam 90 hari; membedakan unit cacat kronis dari unit yang kebetulan beroperasi di rute sangat berat.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti dispatch dan koordinasi operasi sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: radiator kotor memicu overheat dan konsumsi boros. Unsur istilah yang menyusunnya (dispatch; koordinasi operasi) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik dispatch dan koordinasi operasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Median biaya M&R kohort $M_c$ (Rp/km); rasio penyimpangan unit $R_i = c_i / M_c$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur dispatch dan koordinasi operasi diringkas oleh pakem kelompok berikut: sistem hidrolik diperiksa tekanannya tiap 500 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi dispatch dan koordinasi operasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Saring seluruh unit tiap akhir kuartal; setiap unit dengan $R_i \ge 1{,}8$ wajib melalui tinjauan riwayat WO lengkap (apakah layak diperbaiki tuntas, dipindah ke rute ringan, atau dijual lebih awal).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus dispatch dari awal sampai akhir: rumusan soal, penerapan pakem interval servis alat berat: 250, 500, 1000, 2000 jam pada dispatch dan koordinasi operasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data dispatch yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang dispatch dan koordinasi operasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada kohort 15 truk seumur, median biaya M&R adalah $M_c = \text{Rp } 800$/km. Truk #14 mencatat biaya Rp 1.760/km ($R_{14} = 1.760/800 = 2{,}2\times$) dengan 5 kali kunjungan korektif dalam 3 bulan. Truk #14 resmi masuk daftar *bad actor*. Latihan: Berapa batas rupiah/km pemicu peninjauan bila $M_c = \text{Rp } 900$/km dan ambang $R_i = 1{,}8$? Jawaban: $1{,}8 \times 900 = \text{Rp } 1.620$/km.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik dispatch dan koordinasi operasi. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar dispatch dan koordinasi operasi") dan subbab berikutnya ("Sejarah singkat pemahaman tentang dispatch dan koordinasi operasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas hukum perlindungan konsumen terkait pengembalian kendaraan baru (*lemon laws*).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar dispatch dan koordinasi operasi" sebagai bekal masuk; tanpa bekal itu, dispatch dan koordinasi operasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang dispatch dan koordinasi operasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem undercarriage menyerap porsi biaya perawatan terbesar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil dispatch dan koordinasi operasi sebagai bahan mentahnya.</p>
-
+  <p>Menjadi pemicu analisis penggantian dini pada Bab 16.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada dispatch dan koordinasi operasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik dispatch dan koordinasi operasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sistem hidrolik diperiksa tekanannya tiap 500 jam, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Terus menyuntikkan biaya perbaikan besar ke satu unit bermasalah kronis karena enggan mengakui kerugian nilai sisa.</p>
+  <p><strong>Sumber:</strong> ISO 55001:2014; EN 15341:2019; FMCSA 49 CFR Part 396.</p>
   </details>
-
   <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang dispatch dan koordinasi operasi</h3></summary>
-
+  <summary><h3>C. Penerapan 5-Why dan Fishbone untuk kegagalan berulang di bengkel armada</h3></summary>
+  <p><strong>Catatan:</strong> Menelusuri penyebab dasar (*root cause*) gangguan mekanis atau operasional agar tidak terulang dengan pola yang sama.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu dispatch dan koordinasi operasi secara tepat dalam rangkaian mekanisme di balik dispatch dan koordinasi operasi. Pada akhir subbab, pembaca sanggup membedakan dispatch dari koordinasi operasi dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik dispatch dan koordinasi operasi.</p>
-
+  <p>Pembaca mampu menerapkan analisis *5-Why* sederhana pada kasus kerusakan jalan raya armada.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang dispatch dalam mekanisme di balik dispatch dan koordinasi operasi</li>
-    <li>Pokok koordinasi operasi pada subbab ini</li>
-    <li>Kerangka: mesin diesel adalah jantung semua alat berat; kerangka kerja terkait: radiator kotor memicu overheat dan konsumsi boros</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Aturan penelusuran berbasis bukti fisik/data WO (bukan menyalahkan manusia); pemisahan faktor manusia, metode, suku cadang, mesin, dan rute (*5M*); kewajiban tindakan korektif terukur beserta penanggung jawab dan tenggat.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti dispatch dan koordinasi operasi sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Istilah penyusunnya — dispatch; koordinasi operasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik dispatch dan koordinasi operasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Tiga lapis penyebab: gejala langsung, penyebab mekanis/fisik, dan penyebab sistemik/manajemen.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur dispatch dan koordinasi operasi diringkas oleh pakem kelompok berikut: radiator kotor memicu overheat dan konsumsi boros. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi dispatch dan koordinasi operasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Lakukan sesi *5-Why* maksimal 45 menit untuk setiap kejadian `OOS` jalan raya atau setiap *comeback* berulang dalam 30 hari; wajib mutakhirkan *checklist* PM bila akar masalahnya adalah titik inspeksi yang terlewat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus dispatch dari awal sampai akhir: rumusan soal, penerapan pakem pengecekan harian mencegah kerusakan berantai pada dispatch dan koordinasi operasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data dispatch yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang dispatch dan koordinasi operasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Kasus: Truk berhenti akibat *overheat*. Why 1: *Coolant* habis → Why 2: Selang *bypass* robek → Why 3: Selang bergesekan dengan braket kabel → Why 4: Klem pengikat selang tidak dipasang kembali saat servis sebelumnya → Why 5: Tidak ada poin verifikasi penataan klem dalam *checklist* pelepasan servis besar. Tindakan: Tambah item verifikasi jalur selang pada formulir PM-C. Latihan: Mengapa "pengemudi kurang hati-hati" bukan jawaban akar masalah yang baik? Jawaban: Karena tidak mengidentifikasi celah sistemik, prosedur, atau komponen yang bisa diperbaiki agar kesalahan serupa tak terulang.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik dispatch dan koordinasi operasi. Ruang subbab sebelumnya ("Penerapan dispatch dan koordinasi operasi pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan dispatch dan koordinasi operasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas metodologi investigasi kecelakaan penerbangan atau proses industri kimia (HAZOP/FMEA pabrik).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan dispatch dan koordinasi operasi pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, dispatch dan koordinasi operasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan dispatch dan koordinasi operasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem ketegangan track memengaruhi umur sprocket dan roller; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil dispatch dan koordinasi operasi sebagai bahan mentahnya.</p>
-
+  <p>Menurunkan angka *repeat repair rate* di Bab 7.C dan *breakdown* di Bab 14.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada dispatch dan koordinasi operasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik dispatch dan koordinasi operasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem radiator kotor memicu overheat dan konsumsi boros, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Berhenti pada kesimpulan "suku cadang rusak" lalu langsung mengganti komponen baru tanpa mencari penyebab rusaknya.</p>
+  <p><strong>Sumber:</strong> ISO 55001:2014; EN 15341:2019; FMCSA 49 CFR Part 396.</p>
   </details>
-
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan dispatch dan koordinasi operasi</h3></summary>
-
+  <summary><h3>D. Umpan balik RCA ke pembaruan checklist PM dan pelatihan mekanik</h3></summary>
+  <p><strong>Catatan:</strong> Menutup siklus perbaikan berkelanjutan (*closed-loop*) agar pelajaran dari kegagalan benar-benar mengubah praktik harian.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu dispatch dan koordinasi operasi secara tepat dalam rangkaian mekanisme di balik dispatch dan koordinasi operasi. Pada akhir subbab, pembaca sanggup membedakan dispatch dari koordinasi operasi dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik dispatch dan koordinasi operasi.</p>
-
+  <p>Pembaca dapat melacak efektivitas perubahan prosedur PM terhadap penurunan kejadian berulang dalam 90 hari.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan dispatch dalam mekanisme di balik dispatch dan koordinasi operasi</li>
-    <li>Pokok koordinasi operasi pada subbab ini</li>
-    <li>Kerangka: ketegangan track memengaruhi umur sprocket dan roller; dimensi hitung terkait: radiator kotor memicu overheat dan konsumsi boros</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Versi dokumen *checklist* PM terkendali; sesi *toolbox meeting* 15 menit untuk berbagi temuan kasus nyata ke seluruh mekanik; verifikasi penurunan frekuensi kejadian setelah 3 bulan implementasi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah dispatch dan koordinasi operasi, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: sistem hidrolik diperiksa tekanannya tiap 500 jam. Pembaca dikenalkan pada kosakata pokoknya — dispatch; koordinasi operasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik dispatch dan koordinasi operasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Tingkat keberulangan pra-tindakan $f_{\text{pre}}$ vs pasca-tindakan $f_{\text{post}}$ (kejadian per 100.000 km).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interval servis alat berat: 250, 500, 1000, 2000 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks dispatch dan koordinasi operasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada dispatch dan koordinasi operasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tinjau efektivitas setiap tindakan RCA tepat 90 hari setelah diterapkan; jika $f_{\text{post}}$ tidak turun $\ge 50\%$, buka kembali analisis untuk mencari faktor akar yang terlewat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik dispatch dan koordinasi operasi yang memuat dispatch: diketahui dan ditanyakan ditulis lebih dulu, pakem radiator kotor memicu overheat dan konsumsi boros diterapkan pada dispatch dan koordinasi operasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada dispatch diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada dispatch dan koordinasi operasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Sebelum penambahan poin cek korosi soket rem ABS di PM-B, terjadi 8 kejadian lampu ABS menyala per 1.000.000 km. Dalam 90 hari (1.000.000 km) pasca-pembaruan, kejadian turun menjadi 2 ($-75\%$). Latihan: Berapa persen penurunan bila $f_{\text{pre}} = 10$ dan $f_{\text{post}} = 4$? Jawaban: $(10 - 4)/10 \times 100\% = 60\%$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik dispatch dan koordinasi operasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang dispatch dan koordinasi operasi") dan subbab berikutnya ("Sintesis sementara mengenai dispatch dan koordinasi operasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas sistem manajemen mutu ISO 9001 lintas divisi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang dispatch dan koordinasi operasi" sebagai bekal masuk; tanpa bekal itu, dispatch dan koordinasi operasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai dispatch dan koordinasi operasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem mesin diesel adalah jantung semua alat berat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menutup lingkaran umpan balik ke matriks PM Bab 2.A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada dispatch dan koordinasi operasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (interval servis alat berat: 250, 500, 1000, 2000 jam); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menulis laporan investigasi yang rapi namun tidak pernah memperbarui lembar *checklist* yang dipegang mekanik di lapangan.</p>
+  <p><strong>Sumber:</strong> ISO 55001:2014; EN 15341:2019; FMCSA 49 CFR Part 396.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai dispatch dan koordinasi operasi</h3></summary>
-
+  <summary><h3>E. Pemanfaatan tren kerusakan musiman untuk perencanaan kesiapan armada</h3></summary>
+  <p><strong>Catatan:</strong> Mengenali pola lonjakan kerusakan berdasarkan musim hujan atau musim puncak pengiriman untuk persiapan preventif.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu dispatch dan koordinasi operasi secara tepat dalam rangkaian mekanisme di balik dispatch dan koordinasi operasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai dispatch — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menjadwalkan kampanye pra-musim (*seasonal prep*) sebelum puncak permintaan terjadi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai dispatch dalam mekanisme di balik dispatch dan koordinasi operasi</li>
-    <li>Pokok koordinasi operasi pada subbab ini</li>
-    <li>Kerangka: radiator kotor memicu overheat dan konsumsi boros; kerangka kerja terkait: undercarriage menyerap porsi biaya perawatan terbesar</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Pola musiman tropis: musim hujan (wiper, lampu, kebocoran rem angin/listrik, alur ban) vs puncak kemarau/panas (AC kabin, radiator, kipas pendingin, aki); kampanye pra-puncak logistik.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: dispatch dan koordinasi operasi dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — ketegangan track memengaruhi umur sprocket dan roller. Pembaca dikenalkan pada kosakata pokoknya — dispatch; koordinasi operasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik dispatch dan koordinasi operasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Rasio indeks musiman $I_{\text{seas}} = \text{Kejadian musim X} / \text{Rata-rata bulanan setahun}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada dispatch dan koordinasi operasi bertumpu pada pakem kelompok ini: undercarriage menyerap porsi biaya perawatan terbesar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal dispatch dan koordinasi operasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tinjau riwayat WO 24 bulan terakhir per bulan; jadwalkan kampanye pemeriksaan terfokus 30 hari sebelum bulan dengan $I_{\text{seas}} \ge 1{,}3$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik dispatch dan koordinasi operasi diambil kasus yang memuat dispatch, lalu dispatch dan koordinasi operasi dikerjakan mengikuti pakem interval servis alat berat: 250, 500, 1000, 2000 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data dispatch dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga dispatch dan koordinasi operasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Data dua tahun menunjukkan gangguan wiper dan lampu melonjak menjadi rata-rata 18 kasus/bulan saat puncak hujan (rata-rata tahunan 9 kasus/bulan, $I_{\text{seas}} = 2{,}0$). Kampanye penggantian karet wiper dan cek lampu dilakukan satu bulan sebelumnya. Latihan: Bila rata-rata gangguan radiator 4 kasus/bulan dan puncak kemarau 7 kasus/bulan, berapa $I_{\text{seas}}$? Jawaban: $7 / 4 = 1{,}75$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik dispatch dan koordinasi operasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan dispatch dan koordinasi operasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas dampak cuaca ekstrem pada konstruksi jalan raya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan dispatch dan koordinasi operasi" sebagai bekal masuk; tanpa bekal itu, dispatch dan koordinasi operasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik dispatch dan koordinasi operasi untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan dispatch dan koordinasi operasi". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan mekanisme di balik dispatch dan koordinasi operasi dengan pakem pengecekan harian mencegah kerusakan berantai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menunjang penyusunan stok musiman pada Bab 12.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada dispatch dan koordinasi operasi, kekeliruan khas pembaca adalah tertukar antara dispatch dan koordinasi operasi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Baru memesan karet wiper dan *coolant* dalam jumlah besar setelah puncak musim hujan atau gelombang panas dimulai.</p>
+  <p><strong>Sumber:</strong> ISO 55001:2014; EN 15341:2019; FMCSA 49 CFR Part 396.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 16: Contoh penerapan gagasan dispatch dan koordinasi operasi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Otomotif dan Mesin Alat Berat). Isi bab bergerak melalui pengertian dispatch dan koordinasi operasi dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar dispatch dan koordinasi operasi; Mekanisme dispatch dan koordinasi operasi langkah demi langkah; Bukti, data, dan contoh pendukung dispatch dan koordinasi operasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan dispatch dan koordinasi operasi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 16: Pengantar Replacement Analysis dan Umur Ekonomis Armada (Rujukan LCC)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pengambilan keputusan kapan sebuah kendaraan jalan raya sebaiknya dipertahankan atau diganti, dengan merujuk pemodelan *Life-Cycle Cost* (LCC) teoretis mendalam ke Buku 43.</p>
   <details>
-  <summary><h3>A. Pengertian dispatch dan koordinasi operasi dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Konsep sweet spot umur ekonomis: depresiasi vs biaya perbaikan</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan kurva *U-shaped total cost per km* yang muncul akibat pertemuan depresiasi yang melandai dan biaya M&R yang menanjak.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu dispatch dan koordinasi operasi secara tepat dalam rangkaian contoh penerapan gagasan dispatch dan koordinasi operasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil dispatch dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menjelaskan secara kualitatif dan kuantitatif kapan sebuah unit mendekati titik penggantian optimal.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian dispatch dalam contoh penerapan gagasan dispatch dan koordinasi operasi</li>
-    <li>Pokok koordinasi operasi pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: mesin diesel adalah jantung semua alat berat; dimensi hitung terkait: pengecekan harian mencegah kerusakan berantai</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Perilaku biaya kepemilikan sepanjang umur: tahun awal (depresiasi tinggi, M&R rendah terlindungi garansi); tahun pertengahan (titik terendah biaya gabungan); tahun tua (depresiasi rendah tetapi M&R serta *downtime* melonjak tajam).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah dispatch dan koordinasi operasi, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: interval servis alat berat: 250, 500, 1000, 2000 jam. Unsur istilah yang menyusunnya (dispatch; koordinasi operasi) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan dispatch dan koordinasi operasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Depresiasi tahunan $D_t$; biaya M&R + *downtime* tahunan $M_t$; *Equivalent Annual Cost* (EAC) secara ringkas.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ketegangan track memengaruhi umur sprocket dan roller. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks dispatch dan koordinasi operasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada dispatch dan koordinasi operasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Bandingkan total biaya tahunan $(D_t + M_t)$ unit lama per km terhadap proyeksi biaya tahunan unit baru. Penggantian dipertimbangkan saat kurva biaya gabungan mulai naik menanjak dua tahun berturut-turut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan dispatch dan koordinasi operasi yang memuat dispatch: diketahui dan ditanyakan ditulis lebih dulu, pakem mesin diesel adalah jantung semua alat berat diterapkan pada dispatch dan koordinasi operasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada dispatch diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada dispatch dan koordinasi operasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Satu truk menunjukkan rata-rata biaya kepemilikan + M&R per tahun: Tahun 3 = Rp 115 jt, Tahun 4 = Rp 108 jt, Tahun 5 = Rp 110 jt, Tahun 6 = Rp 132 jt, Tahun 7 = Rp 165 jt. Titik *sweet spot* ekonomis tercapai di sekitar Tahun 4–5. Latihan: Berapa kenaikan persen biaya tahunan dari Tahun 5 ke Tahun 7? Jawaban: $(165 - 110)/110 \times 100\% = +50\%$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan dispatch dan koordinasi operasi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar dispatch dan koordinasi operasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menurunkan rumus kalkulus optimasi NPV/EAC multi-periode atau analisis pajak depresiasi mendalam (merupakan cakupan Buku 43 Rekayasa Terapan dan Keandalan).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, dispatch dan koordinasi operasi meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan dispatch dan koordinasi operasi. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar dispatch dan koordinasi operasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem undercarriage menyerap porsi biaya perawatan terbesar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mengintegrasikan biaya M&R Bab 11 dan daftar *bad actors* Bab 15.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada dispatch dan koordinasi operasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ketegangan track memengaruhi umur sprocket dan roller); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengambil keputusan mempertahankan truk tua hanya karena "sudah lunas cicilan" tanpa memperhitungkan lonjakan biaya perbaikan dan *downtime*.</p>
+  <p><strong>Sumber:</strong> Burnham et al. (2021), ANL/ESD-21/4; U.S. DOE AFDC; rujukan LCC lanjutan: Buku 43.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar dispatch dan koordinasi operasi</h3></summary>
-
+  <summary><h3>B. Aturan keputusan perbaikan besar (rebuild/overhaul) vs ganti unit</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan batas ambang nilai perbaikan agar manajemen tidak mengeluarkan biaya melebihi nilai pasar kendaraan bekas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu dispatch dan koordinasi operasi secara tepat dalam rangkaian contoh penerapan gagasan dispatch dan koordinasi operasi. Pada akhir subbab, pembaca sanggup membedakan dispatch dari koordinasi operasi dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan dispatch dan koordinasi operasi.</p>
-
+  <p>Pembaca dapat menerapkan aturan persentase terhadap nilai pasar (*repair-to-value ratio*) untuk menyetujui atau menolak perbaikan besar.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan dispatch dan koordinasi operasi</li>
-    <li>Pokok hubungan dasar dispatch pada subbab ini</li>
-    <li>Pokok koordinasi operasi pada subbab ini</li>
-    <li>Kerangka: sistem hidrolik diperiksa tekanannya tiap 500 jam; dimensi hitung terkait: pengecekan harian mencegah kerusakan berantai</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Evaluasi kondisi sasis, kabin, dan umur sisa komponen besar lainnya sebelum menyetujui *overhaul* mesin; batas praktis *rule of thumb* 50% (bila biaya perbaikan $>50\%$ nilai pasar unit bekas dan kerusakan lain mengintai, pertimbangkan pensiun).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: dispatch dan koordinasi operasi dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — mesin diesel adalah jantung semua alat berat. Unsur istilah yang menyusunnya (dispatch; koordinasi operasi) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan dispatch dan koordinasi operasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Estimasi biaya perbaikan $C_{\text{rep}}$; nilai pasar wajar unit saat ini (*fair market value*, $V_{\text{mv}}$); rasio $r_{\text{rv}} = C_{\text{rep}} / V_{\text{mv}}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada dispatch dan koordinasi operasi bertumpu pada pakem kelompok ini: interval servis alat berat: 250, 500, 1000, 2000 jam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal dispatch dan koordinasi operasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung $r_{\text{rv}} = (C_{\text{rep}} / V_{\text{mv}}) \times 100\%$. Wajibkan tinjauan *replacement* apabila $r_{\text{rv}} > 50\%$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan dispatch dan koordinasi operasi diambil kasus yang memuat dispatch, lalu dispatch dan koordinasi operasi dikerjakan mengikuti pakem undercarriage menyerap porsi biaya perawatan terbesar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data dispatch dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga dispatch dan koordinasi operasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Truk berumur 7 tahun memiliki nilai pasar bekas $V_{\text{mv}} = \text{Rp } 180.000.000$ dan mengalami kerusakan mesin yang membutuhkan biaya *overhaul* $C_{\text{rep}} = \text{Rp } 110.000.000$. Rasio $r_{\text{rv}} = (110/180) \times 100\% = 61{,}1\%$ (>50%), ditambah transmisi dan kabin sudah mulai aus → rekomendasi jual kondisi apa adanya (*as-is*) dan ganti unit. Latihan: Berapa batas biaya perbaikan maksimum agar $r_{\text{rv}} \le 50\%$ pada unit bernilai pasar Rp 240.000.000? Jawaban: $\text{Rp } 120.000.000$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan dispatch dan koordinasi operasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian dispatch dan koordinasi operasi dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme dispatch dan koordinasi operasi langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas analisis akuntansi penghapusan buku (*write-off* aset).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian dispatch dan koordinasi operasi dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, dispatch dan koordinasi operasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme dispatch dan koordinasi operasi langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan dispatch dan koordinasi operasi dengan pakem sistem hidrolik diperiksa tekanannya tiap 500 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Selaras dengan kriteria evaluasi *bad actor* Bab 15.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada dispatch dan koordinasi operasi, kekeliruan khas pembaca adalah tertukar antara dispatch dan koordinasi operasi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyetujui perbaikan besar bertahap ("tanggung sudah terlanjur keluar uang di tahap awal") sehingga total pengeluaran melampaui nilai kendaraan (*sunk cost fallacy*).</p>
+  <p><strong>Sumber:</strong> Burnham et al. (2021), ANL/ESD-21/4; U.S. DOE AFDC; rujukan LCC lanjutan: Buku 43.</p>
   </details>
-
   <details>
-  <summary><h3>C. Mekanisme dispatch dan koordinasi operasi langkah demi langkah</h3></summary>
-
+  <summary><h3>C. Dampak riwayat perawatan lengkap terhadap nilai jual kembali (*resale value*)</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan nilai ekonomi dari kerapian dokumentasi PM terhadap harga jual kendaraan bekas di pasar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu dispatch dan koordinasi operasi secara tepat dalam rangkaian contoh penerapan gagasan dispatch dan koordinasi operasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok dispatch tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung tambahan nilai sisa unit bekas yang terdokumentasi dengan baik.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme dispatch dalam contoh penerapan gagasan dispatch dan koordinasi operasi</li>
-    <li>Pokok koordinasi operasi langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: radiator kotor memicu overheat dan konsumsi boros; dimensi hitung terkait: pengecekan harian mencegah kerusakan berantai</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Faktor penentu harga jual bekas: jarak tempuh terverifikasi, kelengkapan arsip servis rutin, kondisi bebas tabrakan rangka, dan reputasi perawatan armada.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: dispatch dan koordinasi operasi dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — interval servis alat berat: 250, 500, 1000, 2000 jam. Istilah penyusunnya — dispatch; koordinasi operasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan dispatch dan koordinasi operasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Harga jual bekas tanpa arsip lengkap $S_{\text{low}}$; harga jual dengan buku servis lengkap $S_{\text{full}}$; selisih premi $\Delta S$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada dispatch dan koordinasi operasi bertumpu pada pakem kelompok ini: radiator kotor memicu overheat dan konsumsi boros. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal dispatch dan koordinasi operasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung nilai premi dokumentasi armada $\Delta S = S_{\text{full}} - S_{\text{low}}$ dikalikan jumlah unit yang diremajakan tiap tahun.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan dispatch dan koordinasi operasi diambil kasus yang memuat dispatch, lalu dispatch dan koordinasi operasi dikerjakan mengikuti pakem undercarriage menyerap porsi biaya perawatan terbesar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data dispatch dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga dispatch dan koordinasi operasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Sebuah truk bekas berumur 5 tahun dijual seharga Rp 300.000.000 dengan catatan servis lengkap, dibanding Rp 270.000.000 untuk unit sejenis tanpa riwayat jelas ($\Delta S = \text{Rp } 30.000.000$, atau $+11{,}1\%$). Untuk peremajaan 5 unit/tahun, kerapian arsip bernilai Rp 150.000.000/tahun. Latihan: Jika biaya administrasi pengarsipan digital hanya Rp 1.000.000/unit/tahun (Rp 5.000.000 untuk 5 unit selama 1 tahun), berapa kali lipat pengembalian premi tersebut pada tahun pelepasan? Jawaban: $30.000.000 / 5.000.000 = 6\times$ per unit (asumsi 5 tahun = Rp 5 jt/unit).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan dispatch dan koordinasi operasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar dispatch dan koordinasi operasi") dan subbab berikutnya ("Bukti, data, dan contoh pendukung dispatch dan koordinasi operasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas strategi pemasaran lelang kendaraan bekas.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar dispatch dan koordinasi operasi" sebagai bekal masuk; tanpa bekal itu, dispatch dan koordinasi operasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung dispatch dan koordinasi operasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan dispatch dan koordinasi operasi dengan pakem sistem hidrolik diperiksa tekanannya tiap 500 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Memperkuat manfaat audit dokumentasi pada Bab 10.E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada dispatch dan koordinasi operasi, kekeliruan khas pembaca adalah tertukar antara dispatch dan koordinasi operasi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengabaikan pencatatan riwayat PM dan hanya menyerahkan faktur seadanya saat menjual unit bekas.</p>
+  <p><strong>Sumber:</strong> Burnham et al. (2021), ANL/ESD-21/4; U.S. DOE AFDC; rujukan LCC lanjutan: Buku 43.</p>
   </details>
-
   <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung dispatch dan koordinasi operasi</h3></summary>
-
+  <summary><h3>D. Penyusunan rencana peremajaan bertahap (staggered fleet replacement)</h3></summary>
+  <p><strong>Catatan:</strong> Menghindari lonjakan arus kas belanja modal (*CapEx spike*) dan penumpukan masa habis garansi secara serentak.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu dispatch dan koordinasi operasi secara tepat dalam rangkaian contoh penerapan gagasan dispatch dan koordinasi operasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil dispatch dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca dapat merancang kuota penggantian tahunan rata untuk menjaga umur rata-rata armada stabil.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan dispatch dan koordinasi operasi</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung dispatch pada subbab ini</li>
-    <li>Kerangka: sistem hidrolik diperiksa tekanannya tiap 500 jam; kerangka kerja terkait: undercarriage menyerap porsi biaya perawatan terbesar</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Prinsip penggantian merata (misal 15–20% populasi per tahun untuk umur pakai 5–6 tahun); menjaga umur rata-rata armada konstan; menghindari risiko *batch failure* di tahun ke-5.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti dispatch dan koordinasi operasi sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Unsur istilah yang menyusunnya (dispatch; koordinasi operasi) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan dispatch dan koordinasi operasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Ukuran total armada $N$; target umur pakai $L_u$ (tahun); target kuota peremajaan tahunan $n_r = N / L_u$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur dispatch dan koordinasi operasi diringkas oleh pakem kelompok berikut: sistem hidrolik diperiksa tekanannya tiap 500 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi dispatch dan koordinasi operasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Hitung $n_r = \text{round}(N / L_u)$ dan prioritaskan unit dengan skor kesehatan terburuk (*bad actors*, jarak tempuh tertinggi, atau biaya M&R tertinggi).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus dispatch dari awal sampai akhir: rumusan soal, penerapan pakem ketegangan track memengaruhi umur sprocket dan roller pada dispatch dan koordinasi operasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data dispatch yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang dispatch dan koordinasi operasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Armada terdiri dari $N = 60$ truk dengan target umur pakai ekonomis $L_u = 6$ tahun. Kuota peremajaan ideal adalah $n_r = 60 / 6 = 10$ unit/tahun sehingga umur rata-rata armada stabil di sekitar 3 tahun. Latihan: Jika target umur pakai diperpendek menjadi 5 tahun, berapa unit per tahun yang harus diremajakan? Jawaban: $60 / 5 = 12$ unit/tahun.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan dispatch dan koordinasi operasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme dispatch dan koordinasi operasi langkah demi langkah") dan subbab berikutnya ("Penerapan dispatch dan koordinasi operasi pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas struktur pendanaan kredit bank atau emisi obligasi perusahaan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme dispatch dan koordinasi operasi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, dispatch dan koordinasi operasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan dispatch dan koordinasi operasi pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem mesin diesel adalah jantung semua alat berat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil dispatch dan koordinasi operasi sebagai bahan mentahnya.</p>
-
+  <p>Cerminan langsung dari prinsip *staggered scheduling* PM pada Bab 3.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada dispatch dan koordinasi operasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan dispatch dan koordinasi operasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sistem hidrolik diperiksa tekanannya tiap 500 jam, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menunda pembelian baru selama 4 tahun lalu terpaksa mengganti setengah armada sekaligus dalam satu tahun anggaran.</p>
+  <p><strong>Sumber:</strong> Burnham et al. (2021), ANL/ESD-21/4; U.S. DOE AFDC; rujukan LCC lanjutan: Buku 43.</p>
   </details>
-
   <details>
-  <summary><h3>E. Penerapan dispatch dan koordinasi operasi pada kasus nyata</h3></summary>
-
+  <summary><h3>E. Transisi armada ke powertrain alternatif (EV/Hybrid) dari sisi perawatan</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan perbedaan profil perawatan armada kendaraan listrik (EV) dan hibrida dibanding diesel konvensional.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu dispatch dan koordinasi operasi secara tepat dalam rangkaian contoh penerapan gagasan dispatch dan koordinasi operasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil dispatch dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu memetakan pos perawatan yang hilang, berubah, dan baru saat merencanakan uji coba armada listrik ringan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan dispatch dalam contoh penerapan gagasan dispatch dan koordinasi operasi</li>
-    <li>Pokok koordinasi operasi pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: undercarriage menyerap porsi biaya perawatan terbesar; kerangka kerja terkait: interval servis alat berat: 250, 500, 1000, 2000 jam</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Pengurangan pos perawatan mekanis pada EV (tanpa oli mesin, filter solar, kopling, sabuk mesin; umur kampas rem lebih panjang berkat *regenerative braking*); pos baru (manajemen termal baterai, pemeriksaan isolasi tegangan tinggi, ban beban lebih berat); rujukan studi Argonne National Laboratory (2021) mengenai biaya M&R per mil lintas *powertrain*.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah dispatch dan koordinasi operasi, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: interval servis alat berat: 250, 500, 1000, 2000 jam. Pembaca dikenalkan pada kosakata pokoknya — dispatch; koordinasi operasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan dispatch dan koordinasi operasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Perbandingan $\text{CPK}_{\text{MR}}$ diesel vs BEV; batas aman tegangan tinggi dan prosedur pelatihan teknisi tersertifikasi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sistem hidrolik diperiksa tekanannya tiap 500 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks dispatch dan koordinasi operasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada dispatch dan koordinasi operasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Saat menguji coba unit EV, pisahkan anggaran M&R dari armada diesel dan wajibkan sertifikasi keselamatan tegangan tinggi sebelum teknisi menyentuh jalur kabel oranye.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan dispatch dan koordinasi operasi yang memuat dispatch: diketahui dan ditanyakan ditulis lebih dulu, pakem ketegangan track memengaruhi umur sprocket dan roller diterapkan pada dispatch dan koordinasi operasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada dispatch diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada dispatch dan koordinasi operasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Studi biaya M&R armada ringan menunjukkan kendaraan listrik (BEV) tidak lagi melakukan 6 kali ganti oli mesin dalam 90.000 km. Jika 1 kali ganti oli + filter bernilai Rp 850.000, penghematan langsung item tersebut saja mencapai $6 \times 850.000 = \text{Rp } 5.100.000$ per unit (di luar potensi keausan ban yang sedikit lebih cepat karena bobot baterai). Latihan: Bila 10 unit EV masing-masing menghemat Rp 5.100.000/periode dari penghapusan servis oli, berapa total penghematan armada? Jawaban: Rp 51.000.000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan dispatch dan koordinasi operasi. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung dispatch dan koordinasi operasi") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan dispatch dan koordinasi operasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas desain paket baterai lithium-ion, *BMS*, atau infrastruktur pengisi daya listrik (milik Bidang 04 Kelistrikan).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung dispatch dan koordinasi operasi" sebagai bekal masuk; tanpa bekal itu, dispatch dan koordinasi operasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan dispatch dan koordinasi operasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem radiator kotor memicu overheat dan konsumsi boros dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menutup perspektif masa depan penggantian armada pada Bab 16.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada dispatch dan koordinasi operasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sistem hidrolik diperiksa tekanannya tiap 500 jam); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengizinkan mekanik diesel konvensional membongkar komponen sistem penggerak bertegangan tinggi tanpa pelatihan dan alat pelindung khusus.</p>
+  <p><strong>Sumber:</strong> Burnham et al. (2021), ANL/ESD-21/4; U.S. DOE AFDC; rujukan LCC lanjutan: Buku 43.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan dispatch dan koordinasi operasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu dispatch dan koordinasi operasi secara tepat dalam rangkaian contoh penerapan gagasan dispatch dan koordinasi operasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil dispatch dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan dispatch dalam contoh penerapan gagasan dispatch dan koordinasi operasi</li>
-    <li>Pokok koordinasi operasi pada subbab ini</li>
-    <li>Kerangka: pengecekan harian mencegah kerusakan berantai; dimensi hitung terkait: ketegangan track memengaruhi umur sprocket dan roller</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti dispatch dan koordinasi operasi sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: interval servis alat berat: 250, 500, 1000, 2000 jam. Unsur istilah yang menyusunnya (dispatch; koordinasi operasi) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan dispatch dan koordinasi operasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur dispatch dan koordinasi operasi diringkas oleh pakem kelompok berikut: pengecekan harian mencegah kerusakan berantai. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi dispatch dan koordinasi operasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus dispatch dari awal sampai akhir: rumusan soal, penerapan pakem mesin diesel adalah jantung semua alat berat pada dispatch dan koordinasi operasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data dispatch yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang dispatch dan koordinasi operasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan dispatch dan koordinasi operasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan dispatch dan koordinasi operasi pada kasus nyata") dan subbab berikutnya ("Sintesis sementara mengenai dispatch dan koordinasi operasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan dispatch dan koordinasi operasi pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, dispatch dan koordinasi operasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai dispatch dan koordinasi operasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem undercarriage menyerap porsi biaya perawatan terbesar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil dispatch dan koordinasi operasi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada dispatch dan koordinasi operasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan dispatch dan koordinasi operasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pengecekan harian mencegah kerusakan berantai, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai dispatch dan koordinasi operasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu dispatch dan koordinasi operasi secara tepat dalam rangkaian contoh penerapan gagasan dispatch dan koordinasi operasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil dispatch dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai dispatch dalam contoh penerapan gagasan dispatch dan koordinasi operasi</li>
-    <li>Pokok koordinasi operasi pada subbab ini</li>
-    <li>Kerangka: interval servis alat berat: 250, 500, 1000, 2000 jam; dimensi hitung terkait: radiator kotor memicu overheat dan konsumsi boros</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti dispatch dan koordinasi operasi sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: sistem hidrolik diperiksa tekanannya tiap 500 jam. Unsur istilah yang menyusunnya (dispatch; koordinasi operasi) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan dispatch dan koordinasi operasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur dispatch dan koordinasi operasi diringkas oleh pakem kelompok berikut: ketegangan track memengaruhi umur sprocket dan roller. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi dispatch dan koordinasi operasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus dispatch dari awal sampai akhir: rumusan soal, penerapan pakem undercarriage menyerap porsi biaya perawatan terbesar pada dispatch dan koordinasi operasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data dispatch yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang dispatch dan koordinasi operasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan dispatch dan koordinasi operasi. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan dispatch dan koordinasi operasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan dispatch dan koordinasi operasi" sebagai bekal masuk; tanpa bekal itu, dispatch dan koordinasi operasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan dispatch dan koordinasi operasi untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang biaya per km dan pembentukan biaya". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem interval servis alat berat: 250, 500, 1000, 2000 jam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil dispatch dan koordinasi operasi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada dispatch dan koordinasi operasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan dispatch dan koordinasi operasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ketegangan track memengaruhi umur sprocket dan roller, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 17: Salah tafsir yang lazim tentang biaya per km dan pembentukan biaya</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Otomotif dan Mesin Alat Berat). Isi bab bergerak melalui bukti, data, dan contoh pendukung biaya per km dan pembentukan biaya; Penerapan biaya per km dan pembentukan biaya pada kasus nyata; Batas keabsahan dan kegagalan model biaya per km dan pembentukan biaya; Pertanyaan terbuka terkait biaya per km dan pembentukan biaya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang biaya per km dan pembentukan biaya sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 17: Implementasi CMMS dan Digitalisasi Alur Kerja Bengkel Armada</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan langkah praktis memilih, menyiapkan data induk, dan mengadopsi *Computerized Maintenance Management System* (CMMS) tanpa terjebak proyek gagal.</p>
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung biaya per km dan pembentukan biaya</h3></summary>
-
+  <summary><h3>A. Persiapan data induk aset sebelum implementasi CMMS</h3></summary>
+  <p><strong>Catatan:</strong> Menjamin kualitas data awal (*master data*) sehingga sistem baru tidak menghasilkan laporan sampah.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya per km dan pembentukan biaya secara tepat dalam rangkaian salah tafsir yang lazim tentang biaya per km dan pembentukan biaya. Pada akhir subbab, pembaca sanggup membedakan biaya per km dari pembentukan biaya dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang biaya per km dan pembentukan biaya.</p>
-
+  <p>Pembaca mampu menyusun daftar isian data induk wajib per kendaraan sebelum migrasi ke CMMS.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam salah tafsir yang lazim tentang biaya per km dan pembentukan biaya</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung biaya per km pada subbab ini</li>
-    <li>Kerangka: mesin diesel adalah jantung semua alat berat; kerangka kerja terkait: sistem hidrolik diperiksa tekanannya tiap 500 jam</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Struktur tabel induk: nomor lambung, VIN, merek/model/tahun, kapasitas GVWR, ukuran ban, tanggal mulai operasi, tanggal kedaluwarsa KIR/inspeksi tahunan, *odometer* awal, dan template jadwal PM; pembersihan duplikasi kode suku cadang.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah biaya per km dan pembentukan biaya, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Pembaca dikenalkan pada kosakata pokoknya — biaya per km; pembentukan biaya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang biaya per km dan pembentukan biaya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Tingkat kelengkapan data induk ($\ge 98\%$ sebelum *go-live*); kode unik aset.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ketegangan track memengaruhi umur sprocket dan roller. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks biaya per km dan pembentukan biaya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada biaya per km dan pembentukan biaya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Terapkan aturan gerbang migrasi: bersihkan data di *spreadsheet* standar terlebih dahulu, verifikasi fisik 100% *odometer* dan nomor lambung di lapangan, baru unggah ke CMMS.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang biaya per km dan pembentukan biaya yang memuat biaya per km: diketahui dan ditanyakan ditulis lebih dulu, pakem sistem hidrolik diperiksa tekanannya tiap 500 jam diterapkan pada biaya per km dan pembentukan biaya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada biaya per km diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada biaya per km dan pembentukan biaya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Dari 50 unit yang akan dimigrasi, 4 unit memiliki nomor lambung ganda dan 6 unit belum mencatat ukuran ban standar. Sebelum pembersihan, tingkat kesiapan hanya $40/50 = 80\%$ (ditunda *go-live*). Latihan: Berapa unit yang wajib diselesaikan agar mencapai ambang $\ge 98\%$? Jawaban: minimal 49 dari 50 unit lengkap.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang biaya per km dan pembentukan biaya. Ruang subbab berikutnya ("Penerapan biaya per km dan pembentukan biaya pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas arsitektur basis data relasional SQL atau kode pemrograman backend CMMS.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, biaya per km dan pembentukan biaya meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang biaya per km dan pembentukan biaya. Ke depan, hasilnya diteruskan ke "Penerapan biaya per km dan pembentukan biaya pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem interval servis alat berat: 250, 500, 1000, 2000 jam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan biaya per km dan pembentukan biaya pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya per km dan pembentukan biaya secara tepat dalam rangkaian salah tafsir yang lazim tentang biaya per km dan pembentukan biaya. Pada akhir subbab, pembaca sanggup membedakan biaya per km dari pembentukan biaya dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang biaya per km dan pembentukan biaya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan biaya per km dalam salah tafsir yang lazim tentang biaya per km dan pembentukan biaya</li>
-    <li>Pokok pembentukan biaya pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: pengecekan harian mencegah kerusakan berantai; kerangka kerja terkait: radiator kotor memicu overheat dan konsumsi boros</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti biaya per km dan pembentukan biaya sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Pembaca dikenalkan pada kosakata pokoknya — biaya per km; pembentukan biaya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang biaya per km dan pembentukan biaya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur biaya per km dan pembentukan biaya diringkas oleh pakem kelompok berikut: sistem hidrolik diperiksa tekanannya tiap 500 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi biaya per km dan pembentukan biaya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus biaya per km dari awal sampai akhir: rumusan soal, penerapan pakem pengecekan harian mencegah kerusakan berantai pada biaya per km dan pembentukan biaya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data biaya per km yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang biaya per km dan pembentukan biaya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang biaya per km dan pembentukan biaya. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung biaya per km dan pembentukan biaya") dan subbab berikutnya ("Batas keabsahan dan kegagalan model biaya per km dan pembentukan biaya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung biaya per km dan pembentukan biaya" sebagai bekal masuk; tanpa bekal itu, biaya per km dan pembentukan biaya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model biaya per km dan pembentukan biaya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem radiator kotor memicu overheat dan konsumsi boros; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil biaya per km dan pembentukan biaya sebagai bahan mentahnya.</p>
-
+  <p>Memanfaatkan pengodean VMRS Bab 1.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada biaya per km dan pembentukan biaya rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang biaya per km dan pembentukan biaya. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sistem hidrolik diperiksa tekanannya tiap 500 jam, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memindahkan data *spreadsheet* lama yang berantakan langsung ke sistem baru dengan harapan perangkat lunak otomatis merapikannya.</p>
+  <p><strong>Sumber:</strong> ISO 55001:2014; EN 15341:2019; FMCSA 49 CFR §396.3(b).</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model biaya per km dan pembentukan biaya</h3></summary>
-
+  <summary><h3>B. Standarisasi alur Work Order (WO) digital dari pembukaan hingga penutupan</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan status alur WO baku agar waktu kerja mekanik, suku cadang, dan *downtime* terekam akurat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya per km dan pembentukan biaya secara tepat dalam rangkaian salah tafsir yang lazim tentang biaya per km dan pembentukan biaya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai biaya per km — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca dapat merancang status siklus hidup WO dan daftar kolom wajib sebelum status `CLOSED` diizinkan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang biaya per km dan pembentukan biaya</li>
-    <li>Pokok kegagalan model biaya per km pada subbab ini</li>
-    <li>Pokok pembentukan biaya pada subbab ini</li>
-    <li>Kerangka: sistem hidrolik diperiksa tekanannya tiap 500 jam; kerangka kerja terkait: interval servis alat berat: 250, 500, 1000, 2000 jam</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Siklus WO: `OPEN` (permintaan/jadwal) → `PLANNED` (suku cadang siap) → `IN PROGRESS` (dikerjakan mekanik) → `COMPLETED` (menunggu verifikasi *lead mechanic*) → `CLOSED` (biaya & kode VMRS lengkap).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah biaya per km dan pembentukan biaya, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Istilah penyusunnya — biaya per km; pembentukan biaya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang biaya per km dan pembentukan biaya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kolom wajib penutupan WO: kode VMRS, *reason for repair*, jam kerja mekanik, daftar suku cadang terpakai, pembacaan *odometer* aktual, tanda tangan pelepasan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interval servis alat berat: 250, 500, 1000, 2000 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks biaya per km dan pembentukan biaya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada biaya per km dan pembentukan biaya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kunci tombol `CLOSED` pada CMMS agar tidak dapat diklik bila salah satu kolom wajib masih kosong.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang biaya per km dan pembentukan biaya yang memuat biaya per km: diketahui dan ditanyakan ditulis lebih dulu, pakem pengecekan harian mencegah kerusakan berantai diterapkan pada biaya per km dan pembentukan biaya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada biaya per km diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada biaya per km dan pembentukan biaya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Sebelumnya, 30% dari 200 WO bulanan ditutup tanpa angka *odometer* dan jam kerja mekanik (60 WO cacat data). Setelah validasi kolom wajib diaktifkan, WO lengkap naik menjadi 100%. Latihan: Berapa banyak WO lengkap pada 200 WO bila tingkat kepatuhan naik dari 70% ke 98%? Jawaban: naik dari 140 menjadi 196 WO (+56 WO).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang biaya per km dan pembentukan biaya. Ruang subbab sebelumnya ("Penerapan biaya per km dan pembentukan biaya pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait biaya per km dan pembentukan biaya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas konfigurasi UI/UX aplikasi seluler vendor tertentu.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan biaya per km dan pembentukan biaya pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, biaya per km dan pembentukan biaya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait biaya per km dan pembentukan biaya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem ketegangan track memengaruhi umur sprocket dan roller dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjamin keandalan kalkulasi MTTR/MDT (Bab 13) dan rekonsiliasi GL (Bab 11.E).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan admin menutup seluruh WO di akhir bulan secara massal tanpa memverifikasi jam kerja nyata dan suku cadang.</p>
+  <p><strong>Sumber:</strong> ISO 55001:2014; EN 15341:2019; FMCSA 49 CFR §396.3(b).</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait biaya per km dan pembentukan biaya</h3></summary>
-
+  <summary><h3>C. Pelatihan teknisi dan manajemen perubahan di lantai bengkel</h3></summary>
+  <p><strong>Catatan:</strong> Mengatasi resistensi mekanik senior terhadap pencatatan digital menggunakan tablet atau komputer bengkel.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya per km dan pembentukan biaya secara tepat dalam rangkaian salah tafsir yang lazim tentang biaya per km dan pembentukan biaya. Pada akhir subbab, pembaca sanggup membedakan biaya per km dari pembentukan biaya dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang biaya per km dan pembentukan biaya.</p>
-
+  <p>Pembaca mampu merancang program adopsi bertahap yang meminimalkan beban ketik mekanik.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait biaya per km dalam salah tafsir yang lazim tentang biaya per km dan pembentukan biaya</li>
-    <li>Pokok pembentukan biaya pada subbab ini</li>
-    <li>Kerangka: mesin diesel adalah jantung semua alat berat; kerangka kerja terkait: radiator kotor memicu overheat dan konsumsi boros</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Pendekatan *drop-down* dan pemindaian *barcode* alih-alih ketik bebas; penunjukan *super-user* (mekanik percontohan); evaluasi waktu pengisian WO agar tetap singkat (<3 menit per WO).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah biaya per km dan pembentukan biaya, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Istilah penyusunnya — biaya per km; pembentukan biaya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang biaya per km dan pembentukan biaya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Waktu input rata-rata per WO $t_{\text{in}}$ (menit); tingkat adopsi penggunaan harian oleh teknisi (%).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: sistem hidrolik diperiksa tekanannya tiap 500 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks biaya per km dan pembentukan biaya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada biaya per km dan pembentukan biaya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Jalankan percontohan (*pilot*) pada 1 tim selama 30 hari untuk menyederhanakan tampilan formulir sebelum digulirkan ke seluruh bengkel.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang biaya per km dan pembentukan biaya yang memuat biaya per km: diketahui dan ditanyakan ditulis lebih dulu, pakem interval servis alat berat: 250, 500, 1000, 2000 jam diterapkan pada biaya per km dan pembentukan biaya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada biaya per km diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada biaya per km dan pembentukan biaya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Satu tim berisi 5 mekanik mengerjakan rata-rata 20 WO/hari. Bila desain formulir yang ringkas memangkas waktu input dari 8 menit menjadi 2,5 menit per WO, waktu produktif bengkel yang kembali adalah $20 \times (8 - 2{,}5) / 60 = 1{,}83$ jam/hari ($\approx 44$ jam/bulan). Latihan: Jika ada 3 tim serupa, berapa total jam produktif kembali per bulan? Jawaban: $3 \times 44 = 132$ jam/bulan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang biaya per km dan pembentukan biaya. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model biaya per km dan pembentukan biaya") dan subbab berikutnya ("Sejarah singkat pemahaman tentang biaya per km dan pembentukan biaya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teori psikologi organisasi atau kurikulum vokasi otomotif.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model biaya per km dan pembentukan biaya" sebagai bekal masuk; tanpa bekal itu, biaya per km dan pembentukan biaya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang biaya per km dan pembentukan biaya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem pengecekan harian mencegah kerusakan berantai dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mendukung peningkatan *wrench time* produktif pada Bab 3.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Meluncurkan sistem digital secara mendadak di seluruh cabang dengan pelatihan hanya 1 jam tanpa pendampingan lantai bengkel.</p>
+  <p><strong>Sumber:</strong> ISO 55001:2014; EN 15341:2019; FMCSA 49 CFR §396.3(b).</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang biaya per km dan pembentukan biaya</h3></summary>
-
+  <summary><h3>D. Pelaporan otomatis harian dan mingguan untuk ritme manajemen armada</h3></summary>
+  <p><strong>Catatan:</strong> Menghasilkan ringkasan eksekutif otomatis tanpa menghabiskan waktu staf untuk menyalin ulang data ke *spreadsheet*.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya per km dan pembentukan biaya secara tepat dalam rangkaian salah tafsir yang lazim tentang biaya per km dan pembentukan biaya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil biaya per km dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menentukan tiga laporan inti yang benar-benar mendorong keputusan operasional harian dan mingguan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang biaya per km dalam salah tafsir yang lazim tentang biaya per km dan pembentukan biaya</li>
-    <li>Pokok pembentukan biaya pada subbab ini</li>
-    <li>Kerangka: radiator kotor memicu overheat dan konsumsi boros; kerangka kerja terkait: mesin diesel adalah jantung semua alat berat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Laporan harian *dispatcher* (unit `OOS`, jatuh tempo PM H-3, DVIR kritis); laporan mingguan bengkel (*PM Compliance*, *backlog*, tunggu suku cadang); laporan bulanan manajemen (*Availability*, CPK, Pareto kerusakan).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: biaya per km dan pembentukan biaya dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — undercarriage menyerap porsi biaya perawatan terbesar. Istilah penyusunnya — biaya per km; pembentukan biaya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang biaya per km dan pembentukan biaya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Rasio waktu persiapan laporan terhadap waktu analisis tindakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada biaya per km dan pembentukan biaya bertumpu pada pakem kelompok ini: mesin diesel adalah jantung semua alat berat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal biaya per km dan pembentukan biaya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hapus laporan yang tidak pernah dibaca atau tidak menghasilkan tindakan nyata selama 30 hari berturut-turut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang biaya per km dan pembentukan biaya diambil kasus yang memuat biaya per km, lalu biaya per km dan pembentukan biaya dikerjakan mengikuti pakem pengecekan harian mencegah kerusakan berantai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data biaya per km dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga biaya per km dan pembentukan biaya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Staf administrasi sebelumnya menghabiskan 6 jam setiap Jumat untuk menyusun laporan mingguan manual dari 3 file berbeda. Otomasi dasbor CMMS memangkasnya menjadi 15 menit pemeriksaan akurasi (hemat 5,75 jam/minggu atau ~299 jam/tahun). Latihan: Berapa nilai penghematan tahunan bila biaya staf Rp 50.000/jam? Jawaban: $299 \times 50.000 = \text{Rp } 14.950.000$/tahun.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang biaya per km dan pembentukan biaya. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait biaya per km dan pembentukan biaya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pembuatan skrip otomasi ETL atau arsitektur *data warehouse*.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait biaya per km dan pembentukan biaya" sebagai bekal masuk; tanpa bekal itu, biaya per km dan pembentukan biaya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang biaya per km dan pembentukan biaya untuk dipakai pada bab berikutnya, "Dispatch dan koordinasi operasi". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang biaya per km dan pembentukan biaya dengan pakem ketegangan track memengaruhi umur sprocket dan roller; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mendukung tinjauan KPI *leading* dan *lagging* pada Bab 13.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menumpuk 20 grafik rumit dalam satu halaman laporan sehingga masalah kritis armada justru tenggelam.</p>
+  <p><strong>Sumber:</strong> ISO 55001:2014; EN 15341:2019; FMCSA 49 CFR §396.3(b).</p>
   </details>
-
+  <details>
+  <summary><h3>E. Evaluasi kelayakan biaya perangkat lunak CMMS (SaaS vs spreadsheet)</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan titik skala armada di mana penggunaan *spreadsheet* tidak lagi memadai dan investasi SaaS CMMS terbayar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca dapat menilai rasio biaya langganan CMMS terhadap potensi penghematan biaya M&R armada.</p>
+  <h4>Poin bahasan</h4>
+  <p>Batas aman *spreadsheet* (umumnya <10 unit); keterbatasan *spreadsheet* (tidak ada jejak audit, rawan salah rumus, sulit diakses bersamaan dari ponsel/gudang); perhitungan *breakeven* biaya SaaS per unit per bulan.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Biaya langganan CMMS per unit/bulan $c_{\text{cmms}}$; anggaran M&R rata-rata per unit/bulan $C_{\text{mr,u}}$; target efisiensi minimum $e_{\text{min}}$ (%).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung $e_{\text{min}} = (c_{\text{cmms}} / C_{\text{mr,u}}) \times 100\%$. Bila efisiensi minimum untuk balik modal $<3\%$, adopsi CMMS sangat layak secara finansial.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Armada memiliki biaya M&R rata-rata Rp 8.000.000/unit/bulan. Langganan CMMS berbiaya Rp 120.000/unit/bulan. Maka persentase penghematan minimum untuk balik modal hanyalah $e_{\text{min}} = (120.000 / 8.000.000) \times 100\% = 1{,}5\%$. Latihan: Jika CMMS terbukti menekan pemborosan M&R sebesar 5% (Rp 400.000/unit/bulan), berapa laba bersih per bulan untuk armada 40 unit? Jawaban: $40 \times (400.000 - 120.000) = \text{Rp } 11.200.000$/bulan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mempromosikan merek perangkat lunak SaaS tertentu.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan aspek digitalisasi dengan pengendalian anggaran Bab 12.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Terus bertahan menggunakan puluhan lembar Excel terpisah untuk mengelola armada >30 kendaraan sehingga riwayat kerusakan hilang.</p>
+  <p><strong>Sumber:</strong> ISO 55001:2014; EN 15341:2019; FMCSA 49 CFR §396.3(b).</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 18: Dispatch dan koordinasi operasi</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Otomotif dan Mesin Alat Berat). Isi bab bergerak melalui pengertian dispatch dan koordinasi operasi dan kedudukannya dalam bab ini; Mekanisme dispatch dan koordinasi operasi langkah demi langkah; Batas keabsahan dan kegagalan model dispatch dan koordinasi operasi; Salah tafsir yang lazim mengenai dispatch dan koordinasi operasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan dispatch dan koordinasi operasi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 18: Studi Kasus Integrasi: Transformasi Armada dari Reaktif ke Terjadwal</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyatukan seluruh perangkat analisis dari Bab 1–17 dalam satu studi kasus numerik terpadu armada angkutan barang menengah.</p>
   <details>
-  <summary><h3>A. Pengertian dispatch dan koordinasi operasi dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Profil awal armada reaktif dan pemetaan kesenjangan kinerja</h3></summary>
+  <p><strong>Catatan:</strong> Mendokumentasikan kondisi dasar (*baseline*) sebuah armada 30 truk distribusi sebelum program perbaikan dimulai.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu dispatch dan koordinasi operasi secara tepat dalam rangkaian dispatch dan koordinasi operasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil dispatch dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menyusun tabel *baseline* komprehensif untuk mengukur keberhasilan transformasi perawatan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian dispatch dalam dispatch dan koordinasi operasi</li>
-    <li>Pokok koordinasi operasi pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: pengecekan harian mencegah kerusakan berantai; kerangka kerja terkait: undercarriage menyerap porsi biaya perawatan terbesar</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Data *baseline* 30 truk (umur rata-rata 4,5 tahun, 96.000 km/unit/tahun): *PM Compliance* 68%, *Availability* ($A_o$) 86,5%, rasio *comeback* 7,5%, *roadside breakdown* 6 kali/bulan, $\text{CPK}_{\text{MR}}$ Rp 1.150/km.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti dispatch dan koordinasi operasi sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: sistem hidrolik diperiksa tekanannya tiap 500 jam. Pembaca dikenalkan pada kosakata pokoknya — dispatch; koordinasi operasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di dispatch dan koordinasi operasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Total jarak armada $D_{\text{tot}} = 30 \times 96.000 = 2.880.000$ km/tahun; total biaya M&R awal $C_0$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur dispatch dan koordinasi operasi diringkas oleh pakem kelompok berikut: radiator kotor memicu overheat dan konsumsi boros. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi dispatch dan koordinasi operasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Hitung total pengeluaran awal: $C_0 = D_{\text{tot}} \times \text{CPK}_0$ dan identifikasi 3 akar penghambat utama (jadwal tidak *staggered*, tidak ada *kitting*, DVIR formalitas).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus dispatch dari awal sampai akhir: rumusan soal, penerapan pakem interval servis alat berat: 250, 500, 1000, 2000 jam pada dispatch dan koordinasi operasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data dispatch yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang dispatch dan koordinasi operasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Dengan $D_{\text{tot}} = 2.880.000$ km/tahun dan $\text{CPK}_0 = \text{Rp } 1.150$/km, pengeluaran M&R tahunan awal mencapai $C_0 = \text{Rp } 3.312.000.000$. Pada $A_o = 86{,}5\%$, rata-rata hanya $30 \times 0{,}865 \approx 26$ truk siap beroperasi setiap hari (4 truk tertahan di bengkel). Latihan: Bila biaya peluang armada Rp 1.200.000/truk/hari, berapa kerugian kapasitas 4 truk tidak siap selama 300 hari kerja? Jawaban: $4 \times 300 \times 1.200.000 = \text{Rp } 1.440.000.000$/tahun.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam dispatch dan koordinasi operasi. Ruang subbab berikutnya ("Mekanisme dispatch dan koordinasi operasi langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengklaim seluruh angka kasus sebagai standar universal semua industri angkutan.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, dispatch dan koordinasi operasi meletakkan bekal bagi seluruh rangkaian dispatch dan koordinasi operasi. Ke depan, hasilnya diteruskan ke "Mekanisme dispatch dan koordinasi operasi langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem mesin diesel adalah jantung semua alat berat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil dispatch dan koordinasi operasi sebagai bahan mentahnya.</p>
-
+  <p>Menjadi dasar pengukuran hasil fase 90 hari hingga 12 bulan pada subbab berikutnya.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada dispatch dan koordinasi operasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam dispatch dan koordinasi operasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem radiator kotor memicu overheat dan konsumsi boros, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memulai proyek perbaikan tanpa mencatat angka *baseline* sehingga keberhasilan program tidak dapat dibuktikan secara objektif.</p>
+  <p><strong>Sumber:</strong> Burnham et al. (2021), ANL/ESD-21/4; EN 15341:2019; FMCSA 49 CFR Part 396.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme dispatch dan koordinasi operasi langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Fase 1 (Hari 1–90): stabilisasi keselamatan, DVIR, dan penjadwalan staggered</h3></summary>
+  <p><strong>Catatan:</strong> Langkah cepat berdampak tinggi untuk menahan penurunan ketersediaan dan risiko keselamatan jalan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu dispatch dan koordinasi operasi secara tepat dalam rangkaian dispatch dan koordinasi operasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok dispatch tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu memprioritaskan inisiatif 90 hari pertama yang menghasilkan perbaikan terukur tanpa belanja modal besar.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme dispatch dalam dispatch dan koordinasi operasi</li>
-    <li>Pokok koordinasi operasi langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: ketegangan track memengaruhi umur sprocket dan roller; kerangka kerja terkait: mesin diesel adalah jantung semua alat berat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Tiga tindakan utama: aktifkan siklus tertutup DVIR + kewenangan `OOS` mekanik; lakukan *staggered phase-shifting* untuk meratakan 180 kunjungan PM-B/tahun (3–4 unit/minggu); terapkan *kitting* filter/oli 48 jam sebelum PM.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti dispatch dan koordinasi operasi sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: sistem hidrolik diperiksa tekanannya tiap 500 jam. Pembaca dikenalkan pada kosakata pokoknya — dispatch; koordinasi operasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di dispatch dan koordinasi operasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Target fase 90 hari: $C_{\text{PM}} \ge 85\%$, *DVIR submission* $\ge 95\%$, waktu tunggu gudang turun $\ge 50\%$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur dispatch dan koordinasi operasi diringkas oleh pakem kelompok berikut: interval servis alat berat: 250, 500, 1000, 2000 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi dispatch dan koordinasi operasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Laksanakan rapat koordinasi 15 menit setiap pagi antara *lead mechanic*, *dispatcher*, dan petugas gudang untuk menyinkronkan slot `PM` hari itu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus dispatch dari awal sampai akhir: rumusan soal, penerapan pakem pengecekan harian mencegah kerusakan berantai pada dispatch dan koordinasi operasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data dispatch yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang dispatch dan koordinasi operasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Setelah 90 hari, *PM Compliance* naik dari 68% ke 88%, dan waktu rata-rata PM di *bay* turun dari 5,5 jam menjadi 3,8 jam berkat *kitting* ($-1{,}7$ jam/kunjungan). Latihan: Pada 45 kunjungan PM dalam satu kuartal, berapa total jam *bay* yang dihemat? Jawaban: $45 \times 1{,}7 = 76{,}5$ jam.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam dispatch dan koordinasi operasi. Ruang subbab sebelumnya ("Pengertian dispatch dan koordinasi operasi dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model dispatch dan koordinasi operasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pembelian truk baru pada fase stabilisasi awal.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian dispatch dan koordinasi operasi dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, dispatch dan koordinasi operasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model dispatch dan koordinasi operasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem undercarriage menyerap porsi biaya perawatan terbesar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil dispatch dan koordinasi operasi sebagai bahan mentahnya.</p>
-
+  <p>Menggabungkan protokol Bab 2.E, Bab 3.B, Bab 3.D, dan Bab 10.A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada dispatch dan koordinasi operasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam dispatch dan koordinasi operasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem interval servis alat berat: 250, 500, 1000, 2000 jam, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mencoba mengimplementasikan CMMS mahal dan analitik prediktif kompleks di bulan pertama sebelum disiplin dasar PM dan DVIR berjalan.</p>
+  <p><strong>Sumber:</strong> Burnham et al. (2021), ANL/ESD-21/4; EN 15341:2019; FMCSA 49 CFR Part 396.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model dispatch dan koordinasi operasi</h3></summary>
-
+  <summary><h3>C. Fase 2 (Bulan 4–9): standarisasi VMRS, Pareto kerusakan, dan kendali ban/BBM</h3></summary>
+  <p><strong>Catatan:</strong> Beralih dari stabilisasi jadwal menuju pemangkasan biaya variabel per kilometer dan kegagalan berulang.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu dispatch dan koordinasi operasi secara tepat dalam rangkaian dispatch dan koordinasi operasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil dispatch dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu mengkuantifikasi penghematan biaya variabel setelah analisis Pareto dan manajemen ban/oli diterapkan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam dispatch dan koordinasi operasi</li>
-    <li>Pokok kegagalan model dispatch pada subbab ini</li>
-    <li>Pokok koordinasi operasi pada subbab ini</li>
-    <li>Kerangka: ketegangan track memengaruhi umur sprocket dan roller; dimensi hitung terkait: interval servis alat berat: 250, 500, 1000, 2000 jam</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Pengodean VMRS wajib pada WO; identifikasi 3 sistem penyumbang 75% gangguan (rem, selang pendingin, ban); penerapan cek tekanan ban dingin mingguan dan vulkanisir terjadwal; penertiban *idle ratio* via data telematika dasar.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: dispatch dan koordinasi operasi dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — sistem hidrolik diperiksa tekanannya tiap 500 jam. Pembaca dikenalkan pada kosakata pokoknya — dispatch; koordinasi operasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di dispatch dan koordinasi operasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Penurunan $\text{CPK}_{\text{MR}}$ dari Rp 1.150 ke Rp 980/km; kenaikan efisiensi bahan bakar rata-rata dari 3,8 ke 4,0 km/L.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada dispatch dan koordinasi operasi bertumpu pada pakem kelompok ini: pengecekan harian mencegah kerusakan berantai. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal dispatch dan koordinasi operasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Lakukan audit RCA untuk setiap unit *comeback* dan terapkan rotasi ban konsisten di setiap PM-B.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi dispatch dan koordinasi operasi diambil kasus yang memuat dispatch, lalu dispatch dan koordinasi operasi dikerjakan mengikuti pakem radiator kotor memicu overheat dan konsumsi boros sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data dispatch dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga dispatch dan koordinasi operasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Penghematan M&R pada jarak tahunan 2.880.000 km: $(1.150 - 980) \times 2.880.000 = \text{Rp } 489.600.000$/tahun. Tambahan penghematan BBM (harga Rp 13.000/L): $(\frac{2.880.000}{3{,}8} - \frac{2.880.000}{4{,}0}) \times 13.000 = 37.894{,}74 \times 13.000 \approx \text{Rp } 492.631.579$/tahun. Latihan: Berapa total penghematan gabungan M&R dan BBM tersebut? Jawaban: $\approx \text{Rp } 982.231.579$/tahun.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini dispatch dan koordinasi operasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme dispatch dan koordinasi operasi langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai dispatch dan koordinasi operasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas modifikasi aerodinamika bodi truk atau penggantian jenis mesin.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme dispatch dan koordinasi operasi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, dispatch dan koordinasi operasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai dispatch dan koordinasi operasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan dispatch dan koordinasi operasi dengan pakem undercarriage menyerap porsi biaya perawatan terbesar; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mengintegrasikan Bab 5.A–B, Bab 6.B, dan Bab 15.A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada dispatch dan koordinasi operasi, kekeliruan khas pembaca adalah tertukar antara dispatch dan koordinasi operasi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menerapkan target penghematan ban tanpa memasang alat ukur tekanan ban terkalibrasi di depot.</p>
+  <p><strong>Sumber:</strong> Burnham et al. (2021), ANL/ESD-21/4; EN 15341:2019; FMCSA 49 CFR Part 396.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai dispatch dan koordinasi operasi</h3></summary>
-
+  <summary><h3>D. Fase 3 (Bulan 10–12): evaluasi KPI akhir tahun dan pengajuan peremajaan unit</h3></summary>
+  <p><strong>Catatan:</strong> Menilai pencapaian akhir tahun terhadap *baseline* serta menggunakan data bersih untuk keputusan penggantian unit.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu dispatch dan koordinasi operasi secara tepat dalam rangkaian dispatch dan koordinasi operasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil dispatch dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menghitung peningkatan ketersediaan operasional dan menyusun proposal pensiun 2 unit *bad actor*.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai dispatch dalam dispatch dan koordinasi operasi</li>
-    <li>Pokok koordinasi operasi pada subbab ini</li>
-    <li>Kerangka: mesin diesel adalah jantung semua alat berat; dimensi hitung terkait: undercarriage menyerap porsi biaya perawatan terbesar</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Hasil akhir bulan ke-12: $A_o$ naik dari 86,5% ke 93,5% (+7,0 poin persentase, setara $\approx 2{,}1$ truk ekstra siap jalan tiap hari); *roadside breakdown* turun dari 6 ke 1,8 kali/bulan; identifikasi 2 unit *bad actor* berumur 7 tahun dengan rasio biaya perbaikan >1,9× median.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah dispatch dan koordinasi operasi, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: ketegangan track memengaruhi umur sprocket dan roller. Unsur istilah yang menyusunnya (dispatch; koordinasi operasi) diurai lebih dulu, sebab kekeliruan pada dispatch dan koordinasi operasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Tambahan kapasitas siap jalan $\Delta N_{\text{rdy}} = N \cdot (A_{o,1} - A_{o,0})$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interval servis alat berat: 250, 500, 1000, 2000 jam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks dispatch dan koordinasi operasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada dispatch dan koordinasi operasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Bandingkan biaya perbaikan proyeksi tahun ke-8 dari 2 unit *bad actor* terhadap biaya kepemilikan unit baru sebelum menetapkan jadwal pelepasan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang dispatch dan koordinasi operasi yang memuat dispatch: diketahui dan ditanyakan ditulis lebih dulu, pakem mesin diesel adalah jantung semua alat berat diterapkan pada dispatch dan koordinasi operasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada dispatch diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada dispatch dan koordinasi operasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pada armada 30 unit, kenaikan $A_o$ dari 86,5% ke 93,5% menghasilkan $\Delta N_{\text{rdy}} = 30 \times 0{,}07 = 2{,}1$ truk ekstra siap pakai setiap hari tanpa membeli satu truk pun! Latihan: Jika sebelumnya armada membutuhkan 30 truk untuk menutup kebutuhan 26 truk aktif harian, berapa jumlah unit minimum setelah $A_o$ mencapai 93,5%? Jawaban: $\lceil 26 / 0{,}935 \rceil = 28$ unit.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam dispatch dan koordinasi operasi. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model dispatch dan koordinasi operasi") dan subbab berikutnya ("Pertanyaan terbuka terkait dispatch dan koordinasi operasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas detail struktur kredit pembelian unit baru.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model dispatch dan koordinasi operasi" sebagai bekal masuk; tanpa bekal itu, dispatch dan koordinasi operasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait dispatch dan koordinasi operasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem undercarriage menyerap porsi biaya perawatan terbesar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menunjukkan dampak nyata Bab 13 dan Bab 16 dalam satu angka bisnis.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada dispatch dan koordinasi operasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (interval servis alat berat: 250, 500, 1000, 2000 jam); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Berhenti melakukan tinjauan *baseline* setelah 3 bulan pertama karena merasa kinerja awal sudah membaik.</p>
+  <p><strong>Sumber:</strong> Burnham et al. (2021), ANL/ESD-21/4; EN 15341:2019; FMCSA 49 CFR Part 396.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait dispatch dan koordinasi operasi</h3></summary>
-
+  <summary><h3>E. Pelajaran penting dan risiko kemunduran (*sustaining the gains*)</h3></summary>
+  <p><strong>Catatan:</strong> Mengidentifikasi faktor-faktor yang sering membuat armada kembali ke pola reaktif setelah proyek perbaikan selesai.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu dispatch dan koordinasi operasi secara tepat dalam rangkaian dispatch dan koordinasi operasi. Pada akhir subbab, pembaca sanggup membedakan dispatch dari koordinasi operasi dan memilih pendekatan yang tepat untuk masing-masing di dalam dispatch dan koordinasi operasi.</p>
-
+  <p>Pembaca mampu membangun mekanisme penguncian standar agar pencapaian ketersediaan tidak merosot di tahun kedua.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait dispatch dalam dispatch dan koordinasi operasi</li>
-    <li>Pokok koordinasi operasi pada subbab ini</li>
-    <li>Kerangka: sistem hidrolik diperiksa tekanannya tiap 500 jam; kerangka kerja terkait: radiator kotor memicu overheat dan konsumsi boros</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Risiko umum: pergantian *fleet manager*/mekanik kunci tanpa SOP tertulis; pemotongan anggaran PM saat pendapatan turun; hilangnya disiplin rapat pagi bengkel-*dispatch*; mekanisme audit internal semesteran.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: dispatch dan koordinasi operasi dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — radiator kotor memicu overheat dan konsumsi boros. Istilah penyusunnya — dispatch; koordinasi operasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam dispatch dan koordinasi operasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Indikator peringatan dini kemunduran (*drift alerts*): *PM Compliance* turun $<90\%$ selama 2 minggu berturut-turut atau *ready backlog* melampaui 5 minggu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada dispatch dan koordinasi operasi bertumpu pada pakem kelompok ini: sistem hidrolik diperiksa tekanannya tiap 500 jam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal dispatch dan koordinasi operasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kunci setiap perubahan alur kerja ke dalam SOP ringkas 1 halaman dan jadwalkan audit silang antar-cabang setiap 6 bulan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi dispatch dan koordinasi operasi diambil kasus yang memuat dispatch, lalu dispatch dan koordinasi operasi dikerjakan mengikuti pakem interval servis alat berat: 250, 500, 1000, 2000 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data dispatch dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga dispatch dan koordinasi operasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Jika *PM Compliance* kembali turun ke 75% akibat pengabaian selama 2 kuartal, pengalaman studi kasus menunjukkan probabilitas *roadside breakdown* kembali naik mendekati angka awal dalam waktu 6–9 bulan. Latihan: Sebutkan 2 pemicu tindakan cepat bila *backlog* melonjak $>5$ minggu. Jawaban: (1) periksa apakah ada keterlambatan suku cadang/PO, (2) alihkan sementara pekerjaan PM/korektif non-kritis ke bengkel mitra.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam dispatch dan koordinasi operasi. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai dispatch dan koordinasi operasi") dan subbab berikutnya ("Sejarah singkat pemahaman tentang dispatch dan koordinasi operasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas program sertifikasi ISO eksternal multi-tahun.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai dispatch dan koordinasi operasi" sebagai bekal masuk; tanpa bekal itu, dispatch dan koordinasi operasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang dispatch dan koordinasi operasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan dispatch dan koordinasi operasi dengan pakem pengecekan harian mencegah kerusakan berantai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mengarahkan pembaca ke kerangka audit Bab 19.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada dispatch dan koordinasi operasi, kekeliruan khas pembaca adalah tertukar antara dispatch dan koordinasi operasi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengandalkan semangat sesaat satu individu pemimpin tanpa membakukan prosedur dan kontrol metrik harian.</p>
+  <p><strong>Sumber:</strong> Burnham et al. (2021), ANL/ESD-21/4; EN 15341:2019; FMCSA 49 CFR Part 396.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang dispatch dan koordinasi operasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu dispatch dan koordinasi operasi secara tepat dalam rangkaian dispatch dan koordinasi operasi. Pada akhir subbab, pembaca sanggup membedakan dispatch dari koordinasi operasi dan memilih pendekatan yang tepat untuk masing-masing di dalam dispatch dan koordinasi operasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang dispatch dalam dispatch dan koordinasi operasi</li>
-    <li>Pokok koordinasi operasi pada subbab ini</li>
-    <li>Kerangka: interval servis alat berat: 250, 500, 1000, 2000 jam; dimensi hitung terkait: ketegangan track memengaruhi umur sprocket dan roller</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah dispatch dan koordinasi operasi, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: radiator kotor memicu overheat dan konsumsi boros. Unsur istilah yang menyusunnya (dispatch; koordinasi operasi) diurai lebih dulu, sebab kekeliruan pada dispatch dan koordinasi operasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pengecekan harian mencegah kerusakan berantai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks dispatch dan koordinasi operasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada dispatch dan koordinasi operasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang dispatch dan koordinasi operasi yang memuat dispatch: diketahui dan ditanyakan ditulis lebih dulu, pakem interval servis alat berat: 250, 500, 1000, 2000 jam diterapkan pada dispatch dan koordinasi operasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada dispatch diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada dispatch dan koordinasi operasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini dispatch dan koordinasi operasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait dispatch dan koordinasi operasi") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan dispatch dan koordinasi operasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait dispatch dan koordinasi operasi" sebagai bekal masuk; tanpa bekal itu, dispatch dan koordinasi operasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan dispatch dan koordinasi operasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem mesin diesel adalah jantung semua alat berat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada dispatch dan koordinasi operasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pengecekan harian mencegah kerusakan berantai); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan dispatch dan koordinasi operasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu dispatch dan koordinasi operasi secara tepat dalam rangkaian dispatch dan koordinasi operasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai dispatch — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan dispatch dalam dispatch dan koordinasi operasi</li>
-    <li>Pokok koordinasi operasi pada subbab ini</li>
-    <li>Kerangka: mesin diesel adalah jantung semua alat berat; dimensi hitung terkait: sistem hidrolik diperiksa tekanannya tiap 500 jam</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti dispatch dan koordinasi operasi sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: sistem hidrolik diperiksa tekanannya tiap 500 jam. Unsur istilah yang menyusunnya (dispatch; koordinasi operasi) diurai lebih dulu, sebab kekeliruan pada dispatch dan koordinasi operasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur dispatch dan koordinasi operasi diringkas oleh pakem kelompok berikut: radiator kotor memicu overheat dan konsumsi boros. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi dispatch dan koordinasi operasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus dispatch dari awal sampai akhir: rumusan soal, penerapan pakem pengecekan harian mencegah kerusakan berantai pada dispatch dan koordinasi operasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data dispatch yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang dispatch dan koordinasi operasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini dispatch dan koordinasi operasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang dispatch dan koordinasi operasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang dispatch dan koordinasi operasi" sebagai bekal masuk; tanpa bekal itu, dispatch dan koordinasi operasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal dispatch dan koordinasi operasi untuk dipakai pada bab berikutnya, "Model teoretis untuk replacement analysis dengan LCC (milik Buku 43 (Rekayasa". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem undercarriage menyerap porsi biaya perawatan terbesar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil dispatch dan koordinasi operasi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada dispatch dan koordinasi operasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam dispatch dan koordinasi operasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem radiator kotor memicu overheat dan konsumsi boros, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 19: Model teoretis untuk replacement analysis dengan LCC (milik Buku 43 (Rekayasa</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Otomotif dan Mesin Alat Berat). Isi bab bergerak melalui pengertian replacement analysis dengan LCC (milik Buku 43 (Rekayasa dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar replacement analysis dengan LCC (milik Buku 43 (Rekayasa; Mekanisme replacement analysis dengan LCC (milik Buku 43 (Rekayasa langkah demi langkah; Bukti, data, dan contoh pendukung replacement analysis dengan LCC (milik Buku 43 (Rekayasa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk replacement analysis dengan LCC (milik Buku 43 (Rekayasa sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 19: Audit Sistem Perawatan Armada dan Peningkatan Berkelanjutan</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup ini menyajikan kerangka audit kematangan manajemen perawatan armada mengacu pada prinsip ISO 55001, kepatuhan regulasi, dan peta jalan pengembangan berkelanjutan.</p>
   <details>
-  <summary><h3>A. Pengertian replacement analysis dengan LCC (milik Buku 43 (Rekayasa dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Kerangka audit kematangan perawatan armada (skala 1–5)</h3></summary>
+  <p><strong>Catatan:</strong> Menilai posisi kematangan organisasi dari reaktif hingga proaktif berbasis bukti dokumenter.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan replacement analysis dengan LCC (milik Buku 43 (Rekayasa secara tepat dalam rangkaian model teoretis untuk replacement analysis dengan LCC (milik Buku 43 (Rekayasa. Pada akhir subbab, pembaca sanggup membedakan replacement analysis dengan LCC (milik Buku 43 (Rekayasa dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk replacement analysis dengan LCC (milik Buku 43 (Rekayasa.</p>
-
+  <p>Pembaca mampu menilai skor kematangan 6 domain inti perawatan armada secara objektif.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian replacement analysis dengan LCC (milik Buku 43 (Rekayasa dalam model teoretis untuk replacement analysis dengan LCC (milik Buku 43 (Rekayasa</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: undercarriage menyerap porsi biaya perawatan terbesar; dimensi hitung terkait: interval servis alat berat: 250, 500, 1000, 2000 jam</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Skala kematangan: Level 1 (Reaktif/perbaiki saat rusak), Level 2 (Dasar/jadwal manual), Level 3 (Terstandar/PM+DVIR+KPI konsisten), Level 4 (Terkelola/CMMS+biaya per km+RCA rutin), Level 5 (Optimal/berbasis kondisi+integrasi TCO/LCC); enam domain audit.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah replacement analysis dengan LCC (milik Buku 43 (Rekayasa, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: radiator kotor memicu overheat dan konsumsi boros. Unsur istilah yang menyusunnya (replacement analysis dengan LCC (milik Buku 43 (Rekayasa) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk replacement analysis dengan LCC (milik Buku 43 (Rekayasa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Skor domain $s_j \in [1, 5]$; skor rata-rata armada $\bar{S} = \frac{1}{6} \sum_{j=1}^6 s_j$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ketegangan track memengaruhi umur sprocket dan roller. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks replacement analysis dengan LCC (milik Buku 43 (Rekayasa.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada replacement analysis dengan LCC (milik Buku 43 (Rekayasa, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Lakukan audit tahunan menggunakan bukti nyata (sampling WO, berkas KIR, observasi lapangan), bukan pengakuan lisan manajemen.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk replacement analysis dengan LCC (milik Buku 43 (Rekayasa yang memuat replacement analysis dengan LCC (milik Buku 43 (Rekayasa: diketahui dan ditanyakan ditulis lebih dulu, pakem mesin diesel adalah jantung semua alat berat diterapkan pada replacement analysis dengan LCC (milik Buku 43 (Rekayasa baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada replacement analysis dengan LCC (milik Buku 43 (Rekayasa diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada replacement analysis dengan LCC (milik Buku 43 (Rekayasa, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Hasil audit 6 domain menunjukkan: Strategi PM (4), Dispatch & Status (3), Suku Cadang (3), Keselamatan & DVIR (4), Biaya & GL (3), Analitik & RCA (2). Skor rata-rata: $\bar{S} = 19/6 = 3{,}17$ (Terstandar). Prioritas perbaikan tahun depan difokuskan pada Analitik & RCA (skor terendah 2). Latihan: Bila Analitik & RCA naik menjadi 4 pada tahun berikutnya, berapa $\bar{S}$ baru? Jawaban: $21/6 = 3{,}50$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk replacement analysis dengan LCC (milik Buku 43 (Rekayasa. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar replacement analysis dengan LCC (milik Buku 43 (Rekayasa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menggantikan sertifikasi audit formal badan sertifikasi ISO 55001 terakreditasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, replacement analysis dengan LCC (milik Buku 43 (Rekayasa meletakkan bekal bagi seluruh rangkaian model teoretis untuk replacement analysis dengan LCC (milik Buku 43 (Rekayasa. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar replacement analysis dengan LCC (milik Buku 43 (Rekayasa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem sistem hidrolik diperiksa tekanannya tiap 500 jam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar replacement analysis dengan LCC (milik Buku 43 (Rekayasa</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan replacement analysis dengan LCC (milik Buku 43 (Rekayasa secara tepat dalam rangkaian model teoretis untuk replacement analysis dengan LCC (milik Buku 43 (Rekayasa. Pada akhir subbab, pembaca sanggup membedakan replacement analysis dengan LCC (milik Buku 43 (Rekayasa dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk replacement analysis dengan LCC (milik Buku 43 (Rekayasa.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam model teoretis untuk replacement analysis dengan LCC (milik Buku 43 (Rekayasa</li>
-    <li>Pokok hubungan dasar replacement analysis dengan LCC (milik Buku 43 (Rekayasa pada subbab ini</li>
-    <li>Kerangka: ketegangan track memengaruhi umur sprocket dan roller; dimensi hitung terkait: interval servis alat berat: 250, 500, 1000, 2000 jam</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: replacement analysis dengan LCC (milik Buku 43 (Rekayasa dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — sistem hidrolik diperiksa tekanannya tiap 500 jam. Unsur istilah yang menyusunnya (replacement analysis dengan LCC (milik Buku 43 (Rekayasa) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk replacement analysis dengan LCC (milik Buku 43 (Rekayasa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada replacement analysis dengan LCC (milik Buku 43 (Rekayasa bertumpu pada pakem kelompok ini: radiator kotor memicu overheat dan konsumsi boros. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal replacement analysis dengan LCC (milik Buku 43 (Rekayasa dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk replacement analysis dengan LCC (milik Buku 43 (Rekayasa diambil kasus yang memuat replacement analysis dengan LCC (milik Buku 43 (Rekayasa, lalu replacement analysis dengan LCC (milik Buku 43 (Rekayasa dikerjakan mengikuti pakem undercarriage menyerap porsi biaya perawatan terbesar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data replacement analysis dengan LCC (milik Buku 43 (Rekayasa dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga replacement analysis dengan LCC (milik Buku 43 (Rekayasa harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk replacement analysis dengan LCC (milik Buku 43 (Rekayasa. Ruang subbab sebelumnya ("Pengertian replacement analysis dengan LCC (milik Buku 43 (Rekayasa dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme replacement analysis dengan LCC (milik Buku 43 (Rekayasa langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian replacement analysis dengan LCC (milik Buku 43 (Rekayasa dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, replacement analysis dengan LCC (milik Buku 43 (Rekayasa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme replacement analysis dengan LCC (milik Buku 43 (Rekayasa langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan model teoretis untuk replacement analysis dengan LCC (milik Buku 43 (Rekayasa dengan pakem ketegangan track memengaruhi umur sprocket dan roller; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menyintesis seluruh komponen Bab 1–18 dalam satu instrumen ukur.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada replacement analysis dengan LCC (milik Buku 43 (Rekayasa, kekeliruan khas pembaca adalah tertukar antara replacement analysis dengan LCC (milik Buku 43 (Rekayasa dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memberi skor tinggi berdasarkan keberadaan dokumen SOP di rak tanpa memeriksa apakah mekanik benar-benar menjalankannya.</p>
+  <p><strong>Sumber:</strong> ISO 55001:2014; EN 15341:2019; FMCSA 49 CFR Part 396; UU No. 22/2009 tentang LLAJ.</p>
   </details>
-
   <details>
-  <summary><h3>C. Mekanisme replacement analysis dengan LCC (milik Buku 43 (Rekayasa langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Checklist audit kepatuhan regulasi dan keselamatan bengkel</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan tidak ada celah hukum pada dokumen inspeksi, kelengkapan jalan raya, dan keselamatan kerja kolong.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan replacement analysis dengan LCC (milik Buku 43 (Rekayasa secara tepat dalam rangkaian model teoretis untuk replacement analysis dengan LCC (milik Buku 43 (Rekayasa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai replacement analysis dengan LCC (milik Buku 43 (Rekayasa — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca dapat menjalankan inspeksi mandiri 10 poin pra-audit regulator untuk mencegah sanksi penghentian armada.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme replacement analysis dengan LCC (milik Buku 43 (Rekayasa langkah demi langkah dalam model teoretis untuk replacement analysis dengan LCC (milik Buku 43 (Rekayasa</li>
-    <li>Kerangka: ketegangan track memengaruhi umur sprocket dan roller; kerangka kerja terkait: mesin diesel adalah jantung semua alat berat</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Verifikasi retensi arsip 14 bulan inspeksi tahunan (§396.17) dan 12 bulan *roadside* (§396.9); validitas uji KIR 6 bulan; sampel fisik *jack stand* WLL, LOTO, APAR, dan tanggul *secondary containment* oli bekas.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: replacement analysis dengan LCC (milik Buku 43 (Rekayasa dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — undercarriage menyerap porsi biaya perawatan terbesar. Pembaca dikenalkan pada kosakata pokoknya — replacement analysis dengan LCC (milik Buku 43 (Rekayasa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk replacement analysis dengan LCC (milik Buku 43 (Rekayasa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Skor kepatuhan $K = (n_{\text{lulus}} / n_{\text{total}}) \times 100\%$; kategori temuan kritis (*wajib tutup 24 jam*) vs minor (*30 hari*).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada replacement analysis dengan LCC (milik Buku 43 (Rekayasa bertumpu pada pakem kelompok ini: interval servis alat berat: 250, 500, 1000, 2000 jam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal replacement analysis dengan LCC (milik Buku 43 (Rekayasa dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Jalankan inspeksi mandiri setiap semester menggunakan tim gabungan operasi, K3, dan pemeliharaan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk replacement analysis dengan LCC (milik Buku 43 (Rekayasa diambil kasus yang memuat replacement analysis dengan LCC (milik Buku 43 (Rekayasa, lalu replacement analysis dengan LCC (milik Buku 43 (Rekayasa dikerjakan mengikuti pakem radiator kotor memicu overheat dan konsumsi boros sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data replacement analysis dengan LCC (milik Buku 43 (Rekayasa dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga replacement analysis dengan LCC (milik Buku 43 (Rekayasa harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Dari 20 butir pemeriksaan wajib, 19 lulus dan 1 temuan minor (label drum oli bekas pudar). Maka $K = (19/20) \times 100\% = 95\%$. Bila ditemukan 1 unit beroperasi dengan uji KIR mati (kritis), armada langsung menahan unit hingga lulus uji. Latihan: Berapa butir minimum lulus untuk mencapai target kepatuhan $90\%$ pada daftar 30 butir? Jawaban: $0{,}90 \times 30 = 27$ butir.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk replacement analysis dengan LCC (milik Buku 43 (Rekayasa. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar replacement analysis dengan LCC (milik Buku 43 (Rekayasa") dan subbab berikutnya ("Bukti, data, dan contoh pendukung replacement analysis dengan LCC (milik Buku 43 (Rekayasa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas investigasi kecelakaan fatal oleh komite nasional keselamatan transportasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar replacement analysis dengan LCC (milik Buku 43 (Rekayasa" sebagai bekal masuk; tanpa bekal itu, replacement analysis dengan LCC (milik Buku 43 (Rekayasa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung replacement analysis dengan LCC (milik Buku 43 (Rekayasa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan model teoretis untuk replacement analysis dengan LCC (milik Buku 43 (Rekayasa dengan pakem pengecekan harian mencegah kerusakan berantai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mengunci kepatuhan Bab 1.E, Bab 5.D, dan Bab 10.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada replacement analysis dengan LCC (milik Buku 43 (Rekayasa, kekeliruan khas pembaca adalah tertukar antara replacement analysis dengan LCC (milik Buku 43 (Rekayasa dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menganggap seluruh catatan sudah aman tanpa pernah memverifikasi kondisi fisik alat keselamatan bengkel.</p>
+  <p><strong>Sumber:</strong> ISO 55001:2014; EN 15341:2019; FMCSA 49 CFR Part 396; UU No. 22/2009 tentang LLAJ.</p>
   </details>
-
   <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung replacement analysis dengan LCC (milik Buku 43 (Rekayasa</h3></summary>
-
+  <summary><h3>C. Uji validitas data CMMS dan integritas pelaporan KPI</h3></summary>
+  <p><strong>Catatan:</strong> Memeriksa apakah angka *availability*, *PM Compliance*, dan *cost/km* pada presentasi direksi sesuai dengan kenyataan lapangan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan replacement analysis dengan LCC (milik Buku 43 (Rekayasa secara tepat dalam rangkaian model teoretis untuk replacement analysis dengan LCC (milik Buku 43 (Rekayasa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai replacement analysis dengan LCC (milik Buku 43 (Rekayasa — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca dapat mendeteksi anomali pencatatan data seperti *pencil whipping*, WO menggantung, atau *odometer* melompat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam model teoretis untuk replacement analysis dengan LCC (milik Buku 43 (Rekayasa</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung replacement analysis dengan LCC (milik Buku 43 (Rekayasa pada subbab ini</li>
-    <li>Kerangka: ketegangan track memengaruhi umur sprocket dan roller; dimensi hitung terkait: pengecekan harian mencegah kerusakan berantai</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Sampling acak 10 unit untuk dicocokkan: *odometer* fisik vs CMMS; daftar status `RDY` di layar vs posisi parkir fisik; waktu penutupan WO vs riwayat pembelian suku cadang; rekonsiliasi GL bulanan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah replacement analysis dengan LCC (milik Buku 43 (Rekayasa, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: mesin diesel adalah jantung semua alat berat. Istilah penyusunnya — replacement analysis dengan LCC (milik Buku 43 (Rekayasa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk replacement analysis dengan LCC (milik Buku 43 (Rekayasa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Tingkat akurasi data lapangan $A_{\text{data}} = \frac{\text{Catatan cocok}}{\text{Total sampel}} \times 100\%$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pengecekan harian mencegah kerusakan berantai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks replacement analysis dengan LCC (milik Buku 43 (Rekayasa.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada replacement analysis dengan LCC (milik Buku 43 (Rekayasa, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tolak penggunaan KPI untuk dasar bonus/keputusan besar bila $A_{\text{data}} < 95\%$. Perbaiki proses pencatatan terlebih dahulu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk replacement analysis dengan LCC (milik Buku 43 (Rekayasa yang memuat replacement analysis dengan LCC (milik Buku 43 (Rekayasa: diketahui dan ditanyakan ditulis lebih dulu, pakem sistem hidrolik diperiksa tekanannya tiap 500 jam diterapkan pada replacement analysis dengan LCC (milik Buku 43 (Rekayasa baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada replacement analysis dengan LCC (milik Buku 43 (Rekayasa diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada replacement analysis dengan LCC (milik Buku 43 (Rekayasa, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Uji silang 20 unit menemukan 1 unit tercatat `RDY` padahal masih dibongkar remnya dan 1 unit berselisih *odometer* 3.500 km. Maka $A_{\text{data}} = (18/20) \times 100\% = 90\%$ (perlu tindakan koreksi disiplin input). Latihan: Berapa sampel cocok minimum pada 20 unit untuk mencapai $A_{\text{data}} \ge 95\%$? Jawaban: 19 unit.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk replacement analysis dengan LCC (milik Buku 43 (Rekayasa. Ruang subbab sebelumnya ("Mekanisme replacement analysis dengan LCC (milik Buku 43 (Rekayasa langkah demi langkah") dan subbab berikutnya ("Penerapan replacement analysis dengan LCC (milik Buku 43 (Rekayasa pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teknik audit keamanan siber pada basis data CMMS.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme replacement analysis dengan LCC (milik Buku 43 (Rekayasa langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, replacement analysis dengan LCC (milik Buku 43 (Rekayasa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan replacement analysis dengan LCC (milik Buku 43 (Rekayasa pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem undercarriage menyerap porsi biaya perawatan terbesar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Penerapan replacement analysis dengan LCC (milik Buku 43 (Rekayasa pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan replacement analysis dengan LCC (milik Buku 43 (Rekayasa secara tepat dalam rangkaian model teoretis untuk replacement analysis dengan LCC (milik Buku 43 (Rekayasa. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil replacement analysis dengan LCC (milik Buku 43 (Rekayasa dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan replacement analysis dengan LCC (milik Buku 43 (Rekayasa pada kasus nyata dalam model teoretis untuk replacement analysis dengan LCC (milik Buku 43 (Rekayasa</li>
-    <li>Kerangka: pengecekan harian mencegah kerusakan berantai; dimensi hitung terkait: ketegangan track memengaruhi umur sprocket dan roller</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti replacement analysis dengan LCC (milik Buku 43 (Rekayasa sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: ketegangan track memengaruhi umur sprocket dan roller. Unsur istilah yang menyusunnya (replacement analysis dengan LCC (milik Buku 43 (Rekayasa) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk replacement analysis dengan LCC (milik Buku 43 (Rekayasa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur replacement analysis dengan LCC (milik Buku 43 (Rekayasa diringkas oleh pakem kelompok berikut: interval servis alat berat: 250, 500, 1000, 2000 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi replacement analysis dengan LCC (milik Buku 43 (Rekayasa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus replacement analysis dengan LCC (milik Buku 43 (Rekayasa dari awal sampai akhir: rumusan soal, penerapan pakem undercarriage menyerap porsi biaya perawatan terbesar pada replacement analysis dengan LCC (milik Buku 43 (Rekayasa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data replacement analysis dengan LCC (milik Buku 43 (Rekayasa yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang replacement analysis dengan LCC (milik Buku 43 (Rekayasa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk replacement analysis dengan LCC (milik Buku 43 (Rekayasa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung replacement analysis dengan LCC (milik Buku 43 (Rekayasa") dan subbab berikutnya ("Sejarah singkat pemahaman tentang replacement analysis dengan LCC (milik Buku 43 (Rekayasa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung replacement analysis dengan LCC (milik Buku 43 (Rekayasa" sebagai bekal masuk; tanpa bekal itu, replacement analysis dengan LCC (milik Buku 43 (Rekayasa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang replacement analysis dengan LCC (milik Buku 43 (Rekayasa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem mesin diesel adalah jantung semua alat berat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil replacement analysis dengan LCC (milik Buku 43 (Rekayasa sebagai bahan mentahnya.</p>
-
+  <p>Menjaga keandalan seluruh perhitungan Bab 11, Bab 13, dan Bab 17.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada replacement analysis dengan LCC (milik Buku 43 (Rekayasa rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk replacement analysis dengan LCC (milik Buku 43 (Rekayasa. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem interval servis alat berat: 250, 500, 1000, 2000 jam, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menerima laporan *availability* 98% begitu saja tanpa pernah berjalan ke lapangan mencocokkan status fisik truk di area parkir.</p>
+  <p><strong>Sumber:</strong> ISO 55001:2014; EN 15341:2019; FMCSA 49 CFR Part 396; UU No. 22/2009 tentang LLAJ.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang replacement analysis dengan LCC (milik Buku 43 (Rekayasa</h3></summary>
-
+  <summary><h3>D. Benchmarking eksternal dan penetapan target tahunan realistis</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan kinerja armada terhadap standar industri sejenis tanpa menetapkan target mustahil atau terlalu longgar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan replacement analysis dengan LCC (milik Buku 43 (Rekayasa secara tepat dalam rangkaian model teoretis untuk replacement analysis dengan LCC (milik Buku 43 (Rekayasa. Pada akhir subbab, pembaca sanggup membedakan replacement analysis dengan LCC (milik Buku 43 (Rekayasa dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk replacement analysis dengan LCC (milik Buku 43 (Rekayasa.</p>
-
+  <p>Pembaca mampu menyusun target perbaikan bertahap 12 bulan berbasis kesenjangan (*gap*) aktual terhadap *benchmark*.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang replacement analysis dengan LCC (milik Buku 43 (Rekayasa dalam model teoretis untuk replacement analysis dengan LCC (milik Buku 43 (Rekayasa</li>
-    <li>Kerangka: pengecekan harian mencegah kerusakan berantai; dimensi hitung terkait: undercarriage menyerap porsi biaya perawatan terbesar</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Sumber *benchmark* wajar (asosiasi angkutan barang, studi TCO DOE/ANL, data antar-cabang internal); penyesuaian perbedaan geografis, keparahan rute, dan umur armada; target realistis perbaikan bertahap (misal 2–5 poin persentase *availability*/tahun).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: replacement analysis dengan LCC (milik Buku 43 (Rekayasa dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — undercarriage menyerap porsi biaya perawatan terbesar. Pembaca dikenalkan pada kosakata pokoknya — replacement analysis dengan LCC (milik Buku 43 (Rekayasa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk replacement analysis dengan LCC (milik Buku 43 (Rekayasa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Selisih kesenjangan $\text{Gap} = T_{\text{bench}} - T_{\text{act}}$; target peningkatan bertahap $\Delta T = 0{,}5 \cdot \text{Gap}$ per tahun pertama.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada replacement analysis dengan LCC (milik Buku 43 (Rekayasa bertumpu pada pakem kelompok ini: interval servis alat berat: 250, 500, 1000, 2000 jam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal replacement analysis dengan LCC (milik Buku 43 (Rekayasa dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prioritaskan target pada tiga angka utama (*Availability*, *PM Compliance*, *Cost/km M&R*) agar tim tetap fokus.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk replacement analysis dengan LCC (milik Buku 43 (Rekayasa diambil kasus yang memuat replacement analysis dengan LCC (milik Buku 43 (Rekayasa, lalu replacement analysis dengan LCC (milik Buku 43 (Rekayasa dikerjakan mengikuti pakem radiator kotor memicu overheat dan konsumsi boros sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data replacement analysis dengan LCC (milik Buku 43 (Rekayasa dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga replacement analysis dengan LCC (milik Buku 43 (Rekayasa harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Armada mencatat $A_o = 88\%$ sementara *benchmark* kohort sekelasnya berada di $94\%$ ($\text{Gap} = 6$ poin). Menetapkan target tahun pertama sebesar $91\%$ (menutup setengah kesenjangan) realistis untuk dicapai sebelum menuju $94\%$ di tahun kedua. Latihan: Jika $\text{CPK}_{\text{MR}}$ saat ini Rp 1.000/km dan target *benchmark* Rp 850/km, berapa target realistis tahun pertama menggunakan aturan 50% kesenjangan? Jawaban: $1.000 - (0{,}5 \times 150) = \text{Rp } 925$/km.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk replacement analysis dengan LCC (milik Buku 43 (Rekayasa. Ruang subbab sebelumnya ("Penerapan replacement analysis dengan LCC (milik Buku 43 (Rekayasa pada kasus nyata") dan subbab berikutnya ("Sintesis sementara mengenai replacement analysis dengan LCC (milik Buku 43 (Rekayasa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas publikasi survei *benchmark* komersial berbayar tertentu.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan replacement analysis dengan LCC (milik Buku 43 (Rekayasa pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, replacement analysis dengan LCC (milik Buku 43 (Rekayasa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai replacement analysis dengan LCC (milik Buku 43 (Rekayasa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan model teoretis untuk replacement analysis dengan LCC (milik Buku 43 (Rekayasa dengan pakem pengecekan harian mencegah kerusakan berantai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai replacement analysis dengan LCC (milik Buku 43 (Rekayasa</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan replacement analysis dengan LCC (milik Buku 43 (Rekayasa secara tepat dalam rangkaian model teoretis untuk replacement analysis dengan LCC (milik Buku 43 (Rekayasa. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil replacement analysis dengan LCC (milik Buku 43 (Rekayasa dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai replacement analysis dengan LCC (milik Buku 43 (Rekayasa dalam model teoretis untuk replacement analysis dengan LCC (milik Buku 43 (Rekayasa</li>
-    <li>Kerangka: interval servis alat berat: 250, 500, 1000, 2000 jam; dimensi hitung terkait: undercarriage menyerap porsi biaya perawatan terbesar</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: replacement analysis dengan LCC (milik Buku 43 (Rekayasa dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — pengecekan harian mencegah kerusakan berantai. Pembaca dikenalkan pada kosakata pokoknya — replacement analysis dengan LCC (milik Buku 43 (Rekayasa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk replacement analysis dengan LCC (milik Buku 43 (Rekayasa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada replacement analysis dengan LCC (milik Buku 43 (Rekayasa bertumpu pada pakem kelompok ini: radiator kotor memicu overheat dan konsumsi boros. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal replacement analysis dengan LCC (milik Buku 43 (Rekayasa dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk replacement analysis dengan LCC (milik Buku 43 (Rekayasa diambil kasus yang memuat replacement analysis dengan LCC (milik Buku 43 (Rekayasa, lalu replacement analysis dengan LCC (milik Buku 43 (Rekayasa dikerjakan mengikuti pakem sistem hidrolik diperiksa tekanannya tiap 500 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data replacement analysis dengan LCC (milik Buku 43 (Rekayasa dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga replacement analysis dengan LCC (milik Buku 43 (Rekayasa harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk replacement analysis dengan LCC (milik Buku 43 (Rekayasa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang replacement analysis dengan LCC (milik Buku 43 (Rekayasa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang replacement analysis dengan LCC (milik Buku 43 (Rekayasa" sebagai bekal masuk; tanpa bekal itu, replacement analysis dengan LCC (milik Buku 43 (Rekayasa kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk replacement analysis dengan LCC (milik Buku 43 (Rekayasa untuk dipakai pada bab berikutnya, "Bukti dan data mengenai telematics sekilas". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan model teoretis untuk replacement analysis dengan LCC (milik Buku 43 (Rekayasa dengan pakem ketegangan track memengaruhi umur sprocket dan roller; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 20: Bukti dan data mengenai telematics sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Otomotif dan Mesin Alat Berat). Isi bab bergerak melalui bukti, data, dan contoh pendukung telematics sekilas; Penerapan telematics sekilas pada kasus nyata; Pertanyaan terbuka terkait telematics sekilas; Teknik pengukuran yang terkait dengan telematics sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai telematics sekilas sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung telematics sekilas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan telematics sekilas secara tepat dalam rangkaian bukti dan data mengenai telematics sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil telematics sekilas dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam bukti dan data mengenai telematics sekilas</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung telematics sekilas pada subbab ini</li>
-    <li>Kerangka: ketegangan track memengaruhi umur sprocket dan roller; kerangka kerja terkait: mesin diesel adalah jantung semua alat berat</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti telematics sekilas sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: mesin diesel adalah jantung semua alat berat. Pembaca dikenalkan pada kosakata pokoknya — telematics sekilas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai telematics sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur telematics sekilas diringkas oleh pakem kelompok berikut: radiator kotor memicu overheat dan konsumsi boros. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi telematics sekilas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus telematics sekilas dari awal sampai akhir: rumusan soal, penerapan pakem undercarriage menyerap porsi biaya perawatan terbesar pada telematics sekilas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data telematics sekilas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang telematics sekilas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai telematics sekilas dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan telematics sekilas pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, telematics sekilas meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai telematics sekilas. Ke depan, hasilnya diteruskan ke "Penerapan telematics sekilas pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem sistem hidrolik diperiksa tekanannya tiap 500 jam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil telematics sekilas sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan telematics sekilas pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan telematics sekilas secara tepat dalam rangkaian bukti dan data mengenai telematics sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai telematics sekilas — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan telematics sekilas pada kasus nyata dalam bukti dan data mengenai telematics sekilas</li>
-    <li>Kerangka: sistem hidrolik diperiksa tekanannya tiap 500 jam; kerangka kerja terkait: mesin diesel adalah jantung semua alat berat</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: telematics sekilas dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — mesin diesel adalah jantung semua alat berat. Unsur istilah yang menyusunnya (telematics sekilas) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai telematics sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada telematics sekilas bertumpu pada pakem kelompok ini: undercarriage menyerap porsi biaya perawatan terbesar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal telematics sekilas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai telematics sekilas diambil kasus yang memuat telematics sekilas, lalu telematics sekilas dikerjakan mengikuti pakem interval servis alat berat: 250, 500, 1000, 2000 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data telematics sekilas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga telematics sekilas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai telematics sekilas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung telematics sekilas") dan subbab berikutnya ("Pertanyaan terbuka terkait telematics sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung telematics sekilas" sebagai bekal masuk; tanpa bekal itu, telematics sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait telematics sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai telematics sekilas dengan pakem radiator kotor memicu overheat dan konsumsi boros; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mengaitkan hasil evaluasi dengan penganggaran tahun berikutnya pada Bab 12.A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada telematics sekilas, kekeliruan khas pembaca adalah tertukar antara telematics sekilas dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyalin target *benchmark* armada jalan tol negara maju berumur 2 tahun untuk armada lokal berumur 8 tahun di rute pegunungan.</p>
+  <p><strong>Sumber:</strong> ISO 55001:2014; EN 15341:2019; FMCSA 49 CFR Part 396; UU No. 22/2009 tentang LLAJ.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait telematics sekilas</h3></summary>
-
+  <summary><h3>E. Peta jalan pengembangan berkelanjutan dan integrasi lintas disiplin</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum arah pengembangan perawatan armada menuju keandalan tinggi, keselamatan optimal, dan transisi energi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan telematics sekilas secara tepat dalam rangkaian bukti dan data mengenai telematics sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai telematics sekilas — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca dapat memetakan langkah lanjutan yang menghubungkan buku ini dengan disiplin keandalan, prediktif, dan LCC.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait telematics sekilas dalam bukti dan data mengenai telematics sekilas</li>
-    <li>Kerangka: pengecekan harian mencegah kerusakan berantai; kerangka kerja terkait: radiator kotor memicu overheat dan konsumsi boros</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Tiga horizon evolusi: penguasaan operasional harian (PM+DVIR+KPI); penguatan analitik dan perawatan prediktif (tribologi, getaran, kode elektronik lanjutan — rujuk Buku 32–41); optimasi strategis aset dan *replacement LCC* (rujuk Buku 43) serta transisi elektrifikasi armada.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: telematics sekilas dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — pengecekan harian mencegah kerusakan berantai. Unsur istilah yang menyusunnya (telematics sekilas) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai telematics sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Rencana kerja 3 tahun (Horizon 1, 2, 3); indikator tinjauan manajemen tahunan (*management review*).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada telematics sekilas bertumpu pada pakem kelompok ini: ketegangan track memengaruhi umur sprocket dan roller. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal telematics sekilas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tinjau peta jalan ini setiap akhir tahun dalam rapat pimpinan bersamaan dengan penyusunan anggaran operasional dan rencana peremajaan armada.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai telematics sekilas diambil kasus yang memuat telematics sekilas, lalu telematics sekilas dikerjakan mengikuti pakem sistem hidrolik diperiksa tekanannya tiap 500 jam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data telematics sekilas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga telematics sekilas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada tahun ke-1 armada mengunci $C_{\text{PM}} \ge 92\%$ dan $A_o \ge 92\%$; pada tahun ke-2 mengadopsi uji oli berkala (*oil sampling*) untuk mengoptimalkan interval PM-B truk rute jauh; pada tahun ke-3 menjalankan *pilot* armada listrik untuk rute dalam kota. Latihan: Sebutkan buku rujukan lanjutan di seri ini bila pembaca ingin mendalami pemodelan *replacement analysis* LCC secara matematis penuh. Jawaban: Buku 43 (Rekayasa Terapan dan Keandalan).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai telematics sekilas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan telematics sekilas pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan telematics sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas materi teknis mendalam dari rumpun Perawatan Prediktif (Buku 32–41), Mesin Alat Berat (Buku 79–80), atau Diagnostik ECU (Buku 22).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan telematics sekilas pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, telematics sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan telematics sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai telematics sekilas dengan pakem radiator kotor memicu overheat dan konsumsi boros; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan telematics sekilas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan telematics sekilas secara tepat dalam rangkaian bukti dan data mengenai telematics sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai telematics sekilas — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan telematics sekilas dalam bukti dan data mengenai telematics sekilas</li>
-    <li>Kerangka: undercarriage menyerap porsi biaya perawatan terbesar; dimensi hitung terkait: mesin diesel adalah jantung semua alat berat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: telematics sekilas dipahami mengikuti pakem kelompok Otomotif dan Mesin Alat Berat — mesin diesel adalah jantung semua alat berat. Unsur istilah yang menyusunnya (telematics sekilas) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai telematics sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada telematics sekilas bertumpu pada pakem kelompok ini: ketegangan track memengaruhi umur sprocket dan roller. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal telematics sekilas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai telematics sekilas diambil kasus yang memuat telematics sekilas, lalu telematics sekilas dikerjakan mengikuti pakem radiator kotor memicu overheat dan konsumsi boros sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data telematics sekilas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga telematics sekilas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai telematics sekilas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait telematics sekilas") dan subbab berikutnya ("Sintesis sementara mengenai telematics sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait telematics sekilas" sebagai bekal masuk; tanpa bekal itu, telematics sekilas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai telematics sekilas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai telematics sekilas dengan pakem sistem hidrolik diperiksa tekanannya tiap 500 jam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menutup seluruh rangkaian Blueprint Buku 78 dan mengarahkan pembaca ke buku tetangga sesuai kebutuhan.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada telematics sekilas, kekeliruan khas pembaca adalah tertukar antara telematics sekilas dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Langsung melompat ke program *predictive analytics* berbasis AI sebelum disiplin dasar pencatatan WO dan PM terpenuhi.</p>
+  <p><strong>Sumber:</strong> ISO 55001:2014; EN 15341:2019; FMCSA 49 CFR Part 396; UU No. 22/2009 tentang LLAJ.</p>
   </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai telematics sekilas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan telematics sekilas secara tepat dalam rangkaian bukti dan data mengenai telematics sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai telematics sekilas — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai telematics sekilas dalam bukti dan data mengenai telematics sekilas</li>
-    <li>Kerangka: undercarriage menyerap porsi biaya perawatan terbesar; kerangka kerja terkait: pengecekan harian mencegah kerusakan berantai</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti telematics sekilas sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: ketegangan track memengaruhi umur sprocket dan roller. Unsur istilah yang menyusunnya (telematics sekilas) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai telematics sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur telematics sekilas diringkas oleh pakem kelompok berikut: radiator kotor memicu overheat dan konsumsi boros. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi telematics sekilas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus telematics sekilas dari awal sampai akhir: rumusan soal, penerapan pakem interval servis alat berat: 250, 500, 1000, 2000 jam pada telematics sekilas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data telematics sekilas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang telematics sekilas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai telematics sekilas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan telematics sekilas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan telematics sekilas" sebagai bekal masuk; tanpa bekal itu, telematics sekilas kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai telematics sekilas untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem sistem hidrolik diperiksa tekanannya tiap 500 jam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil telematics sekilas sebagai bahan mentahnya.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 21: Sintesis dan pertanyaan terbuka: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok Otomotif dan Mesin Alat Berat). Isi bab bergerak melalui besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini; Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini; Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata; Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sintesis dan pertanyaan terbuka: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan</li>
-    <li>Pokok hubungan dasar sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: ketegangan track memengaruhi umur sprocket dan roller; dimensi hitung terkait: mesin diesel adalah jantung semua alat berat</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: mesin diesel adalah jantung semua alat berat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem pengecekan harian mencegah kerusakan berantai pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem sistem hidrolik diperiksa tekanannya tiap 500 jam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem mesin diesel adalah jantung semua alat berat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sintesis dan pertanyaan terbuka: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sintesis pada subbab ini</li>
-    <li>Kerangka: sistem hidrolik diperiksa tekanannya tiap 500 jam; kerangka kerja terkait: mesin diesel adalah jantung semua alat berat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: sistem hidrolik diperiksa tekanannya tiap 500 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem pengecekan harian mencegah kerusakan berantai pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem radiator kotor memicu overheat dan konsumsi boros; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan sintesis dalam sintesis dan pertanyaan terbuka: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan</li>
-    <li>Pokok pertanyaan terbuka buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: mesin diesel adalah jantung semua alat berat; kerangka kerja terkait: interval servis alat berat: 250, 500, 1000, 2000 jam</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: interval servis alat berat: 250, 500, 1000, 2000 jam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem ketegangan track memengaruhi umur sprocket dan roller pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem pengecekan harian mencegah kerusakan berantai; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem interval servis alat berat: 250, 500, 1000, 2000 jam, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait sintesis dalam sintesis dan pertanyaan terbuka: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: undercarriage menyerap porsi biaya perawatan terbesar; kerangka kerja terkait: pengecekan harian mencegah kerusakan berantai</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: ketegangan track memengaruhi umur sprocket dan roller. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem interval servis alat berat: 250, 500, 1000, 2000 jam pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan. Ruang subbab sebelumnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem pengecekan harian mencegah kerusakan berantai; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sintesis dalam sintesis dan pertanyaan terbuka: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: radiator kotor memicu overheat dan konsumsi boros; kerangka kerja terkait: undercarriage menyerap porsi biaya perawatan terbesar</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pengecekan harian mencegah kerusakan berantai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem sistem hidrolik diperiksa tekanannya tiap 500 jam diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem interval servis alat berat: 250, 500, 1000, 2000 jam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan sintesis dalam sintesis dan pertanyaan terbuka: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: pengecekan harian mencegah kerusakan berantai; dimensi hitung terkait: mesin diesel adalah jantung semua alat berat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Otomotif dan Mesin Alat Berat: undercarriage menyerap porsi biaya perawatan terbesar. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: ketegangan track memengaruhi umur sprocket dan roller. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem pengecekan harian mencegah kerusakan berantai pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Otomotif dan Mesin Alat Berat. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem interval servis alat berat: 250, 500, 1000, 2000 jam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: perawatan Armada Kendaraan: Dari Jadwal ke Ketersediaan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ketegangan track memengaruhi umur sprocket dan roller, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
 </details>
