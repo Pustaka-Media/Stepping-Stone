@@ -8,8 +8,11 @@
 <p><strong>Pustaka Acuan Utama:</strong></p>
 <ul>
   <li><strong>[S1]</strong> Moubray, J. (1997). <em>Reliability-centred Maintenance (RCM II)</em> (2nd ed.). Oxford: Butterworth-Heinemann. ISBN <code>978-0-7506-3358-1</code>.</li>
-  <li><strong>[S2]</strong> SAE International. <em>SAE JA1011: Evaluation Criteria for Reliability-Centered Maintenance (RCM) Processes</em>; serta AIAG &amp; VDA. (2019). <em>FMEA Handbook</em> (1st ed., Action Priority).</li>
-  <li><strong>[S3]</strong> Miller, B. A., Shipley, R. J., Parrington, R. J., &amp; Dennies, D. P. (Eds.). (2021). <em>ASM Handbook, Volume 11: Failure Analysis and Prevention</em>. ASM International. DOI <code>10.31399/asm.hb.v11.9781627082952</code>.</li>
+  <li><strong>[S2]</strong> SAE International. <em>SAE JA1011: Evaluation Criteria for Reliability-Centered Maintenance (RCM) Processes</em>. Warrendale, PA: SAE.</li>
+  <li><strong>[S3]</strong> AIAG &amp; VDA. (2019). <em>Failure Mode and Effects Analysis: FMEA Handbook</em> (1st ed., Action Priority). Southfield, MI: AIAG.</li>
+  <li><strong>[S4]</strong> Miller, B. A., Shipley, R. J., Parrington, R. J., &amp; Dennies, D. P. (Eds.). (2021). <em>ASM Handbook, Volume 11: Failure Analysis and Prevention</em>. ASM International. DOI <code>10.31399/asm.hb.v11.9781627082952</code>.</li>
+  <li><strong>[S5]</strong> ISO. (2016). <em>ISO 14224:2016: Petroleum, petrochemical and natural gas industries &mdash; Collection and exchange of reliability and maintenance data for equipment</em>. Geneva: ISO.</li>
+  <li><strong>[S6]</strong> Palmer, R. D. (2013). <em>Maintenance Planning and Scheduling Handbook</em> (3rd ed.). New York: McGraw-Hill.</li>
 </ul>
 
 <details>
@@ -153,7 +156,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menjelaskan manfaat pengelompokan hirarki aset (Pabrik → Lini → Unit → Sub-unit → Komponen) bagi integrasi FMEA–CMMS [S1].</p>
   <h4>Poin bahasan</h4>
-  <p>Jika tim FMEA menganalisis 'Pompa P-101A', sementara laporan RCA menyebut 'Pompa Transfer Timur', dan CMMS mencatat 'PMP-101-A-UT', maka riwayat kegagalan terpecah dan tidak bisa digabung secara otomatis [S1]. Hirarki baku memastikan setiap work order, RCA, dan baris FMEA tertaut ke ID aset tunggal [S1].</p>
+  <p>Jika tim FMEA menganalisis 'Pompa P-101A', sementara laporan RCA menyebut 'Pompa Transfer Timur', dan CMMS mencatat 'PMP-101-A-UT', maka riwayat kegagalan terpecah dan tidak bisa digabung secara otomatis [S1]. Hirarki baku sesuai prinsip <em>ISO 14224:2016</em> memastikan setiap work order, RCA, dan baris FMEA tertaut ke ID aset tunggal [S5].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Asset hierarchy: struktur pohon lokasi fungsional hingga komponen terkecil yang dapat dirawat (maintainable item).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -442,7 +445,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Rumus praktis: $I_{maks} = (P\text{–}F) / 2$ (atau $/3$ untuk aset sangat kritis agar memberi ruang pesan suku cadang) [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika bantalan motor fan memiliki interval P–F getaran BPFO rata-rata ~12 minggu, maka jadwal pengambilan data vibrasi bulanan (4 minggu = $P\text{–}F/3$) sangat aman memberi waktu pengadaan suku cadang sebelum macet [S1]. Latihan: jika interval P–F suatu komponen hanya 10 hari, mengapa inspeksi bulanan gagal menangkapnya?</p>
+  <p>Jika pemantauan partikel aus pada oli gearbox memiliki interval P–F rata-rata ~6 bulan, maka jadwal pengambilan sampel oli tiap 2 bulan ($P\text{–}F/3$) atau maksimal 3 bulan ($P\text{–}F/2$) aman memberi waktu pengadaan suku cadang sebelum rusak [S1]. Latihan: jika interval P–F suatu komponen hanya 10 hari, mengapa inspeksi bulanan gagal menangkapnya (karena $I_{\text{maks}} = 10 / 2 = 5$ hari, sehingga jadwal 30 hari jauh melampaui waktu menuju gagal total)?</p>
   <h4>Batas Cakupan</h4>
   <p>Kaidah praktis penjadwalan awal; dapat disesuaikan kembali berdasarkan data aktual CMMS.</p>
   <h4>Keterkaitan</h4>
@@ -463,7 +466,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Uji kewajaran: jika sebuah poros terus patah karena radius fillet terlalu tajam, menambah jadwal cek visual harian tidak pernah menghilangkan pemicu tegangan — redesign adalah satu-satunya solusi [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Dalam kasus konveyor tambang (Buku 19), alih-alih menyuruh teknisi mengecek poros tiap shift, tindakan tepat adalah memperbesar radius fillet dan mengembalikan fusible plug [S1]. Latihan: sebutkan satu contoh di pabrik Anda di mana tim perawatan terus menambah jadwal cek padahal masalah aslinya adalah cacat desain.</p>
+  <p>Pada katup pengaman boiler yang terus bocor akibat erosi kecepatan uap ekstrem, alih-alih menambah jadwal inspeksi visual harian, tindakan tepat adalah memodifikasi material trim katup (<em>redesign</em>) ke paduan tahan erosi [S1]. Latihan: sebutkan satu contoh di pabrik Anda di mana tim perawatan terus menambah jadwal cek padahal masalah aslinya adalah cacat desain.</p>
   <h4>Batas Cakupan</h4>
   <p>Prinsip keputusan batas PM vs Redesign.</p>
   <h4>Keterkaitan</h4>
@@ -641,7 +644,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Skala tenggat praktis: P1 (&lt; 24–72 jam / mitigasi sementara segera) | P2 (2–4 minggu) | P3 (1–6 bulan / jadwal turnaround) [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Melepas baut solid ilegal pada fusible plug konveyor diberi prioritas P1 karena menghilangkan pengaman langsung, sementara merancang ulang standar radius fillet poros baru dijadwalkan sebagai P2–P3 sebelum overhaul berikutnya [S1]. Latihan: sebutkan dampak jika 100% tindakan RCA sama-sama dilabeli 'DARURAT P1'.</p>
+  <p>Perbaikan segel bocor uap panas di jalur utama diberi prioritas P1 karena berisiko cedera pekerja langsung, sementara modifikasi material impeller pompa transfer untuk memperpanjang umur pakai dijadwalkan sebagai P2–P3 sebelum overhaul berikutnya [S4]. Latihan: sebutkan dampak jika 100% tindakan RCA sama-sama dilabeli 'DARURAT P1'.</p>
   <h4>Batas Cakupan</h4>
   <p>Penentuan prioritas integrasi RCA–CMMS.</p>
   <h4>Keterkaitan</h4>
@@ -656,7 +659,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu membedakan status tiket <em>Work Complete</em> (oleh teknisi) dari status <em>Verified Effective</em> (oleh reliability engineer) [S1].</p>
   <h4>Poin bahasan</h4>
-  <p>Banyak perusahaan keliru menganggap rekomendasi RCA langsung tuntas begitu teknisi mengganti komponen. Penutupan ganda memisahkan: (1) <strong>Done/Closed-Action</strong> (alat terpasang/dokumen direvisi dengan foto bukti) dan (2) <strong>Verified Effective</strong> (setelah 3–12 bulan bukti angka MTBF/vibrasi/oli mengonfirmasi kegagalan tidak terulang) [S1].</p>
+  <p>Untuk mencegah penutupan prematur di dokumen RCA sebelum dikirim ke CMMS, tetapkan dua kolom status wajib sejak awal: (1) <strong>Closed-Action</strong> (tindakan fisik atau revisi SOP terpasang dengan foto bukti) dan (2) <strong>Verified Effective</strong> (kriteria lulus terukur yang baru boleh dicentang setelah periode uji yang ditentukan) [S4, S6].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Effectiveness verification: audit lanjutan pasca-perbaikan untuk membuktikan akar masalah benar-benar hilang.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -787,7 +790,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu merinci bukti minimum yang dibutuhkan sebelum tiket perbaikan RCA berpindah dari <em>Pending Verification</em> ke <em>Closed-Effective</em> [S1].</p>
   <h4>Poin bahasan</h4>
-  <p>Setelah periode pemantauan yang disepakati (misal 90 atau 180 hari), <em>reliability engineer</em> memeriksa kembali tren vibrasi, suhu, sampel oli, dan riwayat trip pada aset tersebut di CMMS [S1]. Hanya bila tidak ada tanda kekambuhan, tiket dan laporan RCA ditutup permanen [S1].</p>
+  <p>Saat tanggal tinjauan akhir tiba di CMMS, <em>reliability engineer</em> mengaudit kesesuaian bukti tren aktual terhadap kriteria lulus yang telah ditetapkan; bila kegagalan berulang (<em>repeat failure</em>) terjadi, tiket <strong>wajib dibuka ulang (re-open)</strong> dan dikembalikan ke investigasi RCA lanjutan — bukan ditutup sebagai kasus baru terpisah [S4, S6].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Closed-effective: penutupan sah berdasar bukti data kinerja pasca-perbaikan, bukan sekadar bukti pembelian suku cadang.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -923,7 +926,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menjelaskan dua cara sederhana mengubah pengetahuan diam (<em>tacit knowledge</em>) teknisi senior menjadi aset sistem [S1].</p>
   <h4>Poin bahasan</h4>
-  <p>Banyak pabrik sangat bergantung pada segelintir teknisi senior yang 'hafal suara mesin'. Ketika mereka pensiun, kegagalan lama kembali berulang [S1]. Mengabadikan trik deteksi dan solusi akar masalah ke dalam Job Plan CMMS, kartu pelajaran satu halaman (<em>One-Point Lesson</em>), dan tautan kasus mengubah pengalaman pribadi menjadi memori permanen perusahaan [S1].</p>
+  <p>Banyak pabrik sangat bergantung pada segelintir teknisi senior yang 'hafal suara mesin'. Ketika mereka pensiun, kegagalan lama kembali berulang [S1]. Mengabadikan trik deteksi dan solusi akar masalah ke dalam Job Plan CMMS, kartu pelajaran satu halaman (<em>One-Point Lesson</em>), dan tautan kasus mengubah pengalaman pribadi menjadi memori permanen perusahaan [S6].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Tacit knowledge: pengalaman tak tertulis di kepala individu; One-Point Lesson (OPL): lembar ringkas 1 halaman berisi 1 foto/diagram pelajaran kunci.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -965,7 +968,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu membedakan kesalahan jujur berbasis celah sistem dari pelanggaran sengaja dalam investigasi keandalan [S1].</p>
   <h4>Poin bahasan</h4>
-  <p>Jika setiap laporan kegagalan berujung pada hukuman kepada teknisi, orang akan segera menyembunyikan masalah kecil dan menghapus jejak bukti [S1]. Budaya adil (<strong>Just Culture</strong>) fokus bertanya <em>'sistem apa yang membuat kesalahan ini mudah terjadi?'</em> sambil tetap tegas terhadap tindakan sengaja mengabaikan aturan keselamatan [S1].</p>
+  <p>Jika setiap laporan kegagalan berujung pada hukuman kepada teknisi, orang akan segera menyembunyikan masalah kecil dan menghapus jejak bukti [S1]. Budaya adil (<strong>Just Culture</strong>) fokus bertanya <em>'sistem apa yang membuat kesalahan ini mudah terjadi?'</em> sambil tetap tegas terhadap tindakan sengaja mengabaikan aturan keselamatan [S4].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Just culture: budaya organisasi yang adil, transparan, dan berfokus pada perbaikan sistem daripada mencari kambing hitam.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1037,7 +1040,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>MTBF: rata-rata waktu operasi antar-kegagalan (jam/hari); $\lambda = 1 / \text{MTBF}$: laju kegagalan rata-rata (kegagalan per jam).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>$\text{MTBF} = \frac{\text{Total Jam Operasi (Uptime)}}{\text{Jumlah Kegagalan Fungsional}}$ [S1].</p>
+  <p>$\text{MTBF} = \frac{\text{Total Jam Operasi (Uptime)}}{\text{Jumlah Kegagalan Fungsional}}$ dengan syarat $\text{Jumlah Kegagalan Fungsional} \ge 1$; bila nol kegagalan selama periode pengamatan, nyatakan sebagai waktu bebas-gagal tersensor kanan (misal $&gt; 8.000$ jam) dan jangan membagi dengan nol [S5].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Sebuah pompa kritis beroperasi 7.200 jam dalam satu tahun dengan 3 kali gagal fungsional sebelum integrasi ($\text{MTBF} = 7.200 / 3 = 2.400\text{ jam}$). Tahun berikutnya pasca-perbaikan akar masalah, pompa berjalan 8.000 jam dengan 1 kali gagal ($\text{MTBF} = 8.000\text{ jam}$, naik lebih dari 3× lipat!) [S1]. Latihan: hitung MTBF jika 4 kipas sejenis berjalan total 24.000 jam dengan 6 kegagalan (hasil 4.000 jam).</p>
   <h4>Batas Cakupan</h4>
@@ -1117,7 +1120,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu mengenali dua contoh penyimpangan pelaporan KPI perawatan (menggabung tiket atau menunda penutupan) serta cara mencegahnya [S1].</p>
   <h4>Poin bahasan</h4>
-  <p>Bila KPI dipakai untuk menghukum alih-alih memperbaiki sistem, data CMMS akan cepat rusak: teknisi menghapus label 'emergency' agar KPI reaktif tampak kecil, atau PM ditandai 'selesai' di layar meski hanya diperiksa sekilas [S1]. Audit sampel acak lapangan menjaga kejujuran data [S1].</p>
+  <p>Bila KPI dipakai untuk menghukum alih-alih memperbaiki sistem (<em>Goodhart's Law</em>), data CMMS akan cepat rusak: teknisi menghapus label 'emergency' agar KPI reaktif tampak kecil, atau PM ditandai 'selesai' di layar meski hanya diperiksa sekilas [S6]. Audit sampel acak lapangan menjaga kejujuran data [S1].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Data hygiene: ketepatan, kelengkapan, dan kejujuran data yang dimasukkan ke CMMS.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1164,7 +1167,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu memetakan peran <em>RE, Planner, Supervisor, dan Operator</em> ke dalam matriks RACI lima aktivitas inti integrasi [S1].</p>
   <h4>Poin bahasan</h4>
-  <p>Tanpa batas RACI, rekomendasi RCA kerap jatuh di antara dua kursi ('saya kira Planner yang buat PM baru', 'saya kira RE yang pesan suku cadang'). Matriks RACI mengunci akuntabilitas tunggal di setiap langkah [S1].</p>
+  <p>Tanpa batas RACI, rekomendasi RCA kerap jatuh di antara dua kursi ('saya kira Planner yang buat PM baru', 'saya kira RE yang pesan suku cadang'). Matriks RACI mengunci akuntabilitas tunggal di setiap langkah [S6].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>RACI: Responsible (pelaksana), Accountable (penanggung jawab akhir tunggal), Consulted (dimintai masukan), Informed (diberi kabar).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1426,7 +1429,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menentukan kapan harus memilih sensor online kontinu vs rute pengukuran portabel bulanan berdasarkan kekritisan dan interval P–F [S1].</p>
   <h4>Poin bahasan</h4>
-  <p>Sensor IIoT kontinu sangat bernilai bagi aset Kelas A ber-interval P–F sangat pendek atau berada di lokasi berbahaya/sulit dijangkau (misal fan panas di lantai tinggi atau motor di area gas) [S1]. Untuk aset ber-interval P–F panjang (bulanan) yang mudah diakses, rute inspeksi portabel tetap jauh lebih ekonomis [S1].</p>
+  <p>Sensor IIoT kontinu modern sangat bernilai bagi aset Kelas A ber-interval P–F sangat pendek atau berada di lokasi berbahaya/sulit dijangkau (misal fan panas di lantai tinggi atau motor di area gas) [S6]. Untuk aset ber-interval P–F panjang (bulanan) yang mudah diakses, rute inspeksi portabel tetap jauh lebih ekonomis [S1].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>IIoT (Industrial Internet of Things): pemantauan nirkabel otomatis parameter mesin secara kontinu.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1479,7 +1482,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Checklist K3 CMMS: cek energi berbahaya (listrik, hidrolik, uap, gas, gravitasi) → cantumkan titik isolasi LOTO → tulis APD wajib di bagian atas Job Plan [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Kasus gagalnya bypass fusible plug di konveyor tambang (Buku 19) menjadi pengingat nyata bahwa perubahan kecil di bidang perawatan selalu membawa dampak langsung pada keselamatan kerja [S1]. Latihan: sebutkan satu manfaat mencantumkan daftar izin kerja langsung di dalam templat CMMS sebelum hari eksekusi.</p>
+  <p>Kasus bocornya gas bertekanan dari seal kompresor proses akibat air flush mati menjadi pengingat nyata bahwa kegagalan pemeliharaan mekanis selalu membawa dampak langsung pada keselamatan pekerja [S4]. Latihan: sebutkan satu manfaat mencantumkan daftar izin kerja langsung di dalam templat CMMS sebelum hari eksekusi.</p>
   <h4>Batas Cakupan</h4>
   <p>Integrasi dasar K3 dalam sistem perawatan; regulasi penuh SMK3/ISO 45001 berada pada Buku 62 (Rekayasa Terapan dan Keandalan).</p>
   <h4>Keterkaitan</h4>
@@ -1845,7 +1848,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun isi satu lembar OPL visual dari temuan kegagalan mekanis atau prosedur PM baru [S1].</p>
   <h4>Poin bahasan</h4>
-  <p>Sebuah OPL efektif cukup memuat: judul singkat, nomor referensi aset/RCA, satu pasang foto <strong>Salah vs Benar</strong> (atau Kondisi Gagal vs Normal), 3–5 butir aturan inti bahasa lugas, serta tanda tangan pembuat &amp; supervisor [S1].</p>
+  <p>Sebuah OPL efektif [S6] cukup memuat: judul singkat, nomor referensi aset/RCA, satu pasang foto <strong>Salah vs Benar</strong> (atau Kondisi Gagal vs Normal), 3–5 butir aturan inti bahasa lugas, serta tanda tangan pembuat &amp; supervisor [S1].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>OPL (One-Point Lesson): media ajar mikro satu halaman untuk mempercepat transfer pelajaran ke seluruh shift.</p>
   <h4>Rumus &amp; prosedur</h4>
