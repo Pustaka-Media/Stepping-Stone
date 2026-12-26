@@ -832,7 +832,7 @@
   <p>Tidak mencakup pengujian mikro-tetesan (microbond) satu filamen.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Trade-off ikatan terlalu kuat versus terlalu lemah</em>, subbab ini menjadi fondasi langsung untuk <em>Perbedaan isotropik, ortotropik, dan anisotropik umum</em>. <em>Sumber:</em> ASTM D3039/D3039M (<em>Standard Test Method for Tensile Properties of Polymer Matrix Composite Materials</em>).</p>
+  <p>Melanjutkan pembahasan <em>Trade-off ikatan terlalu kuat versus terlalu lemah</em>, subbab ini menjadi fondasi langsung untuk <em>Perbedaan isotropik, ortotropik, dan anisotropik umum</em>. <em>Sumber:</em> ASTM D2344/D2344M (<em>Short-Beam Strength of Polymer Matrix Composite Materials</em>) &amp; CMH-17 Vol. 1.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menganggap uji ILSS sah bila spesimen justru patah tarik di sisi bawah tanpa retak geser tengah.</p>
@@ -1404,7 +1404,7 @@
   <p>Tidak mencakup pengujian lentur empat titik panel sandwich besar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Uji tarik komposit sesuai ASTM D3039</em>, subbab ini menjadi fondasi langsung untuk <em>Pengujian geser bidang menggunakan laminat $\pm 45^\circ$</em>. <em>Sumber:</em> ASTM D3039/D3039M (<em>Standard Test Method for Tensile Properties of Polymer Matrix Composite Materials</em>).</p>
+  <p>Melanjutkan pembahasan <em>Uji tarik komposit sesuai ASTM D3039</em>, subbab ini menjadi fondasi langsung untuk <em>Pengujian geser bidang menggunakan laminat $\pm 45^\circ$</em>. <em>Sumber:</em> ASTM D790 / ASTM D7264 (<em>Flexural Properties of Polymer Matrix Composite Materials</em>) &amp; CMH-17 Vol. 1.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memakai bentang terlalu pendek sehingga hasil lentur tercampur dengan deformasi geser interlaminar.</p>
@@ -1436,7 +1436,7 @@
   <p>Tidak mencakup uji geser V-notched rail (ASTM D7078).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Uji lentur tiga titik dan rasio bentang-tebal</em>, subbab ini menjadi fondasi langsung untuk <em>Uji burn-off resin dan penentuan fraksi rongga (void)</em>. <em>Sumber:</em> ASTM D3039/D3039M (<em>Standard Test Method for Tensile Properties of Polymer Matrix Composite Materials</em>).</p>
+  <p>Melanjutkan pembahasan <em>Uji lentur tiga titik dan rasio bentang-tebal</em>, subbab ini menjadi fondasi langsung untuk <em>Uji burn-off resin dan penentuan fraksi rongga (void)</em>. <em>Sumber:</em> ASTM D3518/D3518M (<em>In-Plane Shear Response of Polymer Matrix Composite Materials</em>) &amp; CMH-17 Vol. 1.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Lupa faktor pembagi $2$ pada rumus $\tau_{12} = P / (2A)$ sehingga kuat geser terhitung dua kali lipat.</p>
@@ -1500,7 +1500,7 @@
   <p>Tidak mencakup uji penuaan UV dipercepat QUV.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Uji burn-off resin dan penentuan fraksi rongga (void)</em>, subbab ini menjadi fondasi langsung untuk <em>Kekuatan spesifik dan kekakuan spesifik</em>. <em>Sumber:</em> ASTM D3039/D3039M (<em>Standard Test Method for Tensile Properties of Polymer Matrix Composite Materials</em>).</p>
+  <p>Melanjutkan pembahasan <em>Uji burn-off resin dan penentuan fraksi rongga (void)</em>, subbab ini menjadi fondasi langsung untuk <em>Kekuatan spesifik dan kekakuan spesifik</em>. <em>Sumber:</em> CMH-17 Vol. 1 (<em>Polymer Matrix Composites: Guidelines for Characterization</em>) &amp; Chawla, K. K. (2012).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Meloloskan produksi massal komposit tanpa pernah mengecek ketercapaian $T_g$ aktual pasca-curing.</p>
@@ -1937,7 +1937,7 @@
   <p>Tidak mencakup permesinan waterjet abrasif 5-sumbu.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Sambungan mekanik (bolted joint) dan modus gagal</em>, subbab ini menjadi fondasi langsung untuk <em>Sambungan hibrida baut-perekat dan batas pemanfaatannya</em>. <em>Sumber:</em> ASTM D3039/D3039M (<em>Standard Test Method for Tensile Properties of Polymer Matrix Composite Materials</em>).</p>
+  <p>Melanjutkan pembahasan <em>Sambungan mekanik (bolted joint) dan modus gagal</em>, subbab ini menjadi fondasi langsung untuk <em>Sambungan hibrida baut-perekat dan batas pemanfaatannya</em>. <em>Sumber:</em> CMH-17 Vol. 3 (<em>Polymer Matrix Composites: Materials Usage, Design, and Analysis</em>) &amp; Kaw, A. K. (2006).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memakai mata bor baja HSS standar tumpul dengan tekanan tangan kuat saat mengebor CFRP.</p>
