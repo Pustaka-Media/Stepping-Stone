@@ -11,6 +11,8 @@
   <li><strong>[S3]</strong> ISO 18434-1:2008 — <em>Condition monitoring and diagnostics of machines — Thermography — Part 1: General procedures</em>.</li>
   <li><strong>[S4]</strong> ISO 18436-4:2014 — <em>Condition monitoring and diagnostics of machines — Requirements for qualification and assessment of personnel — Part 4: Field lubricant analysis</em>.</li>
   <li><strong>[S5]</strong> ISO 13374-1:2003 — <em>Condition monitoring and diagnostics of machines — Data processing, communication and presentation — Part 1: General guidelines</em>.</li>
+  <li><strong>[S6]</strong> ISO 18436-2:2014 — <em>Condition monitoring and diagnostics of machines — Requirements for qualification and assessment of personnel — Part 2: Vibration condition monitoring and diagnostics</em>.</li>
+  <li><strong>[S7]</strong> ISO 4406:2021 — <em>Hydraulic fluid power — Fluids — Method for coding the level of contamination by solid particles</em>.</li>
 </ul>
 
 <p><strong>Peta Bab (18 Bab, 92 Subbab, 644 Brief):</strong> Bab 1–3 (Filosofi CM, Kurva P-F, &amp; Audit Kekritisan Aset), Bab 4–9 (Profil Enam Teknologi Inti: Getaran, Oli, Termografi, Ultrasonik, MCSA, &amp; <em>Performance Monitoring</em>), Bab 10–12 (Matriks Pemilihan per Kelas Aset: Pompa, Motor, <em>Gearbox</em>, Kompresor, <em>Fan</em>, &amp; Konveyor), Bab 13–15 (Kombinasi Saling Melengkapi, Interval &amp; Akuisisi Data), Bab 16–18 (Kelayakan Ekonomi, Fase Implementasi, &amp; Evaluasi Kematangan Program CM).</p>
@@ -94,7 +96,7 @@
   <p>Prosedur: (1) evaluasi dampak keselamatan dan biaya berhenti tiap aset, (2) terapkan CM hanya bila biaya pemantauan jauh lebih rendah dari biaya kerusakan mendadak, (3) kombinasikan CM dengan perbaikan akar penyebab bila anomali berulang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: lampu ruang gudang memakai RTF, ganti filter udara berjadwal memakai PM, sedangkan kompresor utama memakai CM getaran dan oli. Latihan: mengapa motor kecil non-kritis dengan cadangan siap pakai tidak perlu analisis oli rutin? Kunci jawaban: biaya pemantauan melebihi nilai risiko kegagalannya.</p>
+  <p>Contoh: lampu ruang gudang memakai RTF, ganti filter udara berjadwal memakai PM, sedangkan kompresor utama memakai CM getaran dan oli. Latihan: mengapa motor kecil non-kritis dengan cadangan siap pakai tidak perlu analisis oli rutin? Kunci jawaban: biaya pemantauan melebihi nilai risiko kegagalannya. Perhitungan: bila 1 pompa kritis (risiko Rp 200 juta/tahun) dipantau CM Rp 10 juta/tahun, rasio biaya terhadap risiko = 10/200 × 100% = 5%. Latihan: jika biaya pantau Rp 12 juta dan risiko Rp 150 juta, berapa persen rasionya? Kunci jawaban: 8%.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Detail manajemen perawatan proaktif dibahas penuh pada Buku 29.</p>
@@ -122,7 +124,7 @@
   <p>Prosedur: (1) daftarkan gejala fisik untuk tiap mode gagal utama, (2) pilih teknologi yang menangkap gejala paling dini (bukan menunggu suara bising terdengar telinga), (3) konfirmasi temuan memakai teknologi kedua bila diperlukan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kerusakan bantalan mula-mula tampak lewat partikel logam dan ultrasonik, diikuti spektrum getaran, dan akhirnya kenaikan suhu sebelum macet total. Latihan: urutkan munculnya gejala bantalan dari paling dini ke paling akhir—suhu sangat panas, ultrasonik gesekan, macet total. Kunci jawaban: ultrasonik gesekan, suhu sangat panas, macet total.</p>
+  <p>Contoh: kerusakan bantalan mula-mula tampak lewat partikel logam dan ultrasonik, diikuti spektrum getaran, dan akhirnya kenaikan suhu sebelum macet total. Latihan: urutkan munculnya gejala bantalan dari paling dini ke paling akhir—suhu sangat panas, ultrasonik gesekan, macet total. Kunci jawaban: ultrasonik gesekan, suhu sangat panas, macet total. Perhitungan: bila deteksi ultrasonik memberi peringatan 60 hari sebelum gagal sedangkan panas ekstrem hanya 3 hari, selisih waktu persiapan = 57 hari. Latihan: jika getaran memberi 30 hari dan panas 4 hari, berapa hari tambahan waktu reaksi? Kunci jawaban: 26 hari.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pendalaman mekanisme tribologi berada di luar cakupan buku.</p>
@@ -150,7 +152,7 @@
   <p>Prosedur: (1) mulai dari lingkup kecil (aset kritis terbatas), (2) siapkan alur kerja resmi dari laporan CM ke perencana pemeliharaan, (3) latih analis internal atau gunakan jasa terverifikasi, (4) ukur keberhasilan lewat temuan yang berhasil dicegah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pabrik membeli kamera termografi canggih tetapi gagal mencegah kebakaran panel karena tidak ada jadwal rute triwulanan. Latihan: sebutkan 1 kesalahan fatal selain membeli alat tanpa pelatihan. Kunci jawaban: tidak menindaklanjuti laporan anomali menjadi jadwal perbaikan (atau memantau aset non-kritis).</p>
+  <p>Contoh: pabrik membeli kamera termografi canggih tetapi gagal mencegah kebakaran panel karena tidak ada jadwal rute triwulanan. Latihan: sebutkan 1 kesalahan fatal selain membeli alat tanpa pelatihan. Kunci jawaban: tidak menindaklanjuti laporan anomali menjadi jadwal perbaikan (atau memantau aset non-kritis). Perhitungan: jika 10 dari 12 temuan CM diubah menjadi WO tepat waktu, tingkat eksekusi = 10/12 × 100% = 83,3%. Latihan: jika 15 dari 15 temuan ditindaklanjuti, berapa persen tingkat eksekusinya? Kunci jawaban: 100%.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pengelolaan anggaran strategis jangka panjang dibahas pada Bab 16–17.</p>
@@ -241,7 +243,7 @@
   <p>Prosedur: (1) petakan teknologi yang tersedia di pabrik pada garis waktu P-F, (2) gunakan teknologi awal untuk aset ber-<em>lead time</em> suku cadang panjang, (3) gunakan kombinasi dua lapis untuk aset kritis tanpa cadangan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada <em>gearbox</em> kritis, analisis oli bulanan menangkap keausan awal gigi sementara getaran memantau perkembangan retak/kelonggaran sebelum panas muncul. Latihan: manakah yang umumnya lebih dini mendeteksi gesekan awal bantalan—analisis ultrasonik atau sentuhan tangan panas? Kunci jawaban: analisis ultrasonik.</p>
+  <p>Contoh: pada <em>gearbox</em> kritis, analisis oli bulanan menangkap keausan awal gigi sementara getaran memantau perkembangan retak/kelonggaran sebelum panas muncul. Latihan: manakah yang umumnya lebih dini mendeteksi gesekan awal bantalan—analisis ultrasonik atau sentuhan tangan panas? Kunci jawaban: analisis ultrasonik. Perhitungan: bila analisis oli mendeteksi aus pada minggu ke-1 dan panas baru naik di minggu ke-12, tambahan <em>lead time</em> = 11 minggu (77 hari). Latihan: selisih deteksi minggu ke-2 ke minggu ke-10 memberi berapa hari tambahan? Kunci jawaban: 56 hari.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Posisi kurva bisa bergeser untuk masalah listrik (termografi panel menangkap panas sambungan jauh lebih dini daripada getaran).</p>
@@ -591,7 +593,7 @@
   <p>Prosedur: (1) evaluasi kemudahan akses fisik dan paparan panas/gas/putaran saat operasi, (2) hitung biaya sensor permanen vs jam kerja dan risiko inspeksi manual, (3) pasang kotak sambung eksternal (<em>junction box</em>) bila sensor terpasang di dalam ruang tertutup.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kipas ventilasi panas di dalam cerobong memakai sensor permanen dengan kabel ditarik ke panel luar sehingga analis tidak perlu membuka pelindung saat mesin jalan. Latihan: sebutkan 2 alasan memilih sensor permanen dibanding alat genggam. Kunci jawaban: akses berbahaya/terhalang saat operasi dan kebutuhan pemantauan kontinu aset sangat kritis.</p>
+  <p>Contoh: kipas ventilasi panas di dalam cerobong memakai sensor permanen dengan kabel ditarik ke panel luar sehingga analis tidak perlu membuka pelindung saat mesin jalan. Latihan: sebutkan 2 alasan memilih sensor permanen dibanding alat genggam. Kunci jawaban: akses berbahaya/terhalang saat operasi dan kebutuhan pemantauan kontinu aset sangat kritis. Perhitungan: bila 3 dari 20 titik ukur berada di ruang berbahaya panas (&gt; 55 °C), porsi kandidat sensor permanen = 3/20 × 100% = 15%. Latihan: bila 4 dari 25 titik sulit dijangkau, berapa persen? Kunci jawaban: 16%.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Konfigurasi sistem alarm otomatis terhubung DCS dibahas pada Buku 39.</p>
@@ -626,7 +628,7 @@
   <p>Prosedur: (1) periksa kesesuaian sampel dengan oli acuan (<em>baseline</em>), (2) cek kontaminasi air dan debu terlebih dahulu (sebagai pemicu awal), (3) evaluasi perubahan viskositas, (4) pantau tren kenaikan logam aus dalam ppm.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kenaikan silikon (debu) diikuti lonjakan besi (Fe) pada <em>gearbox</em> menunjukkan segel poros bocor yang menyebabkan abrasi roda gigi. Latihan: sebutkan 3 pilar evaluasi pada laporan analisis oli. Kunci jawaban: kondisi/sifat oli, tingkat kontaminasi, dan partikel keausan logam.</p>
+  <p>Contoh: kenaikan silikon (debu) diikuti lonjakan besi (Fe) pada <em>gearbox</em> menunjukkan segel poros bocor yang menyebabkan abrasi roda gigi. Latihan: sebutkan 3 pilar evaluasi pada laporan analisis oli. Kunci jawaban: kondisi/sifat oli, tingkat kontaminasi, dan partikel keausan logam. Perhitungan: kadar besi (Fe) naik dari 15 ppm ke 45 ppm menunjukkan kenaikan (45−15)/15 × 100% = 200% (3× lipat). Latihan: bila tembaga (Cu) naik dari 8 ppm ke 20 ppm, berapa persen kenaikannya? Kunci jawaban: 150%.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Formulasi kimia aditif dan teori tribologi rinci berada di rumpun Tribologi dan Pelumasan.</p>
@@ -710,7 +712,7 @@
   <p>Prosedur: (1) wajib catat jumlah <em>top-up</em> oli sejak sampel terakhir pada formulir lab, (2) ambil sampel dari jalur aliran aktif sebelum filter, (3) gunakan botol bersih segel pabrik, (4) jangan membandingkan hasil dari dua laboratorium berbeda metode tanpa kalibrasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika tangki 100 L mendapat tambahan 30 L oli baru bulan ini, angka ppm partikel aus terukur sekitar 30% lebih rendah secara semu. Latihan: mengapa mengambil sampel langsung dari keran dasar tangki menghasilkan hasil tidak akurat? Kunci jawaban: kotoran/air mengendap di dasar sehingga memberikan pembacaan terlalu kotor palsu.</p>
+  <p>Contoh: jika tangki 100 L kehilangan 30 L oli akibat bocor lalu diisi ulang (<em>top-up</em>) 30 L oli baru bulan ini (volume tetap 100 L), angka ppm partikel aus terukur sekitar 30/100 = 30% lebih rendah secara semu. Latihan: mengapa mengambil sampel langsung dari keran dasar tangki menghasilkan hasil tidak akurat? Kunci jawaban: kotoran/air mengendap di dasar sehingga memberikan pembacaan terlalu kotor palsu.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Penanganan limbah oli bekas mengikuti ketentuan lingkungan hidup.</p>
@@ -857,7 +859,7 @@
   <p>Prosedur: (1) gunakan termografi pada mekanikal sebagai skrining cepat tambahan (mis. mengecek <em>steam trap</em>, kopling panas, ban rem macet), (2) jangan menganggap suhu normal = bantalan 100% bebas cacat retak awal, (3) konfirmasi dengan getaran atau ultrasonik bila suhu naik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada kipas luar ruangan terkena angin dingin, rumah bantalan retak dapat tampak normal secara termal walau getarannya sudah tinggi. Latihan: untuk memantau kondisi bantalan pompa kritis secara dini, manakah yang lebih sensitif—getaran atau termografi luar? Kunci jawaban: getaran (dan ultrasonik).</p>
+  <p>Contoh: pada kipas luar ruangan terkena angin dingin, rumah bantalan retak dapat tampak normal secara termal walau getarannya sudah tinggi. Latihan: untuk memantau kondisi bantalan pompa kritis secara dini, manakah yang lebih sensitif—getaran atau termografi luar? Kunci jawaban: getaran (dan ultrasonik). Perhitungan: kenaikan suhu bantalan dari 50 °C ke 68 °C berarti Δ<em>T</em> = 18 °C (sudah melewati batas waspada 10–15 °C). Latihan: jika suhu awal 48 °C naik ke 60 °C, berapa Δ<em>T</em>-nya? Kunci jawaban: 12 °C.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Menghindari ketergantungan berlebih pada satu alat.</p>
@@ -1004,7 +1006,7 @@
   <p>Prosedur: (1) pindai sepanjang celah pintu dan kisi ventilasi panel tegangan menengah sebelum membukanya, (2) dengarkan suara mendesis (corona) atau letupan (arcing), (3) konfirmasi temuan dengan analisis spektrum atau tim listrik, (4) jaga jarak aman sesuai aturan tegangan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pemindaian ultrasonik mendeteksi <em>tracking</em> pada isolator lembap sebelum timbul kegagalan hubung singkat yang merusak gardu. Latihan: apa keunggulan ultrasonik dibanding termografi saat memeriksa panel listrik yang tidak boleh dibuka pintunya? Kunci jawaban: ultrasonik dapat menangkap suara pelepasan listrik melalui celah pintu tanpa membuka panel.</p>
+  <p>Contoh: pemindaian ultrasonik mendeteksi <em>tracking</em> pada isolator lembap sebelum timbul kegagalan hubung singkat yang merusak gardu. Latihan: apa keunggulan ultrasonik dibanding termografi saat memeriksa panel listrik yang tidak boleh dibuka pintunya? Kunci jawaban: ultrasonik dapat menangkap suara pelepasan listrik melalui celah pintu tanpa membuka panel. Perhitungan: jika inspeksi 20 panel tertutup memakai ultrasonik memakan 1,5 menit/panel (30 menit total) vs membuka panel 10 menit/panel (200 menit), penghematan waktu = 170 menit (85%). Latihan: 12 panel × 2 menit vs 8 menit; berapa menit dihemat? Kunci jawaban: 72 menit.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Diagnosis tingkat lanjut pelepasan muatan parsial (PD) memakai instrumen khusus.</p>
@@ -1032,7 +1034,7 @@
   <p>Prosedur: (1) tandai titik kontak logam bersih (tanpa cat tebal) untuk pengulangan konsisten, (2) selalu padukan ultrasonik dengan getaran untuk diagnosis akar mekanis, (3) gunakan perisai fokus (<em>horn</em>) di area bising terbuka.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: suara <em>unbalance</em> halus jarang terbaca tajam di frekuensi ultrasonik tinggi sehingga getaran tetap diperlukan untuk analisis poros. Latihan: sebutkan 1 kekurangan utama ultrasonik untuk analisis pompa. Kunci jawaban: kurang mampu membedakan sumber mekanis berfrekuensi rendah seperti <em>unbalance</em> atau <em>misalignment</em>.</p>
+  <p>Contoh: suara <em>unbalance</em> halus jarang terbaca tajam di frekuensi ultrasonik tinggi sehingga getaran tetap diperlukan untuk analisis poros. Latihan: sebutkan 1 kekurangan utama ultrasonik untuk analisis pompa. Kunci jawaban: kurang mampu membedakan sumber mekanis berfrekuensi rendah seperti <em>unbalance</em> atau <em>misalignment</em>. Perhitungan: bila 1 probe miring memberi variasi ±6 dB terhadap <em>baseline</em> 30 dB (rentang 24–36 dB), ketidakpastian = 20%. Latihan: jika <em>baseline</em> 40 dB bervariasi ±4 dB, berapa rentangnya? Kunci jawaban: 36–44 dB.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Mendorong pemakaian multi-teknologi Bab 13.</p>
@@ -1151,7 +1153,7 @@
   <p>Prosedur: (1) gunakan MCSA selama mesin beroperasi normal, (2) jadwalkan uji isolasi statis hanya saat penghentian perawatan terencana, (3) gunakan temuan MCSA sebagai pemicu uji statis lebih mendalam, (4) catat tren kedua jenis uji dalam satu riwayat motor.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: motor yang menunjukkan perubahan anomali arus diprioritaskan menjalani uji statis lengkap pada penghentian bulanan berikutnya. Latihan: kapan pengujian tahanan isolasi (<em>megger</em>) dilakukan? Kunci jawaban: saat motor berhenti dan terisolasi listrik (<em>offline</em>).</p>
+  <p>Contoh: motor yang menunjukkan perubahan anomali arus diprioritaskan menjalani uji statis lengkap pada penghentian bulanan berikutnya. Latihan: kapan pengujian tahanan isolasi (<em>megger</em>) dilakukan? Kunci jawaban: saat motor berhenti dan terisolasi listrik (<em>offline</em>). Perhitungan: bila 12 motor besar menjalani MCSA 2×/tahun (24 uji/tahun) dan uji statis 1×/tahun saat berhenti (12 uji/tahun), total evaluasi tahunan = 36 kali. Latihan: 8 motor dengan 2× MCSA dan 1× uji statis per tahun; berapa total evaluasi? Kunci jawaban: 24 kali.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Prosedur keselamatan LOTO listrik merujuk standar K3 kelistrikan.</p>
@@ -1270,7 +1272,7 @@
   <p>Prosedur: (1) gunakan <em>performance monitoring</em> sebagai peringatan pelengkap dan pemicu optimasi efisiensi energi, (2) tetap pakai getaran/oli untuk memantau bantalan dan roda gigi, (3) koreksi analisis dari pengaruh suhu lingkungan atau variasi bahan baku.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bantalan bola pompa yang mulai <em>pitting</em> belum menaikkan konsumsi arus motor secara terukur, namun sudah terbaca lewat getaran. Latihan: mengapa data proses tidak bisa menggantikan analisis oli pada <em>gearbox</em> besar? Kunci jawaban: data proses tidak mendeteksi partikel logam aus maupun kontaminasi air di dalam pelumas.</p>
+  <p>Contoh: bantalan bola pompa yang mulai <em>pitting</em> belum menaikkan konsumsi arus motor secara terukur, namun sudah terbaca lewat getaran. Latihan: mengapa data proses tidak bisa menggantikan analisis oli pada <em>gearbox</em> besar? Kunci jawaban: data proses tidak mendeteksi partikel logam aus maupun kontaminasi air di dalam pelumas. Perhitungan: bila efisiensi pompa turun dari 75% ke 72% (selisih 3 poin persentase), rugi daya pada motor 100 kW naik sekitar 4 kW. Latihan: penurunan efisiensi 10% pada beban 50 kW menaikkan daya masukan sekitar berapa kW (aproksimasi linear)? Kunci jawaban: ~5,6 kW.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pemodelan statistik alarm multivariat dibahas pada Buku 39.</p>
@@ -1326,7 +1328,7 @@
   <p>Prosedur: (1) gunakan tabel pembandingan saat menyusun proposal anggaran CM, (2) hindari memilih satu teknologi hanya karena alatnya sudah dimiliki, (3) gabungkan minimal 2 teknologi saling melengkapi untuk aset Kelas A, (4) tinjau ulang kecocokan tiap tahun.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk motor-pompa kritis, kombinasi getaran (poros/bantalan) + termografi (terminal listrik) + kinerja aliran/tekanan menutup tiga domain risiko sekaligus. Latihan: pasangkan masalah ini ke teknologi paling tepat—kebocoran udara tekan vs sambungan kabel panel panas. Kunci jawaban: kebocoran udara tekan = ultrasonik, sambungan panel panas = termografi.</p>
+  <p>Contoh: untuk motor-pompa kritis, kombinasi getaran (poros/bantalan) + termografi (terminal listrik) + kinerja aliran/tekanan menutup tiga domain risiko sekaligus. Latihan: pasangkan masalah ini ke teknologi paling tepat—kebocoran udara tekan vs sambungan kabel panel panas. Kunci jawaban: kebocoran udara tekan = ultrasonik, sambungan panel panas = termografi. Perhitungan: jika 1 paket multi-teknologi menutup 5 dari 6 mode kegagalan dominan pompa, cakupan deteksi = 5/6 × 100% = 83,3%. Latihan: 4 dari 5 mode tertutup; berapa persen cakupannya? Kunci jawaban: 80%.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Menutup blok pengenalan teknologi Bab 4–9 sebelum masuk ke pemilihan per kelas aset Bab 10–12.</p>
@@ -1354,7 +1356,7 @@
   <p>Prosedur: (1) latih operator mengenali kondisi normal mesinnya (suara halus, level oli jelas, bebas bocor), (2) sediakan daftar periksa singkat 5 menit per shift, (3) larang menyentuh bagian berputar atau sangat panas secara langsung, (4) teruskan temuan ke tim CM untuk validasi instrumen.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: operator melaporkan bau karet hangus pada penutup motor sehingga tim mekanik segera menghentikan kipas dan menyelamatkan motor dari kebakaran. Latihan: sebutkan 2 contoh anomali yang cepat tertangkap oleh inspeksi visual operator tanpa alat khusus. Kunci jawaban: kebocoran oli/tetesan di lantai dan baut fondasi atau sabuk aus/kendur.</p>
+  <p>Contoh: operator melaporkan bau karet hangus pada penutup motor sehingga tim mekanik segera menghentikan kipas dan menyelamatkan motor dari kebakaran. Latihan: sebutkan 2 contoh anomali yang cepat tertangkap oleh inspeksi visual operator tanpa alat khusus. Kunci jawaban: kebocoran oli/tetesan di lantai dan baut fondasi atau sabuk aus/kendur. Perhitungan: jika operator melaporkan 6 temuan visual/minggu dan 2 di antaranya mencegah berhenti mendadak dalam sebulan, rasio nilai tambah = 2/24 × 100% = 8,3% (sangat tinggi dibanding biaya nol). Latihan: 10 laporan/minggu selama 4 minggu = berapa laporan/bulan? Kunci jawaban: 40 laporan/bulan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak boleh menggantikan pemeriksaan instrumen kuantitatif pada aset Kelas A.</p>
@@ -1536,7 +1538,7 @@
   <p>Prosedur: (1) jadwalkan analisis oli rutin (setiap 3–6 bulan untuk unit kritis), (2) lakukan pengambilan data getaran pada poros masukan (rpm tinggi) dan poros keluaran (rpm rendah), (3) periksa suhu luar dengan termografi bila ada gejala panas, (4) gabungkan temuan sebelum memutuskan <em>overhaul</em>.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji oli menunjukkan lonjakan Fe dan partikel serpihan besar; verifikasi getaran memastikan bantalan poros tengah mulai rusak sehingga perbaikan dapat dijadwalkan saat berhenti akhir pekan. Latihan: mengapa analisis oli saja belum tentu cukup untuk <em>gearbox</em> besar? Kunci jawaban: oli tidak selalu menunjukkan lokasi tepat bantalan/poros yang longgar atau tidak sejajar.</p>
+  <p>Contoh: uji oli menunjukkan lonjakan Fe dan partikel serpihan besar; verifikasi getaran memastikan bantalan poros tengah mulai rusak sehingga perbaikan dapat dijadwalkan saat berhenti akhir pekan. Latihan: mengapa analisis oli saja belum tentu cukup untuk <em>gearbox</em> besar? Kunci jawaban: oli tidak selalu menunjukkan lokasi tepat bantalan/poros yang longgar atau tidak sejajar. Perhitungan: bila kombinasi oli + getaran mendeteksi 9 dari 10 cacat <em>gearbox</em> (90%) dibanding getaran saja 6 dari 10 (60%), peningkatan cakupan = +30 poin persentase. Latihan: oli saja 5/10 (50%) vs gabungan 9/10 (90%); berapa kenaikannya? Kunci jawaban: +40 poin persentase.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Perhitungan frekuensi <em>gear mesh</em> (GMF) rinci dibahas pada Buku 33.</p>
@@ -1739,7 +1741,7 @@
   <p>Prosedur: (1) gunakan termografi dari jarak aman di luar pagar pelindung untuk cek panas bantalan/sabuk, (2) pasang konektor kabel permanen untuk titik getaran di dalam pelindung, (3) jadwalkan pembersihan sensor berkala dari debu tebal, (4) pakai LOTO untuk inspeksi fisik dekat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: memasang kabel sensor pendek ke kotak baca di luar pagar pengaman memungkinkan pengukuran getaran <em>head pulley</em> tanpa risiko tersangkut putaran. Latihan: sebutkan 1 alat CM non-kontak yang aman dipakai dari luar pagar pengaman konveyor berjalan. Kunci jawaban: kamera termografi inframerah (atau pemindai ultrasonik udara jarak dekat aman).</p>
+  <p>Contoh: memasang kabel sensor pendek ke kotak baca di luar pagar pengaman memungkinkan pengukuran getaran <em>head pulley</em> tanpa risiko tersangkut putaran. Latihan: sebutkan 1 alat CM non-kontak yang aman dipakai dari luar pagar pengaman konveyor berjalan. Kunci jawaban: kamera termografi inframerah (atau pemindai ultrasonik udara jarak dekat aman). Perhitungan: jika jarak aman pengamatan termografi dari luar pagar 2,0 m dan kecepatan konveyor 2,5 m/s, waktu paparan risiko terjepit mekanis bagi inspektor = 0 detik karena tanpa kontak. Latihan: dari 8 titik ukur sulit yang dipindahkan konektornya ke luar pagar, berapa persen yang aman dijangkau tanpa bongkar bila total ada 10 titik? Kunci jawaban: 80%.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup standar konstruksi pelindung mesin rinci.</p>
@@ -1886,7 +1888,7 @@
   <p>Prosedur: (1) cek termografi kotak terminal dan panel MCC, (2) cek arus tiga fasa/MCSA untuk ketidakseimbangan fasa atau batang rotor, (3) cek getaran di rumah bantalan, (4) tentukan tim penindak lanjut (mekanik vs listrik).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tim mekanik hampir membongkar motor karena getaran naik, namun cek termografi menunjukkan satu fasa longgar di terminal sehingga arus tidak seimbang. Latihan: apa petunjuk sederhana untuk memisahkan sumber getaran mekanis dari gangguan elektromagnetik pada motor? Kunci jawaban: gangguan elektromagnetik langsung menghilang seketika saat daya listrik diputus (meski poros masih berputar melambat).</p>
+  <p>Contoh: tim mekanik hampir membongkar motor karena getaran naik, namun cek termografi menunjukkan satu fasa longgar di terminal sehingga arus tidak seimbang. Latihan: apa petunjuk sederhana untuk memisahkan sumber getaran mekanis dari gangguan elektromagnetik pada motor? Kunci jawaban: gangguan elektromagnetik langsung menghilang seketika saat daya listrik diputus (meski poros masih berputar melambat). Perhitungan: bila 3 fasa motor normal terbaca 40 A, 40 A, 41 A (rata-rata 40,3 A; deviasi maks 1,7%) tetapi saat terminal longgar terbaca 40 A, 40 A, 52 A (rata-rata 44 A; deviasi 18,2%), ketidakseimbangan melonjak > 10×. Latihan: hitung rata-rata arus 30 A, 32 A, dan 28 A. Kunci jawaban: 30 A.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pengujian tegangan tinggi dilakukan oleh personel listrik berlisensi.</p>
@@ -1914,7 +1916,7 @@
   <p>Prosedur: (1) bandingkan daftar mode kegagalan yang tertutup oleh tiap teknologi, (2) hapus pengujian mahal yang tidak pernah mengubah keputusan perbaikan selama 2 tahun, (3) alihkan anggaran ke aset kritis yang belum terpantau, (4) evaluasi ulang tiap tahun.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: menjalankan uji oli lab mahal setiap bulan pada pompa kecil murah yang sudah aman dipantau getaran sederhana adalah pemborosan anggaran. Latihan: syarat apa yang harus dipenuhi sebelum menambahkan teknologi CM ketiga pada satu aset? Kunci jawaban: mampu menutup mode kegagalan kritis yang belum tercakup dua teknologi sebelumnya.</p>
+  <p>Contoh: menjalankan uji oli lab mahal setiap bulan pada pompa kecil murah yang sudah aman dipantau getaran sederhana adalah pemborosan anggaran. Latihan: syarat apa yang harus dipenuhi sebelum menambahkan teknologi CM ketiga pada satu aset? Kunci jawaban: mampu menutup mode kegagalan kritis yang belum tercakup dua teknologi sebelumnya. Perhitungan: menghapus 1 uji redundan seharga Rp 1,5 juta/kuartal pada 10 aset menghemat 10 × 4 × Rp 1,5 juta = Rp 60 juta/tahun. Latihan: 8 aset × 2 uji/tahun × Rp 2 juta; berapa penghematan tahunannya? Kunci jawaban: Rp 32 juta/tahun.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Mendukung kelayakan biaya Bab 16.</p>
@@ -2530,7 +2532,7 @@
   <p>Prosedur: (1) evaluasi kembali seluruh interval pengukuran memakai data aktual setahun, (2) masukkan persyaratan kesiapan CM (titik ukur/<em>port sampling</em>) ke spesifikasi pembelian mesin baru, (3) perbarui rencana pelatihan staf pengganti, (4) susun anggaran tahun berikutnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: program yang terdokumentasi dan diintegrasikan ke rapat rutin pabrik tetap berjalan stabil walau koordinator awalnya pindah tugas. Latihan: apa tujuan memasukkan titik ukur CM ke spesifikasi pembelian mesin baru? Kunci jawaban: memastikan aset baru langsung siap dipantau sejak hari pertama tanpa modifikasi ulang.</p>
+  <p>Contoh: program yang terdokumentasi dan diintegrasikan ke rapat rutin pabrik tetap berjalan stabil walau koordinator awalnya pindah tugas. Latihan: apa tujuan memasukkan titik ukur CM ke spesifikasi pembelian mesin baru? Kunci jawaban: memastikan aset baru langsung siap dipantau sejak hari pertama tanpa modifikasi ulang. Perhitungan: jika 100% dari 12 mesin baru mencantumkan port sampling dan tanda titik ukur sejak FAT, rasio kesiapan CM = 12/12 × 100% = 100%. Latihan: jika 9 dari 12 mesin baru siap pakai CM, berapa persen rasionya? Kunci jawaban: 75%.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Terhubung dengan siklus umpan balik desain Buku 29.</p>
@@ -2558,7 +2560,7 @@
   <p>Prosedur: (1) libatkan teknisi berpengalaman saat memilih titik ukur dan memeriksa temuan, (2) tunjukkan bagaimana CM menurunkan gangguan lembur tengah malam, (3) berikan umpan balik terbuka setiap kali prediksi CM terbukti benar di lapangan, (4) jaga agar rapat tetap fokus solusi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: setelah seorang mekanik senior menyaksikan sendiri bantalan aus ringan sesuai grafik sebelum macet, ia menjadi pendukung paling aktif program CM. Latihan: sebutkan 1 pesan kunci untuk mengurangi resistensi teknisi terhadap program CM. Kunci jawaban: CM mengurangi pekerjaan darurat mendadak dan membuat jadwal perbaikan lebih terencana dan aman.</p>
+  <p>Contoh: setelah seorang mekanik senior menyaksikan sendiri bantalan aus ringan sesuai grafik sebelum macet, ia menjadi pendukung paling aktif program CM. Latihan: sebutkan 1 pesan kunci untuk mengurangi resistensi teknisi terhadap program CM. Kunci jawaban: CM mengurangi pekerjaan darurat mendadak dan membuat jadwal perbaikan lebih terencana dan aman. Perhitungan: bila program CM menurunkan jam lembur darurat teknisi dari 80 jam/bulan menjadi 32 jam/bulan, penurunan = (80−32)/80 × 100% = 60%. Latihan: dari 60 jam/bulan menjadi 24 jam/bulan, berapa persen penurunannya? Kunci jawaban: 60%.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Menutup blok implementasi sebelum evaluasi kematangan Bab 18.</p>
@@ -2649,7 +2651,7 @@
   <p>Prosedur: (1) adakan tinjauan singkat 30 menit pasca-kegagalan mendadak pada aset Kelas A, (2) petakan ke salah satu dari 4 penyebab klasik, (3) sesuaikan strategi CM (tambah teknologi, perpendek interval, atau perbaiki disiplin eksekusi WO), (4) arsipkan pelajaran.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: <em>gearbox</em> gagal mendadak padahal getaran bulanan normal; tinjauan mengungkap belum ada uji oli sehingga diputuskan menambah uji oli triwulanan. Latihan: sebutkan 2 kemungkinan penyebab bila aset yang sudah masuk rute CM tetap mengalami kerusakan mendadak. Kunci jawaban: interval rute terlalu jarang dibanding P-F dan mode gagal tidak terbaca oleh teknologi yang dipakai (atau WO temuan ditunda).</p>
+  <p>Contoh: <em>gearbox</em> gagal mendadak padahal getaran bulanan normal; tinjauan mengungkap belum ada uji oli sehingga diputuskan menambah uji oli triwulanan. Latihan: sebutkan 2 kemungkinan penyebab bila aset yang sudah masuk rute CM tetap mengalami kerusakan mendadak. Kunci jawaban: interval rute terlalu jarang dibanding P-F dan mode gagal tidak terbaca oleh teknologi yang dipakai (atau WO temuan ditunda). Perhitungan: bila dari 5 kegagalan lolos dalam setahun, 3 disebabkan interval terlalu panjang dan 2 karena teknologi tidak sesuai, porsi masalah interval = 3/5 × 100% = 60%. Latihan: jika 2 dari 8 kegagalan lolos akibat WO ditunda, berapa persen porsinya? Kunci jawaban: 25%.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Fokus pada perbaikan sistem, bukan mencari kambing hitam.</p>
