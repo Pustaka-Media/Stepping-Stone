@@ -125,7 +125,7 @@
   <p>Hanya menguji keterbagian melalui dekomposisi penjumlahan/pengurangan yang jelas; belum membahas metode pemotongan digit sistematis (Bab 7).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sangat krusial untuk pembuktian aturan keterbagian pada Bab 3 hingga Bab 7 serta dirujuk dalam Sukirman (2010), Sifat Keterbagian.</p>
+  <p>Sangat penting untuk pembuktian aturan keterbagian pada Bab 3 hingga Bab 7 serta dirujuk dalam Sukirman (2010), Sifat Keterbagian.</p>
 
   </details>
 
@@ -801,7 +801,7 @@
   <p>Invariansi sisa: $n$ dan $S(n)$ memiliki sisa yang persis sama saat dibagi 3 maupun 9; kasus bilangan sangat besar atau bilangan berpangkat digit; konsekuensi bahwa selisih bilangan dan jumlah digitnya selalu kelipatan 9.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk $n \ge 0$: $n \bmod 9 = S(n) \bmod 9$ dan $n \bmod 3 = S(n) \bmod 3$. Selain itu, $9 \mid (n - S(n))$.</p>
+  <p>Untuk $n \ge 0$: $n \bmod 9 = S(n) \bmod 9$ dan $n \bmod 3 = S(n) \bmod 3$. Di samping itu, $9 \mid (n - S(n))$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan teknik buang sembilan hingga tersisa jumlah kecil $s < 9$. Untuk pembagi 9, sisa adalah $s$ (atau $0$ jika tersisa 9). Untuk pembagi 3, ambil $s \bmod 3$.</p>
@@ -1935,7 +1935,7 @@
   <p>Gunakan rumus $((K - 1) \bmod N) + 1$ untuk menghindari hasil $0$ pada kelipatan $N$. Untuk menghitung banyaknya giliran pihak ke-$i$ dalam $K$ putaran, bagi $K = Nq + r$; tiap pihak mendapat $q$ kali, dan $r$ pihak pertama mendapat tambahan 1 kali.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Lima petugas (1: Andi, 2: Budi, 3: Citra, 4: Dodi, 5: Eka) berjaga bergiliran. Siapakah petugas piket ke-78? Hitung $((78 - 1) \bmod 5) + 1 = (77 \bmod 5) + 1 = 2 + 1 = 3$ (Citra). Selain itu, dari 78 giliran ($78 = 5(15) + 3$), Andi, Budi, dan Citra bertugas $16$ kali, sedangkan Dodi dan Eka $15$ kali. Latihan: Dalam permainan lingkaran beranggotakan 8 orang bernomor $1..8$, siapakah yang mendapat kartu ke-100? Kunci: $((100 - 1) \bmod 8) + 1 = (99 \bmod 8) + 1 = 3 + 1 = 4$.</p>
+  <p>Contoh: Lima petugas (1: Andi, 2: Budi, 3: Citra, 4: Dodi, 5: Eka) berjaga bergiliran. Siapakah petugas piket ke-78? Hitung $((78 - 1) \bmod 5) + 1 = (77 \bmod 5) + 1 = 2 + 1 = 3$ (Citra). Di samping itu, dari 78 giliran ($78 = 5(15) + 3$), Andi, Budi, dan Citra bertugas $16$ kali, sedangkan Dodi dan Eka $15$ kali. Latihan: Dalam permainan lingkaran beranggotakan 8 orang bernomor $1..8$, siapakah yang mendapat kartu ke-100? Kunci: $((100 - 1) \bmod 8) + 1 = (99 \bmod 8) + 1 = 3 + 1 = 4$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Terbatas pada satu siklus putaran tunggal; sinkronisasi dua siklus berbeda periode merupakan bahasan KPK pada Buku 11.</p>
