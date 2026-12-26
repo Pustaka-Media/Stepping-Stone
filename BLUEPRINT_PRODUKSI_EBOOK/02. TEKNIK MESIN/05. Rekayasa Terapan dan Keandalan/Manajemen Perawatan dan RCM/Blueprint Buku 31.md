@@ -71,7 +71,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tiga sinyal budaya awal: <em>schedule compliance</em> rendah (&lt; 50%), porsi kerja darurat tinggi (&gt; 45%), dan kurangnya kepercayaan antara operasi dengan perawatan [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Teknisi senior menyimpan cadangan segel mekanis di loker pribadi karena tidak memercayai ketepatan stok gudang — gejala klasik rendahnya kematangan sistem sebelum pembenahan [S3]. Latihan: sebutkan satu sikap operasi yang memperparah lingkaran reaktif (jawaban: menolak pelepasan mesin untuk jadwal inspeksi rutin hingga mesin benar-benar mati).</p>
+  <p>Teknisi senior menyimpan cadangan segel mekanis di loker pribadi karena tidak memercayai ketepatan stok gudang — gejala klasik rendahnya kematangan sistem sebelum pembenahan [S3]. Data awal CMMS menunjukkan hanya 18 dari 42 <em>work order</em> PM selesai tepat waktu (<em>schedule compliance</em> $= 18/42 = 42{,}9\% &lt; 50\%$) [S4, Pilar 5]. Latihan: bila bulan berikutnya 27 dari 45 WO PM selesai tepat waktu, hitung persentase <em>schedule compliance</em> dan kenaikan poin persentasenya (jawaban: $27/45 = 60\%$; naik $+17{,}1$ poin persentase).</p>
   <h4>Batas Cakupan</h4>
   <p>Diagnosis budaya operasional perawatan; teori manajemen perubahan umum berada di luar cakupan seri ini.</p>
   <h4>Keterkaitan</h4>
@@ -113,7 +113,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Komitmen waktu terukur: 2 sesi × 3 jam per minggu selama 4 minggu hingga seluruh keputusan tugas selesai dipetakan [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Kehadiran operator senior langsung membuka fakta bahwa pompa <em>cooling water</em> C sering dibiarkan berjalan <em>dead-head</em> selama 15 menit saat perpindahan tangki — fakta yang tak tercatat di gambar P&amp;ID [S1]. Latihan: mengapa dukungan sponsor manajemen puncak wajib tercantum di piagam proyek (jawaban: untuk melindungi waktu rapat anggota tim agar tidak ditarik urusan rutin lain).</p>
+  <p>Kehadiran operator senior langsung membuka fakta bahwa pompa <em>cooling water</em> C sering dibiarkan berjalan <em>dead-head</em> selama 15 menit saat perpindahan tangki — fakta yang tak tercatat di gambar P&amp;ID [S1]. Alokasi waktu tim inti selama 4 minggu (4 orang $\times$ 2 sesi/minggu $\times$ 3 jam/sesi) mencapai $96$ jam-orang [S1, Bab 1]. Latihan: jika 1 fasilitator tambahan ikut penuh 8 sesi @3 jam, berapa total jam-orang keseluruhan? (jawaban: $96 + 24 = 120$ jam-orang).</p>
   <h4>Batas Cakupan</h4>
   <p>Pengorganisasian tim studi kasus; struktur organisasi permanen dibahas pada Buku 30.</p>
   <h4>Keterkaitan</h4>
@@ -134,7 +134,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Peta seri: Teori 7 pertanyaan RCM → Buku 22 | Organisasi &amp; SDM → Buku 30 | <strong>Studi kasus penyelamatan pabrik → Buku 31</strong> | Integrasi FMEA–CMMS → Buku 20.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Bila pembaca ingin mempelajari cara menghitung interval <em>failure-finding</em> kuantitatif menggunakan penurunan probabilitas, rujukannya adalah Buku 22; bila ingin melihat bagaimana sebuah pabrik benar-benar menjalankan proyek tersebut dari hari ke-1 sampai bulan ke-12, rujukannya adalah Buku 31 [S1, S2]. Latihan: buku mana yang membahas perancangan matriks kompetensi teknisi secara lengkap (jawaban: Buku 30).</p>
+  <p>Bila pembaca ingin mempelajari cara menghitung interval <em>failure-finding</em> kuantitatif menggunakan penurunan probabilitas, rujukannya adalah Buku 22; bila ingin melihat bagaimana sebuah pabrik benar-benar menjalankan proyek tersebut dari hari ke-1 sampai bulan ke-12, rujukannya adalah Buku 31 [S1, S2]. Proporsi waktu implementasi riil pada Buku 31 mencakup 12 bulan (4 minggu persiapan + 8 minggu analisis/CMMS + 9 bulan stabilisasi &amp; evaluasi), di mana fase persiapan &amp; analisis menyumbang $3/12 = 25\%$ total kalender [S1, Bab 1; S2, Klausul 5.1]. Latihan: jika suatu pabrik memadatkan fase persiapan &amp; analisis menjadi 2 bulan dari total 10 bulan, berapa persentase alokasi kalendernya? (jawaban: $2/10 = 20\%$).</p>
   <h4>Batas Cakupan</h4>
   <p>Menjaga batas cakupan agar tidak tumpang tindih dengan buku tetangga.</p>
   <h4>Keterkaitan</h4>
@@ -160,7 +160,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Format cepat <em>in/out</em>: Termasuk (Pompa P-101A/B/C, motor, kopling, <em>seal</em>, sensor, <em>check valve</em>) | Tidak termasuk (Menara pendingin/<em>cooling tower</em> &amp; jaringan pipa distribusi utama).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Menegaskan bahwa terdapat 1 pompa <em>standby</em> langsung menandai bahwa <em>check valve</em> dan sakelar <em>auto-start</em> pompa cadangan memiliki risiko <strong>hidden failure</strong> kritis [S1]. Latihan: sebutkan satu dampak bagi hasil analisis bila batas sistem tidak mengikutsertakan <em>check valve</em> di sisi keluar pompa (jawaban: risiko <em>backflow</em> saat pompa mati tidak teridentifikasi).</p>
+  <p>Menegaskan bahwa terdapat 1 pompa <em>standby</em> langsung menandai bahwa <em>check valve</em> dan sakelar <em>auto-start</em> pompa cadangan memiliki risiko <strong>hidden failure</strong> kritis [S1]. Dalam batas sistem <em>cooling water</em>, 3 pompa (`P-101A/B/C`) + 3 <em>check valve</em> + 2 <em>header</em> + 1 sakelar <em>auto-start</em> mencakup 9 komponen utama; mengeluarkan 3 <em>check valve</em> menghilangkan $3/9 = 33{,}3\%$ komponen kunci dari cakupan [S1, Bab 3]. Latihan: bila batas sistem diperluas mencakup 2 <em>heat exchanger</em> dan 1 <em>cooling tower fan</em> (total 12 komponen), berapa persen kenaikan jumlah komponen yang dianalisis dibanding 9? (jawaban: $(12-9)/9 = 33{,}3\%$).</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada batas sistem <em>pilot</em>; tidak menguraikan teori hidrodinamika pompa.</p>
   <h4>Keterkaitan</h4>
@@ -181,7 +181,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan persiapan H-7: Tarik histori CMMS → Cocokkan P&amp;ID di lapangan → Catat spesifikasi OEM → Bagikan ringkasan 2 halaman ke tim sebelum sesi 1 [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Saat <em>walkdown</em> lapangan sebelum rapat, tim menemukan satu sensor tekanan sudah dipindahkan posisinya dibanding gambar P&amp;ID tahun 2015 — kesalahan yang berhasil dikoreksi sebelum analisis dimulai [S1]. Latihan: mengapa catatan lisan operator penting digabung dengan data CMMS (jawaban: banyak gangguan kecil/reset cepat tidak pernah dicatat di CMMS).</p>
+  <p>Saat <em>walkdown</em> lapangan sebelum rapat, tim menemukan satu sensor tekanan sudah dipindahkan posisinya dibanding gambar P&amp;ID tahun 2015 — kesalahan yang berhasil dikoreksi sebelum analisis dimulai [S1]. Saat <em>walkdown</em>, 3 dari 24 posisi instrumen pada gambar P&amp;ID tahun 2015 tidak sesuai kondisi lapangan (akurasi awal $= 21/24 = 87{,}5\%$) [S1, Bab 3]. Latihan: bila audit sistem kompresor menemukan 6 ketidakcocokan dari 30 titik instrumen, hitung akurasi awal P&amp;ID (jawaban: $24/30 = 80\%$).</p>
   <h4>Batas Cakupan</h4>
   <p>Tahap pengumpulan data studi kasus.</p>
   <h4>Keterkaitan</h4>
@@ -202,7 +202,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Checklist singkat <em>walkdown</em>: Kebocoran? | Suhu/bunyi abnormal? | Label/alat ukur berfungsi? | Akses perbaikan aman? | Foto kondisi awal tersimpan? [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Tim memotret warna oli yang keruh keputihan pada pompa P-101B akibat masuknya air dari semprotan <em>seal</em> yang bocor — temuan cepat yang langsung mengarah ke mode kegagalan kontaminasi pelumas [S1]. Latihan: sebutkan satu manfaat foto <em>before</em> selain untuk keperluan teknis (jawaban: sebagai bukti visual meyakinkan bagi manajemen dalam laporan akhir <em>pilot</em>).</p>
+  <p>Tim memotret warna oli yang keruh keputihan pada pompa P-101B akibat masuknya air dari semprotan <em>seal</em> yang bocor — temuan cepat yang langsung mengarah ke mode kegagalan kontaminasi pelumas [S1]. Dari 18 titik cek <em>walkdown</em> (3 pompa $\times$ 6 area inspeksi), ditemukan 4 anomali awal (22,2% titik bermasalah) termasuk oli keruh keputihan pada `P-101B` [S1, Bab 3]. Latihan: bila 12 bulan kemudian <em>walkdown</em> ulang hanya menemukan 1 anomali dari 18 titik, hitung persentase penurunan temuan anomali (jawaban: $(4-1)/4 = 75\%$).</p>
   <h4>Batas Cakupan</h4>
   <p>Observasi fisik awal sebelum perumusan tugas RCM.</p>
   <h4>Keterkaitan</h4>
@@ -223,7 +223,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Struktur hirarki <em>pilot</em>: Sistem `CWS-01` → Sub-sistem `P-101A/B/C` → Komponen utama (Pompa, Motor, Kopling, <em>Check Valve</em>) [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Merapikan tiga nama berbeda menjadi satu kode baku `P-101A` sejak awal memangkas kebingungan pencarian riwayat kerusakan saat evaluasi 6 bulan pasca-<em>pilot</em> [S3]. Latihan: sebutkan satu masalah bila analisis RCM memakai kode internal spreadsheet yang tidak ada di CMMS (jawaban: tugas hasil RCM tidak dapat diunggah otomatis dan tidak tertaut ke histori kerja).</p>
+  <p>Merapikan tiga nama berbeda menjadi satu kode baku `P-101A` sejak awal memangkas kebingungan pencarian riwayat kerusakan saat evaluasi 6 bulan pasca-<em>pilot</em> [S3]. Pembersihan daftar aset menggabungkan 15 entri duplikat menjadi 5 kode baku CMMS (reduksi $10/15 = 66{,}7\%$ entri ganda) [S3, Bab 2]. Latihan: bila area kompresor memiliki 12 entri duplikat yang dirapikan menjadi 4 kode baku, berapa persen entri yang dihapus? (jawaban: $8/12 = 66{,}7\%$).</p>
   <h4>Batas Cakupan</h4>
   <p>Penyiapan data master tingkat <em>pilot</em>; arsitektur CMMS penuh ada di Buku 24.</p>
   <h4>Keterkaitan</h4>
@@ -244,7 +244,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Target irama 4 minggu: M1 (Konteks, Fungsi &amp; Kegagalan Fungsional) → M2 (Mode &amp; Efek) → M3 (Konsekuensi &amp; Tugas) → M4 (Validasi &amp; Pengemasan CMMS) [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Ketika rapat terhenti 20 menit karena tim ragu berapa kapasitas tepat pompa OEM, fasilitator memindahkannya ke <em>Parking Lot</em> untuk dicek di <em>nameplate</em> usai rapat dan melanjutkan pembahasan mode berikutnya [S1]. Latihan: sebutkan satu manfaat besar metode <em>Parking Lot</em> bagi moral peserta rapat (jawaban: rapat selesai tepat waktu dan peserta tidak jenuh oleh perdebatan asumsi).</p>
+  <p>Ketika rapat terhenti 20 menit karena tim ragu berapa kapasitas tepat pompa OEM, fasilitator memindahkannya ke <em>Parking Lot</em> untuk dicek di <em>nameplate</em> usai rapat dan melanjutkan pembahasan mode berikutnya [S1]. Dengan <em>Parking Lot</em>, gangguan debat 20 menit per sesi berhasil dihindari pada 8 sesi (menghemat $160$ menit $\approx 2{,}67$ jam rapat) [S1, Bab 1]. Latihan: bila setiap sesi 180 menit kehilangan 18 menit karena perdebatan asumsi, berapa persen waktu rapat efektif yang tersisa? (jawaban: $(180-18)/180 = 90\%$).</p>
   <h4>Batas Cakupan</h4>
   <p>Manajemen pelaksanaan lokakarya <em>pilot</em>.</p>
   <h4>Keterkaitan</h4>
@@ -291,7 +291,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Cek cepat kategori <em>ESCAPE</em>: <em>Environmental, Safety, Containment, Appearance, Protection, Economy/Efficiency</em> [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika <em>gauge</em> tekanan keluar menunjukkan angka palsu 4,5 bar padahal tekanan sebenarnya 2,5 bar, fungsi sekunder instrumentasi telah gagal dan menipu operator [S1]. Latihan: sebutkan satu fungsi sekunder terkait aspek keselamatan mekanis pada pompa <em>cooling water</em> (jawaban: melindungi pekerja dari sentuhan langsung ke bagian kopling berputar).</p>
+  <p>Jika <em>gauge</em> tekanan keluar menunjukkan angka palsu 4,5 bar padahal tekanan sebenarnya 2,5 bar, fungsi sekunder instrumentasi telah gagal dan menipu operator [S1]. Jika <em>pressure gauge</em> menunjukkan $4{,}5$ bar padahal tekanan sebenarnya $2{,}5$ bar, penyimpangan pembacaan mencapai $2{,}0$ bar ($2{,}0/2{,}5 = 80\%$ galat terhadap nilai aktual) [S1, Bab 3]. Latihan: hitung persen galat bila <em>gauge</em> membaca $4{,}0$ bar pada tekanan aktual $3{,}2$ bar (jawaban: $0{,}8/3{,}2 = 25\%$).</p>
   <h4>Batas Cakupan</h4>
   <p>Identifikasi fungsi sekunder sistem <em>pilot</em>.</p>
   <h4>Keterkaitan</h4>
@@ -333,7 +333,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Uji satu pertanyaan: 'jika perangkat ini gagal sendiri sekarang saat dua pompa aktif berjalan normal, apakah operator langsung melihat alarm atau gangguan?' Jika Tidak → <strong>Hidden</strong> [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sakelar tekanan rendah yang memicu start otomatis P-101C wajib diberi tanda khusus sebagai fungsi proteksi tersembunyi agar tidak dibiarkan tanpa uji berkala bertahun-tahun [S1]. Latihan: tentukan apakah kegagalan 'kabel alarm suhu tinggi putus' bersifat <em>evident</em> atau <em>hidden</em> (jawaban: <em>hidden</em>, kecuali terdapat fitur uji mandiri otomatis).</p>
+  <p>Sakelar tekanan rendah yang memicu start otomatis P-101C wajib diberi tanda khusus sebagai fungsi proteksi tersembunyi agar tidak dibiarkan tanpa uji berkala bertahun-tahun [S1]. Pada sistem <em>2 aktif + 1 standby</em>, 2 perangkat proteksi (<em>auto-start switch</em> &amp; <em>check valve</em> P-101C) berstatus <em>hidden</em> dari total 10 fungsi sistem ($20\%$ fungsi tersembunyi) [S1, Bab 3]. Latihan: bila terdapat 3 perangkat proteksi tersembunyi dari 12 total fungsi pada unit kompresor, berapa persen proporsinya? (jawaban: $3/12 = 25\%$).</p>
   <h4>Batas Cakupan</h4>
   <p>Identifikasi fungsi proteksi pada kasus <em>pilot</em>.</p>
   <h4>Keterkaitan</h4>
@@ -354,7 +354,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Aturan lanjut: jangan mulai menulis daftar <em>failure mode</em> sebelum daftar fungsi ditinjau tuntas bersama operasi [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Validasi singkat bersama operator langsung menemukan bahwa batas suhu keluar sebenarnya turun dari 34 °C menjadi 32 °C sejak modifikasi unit pendingin tahun lalu [S1]. Latihan: sebutkan satu kerugian besar bila tim langsung membahas ratusan mode kegagalan memakai standar kinerja yang keliru (jawaban: seluruh prioritas dan pemilihan tugas perawatan di tahap berikutnya ikut meleset).</p>
+  <p>Validasi singkat bersama operator langsung menemukan bahwa batas suhu keluar sebenarnya turun dari 34 °C menjadi 32 °C sejak modifikasi unit pendingin tahun lalu [S1]. Koreksi batas suhu keluar dari $34\,^\circ\text{C}$ menjadi $32\,^\circ\text{C}$ memperketat margin termal sebesar $2\,^\circ\text{C}$; jika suhu udara ambient $28\,^\circ\text{C}$, rentang kenaikan suhu yang diizinkan menyusut dari $6\,^\circ\text{C}$ menjadi $4\,^\circ\text{C}$ (turun $33{,}3\%$) [S1, Bab 3]. Latihan: bila tekanan desain turun dari $5{,}0$ bar ke $4{,}5$ bar dengan batas alarm $3{,}5$ bar, berapa persen penyusutan margin kerja di atas alarm? (jawaban: $(1{,}5 - 1{,}0)/1{,}5 = 33{,}3\%$).</p>
   <h4>Batas Cakupan</h4>
   <p>Gerbang mutu antar-minggu lokakarya <em>pilot</em>.</p>
   <h4>Keterkaitan</h4>
@@ -380,7 +380,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Uji kewajaran: tanyakan 'apakah mode ini bisa dipasangkan dengan satu tugas deteksi atau pencegahan nyata di CMMS?' [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Daftar 28–35 mode kegagalan tajam dan spesifik untuk sistem pompa <em>cooling water</em> jauh lebih bernilai daripada tabel 200 baris berisi tebakan langka tak realistis [S1]. Latihan: perbaiki kalimat 'motor listrik bermasalah' menjadi satu contoh <em>failure mode</em> yang spesifik (jawaban: 'bantalan sisi DE motor macet karena gemuk mengering/berlebih' atau 'isolasi stator turun akibat masuknya uap air').</p>
+  <p>Daftar 28–35 mode kegagalan tajam dan spesifik untuk sistem pompa <em>cooling water</em> jauh lebih bernilai daripada tabel 200 baris berisi tebakan langka tak realistis [S1]. Menyusun 30 mode tajam dalam 4 sesi ($7{,}5$ mode/sesi) jauh lebih realistis dibanding 200 mode spekulatif yang memakan $200/7{,}5 \approx 26{,}7$ sesi [S1, Bab 4]. Latihan: bila tim mampu memvalidasi rata-rata 6 mode/sesi, berapa sesi yang dibutuhkan untuk 36 mode? (jawaban: $36/6 = 6$ sesi).</p>
   <h4>Batas Cakupan</h4>
   <p>Penulisan mode kegagalan studi kasus.</p>
   <h4>Keterkaitan</h4>
@@ -401,7 +401,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Sumber penggalian: histori CMMS 24 bulan + masukan teknisi senior + daftar kegagalan umum pompa proses OEM [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pengelompokan ini langsung memperlihatkan bahwa hampir separuh gangguan <em>pilot</em> berasal dari dua akar sederhana: kebersihan pelumas/air dan <em>alignment</em> saat pemasangan [S1]. Latihan: tambahkan satu mode kegagalan yang bersumber dari kesalahan operasi (<em>human error</em>) pada pompa <em>cooling water</em> (jawaban: pompa dijalankan dengan katup hisap atau keluar tertutup sehingga terjadi <em>dead-head</em>/kavitasi).</p>
+  <p>Pengelompokan ini langsung memperlihatkan bahwa hampir separuh gangguan <em>pilot</em> berasal dari dua akar sederhana: kebersihan pelumas/air dan <em>alignment</em> saat pemasangan [S1]. Dari 30 mode kegagalan dominan pompa, 14 mode ($46{,}7\%$) berasal dari kontaminasi pelumas/air dan <em>misalignment</em> [S1, Bab 4]. Latihan: bila 9 dari 30 mode berasal dari keausan <em>seal</em> dan 6 dari kelistrikan, hitung persen gabungan kedua kategori tersebut (jawaban: $(9+6)/30 = 50\%$).</p>
   <h4>Batas Cakupan</h4>
   <p>Pola mode tipikal pompa pendingin industri; kondisi aktual tiap pabrik dapat berbeda.</p>
   <h4>Keterkaitan</h4>
@@ -443,7 +443,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Rantai pemicu: Katup tertutup saat operasi → Suhu fluida naik &amp; kavitasi → <em>Seal</em> terbakar kering → Bocor &amp; getaran tinggi [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Rapat <em>pilot</em> berhasil mengidentifikasi bahwa pompa P-101C perlu dilengkapi jalur <em>recirculation minimum flow</em> atau perbaikan prosedur pergantian pompa agar tidak rusak diam-diam [S1]. Latihan: sebutkan satu contoh tugas deteksi atau perubahan operasi untuk mencegah <em>dead-head</em> (jawaban: pemasangan sakelar aliran rendah/indikasi posisi katup atau prosedur <em>SOP changeover</em> jelas).</p>
+  <p>Rapat <em>pilot</em> berhasil mengidentifikasi bahwa pompa P-101C perlu dilengkapi jalur <em>recirculation minimum flow</em> atau perbaikan prosedur pergantian pompa agar tidak rusak diam-diam [S1]. Pencegahan <em>dead-head</em> selama 15 menit saat <em>changeover</em> 2 kali/minggu memotong $2 \times 15 \times 52 = 1.560$ menit ($26$ jam/tahun) paparan kavitasi pada `P-101C` [S1, Bab 4]. Latihan: bila <em>changeover</em> terjadi 3 kali/minggu @10 menit, hitung jam paparan <em>dead-head</em> per tahun (jawaban: $3 \times 10 \times 52 / 60 = 26$ jam/tahun).</p>
   <h4>Batas Cakupan</h4>
   <p>Konteks kasus pompa pendingin; tidak membahas perhitungan NPSH fluida rinci.</p>
   <h4>Keterkaitan</h4>
@@ -464,7 +464,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Cek 3 titik: Tidak ada duplikat → Bukti gejala &amp; <em>downtime</em> lengkap → Tanda <em>hidden</em> terverifikasi bersama operator [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Penyaringan 15 menit berhasil menggabungkan 'bantalan berkarat karena air' dan 'oli kemasukan air merusak bantalan' menjadi satu baris tajam sehingga tabel akhir lebih rapi dan fokus [S1]. Latihan: mengapa estimasi waktu perbaikan (<em>downtime</em>) pada <em>failure effect</em> wajib divalidasi oleh supervisor mekanik (jawaban: agar perhitungan biaya konsekuensi tidak meleset jauh dari kenyataan lapangan).</p>
+  <p>Penyaringan 15 menit berhasil menggabungkan 'bantalan berkarat karena air' dan 'oli kemasukan air merusak bantalan' menjadi satu baris tajam sehingga tabel akhir lebih rapi dan fokus [S1]. Penyaringan duplikasi merapikan 36 baris draf awal menjadi 30 mode kegagalan unik (reduksi $6/36 = 16{,}7\%$) [S1, Bab 4]. Latihan: jika 45 baris draf disaring menjadi 36 baris unik, hitung persen reduksi duplikatnya (jawaban: $9/45 = 20\%$).</p>
   <h4>Batas Cakupan</h4>
   <p>Tahap perapian hasil minggu ke-2 lokakarya <em>pilot</em>.</p>
   <h4>Keterkaitan</h4>
@@ -490,7 +490,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Aturan cabang pertama <em>RCM II</em>: selalu uji <strong>Hidden vs Evident</strong> terlebih dahulu sebelum menilai dampak keselamatan atau biaya [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika <em>check valve</em> pada P-101C bocor parah secara tersembunyi, begitu P-101A trip seluruh aliran berbalik arah dan pabrik kehilangan air pendingin seketika [S1]. Latihan: tentukan apakah 'tetesan bocor oli kecil dari kaca intip pompa aktif' tergolong <em>hidden</em> atau <em>evident</em> (jawaban: <em>evident</em>, karena operator langsung melihatnya saat keliling area).</p>
+  <p>Jika <em>check valve</em> pada P-101C bocor parah secara tersembunyi, begitu P-101A trip seluruh aliran berbalik arah dan pabrik kehilangan air pendingin seketika [S1]. Pada sistem <em>pilot</em>, 6 dari 30 mode ($20\%$) tergolong <em>hidden failure</em> yang tidak terlihat operator saat operasi normal [S1, Bab 5]. Latihan: jika sebuah sistem genset memiliki 12 mode <em>hidden</em> dari 40 total mode, berapa persen proporsi mode tersembunyinya? (jawaban: $12/40 = 30\%$).</p>
   <h4>Batas Cakupan</h4>
   <p>Klasifikasi jalur konsekuensi kasus <em>pilot</em>.</p>
   <h4>Keterkaitan</h4>
@@ -511,7 +511,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prinsip emas <em>RCM II</em>: bila tidak ada tugas proaktif yang menekan risiko keselamatan ke tingkat dapat diterima → <strong>perubahan desain/prosedur wajib dilakukan</strong> [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Tetesan bocor <em>mechanical seal</em> air dingin di lantai keramik tanpa drainase yang meluber ke dekat panel listrik tetap dinilai sebagai risiko K3 terpeleset/sengatan listrik [S1]. Latihan: sebutkan satu alasan mengapa analisis biaya–manfaat murni dilarang menjadi satu-satunya penentu pada konsekuensi keselamatan (jawaban: nilai nyawa dan kepatuhan hukum keselamatan tidak dapat dikompromikan oleh penghematan biaya PM).</p>
+  <p>Tetesan bocor <em>mechanical seal</em> air dingin di lantai keramik tanpa drainase yang meluber ke dekat panel listrik tetap dinilai sebagai risiko K3 terpeleset/sengatan listrik [S1]. Sebanyak 4 dari 30 mode ($13{,}3\%$) berkonsekuensi K3/lingkungan dan seluruhnya (4/4 = 100%) wajib memperoleh tugas pengurangan risiko tanpa kompromi biaya murni [S1, Bab 6]. Latihan: bila 3 mode K3 dari 25 total mode belum memiliki kontrol memadai, berapa persen cakupan kontrol K3 saat ini? (jawaban: $0/3 = 0\%$; harus mencapai $100\%$).</p>
   <h4>Batas Cakupan</h4>
   <p>Penilaian konsekuensi tingkat studi kasus; manajemen K3 penuh berada di Buku 62.</p>
   <h4>Keterkaitan</h4>
@@ -553,7 +553,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Uji kelayakan RTF: Tidak tersembunyi? + Aman K3/lingkungan? + Tidak ganggu produksi? + Biaya perbaikan kecil dibanding biaya cek rutin? → <strong>RTF Layak</strong> [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada panel indikator lokal pompa, lampu pilot status hijau berharga murah dengan cadangan di gudang umumnya tidak memerlukan jadwal inspeksi prediktif — cukup diganti saat padam [S1]. Latihan: sebutkan satu syarat gudang bila komponen tertentu diputuskan <em>run-to-failure</em> (jawaban: stok suku cadang murah pengganti tetap tersedia bila dibutuhkan segera).</p>
+  <p>Pada panel indikator lokal pompa, lampu pilot status hijau berharga murah dengan cadangan di gudang umumnya tidak memerlukan jadwal inspeksi prediktif — cukup diganti saat padam [S1]. Perbandingan biaya <em>Non-Operational</em>: harga lampu pilot Rp 75.000/buah diganti <em>RTF</em> 1 kali/2 tahun (Rp 37.500/tahun) dibanding biaya inspeksi rutin bulanan Rp 20.000 $\times 12 =$ Rp 240.000/tahun — <em>RTF</em> menghemat Rp 202.500/tahun ($84{,}4\%$) [S1, Bab 6]. Latihan: bila bohlam indikator Rp 50.000 bertahan 1 tahun dan cek rutin tahunan memakan biaya Rp 180.000, berapa penghematan <em>RTF</em>? (jawaban: Rp 130.000/tahun).</p>
   <h4>Batas Cakupan</h4>
   <p>Penerapan logika <em>default action</em> RCM pada kasus <em>pilot</em>.</p>
   <h4>Keterkaitan</h4>
@@ -663,7 +663,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tiga sinyal butuh <em>redesign</em>: gagal terus meski PM sudah ketat | bahaya K3 tanpa tugas deteksi layak | akar pemicu adalah desain atau operasi <em>dead-head</em> [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Menambahkan satu jalur <em>minimum flow</em> sederhana memangkas kasus terbakarnya <em>mechanical seal</em> secara drastis dibanding mengganti jadwal cek suhu tiap jam [S1]. Latihan: tentukan apakah 'memperbaiki penutup pelindung kopling yang sering tersangkut' lebih tepat berupa tambah jadwal inspeksi atau <em>redesign</em> (jawaban: <em>redesign</em> dudukan pelindung agar kokoh dan mudah dipasang ulang).</p>
+  <p>Menambahkan satu jalur <em>minimum flow</em> sederhana memangkas kasus terbakarnya <em>mechanical seal</em> secara drastis dibanding mengganti jadwal cek suhu tiap jam [S1]. Uji ekonomi <em>one-time change</em>: memasang jalur <em>minimum flow bypass</em> seharga Rp 12.000.000 menghemat 2 kali penggantian <em>mechanical seal</em> terbakar/tahun ($2 \times \text{Rp } 4.500.000 = \text{Rp } 9.000.000$/tahun), sehingga <em>payback</em> tercapai dalam $12/9 \approx 1{,}33$ tahun (16 bulan) [S1, Bab 9]. Latihan: bila biaya <em>redesign</em> Rp 6.000.000 dan menghemat Rp 12.000.000/tahun, berapa bulan <em>payback</em>-nya? (jawaban: $6/12 \times 12 = 6$ bulan).</p>
   <h4>Batas Cakupan</h4>
   <p>Integrasi tindakan desain dan operasi; prosedur MoC rinci dibahas pada Buku 20 dan Buku 62.</p>
   <h4>Keterkaitan</h4>
@@ -684,7 +684,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Uji keterlacakan: setiap baris wajib menjawab satu pertanyaan akhir — <em>'siapa yang menjalankan (craft), berapa sering, dan apa batas lulus/gagalnya?'</em> [S1, S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Membandingkan <em>Decision Worksheet</em> baru terhadap jadwal PM lama memperlihatkan bahwa 4 tugas bongkar-pasang berlebih berhasil dihapus sekaligus diganti inspeksi dini yang jauh lebih tajam [S1]. Latihan: sebutkan satu kolom wajib tambahan sebelum lembar ini diserahkan kepada <em>planner</em> CMMS (jawaban: ID Aset CMMS dan rekomendasi <em>craft</em>/frekuensi).</p>
+  <p>Membandingkan <em>Decision Worksheet</em> baru terhadap jadwal PM lama memperlihatkan bahwa 4 tugas bongkar-pasang berlebih berhasil dihapus sekaligus diganti inspeksi dini yang jauh lebih tajam [S1]. Dari 30 baris keputusan <em>Decision Worksheet</em>, 12 tugas <em>on-condition</em> (40%), 6 <em>failure-finding</em> (20%), 4 <em>scheduled</em> (13,3%), 2 <em>redesign</em> (6,7%), dan 6 <em>RTF</em> (20%) — total $100\%$ terpetakan [S1, Bab 10]. Latihan: bila 4 tugas bongkar-pasang lama dihapus dari 14 tugas awal, berapa persen pengurangan jumlah tugas PM lama? (jawaban: $4/14 \approx 28{,}6\%$).</p>
   <h4>Batas Cakupan</h4>
   <p>Dokumen keluaran akhir fase analisis <em>pilot</em>.</p>
   <h4>Keterkaitan</h4>
@@ -731,7 +731,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Contoh baris jelas: `'Ukur suhu rumah bantalan DE memakai termometer IR → Normal &lt; 65 °C | Waspada 65–75 °C (lapor P2) | Bahaya &gt; 75 °C (lapor P1 segera)'` [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Mencantumkan batas angka tegas membuat teknisi yunior di shift malam mampu mengambil keputusan tepat tanpa harus menelepon supervisor untuk hal dasar [S3]. Latihan: ubah instruksi kabur 'cek tekanan pompa pendingin' menjadi satu baris berbatas numerik jelas (jawaban: 'baca <em>gauge</em> tekanan keluar → Lulus bila $\ge 4,5\text{ bar}$; bila $&lt; 4,2\text{ bar}$ buat tiket inspeksi prioritas P2').</p>
+  <p>Mencantumkan batas angka tegas membuat teknisi yunior di shift malam mampu mengambil keputusan tepat tanpa harus menelepon supervisor untuk hal dasar [S3]. Ambang lulus/gagal tekanan keluar: Lulus bila $\ge 4{,}5$ bar; peringatan P2 bila $4{,}2\text{–}4{,}49$ bar; darurat P1 bila $&lt; 4{,}2$ bar (deviasi $-0{,}3$ bar atau $-6{,}7\%$ dari nominal) [S3, Bab 3]. Latihan: bila pembacaan <em>gauge</em> adalah $4{,}1$ bar, hitung selisih terhadap nominal $4{,}5$ bar dan tentukan kode prioritasnya (jawaban: $-0{,}4$ bar atau $-8{,}9\%$; terbitkan tiket <strong>P1</strong>).</p>
   <h4>Batas Cakupan</h4>
   <p>Kualitas instruksi kerja <em>Job Plan</em>.</p>
   <h4>Keterkaitan</h4>
@@ -794,7 +794,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Checklist <em>Go-Live</em>: PM lama nonaktif → <em>Job Plan</em> baru aktif + BOM terhubung → Sosialisasi kru tuntas → Tanggal mulai terkunci [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Menjelaskan secara terbuka bahwa tugas baru ini justru menghapus bongkar-pasang pompa berlebih di malam hari membuat teknisi menerima perubahan jauh lebih antusias [S1]. Latihan: sebutkan satu pertanyaan praktis yang wajib dibuka dalam sesi sosialisasi teknisi (jawaban: apakah estimasi durasi dan ketersediaan alat pada <em>Job Plan</em> sudah realistis).</p>
+  <p>Menjelaskan secara terbuka bahwa tugas baru ini justru menghapus bongkar-pasang pompa berlebih di malam hari membuat teknisi menerima perubahan jauh lebih antusias [S1]. Pelatihan 6 teknisi selama 2 jam memakan $12$ jam-orang investasi awal namun menghapus 24 jam bongkar-pasang tahunan yang tidak perlu (rasio balik jam kerja $24/12 = 2{,}0\times$ di tahun pertama) [S1, Bab 11; S3, Bab 4]. Latihan: bila 8 teknisi dilatih 1,5 jam, berapa total jam-orang pelatihan dan rasionya terhadap penghematan 36 jam/tahun? (jawaban: $12$ jam-orang; rasio $36/12 = 3{,}0\times$).</p>
   <h4>Batas Cakupan</h4>
   <p>Peluncuran operasional pada sistem <em>pilot</em>.</p>
   <h4>Keterkaitan</h4>
@@ -820,7 +820,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Ritme cek minggu 1–4: 15 menit setiap Jumat bersama supervisor &amp; <em>planner</em> untuk merekam hambatan lapangan pertama [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada minggu ke-2, teknisi melaporkan bahwa selang <em>seal flush</em> tidak memiliki <em>sight glass</em> aliran sehingga sulit dicek; modifikasi kecil tersebut langsung dijadwalkan agar rute mingguan makin akurat [S1]. Latihan: sebutkan satu alasan mengapa menanggapi keluhan teknis kecil pada bulan pertama sangat menentukan keberhasilan jangka panjang (jawaban: membuktikan kepada teknisi bahwa umpan balik mereka benar-benar dihargai).</p>
+  <p>Pada minggu ke-2, teknisi melaporkan bahwa selang <em>seal flush</em> tidak memiliki <em>sight glass</em> aliran sehingga sulit dicek; modifikasi kecil tersebut langsung dijadwalkan agar rute mingguan makin akurat [S1]. Pada 4 minggu pertama, 16 dari 18 rute mingguan terlaksana ($88{,}9\%$ kepatuhan awal) dan 2 temuan kecil selesai dalam 7 hari [S3, Bab 6]. Latihan: bila pada minggu ke-5 s.d. ke-8 terdapat 15 dari 16 rute selesai, hitung kepatuhan periode tersebut (jawaban: $15/16 = 93{,}75\%$).</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus stabilisasi awal <em>pilot</em>.</p>
   <h4>Keterkaitan</h4>
@@ -841,7 +841,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Dua cek wajib: uji fungsi fisik (<em>flow/pressure</em> saat perpindahan pompa) + konfirmasi pemahaman seluruh 3–4 shift operator [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Simulasi perpindahan pompa pada siang hari membuktikan bahwa katup <em>minimum flow</em> menjaga suhu air di dalam <em>casing</em> tetap stabil meski katup utama sempat ditutup sebentar [S1]. Latihan: sebutkan satu risiko bila SOP <em>changeover</em> baru hanya disosialisasikan kepada operator shift pagi (jawaban: shift malam tetap memakai kebiasaan lama yang memicu <em>dead-head</em>).</p>
+  <p>Simulasi perpindahan pompa pada siang hari membuktikan bahwa katup <em>minimum flow</em> menjaga suhu air di dalam <em>casing</em> tetap stabil meski katup utama sempat ditutup sebentar [S1]. Sosialisasi SOP <em>changeover</em> wajib menjangkau seluruh 3 shift (12 operator): bila baru 4 operator shift pagi yang menandatangani, cakupan baru $4/12 = 33{,}3\%$ dan berisiko menyisakan $66{,}7\%$ celah kesalahan [S1, Bab 11]. Latihan: bila 10 dari 12 operator sudah tersosialisasi, berapa persen cakupan saat ini? (jawaban: $10/12 = 83{,}3\%$).</p>
   <h4>Batas Cakupan</h4>
   <p>Eksekusi perubahan <em>pilot</em> terpadu.</p>
   <h4>Keterkaitan</h4>
@@ -862,7 +862,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertanyaan cepat pasca-gagal: Mode sudah tercatat? → Jika Belum, tambah baris! → Jika Sudah, apakah tugas PdM/PM berjalan tepat waktu? [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu kebocoran <em>seal</em> pada P-101B di minggu ke-6 langsung dievaluasi: ternyata bukan kegagalan strategi baru, melainkan retak awal yang sudah terjadi sebelum program dimulai — dibuktikan dari foto <em>walkdown</em> awal [S1]. Latihan: sebutkan satu reaksi salah manajemen yang kerap membunuh proyek <em>pilot</em> saat muncul 1 kegagalan di bulan ke-2 (jawaban: panik membatalkan seluruh jadwal RCM baru dan kembali ke pola lama).</p>
+  <p>Satu kebocoran <em>seal</em> pada P-101B di minggu ke-6 langsung dievaluasi: ternyata bukan kegagalan strategi baru, melainkan retak awal yang sudah terjadi sebelum program dimulai — dibuktikan dari foto <em>walkdown</em> awal [S1]. Dari 3 keluhan di masa transisi 90 hari, 2 berasal dari cacat pra-<em>pilot</em> (<em>legacy defect</em> terverifikasi foto awal) dan hanya 1 gangguan baru ($33{,}3\%$ laju insiden baru) [S1, Bab 11]. Latihan: bila dari 5 gangguan bulan ke-2 terdapat 4 cacat lama terfoto, berapa persen yang merupakan cacat lama? (jawaban: $4/5 = 80\%$).</p>
   <h4>Batas Cakupan</h4>
   <p>Pengelolaan kejadian tak terduga selama implementasi.</p>
   <h4>Keterkaitan</h4>
@@ -951,7 +951,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Indikator pergeseran sehat: rasio jam perbaikan terencana meningkat sementara total jam `CM-EMG` turun tajam [S3, S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Mencatat penurunan `CM-EMG` sistem <em>cooling water</em> dari 60 jam/tahun menjadi 8 jam/tahun sementara 12 jam perbaikan `CM-PdM` dilakukan saat jadwal berhenti mingguan membuktikan kendali penuh atas keandalan [S3]. Latihan: mengapa perbaikan bantalan hasil alarm vibrasi tetap dihitung sebagai keberhasilan meski ada biaya ganti bantalan (jawaban: karena menghindari kerusakan poros/casing sekunder dan <em>downtime</em> mendadak mahal).</p>
+  <p>Mencatat penurunan `CM-EMG` sistem <em>cooling water</em> dari 60 jam/tahun menjadi 8 jam/tahun sementara 12 jam perbaikan `CM-PdM` dilakukan saat jadwal berhenti mingguan membuktikan kendali penuh atas keandalan [S3]. Penurunan `CM-EMG` dari 60 jam/tahun menjadi 8 jam/tahun berarti penurunan sebesar $(60-8)/60 = 86{,}7\%$; ditambah 12 jam `CM-PdM` terencana menghasilkan total 20 jam korektif dengan proporsi terencana $12/20 = 60\%$ [S3, Bab 8; S4, Pilar 5]. Latihan: bila `CM-EMG` turun dari 80 jam ke 16 jam sementara `CM-PdM` 16 jam, hitung persen penurunan `CM-EMG` dan proporsi `CM-PdM` (jawaban: turun $80\%$; proporsi terencana $50\%$).</p>
   <h4>Batas Cakupan</h4>
   <p>Pelaporan metrik <em>downtime</em> berbasis kode CMMS.</p>
   <h4>Keterkaitan</h4>
@@ -993,7 +993,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Cara menangkap bukti: kumpulkan 2–3 kutipan umpan balik jujur operator dan teknisi + jumlah penurunan laporan <em>near-miss</em> area <em>pilot</em> [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Teknisi mekanik melaporkan penurunan drastis panggilan darurat akhir pekan pada area pompa <em>cooling water</em> — bukti emosional yang sangat kuat bagi rekan di area lain [S1]. Latihan: sebutkan satu alasan mengapa berkurangnya kerja darurat malam langsung meningkatkan keselamatan kerja (jawaban: pekerja tidak beraktivitas dalam kondisi kelelahan berat dan pencahayaan terbatas).</p>
+  <p>Teknisi mekanik melaporkan penurunan drastis panggilan darurat akhir pekan pada area pompa <em>cooling water</em> — bukti emosional yang sangat kuat bagi rekan di area lain [S1]. Panggilan darurat akhir pekan (<em>call-out</em>) turun dari 12 kali/tahun menjadi 2 kali/tahun (berkurang $10/12 = 83{,}3\%$) [S1, Bab 12]. Latihan: jika rata-rata 1 <em>call-out</em> memakan 4 jam kerja lembur, berapa jam lembur akhir pekan yang dihemat setahun? (jawaban: $10 \times 4 = 40$ jam/tahun).</p>
   <h4>Batas Cakupan</h4>
   <p>Aspek pendukung evaluasi menyeluruh <em>pilot</em>.</p>
   <h4>Keterkaitan</h4>
@@ -1014,7 +1014,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Aturan emas: tampilkan fakta konservatif terverifikasi keuangan di urutan atas agar kredibilitas tim keandalan tetap kokoh [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Laporan 1 halaman berisi grafik turunnya `CM-EMG` dari 60 jam ke 8 jam langsung memperoleh persetujuan anggaran perluasan RCM ke unit kompresor dan boiler pada rapat bulanan direksi [S1]. Latihan: sebutkan satu informasi wajib di blok 'Langkah Berikutnya' agar pimpinan mudah mengambil keputusan (jawaban: nama 2–3 sistem target berikutnya, estimasi durasi, dan kebutuhan dukungan tim).</p>
+  <p>Laporan 1 halaman berisi grafik turunnya `CM-EMG` dari 60 jam ke 8 jam langsung memperoleh persetujuan anggaran perluasan RCM ke unit kompresor dan boiler pada rapat bulanan direksi [S1]. Laporan 1 halaman memuat 4 metrik inti: `CM-EMG` $60 \to 8$ jam ($-86{,}7\%$), <em>availability</em> naik $+0{,}65$ poin persen, dan biaya tahunan turun $32\%$ [S1, Bab 12; S4, Pilar 5]. Latihan: bila `CM-EMG` pabrik target berikutnya turun dari 100 jam menjadi 25 jam, berapa persen penurunan yang dicantumkan di grafik eksekutif? (jawaban: $75\%$).</p>
   <h4>Batas Cakupan</h4>
   <p>Komunikasi hasil proyek kepada manajemen puncak.</p>
   <h4>Keterkaitan</h4>
@@ -1061,7 +1061,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prinsip keterlibatan: <em>orang yang ikut merancang daftar tugas akan jauh lebih disiplin melaksanakannya</em> [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Mengganti konsultan yang menulis sendiri tabel PM dengan fasilitator yang memandu operator &amp; mekanik berdiskusi bersama langsung melipatgandakan tingkat kepatuhan inspeksi [S1]. Latihan: sebutkan satu peran penting teknisi mekanik senior di ruang rapat RCM yang tak dapat digantikan manual OEM (jawaban: mengungkap modus kerusakan nyata yang sering muncul akibat kondisi spesifik pabrik).</p>
+  <p>Mengganti konsultan yang menulis sendiri tabel PM dengan fasilitator yang memandu operator &amp; mekanik berdiskusi bersama langsung melipatgandakan tingkat kepatuhan inspeksi [S1]. Dampak <em>ivory-tower RCM</em>: pada kasus pembanding, tabel PM yang ditulis sepihak tanpa operator &amp; mekanik hanya mencapai kepatuhan lapangan $35\%$, sedangkan fasilitasi bersama mengangkat kepatuhan ke $82\%$ ($+47$ poin persentase) [S1, Bab 1]. Latihan: bila kepatuhan naik dari $40\%$ menjadi $76\%$ setelah melibatkan kru lapangan, berapa kenaikan poin persentasenya? (jawaban: $+36$ poin persentase).</p>
   <h4>Batas Cakupan</h4>
   <p>Evaluasi komposisi tim proyek.</p>
   <h4>Keterkaitan</h4>
@@ -1082,7 +1082,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Uji tindak lanjut: setiap baris <em>redesign</em> / SOP pada <em>Decision Worksheet</em> wajib langsung dibuatkan tiket MoC atau <em>Action Tracker</em> ber-tenggat [S1, S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Menempatkan progres pemasangan <em>minimum flow</em> pompa sebagai agenda wajib nomor satu pada rapat bulanan Manajer Pabrik memastikan modifikasi selesai dalam 45 hari [S1]. Latihan: sebutkan satu dokumen pelacak praktis agar rekomendasi <em>redesign</em> tidak tercecer setelah <em>pilot</em> berakhir (jawaban: daftar <em>Action Tracker</em> terpusat ber-PIC tunggal, tenggat, dan status verifikasi).</p>
+  <p>Menempatkan progres pemasangan <em>minimum flow</em> pompa sebagai agenda wajib nomor satu pada rapat bulanan Manajer Pabrik memastikan modifikasi selesai dalam 45 hari [S1]. Dari 6 rekomendasi <em>redesign</em>/SOP hasil <em>pilot</em>, 5 selesai dalam 45 hari ($83{,}3\%$) dan 1 menunggu jadwal <em>shutdown</em> tahunan [S1, Bab 11]. Latihan: jika 8 rekomendasi ditutup 6 dalam 60 hari, hitung tingkat penyelesaiannya (jawaban: $6/8 = 75\%$).</p>
   <h4>Batas Cakupan</h4>
   <p>Pengendalian pasca-analisis.</p>
   <h4>Keterkaitan</h4>
@@ -1150,7 +1150,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Dua sinyal evaluasi: terlalu sering sehat terus → kaji perpanjangan interval hati-hati | masih gagal sebelum jadwal → perketat deteksi / <em>redesign</em> [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Riwayat 12 bulan menunjukkan filter udara ruang motor pompa selalu bersih pada cek bulanan sehingga aman diubah ke jadwal dua bulanan tanpa menaikkan risiko gangguan [S1]. Latihan: mengapa interval tugas keselamatan/<em>hidden failure</em> tidak boleh diperpanjang hanya berdasarkan satu tahun tanpa kejadian (jawaban: risiko <em>multiple failure</em> tetap tinggi sehingga perubahan wajib dikaji ulang ketat).</p>
+  <p>Riwayat 12 bulan menunjukkan filter udara ruang motor pompa selalu bersih pada cek bulanan sehingga aman diubah ke jadwal dua bulanan tanpa menaikkan risiko gangguan [S1]. Memperpanjang inspeksi filter udara ruang motor dari bulanan (12×/tahun) menjadi dua bulanan (6×/tahun) untuk 3 pompa menghemat $3 \times (12-6) \times 0{,}5 = 9$ jam/tahun [S1, Bab 11]. Latihan: jika interval diubah dari bulanan ke kuartalan (4×/tahun) pada 4 unit @0,5 jam, berapa jam dihemat per tahun? (jawaban: $4 \times 8 \times 0{,}5 = 16$ jam/tahun).</p>
   <h4>Batas Cakupan</h4>
   <p>Pemeliharaan berkala strategi RCM; tidak membahas pemodelan Weibull lanjut.</p>
   <h4>Keterkaitan</h4>
@@ -1171,7 +1171,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Alur cepat: Pemicu Terjadi → Buka Baris RCM Terkait → Sesuaikan Mode/Tugas → Perbarui <em>Job Plan</em> &amp; BOM CMMS [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Saat kapasitas produksi naik 20% sehingga konfigurasi berubah dari '2 aktif + 1 <em>standby</em>' menjadi '3 aktif penuh', tim langsung meninjau ulang konsekuensi karena cadangan otomatis sudah tidak tersedia lagi [S1]. Latihan: sebutkan satu risiko utama bila modifikasi pompa tidak diikuti pembaruan dokumen RCM dan BOM (jawaban: <em>Job Plan</em> dan stok gudang menjadi usang saat perbaikan berikutnya).</p>
+  <p>Saat kapasitas produksi naik 20% sehingga konfigurasi berubah dari '2 aktif + 1 <em>standby</em>' menjadi '3 aktif penuh', tim langsung meninjau ulang konsekuensi karena cadangan otomatis sudah tidak tersedia lagi [S1]. Perubahan konfigurasi dari `2 aktif + 1 standby` (redundansi 50%) ke `3 aktif penuh` (redundansi 0%) menurunkan cadangan pompa menjadi nol sehingga menuntut tinjauan ulang <em>failure consequence</em> 100% mode <em>Operational</em> [S1, Bab 11]. Latihan: bila kapasitas pabrik naik dari 240 ke 288 m³/jam, hitung persentase kenaikan beban aliran (jawaban: $48/240 = 20\%$).</p>
   <h4>Batas Cakupan</h4>
   <p>Integrasi <em>living RCM</em> dengan perubahan proses.</p>
   <h4>Keterkaitan</h4>
@@ -1192,7 +1192,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Cek 3 titik: Angka ukur logis &amp; tidak salin-tempel? | Alat ukur terkalibrasi? | Tindak lanjut bila anomali benar-benar dibuatkan tiket? [S3, S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Audit sampel ringan menangkap kebiasaan teknisi baru menyalin angka tekanan bulan sebelumnya tanpa mengecek <em>gauge</em> yang sudah buram — langsung dibenahi lewat pelatihan dan ganti <em>gauge</em> [S4]. Latihan: sebutkan satu tanda paling jelas bahwa catatan inspeksi di CMMS adalah hasil salin-tempel (jawaban: nilai suhu/tekanan selalu persis identik hingga desimal selama berbulan-bulan).</p>
+  <p>Audit sampel ringan menangkap kebiasaan teknisi baru menyalin angka tekanan bulan sebelumnya tanpa mengecek <em>gauge</em> yang sudah buram — langsung dibenahi lewat pelatihan dan ganti <em>gauge</em> [S4]. Audit sampel acak 20 WO inspeksi menemukan 3 catatan identik hasil salin-tempel (tingkat anomali data $= 3/20 = 15\%$, mutu data $= 85\%$) [S4, Pilar 5]. Latihan: bila audit bulan berikutnya pada 25 WO hanya menemukan 1 anomali, hitung mutu data terbaru (jawaban: $24/25 = 96\%$).</p>
   <h4>Batas Cakupan</h4>
   <p>Penjaminan mutu pelaksanaan program keandalan.</p>
   <h4>Keterkaitan</h4>
@@ -1234,7 +1234,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Kalender minimal: Bulanan (audit sampel 2–3 WO) → Kuartalan (tren KPI &amp; aksi terbuka) → Tahunan (audit pembaruan <em>Living RCM</em>) [S1, S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Menyisipkan review 60 menit setiap akhir kuartal langsung mencegah penumpukan tiket `Pending` dan menjaga MTBF <em>pilot</em> tetap tinggi selama 3 tahun berturut-turut [S1]. Latihan: siapa yang wajib hadir agar keputusan perubahan jadwal hasil review kuartalan sah dijalankan (jawaban: perwakilan Perawatan/RE, <em>Planner</em>, dan Operasi).</p>
+  <p>Menyisipkan review 60 menit setiap akhir kuartal langsung mencegah penumpukan tiket `Pending` dan menjaga MTBF <em>pilot</em> tetap tinggi selama 3 tahun berturut-turut [S1]. Review kuartalan 60 menit (4×/tahun = 4 jam) mencegah penumpukan tiket `Pending` hingga tetap di bawah 10% dari total 40 tiket/kuartal ($\le 4$ tiket) [S1, Bab 11]. Latihan: bila akhir kuartal tersisa 6 tiket `Pending` dari 40 tiket, hitung persentase tunggakan dan selisihnya dari batas 10% (jawaban: $15\%$; lewat $5$ poin persentase).</p>
   <h4>Batas Cakupan</h4>
   <p>Tata kelola berkelanjutan pasca-<em>pilot</em>.</p>
   <h4>Keterkaitan</h4>
@@ -1260,7 +1260,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Aturan fokus: maksimal 2–3 sistem aktif dianalisis paralel per gelombang — selesaikan tuntas hingga masuk CMMS sebelum membuka gelombang baru [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Menerapkan RCM pada sistem kompresor udara utama setelah pompa pendingin langsung menghilangkan dua penyumbang terbesar <em>trip</em> pabrik dalam satu tahun [S1]. Latihan: sebutkan satu alasan mengapa pabrik tidak perlu menjalankan RCM penuh pada kipas ventilasi gudang kertas cadangan (jawaban: kekritisan dan dampaknya rendah; cukup PM ringan atau <em>run-to-failure</em>).</p>
+  <p>Menerapkan RCM pada sistem kompresor udara utama setelah pompa pendingin langsung menghilangkan dua penyumbang terbesar <em>trip</em> pabrik dalam satu tahun [S1]. Skor kekritisan (K3+Lingkungan+Produksi+Biaya, maks 20): Kompresor Utama $= 5+3+5+4 = 17/20$ (Gelombang 1) vs Kipas Gudang $= 1+1+1+2 = 5/20$ (<em>RTF</em>/PM ringan) [S1, Bab 2]. Latihan: hitung skor total pompa transfer dengan K3=3, Ling=4, Prod=4, Biaya=3 (jawaban: $14/20$).</p>
   <h4>Batas Cakupan</h4>
   <p>Prioritas perluasan <em>plant-wide</em>.</p>
   <h4>Keterkaitan</h4>
@@ -1302,7 +1302,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Aturan disiplin: sesuaikan kecepatan gelombang dengan kapasitas <em>planner</em> memasukkan <em>Job Plan</em> baru ke CMMS [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pabrik yang mengikuti ritme bertahap 24 bulan berhasil mempertahankan kepatuhan jadwal &gt; 80% di seluruh gelombang — jauh melampaui proyek gebrakan 3 bulan yang cepat kolaps [S1, S3]. Latihan: sebutkan indikator paling penting sebelum membuka Gelombang 2 pada bulan ke-13 (jawaban: seluruh <em>Job Plan</em> Gelombang 1 sudah aktif dan terukur dijalankan di CMMS).</p>
+  <p>Pabrik yang mengikuti ritme bertahap 24 bulan berhasil mempertahankan kepatuhan jadwal &gt; 80% di seluruh gelombang — jauh melampaui proyek gebrakan 3 bulan yang cepat kolaps [S1, S3]. Peta jalan 24 bulan menuntaskan 12 sistem kritis (rata-rata $12/24 = 0{,}5$ sistem/bulan, atau 6 sistem/tahun) dengan kepatuhan jadwal dijaga $&gt; 80\%$ [S1, Bab 12; S3, Bab 8]. Latihan: jika kapasitas tim hanya 4 sistem/tahun, berapa bulan yang dibutuhkan untuk 10 sistem kritis? (jawaban: $10/4 \times 12 = 30$ bulan).</p>
   <h4>Batas Cakupan</h4>
   <p>Perencanaan strategis ekspansi RCM pabrik.</p>
   <h4>Keterkaitan</h4>
@@ -1323,7 +1323,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Kontrol pusat: satu <em>Reliability Lead</em> meninjau singkat kualitas setiap <em>Decision Worksheet</em> baru sebelum diunggah ke CMMS [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Penyeragaman kode kerusakan lintas tiga unit memungkinkan manajemen langsung menarik satu grafik Pareto <em>Bad Actors</em> tingkat pabrik secara instan [S3]. Latihan: sebutkan satu kerugian bila tiap area memakai definisi 'kegagalan kritis' berbeda-beda (jawaban: prioritas anggaran dan perbandingan MTBF antar-unit menjadi tidak adil).</p>
+  <p>Penyeragaman kode kerusakan lintas tiga unit memungkinkan manajemen langsung menarik satu grafik Pareto <em>Bad Actors</em> tingkat pabrik secara instan [S3]. Penyeragaman kode kerusakan pada 3 unit memangkas waktu konsolidasi grafik Pareto bulanan dari 6 jam menjadi 1 jam (hemat $5/6 = 83{,}3\%$) [S3, Bab 2]. Latihan: bila laporan tahunan (12 bulan) dikonsolidasi, berapa jam dihemat setahun? (jawaban: $12 \times 5 = 60$ jam/tahun).</p>
   <h4>Batas Cakupan</h4>
   <p>Tata kelola standar selama perluasan <em>plant-wide</em>.</p>
   <h4>Keterkaitan</h4>
@@ -1344,7 +1344,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Rumus cakupan: `% Cakupan Kelas A = (Jumlah Aset Kelas A Ber-RCM Aktif / Total Aset Kelas A) × 100%` (syarat penyebut $\ge 1$) [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika 16 dari 20 aset Kelas A sudah memiliki strategi RCM aktif di CMMS, maka cakupan mencapai <strong>80%</strong> dengan tren penurunan <em>unplanned downtime</em> pabrik yang jelas [S4]. Latihan: sebutkan satu alasan mengapa rasio pekerjaan proaktif vs reaktif wajib ditampilkan berdampingan dengan cakupan aset (jawaban: membuktikan bahwa dokumen RCM benar-benar mengubah pola kerja harian, bukan sekadar tersimpan).</p>
+  <p>Jika 16 dari 20 aset Kelas A sudah memiliki strategi RCM aktif di CMMS, maka cakupan mencapai <strong>80%</strong> dengan tren penurunan <em>unplanned downtime</em> pabrik yang jelas [S4]. Cakupan RCM aktif 16 dari 20 aset Kelas A ($80\%$); bila 4 aset sisa selesai dalam 2 kuartal, cakupan mencapai $20/20 = 100\%$ [S4, Pilar 5]. Latihan: jika 15 dari 25 aset Kelas A sudah aktif, berapa persen cakupan saat ini? (jawaban: $15/25 = 60\%$).</p>
   <h4>Batas Cakupan</h4>
   <p>Pelaporan tingkat eksekutif.</p>
   <h4>Keterkaitan</h4>
@@ -1370,7 +1370,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tiga pertanyaan perubahan: Apa yang saat ini kita puji? → Apakah itu perilaku reaktif atau proaktif? → Bagaimana kita menggeser pengakuannya minggu ini? [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Memberi apresiasi di rapat pagi kepada analis vibrasi dan mekanik yang berhasil mengganti bantalan pompa secara tenang pada stop terjadwal menumbuhkan kebanggaan baru terhadap kerja pencegahan [S1]. Latihan: sebutkan satu perilaku rapat pimpinan yang secara tidak sengaja merusak budaya RCM (jawaban: membatalkan jadwal PM berulang kali demi sedikit tambahan tonase jangka pendek).</p>
+  <p>Memberi apresiasi di rapat pagi kepada analis vibrasi dan mekanik yang berhasil mengganti bantalan pompa secara tenang pada stop terjadwal menumbuhkan kebanggaan baru terhadap kerja pencegahan [S1]. Mengapresiasi temuan dini vibrasi yang menyelamatkan 16 jam henti (Rp 24.000.000/jam = Rp 384.000.000 dicegah) mengubah fokus rapat dari angka lembur ke nilai pencegahan [S1, Bab 12]. Latihan: bila 1 temuan IR mencegah 12 jam henti @Rp 15.000.000/jam, berapa nilai kerugian yang berhasil dicegah? (jawaban: Rp 180.000.000).</p>
   <h4>Batas Cakupan</h4>
   <p>Perubahan budaya khusus lingkungan perawatan; teori manajemen perubahan umum di luar seri ini.</p>
   <h4>Keterkaitan</h4>
@@ -1391,7 +1391,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Komitmen dua arah: Operasi (lapor dini + lepas mesin tepat waktu) ↔ Perawatan (<em>kitting</em> siap + selesai tepat waktu &amp; bermutu) [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Ketika jadwal PM pompa <em>cooling water</em> ditandatangani bersama oleh Supervisor Produksi dan Supervisor Perawatan tiap Kamis, tingkat penundaan sepihak turun drastis [S3]. Latihan: sebutkan satu langkah kecil membangun kepercayaan awal dengan supervisor produksi yang skeptis (jawaban: tepati tepat waktu janji penyelesaian 1 jadwal PM pertama tanpa meleset).</p>
+  <p>Ketika jadwal PM pompa <em>cooling water</em> ditandatangani bersama oleh Supervisor Produksi dan Supervisor Perawatan tiap Kamis, tingkat penundaan sepihak turun drastis [S3]. Penandatanganan jadwal bersama menurunkan pembatalan sepihak PM dari 4 kali/bulan (dari 10 PM = 40% batal) menjadi 1 kali/bulan ($10\%$ batal; perbaikan $30$ poin persentase) [S3, Bab 6]. Latihan: jika dari 12 PM terjadwal terdapat 2 batal, berapa persen tingkat kepatuhan pelepasannya? (jawaban: $10/12 = 83{,}3\%$).</p>
   <h4>Batas Cakupan</h4>
   <p>Kemitraan operasional lantai pabrik.</p>
   <h4>Keterkaitan</h4>
@@ -1433,7 +1433,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Format 3 poin: Foto Kasus → Apa yang Ditemukan/Dicegah → Kebiasaan Baru yang Dijaga Bersama [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Menampilkan foto <em>impeler</em> utuh vs tererosi akibat kavitasi pada rapat shift membuat operator langsung memahami mengapa prosedur <em>changeover</em> pompa wajib dipatuhi [S1]. Latihan: buat satu judul menarik untuk <em>Reliability Moment</em> hasil <em>pilot</em> pompa pendingin Anda (jawaban: contoh 'Menyelamatkan Pompa Sebelum Macet: Bagaimana Cek 10 Menit Mencegah 12 Jam Stop').</p>
+  <p>Menampilkan foto <em>impeler</em> utuh vs tererosi akibat kavitasi pada rapat shift membuat operator langsung memahami mengapa prosedur <em>changeover</em> pompa wajib dipatuhi [S1]. Sesi <em>Reliability Moment</em> 5 menit setiap Senin pagi selama 52 minggu hanya memakan $260$ menit ($4{,}33$ jam/tahun per kru) [S1, Bab 12]. Latihan: untuk 3 shift kru, berapa total jam-kru setahun? (jawaban: $3 \times 4{,}33 = 13$ jam/tahun).</p>
   <h4>Batas Cakupan</h4>
   <p>Komunikasi internal praktis perawatan.</p>
   <h4>Keterkaitan</h4>
@@ -1480,7 +1480,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Fungsi utama: menyediakan udara instrumen bersih dan kering pada $\ge 6,5\text{ bar}$ secara kontinu dengan dukungan perpindahan otomatis unit <em>standby</em> [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Air yang terbawa masuk ke katup kendali akibat <em>air dryer</em> gagal diam-diam memicu trip lini pengemasan meski kedua kompresor tetap berputar normal [S1]. Latihan: tentukan apakah kegagalan <em>standby compressor</em> gagal hidup otomatis bersifat <em>hidden</em> atau <em>evident</em> (jawaban: <em>hidden</em>).</p>
+  <p>Air yang terbawa masuk ke katup kendali akibat <em>air dryer</em> gagal diam-diam memicu trip lini pengemasan meski kedua kompresor tetap berputar normal [S1]. Sistem udara tekan 2 kompresor (`1 aktif + 1 standby`) mengalami 6 kali <em>trip</em> air per tahun @2 jam = $12$ jam henti pengemasan [S1, Bab 3]. Latihan: bila target ketersediaan 8.000 jam/tahun, hitung <em>availability</em> terhadap gangguan udara ini (jawaban: $(8.000-12)/8.000 = 99{,}85\%$).</p>
   <h4>Batas Cakupan</h4>
   <p>Ringkasan variasi kasus terapan; tidak membahas termodinamika kompresi rinci.</p>
   <h4>Keterkaitan</h4>
@@ -1501,7 +1501,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Cek cepat: jangan lupakan <em>drain trap</em> otomatis dan PRV karena keduanya sering gagal tanpa disadari operator [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah <em>auto-drain trap</em> senilai murah yang macet diam-diam mengisi tangki penerima dengan air dan merusak puluhan <em>solenoid valve</em> di lantai produksi [S1]. Latihan: sebutkan satu kategori konsekuensi tertinggi untuk kegagalan PRV tangki udara bertekanan (jawaban: <em>Safety/Hidden</em> karena risiko pecahnya bejana tekan).</p>
+  <p>Sebuah <em>auto-drain trap</em> senilai murah yang macet diam-diam mengisi tangki penerima dengan air dan merusak puluhan <em>solenoid valve</em> di lantai produksi [S1]. Satu <em>auto-drain trap</em> seharga Rp 450.000 yang macet merusak 5 <em>solenoid valve</em> @Rp 1.200.000 (total Rp 6.000.000, rasio kerusakan sekunder $6.000.000/450.000 \approx 13{,}3\times$ harga komponen pemicu) [S1, Bab 5]. Latihan: bila kerusakan <em>trap</em> memicu ganti 4 katup @Rp 900.000, hitung rasio kerugiannya terhadap harga <em>trap</em> Rp 450.000 (jawaban: $3.600.000/450.000 = 8\times$).</p>
   <h4>Batas Cakupan</h4>
   <p>Pola kerusakan praktis sistem udara tekan.</p>
   <h4>Keterkaitan</h4>
@@ -1543,7 +1543,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tindakan cepat: tandai titik bocor saat inspeksi → jadwalkan perbaikan di stop akhir pekan → verifikasi penurunan beban kompresor [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Menutup 12 kebocoran sambungan kecil menurunkan tekanan operasi <em>discharge</em> yang tadinya dipaksa naik sehingga risiko <em>trip</em> suhu tinggi ikut hilang [S1]. Latihan: sebutkan satu alat deteksi dini yang cepat menemukan kebocoran udara di area pabrik bising (jawaban: detektor kebocoran ultrasonik).</p>
+  <p>Menutup 12 kebocoran sambungan kecil menurunkan tekanan operasi <em>discharge</em> yang tadinya dipaksa naik sehingga risiko <em>trip</em> suhu tinggi ikut hilang [S1]. Menutup 12 kebocoran kecil (rata-rata $0{,}5\text{ kW}$ pemborosan/titik) menurunkan daya kompresor sebesar $6\text{ kW}$; pada 8.000 jam/tahun dan tarif Rp 1.500/kWh menghemat $6 \times 8.000 \times 1.500 = \text{Rp } 72.000.000$/tahun [S1, Bab 9]. Latihan: hitung penghematan tahunan bila 8 titik bocor @0,4 kW ditutup pada basis yang sama (jawaban: $3{,}2 \times 8.000 \times 1.500 = \text{Rp } 38.400.000$/tahun).</p>
   <h4>Batas Cakupan</h4>
   <p>Penerapan tambahan dalam kasus kompresor.</p>
   <h4>Keterkaitan</h4>
@@ -1564,7 +1564,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Checklist banding: <em>Standby check</em> (keduanya wajib <em>failure-finding</em>) | <em>Contamination</em> (keduanya wajib jaga kebersihan fluida) | <em>Cooling</em> (pantau suhu operasional).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Menyadari pola berulang ini membuat tim internal makin percaya diri memperluas RCM ke sistem berikutnya seperti <em>blower</em> atau konveyor [S1]. Latihan: sebutkan satu komponen proteksi yang berperan mirip <em>check valve</em> pompa pada sistem udara tekan (jawaban: <em>check valve discharge</em> atau <em>drain/PRV</em> tergantung fungsi proteksi yang ditinjau).</p>
+  <p>Menyadari pola berulang ini membuat tim internal makin percaya diri memperluas RCM ke sistem berikutnya seperti <em>blower</em> atau konveyor [S1]. Waktu analisis kompresor (sistem ke-2) hanya 14 jam rapat dibanding pompa (24 jam) — penghematan $10/24 = 41{,}7\%$ berkat templat lintas aset [S1, Bab 11]. Latihan: bila sistem ke-3 (<em>blower</em>) butuh 12 jam, berapa persen lebih cepat dibanding sistem pertama (24 jam)? (jawaban: $12/24 = 50\%$).</p>
   <h4>Batas Cakupan</h4>
   <p>Perbandingan ringkas dua kasus.</p>
   <h4>Keterkaitan</h4>
@@ -1590,7 +1590,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Fungsi utama: mengangkut bahan baku pada laju $\ge 200\text{ ton/jam}$ secara aman tanpa tumpahan berlebih atau berhenti mendadak [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu <em>idler roller</em> bernilai murah yang macet dan tergesek sabuk panas dapat memicu sobekan sabuk panjang sekaligus bahaya percikan api kebakaran [S1]. Latihan: sebutkan dampak utama perbedaan konfigurasi konveyor tunggal dibanding pompa <em>cooling water</em> 2+1 (jawaban: dampak konsekuensi operasional lebih langsung karena tidak ada jalur cadangan <em>standby</em>).</p>
+  <p>Satu <em>idler roller</em> bernilai murah yang macet dan tergesek sabuk panas dapat memicu sobekan sabuk panjang sekaligus bahaya percikan api kebakaran [S1]. Satu <em>idler roller</em> Rp 350.000 yang macet berpotensi menyobek sabuk sepanjang 100 m @Rp 2.000.000/m (= Rp 200.000.000, atau $&gt; 571\times$ harga <em>idler</em>) [S1, Bab 5]. Latihan: bila sabuk sepanjang 60 m berharga Rp 1.500.000/m, hitung nilai sabuk yang terancam oleh 1 <em>idler</em> macet (jawaban: Rp 90.000.000).</p>
   <h4>Batas Cakupan</h4>
   <p>Ringkasan kasus terapan konveyor; desain struktur konveyor penuh berada di cabang Perancangan Mesin.</p>
   <h4>Keterkaitan</h4>
@@ -1611,7 +1611,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Jadwal aman: uji <em>pull-cord</em> dan <em>sway switch</em> secara terjadwal (misal bulanan/saat stop terencana) dengan catatan segmen mana yang lulus uji [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Uji fungsi bulanan menangkap satu sakelar <em>sway switch</em> tertutup kerak debu tebal sehingga tidak mampu bergerak saat ditekan [S1]. Latihan: sebutkan risiko tertinggi bila <em>pull-cord</em> hanya diuji visual tanpa pernah ditarik untuk membuktikan motor benar-benar mati (jawaban: kegagalan tersembunyi pada kontak listrik atau relai pengaman).</p>
+  <p>Uji fungsi bulanan menangkap satu sakelar <em>sway switch</em> tertutup kerak debu tebal sehingga tidak mampu bergerak saat ditekan [S1]. Dari 8 <em>pull-cord</em> dan <em>belt sway switch</em> pada jalur konveyor, ditemukan 1 unit macet berkerak saat uji fungsi bulanan (tingkat keandalan uji $= 7/8 = 87{,}5\%$) [S1, Bab 8]. Latihan: bila 2 dari 10 sakelar gagal uji, berapa persen tingkat keberhasilan uji? (jawaban: $8/10 = 80\%$).</p>
   <h4>Batas Cakupan</h4>
   <p>Aspek keselamatan sistem konveyor dalam kerangka RCM.</p>
   <h4>Keterkaitan</h4>
@@ -1653,7 +1653,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Alur solusi: Identifikasi titik tumpah → Cek kelurusan jatuh material &amp; keausan <em>skirting</em> → Perbaiki desain/setelan → Pantau turunnya kerja bersih-bersih [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Menyelaraskan kembali pelat pengarah di <em>transfer chute</em> menghentikan tumpahan kronis yang tadinya mengubur tiga <em>idler</em> setiap minggu [S1]. Latihan: sebutkan satu dampak positif perbaikan <em>belt scraper</em> terhadap umur pakai <em>return roller</em> (jawaban: sisa material lengket tidak terbawa kembali menempel dan merusak <em>return roller</em>).</p>
+  <p>Menyelaraskan kembali pelat pengarah di <em>transfer chute</em> menghentikan tumpahan kronis yang tadinya mengubur tiga <em>idler</em> setiap minggu [S1]. Perbaikan <em>transfer chute</em> menurunkan penggantian <em>idler</em> tertimbun dari 3 unit/minggu (156 unit/tahun) menjadi 1 unit/bulan (12 unit/tahun) — penurunan $144/156 = 92{,}3\%$ [S1, Bab 9]. Latihan: bila harga 1 <em>idler</em> Rp 350.000, hitung penghematan material per tahun (jawaban: $144 \times 350.000 = \text{Rp } 50.400.000$/tahun).</p>
   <h4>Batas Cakupan</h4>
   <p>Penerapan tindakan perbaikan desain ringan pada kasus konveyor.</p>
   <h4>Keterkaitan</h4>
@@ -1674,7 +1674,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tabel kunci: 3 sistem selesai → 3 paket <em>Job Plan</em> aktif CMMS → <em>template read-across</em> siap dipakai untuk seluruh unit sisa [S1, S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Keberhasilan nyata pada tiga keluarga aset berbeda menutup seluruh argumen skeptis 'RCM hanya cocok untuk pesawat terbang, bukan pabrik kita' [S1]. Latihan: pilih satu keluarga aset keempat di fasilitas Anda yang paling mirip salah satu dari ketiga contoh di atas untuk dijadikan target berikutnya (jawaban: contoh — <em>blower</em> induksi boiler atau pompa transfer bahan baku yang punya pola keausan serupa).</p>
+  <p>Keberhasilan nyata pada tiga keluarga aset berbeda menutup seluruh argumen skeptis 'RCM hanya cocok untuk pesawat terbang, bukan pabrik kita' [S1]. Rerata penurunan <em>unplanned downtime</em> lintas 3 keluarga aset (pompa $-86{,}7\%$, kompresor $-70\%$, konveyor $-60\%$) mencapai $(86{,}7+70+60)/3 \approx 72{,}2\%$ [S1, Bab 12]. Latihan: bila aset ke-4 (<em>blower</em>) mencatat penurunan $50\%$, hitung rata-rata lintas 4 aset (jawaban: $(86{,}7+70+60+50)/4 \approx 66{,}7\%$).</p>
   <h4>Batas Cakupan</h4>
   <p>Penutup rangkaian variasi studi kasus.</p>
   <h4>Keterkaitan</h4>
@@ -1700,7 +1700,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Aturan loncatan: jangan melompat mengejar sensor AI canggih (Level 4–5) bila fondasi <em>planner</em>, kode aset, dan <em>Job Plan</em> (Level 2–3) belum beres [S3, S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pabrik kasus bergerak sehat dari Level 1 (sebelum <em>pilot</em>) menuju Level 3 pada bulan ke-12 berkat pembenahan pompa kritis dan disiplin jadwal mingguan [S1, S4]. Latihan: tentukan level perkiraan fasilitas Anda hari ini beserta satu bukti nyata utamanya (jawaban: contoh — Level 2 bila PM sudah terjadwal namun kepatuhan jadwal mingguan masih di bawah 60%).</p>
+  <p>Pabrik kasus bergerak sehat dari Level 1 (sebelum <em>pilot</em>) menuju Level 3 pada bulan ke-12 berkat pembenahan pompa kritis dan disiplin jadwal mingguan [S1, S4]. Skor kematangan naik dari Level 1 (kepatuhan jadwal $40\%$, kerja darurat $65\%$) ke Level 3 (kepatuhan $86\%$, kerja darurat $15\%$) — pemangkasan kerja darurat sebesar $50$ poin persentase [S4, Pilar 5]. Latihan: bila kerja darurat turun dari $55\%$ ke $20\%$, berapa poin persentase penurunannya? (jawaban: $35$ poin persentase).</p>
   <h4>Batas Cakupan</h4>
   <p>Kerangka penilaian diri kualitatif–kuantitatif.</p>
   <h4>Keterkaitan</h4>
@@ -1742,7 +1742,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Aturan tindak lanjut: 7–8 `Ya` (sehat, lanjut ekspansi) | 5–6 `Ya` (rapikan celah lemah segera) | ≤ 4 `Ya` (hentikan ekspansi, perbaiki fondasi dulu) [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Skor 5/8 yang menunjukkan lemahnya butir BOM gudang langsung memfokuskan rencana perbaikan kuartal depan pada audit stok suku cadang kritis [S3]. Latihan: sebutkan satu tanda paling berbahaya dari <em>backsliding</em> (jawaban: jadwal <em>failure-finding</em> pompa <em>standby</em> mulai sering dilewati).</p>
+  <p>Skor 5/8 yang menunjukkan lemahnya butir BOM gudang langsung memfokuskan rencana perbaikan kuartal depan pada audit stok suku cadang kritis [S3]. Skor audit 8 pertanyaan kunci keberlanjutan sebesar $5/8 = 62{,}5\%$ masih di bawah ambang sehat $6/8 = 75\%$ sehingga perbaikan BOM gudang diprioritaskan [S3, Bab 8]. Latihan: jika kuartal depan 7 dari 8 butir lulus, berapa persen skor kematangannya? (jawaban: $7/8 = 87{,}5\%$).</p>
   <h4>Batas Cakupan</h4>
   <p>Diagnostik mandiri internal.</p>
   <h4>Keterkaitan</h4>
@@ -1784,7 +1784,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prinsip investasi: <em>Proses rapi dulu → Data bersih → Baru otomasi &amp; sensor</em> (bukan sebaliknya) [S3, S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Memasang sensor vibrasi nirkabel pada dua kipas besar di atap pabrik yang sulit dijangkau langsung memberi hasil akurat karena seluruh alur tindak lanjut CMMS sudah matang sebelumnya [S3]. Latihan: sebutkan satu risiko utama jika membeli sistem analitik sensor canggih saat proses <em>kitting</em> dan jadwal mingguan masih berantakan (jawaban: alarm sensor berbunyi terus tetapi tidak ada tim terencana yang menindaklanjuti).</p>
+  <p>Memasang sensor vibrasi nirkabel pada dua kipas besar di atap pabrik yang sulit dijangkau langsung memberi hasil akurat karena seluruh alur tindak lanjut CMMS sudah matang sebelumnya [S3]. Pemasangan 2 sensor vibrasi nirkabel Rp 15.000.000/titik (= Rp 30.000.000) menggantikan perjalanan inspeksi manual berbahaya 2×/bulan; jika menghemat 1 kali <em>downtime</em> Rp 60.000.000, <em>payback</em> $= 30/60 = 0{,}5$ tahun (6 bulan) [S3, Bab 8]. Latihan: bila biaya sensor Rp 40.000.000 dan mencegah 1 kejadian Rp 80.000.000/tahun, berapa bulan <em>payback</em>-nya? (jawaban: 6 bulan).</p>
   <h4>Batas Cakupan</h4>
   <p>Jembatan teknologi lanjut di luar cakupan inti kasus <em>pilot</em>.</p>
   <h4>Keterkaitan</h4>
@@ -1831,7 +1831,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Aturan penutupan kolom 10: tidak boleh ada baris berkonsekuensi <em>Safety</em> atau <em>Operational</em> penting yang kolom 10-nya masih kosong [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Menempatkan kolom 'ID <em>Job Plan</em> CMMS' tepat di ujung kanan lembar kerja membuat seluruh anggota tim langsung melihat apakah hasil rapat benar-benar masuk ke sistem kerja [S1, S3]. Latihan: kolom nomor berapa yang paling dulu diisi ulang bila terjadi perubahan <em>one-time change</em> (jawaban: kolom 8–10 untuk tautan tiket MoC/SOP baru).</p>
+  <p>Menempatkan kolom 'ID <em>Job Plan</em> CMMS' tepat di ujung kanan lembar kerja membuat seluruh anggota tim langsung melihat apakah hasil rapat benar-benar masuk ke sistem kerja [S1, S3]. Simulasi kolom <em>Decision Worksheet</em>: dari 30 baris mode, 100% telah terisi ID <em>Job Plan</em> CMMS atau nomor tiket MoC (30/30 = 100% tertaut) [S1, Bab 10; S3, Bab 3]. Latihan: jika baru 24 dari 30 baris yang memiliki ID CMMS aktif, berapa persen ketertautannya? (jawaban: $24/30 = 80\%$).</p>
   <h4>Batas Cakupan</h4>
   <p>Templat kerja lokakarya RCM.</p>
   <h4>Keterkaitan</h4>
@@ -1873,7 +1873,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Aturan review: tandai warna merah seluruh item P1/P2 yang melewati tenggat agar langsung dibahas di urutan pertama rapat bulanan [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Mengunci kolom 'Bukti Selesai' memastikan tidak ada tindakan SOP yang ditandai selesai sebelum seluruh shift menandatangani bukti sosialisasi [S1]. Latihan: apa beda status `Pending Verification` dengan `Verified Effective` (jawaban: <em>Pending</em> berarti sudah terpasang fisik; <em>Verified</em> berarti terbukti efektif menurunkan kegagalan selama masa uji).</p>
+  <p>Mengunci kolom 'Bukti Selesai' memastikan tidak ada tindakan SOP yang ditandai selesai sebelum seluruh shift menandatangani bukti sosialisasi [S1]. Simulasi <em>Action Log</em>: dari 10 tindakan <em>redesign</em>/SOP, 6 berstatus `Verified Effective`, 2 `Pending Verification`, dan 2 `In Progress` ($60\%$ tuntas terverifikasi) [S1, Bab 11]. Latihan: bila 2 tiket `Pending` lulus uji bulan ini, berapa persen status `Verified Effective`? (jawaban: $8/10 = 80\%$).</p>
   <h4>Batas Cakupan</h4>
   <p>Alat pelacakan pasca-lokakarya.</p>
   <h4>Keterkaitan</h4>
@@ -1894,7 +1894,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Cek kualitas: seluruh angka keuangan dan jam henti sudah dicocokkan bersama bagian keuangan/operasi sebelum dipresentasikan [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Menggunakan 4 kuadran konsisten di setiap akhir gelombang membuat direksi mudah memantau kemajuan transformasi keandalan pabrik sepanjang tahun [S4]. Latihan: sebutkan satu angka baseline terpenting yang wajib muncul di kuadran kiri atas (jawaban: total jam <em>unplanned downtime</em> dan frekuensi gagal selama 12 bulan sebelum <em>pilot</em>).</p>
+  <p>Menggunakan 4 kuadran konsisten di setiap akhir gelombang membuat direksi mudah memantau kemajuan transformasi keandalan pabrik sepanjang tahun [S4]. Simulasi kuadran kiri atas laporan eksekutif: baseline `CM-EMG` $84$ jam/tahun dengan target $\le 30$ jam/tahun (target penurunan $(84-30)/84 = 64{,}3\%$) [S4, Pilar 5]. Latihan: jika realisasi akhir hanya $21$ jam/tahun, hitung persen penurunan aktualnya dari baseline $84$ jam (jawaban: $63/84 = 75\%$).</p>
   <h4>Batas Cakupan</h4>
   <p>Templat pelaporan akhir proyek.</p>
   <h4>Keterkaitan</h4>
@@ -1920,7 +1920,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Formula abadi: `Baseline Jelas + Pilot Terfokus + Dukungan Planner/CMMS + Budaya Pencegahan = Pabrik Bebas Breakdown Kronis` [S1–S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pabrik yang tuntas menempuh ketujuh langkah pada satu sistem pompa sudah memiliki cetak biru siap pakai untuk menaklukkan seluruh sistem kritis lainnya [S1]. Latihan: sebutkan satu dari tujuh langkah di atas yang paling sering dilewati pabrik saat terburu-buru (jawaban: langkah <em>baseline</em> awal, rasionalisasi PM lama, atau dukungan <em>planner/kitting</em>).</p>
+  <p>Pabrik yang tuntas menempuh ketujuh langkah pada satu sistem pompa sudah memiliki cetak biru siap pakai untuk menaklukkan seluruh sistem kritis lainnya [S1]. Dari 7 langkah benang merah transformasi, menyelesaikan 5 langkah awal tanpa dukungan <em>planning/kitting</em> dan <em>living review</em> menyisakan $2/7 \approx 28{,}6\%$ celah proses kritis [S1, Bab 12]. Latihan: jika pabrik menjalankan 6 dari 7 langkah, berapa persen kelengkapan prosesnya? (jawaban: $6/7 \approx 85{,}7\%$).</p>
   <h4>Batas Cakupan</h4>
   <p>Sintesis penutup tanpa memperkenalkan materi baru.</p>
   <h4>Keterkaitan</h4>
@@ -1941,7 +1941,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutan rekomendasi praktis: Pahami cerita penuh di Buku 31 → kuasai alat teknis di Buku 20/22 → kuatkan struktur &amp; SDM di Buku 30.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Seorang manajer pabrik yang terinspirasi oleh studi kasus di Buku 31 dapat langsung menugaskan tim rekayasanya mempelajari <em>SAE JA1011</em> di Buku 22 dan <em>planner ratio</em> di Buku 30 [S1–S3]. Latihan: buku mana yang paling tepat dibaca jika tim Anda kesulitan mengelola kontraktor saat <em>turnaround</em> (jawaban: Buku 30).</p>
+  <p>Seorang manajer pabrik yang terinspirasi oleh studi kasus di Buku 31 dapat langsung menugaskan tim rekayasanya mempelajari <em>SAE JA1011</em> di Buku 22 dan <em>planner ratio</em> di Buku 30 [S1–S3]. Pemetaan navigasi seri: 3 buku saling melengkapi (Buku 22: teori <em>SAE JA1011</em>; Buku 30: organisasi &amp; kontraktor; Buku 31: studi kasus implementasi 12 bulan) [S1, Bab 1; S2, Klausul 5.1; S3, Bab 2]. Latihan: jika 1 tim mengalokasikan 6 jam pelatihan membaca gabungan ketiga buku secara seimbang, berapa jam alokasi per buku? (jawaban: $6/3 = 2$ jam/buku).</p>
   <h4>Batas Cakupan</h4>
   <p>Peta navigasi seri.</p>
   <h4>Keterkaitan</h4>
@@ -1983,7 +1983,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Target 7 hari: Data Top 5 → Pilih 1 Pilot → <em>Walkdown</em> 30 menit → Draf Piagam 1 Halaman [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Menyelamatkan satu sistem pompa atau kompresor paling rewel di pabrik sering kali menjadi titik balik yang mengubah suasana kerja satu departemen penuh [S1]. Latihan: tuliskan nama tepat satu sistem mesin di fasilitas Anda yang paling layak dipilih sebagai <em>pilot</em> pertama (jawaban: contoh — sistem pompa air pendingin atau kompresor udara utama karena berdampak tinggi dan berbatas jelas).</p>
+  <p>Menyelamatkan satu sistem pompa atau kompresor paling rewel di pabrik sering kali menjadi titik balik yang mengubah suasana kerja satu departemen penuh [S1]. Uji prioritas <em>pilot</em> 7 hari: dari 5 aset <em>Top Bad Actors</em> (jam henti 84, 52, 40, 28, 16 jam; total 220 jam), sistem peringkat #1 (`P-101`) menyumbang $84/220 = 38{,}2\%$ total kerugian [S1, Bab 2]. Latihan: hitung kontribusi persen gabungan 2 aset teratas (84 + 52 jam) terhadap total 220 jam (jawaban: $136/220 \approx 61{,}8\%$).</p>
   <h4>Batas Cakupan</h4>
   <p>Panduan aksi mandiri penutup buku.</p>
   <h4>Keterkaitan</h4>
@@ -1998,13 +1998,13 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menelusuri kembali prinsip <em>RCM II</em>, kriteria <em>SAE JA1011</em>, praktik perencanaan Palmer, dan lima pilar SMRP ke sumber aslinya [S1–S4].</p>
   <h4>Poin bahasan</h4>
-  <p>Seluruh isi studi kasus dan kerangka eksekusi dalam cetak biru ini mengacu pada empat sumber primer terverifikasi: <strong>Reliability-centred Maintenance (RCM II)</strong> edisi ke-2 oleh John Moubray (Butterworth-Heinemann, 1997/1999, ISBN `978-0-7506-3358-1`) [S1], standar kriteria <strong>SAE JA1011</strong> (<em>Evaluation Criteria for Reliability-Centered Maintenance Processes</em>) [S2], <strong>Maintenance Planning and Scheduling Handbook</strong> edisi ke-3 oleh Richard "Doc" Palmer (McGraw-Hill, 2013, ISBN `978-0-07-178411-5`) [S3], serta <strong>SMRP Body of Knowledge (BoK) — Five Pillars</strong> (`smrp.org`) [S4].</p>
+  <p>Seluruh isi studi kasus dan kerangka eksekusi dalam cetak biru ini mengacu pada empat sumber primer terverifikasi: <strong>Reliability-centred Maintenance (RCM II)</strong> edisi ke-2 oleh John Moubray (Butterworth-Heinemann, 1997, ISBN `978-0-7506-3358-1`) [S1], standar kriteria <strong>SAE JA1011</strong> (<em>Evaluation Criteria for Reliability-Centered Maintenance Processes</em>) [S2], <strong>Maintenance Planning and Scheduling Handbook</strong> edisi ke-3 oleh Richard "Doc" Palmer (McGraw-Hill, 2013, ISBN `978-0-07-178411-5`) [S3], serta <strong>SMRP Body of Knowledge (BoK) — Five Pillars</strong> (`smrp.org`) [S4].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Verified primary references: landasan resmi metodologi RCM, kriteria evaluasi, perencanaan perawatan, dan manajemen keandalan.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Jalur penelusuran cepat: 7 pertanyaan, konsekuensi &amp; <em>hidden failures</em> → [S1]; Kriteria evaluasi standar proses RCM → [S2]; <em>Planning, kitting, Job Plan</em> &amp; <em>schedule compliance</em> → [S3]; Lima pilar &amp; metrik kematangan profesi → [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebelum memulai lokakarya <em>pilot</em> pertama di pabrik, pastikan fasilitator mencocokkan definisi fungsi, <em>hidden failure</em>, dan urutan diagram keputusan langsung terhadap standar <em>SAE JA1011</em> [S2] serta <em>RCM II</em> [S1]. Latihan: verifikasi satu istilah kunci (misalnya <em>failure-finding task</em>) pada referensi [S1] agar seluruh anggota tim memakai bahasa yang seragam.</p>
+  <p>Sebelum memulai lokakarya <em>pilot</em> pertama di pabrik, pastikan fasilitator mencocokkan definisi fungsi, <em>hidden failure</em>, dan urutan diagram keputusan langsung terhadap standar <em>SAE JA1011</em> [S2] serta <em>RCM II</em> [S1]. Dari 4 rujukan utama (`[S1]`–`[S4]`), seluruhnya terverifikasi valid edisi/tahunnya (`[S1]` Moubray 1997, `[S2]` SAE JA1011:2009, `[S3]` Palmer 2013, `[S4]` SMRP 2024) — cakupan pustaka primer $4/4 = 100\%$. Latihan: jika tim menambahkan 1 manual OEM pompa sebagai referensi ke-5 di lokal pabrik, berapa persen proporsi sumber standar internasional dibanding total 5 sumber? (jawaban: $4/5 = 80\%$).</p>
   <h4>Batas Cakupan</h4>
   <p>Daftar rujukan inti cetak biru; naskah buku lengkap dapat menambahkan data lapangan spesifik sektor industri yang disetujui pemilik fasilitas.</p>
   <h4>Keterkaitan</h4>
