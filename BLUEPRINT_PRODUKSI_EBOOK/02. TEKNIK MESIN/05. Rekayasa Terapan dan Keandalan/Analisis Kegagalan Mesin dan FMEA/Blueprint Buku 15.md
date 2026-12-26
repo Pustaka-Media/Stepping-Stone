@@ -568,7 +568,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Centang kelima poin sebelum menutup kotak pengiriman dan foto isi kotak sebelum disegel.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Laboratorium sering menolak atau memberi catatan keterbatasan besar pada laporan ketika menerima spesimen tanpa label arah maupun data jam operasi. Latihan: Jika <code>1</code> dari <code>5</code> syarat terpenuhi hanya <code>80%</code>, syarat mana yang paling fatal bila dilanggar? Jawaban: Kerusakan fisik/karat pada permukaan patah karena bukti tidak dapat dipulihkan.</p>
+  <p>Laboratorium sering menolak atau memberi catatan keterbatasan besar pada laporan ketika menerima spesimen tanpa label arah maupun data jam operasi. Latihan: Jika <code>4</code> dari <code>5</code> butir checklist terpenuhi (<code>80%</code>), syarat mana yang paling fatal bila dilanggar? Jawaban: Kerusakan fisik/karat pada permukaan patah karena bukti tidak dapat dipulihkan.</p>
   <h4>Batas Cakupan</h4>
   <p>Berlaku untuk seluruh komponen logam mesin umum.</p>
   <h4>Keterkaitan</h4>
@@ -1292,7 +1292,7 @@
     <li>Gunakan perbandingan segitiga sebangun untuk melihat besar kesalahan persen.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Rumus rasio ukuran tampak: $L_{\text{tampak}}/L_{\text{asli}} = d_o / d_s$.</p>
+  <p>Rumus rasio ukuran tampak: $L_{\text{tampak}}/L_{\text{asli}} = d_s / d_o$.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah prosedur: (1) catat jarak lensa ke bidang patah ($d_o$), (2) catat jarak lensa ke penggaris ($d_s$), (3) hitung rasio $d_s/d_o$, dan (4) evaluasi galat persentasenya.</p>
   <h4>Contoh &amp; latihan</h4>
