@@ -701,7 +701,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>1) Simpan file arsip EXR dalam ACES2065-1 (AP0). 2) Lakukan keying dan blending VFX pada ACEScg (AP1 linear). 3) Lakukan color grading pada ACEScct agar respon lift-gamma-gain terasa akrab bagi colorist.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada ACEScc, nilai linear AP1 sebesar lin_AP1 = 0,18 diubah menjadi ACEScc = (log_2(2^(-16) + 0,18 dikali 0,5) + 9,72) / 17,52 = (-3,473 + 9,72) / 17,52 = 0,3565; sedangkan putih 1,0 menjadi (-1,0 + 9,72) / 17,52 = 0,4977 (SMPTE ST 2065-1, 2021). Latihan: Hitung nilai ACEScc untuk piksel dengan lin_AP1 = 0,50 menggunakan rumus logaritmik yang sama.</p>
+<p>Pada ACEScc (untuk nilai lin_AP1 >= 2^(-15) berlaku ACEScc = (log_2(lin_AP1) + 9,72) / 17,52, sedangkan cabang log_2(2^(-16) + lin_AP1 dikali 0,5) hanya berlaku untuk 0 < lin_AP1 < 2^(-15)), nilai linear AP1 sebesar lin_AP1 = 0,18 diubah menjadi ACEScc = (log_2(0,18) + 9,72) / 17,52 = (-2,4739 + 9,72) / 17,52 = 0,4136; sedangkan putih 1,0 menjadi (0 + 9,72) / 17,52 = 0,5548 (SMPTE ST 2065-1, 2021). Latihan: Hitung nilai ACEScc untuk piksel dengan lin_AP1 = 0,50 menggunakan rumus logaritmik yang sama.</p>
 <h4>Batas Cakupan</h4>
 <p>Mengacu pada standar SMPTE ST 2065-1:2021; fitur tambahan ACES 2.0 dibahas secara konseptual tanpa kode transformasi CTL lengkap.</p>
 <h4>Keterkaitan</h4>
