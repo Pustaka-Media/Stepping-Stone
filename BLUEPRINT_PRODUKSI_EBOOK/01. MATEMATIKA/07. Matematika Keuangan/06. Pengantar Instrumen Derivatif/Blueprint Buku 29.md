@@ -688,7 +688,7 @@
 <p>Pembaca dapat membedakan selisih harga teoretis dari peluang arbitrase yang benar-benar dapat dieksekusi dengan memperhitungkan bid–ask dan biaya transaksi yang dinyatakan.</p>
 
 <h4>Poin bahasan</h4>
-<p>Harga beli dan harga jual yang berbeda membuat biaya membangun replikasi tidak sama dengan penerimaan ketika replikasi dijual. Selain itu, komisi dan biaya transaksi mengurangi selisih harga yang tersedia. Karena itu, perbedaan antara harga pasar opsi dan harga replikasi teoretis belum cukup untuk menyimpulkan adanya laba arbitrase yang dapat direalisasikan. Uji yang tepat membandingkan harga eksekusi pada setiap kaki transaksi serta biaya total dengan selisih yang dapat dikunci.</p>
+<p>Harga beli dan harga jual yang berbeda membuat biaya membangun replikasi tidak sama dengan penerimaan ketika replikasi dijual. Di samping itu, komisi dan biaya transaksi mengurangi selisih harga yang tersedia. Karena itu, perbedaan antara harga pasar opsi dan harga replikasi teoretis belum cukup untuk menyimpulkan adanya laba arbitrase yang dapat direalisasikan. Uji yang tepat membandingkan harga eksekusi pada setiap kaki transaksi serta biaya total dengan selisih yang dapat dikunci.</p>
 
 <h4>Definisi &amp; notasi</h4>
 <p>Ask adalah harga yang dibayar untuk membeli aset, sedangkan bid adalah harga yang diterima saat menjualnya. Misalkan biaya efektif untuk membangun replikasi adalah V_ask, nilai yang diterima dari menjual replikasi adalah V_bid, harga ask opsi adalah C_ask, dan harga bid opsi adalah C_bid. Biaya transaksi total dinyatakan dengan k ≥ 0. Untuk menjual opsi dan membeli replikasi, margin sebelum pendanaan adalah C_bid − V_ask − k; untuk membeli opsi dan menjual replikasi, margin adalah V_bid − C_ask − k.</p>
