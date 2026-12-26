@@ -701,7 +701,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Batasnya 1/(qQ)=1/(8×19)=1/152≈0.00658; galat yang diberikan ialah |√17-33/8|≈0.00189.</p>
   <h4>Contoh &amp; latihan</h4><p>√17≈4.12311 dan 33/8=4.125, sehingga galat sekitar 0.00189, kurang dari 0.00658. Kandidat memenuhi kedua pemeriksaan.</p>
   <h4>Batas Cakupan</h4><p>Kesimpulan ini berlaku untuk angka dan Q yang tercantum saja. Tidak dibahas pencarian seluruh pecahan yang mungkin.</p>
-  <h4>Keterkaitan</h4><p>Audit ini menyiapkan pembaca untuk membedakan kolom galat dari kolom batas dalam tabel Bab 11. Keduanya perlu dicatat secara terpisah.</p>
+  <h4>Keterkaitan</h4><p>Audit ini menyiapkan pembaca untuk membedakan kolom galat dari kolom batas dalam tabel Bab 11. Keduanya patut diperhatikan secara terpisah.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum yang khas ialah memeriksa galat tetapi lupa memastikan q ≤ Q. Dalam contoh ini syarat penyebut benar, tetapi tetap harus ditulis sebagai pemeriksaan tersendiri.</p>
   </details>
   <details>
