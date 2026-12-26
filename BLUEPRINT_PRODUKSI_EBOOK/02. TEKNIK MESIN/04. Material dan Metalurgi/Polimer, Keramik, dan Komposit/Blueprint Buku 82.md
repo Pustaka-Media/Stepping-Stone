@@ -174,7 +174,7 @@
   <h4>Tujuan</h4><p>Menjelaskan hubungan struktur ikatan atom keramik terhadap kekakuan, suhu leleh, dan kerapuhan.</p>
   <h4>Poin bahasan</h4><p>Keramik memiliki ikatan ionik dan/atau kovalen yang sangat kuat sehingga modulus elastisitas dan suhu lelehnya tinggi, tetapi pergerakan dislokasi hampir mustahil pada suhu ruang. Akibatnya keramik patah getas hampir tanpa deformasi plastis pendahuluan (Callister &amp; Rethwisch, 2018, §12.7–§12.8).</p>
   <h4>Definisi &amp; notasi</h4><p>Ikatan ionik/kovalen; kekuatan tekan tinggi vs kekuatan tarik rendah; ketiadaan plastisitas.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Rancang komponen keramik agar dominan menerima beban *<em>tekan</em><em>, bukan tarik atau lentur tajam. 2. Hindari konsentrasi tegangan lokal pada tumpuan logam–keramik (sisipkan gasket lunak). 3. Batasi cacat permukaan lewat </em>lapping/polishing*.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Rancang komponen keramik agar dominan menerima beban <em>tekan</em>, bukan tarik atau lentur tajam. 2. Hindari konsentrasi tegangan lokal pada tumpuan logam–keramik (sisipkan gasket lunak). 3. Batasi cacat permukaan lewat <em>lapping/polishing</em>.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Kekuatan tekan keramik teknik umumnya 5–10× lebih besar dibandingkan kekuatan tariknya sehingga sangat ideal untuk blok bantalan tekan dan pelapis aus. Latihan: Mengapa dislokasi sulit bergerak di dalam keramik ionik seperti MgO atau Al₂O₃?</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas kristalografi detail seluruh struktur oksida perovskit.</p>
   <h4>Keterkaitan</h4><p>Menjadi dasar pemilihan keramik struktural Bab 3B–3E.</p>
@@ -257,7 +257,7 @@
   <h4>Tujuan</h4><p>Memilih urutan orientasi tumpukan laminat sesuai jenis tegangan dominan.</p>
   <h4>Poin bahasan</h4><p>Lapisan 0° memikul tarik/tekan aksial, ±45° memikul geser dan torsi, dan 90° menahan beban transversal serta efek Poisson. Tumpukan simetris dan seimbang [0/±45/90]_s mencegah melengkung (<em>warping</em>) saat pendinginan pasca-curing (Callister &amp; Rethwisch, 2018, §16.8).</p>
   <h4>Definisi &amp; notasi</h4><p>Urutan tumpukan (<em>stacking sequence</em>); simetris &amp; seimbang; laminat kuasi-isotropik.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Tentukan persentase beban aksial vs geser/torsi. 2. Rancang tumpukan *<em>simetris</em>* terhadap bidang tengah untuk menghindari kopling lentur–tarik. 3. Sisipkan minimal 10% serat tiap arah guna menghindari retak matriks.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Tentukan persentase beban aksial vs geser/torsi. 2. Rancang tumpukan <em>simetris</em> terhadap bidang tengah untuk menghindari kopling lentur–tarik. 3. Sisipkan minimal 10% serat tiap arah guna menghindari retak matriks.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Tabung poros penggerak torsi didominasi serat ±45° untuk menahan tegangan geser maksimum, sedangkan bilah sayap penahan lentur didominasi serat 0°. Latihan: Mengapa tumpukan asimetris [0/0/90/90] akan melengkung sendiri setelah keluar dari oven autoclave?</p>
   <h4>Batas Cakupan</h4><p>Tidak menguraikan matriks kekakuan ABD teori laminat klasik (CLT).</p>
   <h4>Keterkaitan</h4><p>Menghubungkan aturan campuran Bab 4A ke studi kasus sayap pesawat Bab 7.</p>
@@ -293,8 +293,8 @@
   <summary><h3>E. Manufaktur komposit: hand layup, vacuum bagging, RTM, dan autoclave</h3></summary>
   <p><strong>Catatan:</strong> Kompromi antara fraksi rongga (void), volume serat, dan biaya investasi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memilih proses cetak komposit sesuai target mutu dan volume produksi. (Callister &amp; Rethwisch, 2018, §16.13)</p>
-  <h4>Poin bahasan</h4><p>Hand layup murah namun V_f rendah dan porositas tinggi; vacuum bagging/infusion (VARI) cocok untuk struktur besar seperti bilah turbin angin; RTM cocok untuk volume sedang; sedangkan prepreg + autoclave menghasilkan mutu dirgantara tertinggi (void &lt;1%, V_f ~60%) dengan biaya tertinggi (Callister &amp; Rethwisch, 2018, §16.13).</p>
+  <h4>Tujuan</h4><p>Memilih proses cetak komposit sesuai target mutu dan volume produksi.</p>
+  <h4>Poin bahasan</h4><p>Hand layup murah namun V_f rendah dan porositas tinggi; vacuum bagging/infusion (VARI) cocok untuk struktur besar seperti bilah turbin angin; RTM cocok untuk volume sedang; sedangkan prepreg + autoclave menghasilkan mutu dirgantara tertinggi (void kurang dari 1%, V_f ~60%) dengan biaya tertinggi (Callister &amp; Rethwisch, 2018, §16.13).</p>
   <h4>Definisi &amp; notasi</h4><p><em>Autoclave prepreg</em>; VARI (<em>vacuum-assisted resin infusion</em>); RTM; kandungan <em>void</em> (%).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Tetapkan target batas <em>void</em> dan V_f. 2. Pilih proses sesuai ukuran komponen dan volume tahunan. 3. Kendalikan siklus suhu dan vakum curing untuk mencegah resin kering atau berpori.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Bilah turbin angin sepanjang 60+ meter dicetak dengan VARI karena terlalu besar untuk autoclave, sedangkan spar sayap pesawat penumpang memakai prepreg autoclave. Latihan: Mengapa kandungan <em>void</em> 5% sangat merusak umur fatik komposit CFRP?</p>
@@ -551,7 +551,7 @@
   <h4>Poin bahasan</h4><p>Mengurangi massa cakram rem memangkas inersia putar roda sekaligus meningkatkan respons suspensi di jalan bergelombang; stabilitas termal SiC mencegah <em>brake fade</em> pada pengereman berulang ekstrem (Ashby, 2016, Bab 5).</p>
   <h4>Definisi &amp; notasi</h4><p><em>Unsprung mass</em>; <em>rotational inertia</em>; <em>brake fade</em>.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Hitung penghematan massa keempat sudut roda. 2. Bandingkan koefisien gesek panas vs besi cor. 3. Evaluasi umur pakai dan biaya penggantian.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Penurunan 6 kg per cakram pada 4 roda memberi dampak dinamika berkendara lebih besar daripada mengurangi 24 kg dari atap mobil. Latihan: Mengapa massa rotasi roda memiliki efek inersia lebih besar dibanding massa statis bodi?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada mobil sport jalur pegunungan/sirkuit, penggantian rem besi cor ke C/SiC menekan <em>brake fade</em> saat pengereman berulang dari 200 km/jam ke 60 km/jam meski biaya awalnya 4–6× lebih tinggi. Latihan: Mengapa massa rotasi roda memiliki efek inersia lebih besar dibanding massa statis bodi?</p>
   <h4>Batas Cakupan</h4><p>Detail rumus C/SiC telah dibahas pada Bab 5C.</p>
   <h4>Keterkaitan</h4><p>Menindaklanjuti studi kasus rem Bab 5C.</p>
   <h4>Kesalahan umum</h4><p>Memilih rem C/SiC tanpa mengecek biaya penggantian komponen saat perawatan.</p>
@@ -770,8 +770,8 @@
   <summary><h3>D. Stent kardiovaskular superelastis Nitinol</h3></summary>
   <p><strong>Catatan:</strong> Mengembang sendiri pada suhu tubuh tanpa deformasi permanen.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan keuntungan efek superelastis Nitinol pada pembuluh darah perifer. (Callister &amp; Rethwisch, 2018, §1.5)</p>
-  <h4>Poin bahasan</h4><p>Pada pembuluh darah yang kerap menekuk (seperti arteri kaki), <em>stent</em> baja tahan karat dapat penyok permanen. <em>Stent</em> Nitinol superelastis (A_f &lt; 37 °C) dapat tertekan lalu kembali membuka sendiri ke bentuk semula berulang kali (Callister &amp; Rethwisch, 2018, §1.5).</p>
+  <h4>Tujuan</h4><p>Menjelaskan keuntungan efek superelastis Nitinol pada pembuluh darah perifer.</p>
+  <h4>Poin bahasan</h4><p>Pada pembuluh darah yang kerap menekuk (seperti arteri kaki), <em>stent</em> baja tahan karat dapat penyok permanen. <em>Stent</em> Nitinol superelastis (A_f di bawah 37 °C) dapat tertekan lalu kembali membuka sendiri ke bentuk semula berulang kali (Callister &amp; Rethwisch, 2018, §1.5).</p>
   <h4>Definisi &amp; notasi</h4><p><em>Self-expanding stent</em>; Nitinol; <em>crush resistance</em>.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Kalibrasi suhu A_f sedikit di bawah suhu tubuh 37 °C. 2. Lakukan pasivasi/electropolishing permukaan untuk meminimalkan pelepasan ion nikel. 3. Validasi umur fatik pulsatil jantung.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Setiap jantung berdetak (~38 juta siklus/tahun), <em>stent</em> mengalami deformasi pulsatil sehingga mutu permukaan bebas takik sangat krusial. Latihan: Mengapa suhu transformasi A_f <em>stent</em> Nitinol wajib berada di bawah suhu tubuh manusia?</p>
@@ -1085,7 +1085,7 @@
   <h4>Poin bahasan</h4><p>Pada volume produksi kecil, biaya perkakas mahal (cetakan baja injeksi atau <em>die</em> RTM) mendominasi; pada volume besar, waktu siklus proses dan biaya bahan baku menentukan harga akhir per unit (Ashby, 2016, Bab 5).</p>
   <h4>Definisi &amp; notasi</h4><p>Biaya tetap perkakas F; biaya variabel V; titik impas volume Q*.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Susun persamaan total biaya C(Q) = F + V·Q untuk dua rute proses. 2. Hitung titik impas Q* = (F₂ − F₁)/(V₁ − V₂). 3. Pilih proses termurah pada volume produksi rencana.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Bila cetak 3D polimer memiliki F₁ = USD 200 dan V₁ = USD 25/unit, sedangkan cetak injeksi memiliki F₂ = USD 15.200 dan V₂ = USD 5/unit, titik impasnya Q<em> = 15.000/20 = 750 unit. Latihan: Hitung Q</em> bila biaya cetak injeksi V₂ turun menjadi USD 2/unit.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Bila cetak 3D polimer memiliki F₁ = USD 200 dan V₁ = USD 25/unit, sedangkan cetak injeksi memiliki F₂ = USD 15.200 dan V₂ = USD 5/unit, titik impasnya Q<sup>*</sup> = 15.000/20 = 750 unit. Latihan: Hitung Q<sup>*</sup> bila biaya cetak injeksi V₂ turun menjadi USD 2/unit.</p>
   <h4>Batas Cakupan</h4><p>Perkiraan biaya awal perlu divalidasi penawaran pemasok.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan manufaktur Bab 4E &amp; 8A dengan kelayakan bisnis.</p>
   <h4>Kesalahan umum</h4><p>Memilih metode manufaktur volume tinggi untuk prototipe hanya beberapa puluh unit.</p>
@@ -1120,8 +1120,8 @@
   <summary><h3>D. Biaya pemeliharaan, inspeksi NDT, dan perbaikan siklus hidup</h3></summary>
   <p><strong>Catatan:</strong> Memasukkan harga perawatan berkala ke keputusan awal.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membandingkan biaya perbaikan benturan ringan antara logam, polimer, dan CFRP. (Ashby, 2016, Bab 5)</p>
-  <h4>Poin bahasan</h4><p>Sebuah komponen dapat lebih ringan dan tahan korosi, tetapi jika inspeksi NDT (UT/CT-scan) dan perbaikan tambalan <em>scarf repair</em>-nya sangat mahal dan lambat, total biaya kepemilikan bisa berbalik kalah dibanding logam standar.</p>
+  <h4>Tujuan</h4><p>Membandingkan biaya perbaikan benturan ringan antara logam, polimer, dan CFRP.</p>
+  <h4>Poin bahasan</h4><p>Sebuah komponen dapat lebih ringan dan tahan korosi, tetapi jika inspeksi NDT (UT/CT-scan) dan perbaikan tambalan <em>scarf repair</em>-nya sangat mahal dan lambat, total biaya kepemilikan bisa berbalik kalah dibanding logam standar. (Ashby, 2016, Bab 5)</p>
   <h4>Definisi &amp; notasi</h4><p>Biaya kepemilikan total (<em>TCO</em>); biaya <em>downtime</em> perbaikan.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Estimasi frekuensi kerusakan ringan selama masa pakai. 2. Hitung biaya + waktu henti perbaikan (<em>downtime</em>). 3. Pilih material yang memberi keseimbangan terbaik biaya awal dan perawatan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Bumper mobil dari termoplastik PP mudah diperbaiki/diganti murah saat tabrakan parkir dibandingkan panel karbon kaku yang pecah dan mahal diganti. Latihan: Mengapa <em>downtime</em> pesawat akibat antre perbaikan <em>scarf repair</em> CFRP berdampak besar secara finansial?</p>
@@ -1265,9 +1265,9 @@
   <h4>Definisi &amp; notasi</h4><p>Kombinasi SiC–PEEK–Si₃N₄–logam.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi zona tekanan/kejut (logam), zona gesek abrasif (<em>seal</em> SiC), dan zona korosi kimia (PTFE/PEEK). 2. Pasang gasket lunak di tumpuan keramik. 3. Verifikasi batas suhu fluida terhadap T_g polimer.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Mencoba membuat seluruh bodi pompa dari keramik padat akan memicu risiko pecah akibat benturan luar; memadukan rumah logam + <em>liner</em> keramik/polimer memberi keamanan optimal. Latihan: Jelaskan fungsi spesifik masing-masing dari SiC, PEEK, dan Si₃N₄ pada pompa tersebut.</p>
-  <h4>Batas Cakupan</h4><p>Ilustrasi konseptual manajemen termal paket baterai EV; tidak membahas elektrokimia sel litium-ion.</p>
-  <h4>Keterkaitan</h4><p>Mengintegrasikan Bab 2, 3, 4, 10C, 10E, dan 13B–13C.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan TIM konduktif listrik (seperti pasta logam murni) pada modul baterai bertegangan tinggi tanpa lapisan isolator dielektrik.</p>
+  <h4>Batas Cakupan</h4><p>Ilustrasi konseptual sistem pompa fluida kimia panas abrasif; tidak membahas perhitungan kurva NPSH dan hidrolika pompa.</p>
+  <h4>Keterkaitan</h4><p>Mengintegrasikan Bab 2B, 3B, 9B, 12B, 12C, dan 13D.</p>
+  <h4>Kesalahan umum</h4><p>Memasang cincin <em>mechanical seal</em> SiC tanpa <em>compliant gasket</em> lunak atau mengoperasikan pompa dalam kondisi kering (<em>dry run</em>).</p>
   </details>
   <details>
   <summary><h3>E. Daftar periksa spesifikasi akhir sebelum rilis pengadaan</h3></summary>
@@ -1287,7 +1287,7 @@
   <p><strong>Catatan:</strong> Mendorong pembelajaran sepanjang hayat mengikuti perkembangan material baru.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merangkum sumber rujukan otoritatif utama untuk pendalaman tiap kelas material.</p>
-  <h4>Poin bahasan</h4><p>Gunakan buku ajar utama (*<em>Callister &amp; Rethwisch, 2018</em><em>) untuk dasar mikrostruktur logam, keramik, polimer, dan komposit; gunakan </em><em>Ashby (2016)</em>* untuk metode seleksi kuantitatif, peta sifat, ekonomi, dan keberlanjutan; lalu selalu rujuk standar terbaru ASTM/ISO saat menuju tahap produksi (Callister &amp; Rethwisch, 2018, §1.6).</p>
+  <h4>Poin bahasan</h4><p>Gunakan buku ajar utama (<strong>Callister &amp; Rethwisch, 2018</strong>) untuk dasar mikrostruktur logam, keramik, polimer, dan komposit; gunakan <strong>Ashby (2016)</strong> untuk metode seleksi kuantitatif, peta sifat, ekonomi, dan keberlanjutan; lalu selalu rujuk standar terbaru ASTM/ISO saat menuju tahap produksi (Callister &amp; Rethwisch, 2018, §1.6).</p>
   <h4>Definisi &amp; notasi</h4><p>Pembelajaran lanjutan; rujukan standar aktif.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pilih kelas material yang paling relevan dengan proyek Anda berikutnya. 2. Periksa pembaruan standar ASTM/ISO terkait. 3. Terapkan kerangka 6 langkah seleksi Bab 18B secara disiplin.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Insinyur yang menguasai lintas kelas material mampu mengusulkan solusi hibrida cerdas (baja + Al + CFRP + polimer + sensor) yang tidak terlihat oleh pola pikir satu kelas material semata. Latihan: Susun satu paragraf refleksi kelas material mana yang paling perlu Anda dalami untuk bidang kerja Anda saat ini.</p>
