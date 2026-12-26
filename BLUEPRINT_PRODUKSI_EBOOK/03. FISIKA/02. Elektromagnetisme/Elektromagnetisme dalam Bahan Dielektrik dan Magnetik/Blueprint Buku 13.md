@@ -439,7 +439,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah hitung: (1) tentukan rapat atom $n = \rho N_A / M_w$; (2) evaluasi $\sum_i \langle r_i^2 \rangle$ atau gunakan $Z\langle r^2\rangle$; (3) substitusikan konstanta SI.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk gas helium pada STP ($n \approx 2{,}69\times 10^{25}\,\mathrm{m^{-3}}$, $Z=2$, $\langle r^2 \rangle \approx 3a_0^2$), $\chi_{\mathrm{dia}} \approx -1{,}3\times 10^{-9}$. Latihan: hitung $\chi_{\mathrm{mol}}$ atom He dan bandingkan dengan tabel Kittel.</p>
+  <p>Contoh: untuk gas helium pada STP ($n \approx 2{,}69\times 10^{25}\,\mathrm{m^{-3}}$, $Z=2$, $\langle r^2 \rangle \approx 1{,}19\,a_0^2$ per elektron dengan $a_0 = 5{,}29\times 10^{-11}\,\mathrm{m}$), $\chi_{\mathrm{dia}} = -\frac{\mu_0 n Z e^2}{6 m_e}\langle r^2 \rangle \approx -1{,}06\times 10^{-9}$. Latihan: hitung $\chi_{\mathrm{mol}}$ atom He dan bandingkan dengan tabel Kittel.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya berlaku untuk elektron terikat dalam kulit sferis simetris tanpa kontribusi van Vleck paramagnetik.</p>
   <h4>Keterkaitan</h4>
@@ -2207,10 +2207,8 @@
       <li>Rantai konseptual 6 tingkat: (1) momen atomik/spin</li>
       <li>(2) $\mathbf{B}, \mathbf{H}, \mathbf{M}, \chi$</li>
       <li>(3) kelas respons (dia/para/fero/antiferro/ferri)</li>
-      <li>(4) energi anisotropi &amp</li>
-      <li>demagnetisasi</li>
-      <li>(5) domain Weiss &amp</li>
-      <li>dinding Bloch/Néel</li>
+      <li>(4) energi anisotropi &amp; demagnetisasi</li>
+      <li>(5) domain Weiss &amp; dinding Bloch/Néel</li>
       <li>(6) koersivitas, magnet keras vs lunak, dan pengukuran.</li>
     </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -2218,7 +2216,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan matriks alur kausal untuk mengecek kesiapan prasyarat sebelum melangkah ke Buku 14 (rugi inti).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan sintesis akhir: susun lembar spesifikasi 1 halaman untuk (a) inti transformator $50\,\mathrm{Hz}$ dan (b) magnet rotor motor EV $120^\circ\mathrm{C}$ dengan mencantumkan minimal 5 parameter dari Buku 13 ($M_s, T_C, K_1, H_{ci}, \rho_e$, dan $\lambda_s$).</p>
+  <p>Contoh: verifikasi kecocokan kandidat baja silikon GO ($\mu_0 M_s = 2{,}0\,\mathrm{T}$, $\rho_e = 0{,}48\,\mu\Omega\cdot\mathrm{m}$, $H_c = 20\,\mathrm{A/m}$, $\mu_r \approx 10^4$) untuk inti transformator $50\,\mathrm{Hz}$ memberikan kedalaman kulit $\delta_s = \sqrt{\rho_e/(\pi f \mu_0 \mu_r)} \approx 0{,}49\,\mathrm{mm}$, sehingga lembaran tipis ($\le 0{,}35\,\mathrm{mm}$) dan $H_c$ rendah memenuhi syarat awal sebelum perhitungan rinci rugi inti pada Buku 14. Latihan sintesis akhir: susun lembar spesifikasi 1 halaman untuk (a) inti transformator $50\,\mathrm{Hz}$ dan (b) magnet rotor motor EV $120^\circ\mathrm{C}$ dengan mencantumkan minimal 5 parameter dari Buku 13 ($M_s, T_C, K_1, H_{ci}, \rho_e$, dan $\lambda_s$).</p>
   <h4>Batas Cakupan</h4>
   <p>Penutup buku; tidak membuka topik desain rangkaian listrik atau fisika zat padat lanjutan.</p>
   <h4>Keterkaitan</h4>
