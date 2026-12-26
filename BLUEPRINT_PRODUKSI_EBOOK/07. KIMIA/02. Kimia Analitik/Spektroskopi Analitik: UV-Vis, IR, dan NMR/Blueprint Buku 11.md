@@ -2768,7 +2768,7 @@ Contoh: Δλ = 408 − 384 = 24 nm; memindai pada Δλ tetap 24 nm menyempitkan 
 Kromatografi gas-spektrometri massa (GC-MS) untuk konfirmasi isomer PAH dibahas di seri kromatografi terpisah (Guilbault, 1990).
 
 <h4>Keterkaitan</h4>
-Menerapkan teknik synchronous fluorescence Bab 7 dan mitigasi quenching O₂ Bab 5.
+Menerapkan teknik synchronous fluorescence Bab 8 (8.C) dan mitigasi quenching O₂ Bab 5.
 
 <h4>Kesalahan umum</h4>
 Menghitung PAH menggunakan kuvet plastik polistirena yang menyerap UV sekaligus berfluoresensi latar.
@@ -2802,7 +2802,7 @@ Contoh: R_A = 620/310 = 2,00 (fraksi ringan lebih dominan); R_B = 240/600 = 0,40
 Model kemometrika PARAFAC lanjutan untuk dekomposisi EEM kompleks hanya diperkenalkan secara konseptual (Lakowicz, 2006).
 
 <h4>Keterkaitan</h4>
-Menyambung teknik matriks 3D EEM (Bab 7) dan koreksi IFE (Bab 4) pada kasus forensik lingkungan.
+Menyambung teknik matriks 3D EEM (Bab 8, 8.D) dan koreksi IFE (Bab 8, 8.B) pada kasus forensik lingkungan.
 
 <h4>Kesalahan umum</h4>
 Membandingkan sampel lapangan pada kepekatan tinggi tanpa mengencerkan hingga rentang linear optik.
@@ -2861,7 +2861,7 @@ Pembaca mampu menjelaskan mengapa Al³⁺ meningkatkan fluoresensi 8-hidroksikui
 Kompleks 1:3 antara Al³⁺ dan 8-hidroksikuinolin (oksina) menghasilkan emisi hijau tajam saat dieksitasi pada UV dekat.
 
 <h4>Rumus & prosedur</h4>
-Jika sinyal sampel air mengandung Al³⁺ sebesar 420 satuan (setelah dikurangi blangko 20 satuan) dan standar 10 µg/L memberi sinyal bersih 200 satuan, hitung kadar Al³⁺ sampel.
+Jika sampel air mengandung Al³⁺ memberi sinyal bersih 420 satuan (setelah dikurangi blangko 20 satuan dari pembacaan awal 440) dan standar 10 µg/L memberi sinyal bersih 200 satuan, hitung kadar Al³⁺ sampel.
 
 <h4>Contoh & latihan</h4>
 Contoh: Sinyal bersih sampel = 420 satuan; konsentrasi Al³⁺ = (420 / 200) × 10 µg/L = 21,0 µg/L. Latihan: Mengapa penambahan asam sitrat dapat dipakai untuk memastikan tidak ada gangguan positif dari Al³⁺?
@@ -3081,7 +3081,7 @@ Contoh: R_X = 850/170 = 5,00 (khas EVOO kaya klorofil); R_Y = 90/540 = 0,17 (men
 Pengambilan keputusan hukum pemalsuan pangan memerlukan konfirmasi GC komposisi asam lemak (Valeur & Berberan-Santos, 2012).
 
 <h4>Keterkaitan</h4>
-Memakai kembali konsep geometri front-face Bab 4 pada kontrol mutu pangan.
+Memakai kembali konsep geometri front-face Bab 7 (7.B) pada kontrol mutu pangan.
 
 <h4>Kesalahan umum</h4>
 Mengukur minyak zaitun pekat pada kuvet standar 1 cm sudut 90° sehingga puncak klorofil terdistorsi akibat reabsorpsi.
@@ -3122,7 +3122,7 @@ Contoh: Filter 550 nm tepat karena memblokir pantulan hijau 532 nm sekaligus mel
 Prosedur hukum rantai pengamanan barang bukti (chain of custody) dibahas di pedoman forensik institusi (Guilbault, 1990).
 
 <h4>Keterkaitan</h4>
-Menerapkan prinsip pemilihan filter emisi Bab 3 pada penyidikan lapangan.
+Menerapkan prinsip pemilihan filter emisi Bab 7 (7.C) pada penyidikan lapangan.
 
 <h4>Kesalahan umum</h4>
 Memakai filter terlalu tinggi yang ikut membuang puncak emisi utama sidik jari sehingga pola punggung bukit hilang.
@@ -3190,7 +3190,7 @@ Contoh: Geser eksitasi ke sinar biru tampak (440–460 nm) dengan kacamata orany
 Sertifikasi uji konfirmasi enzimatik forensik berada di luar cakupan buku teks spektroskopi (Valeur & Berberan-Santos, 2012).
 
 <h4>Keterkaitan</h4>
-Mengaitkan autofluoresensi jaringan biologis Bab 12 dengan penyidikan TKP.
+Mengaitkan autofluoresensi latar/biologis Bab 8 (8.E) dan Bab 13 (13.C) dengan penyidikan TKP.
 
 <h4>Kesalahan umum</h4>
 Menyimpulkan suatu noda pasti semen hanya karena berpendar tanpa melalui uji konfirmasi biokimia.
@@ -3299,7 +3299,7 @@ Contoh: Volume sel ideal ≤ 0,10 × 60 µL = 6,0 µL. Latihan: Apa bahaya memas
 Prinsip mekanisme retensi fase terbalik dan gradien kolom HPLC dibahas lengkap pada seri kromatografi terpisah (Skoog et al., 2018).
 
 <h4>Keterkaitan</h4>
-Menyesuaikan geometri optik kuvet (Bab 3) ke sistem aliran kontinu tekanan rendah.
+Menyesuaikan geometri optik kuvet (Bab 7, 7.B) ke sistem aliran kontinu tekanan rendah.
 
 <h4>Kesalahan umum</h4>
 Menghubungkan keluaran FLD tanpa regulator tekanan sehingga degassing membentuk gelembung paku pada kromatogram.
@@ -3333,7 +3333,7 @@ Contoh: Kenaikan = [(27.000 − 15.000) / 15.000] × 100% = (12.000 / 15.000) ×
 Pemilihan jenis kolom C18/C8/HILIC tidak dibahas terperinci di sini (Skoog et al., 2018).
 
 <h4>Keterkaitan</h4>
-Menerapkan efek pelarut/solvatokromisme Bab 4 dan pH Bab 5 ke dalam fase gerak dinamis.
+Menerapkan efek pelarut/solvatokromisme dan pH (Bab 4, 4.C) ke dalam fase gerak dinamis.
 
 <h4>Kesalahan umum</h4>
 Menggunakan pelarut teknis non-gradien yang menimbulkan kenaikan garis dasar tajam di atas 60% asetonitril.
@@ -3450,70 +3450,70 @@ Memasang sel FLD sebelum detektor bertekanan tinggi lain sehingga jendela kuarsa
 <strong>Catatan:</strong> Bab penutup menyajikan panduan praktis perawatan rutin spektrofluorometer, tabel diagnostik artefak optik, koreksi spektrum, protokol kalibrasi tahunan, serta keselamatan kerja laser/UV dan zat kimia (Lakowicz, 2006; Valeur & Berberan-Santos, 2012; Skoog et al., 2018).
 
 <details>
-<summary><h3>A. Kalibrasi Rutin Panjang Gelombang dan Uji Puncak Raman Air</h3></summary>
+<summary><h3>A. Kalibrasi Akurasi Panjang Gelombang dan Pemantauan Drift Lampu</h3></summary>
 
-<strong>Brief:</strong> Menjelaskan prosedur verifikasi akurasi monokromator dan sensitivitas keseluruhan menggunakan spektrum Raman air ultrapure.
+<strong>Brief:</strong> Menjelaskan verifikasi akurasi monokromator memakai garis emisi lampu xenon (467 nm) atau filter holmium oksida serta pelacakan tren drift S/N jangka panjang.
 
 <h4>Tujuan</h4>
-Pembaca mampu menjalankan uji diagnostik harian instrumen untuk memastikan kestabilan performa.
+Pembaca mampu menyusun grafik kendali bulanan akurasi panjang gelombang dan stabilitas intensitas instrumen.
 
 <h4>Poin bahasan</h4>
-- Puncak Raman air muncul pada pergeseran bilangan gelombang konstan ~3400 cm⁻¹ dari garis eksitasi.
-- Eksitasi pada 350 nm menghasilkan puncak Raman air tepat pada ~397 nm (selisih ≈ 47 nm).
-- Pemantauan S/N puncak Raman sebagai indikator dini penuaan lampu xenon atau kekotoran cermin.
-- Verifikasi akurasi panjang gelombang memakai garis emisi lampu xenon atau filter holmium/oksida.
+- Uji monokromator eksitasi memakai garis emisi tajam lampu busur xenon (misal 467,1 nm) dengan celah sempit 1 nm.
+- Uji akurasi spektral menggunakan filter kaca holmium oksida atau didimium tersertifikasi.
+- Pencatatan tren drift sinyal-terhadap-derau (S/N) bulanan pada control chart sebagai indikator dini penuaan lampu atau kotoran cermin.
+- Batas toleransi deviasi umum laboratorium rutin: ±1,0 nm terhadap nilai acuan tersertifikasi.
 
 <h4>Definisi & notasi</h4>
-Posisi Raman air: 1/λ_Raman = 1/λ_ex − 3400 cm⁻¹ (dengan λ dalam cm).
+Galat panjang gelombang Δλ = λ_ukur − λ_acuan; instrumen dinyatakan lolos bila |Δλ| ≤ 1,0 nm.
 
 <h4>Rumus & prosedur</h4>
-Hitung posisi panjang gelombang puncak Raman air jika monokromator eksitasi diatur pada λ_ex = 350 nm.
+Pengukuran garis emisi lampu xenon acuan 467,1 nm menunjukkan puncak di 468,6 nm. Hitung Δλ dan tentukan apakah instrumen lolos toleransi ±1,0 nm.
 
 <h4>Contoh & latihan</h4>
-Contoh: 1/λ_ex = 1/(350 × 10⁻⁷ cm) = 28.571 cm⁻¹; 1/λ_Raman = 28.571 − 3400 = 25.171 cm⁻¹; λ_Raman = 1/25.171 cm ≈ 397,3 nm. Latihan: Mengapa puncak Raman berpindah saat λ_ex digeser tetapi puncak fluoresensi tetap diam?
+Contoh: Δλ = 468,6 − 467,1 = +1,5 nm; karena |Δλ| > 1,0 nm, monokromator tidak lolos toleransi dan memerlukan kalibrasi ulang sebelum pengukuran sampel. Latihan: Mengapa pengujian drift bulanan dilakukan dengan lebar celah (slit) yang selalu sama?
 
 <h4>Batas Cakupan</h4>
-Kalibrasi tersertifikasi metrologi nasional (NIST) dilakukan oleh teknisi terakreditasi (Lakowicz, 2006).
+Penurunan matematis dan perhitungan posisi puncak Raman air (350 nm → 397 nm) sudah dibahas tuntas di Bab 2 (2.E) dan uji S/N Raman di Bab 10 (10.C) (Lakowicz, 2006).
 
 <h4>Keterkaitan</h4>
-Mengaitkan artefak Raman Bab 4 dengan perawatan preventif spektrofluorometer.
+Melengkapi prosedur diagnostik Bab 2 (2.E) dan uji kinerja sinyal Bab 10 (10.C) untuk perawatan jangka panjang.
 
 <h4>Kesalahan umum</h4>
-Menyalahartikan puncak Raman air sebagai kontaminasi analit pada sampel sangat encer.
+Melakukan koreksi software tanpa mengecek apakah deviasi berasal dari kendornya penggerak mekanik kisi monokromator.
 
 </details>
 
 <details>
-<summary><h3>B. Diagnostik Artefak Rayleigh Orde Pertama, Kedua, dan Stray Light</h3></summary>
+<summary><h3>B. Diagnostik Stray Light Optik, Kebocoran Cahaya Ruang, dan Uji Kisi</h3></summary>
 
-<strong>Brief:</strong> Memaparkan pengenalan cepat pita hamburan tajam palsu yang sering muncul di spektrum emisi dan metode penghapusannya.
+<strong>Brief:</strong> Memaparkan metode pelacakan sumber cahaya liar (stray light), kebocoran penutup ruang sampel, serta degradasi kisi difraksi yang menaikkan latar instrumen.
 
 <h4>Tujuan</h4>
-Pembaca mampu membedakan puncak fluoresensi sejati dari hamburan Rayleigh orde 1 dan orde 2.
+Pembaca mampu membedakan lonjakan latar akibat kebocoran cahaya ruang vs degradasi komponen optik internal.
 
 <h4>Poin bahasan</h4>
-- Hamburan Rayleigh orde pertama tepat berada di λ_em = λ_ex.
-- Hamburan Rayleigh orde kedua kisi difraksi muncul tepat di λ_em = 2 × λ_ex.
-- Stray light dan kebocoran cahaya ruang menyebabkan lonjakan latar datar non-fisik.
-- Penggunaan filter longpass sebelum detektor untuk memblokir hamburan orde kedua.
+- Uji kebocoran cahaya ruang (dark-count test): membandingkan sinyal latar saat lampu ruangan menyala penuh vs dimatikan total.
+- Pengukuran stray light monokromator menggunakan filter potong (cutoff filter) atau larutan penyerap total.
+- Inspeksi visual oksidasi cermin aluminium/rodium dan kontaminasi jamur pada kisi difraksi di iklim lembap.
+- Pengecekan kerapatan karet paking penutup kompartemen sampel dan interlock.
 
 <h4>Definisi & notasi</h4>
-Posisi artefak hamburan: orde ke-1 = λ_ex, orde ke-2 = 2λ_ex.
+Rasio stray light (%SL) = (I_terhalang / I_acuan) × 100%, diukur dengan rana/filter penyerap total pada jalur optik.
 
 <h4>Rumus & prosedur</h4>
-Jika sampel dieksitasi pada λ_ex = 300 nm dan dipindai dari 280–650 nm, pada panjang gelombang mana sajakah puncak Rayleigh palsu muncul?
+Pembacaan sinyal latar saat lampu ruang menyala adalah 45 satuan, sedangkan saat lampu ruang dimatikan turun menjadi 5 satuan. Hitung lonjakan akibat kebocoran cahaya ruang.
 
 <h4>Contoh & latihan</h4>
-Contoh: Rayleigh orde pertama muncul di 300 nm, sedangkan Rayleigh orde kedua muncul di 2 × 300 = 600 nm. Latihan: Jika Anda memakai eksitasi 320 nm dan melihat pita tajam di 640 nm, filter apa yang harus dipasang di sisi emisi?
+Contoh: Lonjakan kebocoran = 45 − 5 = 40 satuan (naik 9× lipat dari latar gelap), membuktikan adanya celah kebocoran pada penutup ruang sampel atau kabel serat optik. Latihan: Bagaimana memastikan apakah noise latar 5 satuan tersebut berasal dari dark current PMT?
 
 <h4>Batas Cakupan</h4>
-Rincian optik desain kisi monokromator ganda tidak dijabarkan secara matematis penuh (Valeur & Berberan-Santos, 2012).
+Definisi dasar dan perhitungan posisi hamburan Rayleigh orde 1 dan orde 2 sudah dibahas di Bab 2 (2.D) dan pengurangannya pada Bab 8 (Valeur & Berberan-Santos, 2012).
 
 <h4>Keterkaitan</h4>
-Melengkapi pemahaman artefak pengukuran larutan pada Bab 4.
+Membangun tindak lanjut pemecahan masalah perangkat keras atas artefak optik yang dikenalkan pada Bab 2 (2.D) dan Bab 8.
 
 <h4>Kesalahan umum</h4>
-Melaporkan puncak sempit 2λ_ex sebagai emisi merah dari fluorofor sampel.
+Mengabaikan celah karet pintu ruang sampel yang aus sehingga perubahan lampu neon laboratorium menggeser garis dasar.
 
 </details>
 
@@ -3552,36 +3552,36 @@ Menyalakan kembali lampu xenon panas seketika setelah dimatikan tanpa menunggu s
 </details>
 
 <details>
-<summary><h3>D. Koreksi Spektrum Eksitasi dan Emisi Instrumen</h3></summary>
+<summary><h3>D. Kualifikasi Kinerja Instrumen Tahunan (IQ, OQ, dan PQ)</h3></summary>
 
-<strong>Brief:</strong> Menjelaskan mengapa spektrum mentah bergantung pada profil lampu dan efisiensi kuantum PMT serta bagaimana menghasilkan spektrum terkoreksi.
+<strong>Brief:</strong> Menjelaskan kerangka dokumentasi Installation Qualification (IQ), Operational Qualification (OQ), dan Performance Qualification (PQ) untuk spektrofluorometer di laboratorium terakreditasi.
 
 <h4>Tujuan</h4>
-Pembaca mampu menerapkan faktor koreksi G/S(λ) agar spektrum dapat dibandingkan antar laboratorium.
+Pembaca mampu membedakan ruang lingkup parameter uji pada tahap IQ, OQ, dan PQ serta menyusun jadwal kualifikasi tahunan.
 
 <h4>Poin bahasan</h4>
-- Spektrum eksitasi mentah dipengaruhi oleh variasi intensitas lampu xenon terhadap λ.
-- Spektrum emisi mentah dipengaruhi oleh penurunan sensitivitas detektor PMT di daerah merah (>600 nm).
-- Penggunaan pencacah kuantum (seperti Rhodamine B dalam etilen glikol) untuk kalibrasi jalur eksitasi.
-- Penggunaan lampu filamen standar atau standar spektrum tersertifikasi (kuinin, triptofan) untuk koreksi emisi.
+- IQ (Installation Qualification): verifikasi kelengkapan perangkat keras, tegangan listrik, ventilasi ozon lampu xenon, dan kondisi meja bebas getaran.
+- OQ (Operational Qualification): uji resolusi celah, linearitas tegangan detektor PMT, akurasi panjang gelombang, dan kestabilan rana otomatis.
+- PQ (Performance Qualification): uji reproduksibilitas dan linearitas kurva kalibrasi menggunakan larutan standar tersertifikasi (misal kuinin sulfat).
+- Pengarsipan sertifikat kalibrasi untuk kesiapan audit mutu ISO/IEC 17025 atau CPOB/GMP.
 
 <h4>Definisi & notasi</h4>
-Intensitas emisi terkoreksi I_corr(λ) = I_mentah(λ) / S(λ), dengan S(λ) fungsi respons spektral detektor.
+Presisi reproduksibilitas OQ/PQ dinyatakan sebagai koefisien variasi %RSD = (SD / rata-rata) × 100%, lazimnya disyaratkan ≤2,0%.
 
 <h4>Rumus & prosedur</h4>
-Pada 650 nm, intensitas mentah terbaca 200 satuan dan efisiensi relatif detektor S(650) = 0,40. Hitung intensitas terkoreksi sebenarnya.
+Enam pembacaan ulang standar kuinin pada uji PQ memberikan rata-rata 1.250 satuan dengan simpangan baku (SD) 18,75 satuan. Hitung %RSD dan status kelayakan (batas ≤2,0%).
 
 <h4>Contoh & latihan</h4>
-Contoh: I_corr(650) = 200 / 0,40 = 500 satuan. Latihan: Mengapa hasil kuantum Φ_f relatif tidak akan akurat bila memakai spektrum emisi tak terkoreksi?
+Contoh: %RSD = (18,75 / 1.250) × 100% = 1,50%. Karena 1,50% ≤ 2,0%, instrumen dinyatakan lulus uji reproduksibilitas PQ. Latihan: Kapan OQ harus diulang sebelum jadwal tahunan tiba?
 
 <h4>Batas Cakupan</h4>
-Metode kalibrasi radiometrik tingkat primer laboratorium fisika tidak dibahas rinci (Lakowicz, 2006).
+Teori serta perhitungan faktor koreksi spektrum eksitasi dan emisi dibahas lengkap di Bab 8 (8.A), dan perhitungan hasil kuantum di Bab 3 (3.A–3.B) (Skoog et al., 2018).
 
 <h4>Keterkaitan</h4>
-Menyempurnakan perhitungan hasil kuantum (Bab 2) dan pencocokan referensi spektrum.
+Menyatukan verifikasi hasil kuantum (Bab 3, 3.A–3.B) dan koreksi spektrum (Bab 8, 8.A) dalam tata kelola mutu laboratorium.
 
 <h4>Kesalahan umum</h4>
-Menyalin nilai I_mentah langsung ke publikasi atau basis data tanpa mencatat apakah spektrum sudah dikoreksi.
+Menjalankan sampel pasien atau uji pelepasan produk farmasi segera setelah penggantian lampu xenon tanpa mengulang uji OQ/PQ.
 
 </details>
 
