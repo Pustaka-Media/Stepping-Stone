@@ -538,7 +538,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menguji tebakan secara berurutan dan tidak melompat langkah.</p>
+  <p>Subbab ini melatih pembaca agar dapat menguji tebakan secara berurutan dan tidak melompat langkah pada bahasan C. Menguji tebakan pada teka-teki timbangan.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Berbeda dari menyeimbangkan yang mendahuluinya, subbab ini menekankan menguji tebakan; sesudahnya barulah menyingkirkan kemungkinan dikerjakan.</li>
@@ -2327,7 +2327,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menguji tebakan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Di akhir subbab, pembaca mampu menguji tebakan sekaligus memeriksa sendiri hasil pekerjaannya pada bahasan C. Menguji tebakan pada teka-teki logika angka.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian yang menjadi tumpuan menguji tebakan dan bedanya dari pokok tetangga</li>
@@ -2354,7 +2354,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menyingkirkan kemungkinan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Di akhir subbab, pembaca mampu menyingkirkan kemungkinan sekaligus memeriksa sendiri hasil pekerjaannya pada bahasan D. Menyingkirkan kemungkinan pada teka-teki logika angka.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Berbeda dari menguji tebakan yang mendahuluinya, subbab ini menekankan menyingkirkan kemungkinan; sesudahnya barulah memeriksa semua petunjuk dikerjakan.</li>
@@ -3133,7 +3133,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menyingkirkan kemungkinan secara berurutan dan tidak melompat langkah.</p>
+  <p>Subbab ini melatih pembaca agar dapat menyingkirkan kemungkinan secara berurutan dan tidak melompat langkah pada bahasan D. Menyingkirkan kemungkinan pada teka-teki potongan.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Letak menyingkirkan kemungkinan di antara subbab-subbab teka-teki potongan beserta tekanan khasnya</li>
@@ -3182,7 +3182,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu memeriksa semua petunjuk sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Di akhir subbab, pembaca mampu memeriksa semua petunjuk sekaligus memeriksa sendiri hasil pekerjaannya pada bahasan E. Memeriksa semua petunjuk pada teka-teki potongan.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Di antara menyingkirkan kemungkinan dan lama menyala, hanya subbab inilah yang menuntaskan memeriksa semua petunjuk dalam rangkaian teka-teki potongan.</li>
@@ -3339,7 +3339,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menguji tebakan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Di akhir subbab, pembaca mampu menguji tebakan sekaligus memeriksa sendiri hasil pekerjaannya pada bahasan C. Menguji tebakan pada teka-teki lilin dan waktu.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Berbeda dari habis bersamaan yang mendahuluinya, subbab ini menekankan menguji tebakan; sesudahnya barulah menyingkirkan kemungkinan dikerjakan.</li>
@@ -3417,7 +3417,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil memeriksa semua petunjuk tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Sasaran subbab ini ialah pembaca terampil memeriksa semua petunjuk tanpa bergantung pada contoh yang sudah dikerjakan pada bahasan E. Memeriksa semua petunjuk pada teka-teki lilin dan waktu.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kedudukannya khas: subbab ini berdiri sesudah menyingkirkan kemungkinan dan sebelum penerapan Lama menyala pada soal sehari-hari, dan tekanan memeriksa semua petunjuk tidak dibahas oleh keduanya.</li>
@@ -3634,7 +3634,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menguji tebakan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Di akhir subbab, pembaca mampu menguji tebakan sekaligus memeriksa sendiri hasil pekerjaannya pada bahasan D. Menguji tebakan pada strategi memecahkan teka-teki.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Di antara menyingkirkan kemungkinan dan memeriksa semua petunjuk, hanya subbab inilah yang menuntaskan menguji tebakan dalam rangkaian strategi memecahkan teka-teki.</li>
@@ -3801,7 +3801,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menyingkirkan kemungkinan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Sasaran subbab ini ialah pembaca terampil menyingkirkan kemungkinan tanpa bergantung pada contoh yang sudah dikerjakan pada bahasan D. Menyingkirkan kemungkinan pada kesalahan lazim memecahkan teka-teki.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian kesalahan lazim memecahkan teka-teki sebagaimana dipakai khusus oleh menyingkirkan kemungkinan</li>
@@ -3829,7 +3829,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu memeriksa semua petunjuk sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Di akhir subbab, pembaca mampu memeriksa semua petunjuk sekaligus memeriksa sendiri hasil pekerjaannya pada bahasan E. Memeriksa semua petunjuk pada kesalahan lazim memecahkan teka-teki.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian kesalahan lazim memecahkan teka-teki sebagaimana dipakai khusus oleh memeriksa semua petunjuk</li>
@@ -3946,7 +3946,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menguji tebakan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Di akhir subbab, pembaca mampu menguji tebakan sekaligus memeriksa sendiri hasil pekerjaannya pada bahasan D. Menguji tebakan pada proyek teka-teki kelas.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian proyek teka-teki kelas sebagaimana dipakai khusus oleh menguji tebakan</li>
@@ -4132,7 +4132,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menguji tebakan sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Di akhir subbab, pembaca mampu menguji tebakan sekaligus memeriksa sendiri hasil pekerjaannya pada bahasan D. Menguji tebakan pada menguji teka-teki.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian menguji teka-teki sebagaimana dipakai khusus oleh menguji tebakan</li>

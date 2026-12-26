@@ -6,6 +6,7 @@
 
 <details>
 <summary><h2>Bab 1: Gagasan himpunan</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 1: Gagasan himpunan, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Teori Himpunan: Definisi dan Notasi" (Bidang Matematika, cabang Logika Matematika, kelompok 04. Teori Himpunan). Isi bab bergerak melalui kumpulan objek yang jelas; Contoh himpunan benda; Contoh himpunan bilangan; Manfaat himpunan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan himpunan sebagai benang merah bahasannya.</p>
 
@@ -280,6 +281,7 @@
 
 <details>
 <summary><h2>Bab 2: Cara menyatakan himpunan</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 2: Cara menyatakan himpunan, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Bab ini berada dalam buku "Teori Himpunan: Definisi dan Notasi" (Bidang Matematika, cabang Logika Matematika, kelompok 04. Teori Himpunan). Isi bab bergerak melalui mendaftar anggota; Menuliskan aturan pembentuk; Menuliskan sifat anggota; Contoh tiga cara. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan cara menyatakan himpunan sebagai benang merah bahasannya.</p>
 
@@ -511,6 +513,7 @@
 
 <details>
 <summary><h2>Bab 3: Notasi keanggotaan</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 3: Notasi keanggotaan, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Teori Himpunan: Definisi dan Notasi" (Bidang Matematika, cabang Logika Matematika, kelompok 04. Teori Himpunan). Isi bab bergerak melalui lambang anggota; Lambang bukan anggota; Contoh bilangan; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan notasi keanggotaan sebagai benang merah bahasannya.</p>
 
@@ -736,6 +739,7 @@
 
 <details>
 <summary><h2>Bab 4: Himpunan berhingga dan tak berhingga</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 4: Himpunan berhingga dan tak berhingga, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Teori Himpunan: Definisi dan Notasi" (Bidang Matematika, cabang Logika Matematika, kelompok 04. Teori Himpunan). Isi bab bergerak melalui jumlah anggota terbatas; Jumlah anggota tak terbatas; Contoh bilangan asli; Membedakan keduanya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan himpunan berhingga dan tak berhingga sebagai benang merah bahasannya.</p>
 
@@ -1007,6 +1011,7 @@
 
 <details>
 <summary><h2>Bab 5: Himpunan semesta</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 5: Himpunan semesta, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Teori Himpunan: Definisi dan Notasi" (Bidang Matematika, cabang Logika Matematika, kelompok 04. Teori Himpunan). Isi bab bergerak melalui semesta pembicaraan; Memilih semesta sempit; Contoh bilangan bulat; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan himpunan semesta sebagai benang merah bahasannya.</p>
 
@@ -1232,6 +1237,7 @@
 
 <details>
 <summary><h2>Bab 6: Himpunan kosong</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 6: Himpunan kosong, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Teori Himpunan: Definisi dan Notasi" (Bidang Matematika, cabang Logika Matematika, kelompok 04. Teori Himpunan). Isi bab bergerak melalui lambang himpunan kosong; Contoh dari sebuah alasan; Sifat dasar himpunan kosong; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan himpunan kosong sebagai benang merah bahasannya.</p>
 
@@ -1460,6 +1466,7 @@
 
 <details>
 <summary><h2>Bab 7: Himpunan bagian</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 7: Himpunan bagian, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Teori Himpunan: Definisi dan Notasi" (Bidang Matematika, cabang Logika Matematika, kelompok 04. Teori Himpunan). Isi bab bergerak melalui definisi himpunan bagian; Menyebut setiap anggota; Contoh dua himpunan; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan himpunan bagian sebagai benang merah bahasannya.</p>
 
@@ -1731,6 +1738,7 @@
 
 <details>
 <summary><h2>Bab 8: Himpunan bagian sejati</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 8: Himpunan bagian sejati, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Bab ini berada dalam buku "Teori Himpunan: Definisi dan Notasi" (Bidang Matematika, cabang Logika Matematika, kelompok 04. Teori Himpunan). Isi bab bergerak melalui syarat tambahan; Contoh pembanding; Membandingkan dua jenis; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan himpunan bagian sejati sebagai benang merah bahasannya.</p>
 
@@ -1956,6 +1964,7 @@
 
 <details>
 <summary><h2>Bab 9: Kesamaan dua himpunan</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 9: Kesamaan dua himpunan, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Teori Himpunan: Definisi dan Notasi" (Bidang Matematika, cabang Logika Matematika, kelompok 04. Teori Himpunan). Isi bab bergerak melalui setiap anggota ada di kedua; Pengecekan dua arah; Contoh dua himpunan; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesamaan dua himpunan sebagai benang merah bahasannya.</p>
 
@@ -2181,6 +2190,7 @@
 
 <details>
 <summary><h2>Bab 10: Himpunan bagian dari himpunan kosong</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 10: Himpunan bagian dari himpunan kosong, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Teori Himpunan: Definisi dan Notasi" (Bidang Matematika, cabang Logika Matematika, kelompok 04. Teori Himpunan). Isi bab bergerak melalui kosong termasuk semua himpunan; Contoh penulisan; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan himpunan bagian dari himpunan kosong sebagai benang merah bahasannya.</p>
 
@@ -2452,6 +2462,7 @@
 
 <details>
 <summary><h2>Bab 11: Menuliskan anggota dari aturan</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 11: Menuliskan anggota dari aturan, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Teori Himpunan: Definisi dan Notasi" (Bidang Matematika, cabang Logika Matematika, kelompok 04. Teori Himpunan). Isi bab bergerak melalui membaca syarat; Menguji nilai; Mencatat anggota; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menuliskan anggota dari aturan sebagai benang merah bahasannya.</p>
 
@@ -2680,6 +2691,7 @@
 
 <details>
 <summary><h2>Bab 12: Himpunan bilangan penting</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 12: Himpunan bilangan penting, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Bab ini berada dalam buku "Teori Himpunan: Definisi dan Notasi" (Bidang Matematika, cabang Logika Matematika, kelompok 04. Teori Himpunan). Isi bab bergerak melalui bilangan asli; Bilangan bulat; Bilangan rasional; Contoh anggota. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan himpunan bilangan penting sebagai benang merah bahasannya.</p>
 
@@ -2905,6 +2917,7 @@
 
 <details>
 <summary><h2>Bab 13: Interval sebagai himpunan</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 13: Interval sebagai himpunan, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Teori Himpunan: Definisi dan Notasi" (Bidang Matematika, cabang Logika Matematika, kelompok 04. Teori Himpunan). Isi bab bergerak melalui interval tertutup; Interval terbuka; Notasi garis bilangan; Contoh anggota. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan interval sebagai himpunan sebagai benang merah bahasannya.</p>
 
@@ -3176,6 +3189,7 @@
 
 <details>
 <summary><h2>Bab 14: Kesalahan umum notasi</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 14: Kesalahan umum notasi, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Teori Himpunan: Definisi dan Notasi" (Bidang Matematika, cabang Logika Matematika, kelompok 04. Teori Himpunan). Isi bab bergerak melalui menukar anggota dan himpunan; Lupa kurung kurawal; Menulis anggota berulang; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum notasi sebagai benang merah bahasannya.</p>
 
@@ -3399,6 +3413,7 @@
 
 <details>
 <summary><h2>Bab 15: Latihan menulis himpunan</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 15: Latihan menulis himpunan, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Teori Himpunan: Definisi dan Notasi" (Bidang Matematika, cabang Logika Matematika, kelompok 04. Teori Himpunan). Isi bab bergerak melalui soal mendaftar; Soal aturan; Soal himpunan bagian; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan menulis himpunan sebagai benang merah bahasannya.</p>
 
@@ -3627,6 +3642,7 @@
 
 <details>
 <summary><h2>Bab 16: Himpunan dalam kehidupan</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 16: Himpunan dalam kehidupan, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Teori Himpunan: Definisi dan Notasi" (Bidang Matematika, cabang Logika Matematika, kelompok 04. Teori Himpunan). Isi bab bergerak melalui kelompok siswa; Kumpulan buku; Contoh data harian; Menilai kegunaan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan himpunan dalam kehidupan sebagai benang merah bahasannya.</p>
 
@@ -3892,6 +3908,7 @@
 
 <details>
 <summary><h2>Bab 17: Soal cerita himpunan</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 17: Soal cerita himpunan, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Bab ini berada dalam buku "Teori Himpunan: Definisi dan Notasi" (Bidang Matematika, cabang Logika Matematika, kelompok 04. Teori Himpunan). Isi bab bergerak melalui membaca data; Menuliskan himpunan; Menentukan anggota; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita himpunan sebagai benang merah bahasannya.</p>
 
@@ -4123,6 +4140,7 @@
 
 <details>
 <summary><h2>Bab 18: Kajian kasus data kelas</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 18: Kajian kasus data kelas, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Teori Himpunan: Definisi dan Notasi" (Bidang Matematika, cabang Logika Matematika, kelompok 04. Teori Himpunan). Isi bab bergerak melalui mendata siswa; Menyusun himpunan; Memeriksa anggota; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus data kelas sebagai benang merah bahasannya.</p>
 

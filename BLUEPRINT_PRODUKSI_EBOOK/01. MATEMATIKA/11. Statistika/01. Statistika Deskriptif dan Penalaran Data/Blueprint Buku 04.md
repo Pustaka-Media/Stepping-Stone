@@ -6,6 +6,7 @@
 
 <details>
 <summary><h2>Bab 1: Gagasan siklus investigasi</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 1: Gagasan siklus investigasi, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Bab ini berada dalam buku "Penalaran Statistika: dari Pertanyaan hingga Kesimpulan" (Bidang Matematika, cabang Statistika, kelompok 01. Statistika Deskriptif dan Penalaran Data). Isi bab bergerak melalui pertanyaan sampai kesimpulan; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan siklus investigasi sebagai benang merah bahasannya.</p>
 
@@ -277,6 +278,7 @@
 
 <details>
 <summary><h2>Bab 2: Merumuskan pertanyaan yang dapat dijawab data</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 2: Merumuskan pertanyaan yang dapat dijawab data, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Bab ini berada dalam buku "Penalaran Statistika: dari Pertanyaan hingga Kesimpulan" (Bidang Matematika, cabang Statistika, kelompok 01. Statistika Deskriptif dan Penalaran Data). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan merumuskan pertanyaan yang dapat dijawab data sebagai benang merah bahasannya.</p>
 
@@ -499,6 +501,7 @@
 
 <details>
 <summary><h2>Bab 3: Menentukan peubah yang diukur</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 3: Menentukan peubah yang diukur, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Penalaran Statistika: dari Pertanyaan hingga Kesimpulan" (Bidang Matematika, cabang Statistika, kelompok 01. Statistika Deskriptif dan Penalaran Data). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menentukan peubah yang diukur sebagai benang merah bahasannya.</p>
 
@@ -730,6 +733,7 @@
 
 <details>
 <summary><h2>Bab 4: Merancang cara pengumpulan data</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 4: Merancang cara pengumpulan data, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Penalaran Statistika: dari Pertanyaan hingga Kesimpulan" (Bidang Matematika, cabang Statistika, kelompok 01. Statistika Deskriptif dan Penalaran Data). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan merancang cara pengumpulan data sebagai benang merah bahasannya.</p>
 
@@ -998,6 +1002,7 @@
 
 <details>
 <summary><h2>Bab 5: Sumber data primer dan sekunder</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 5: Sumber data primer dan sekunder, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Penalaran Statistika: dari Pertanyaan hingga Kesimpulan" (Bidang Matematika, cabang Statistika, kelompok 01. Statistika Deskriptif dan Penalaran Data). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sumber data primer dan sekunder sebagai benang merah bahasannya.</p>
 
@@ -1220,6 +1225,7 @@
 
 <details>
 <summary><h2>Bab 6: Menilai mutu data</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 6: Menilai mutu data, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Penalaran Statistika: dari Pertanyaan hingga Kesimpulan" (Bidang Matematika, cabang Statistika, kelompok 01. Statistika Deskriptif dan Penalaran Data). Isi bab bergerak melalui kelengkapan; Ketepatan; Kebaruan; Contoh kasus. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menilai mutu data sebagai benang merah bahasannya.</p>
 
@@ -1442,6 +1448,7 @@
 
 <details>
 <summary><h2>Bab 7: Galat pengukuran dan galat penarikan</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 7: Galat pengukuran dan galat penarikan, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Penalaran Statistika: dari Pertanyaan hingga Kesimpulan" (Bidang Matematika, cabang Statistika, kelompok 01. Statistika Deskriptif dan Penalaran Data). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan galat pengukuran dan galat penarikan sebagai benang merah bahasannya.</p>
 
@@ -1722,6 +1729,7 @@
 
 <details>
 <summary><h2>Bab 8: Menyusun analisis bertahap</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 8: Menyusun analisis bertahap, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Penalaran Statistika: dari Pertanyaan hingga Kesimpulan" (Bidang Matematika, cabang Statistika, kelompok 01. Statistika Deskriptif dan Penalaran Data). Isi bab bergerak melalui eksplorasi lalu uji; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menyusun analisis bertahap sebagai benang merah bahasannya.</p>
 
@@ -1953,6 +1961,7 @@
 
 <details>
 <summary><h2>Bab 9: Menafsirkan hasil dengan hati-hati</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 9: Menafsirkan hasil dengan hati-hati, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Penalaran Statistika: dari Pertanyaan hingga Kesimpulan" (Bidang Matematika, cabang Statistika, kelompok 01. Statistika Deskriptif dan Penalaran Data). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menafsirkan hasil dengan hati-hati sebagai benang merah bahasannya.</p>
 
@@ -2184,6 +2193,7 @@
 
 <details>
 <summary><h2>Bab 10: Menyusun kesimpulan dan batasnya</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 10: Menyusun kesimpulan dan batasnya, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Bab ini berada dalam buku "Penalaran Statistika: dari Pertanyaan hingga Kesimpulan" (Bidang Matematika, cabang Statistika, kelompok 01. Statistika Deskriptif dan Penalaran Data). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menyusun kesimpulan dan batasnya sebagai benang merah bahasannya.</p>
 
@@ -2458,6 +2468,7 @@
 
 <details>
 <summary><h2>Bab 11: Menyampaikan hasil kepada pembaca</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 11: Menyampaikan hasil kepada pembaca, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Penalaran Statistika: dari Pertanyaan hingga Kesimpulan" (Bidang Matematika, cabang Statistika, kelompok 01. Statistika Deskriptif dan Penalaran Data). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menyampaikan hasil kepada pembaca sebagai benang merah bahasannya.</p>
 
@@ -2686,6 +2697,7 @@
 
 <details>
 <summary><h2>Bab 12: Kesalahan umum penalaran</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 12: Kesalahan umum penalaran, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Bab ini berada dalam buku "Penalaran Statistika: dari Pertanyaan hingga Kesimpulan" (Bidang Matematika, cabang Statistika, kelompok 01. Statistika Deskriptif dan Penalaran Data). Isi bab bergerak melalui melompat ke kesimpulan sebab; Menyembunyikan batas data; Menyesuaikan pertanyaan dengan hasil; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum penalaran sebagai benang merah bahasannya.</p>
 
@@ -2911,6 +2923,7 @@
 
 <details>
 <summary><h2>Bab 13: Latihan merumuskan pertanyaan</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 13: Latihan merumuskan pertanyaan, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Penalaran Statistika: dari Pertanyaan hingga Kesimpulan" (Bidang Matematika, cabang Statistika, kelompok 01. Statistika Deskriptif dan Penalaran Data). Isi bab bergerak melalui soal sekolah; Soal pasar; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan merumuskan pertanyaan sebagai benang merah bahasannya.</p>
 
@@ -3185,6 +3198,7 @@
 
 <details>
 <summary><h2>Bab 14: Latihan menilai data</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 14: Latihan menilai data, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Penalaran Statistika: dari Pertanyaan hingga Kesimpulan" (Bidang Matematika, cabang Statistika, kelompok 01. Statistika Deskriptif dan Penalaran Data). Isi bab bergerak melalui soal data lengkap; Soal data bolong; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan menilai data sebagai benang merah bahasannya.</p>
 
@@ -3407,6 +3421,7 @@
 
 <details>
 <summary><h2>Bab 15: Soal cerita kepuasan pelanggan kantin</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 15: Soal cerita kepuasan pelanggan kantin, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Penalaran Statistika: dari Pertanyaan hingga Kesimpulan" (Bidang Matematika, cabang Statistika, kelompok 01. Statistika Deskriptif dan Penalaran Data). Isi bab bergerak melalui membaca pertanyaan; Merancang data; Menganalisis; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita kepuasan pelanggan kantin sebagai benang merah bahasannya.</p>
 
@@ -3635,6 +3650,7 @@
 
 <details>
 <summary><h2>Bab 16: Menaksir kekuatan kesimpulan</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 16: Menaksir kekuatan kesimpulan, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Penalaran Statistika: dari Pertanyaan hingga Kesimpulan" (Bidang Matematika, cabang Statistika, kelompok 01. Statistika Deskriptif dan Penalaran Data). Isi bab bergerak melalui contoh pembanding; Memeriksa kewajaran; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir kekuatan kesimpulan sebagai benang merah bahasannya.</p>
 
@@ -3903,6 +3919,7 @@
 
 <details>
 <summary><h2>Bab 17: Tabel tahap investigasi</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 17: Tabel tahap investigasi, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Penalaran Statistika: dari Pertanyaan hingga Kesimpulan" (Bidang Matematika, cabang Statistika, kelompok 01. Statistika Deskriptif dan Penalaran Data). Isi bab bergerak melalui kolom tahap; Kolom keluaran tahap; Contoh pengisian; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel tahap investigasi sebagai benang merah bahasannya.</p>
 
@@ -4131,6 +4148,7 @@
 
 <details>
 <summary><h2>Bab 18: Kajian kasus evaluasi program belajar</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 18: Kajian kasus evaluasi program belajar, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Penalaran Statistika: dari Pertanyaan hingga Kesimpulan" (Bidang Matematika, cabang Statistika, kelompok 01. Statistika Deskriptif dan Penalaran Data). Isi bab bergerak melalui membaca data; Menganalisis; Menyimpulkan; Menyusun laporan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus evaluasi program belajar sebagai benang merah bahasannya.</p>
 
@@ -4365,6 +4383,7 @@
 
 <details>
 <summary><h2>Bab 19: Menyusun laporan investigasi singkat</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 19: Menyusun laporan investigasi singkat, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Penalaran Statistika: dari Pertanyaan hingga Kesimpulan" (Bidang Matematika, cabang Statistika, kelompok 01. Statistika Deskriptif dan Penalaran Data). Isi bab bergerak melalui kerangka laporan; Contoh laporan satu halaman; Memeriksa kejelasan bahasa; Menyimpulkan isi laporan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menyusun laporan investigasi singkat sebagai benang merah bahasannya.</p>
 
@@ -4636,6 +4655,7 @@
 
 <details>
 <summary><h2>Bab 20: Etika data dan keterbukaan cara</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 20: Etika data dan keterbukaan cara, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Penalaran Statistika: dari Pertanyaan hingga Kesimpulan" (Bidang Matematika, cabang Statistika, kelompok 01. Statistika Deskriptif dan Penalaran Data). Isi bab bergerak melalui izin dan kerahasiaan; Contoh pelanggaran kecil; Memeriksa keterbukaan cara; Menyimpulkan aturan pakai. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan etika data dan keterbukaan cara sebagai benang merah bahasannya.</p>
 

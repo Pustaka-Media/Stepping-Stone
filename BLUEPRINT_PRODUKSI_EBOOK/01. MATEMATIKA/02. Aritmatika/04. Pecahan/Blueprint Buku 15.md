@@ -1626,7 +1626,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu memeriksa hasil sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Di akhir subbab, pembaca mampu memeriksa hasil sekaligus memeriksa sendiri hasil pekerjaannya pada bahasan E. Memeriksa hasil.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Gagasan utama pecahan senilai dengan desimal dibedah dari sisi memeriksa hasil</li>
@@ -1774,7 +1774,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu memeriksa hasil sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Di akhir subbab, pembaca mampu memeriksa hasil sekaligus memeriksa sendiri hasil pekerjaannya pada bahasan C. Memeriksa hasil.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian pokok penyebut seratus ditinjau khusus lewat memeriksa hasil</li>
@@ -2147,7 +2147,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil latihan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Sasaran subbab ini ialah pembaca terampil latihan tanpa bergantung pada contoh yang sudah dikerjakan pada bahasan E. Latihan.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Gagasan utama pecahan campuran dan senilai dibedah dari sisi latihan</li>

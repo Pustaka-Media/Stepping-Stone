@@ -6,6 +6,7 @@
 
 <details>
 <summary><h2>Bab 1: Gagasan bijeksi</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 1: Gagasan bijeksi, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Bijeksi dan Bukti Kombinatorial" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui pemasangan satu ke satu; Contoh dua himpunan kecil; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan bijeksi sebagai benang merah bahasannya.</p>
 
@@ -274,6 +275,7 @@
 
 <details>
 <summary><h2>Bab 2: Bijeksi sebagai alat hitung</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 2: Bijeksi sebagai alat hitung, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Bijeksi dan Bukti Kombinatorial" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui menghitung lewat pasangan; Contoh himpunan bagian; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bijeksi sebagai alat hitung sebagai benang merah bahasannya.</p>
 
@@ -502,6 +504,7 @@
 
 <details>
 <summary><h2>Bab 3: Menghitung dua cara</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 3: Menghitung dua cara, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Bijeksi dan Bukti Kombinatorial" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui satu objek dua sudut hitung; Contoh identitas kecil; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menghitung dua cara sebagai benang merah bahasannya.</p>
 
@@ -733,6 +736,7 @@
 
 <details>
 <summary><h2>Bab 4: Bukti kombinatorial identitas</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 4: Bukti kombinatorial identitas, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Bijeksi dan Bukti Kombinatorial" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui memilih cerita yang cocok; Contoh identitas Pascal; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti kombinatorial identitas sebagai benang merah bahasannya.</p>
 
@@ -1010,6 +1014,7 @@
 
 <details>
 <summary><h2>Bab 5: Bukti dengan himpunan bagian</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 5: Bukti dengan himpunan bagian, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Bijeksi dan Bukti Kombinatorial" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui menghitung pasangan bagian; Contoh bilangan kecil; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dengan himpunan bagian sebagai benang merah bahasannya.</p>
 
@@ -1241,6 +1246,7 @@
 
 <details>
 <summary><h2>Bab 6: Bukti dengan lintasan kisi</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 6: Bukti dengan lintasan kisi, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Bab ini berada dalam buku "Bijeksi dan Bukti Kombinatorial" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui jalur dalam kotak; Contoh kisi kecil; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dengan lintasan kisi sebagai benang merah bahasannya.</p>
 
@@ -1466,6 +1472,7 @@
 
 <details>
 <summary><h2>Bab 7: Bijeksi pada susunan</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 7: Bijeksi pada susunan, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Bijeksi dan Bukti Kombinatorial" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui memindahkan susunan ke susunan lain; Contoh susunan terlarang; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bijeksi pada susunan sebagai benang merah bahasannya.</p>
 
@@ -1740,6 +1747,7 @@
 
 <details>
 <summary><h2>Bab 8: Bijeksi pada partisi</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 8: Bijeksi pada partisi, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Bijeksi dan Bukti Kombinatorial" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui membagi objek ke bagian; Contoh bilangan kecil; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bijeksi pada partisi sebagai benang merah bahasannya.</p>
 
@@ -1971,6 +1979,7 @@
 
 <details>
 <summary><h2>Bab 9: Bukti tanpa hitung ganda</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 9: Bukti tanpa hitung ganda, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Bab ini berada dalam buku "Bijeksi dan Bukti Kombinatorial" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui memastikan terhitung sekali; Contoh bilangan kecil; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti tanpa hitung ganda sebagai benang merah bahasannya.</p>
 
@@ -2205,6 +2214,7 @@
 
 <details>
 <summary><h2>Bab 10: Bukti tanpa kekurangan</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 10: Bukti tanpa kekurangan, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Bijeksi dan Bukti Kombinatorial" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui memastikan semua terhitung; Contoh bilangan kecil; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti tanpa kekurangan sebagai benang merah bahasannya.</p>
 
@@ -2479,6 +2489,7 @@
 
 <details>
 <summary><h2>Bab 11: Kesalahan umum bukti kombinatorial</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 11: Kesalahan umum bukti kombinatorial, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Bijeksi dan Bukti Kombinatorial" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui cerita hitung tak cocok; Objek terhitung dua kali; Ada objek terlewat; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum bukti kombinatorial sebagai benang merah bahasannya.</p>
 
@@ -2710,6 +2721,7 @@
 
 <details>
 <summary><h2>Bab 12: Latihan menyusun bijeksi</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 12: Latihan menyusun bijeksi, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Bijeksi dan Bukti Kombinatorial" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui soal dua himpunan; Soal susunan; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan menyusun bijeksi sebagai benang merah bahasannya.</p>
 
@@ -2935,6 +2947,7 @@
 
 <details>
 <summary><h2>Bab 13: Latihan bukti dua cara</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 13: Latihan bukti dua cara, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Bijeksi dan Bukti Kombinatorial" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui soal identitas; Soal himpunan bagian; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan bukti dua cara sebagai benang merah bahasannya.</p>
 
@@ -3212,6 +3225,7 @@
 
 <details>
 <summary><h2>Bab 14: Soal cerita pemasangan</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 14: Soal cerita pemasangan, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Bijeksi dan Bukti Kombinatorial" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui membaca kasus; Menyusun bijeksi; Memeriksa; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita pemasangan sebagai benang merah bahasannya.</p>
 
@@ -3443,6 +3457,7 @@
 
 <details>
 <summary><h2>Bab 15: Identitas lanjut dengan bijeksi</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 15: Identitas lanjut dengan bijeksi, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Bijeksi dan Bukti Kombinatorial" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui contoh jumlah kuadrat koefisien; Memeriksa hasil; Menyimpulkan; Menuliskan rapi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan identitas lanjut dengan bijeksi sebagai benang merah bahasannya.</p>
 
@@ -3668,6 +3683,7 @@
 
 <details>
 <summary><h2>Bab 16: Menilai bukti orang lain</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 16: Menilai bukti orang lain, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Bijeksi dan Bukti Kombinatorial" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui membaca bukti; Mencari celah; Memberi saran; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menilai bukti orang lain sebagai benang merah bahasannya.</p>
 
@@ -3939,6 +3955,7 @@
 
 <details>
 <summary><h2>Bab 17: Gabungan bijeksi dan inklusi</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 17: Gabungan bijeksi dan inklusi, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Bijeksi dan Bukti Kombinatorial" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui membaca soal; Memilih alat; Menghitung; Memeriksa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gabungan bijeksi dan inklusi sebagai benang merah bahasannya.</p>
 
@@ -4167,6 +4184,7 @@
 
 <details>
 <summary><h2>Bab 18: Kajian kasus penomoran kursi</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 18: Kajian kasus penomoran kursi, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Bab ini berada dalam buku "Bijeksi dan Bukti Kombinatorial" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui membaca aturan; Menyusun bijeksi; Menghitung; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus penomoran kursi sebagai benang merah bahasannya.</p>
 

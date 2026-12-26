@@ -1029,7 +1029,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu membandingkan dengan cara biasa sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Di akhir subbab, pembaca mampu membandingkan dengan cara biasa sekaligus memeriksa sendiri hasil pekerjaannya pada bahasan C. Membandingkan dengan cara biasa pada mengurangkan dari bilangan bulat.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kedudukan membandingkan dengan cara biasa terhadap subbab sebelum dan sesudahnya dalam mengurangkan dari bilangan bulat</li>
@@ -1056,7 +1056,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menguji trik pada bilangan lain secara berurutan dan tidak melompat langkah.</p>
+  <p>Subbab ini melatih pembaca agar dapat menguji trik pada bilangan lain secara berurutan dan tidak melompat langkah pada bahasan D. Menguji trik pada bilangan lain pada mengurangkan dari bilangan bulat.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian mengurangkan dari bilangan bulat sebagaimana dipakai khusus oleh menguji trik pada bilangan lain</li>
@@ -1256,7 +1256,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil memilih trik yang tepat tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Sasaran subbab ini ialah pembaca terampil memilih trik yang tepat tanpa bergantung pada contoh yang sudah dikerjakan pada bahasan E. Memilih trik yang tepat pada selisih kuadrat.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kedudukan memilih trik yang tepat terhadap subbab sebelum dan sesudahnya dalam selisih kuadrat</li>
@@ -1822,7 +1822,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menguji trik pada bilangan lain secara berurutan dan tidak melompat langkah.</p>
+  <p>Subbab ini melatih pembaca agar dapat menguji trik pada bilangan lain secara berurutan dan tidak melompat langkah pada bahasan D. Menguji trik pada bilangan lain pada pembagian cepat.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian yang menjadi tumpuan menguji trik pada bilangan lain dan bedanya dari pokok tetangga</li>
@@ -2188,7 +2188,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat contoh secara berurutan dan tidak melompat langkah.</p>
+  <p>Subbab ini melatih pembaca agar dapat contoh secara berurutan dan tidak melompat langkah pada bahasan B. Contoh pada keterbagian sebagai jalan pintas.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian keterbagian sebagai jalan pintas sebagaimana dipakai khusus oleh contoh</li>
@@ -2229,7 +2229,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat membandingkan dengan cara biasa secara berurutan dan tidak melompat langkah.</p>
+  <p>Subbab ini melatih pembaca agar dapat membandingkan dengan cara biasa secara berurutan dan tidak melompat langkah pada bahasan C. Membandingkan dengan cara biasa pada keterbagian sebagai jalan pintas.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Letak membandingkan dengan cara biasa di antara subbab-subbab keterbagian sebagai jalan pintas beserta tekanan khasnya</li>
@@ -2384,7 +2384,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat contoh secara berurutan dan tidak melompat langkah.</p>
+  <p>Subbab ini melatih pembaca agar dapat contoh secara berurutan dan tidak melompat langkah pada bahasan B. Contoh pada taksiran cepat.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Letak contoh di antara subbab-subbab taksiran cepat beserta tekanan khasnya</li>
@@ -2431,7 +2431,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu membandingkan dengan cara biasa sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Di akhir subbab, pembaca mampu membandingkan dengan cara biasa sekaligus memeriksa sendiri hasil pekerjaannya pada bahasan C. Membandingkan dengan cara biasa pada taksiran cepat.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kedudukan membandingkan dengan cara biasa terhadap subbab sebelum dan sesudahnya dalam taksiran cepat</li>
@@ -2458,7 +2458,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menguji trik pada bilangan lain tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Sasaran subbab ini ialah pembaca terampil menguji trik pada bilangan lain tanpa bergantung pada contoh yang sudah dikerjakan pada bahasan D. Menguji trik pada bilangan lain pada taksiran cepat.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Di antara membandingkan dengan cara biasa dan memilih trik yang tepat, hanya subbab inilah yang menuntaskan menguji trik pada bilangan lain dalam rangkaian taksiran cepat.</li>
@@ -2648,7 +2648,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu membandingkan dengan cara biasa sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Di akhir subbab, pembaca mampu membandingkan dengan cara biasa sekaligus memeriksa sendiri hasil pekerjaannya pada bahasan C. Membandingkan dengan cara biasa pada memeriksa hasil cara kedua.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Berbeda dari memeriksa paritas yang mendahuluinya, subbab ini menekankan membandingkan dengan cara biasa; sesudahnya barulah menguji trik pada bilangan lain dikerjakan.</li>
@@ -2675,7 +2675,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menguji trik pada bilangan lain tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Sasaran subbab ini ialah pembaca terampil menguji trik pada bilangan lain tanpa bergantung pada contoh yang sudah dikerjakan pada bahasan D. Menguji trik pada bilangan lain pada memeriksa hasil cara kedua.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Berbeda dari membandingkan dengan cara biasa yang mendahuluinya, subbab ini menekankan menguji trik pada bilangan lain; sesudahnya barulah memilih trik yang tepat dikerjakan.</li>
@@ -2702,7 +2702,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat memilih trik yang tepat secara berurutan dan tidak melompat langkah.</p>
+  <p>Subbab ini melatih pembaca agar dapat memilih trik yang tepat secara berurutan dan tidak melompat langkah pada bahasan E. Memilih trik yang tepat pada memeriksa hasil cara kedua.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Di antara menguji trik pada bilangan lain dan ciri bilangan yang mudah, hanya subbab inilah yang menuntaskan memilih trik yang tepat dalam rangkaian memeriksa hasil cara kedua.</li>
@@ -2804,7 +2804,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu contoh sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Di akhir subbab, pembaca mampu contoh sekaligus memeriksa sendiri hasil pekerjaannya pada bahasan B. Contoh pada mengenali bentuk bilangan.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Di antara ciri bilangan yang mudah dan membandingkan dengan cara biasa, hanya subbab inilah yang menuntaskan contoh dalam rangkaian mengenali bentuk bilangan.</li>
@@ -2845,7 +2845,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil membandingkan dengan cara biasa tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Sasaran subbab ini ialah pembaca terampil membandingkan dengan cara biasa tanpa bergantung pada contoh yang sudah dikerjakan pada bahasan C. Membandingkan dengan cara biasa pada mengenali bentuk bilangan.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Di antara contoh dan memilih trik yang tepat, hanya subbab inilah yang menuntaskan membandingkan dengan cara biasa dalam rangkaian mengenali bentuk bilangan.</li>
@@ -2872,7 +2872,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat memilih trik yang tepat secara berurutan dan tidak melompat langkah.</p>
+  <p>Subbab ini melatih pembaca agar dapat memilih trik yang tepat secara berurutan dan tidak melompat langkah pada bahasan D. Memilih trik yang tepat pada mengenali bentuk bilangan.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian yang menjadi tumpuan memilih trik yang tepat dan bedanya dari pokok tetangga</li>
@@ -3242,7 +3242,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu membandingkan dengan cara biasa sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Di akhir subbab, pembaca mampu membandingkan dengan cara biasa sekaligus memeriksa sendiri hasil pekerjaannya pada bahasan C. Membandingkan dengan cara biasa pada latihan berwaktu.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kedudukannya khas: subbab ini berdiri sesudah menentukan batas waktu dan sebelum memilih trik yang tepat, dan tekanan membandingkan dengan cara biasa tidak dibahas oleh keduanya.</li>
@@ -3308,7 +3308,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat menguji trik pada bilangan lain secara berurutan dan tidak melompat langkah.</p>
+  <p>Subbab ini melatih pembaca agar dapat menguji trik pada bilangan lain secara berurutan dan tidak melompat langkah pada bahasan E. Menguji trik pada bilangan lain pada latihan berwaktu.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Di antara memilih trik yang tepat dan menulis trik pada kartu, hanya subbab inilah yang menuntaskan menguji trik pada bilangan lain dalam rangkaian latihan berwaktu.</li>
@@ -3427,7 +3427,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu memilih trik yang tepat sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Di akhir subbab, pembaca mampu memilih trik yang tepat sekaligus memeriksa sendiri hasil pekerjaannya pada bahasan D. Memilih trik yang tepat pada proyek kartu trik berhitung.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Letak memilih trik yang tepat di antara subbab-subbab proyek kartu trik berhitung beserta tekanan khasnya</li>

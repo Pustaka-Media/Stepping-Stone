@@ -1163,7 +1163,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat memeriksa hasil secara berurutan dan tidak melompat langkah.</p>
+  <p>Subbab ini melatih pembaca agar dapat memeriksa hasil secara berurutan dan tidak melompat langkah pada bahasan C. Memeriksa hasil.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Gagasan utama faktorisasi bilangan besar dibedah dari sisi memeriksa hasil</li>
@@ -1577,7 +1577,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat contoh bilangan besar secara berurutan dan tidak melompat langkah.</p>
+  <p>Subbab ini melatih pembaca agar dapat contoh bilangan besar secara berurutan dan tidak melompat langkah pada bahasan C. Contoh bilangan besar.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Gagasan utama fPB dengan algoritma Euclid dibedah dari sisi contoh bilangan besar</li>
@@ -2122,7 +2122,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat memeriksa hasil secara berurutan dan tidak melompat langkah.</p>
+  <p>Subbab ini melatih pembaca agar dapat memeriksa hasil secara berurutan dan tidak melompat langkah pada bahasan C. Memeriksa hasil.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian pokok fPB dalam pembagian rata ditinjau khusus lewat memeriksa hasil</li>
@@ -2182,7 +2182,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menulis kesimpulan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Sasaran subbab ini ialah pembaca terampil menulis kesimpulan tanpa bergantung pada contoh yang sudah dikerjakan pada bahasan E. Menulis kesimpulan.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Inti fPB dalam pembagian rata yang menjadi perhatian di sini ialah menulis kesimpulan</li>
@@ -2283,7 +2283,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil contoh tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Sasaran subbab ini ialah pembaca terampil contoh tanpa bergantung pada contoh yang sudah dikerjakan pada bahasan B. Contoh.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian pokok fPB memotong bahan ditinjau khusus lewat contoh</li>
@@ -2313,7 +2313,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat memeriksa hasil secara berurutan dan tidak melompat langkah.</p>
+  <p>Subbab ini melatih pembaca agar dapat memeriksa hasil secara berurutan dan tidak melompat langkah pada bahasan C. Memeriksa hasil.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian pokok fPB memotong bahan ditinjau khusus lewat memeriksa hasil</li>
@@ -2446,7 +2446,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil contoh tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Sasaran subbab ini ialah pembaca terampil contoh tanpa bergantung pada contoh yang sudah dikerjakan pada bahasan B. Contoh.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Inti penyederhanaan pecahan dengan FPB yang menjadi perhatian di sini ialah contoh</li>
@@ -2918,7 +2918,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menulis kesimpulan tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Sasaran subbab ini ialah pembaca terampil menulis kesimpulan tanpa bergantung pada contoh yang sudah dikerjakan pada bahasan D. Menulis kesimpulan.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian pokok soal cerita FPB ditinjau khusus lewat menulis kesimpulan</li>

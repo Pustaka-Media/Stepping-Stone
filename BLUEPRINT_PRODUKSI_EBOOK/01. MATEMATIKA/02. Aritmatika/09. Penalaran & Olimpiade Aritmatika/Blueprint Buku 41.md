@@ -322,7 +322,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu mencoba kasus kecil sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Di akhir subbab, pembaca mampu mencoba kasus kecil sekaligus memeriksa sendiri hasil pekerjaannya pada bahasan C. Mencoba kasus kecil pada mencoba kasus kecil.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Di antara mengamati pola dan membandingkan strategi, hanya subbab inilah yang menuntaskan mencoba kasus kecil dalam rangkaian mencoba kasus kecil.</li>
@@ -528,7 +528,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu mencoba kasus kecil sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Di akhir subbab, pembaca mampu mencoba kasus kecil sekaligus memeriksa sendiri hasil pekerjaannya pada bahasan C. Mencoba kasus kecil pada soal bilangan dan digit.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Berbeda dari contoh yang mendahuluinya, subbab ini menekankan mencoba kasus kecil; sesudahnya barulah membandingkan strategi dikerjakan.</li>
@@ -795,7 +795,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu mencoba kasus kecil sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Di akhir subbab, pembaca mampu mencoba kasus kecil sekaligus memeriksa sendiri hasil pekerjaannya pada bahasan C. Mencoba kasus kecil pada soal sisa dan keterbagian.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian soal sisa dan keterbagian sebagaimana dipakai khusus oleh mencoba kasus kecil</li>
@@ -873,7 +873,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menulis jawaban lengkap sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Di akhir subbab, pembaca mampu menulis jawaban lengkap sekaligus memeriksa sendiri hasil pekerjaannya pada bahasan E. Menulis jawaban lengkap pada soal sisa dan keterbagian.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian soal sisa dan keterbagian sebagaimana dipakai khusus oleh menulis jawaban lengkap</li>
@@ -1356,7 +1356,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu menulis jawaban lengkap sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Di akhir subbab, pembaca mampu menulis jawaban lengkap sekaligus memeriksa sendiri hasil pekerjaannya pada bahasan E. Menulis jawaban lengkap pada soal umur dan perbandingan.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian soal umur dan perbandingan sebagaimana dipakai khusus oleh menulis jawaban lengkap</li>
@@ -1463,7 +1463,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu contoh sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Di akhir subbab, pembaca mampu contoh sekaligus memeriksa sendiri hasil pekerjaannya pada bahasan B. Contoh pada soal kerja bersama.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Di antara laju kerja dan mencoba kasus kecil, hanya subbab inilah yang menuntaskan contoh dalam rangkaian soal kerja bersama.</li>
@@ -2125,7 +2125,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menulis jawaban lengkap tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Sasaran subbab ini ialah pembaca terampil menulis jawaban lengkap tanpa bergantung pada contoh yang sudah dikerjakan pada bahasan E. Menulis jawaban lengkap pada soal kecepatan.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Hal pertama yang ditegaskan pada menulis jawaban lengkap: pengertian pokoknya dalam soal kecepatan</li>
@@ -2224,7 +2224,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil contoh tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Sasaran subbab ini ialah pembaca terampil contoh tanpa bergantung pada contoh yang sudah dikerjakan pada bahasan B. Contoh pada soal menghitung banyak cara.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Letak contoh di antara subbab-subbab soal menghitung banyak cara beserta tekanan khasnya</li>
@@ -2617,7 +2617,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil membandingkan strategi tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Sasaran subbab ini ialah pembaca terampil membandingkan strategi tanpa bergantung pada contoh yang sudah dikerjakan pada bahasan D. Membandingkan strategi pada soal kandang merpati.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kedudukannya khas: subbab ini berdiri sesudah mencoba kasus kecil dan sebelum menulis jawaban lengkap, dan tekanan membandingkan strategi tidak dibahas oleh keduanya.</li>
@@ -2747,7 +2747,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu contoh sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Di akhir subbab, pembaca mampu contoh sekaligus memeriksa sendiri hasil pekerjaannya pada bahasan B. Contoh pada soal pola dan barisan.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian soal pola dan barisan sebagaimana dipakai khusus oleh contoh</li>
@@ -2786,7 +2786,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat mencoba kasus kecil secara berurutan dan tidak melompat langkah.</p>
+  <p>Subbab ini melatih pembaca agar dapat mencoba kasus kecil secara berurutan dan tidak melompat langkah pada bahasan C. Mencoba kasus kecil pada soal pola dan barisan.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kedudukan mencoba kasus kecil terhadap subbab sebelum dan sesudahnya dalam soal pola dan barisan</li>
@@ -2823,7 +2823,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil membandingkan strategi tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Sasaran subbab ini ialah pembaca terampil membandingkan strategi tanpa bergantung pada contoh yang sudah dikerjakan pada bahasan D. Membandingkan strategi pada soal pola dan barisan.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kedudukannya khas: subbab ini berdiri sesudah mencoba kasus kecil dan sebelum menulis jawaban lengkap, dan tekanan membandingkan strategi tidak dibahas oleh keduanya.</li>
@@ -3055,7 +3055,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu membandingkan strategi sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Di akhir subbab, pembaca mampu membandingkan strategi sekaligus memeriksa sendiri hasil pekerjaannya pada bahasan D. Membandingkan strategi pada soal uang dan kembalian.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kembalian dihitung dengan pengurangan langsung dan dengan menambah naik menuju uang bayar.</li>
@@ -3109,7 +3109,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil menulis jawaban lengkap tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Sasaran subbab ini ialah pembaca terampil menulis jawaban lengkap tanpa bergantung pada contoh yang sudah dikerjakan pada bahasan E. Menulis jawaban lengkap pada soal uang dan kembalian.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Letak menulis jawaban lengkap di antara subbab-subbab soal uang dan kembalian beserta tekanan khasnya</li>
@@ -3268,7 +3268,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Di akhir subbab, pembaca mampu mencoba kasus kecil sekaligus memeriksa sendiri hasil pekerjaannya.</p>
+  <p>Di akhir subbab, pembaca mampu mencoba kasus kecil sekaligus memeriksa sendiri hasil pekerjaannya pada bahasan C. Mencoba kasus kecil pada soal luas dan keliling.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengertian soal luas dan keliling sebagaimana dipakai khusus oleh mencoba kasus kecil</li>
@@ -3541,7 +3541,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Subbab ini melatih pembaca agar dapat membandingkan strategi secara berurutan dan tidak melompat langkah.</p>
+  <p>Subbab ini melatih pembaca agar dapat membandingkan strategi secara berurutan dan tidak melompat langkah pada bahasan D. Membandingkan strategi pada menulis jawaban olimpiade.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Letak membandingkan strategi di antara subbab-subbab menulis jawaban olimpiade beserta tekanan khasnya</li>
@@ -4152,7 +4152,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Sasaran subbab ini ialah pembaca terampil membandingkan strategi tanpa bergantung pada contoh yang sudah dikerjakan.</p>
+  <p>Sasaran subbab ini ialah pembaca terampil membandingkan strategi tanpa bergantung pada contoh yang sudah dikerjakan pada bahasan D. Membandingkan strategi pada menguji olimpiade dasar.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Mengapa membandingkan strategi ditempatkan pada rangkaian menguji olimpiade dasar dan pengertian apa yang menopangnya</li>

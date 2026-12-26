@@ -6,6 +6,7 @@
 
 <details>
 <summary><h2>Bab 1: Gagasan multinomial</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 1: Gagasan multinomial, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Teorema Multinomial dan Identitas Koefisien" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui lebih dari dua suku dipangkatkan; Pola koefisien; Contoh tiga suku; Membaca hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan multinomial sebagai benang merah bahasannya.</p>
 
@@ -277,6 +278,7 @@
 
 <details>
 <summary><h2>Bab 2: Koefisien multinomial</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 2: Koefisien multinomial, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Teorema Multinomial dan Identitas Koefisien" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui rumus faktorial pembagi; Contoh pangkat tiga; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan koefisien multinomial sebagai benang merah bahasannya.</p>
 
@@ -505,6 +507,7 @@
 
 <details>
 <summary><h2>Bab 3: Multinomial dan binomial</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 3: Multinomial dan binomial, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Teorema Multinomial dan Identitas Koefisien" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui kasus dua suku sebagai khusus; Contoh pembanding; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan multinomial dan binomial sebagai benang merah bahasannya.</p>
 
@@ -730,6 +733,7 @@
 
 <details>
 <summary><h2>Bab 4: Suku umum multinomial</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 4: Suku umum multinomial, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Teorema Multinomial dan Identitas Koefisien" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui menentukan susunan pangkat; Contoh tiga variabel; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan suku umum multinomial sebagai benang merah bahasannya.</p>
 
@@ -1004,6 +1008,7 @@
 
 <details>
 <summary><h2>Bab 5: Menghitung koefisien tertentu</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 5: Menghitung koefisien tertentu, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Bab ini berada dalam buku "Teorema Multinomial dan Identitas Koefisien" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui mencari susunan pangkat; Contoh pangkat empat; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menghitung koefisien tertentu sebagai benang merah bahasannya.</p>
 
@@ -1229,6 +1234,7 @@
 
 <details>
 <summary><h2>Bab 6: Jumlah koefisien multinomial</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 6: Jumlah koefisien multinomial, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Bab ini berada dalam buku "Teorema Multinomial dan Identitas Koefisien" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui substitusi nilai satu; Contoh pangkat tiga; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan jumlah koefisien multinomial sebagai benang merah bahasannya.</p>
 
@@ -1451,6 +1457,7 @@
 
 <details>
 <summary><h2>Bab 7: Identitas koefisien lanjut</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 7: Identitas koefisien lanjut, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Teorema Multinomial dan Identitas Koefisien" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui penjumlahan koefisien tertentu; Contoh bilangan kecil; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan identitas koefisien lanjut sebagai benang merah bahasannya.</p>
 
@@ -1722,6 +1729,7 @@
 
 <details>
 <summary><h2>Bab 8: Multinomial pada pembagian objek</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 8: Multinomial pada pembagian objek, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Teorema Multinomial dan Identitas Koefisien" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui membagi ke beberapa kotak; Contoh enam bola; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan multinomial pada pembagian objek sebagai benang merah bahasannya.</p>
 
@@ -1950,6 +1958,7 @@
 
 <details>
 <summary><h2>Bab 9: Multinomial dengan objek sejenis</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 9: Multinomial dengan objek sejenis, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Bab ini berada dalam buku "Teorema Multinomial dan Identitas Koefisien" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui pembagian berulang jenis sama; Contoh dua kotak; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan multinomial dengan objek sejenis sebagai benang merah bahasannya.</p>
 
@@ -2172,6 +2181,7 @@
 
 <details>
 <summary><h2>Bab 10: Urutan kelompok berlabel</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 10: Urutan kelompok berlabel, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Teorema Multinomial dan Identitas Koefisien" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui kelompok dibedakan nama; Contoh tiga label; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan urutan kelompok berlabel sebagai benang merah bahasannya.</p>
 
@@ -2446,6 +2456,7 @@
 
 <details>
 <summary><h2>Bab 11: Bukti kombinatorial multinomial</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 11: Bukti kombinatorial multinomial, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Teorema Multinomial dan Identitas Koefisien" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui menghitung dengan dua cara; Contoh bilangan kecil; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti kombinatorial multinomial sebagai benang merah bahasannya.</p>
 
@@ -2677,6 +2688,7 @@
 
 <details>
 <summary><h2>Bab 12: Kesalahan umum multinomial</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 12: Kesalahan umum multinomial, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Teorema Multinomial dan Identitas Koefisien" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui lupa membagi faktorial; Salah menjumlah pangkat; Salah memberi label; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum multinomial sebagai benang merah bahasannya.</p>
 
@@ -2911,6 +2923,7 @@
 
 <details>
 <summary><h2>Bab 13: Latihan ekspansi multinomial</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 13: Latihan ekspansi multinomial, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Teorema Multinomial dan Identitas Koefisien" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui soal tiga suku; Soal pangkat empat; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan ekspansi multinomial sebagai benang merah bahasannya.</p>
 
@@ -3179,6 +3192,7 @@
 
 <details>
 <summary><h2>Bab 14: Latihan koefisien</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 14: Latihan koefisien, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Teorema Multinomial dan Identitas Koefisien" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui soal koefisien tertentu; Soal jumlah koefisien; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan koefisien sebagai benang merah bahasannya.</p>
 
@@ -3410,6 +3424,7 @@
 
 <details>
 <summary><h2>Bab 15: Soal cerita pembagian hadiah</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 15: Soal cerita pembagian hadiah, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Teorema Multinomial dan Identitas Koefisien" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui membaca syarat; Memilih rumus; Menghitung; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita pembagian hadiah sebagai benang merah bahasannya.</p>
 
@@ -3644,6 +3659,7 @@
 
 <details>
 <summary><h2>Bab 16: Menaksir besar koefisien</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 16: Menaksir besar koefisien, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Teorema Multinomial dan Identitas Koefisien" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui membandingkan hasil hitung; Contoh pembanding; Memeriksa kewajaran; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir besar koefisien sebagai benang merah bahasannya.</p>
 
@@ -3921,6 +3937,7 @@
 
 <details>
 <summary><h2>Bab 17: Gabungan multinomial dan kombinasi</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 17: Gabungan multinomial dan kombinasi, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Bab ini berada dalam buku "Teorema Multinomial dan Identitas Koefisien" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui membaca soal; Memecah tahap; Menghitung; Memeriksa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gabungan multinomial dan kombinasi sebagai benang merah bahasannya.</p>
 
@@ -4146,6 +4163,7 @@
 
 <details>
 <summary><h2>Bab 18: Kajian kasus pembagian tugas kelompok</h2></summary>
+<p><strong>Catatan:</strong> Pembahasan pada bagian ini berfokus secara bertahap pada Bab 18: Kajian kasus pembagian tugas kelompok, mulai dari definisi formal, sifat utama, hingga contoh terhitung dan latihan terapan.</p>
 
 <p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Teorema Multinomial dan Identitas Koefisien" (Bidang Matematika, cabang Matematika Diskrit, kelompok 02. Identitas dan Penghitungan Lanjut). Isi bab bergerak melalui membaca aturan; Menghitung; Memeriksa; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus pembagian tugas kelompok sebagai benang merah bahasannya.</p>
 
