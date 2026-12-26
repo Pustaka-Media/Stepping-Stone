@@ -267,7 +267,7 @@ N(-x)=1-N(x)
 \]</p>
 <p>Jika tabel memberi nilai hanya pada dua angka desimal, pembulatan atau interpolasi dapat digunakan, tetapi hasil harga opsi sebaiknya tidak dilaporkan dengan ketelitian melebihi ketelitian input.</p>
 <h4>Contoh &amp; latihan</h4>
-<p><strong>Contoh terhitung:</strong> Tabel normal standar memberikan \(N(0{,}35)\approx0{,}6368\) dan \(N(0{,}15)\approx0{,}5596\). <strong>Jawaban:</strong> Untuk \(d_1=0{,}35\) dan \(d_2=0{,}15\), gunakan masing-masing nilai tersebut pada dua suku rumus Black-Scholes. Selain itu, \(N(-0{,}35)\approx1-0{,}6368=0{,}3632\). <strong>Latihan inti:</strong> Gunakan tabel yang tersedia untuk mencari \(N(0{,}42)\), lalu tentukan \(N(-0{,}42)\) dengan simetri.</p>
+<p><strong>Contoh terhitung:</strong> Tabel normal standar memberikan \(N(0{,}35)\approx0{,}6368\) dan \(N(0{,}15)\approx0{,}5596\). <strong>Jawaban:</strong> Untuk \(d_1=0{,}35\) dan \(d_2=0{,}15\), gunakan masing-masing nilai tersebut pada dua suku rumus Black-Scholes. Di samping itu, \(N(-0{,}35)\approx1-0{,}6368=0{,}3632\). <strong>Latihan inti:</strong> Gunakan tabel yang tersedia untuk mencari \(N(0{,}42)\), lalu tentukan \(N(-0{,}42)\) dengan simetri.</p>
 <h4>Batas Cakupan</h4>
 <p>Fokusnya adalah penggunaan tabel untuk rumus harga, bukan pembahasan teori distribusi secara mendalam. Algoritme komputasi fungsi normal dan metode simulasi numerik berada di luar cakupan buku ini.</p>
 <h4>Keterkaitan</h4>
