@@ -2107,7 +2107,7 @@
 <p>Praktik terbaik perancangan alat <em>spreadsheet</em> kapasitas.</p>
 
 <h4>Keterkaitan</h4>
-<p>Melanjutkan Subbab 12.B dan menyiapkan dasar menuju Subbab 12.D. Merujuk praktik rekayasa operasional modern.</p>
+<p>Melanjutkan Subbab 12.B dan menyiapkan dasar menuju Subbab 12.D. Merujuk Hopp & Spearman (2008) Bab 3 & 18.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menulis rumus kapasitas langsung di dalam file tanpa dokumentasi asumsi libur, <em>PM</em>, dan efisiensi.</p>
@@ -2635,7 +2635,7 @@
 <p>Pengukuran kapasitas penyimpanan dan kelancaran logistik pabrik.</p>
 
 <h4>Keterkaitan</h4>
-<p>Melanjutkan Subbab 15.B dan menyiapkan dasar menuju Subbab 15.D. Merujuk praktik manajemen operasi gudang.</p>
+<p>Melanjutkan Subbab 15.B dan menyiapkan dasar menuju Subbab 15.D. Merujuk Hopp & Spearman (2008) Bab 2 & 18.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menumpuk palet menutupi lorong jalur darurat ketika gudang melewati <code>95%</code> penuh.</p>
@@ -2669,7 +2669,7 @@
 <p>Verifikasi kecukupan utilitas pendukung dalam rencana kapasitas.</p>
 
 <h4>Keterkaitan</h4>
-<p>Melanjutkan Subbab 15.C dan menyiapkan dasar menuju Subbab 15.E. Merujuk praktik rekayasa pabrik terapan.</p>
+<p>Melanjutkan Subbab 15.C dan menyiapkan dasar menuju Subbab 15.E. Merujuk Groover (2019) Bab 2.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Membeli mesin produksi baru tanpa mengecek kapasitas tersisa pada panel listrik dan kompresor udara.</p>
