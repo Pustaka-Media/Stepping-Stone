@@ -10,6 +10,8 @@
   <li>Hopp, W. J., & Spearman, M. L. (2008). <em>Factory Physics</em> (ed. ke-3). New York, NY: McGraw-Hill/Irwin. ISBN 978-0-07-282403-2.</li>
   <li>Liker, J. K. (2021). <em>The Toyota Way</em> (ed. ke-2). New York, NY: McGraw-Hill. ISBN 978-1-260-46851-9.</li>
   <li>Rother, M., & Shook, J. (2018). <em>Learning to See</em>. Cambridge, MA: Lean Enterprise Institute. ISBN 978-0-9667843-0-5.</li>
+  <li>ISO. (2018). <em>ISO 45001:2018: Occupational Health and Safety Management Systems</em>. International Organization for Standardization.</li>
+  <li>OSHA. (2011). <em>29 CFR 1910.147: The Control of Hazardous Energy (Lockout/Tagout)</em>. U.S. Department of Labor.</li>
 </ul>
 
 <ol>
@@ -1404,7 +1406,7 @@
 <p>Standar pengemasan dan pelabelan barang jadi.</p>
 
 <h4>Keterkaitan</h4>
-<p>Melanjutkan Subbab 8.B dan menyiapkan dasar menuju Subbab 8.D. Merujuk Groover (2019) Bab 2 dan standar kemasan kayu ekspor ISPM 15 (FAO).</p>
+<p>Melanjutkan Subbab 8.B dan menyiapkan dasar menuju Subbab 8.D. Merujuk Groover (2019) Bab 2 dan standar kemasan kayu ekspor ISPM 15 (FAO, 2019).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menghemat biaya kardus tipis sehingga produk presisi penyok selama perjalanan darat antar kota.</p>
@@ -1901,7 +1903,7 @@
 <p>Prosedur pengendalian energi berbahaya di lantai produksi.</p>
 
 <h4>Keterkaitan</h4>
-<p>Melanjutkan Subbab 11.A dan menyiapkan dasar menuju Subbab 11.C. Merujuk standar pengendalian energi berbahaya OSHA 29 CFR 1910.147 dan ISO 45001.</p>
+<p>Melanjutkan Subbab 11.A dan menyiapkan dasar menuju Subbab 11.C. Merujuk Groover (2019), standar OSHA 29 CFR 1910.147 (2011), dan ISO 45001 (2018).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hanya menekan tombol <em>Emergency Stop</em> merah lalu langsung memasukkan tangan ke dalam mesin pemotong.</p>
@@ -2004,7 +2006,7 @@
 <p>Sistem pelaporan dini pencegahan kecelakaan kerja.</p>
 
 <h4>Keterkaitan</h4>
-<p>Melanjutkan Subbab 11.D dan menyiapkan dasar menuju Subbab 12.A. Merujuk standar pengendalian energi berbahaya OSHA 29 CFR 1910.147 dan ISO 45001.</p>
+<p>Melanjutkan Subbab 11.D dan menyiapkan dasar menuju Subbab 12.A. Merujuk ISO 45001 (2018) klausul pelaporan insiden serta Liker (2021) Prinsip 10 & 14.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menertawakan atau mengabaikan laporan 'nyaris terpeleset oli' sampai benar-benar terjadi patah tulang.</p>
