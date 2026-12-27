@@ -325,7 +325,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Daftar periksa instalasi: (1) pastikan drip pocket berdiameter cukup pada header, (2) cek keberadaan katup isolasi hulu dan hilir untuk perawatan aman, (3) pastikan orientasi horizontal/vertikal trap sesuai pabrikan, dan (4) pasang katup uji (test tee) di hilir.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh terhitung:</strong> Header DN150 memiliki drip pocket DN100 sepanjang $350\text{ mm}$ dengan pipa drain DN20 menuju Y-strainer dan trap. Posisi trap berada $0{,}4\text{ m}$ di bawah dasar header, memberi head gravitasi bersih sekitar $3{,}9\text{ kPa}$ ($\rho g h = 950 \times 9{,}81 \times 0{,}4 \approx 3.728\text{ Pa}$). <strong>Latihan:</strong> Ulangi perhitungan dengan perubahan satu variabel kunci sebesar $+15\%$ (atau satu tingkat tekanan/suhu berikutnya), tuliskan seluruh langkah konversi satuan secara eksplisit, lalu simpulkan dampaknya terhadap keputusan operasional aset.</p>
+  <p><strong>Contoh terhitung:</strong> Header DN150 memiliki drip pocket DN100 sepanjang $350\text{ mm}$ dengan pipa drain DN20 menuju Y-strainer dan trap. Posisi trap berada $0{,}4\text{ m}$ di bawah dasar header, memberi head gravitasi bersih sekitar $3{,}73\text{ kPa}$ ($\rho g h = 950 \times 9{,}81 \times 0{,}4 \approx 3.728\text{ Pa}$). <strong>Latihan:</strong> Ulangi perhitungan dengan perubahan satu variabel kunci sebesar $+15\%$ (atau satu tingkat tekanan/suhu berikutnya), tuliskan seluruh langkah konversi satuan secara eksplisit, lalu simpulkan dampaknya terhadap keputusan operasional aset.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup tata letak isometrik lengkap pabrik.</p>
   <h4>Keterkaitan</h4>
@@ -1785,7 +1785,7 @@
     <li>Keterkaitan target energi dengan insentif kinerja tim</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Target penurunan energi harus dinyatakan baik dalam persen relatif terhadap EnB maupun dalam satuan absolut ($	ext{GJ/tahun}$, $\text{MWh/tahun}$, atau $\text{Rp/tahun}$).</p>
+  <p>Target penurunan energi harus dinyatakan baik dalam persen relatif terhadap EnB maupun dalam satuan absolut ($\text{GJ/tahun}$, $\text{MWh/tahun}$, atau $\text{Rp/tahun}$).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah: (1) pilih 3–5 peluang prioritas terbesar, (2) hitung sumber daya, biaya, dan risiko implementasi, (3) tetapkan tonggak pencapaian per kuartal, dan (4) integrasikan ke rencana kerja tahunan ISO 50001:2018.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -2359,7 +2359,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah: (1) susun jadwal per kuartal beserta pemilik tugas, (2) tetapkan CAPEX tiap gelombang, (3) pantau pencapaian melalui grafik CUSUM bulanan, dan (4) lakukan tinjauan ulang pada akhir bulan ke-12.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh terhitung:</strong> Gelombang 1 ($	ext{CAPEX} = \text{Rp280 juta}$) menghasilkan penghematan $\text{Rp1,15 miliar/tahun}$ ($\text{SPP} \approx 0{,}24\text{ tahun}$). Arus kas tahun pertama mampu membiayai seluruh kebutuhan Gelombang 2 ($	ext{CAPEX} = \text{Rp650 juta}$). <strong>Latihan:</strong> Ulangi perhitungan dengan perubahan satu variabel kunci sebesar $+15\%$ (atau satu tingkat tekanan/suhu berikutnya), tuliskan seluruh langkah konversi satuan secara eksplisit, lalu simpulkan dampaknya terhadap keputusan operasional aset.</p>
+  <p><strong>Contoh terhitung:</strong> Gelombang 1 ($\text{CAPEX} = \text{Rp280 juta}$) menghasilkan penghematan $\text{Rp1,15 miliar/tahun}$ ($\text{SPP} \approx 0{,}24\text{ tahun}$). Arus kas tahun pertama mampu membiayai seluruh kebutuhan Gelombang 2 ($\text{CAPEX} = \text{Rp650 juta}$). <strong>Latihan:</strong> Ulangi perhitungan dengan perubahan satu variabel kunci sebesar $+15\%$ (atau satu tingkat tekanan/suhu berikutnya), tuliskan seluruh langkah konversi satuan secara eksplisit, lalu simpulkan dampaknya terhadap keputusan operasional aset.</p>
   <h4>Batas Cakupan</h4>
   <p>Estimasi anggaran indikatif sebelum penawaran rinci kontraktor.</p>
   <h4>Keterkaitan</h4>
