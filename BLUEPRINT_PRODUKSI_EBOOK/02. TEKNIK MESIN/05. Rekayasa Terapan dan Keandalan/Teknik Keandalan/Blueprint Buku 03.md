@@ -2,7 +2,7 @@
 
 <h2>Daftar Bab Buku 03</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku ini mencakup jembatan dari teori ke data lapangan, probability plotting pada kertas Weibull, dekomposisi multi-modal dan mixed Weibull vs competing risks, pengolahan data garansi dengan Nevada Chart, peramalan klaim garansi dan cadangan biaya, analisis Weibayes (data sedikit/nol gagal), proyeksi sisa umur armada (bow wave & suku cadang), NHPP/Crow-AMSAA untuk sistem dapat diperbaiki, pemodelan degradasi dan ALT Weibull, audit kebersihan data, studi kasus otomotif/bantalan/selang/katup, jebakan interpretasi, integrasi RCM/FMEA, automasi laporan, pengantar Bayesian Weibull, serta studi kasus terpadu. Konsep dasar dibahas di Buku 01; teori distribusi dan MLE/RR dibahas di Buku 02.</p>
+<p><strong>Batas Cakupan:</strong> Buku ini mencakup jembatan dari teori ke data lapangan, probability plotting pada kertas Weibull, dekomposisi multi-modal dan mixed Weibull vs competing risks, pengolahan data garansi dengan Nevada Chart, peramalan klaim garansi dan cadangan biaya, analisis Weibayes (data sedikit/nol gagal), proyeksi sisa umur armada (bow wave & suku cadang), NHPP/Crow-AMSAA untuk sistem dapat diperbaiki, pemodelan degradasi dan ALT Weibull, audit kebersihan data, studi kasus otomotif/bantalan/selang/katup, jebakan interpretasi, integrasi RCM/FMEA, automasi laporan, pengantar Bayesian Weibull, serta studi kasus terpadu. Konsep dasar dibahas di Buku 01; teori distribusi dan MLE/RR dibahas di Buku 02; Bab 10 hanya membahas pembacaan dan ekstrapolasi parameter Weibull dari data uji percepatan yang tersedia, sedangkan perancangan eksperimen, fisika stres, dan pengujian laboratorium ALT dibahas pada Buku 06.</p>
 
 <p><strong>Rujukan Utama:</strong> Ebeling, C. E. (2019) An Introduction to Reliability and Maintainability Engineering (3rd ed., Waveland Press); O'Connor, P. D. T. & Kleyner, A. (2012) Practical Reliability Engineering (5th ed., Wiley); Rausand, M. & Hoyland, A. (2004) System Reliability Theory (2nd ed., Wiley); ISO 14224 & IEC 61508.</p>
 
@@ -1137,7 +1137,7 @@
   <p>Melanjutkan pembahasan <em>Menentukan prioritas inspeksi dan overhaul armada</em>, subbab ini menjadi fondasi langsung untuk <em>Evaluasi keputusan perpanjang umur vs ganti armada baru</em>. <em>Sumber:</em> Rausand, M., &amp; Høyland, A. (2004). <em>System Reliability Theory: Models, Statistical Methods, and Applications</em> (2nd ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menyimpan stok tepat $3$ unit untuk ekspektasi $3$ gagal sehingga risiko kehabisan stok mencapai $pprox 35\%$.</p>
+  <p>Menyimpan stok tepat $3$ unit untuk ekspektasi $3$ gagal sehingga risiko kehabisan stok mencapai $\approx 35\%$.</p>
 
   </details>
 
@@ -1802,7 +1802,7 @@
   <p>Tidak membahas klasifikasi kode kerja ISO 14224 lengkap.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Menangani data duplikat dan kesalahan entri tanggal</em>, subbab ini menjadi fondasi langsung untuk <em>Menyusun log audit kebersihan data untuk ulasan sejawat</em>. <em>Sumber:</em> ISO 14224 &amp; IEC 61508 (<em>Collection of Reliability Data &amp; Functional Safety</em>).</p>
+  <p>Melanjutkan pembahasan <em>Menangani data duplikat dan kesalahan entri tanggal</em>, subbab ini menjadi fondasi langsung untuk <em>Menyusun log audit kebersihan data untuk ulasan sejawat</em>. <em>Sumber:</em> ISO 14224 (<em>Petroleum, petrochemical and natural gas industries: Collection and exchange of reliability and maintenance data for equipment</em>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menandai seluruh transaksi penggantian suku cadang gudang sebagai kegagalan mesin.</p>
@@ -2121,13 +2121,13 @@
   <p>Pembaca mampu membandingkan proyeksi tahun lalu dengan klaim aktual yang masuk.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Peran audit klaim berkala untuk memvalidasi cadangan akuntansi: memastikan pembaca mampu membandingkan proyeksi tahun lalu dengan klaim aktual yang masuk.</li><li>Fokus prosedur (3 langkah): Telidiki segera bila aktual keluar di atas pita $90\%$.</li><li>Batasan pembahasan: Tidak membahas standar pelaporan keuangan IFRS.</li></ul>
+  <ul><li>Sasaran teknis Peran audit klaim berkala untuk memvalidasi cadangan akuntansi: memastikan pembaca mampu membandingkan proyeksi tahun lalu dengan klaim aktual yang masuk.</li><li>Fokus prosedur (3 langkah): Selidiki segera bila aktual keluar di atas pita $90\%$.</li><li>Batasan pembahasan: Tidak membahas standar pelaporan keuangan IFRS.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Membandingkan angka ramalan vs aktual (forecast vs actual) setiap kuartal menjaga model Weibull tetap tajam dan mencegah kejutan kerugian finansial akhir tahun.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Plot garis klaim aktual bulanan tepat di atas pita proyeksi Weibull; 2. Telidiki segera bila aktual keluar di atas pita $90\%$; 3. Kalibrasi ulang parameter jika tren berubah permanen.</p>
+  <p>1. Plot garis klaim aktual bulanan tepat di atas pita proyeksi Weibull; 2. Selidiki segera bila aktual keluar di atas pita $90\%$; 3. Kalibrasi ulang parameter jika tren berubah permanen.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Proyeksi kuartal ini adalah $100$ klaim (batas atas $120$), namun klaim aktual mencapai $135$. Apa artinya? <em>Kunci singkat:</em> Terjadi deviasi signifikan di atas batas atas sehingga wajib dilakukan investigasi dan kalibrasi ulang.</p>
@@ -2583,14 +2583,14 @@
   <details>
   <summary><h3>C. Menjaga keterlacakan versi data (data versioning)</h3></summary>
 
-  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu mampu menjelaskan mengapa angka proyeksi bulan ini berubah dari bulan lalu.</p>
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menjelaskan mengapa angka proyeksi bulan ini berubah dari bulan lalu.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mampu menjelaskan mengapa angka proyeksi bulan ini berubah dari bulan lalu.</p>
+  <p>Pembaca mampu menjelaskan mengapa angka proyeksi bulan ini berubah dari bulan lalu.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Menjaga keterlacakan versi data (data versioning): memastikan pembaca mampu mampu menjelaskan mengapa angka proyeksi bulan ini berubah dari bulan lalu.</li><li>Fokus prosedur (3 langkah): Simpan arsip dataset sebelumnya tanpa menimpanya.</li><li>Batasan pembahasan: Tidak mencakup konfigurasi Git LFS.</li></ul>
+  <ul><li>Sasaran teknis Menjaga keterlacakan versi data (data versioning): memastikan pembaca mampu menjelaskan mengapa angka proyeksi bulan ini berubah dari bulan lalu.</li><li>Fokus prosedur (3 langkah): Simpan arsip dataset sebelumnya tanpa menimpanya.</li><li>Batasan pembahasan: Tidak mencakup konfigurasi Git LFS.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Seiring masuknya klaim baru dan revisi koreksi data, penamaan berkas berurutan (tanggal tarik data) mencegah kebingungan saat rapat manajemen.</p>
