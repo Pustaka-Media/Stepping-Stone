@@ -536,7 +536,7 @@
   <h4>Poin bahasan</h4><p>Kompensasi muatan dalam sel interior; ketidakseimbangan di permukaan batas; penguatan medan depolarisasi.</p>
   <h4>Definisi &amp; notasi</h4><p>Pada polarisasi tak seragam, jumlah muatan yang masuk ke dalam kotak kecil melalui sisi belakang berbeda dari yang keluar melalui sisi depan sebesar $-\nabla\cdot\mathbf{P}\,d\tau$ (Sumber: Griffiths, 2023, Bab 4).</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan ilustrasi deretan dipol 1D dengan panjang panah yang makin memanjang ke $+x$ untuk melihat kelebihan muatan negatif tertinggal di volume.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada pelat sejajar dengan $\mathbf{P} = 6{,}641\times 10^{-8}\hat{\mathbf{z}}\,\mathrm{C/m}^2$ ($arepsilon_r = 4, E_0 = 10^4\,\mathrm{V/m}$), permukaan atas menyimpan $+6{,}641\times 10^{-8}\,\mathrm{C/m}^2$ dan permukaan bawah $-6{,}641\times 10^{-8}\,\mathrm{C/m}^2$. Latihan: Jelaskan mengapa muatan terikat ini tidak dapat dipisahkan dengan memotong pelat menjadi dua.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada pelat sejajar dengan $\mathbf{P} = 6{,}641\times 10^{-8}\hat{\mathbf{z}}\,\mathrm{C/m}^2$ ($\varepsilon_r = 4$, $E_0 = 10^4\,\mathrm{V/m}$), permukaan atas menyimpan $+6{,}641\times 10^{-8}\,\mathrm{C/m}^2$ dan permukaan bawah $-6{,}641\times 10^{-8}\,\mathrm{C/m}^2$. Latihan: Jelaskan mengapa muatan terikat ini tidak dapat dipisahkan dengan memotong pelat menjadi dua.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas arus polarisasi $\mathbf{J}_p = \partial\mathbf{P}/\partial t$ secara mendalam (diulas singkat pada Bab 14).</p>
   <h4>Keterkaitan</h4><p>Memperjelas makna fisis medan yang dihasilkan dielektrik terpolarisasi.</p>
   <h4>Kesalahan umum</h4><p>Menganggap $\sigma_b$ hanya ada secara matematis dan tidak menghasilkan medan listrik nyata.</p>
@@ -772,7 +772,7 @@
   <h4>Poin bahasan</h4><p>Ekspansi polinomial Legendre $l = 1$; syarat batas $V$ dan $\varepsilon\partial V/\partial r$ di $r = a$; medan terreduksi seragam di dalam bola.</p>
   <h4>Definisi &amp; notasi</h4><p>$\mathbf{E}_{\mathrm{dalam}} = \frac{3}{\varepsilon_r + 2}\mathbf{E}_0$; momen dipol total $\mathbf{p} = 4\pi\varepsilon_0 a^3 \frac{\varepsilon_r - 1}{\varepsilon_r + 2}\mathbf{E}_0$ (Sumber: Griffiths, 2023, Bab 4; Jackson, 1998, Bab 4).</p>
   <h4>Rumus &amp; prosedur</h4><p>Urutan: (1) tulis $V_{\mathrm{in}} = Ar\cos\theta$ dan $V_{\mathrm{out}} = -E_0 r\cos\theta + (B/r^2)\cos\theta$, (2) samakan $V$ dan $\varepsilon\partial_r V$ di $r = a$, (3) selesaikan $A$ dan $B$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Bola kaca ($arepsilon_r = 4$) di udara dalam medan $E_0 = 1000\,\mathrm{V/m}$ merasakan medan internal seragam $E_{\mathrm{in}} = (3/6)\times 1000 = 500\,\mathrm{V/m}$, tepat separuh medan luar. Latihan: Periksa limit $\varepsilon_r \to \infty$ dan bandingkan dengan bola konduktor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Bola kaca ($\varepsilon_r = 4$) di udara dalam medan $E_0 = 1000\,\mathrm{V/m}$ merasakan medan internal seragam $E_{\mathrm{in}} = (3/6)\times 1000 = 500\,\mathrm{V/m}$, tepat separuh medan luar. Latihan: Periksa limit $\varepsilon_r \to \infty$ dan bandingkan dengan bola konduktor.</p>
   <h4>Batas Cakupan</h4><p>Terbatas pada bola LIH tunggal tanpa interaksi bola tetangga.</p>
   <h4>Keterkaitan</h4><p>Rumus faktor $(\varepsilon_r - 1)/(\varepsilon_r + 2)$ menggemakan bentuk Clausius–Mossotti pada Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Menghilangkan faktor $3/(\varepsilon_r + 2)$ dan mengira medan internal bola sama dengan $E_0/\varepsilon_r$.</p>
@@ -784,7 +784,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu menghitung muatan bayangan $q'$ dan gaya tarik/tolak muatan $q$ terhadap dinding dielektrik.</p>
   <h4>Poin bahasan</h4><p>Konfigurasi dua wilayah: $q$ di medium 1 ($\varepsilon_1$) berjarak $d$ dari medium 2 ($\varepsilon_2$); dua potensial efektif $V_1$ (dengan $q'$) dan $V_2$ (dengan $q''$).</p>
-  <h4>Definisi &amp; notasi</h4><p>$q' = -\frac{\varepsilon_2 - \varepsilon_1}{\varepsilon_2 + \varepsilon_1} q$; $q'' = \frac{2\varepsilon_2}{\varepsilon_2 + \varepsilon_1} q$; gaya $F = \frac{qq'}{4\pi\varepsilon_1(2d)^2}$ (Sumber: Griffiths, 2023, Bab 4; Jackson, 1998, Bab 4).</p>
+  <h4>Definisi &amp; notasi</h4><p>$q' = -\frac{\varepsilon_2 - \varepsilon_1}{\varepsilon_2 + \varepsilon_1} q$; $q'' = \frac{2\varepsilon_2}{\varepsilon_2 + \varepsilon_1} q$ (dengan $V_2 = \frac{1}{4\pi\varepsilon_2}\frac{q''}{r_+}$); gaya $F = \frac{qq'}{4\pi\varepsilon_1(2d)^2}$ (Sumber: Griffiths, 2023, Bab 4; Jackson, 1998, Bab 4).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) pastikan apakah muatan $q$ tertarik ($\varepsilon_2 \gt \varepsilon_1$) atau tertolak ($\varepsilon_2 \lt \varepsilon_1$), (2) hitung $q'$, (3) evaluasi gaya Coulomb di dalam medium 1 pada jarak $2d$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Muatan $+q$ di udara ($\varepsilon_1 = \varepsilon_0$) berjarak $d$ dari lempeng air ($\varepsilon_{r2} = 80$) melihat bayangan $q' = -(79/81)q \approx -0{,}975q$, hampir sekuat bayangan pada cermin logam sempurna! Latihan: Tentukan tanda gaya jika muatan $+q$ berada di dalam air dekat permukaan udara.</p>
   <h4>Batas Cakupan</h4><p>Hanya eksak untuk batas bidang datar tak hingga.</p>
@@ -860,7 +860,7 @@
   <h4>Poin bahasan</h4><p>Substitusi $\mathbf{P} = \varepsilon_0(\varepsilon_r - 1)\mathbf{E}$ ke dalam medan Lorentz; perbandingan dengan medan luar.</p>
   <h4>Definisi &amp; notasi</h4><p>$\mathbf{E}_{\mathrm{loc}} = \mathbf{E} + \frac{\mathbf{P}}{3\varepsilon_0} = \frac{\varepsilon_r + 2}{3}\mathbf{E}$ (Sumber: Kittel, 2005, Bab 16; Kao, 2004, Bab 2).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) masukkan $\mathbf{P} = \varepsilon_0(\varepsilon_r - 1)\mathbf{E}$, (2) sederhanakan $1 + (\varepsilon_r - 1)/3 = (\varepsilon_r + 2)/3$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk argon cair ($arepsilon_r = 1{,}504$), $\mathbf{E}_{\mathrm{loc}}/\mathbf{E} = 3{,}504/3 \approx 1{,}168$ ($16{,}8\%$ lebih kuat dari medan makroskopis). Untuk kaca ($arepsilon_r = 4$), rasionya tepat $2{,}0$. Latihan: Hitung rasio $\mathbf{E}_{\mathrm{loc}}/\mathbf{E}$ pada $\varepsilon_r = 10$ dan diskusikan apakah nilainya masuk akal jika $\varepsilon_r = 80$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk argon cair ($\varepsilon_r = 1{,}504$), $\mathbf{E}_{\mathrm{loc}}/\mathbf{E} = 3{,}504/3 \approx 1{,}168$ ($16{,}8\%$ lebih kuat dari medan makroskopis). Untuk kaca ($\varepsilon_r = 4$), rasionya tepat $2{,}0$. Latihan: Hitung rasio $\mathbf{E}_{\mathrm{loc}}/\mathbf{E}$ pada $\varepsilon_r = 10$ dan diskusikan apakah nilainya masuk akal jika $\varepsilon_r = 80$.</p>
   <h4>Batas Cakupan</h4><p>Berlaku pada bahan nonpolar isotropik atau kristal kubik tanpa korelasi polar kuat.</p>
   <h4>Keterkaitan</h4><p>Masukan langsung untuk menurunkan Clausius–Mossotti di Bab 12A.</p>
   <h4>Kesalahan umum</h4><p>Menyatakan $\mathbf{E}_{\mathrm{loc}}$ lebih kecil daripada $\mathbf{E}$ karena efek perisai dielektrik.</p>
@@ -1115,7 +1115,7 @@
   <h4>Definisi &amp; notasi</h4><p>$\tan\delta = \frac{\varepsilon_{r,\mathrm{eff}}''}{\varepsilon_r'} = \frac{\varepsilon_r'' + \sigma_{\mathrm{DC}}/(\omega\varepsilon_0)}{\varepsilon_r'}$ (Sumber: Kao, 2004, Bab 2; Jackson, 1998, Bab 7).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) pastikan apakah konduktivitas DC signifikan di frekuensi kerja rendah, (2) bagi total bagian imajiner efektif dengan $\varepsilon_r'$, (3) untuk $\tan\delta \ll 1$, faktor daya $\cos(\pi/2 - \delta) = \sin\delta \approx \tan\delta$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Model Debye Bab 14C di $f = 2{,}45\,\mathrm{GHz}$ ($\varepsilon_r' = 75{,}75$, $\varepsilon_r'' = 17{,}33$) memiliki $\tan\delta = 0{,}2288$, sedangkan di $f = 10\,\mathrm{GHz}$ naik menjadi $\tan\delta = 0{,}8824$. Latihan: Hitung tambahan kontribusi $\sigma_{\mathrm{DC}}/(\omega\varepsilon_0)$ pada $f = 50\,\mathrm{Hz}$ bila $\sigma_{\mathrm{DC}} = 10^{-11}\,\mathrm{S/m}$.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas model rugi magnetik ($	an\delta_m$, milik Buku 14).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas model rugi magnetik ($\tan\delta_m$, milik Buku 14).</p>
   <h4>Keterkaitan</h4><p>Digunakan langsung untuk spesifikasi isolator listrik pada Bab 18.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan suku konduktivitas DC saat mengukur $\tan\delta$ isolator pada frekuensi $50\,\mathrm{Hz}$ atau sub-Hz.</p>
   </details>
@@ -1156,7 +1156,7 @@
   <h4>Poin bahasan</h4><p>Peluruhan intensitas $I(z) = I_0 e^{-z/d_p}$; batas ketebalan pemanasan seragam; perbandingan air vs. keramik/plastik.</p>
   <h4>Definisi &amp; notasi</h4><p>$d_p = \frac{\lambda_0}{2\pi\sqrt{2\varepsilon_r'\left(\sqrt{1 + \tan^2\delta} - 1\right)}} \approx \frac{\lambda_0}{2\pi\sqrt{\varepsilon_r'}\tan\delta}$ untuk $\tan\delta \ll 1$ (Sumber: Jackson, 1998, Bab 7; Kao, 2004, Bab 2).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah: hitung $\lambda_0 = c/f$, masukkan $\varepsilon_r'$ dan $\tan\delta$, lalu bandingkan $d_p$ dengan ukuran objek.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada $2{,}45\,\mathrm{GHz}$ ($\lambda_0 = 12{,}24\,\mathrm{cm}$), untuk dielektrik model air ($arepsilon_r' = 75{,}75$, $\tan\delta = 0{,}2288$), kedalaman penetrasi daya hanya sekitar $d_p \approx 9{,}8\,\mathrm{mm}$ sehingga bagian luar makanan memanas jauh lebih cepat daripada intinya. Latihan: Taksir $d_p$ untuk PTFE ($arepsilon_r' = 2{,}1$, $\tan\delta = 3\times 10^{-4}$) pada frekuensi yang sama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada $2{,}45\,\mathrm{GHz}$ ($\lambda_0 = 12{,}24\,\mathrm{cm}$), untuk dielektrik model air ($\varepsilon_r' = 75{,}75$, $\tan\delta = 0{,}2288$), kedalaman penetrasi daya hanya sekitar $d_p \approx 9{,}8\,\mathrm{mm}$ sehingga bagian luar makanan memanas jauh lebih cepat daripada intinya. Latihan: Taksir $d_p$ untuk PTFE ($\varepsilon_r' = 2{,}1$, $\tan\delta = 3\times 10^{-4}$) pada frekuensi yang sama.</p>
   <h4>Batas Cakupan</h4><p>Hanya meninjau gelombang bidang tegak lurus; bukan desain rongga pandu gelombang.</p>
   <h4>Keterkaitan</h4><p>Melengkapi aplikasi termal pada subbab B dan keamanan pemanasan pada subbab E.</p>
   <h4>Kesalahan umum</h4><p>Mencampuradukkan kedalaman penetrasi amplitudo medan ($\delta_s = 2 d_p$) dengan kedalaman penetrasi daya ($d_p$).</p>
@@ -1276,7 +1276,7 @@
   <h4>Poin bahasan</h4><p>Tembus elektronik/avalans (*Townsend/avalanche*); tembus termal (*thermal runaway* Bab 15E); peluahan parsial di dalam rongga udara mikro (*voids*).</p>
   <h4>Definisi &amp; notasi</h4><p>Konsentrasi medan di rongga udara pipih dalam padatan: $E_{\mathrm{void}} \approx \varepsilon_r E_{\mathrm{padat}}$ (Sumber: Kao, 2004, Bab 8; IEC 60243-1, 2013).</p>
   <h4>Rumus &amp; prosedur</h4><p>Evaluasi risiko rongga: karena $\varepsilon_r$ padatan lebih tinggi dari udara ($\varepsilon_r \approx 1$) namun kekuatan tembus udara lebih rendah, peluahan selalu dimulai di dalam rongga udara.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada isolasi epoksi ($arepsilon_r = 4$) yang beroperasi di $E = 2\,\mathrm{kV/mm}$, rongga udara pipih di dalamnya merasakan medan $\approx 8\,\mathrm{kV/mm}$ — sudah melampaui batas tembus udara $3\,\mathrm{kV/mm}$! Latihan: Jelaskan perbedaan *flashover* permukaan terhadap *breakdown* tembus bodi sesuai IEC 60243-1.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada isolasi epoksi ($\varepsilon_r = 4$) yang beroperasi di $E = 2\,\mathrm{kV/mm}$, rongga udara pipih di dalamnya merasakan medan $\approx 8\,\mathrm{kV/mm}$ — sudah melampaui batas tembus udara $3\,\mathrm{kV/mm}$! Latihan: Jelaskan perbedaan *flashover* permukaan terhadap *breakdown* tembus bodi sesuai IEC 60243-1.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas statistik distribusi Weibull untuk data uji keandalan.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan syarat batas Bab 10B dan stabilitas termal Bab 15E ke kasus kegagalan nyata.</p>
   <h4>Kesalahan umum</h4><p>Menyamakan loncatan bunga api di permukaan luar (*flashover*) dengan tembus bodi (*puncture breakdown*).</p>
@@ -1346,7 +1346,7 @@
   <summary><h3>B. Sistem Isolasi Minyak–Kertas pada Transformator Daya</h3></summary>
   <p><strong>Catatan:</strong> Menjelaskan sinergi dua fasa dielektrik (minyak mineral nonpolar + kertas selulosa) sebagai isolator sekaligus pendingin.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mahasiswa mampu menjelaskan mekanisme pembagian medan antara minyak ($arepsilon_r \approx 2{,}2$) dan kertas ($arepsilon_r \approx 4{,}0$) beserta dampak kelembapan.</p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu menjelaskan mekanisme pembagian medan antara minyak ($\varepsilon_r \approx 2{,}2$) dan kertas ($\varepsilon_r \approx 4{,}0$) beserta dampak kelembapan.</p>
   <h4>Poin bahasan</h4><p>Kompatibilitas $\varepsilon_r$ minyak–kertas; perpindahan beban medan ke komponen ber-$\varepsilon_r$ lebih rendah; peran polarisasi Maxwell–Wagner (Bab 6) saat air masuk.</p>
   <h4>Definisi &amp; notasi</h4><p>Pada susunan seri: $\frac{E_{\mathrm{minyak}}}{E_{\mathrm{kertas}}} = \frac{\varepsilon_{r,\mathrm{kertas}}}{\varepsilon_{r,\mathrm{minyak}}} \approx \frac{4{,}0}{2{,}2} \approx 1{,}82$ (Sumber: Kao, 2004, Bab 8).</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan syarat batas $D_{\perp}$ kontinu untuk melacak bagian mana yang menerima tekanan listrik tertinggi saat merancang sekat isolasi.</p>
@@ -1361,7 +1361,7 @@
   <p><strong>Catatan:</strong> Membandingkan isolator porselen/kaca terhadap isolator komposit silikon pada saluran transmisi tegangan tinggi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu menjelaskan peran hidrofobisitas permukaan dalam mencegah *flashover* akibat polusi dan embun.</p>
-  <h4>Poin bahasan</h4><p>Porselen ($arepsilon_r \approx 6$, kuat mekanis) vs. karet silikon ($\varepsilon_r \approx 3$, hidrofobik); desain sirip (*shed*) untuk memperpanjang jarak rambat (*creepage distance*).</p>
+  <h4>Poin bahasan</h4><p>Porselen ($\varepsilon_r \approx 6$, kuat mekanis) vs. karet silikon ($\varepsilon_r \approx 3$, hidrofobik); desain sirip (*shed*) untuk memperpanjang jarak rambat (*creepage distance*).</p>
   <h4>Definisi &amp; notasi</h4><p>Tekanan medan permukaan dan arus bocor permukaan ditentukan oleh konduktivitas lapisan polusi basah dan profil sirip (Sumber: IEC 60243-1, 2013; Kao, 2004, Bab 8).</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan risiko *flashover* berdasarkan sudut kontak air pada permukaan isolator bersih vs. terpolusi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Permukaan hidrofobik silikon memecah lapisan air menjadi tetesan terpisah sehingga jalur arus bocor terputus, mengurangi risiko loncatan bunga api (*flashover*) di daerah pesisir lembap. Latihan: Jelaskan mengapa isolator porselen diberi bentuk berlekuk-lekuk alih-alih silinder lurus.</p>
