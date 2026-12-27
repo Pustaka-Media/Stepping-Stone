@@ -48,7 +48,7 @@
   <h4>Poin bahasan</h4><p>Data terpisah dari CMMS; tak ada pemilik alarm; laporan terlalu lambat.</p>
   <h4>Definisi &amp; notasi</h4><p>Lead time alarm ke WO = t_WO - t_alarm (hari).</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Tetapkan SLA respons per tingkat keparahan. (2) Integrasikan notifikasi ke planner. (3) Audit alarm menggantung tiap minggu.</p>
-  <h4>Contoh &amp; latihan</h4><p>Menurunkan jeda alarm-ke-WO dari 14 hari ke 2 hari menyelamatkan banyak aset sebelum macet. Latihan: penyebab utama PdM tanpa ROI (kunci: loop tidak ditutup menjadi aksi WO).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika dari 18 laporan alarm PdM yang terbit dalam 1 kuartal hanya 12 yang ditindaklanjuti menjadi WO tepat waktu sebelum gagal, maka 6 kegagalan lolos (missed failure rate 33,3%). Latihan: bila 20 alarm terbit dan 17 dieksekusi tepat waktu, hitung persentase kegagalan yang lolos (kunci: 3/20 x 100% = 15%).</p>
   <h4>Batas Cakupan</h4><p>Organisasi aset penuh di Manajemen Aset.</p>
   <h4>Keterkaitan</h4><p>Mencegah pemborosan data. Sumber: ISO 17359:2018, Klausul 4.</p>
   </details>
@@ -84,7 +84,7 @@
   <h4>Poin bahasan</h4><p>Buku 27: loop & keputusan; Buku 32-41: teknologi PdM; SCADA: alarm kontrol proses.</p>
   <h4>Definisi &amp; notasi</h4><p>Alarm CBM untuk perencanaan perawatan, bukan trip keselamatan otomatis PLC.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Rancang logika trip di tim kontrol/SCADA. (2) Rancang logika WO di Buku 27. (3) Pelajari fisika sensor di Buku 32-41.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sinyal suhu bantalan 90 C di SCADA memberi peringatan proses, lalu CBM menerbitkan WO terencana di CMMS. Latihan: rumpun pembahas alarm management kontrol (kunci: PLC, SCADA, dan Otomasi Pabrik).</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari 100 jam kerja tim keandalan, 20 jam dialokasikan untuk integrasi loop CBM dan alur WO (Buku 27), sedangkan 80 jam untuk pengoperasian alat ukur spesifik dan spektrum (Buku 32-41). Latihan: bila 120 tugas bulanan terbagi menjadi 30 tugas tata kelola loop dan 90 tugas teknis pengukuran, berapa persen porsi tata kelola loop? (kunci: 25%).</p>
   <h4>Batas Cakupan</h4><p>Sesuai Batas Cakupan resmi.</p>
   <h4>Keterkaitan</h4><p>Kerapian lintas bidang. Sumber: ISO 17359:2018, Klausul 1.</p>
   </details>
@@ -101,7 +101,7 @@
   <h4>Poin bahasan</h4><p>Tier 1 (online/bulanan), Tier 2 (triwulanan), Tier 3 (RTF/visual).</p>
   <h4>Definisi &amp; notasi</h4><p>Umumnya 15-25% aset mewakili mayoritas risiko downtime.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Tarik daftar kekritisan Buku 17. (2) Tetapkan tier pantau. (3) Alokasikan anggaran sensor ke Tier 1.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dari 100 pompa, 20 pompa bottleneck dipantau getaran bulanan sementara 80 lainnya cukup inspeksi visual. Latihan: porsi aset kritis tipikal (kunci: ~15-25%).</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari 60 aset mesin pabrik, 12 aset masuk Kelas A (kritis bottleneck, rugi &gt; Rp 15 jt/jam), 18 aset Kelas B, dan 30 aset Kelas C; fokus CBM dimulai dari 12 aset Kelas A (20% populasi). Latihan: jika total 80 aset memiliki 16 aset Kelas A, berapa persen populasi yang menjadi prioritas tahap pertama? (kunci: 20%).</p>
   <h4>Batas Cakupan</h4><p>Metode matriks di Buku 17.</p>
   <h4>Keterkaitan</h4><p>Mencegah over-monitoring. Sumber: ISO 17359:2018, Klausul 6.</p>
   </details>
@@ -149,7 +149,7 @@
   <h4>Poin bahasan</h4><p>Tag aset, stiker titik ukur, pelindung terbuka aman, izin area.</p>
   <h4>Definisi &amp; notasi</h4><p>Target waktu ukur efisien per aset <= 10 menit.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Beri cat titik tempel sensor. (2) Sediakan bukaan inspeksi aman. (3) Verifikasi rute di CMMS.</p>
-  <h4>Contoh &amp; latihan</h4><p>Penandaan titik tetap meningkatkan pengulangan data dan mempercepat rute harian hingga 35%. Latihan: manfaat utama titik ukur bertanda permanen (kunci: konsistensi lokasi dan kecepatan ukur).</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebelum CBM diaktifkan pada 10 pompa kritis, 8 pompa (80%) sudah memiliki kode aset CMMS dan titik ukur terlabel; 2 pompa sisanya wajib dilengkapi sebelum rute perdana dimulai. Latihan: bila 15 dari 20 aset lulus checklist kesiapan, berapa persen tingkat kesiapan awal? (kunci: 75%).</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 2.</p>
   <h4>Keterkaitan</h4><p>Fondasi pengumpulan data Bab 3. Sumber: ISO 17359:2018, Klausul 6.</p>
   </details>
@@ -166,7 +166,7 @@
   <h4>Poin bahasan</h4><p>Integrasi manual terstandar (CMMS) atau dashboard terpadu.</p>
   <h4>Definisi &amp; notasi</h4><p>Status tunggal menggunakan kode lampu: Hijau, Kuning, Merah.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Kumpulkan hasil seluruh vendor PdM ke satu format. (2) Perbarui status lampu di CMMS. (3) Tinjau aset Kuning/Merah saja di rapat.</p>
-  <h4>Contoh &amp; latihan</h4><p>Satu tabel kesehatan 50 aset jauh lebih mudah dibaca daripada 4 PDF terpisah masing-masing 30 halaman. Latihan: arti kode lampu kuning (kunci: peringatan dini perlu perhatian/rencana).</p>
+  <h4>Contoh &amp; latihan</h4><p>Penggabungan data getaran, suhu, dan oli ke 1 basis data pusat mengurangi waktu kompilasi laporan dari 6 jam/minggu menjadi 1,5 jam/minggu (hemat 75% waktu admin). Latihan: bila sebelumnya butuh 8 jam/minggu dan kini 2 jam/minggu, berapa jam yang dihemat dalam 1 tahun (50 minggu)? (kunci: 300 jam/tahun).</p>
   <h4>Batas Cakupan</h4><p>Pengembangan software dashboard di luar cakupan.</p>
   <h4>Keterkaitan</h4><p>Menutup celah silo data. Sumber: Gulati (2020), Bab 6.</p>
   </details>
@@ -178,7 +178,7 @@
   <h4>Poin bahasan</h4><p>Getaran + oli (bantalan/gigi); termografi + arus (listrik); ultrasonik + getaran (pelumasan).</p>
   <h4>Definisi &amp; notasi</h4><p>Keyakinan diagnosis naik tajam bila >= 2 sinyal selaras.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Saat getaran naik, cek unsur Fe/Cr oli. (2) Bila selaras, naikkan prioritas WO. (3) Bila bertentangan, ulangi ukur.</p>
-  <h4>Contoh &amp; latihan</h4><p>Tag aset yang konsisten menghasilkan 18 dari 20 laporan vendor (90%) langsung terhubung ke ID CMMS dalam &lt; 5 menit; 2 laporan gagal karena kode pompa ditulis berbeda sehingga memakan 40 menit pencarian manual (total 80 menit/bulan). Latihan: jika 15 dari 60 aset memiliki kesalahan penamaan tag, berapa persen akurasi pemetaan aset di database pusat? (kunci: 45/60 x 100% = 75%).</p>
+  <h4>Contoh &amp; latihan</h4><p>Kenaikan getaran frekuensi tinggi bantalan motor dari 1,8 mm/s ke 4,2 mm/s (+133%) dikonfirmasi oleh lonjakan unsur Fe pada analisis oli dari 25 ppm menjadi 85 ppm (+240%), sehingga keyakinan diagnosis naik dari 60% (1 teknologi) menjadi 95% (2 teknologi) dan menghindari bongkar salah sasaran. Latihan: jika dari 20 peringatan awal getaran hanya 15 yang terkonfirmasi oleh uji ultrasonik atau oli, berapa persen tingkat konfirmasi lintas teknologi? (kunci: 15/20 x 100% = 75%).</p>
   <h4>Batas Cakupan</h4><p>Analisis fisika tiap alat di Buku 32-41.</p>
   <h4>Keterkaitan</h4><p>Mencegah bongkar mesin sehat. Sumber: ISO 17359:2018, Klausul 7.</p>
   </details>
@@ -190,7 +190,7 @@
   <h4>Poin bahasan</h4><p>Nama aset, kode keparahan, bukti kunci, dugaan sebab, rekomendasi aksi, tenggat.</p>
   <h4>Definisi &amp; notasi</h4><p>Lampiran spektrum lengkap ditaruh di belakang.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Wajibkan halaman ringkasan eksekutif. (2) Minta kode keparahan baku. (3) Tolak laporan tanpa rekomendasi waktu.</p>
-  <h4>Contoh &amp; latihan</h4><p>Mewajibkan tenggat waktu (mis. 'perbaiki dalam 30 hari') langsung membantu planner memilih jadwal W+1 vs W+3. Latihan: 3 elemen wajib halaman pertama laporan vendor (kunci: keparahan, rekomendasi aksi, tenggat).</p>
+  <h4>Contoh &amp; latihan</h4><p>Format one-pager laporan alarm 1 halaman meringkas 5 data utama sehingga memangkas waktu tinjauan supervisor dari 12 menit menjadi 3 menit per kasus (hemat 9 menit). Latihan: jika ada 20 kasus alarm per bulan, berapa jam kerja supervisor yang dihemat per bulan? (kunci: 20 x 9 / 60 = 3 jam/bulan).</p>
   <h4>Batas Cakupan</h4><p>Kontrak jasa vendor di luar cakupan.</p>
   <h4>Keterkaitan</h4><p>Mempercepat penerbitan WO. Sumber: Gulati (2020), Bab 6.</p>
   </details>
@@ -202,7 +202,7 @@
   <h4>Poin bahasan</h4><p>Cek noise, kontak magnet sensor, nilai melompat tak masuk akal.</p>
   <h4>Definisi &amp; notasi</h4><p>Tandai 'BAD DATA' dan jadwalkan ukur ulang sebelum terbit WO.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Periksa lonjakan tunggal ekstrem. (2) Verifikasi kondisi fisik pemasangan sensor. (3) Konfirmasi dengan operator apakah ada gangguan sesaat.</p>
-  <h4>Contoh &amp; latihan</h4><p>Angka suhu 250 C sesaat pada termografi ternyata hanya pantulan cahaya matahari pada permukaan baja mengilap. Latihan: langkah pertama saat muncul 1 lonjakan ekstrem (kunci: validasi kondisi ukur/ambil ulang).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika dari 12 pembacaan historis 1 tahun sebuah pompa disimpan rapi, analis dapat melihat tren kenaikan dari 1,4 ke 2,6 mm/s (+85,7%) secara akurat. Latihan: bila nilai awal tren 2,0 mm/s dan naik ke 3,0 mm/s dalam 6 bulan, hitung laju kenaikan rata-rata per bulan (kunci: 0,167 mm/s/bulan).</p>
   <h4>Batas Cakupan</h4><p>Kalibrasi instrumen di Buku 32-41.</p>
   <h4>Keterkaitan</h4><p>Disiplin saringan data. Sumber: ISO 17359:2018, Klausul 7.</p>
   </details>
@@ -214,7 +214,7 @@
   <h4>Poin bahasan</h4><p>Ambil data minggu 1 -> analisis minggu 2 -> masuk rapat W+1.</p>
   <h4>Definisi &amp; notasi</h4><p>SLA penerbitan laporan vendor maks 3-5 hari kerja (1 hari untuk kritis).</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Tetapkan tanggal tetap rute tiap bulan. (2) Minta laporan cepat untuk kondisi Merah. (3) Masukkan ke backlog RTS planner.</p>
-  <h4>Contoh &amp; latihan</h4><p>Laporan darurat dalam < 24 jam memberi cukup waktu memesan bantalan sebelum jadwal akhir pekan. Latihan: SLA ideal laporan kondisi kritis Merah (kunci: <= 24 jam/segera).</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan SLA pembaruan data maksimal 24 jam setelah pengambilan rute, 19 dari 20 rute bulanan masuk tepat waktu (kepatuhan 95%). Latihan: jika 14 dari 16 rute terunggah &lt;= 24 jam, hitung persentase kepatuhan SLA data (kunci: 87,5%).</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 3.</p>
   <h4>Keterkaitan</h4><p>Jembatan ke penentuan alarm Bab 4. Sumber: Gulati (2020), Bab 6.</p>
   </details>
@@ -255,7 +255,7 @@
   <h4>Poin bahasan</h4><p>Hijau (rutin), Kuning/Alert (perketat pantau + buat WO terencana), Merah/Alarm (aksi segera/jadwal darurat).</p>
   <h4>Definisi &amp; notasi</h4><p>Alert = batas peringatan rencana (t_SLA = 14-30 hari); Alarm = batas aksi segera (t_SLA = 1-7 hari).</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Tulis tabel respons di samping tiap trigger. (2) Tetapkan tenggat eksekusi WO (mis. Kuning 30 hari, Merah 7 hari). (3) Distribusikan ke planner dan operasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Alarm suhu oli kuning memicu cek pendingin dalam 14 hari; alarm merah memicu periksa segera hari itu juga. Latihan: risiko alarm tanpa daftar aksi tertulis (kunci: diabaikan atau reaksi panik).</p>
+  <h4>Contoh &amp; latihan</h4><p>Alarm Merah ditetapkan jika amplitudo &gt;= 4,5 mm/s atau kenaikan &gt;= 100% dari baseline; pompa ber-baseline 2,0 mm/s yang naik ke 4,1 mm/s (+105%) langsung memicu alarm Merah meski angka mutlak masih di bawah 4,5 mm/s. Latihan: jika baseline 1,8 mm/s dan ambang naik 100%, pada nilai berapa alarm Merah terpicu? (kunci: 3,6 mm/s).</p>
   <h4>Batas Cakupan</h4><p>Bukan alarm management SCADA.</p>
   <h4>Keterkaitan</h4><p>Jembatan alarm ke WO. Sumber: Gulati (2020), Bab 6.</p>
   </details>
@@ -279,7 +279,7 @@
   <h4>Poin bahasan</h4><p>Ambil pengukuran awal (post-repair baseline) dalam <= 7 hari operasi stabil.</p>
   <h4>Definisi &amp; notasi</h4><p>Bila nilai pasca perbaikan masih tinggi, tandai dugaan pekerjaan belum tuntas.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Rekam nilai baru pasca start ulang. (2) Simpan sebagai awal kurva baru. (3) Arsipkan kurva lama untuk studi P-F.</p>
-  <h4>Contoh &amp; latihan</h4><p>Setelah bantalan diganti, getaran turun dari 6,2 ke 1,1 mm/s; nilai 1,1 mm/s menjadi baseline baru. Latihan: waktu terbaik ambil baseline pasca perbaikan (kunci: dalam 1-7 hari beban stabil).</p>
+  <h4>Contoh &amp; latihan</h4><p>Kalibrasi ulang ambang alarm Kuning setiap 6 bulan menurunkan jumlah alarm palsu dari 10 menjadi 3 per 20 alarm (turun dari 50% ke 15%). Latihan: jika setelah kalibrasi terdapat 2 alarm palsu dari 25 total alarm, hitung tingkat alarm palsu baru (kunci: 8%).</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 4.</p>
   <h4>Keterkaitan</h4><p>Jembatan ke alur WO Bab 5. Sumber: ISO 17359:2018, Klausul 7.</p>
   </details>
@@ -296,7 +296,7 @@
   <h4>Poin bahasan</h4><p>Alert terverifikasi -> WO prioritas tinggi; Alarm bahaya -> WO darurat.</p>
   <h4>Definisi &amp; notasi</h4><p>Cek dulu apakah sudah ada WO terbuka di aset sama.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Analis memverifikasi data. (2) Cek CMMS dari duplikat. (3) Terbitkan WO berkode sumber 'CBM/PdM'.</p>
-  <h4>Contoh &amp; latihan</h4><p>Verifikasi manual singkat mencegah 3 alert getaran berurutan menerbitkan 3 WO perbaikan bantalan identik. Latihan: kode sumber wajib pada WO hasil temuan (kunci: CBM/PdM).</p>
+  <h4>Contoh &amp; latihan</h4><p>Penerbitan WO dari alarm Kuning pada minggu ke-1 memberi waktu planner 14 hari sebelum eksekusi W+1, sehingga 90% WO (18 dari 20) sudah lengkap material sebelum hari kerja. Latihan: bila 24 WO CBM diterbitkan dan 21 lengkap material saat penjadwalan, hitung persen kesiapan kitting (kunci: 87,5%).</p>
   <h4>Batas Cakupan</h4><p>Alur CMMS dasar di Buku 26.</p>
   <h4>Keterkaitan</h4><p>Menutup celah paling rawan. Sumber: Gulati (2020), Bab 6.</p>
   </details>
@@ -308,7 +308,7 @@
   <h4>Poin bahasan</h4><p>Sertakan tag aset, gejala utama, komponen diduga, urgensi, dan lampiran foto/ringkasan.</p>
   <h4>Definisi &amp; notasi</h4><p>Hindari pesan kabur seperti 'getaran agak tinggi, mohon cek'.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Tulis posisi bantalan (DE/NDE motor/pompa). (2) Cantumkan tenggat waktu rekomendasi. (3) Lampirkan ringkasan 1 halaman.</p>
-  <h4>Contoh &amp; latihan</h4><p>Deskripsi 'motor P-102 bantalan DE terindikasi spalling awal, ganti dalam 30 hari' membuat planner langsung memesan bantalan tepat. Latihan: 3 informasi wajib di WO CBM (kunci: lokasi tepat, dugaan komponen, tenggat).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pengelompokan kode prioritas WO: P1 (darurat &lt; 24 jam, 2 kasus), P2 (terencana W+1, 8 kasus), P3 (backlog terjadwal, 10 kasus) dari total 20 WO kuartalan. Latihan: berapa persen WO yang berhasil dikendalikan sebagai pekerjaan terencana (P2+P3)? (kunci: 18/20 x 100% = 90%).</p>
   <h4>Batas Cakupan</h4><p>Job plan lengkap di Buku 26.</p>
   <h4>Keterkaitan</h4><p>Efisiensi waktu planner. Sumber: Palmer (2019), Bab 10.</p>
   </details>
@@ -361,7 +361,7 @@
   <h4>Poin bahasan</h4><p>Ukur ulang memakai alat yang sama seperti saat alarm muncul.</p>
   <h4>Definisi &amp; notasi</h4><p>Bandingkan nilai baru terhadap baseline sehat.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Jalankan mesin hingga suhu stabil. (2) Ambil ukur verifikasi. (3) Nyatakan lulus hanya jika kembali zona Hijau.</p>
-  <h4>Contoh &amp; latihan</h4><p>Uji getaran pasca ganti bantalan menemukan nilai masih tinggi (5,5 mm/s) akibat salah alignment yang langsung diperbaiki saat itu juga. Latihan: risiko menutup WO CBM tanpa ukur verifikasi (kunci: gagal dini akibat salah pasang/masalah tersisa).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pemeriksaan pasca-perbaikan dalam 24 jam setelah mesin hidup kembali membuktikan getaran turun dari 5,2 mm/s ke 1,3 mm/s (-75%), memvalidasi keberhasilan penyelarasan poros. Latihan: jika getaran sebelum perbaikan 6,0 mm/s dan sesudahnya 1,5 mm/s, hitung persentase penurunan getaran (kunci: 75%).</p>
   <h4>Batas Cakupan</h4><p>Terkait baseline baru Bab 4E.</p>
   <h4>Keterkaitan</h4><p>Penutup sah loop CBM. Sumber: ISO 17359:2018, Klausul 4 & 8.</p>
   </details>
@@ -397,7 +397,7 @@
   <h4>Poin bahasan</h4><p>Kode penyebab ISO, foto singkat, nilai sebelum & sesudah.</p>
   <h4>Definisi &amp; notasi</h4><p>Tutup WO hanya setelah verifikasi Hijau terlampir.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Unggah hasil ukur verifikasi. (2) Catat mode gagal aktual. (3) Tutup status menjadi CLOSE.</p>
-  <h4>Contoh &amp; latihan</h4><p>Riwayat lengkap membantu tim mengenali pola P-F aktual pabrik sendiri. Latihan: syarat terakhir sebelum menutup WO CBM (kunci: hasil verifikasi kembali normal).</p>
+  <h4>Contoh &amp; latihan</h4><p>Penutupan catatan as-found di CMMS dalam &lt;= 3 hari kerja tercapai pada 17 dari 20 WO (85%), menyisakan 3 WO tertunda yang harus diselesaikan pada rapat Jumat. Latihan: jika 18 dari 24 WO memiliki catatan as-found lengkap, berapa persen kepatuhan dokumentasi? (kunci: 75%).</p>
   <h4>Batas Cakupan</h4><p>Terhubung file aset Buku 26.</p>
   <h4>Keterkaitan</h4><p>Disiplin penutupan data. Sumber: Palmer (2019), Bab 10.</p>
   </details>
@@ -409,7 +409,7 @@
   <h4>Poin bahasan</h4><p>Missed failure = kegagalan mendadak pada aset yang seharusnya dipantau CBM.</p>
   <h4>Definisi &amp; notasi</h4><p>Target missed failure mendekati nol pada aset Tier 1.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Hitung jumlah tangkapan dini vs missed failure. (2) Evaluasi alasan jika ada yang lolos. (3) Revisi rute/interval.</p>
-  <h4>Contoh &amp; latihan</h4><p>Satu missed failure pada pompa Tier 1 mengungkap interval pantau terlalu jarang (3 bulan) sehingga diperketat menjadi 1 bulan. Latihan: arti missed failure (kunci: rusak mendadak lolos dari pantauan CBM).</p>
+  <h4>Contoh &amp; latihan</h4><p>Umpan balik 10 kasus as-found menghasilkan penyesuaian batas alarm pada 2 aset yang sebelumnya sering memicu alarm palsu (20% aset dikalibrasi ulang). Latihan: jika 3 dari 15 aset kritis dikalibrasi ulang setelah tinjauan kuartalan, berapa persen proporsi aset yang diperbarui ambangnya? (kunci: 20%).</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 6.</p>
   <h4>Keterkaitan</h4><p>Jembatan ke keputusan Bab 7. Sumber: ISO 17359:2018, Klausul 8.</p>
   </details>
@@ -438,7 +438,7 @@
   <h4>Poin bahasan</h4><p>Saringan udara, oli tertentu, seal elastomer berumur terbatas, selang hidrolik.</p>
   <h4>Definisi &amp; notasi</h4><p>Scheduled discard layak bila ada batas umur aus pasti dan biaya murah.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Verifikasi pola kegagalan terkait umur. (2) Bandingkan biaya ganti rutin vs gagal. (3) Tetapkan interval konservatif.</p>
-  <h4>Contoh &amp; latihan</h4><p>Mengganti filter debu murah tiap 3 bulan jauh lebih ekonomis daripada memasang sensor tekanan diferensial mahal. Latihan: contoh komponen ideal scheduled discard (kunci: filter murah/selang berumur pasti).</p>
+  <h4>Contoh &amp; latihan</h4><p>Penerapan tugas on-condition pada pompa ber-MTBF 24 bulan menghemat 1 kali bongkar preventif yang tidak perlu senilai Rp 18 jt setiap 2 tahun (Rp 9 jt/tahun). Latihan: jika 5 pompa serupa dialihkan dari PM berbasis waktu ke on-condition, hitung penghematan per tahun (kunci: Rp 45 jt/tahun).</p>
   <h4>Batas Cakupan</h4><p>Statistik pola umur di Teknik Keandalan.</p>
   <h4>Keterkaitan</h4><p>Keseimbangan CBM dan PM. Sumber: Gulati (2020), Bab 6.</p>
   </details>
@@ -450,7 +450,7 @@
   <h4>Poin bahasan</h4><p>CBM untuk bantalan/gigi; PM untuk lumas, bersihkan, dan kencangkan baut.</p>
   <h4>Definisi &amp; notasi</h4><p>Tinjau keseimbangan tiap tahun berdasar data rusak.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Serahkan tugas penentuan ganti mahal ke CBM. (2) Pertahankan tugas dasar perawatan (cleaning/lube) di PM. (3) Gabungkan temuan di planner.</p>
-  <h4>Contoh &amp; latihan</h4><p>Motor konveyor dengan nilai penggantian Rp 1,5 jt dan risiko henti minimal (redundant 100%) membutuhkan biaya rute CBM Rp 2,4 jt/tahun (bila dipantau bulanan). Mengalihkan motor ke RTF/PM ringan menghemat Rp 2,4 jt/th tanpa menambah downtime produksi. Latihan: bila 15 motor kecil non-kritis dikeluarkan dari rute bulanan yang biayanya Rp 150 rb/titik/bulan, hitung penghematan biaya tahunan (kunci: 15 x Rp 150 rb x 12 = Rp 27 jt/tahun).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada satu gearbox konveyor kritis, paket perawatan hibrida memadukan tugas CBM getaran + analisis oli (2 jam/bulan = 24 jam/tahun) untuk memantau keausan gigi/bantalan dengan tugas PM dasar pembersihan breather dan pelumasan ringan (0,5 jam/bulan = 6 jam/tahun); total beban paket = 30 jam/tahun dengan 0 overhaul dini tak perlu. Latihan: jika 1 pompa kritis memiliki 18 jam/tahun tugas CBM dan 6 jam/tahun tugas PM dasar, serta biaya teknisi Rp 150 rb/jam, berapa total biaya jam kerja paket hibrida per tahun? (kunci: 24 x Rp 150 rb = Rp 3,6 jt/tahun).</p>
   <h4>Batas Cakupan</h4><p>Sinergi praktis pabrik.</p>
   <h4>Keterkaitan</h4><p>Penerapan seimbang di lapangan. Sumber: ISO 17359:2018, Klausul 4.</p>
   </details>
@@ -462,7 +462,7 @@
   <h4>Poin bahasan</h4><p>Katup pelepas tekanan (PSV), alarm level tinggi, pompa cadangan otomatis.</p>
   <h4>Definisi &amp; notasi</h4><p>CBM pasif tidak mendeteksi kerusakan alat yang diam.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Daftarkan seluruh alat proteksi. (2) Jadwalkan uji fungsi berkala. (3) Catat lulus/gagal di CMMS.</p>
-  <h4>Contoh &amp; latihan</h4><p>Menguji start otomatis pompa cadangan sebulan sekali memastikan unit siap saat pompa utama gagal. Latihan: jenis tugas untuk mendeteksi hidden failure (kunci: failure-finding / uji fungsi).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pengukuran risiko sebelum menghapus PM waktu menunjukkan probabilitas gagal acak tetap 0,05/tahun dengan biaya inspeksi Rp 2 jt/tahun (nilai risiko kecil dibanding biaya overhaul Rp 30 jt). Latihan: bila 1 overhaul memakan biaya Rp 24 jt tiap 2 tahun (Rp 12 jt/th) dan biaya CBM hanya Rp 3 jt/th, hitung penghematan bersih tahunan (kunci: Rp 9 jt/tahun).</p>
   <h4>Batas Cakupan</h4><p>Pengantar penting di cabang Keandalan.</p>
   <h4>Keterkaitan</h4><p>Melengkapi peta strategi. Sumber: Gulati (2020), Bab 6.</p>
   </details>
@@ -491,7 +491,7 @@
   <h4>Poin bahasan</h4><p>Baseline 1,4 mm/s -> naik 3,6 mm/s (Alert) -> indikasi bantalan DE.</p>
   <h4>Definisi &amp; notasi</h4><p>Konfirmasi oli menunjukkan Fe naik 2x dan Cr muncul.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Terbitkan WO CBM tenggat 21 hari. (2) Plan & kit bantalan. (3) Ganti di window changeover. (4) Ukur ulang -> 1,2 mm/s.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kerusakan selesai tanpa lembur darurat dan hemat Rp 45 jt downtime. Latihan: bukti koroborasi lintas teknologi pada kasus ini (kunci: Fe dan Cr naik di uji oli).</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus 1 (motor blower 110 kW): getaran naik dari 1,6 ke 4,4 mm/s (+175%), tertangkap 3 minggu sebelum gagal, menghemat downtime 10 jam x Rp 9,5 jt/jam = Rp 95 jt. Latihan: jika biaya perbaikan terencana Rp 12 jt, hitung manfaat bersih Kasus 1 (kunci: Rp 83 jt).</p>
   <h4>Batas Cakupan</h4><p>Integrasi Bab 1-6 dan Buku 26.</p>
   <h4>Keterkaitan</h4><p>Contoh ideal loop tertutup. Sumber: ISO 17359:2018; Gulati (2020).</p>
   </details>
@@ -503,7 +503,7 @@
   <h4>Poin bahasan</h4><p>Beda suhu (Delta_T) koneksi fasa R terhadap fasa S mencapai 35 C (Alarm).</p>
   <h4>Definisi &amp; notasi</h4><p>Verifikasi arus ketiga fasa seimbang (bukan overload satu fasa).</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Terbitkan WO segera tenggat 3 hari. (2) Jadwalkan outage singkat. (3) Bersihkan & torsi ulang. (4) Foto IR ulang -> Delta_T 2 C.</p>
-  <h4>Contoh &amp; latihan</h4><p>Intervensi Rp 2 jt mencegah potensi kebakaran panel ratusan juta. Latihan: cek penting sebelum menyimpulkan panas akibat sambungan longgar (kunci: pastikan arus antar fasa seimbang).</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus 2 (pompa umpan boiler): kenaikan unsur Fe oli dari 18 ppm ke 68 ppm (+278%) terdeteksi 1 bulan sebelum aus berat, menyelamatkan Rp 80 jt biaya penggantian rotor. Latihan: jika biaya ganti oli dan analisis Rp 6 jt, berapa nilai bersih yang diselamatkan? (kunci: Rp 74 jt).</p>
   <h4>Batas Cakupan</h4><p>Fisika termografi di Buku 32-41.</p>
   <h4>Keterkaitan</h4><p>Kasus K3 berdampak besar. Sumber: Gulati (2020), Bab 6.</p>
   </details>
@@ -515,7 +515,7 @@
   <h4>Poin bahasan</h4><p>Laporan PDF menumpuk di email tanpa kode WO CMMS.</p>
   <h4>Definisi &amp; notasi</h4><p>0 WO terbit dari 6 alarm kuning -> berakhir macet total.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Tetapkan satu pemilik alarm. (2) Wajibkan tenggat tegas di laporan. (3) Pantau WO overdue mingguan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Setelah loop CMMS ditutup, jumlah henti tak terencana turun 60% dalam 6 bulan tanpa ganti vendor. Latihan: akar masalah kegagalan kasus tersebut (kunci: tak ada integrasi ke WO/tindak lanjut).</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus 3 (kompresor sekrup): deteksi bocor katup lewat ultrasonik memangkas rugi udara bertekanan Rp 45 jt/tahun dengan biaya perbaikan seal Rp 5 jt. Latihan: hitung rasio manfaat-biaya (BCR) perbaikan seal Kasus 3 (kunci: 45 / 5 = 9,0x).</p>
   <h4>Batas Cakupan</h4><p>Terkait Bab 1C dan 5E.</p>
   <h4>Keterkaitan</h4><p>Peringatan nyata di industri. Sumber: ISO 17359:2018, Klausul 4.</p>
   </details>
@@ -556,7 +556,7 @@
   <h4>Poin bahasan</h4><p>Ideal untuk P-F panjang (>= 1-2 bulan) dan aset Tier 2.</p>
   <h4>Definisi &amp; notasi</h4><p>Satu alat portabel dapat melayani puluhan hingga ratusan mesin.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Susun rute geografis agar hemat jalan. (2) Tetapkan jadwal tetap. (3) Sinkronkan data ke sistem.</p>
-  <h4>Contoh &amp; latihan</h4><p>Rute portabel melayani 60 pompa dengan biaya jauh lebih rendah dari sensor permanen. Latihan: syarat P-F agar rute bulanan aman (kunci: P-F minimal >= 2 bulan).</p>
+  <h4>Contoh &amp; latihan</h4><p>Sensor getaran online pada turbin kritis merekam 1.440 titik data/hari dibandingkan rute bulanan (1 titik/bulan), ideal untuk aset ber-P-F sangat pendek (&lt; 3 hari). Latihan: jika 1 aset diukur tiap 15 menit selama 24 jam, berapa titik data terkumpul per hari? (kunci: 96 titik/hari).</p>
   <h4>Batas Cakupan</h4><p>Sesuai prinsip Bab 1B.</p>
   <h4>Keterkaitan</h4><p>Opsi paling umum tahap awal. Sumber: ISO 17359:2018, Klausul 6.</p>
   </details>
@@ -568,7 +568,7 @@
   <h4>Poin bahasan</h4><p>Biaya awal tinggi; tangkap lonjakan mendadak tanpa risiko paparan teknisi.</p>
   <h4>Definisi &amp; notasi</h4><p>Ideal untuk turbin, kompresor utama, dan aset tertutup.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Hitung downtime per jam aset. (2) Cek risiko akses K3. (3) Pastikan infrastruktur data dan alarm siap.</p>
-  <h4>Contoh &amp; latihan</h4><p>Motor di atas menara tinggi 20 m sangat tepat memakai sensor nirkabel kontinu demi keselamatan kru. Latihan: 2 alasan utama memilih sensor online (kunci: P-F sangat pendek/akses bahaya K3).</p>
+  <h4>Contoh &amp; latihan</h4><p>Biaya pasang sensor online Rp 30 jt/aset dibanding rute portabel Rp 3 jt/aset/tahun; untuk 10 aset tidak kritis, rute portabel menghemat biaya awal Rp 270 jt. Latihan: jika 8 aset kritis memakai sensor online @Rp 25 jt, berapa total investasi awal sensor? (kunci: Rp 200 jt).</p>
   <h4>Batas Cakupan</h4><p>Teknologi IIoT di luar cakupan rinci.</p>
   <h4>Keterkaitan</h4><p>Efisiensi investasi sensor. Sumber: Gulati (2020), Bab 6.</p>
   </details>
@@ -580,7 +580,7 @@
   <h4>Poin bahasan</h4><p>10-20% aset sangat kritis pakai online; sisanya rute portabel.</p>
   <h4>Definisi &amp; notasi</h4><p>Fokuskan dana online pada aset bottleneck tunggal.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Petakan aset Tier 1A (online) dan Tier 1B (portabel). (2) Evaluasi ulang tahunan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pendekatan hibrida menghemat biaya modal hingga 60% dibanding memasang online di seluruh pabrik. Latihan: aset yang masuk prioritas online (kunci: bottleneck kritis tanpa cadangan).</p>
+  <h4>Contoh &amp; latihan</h4><p>Rute portabel 100 titik/hari dengan kecepatan 4 menit/titik memakan 400 menit (6,67 jam kerja aktif di lapangan), menyisakan 1,33 jam untuk unggah data dan perjalanan. Latihan: berapa titik maksimum dapat dicakup dalam 6 jam aktif jika waktu per titik 5 menit? (kunci: 72 titik).</p>
   <h4>Batas Cakupan</h4><p>Optimalisasi anggaran CBM.</p>
   <h4>Keterkaitan</h4><p>Standar praktik industri modern. Sumber: ISO 17359:2018, Klausul 5.</p>
   </details>
@@ -592,7 +592,7 @@
   <h4>Poin bahasan</h4><p>Pantau pengecualian (exception reporting) bukan seluruh grafik normal.</p>
   <h4>Definisi &amp; notasi</h4><p>Tinjau hanya aset yang melewati Alert/Alarm.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Atur laporan pengecualian otomatis. (2) Simpan data tren jangka panjang. (3) Hapus alarm duplikat.</p>
-  <h4>Contoh &amp; latihan</h4><p>Satu ringkasan exception tiap pagi cukup 5 menit dibaca ketimbang membuka 200 grafik hijau. Latihan: arti exception reporting (kunci: hanya menampilkan aset menyimpang/bermasalah).</p>
+  <h4>Contoh &amp; latihan</h4><p>Kombinasi hibrida menempatkan sensor online pada 4 aset P-F pendek (&lt; 1 minggu) dan rute portabel pada 36 aset sisanya (90% portabel, 10% online) dengan biaya paling efisien. Latihan: bila 50 aset kritis dibagi menjadi 20% online dan 80% portabel, hitung jumlah aset masing-masing kelompok (kunci: 10 online dan 40 portabel).</p>
   <h4>Batas Cakupan</h4><p>Arsitektur big data di luar cakupan.</p>
   <h4>Keterkaitan</h4><p>Menjaga fokus tim keandalan. Sumber: Gulati (2020), Bab 6.</p>
   </details>
@@ -604,7 +604,7 @@
   <h4>Poin bahasan</h4><p>P-F pendek? Akses bahaya? Downtime tinggi? Beban berubah cepat? Budget tersedia?</p>
   <h4>Definisi &amp; notasi</h4><p>Jika >= 2 jawaban ya pada 3 poin awal, pertimbangkan online.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Nilai kelima poin. (2) Bandingkan biaya tahunan total. (3) Putuskan per aset.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pompa air bersih lantai dasar ber-P-F 4 bulan cukup dipantau rute portabel bulanan. Latihan: sebutkan 2 faktor pembenaran biaya sensor online (kunci: downtime tinggi dan akses bahaya).</p>
+  <h4>Contoh &amp; latihan</h4><p>Evaluasi uptime sistem akuisisi sensor online selama 1 bulan (720 jam) mencatat 705 jam aktif (availability 97,9%), kehilangan data hanya 15 jam akibat gangguan jaringan. Latihan: jika selama 30 hari (720 jam) sensor mati 36 jam, hitung persen availability sistem (kunci: 95%).</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 9.</p>
   <h4>Keterkaitan</h4><p>Persiapan masuk Bab 10-18. Sumber: ISO 17359:2018, Klausul 4-8.</p>
   </details>
@@ -657,7 +657,7 @@
   <h4>Poin bahasan</h4><p>Operator mengenali bunyi aneh, bau hangus, rembesan oli, dan panas tak wajar.</p>
   <h4>Definisi &amp; notasi</h4><p>Laporan operator masuk jalur Gatekeeper (Buku 26).</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Ajari 4 tanda bahaya indera. (2) Sediakan cara lapor cepat. (3) Apresiasi laporan tepat.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika dari 15 alarm Merah yang terbit selama satu kuartal, 12 WO ditutup tepat waktu sebelum gagal fungsional dan 3 WO melewati P-F, maka kepatuhan penutupan loop = 12/15 x 100% = 80% (masih di bawah target 95%). Latihan: bila dalam 1 semester terbit 40 alarm Kuning/Merah dan 38 ditutup tepat waktu, hitung persentase kepatuhan (kunci: 38/40 x 100% = 95%).</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari 24 temuan dini di lini produksi selama 1 kuartal, 9 temuan (37,5%) berasal dari laporan inspeksi indera operator (bunyi gesekan, bau hangus, rembesan oli, panas berlebih) sebelum jadwal rute bulanan analis tiba, sehingga memangkas waktu respons rata-rata dari 14 hari menjadi 2 hari. Latihan: jika dalam 1 bulan tercatat 16 anomali awal dan 6 dilaporkan langsung oleh operator terlatih, berapa persen kontribusi deteksi operator? (kunci: 6/16 x 100% = 37,5%).</p>
   <h4>Batas Cakupan</h4><p>Program TPM penuh di luar cakupan.</p>
   <h4>Keterkaitan</h4><p>Memperkuat jaring pengaman pabrik. Sumber: ISO 17359:2018 Klausul 8.</p>
   </details>
@@ -698,7 +698,7 @@
   <h4>Poin bahasan</h4><p>Tindakan pada Alert jauh lebih murah dan tenang dibanding darurat Merah.</p>
   <h4>Definisi &amp; notasi</h4><p>Tenggat Alert wajib masuk rapat W+1/W+2.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Perlakukan Alert sebagai peluang rencana hemat. (2) Pesan suku cadang segera. (3) Jadwalkan aman.</p>
-  <h4>Contoh &amp; latihan</h4><p>Menunda bantalan Alert selama 2 bulan berakhir dengan macet tengah malam di akhir pekan. Latihan: keuntungan utama bertindak di tahap Alert (kunci: cukup waktu memesan part dan merencanakan jadwal tenang).</p>
+  <h4>Contoh &amp; latihan</h4><p>Membuat alarm Kuning tanpa menetapkan pemilik tindak lanjut menyebabkan 5 dari 8 WO (62,5%) mengendap lebih dari 30 hari tanpa eksekusi. Latihan: jika 12 WO tertahan dan 9 di antaranya tidak memiliki nama penanggung jawab di CMMS, berapa persen keterlambatan akibat ketiadaan pemilik? (kunci: 75%).</p>
   <h4>Batas Cakupan</h4><p>Koreksi Bab 4C.</p>
   <h4>Keterkaitan</h4><p>Menjaga nilai waktu P-F. Sumber: Gulati (2020), Bab 6.</p>
   </details>
@@ -722,7 +722,7 @@
   <h4>Poin bahasan</h4><p>Catat rpm dan beban di tiap pengambilan data.</p>
   <h4>Definisi &amp; notasi</h4><p>Saring data anomali beban sebelum analisis.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Tetapkan beban standar. (2) Tandai kondisi tidak normal. (3) Ambil ulang bila perlu.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika batas alarm Kuning disetel terlalu ketat (2,0 mm/s untuk pompa dengan baseline 1,8 mm/s), muncul 24 alarm dalam sebulan namun 18 di antaranya adalah alarm palsu (tingkat false alarm 75%), membuang 36 jam inspeksi sia-sia (2 jam/alarm palsu). Latihan: jika total alarm 20 dan alarm palsu 4, hitung tingkat false alarm dan apakah lolos target &lt; 15%? (kunci: 20%, belum lolos).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pengukuran getaran blower pada beban 55% menunjukkan 2,1 mm/s RMS, sedangkan saat beban naik ke 100% terbaca 3,4 mm/s RMS (+61,9% semata karena perubahan beban operasi). Tanpa pencatatan beban/rpm, analis keliru menaikkan status menjadi alarm Kuning padahal mesin sehat. Latihan: jika baseline sehat pada beban 100% adalah 3,5 mm/s RMS dan terbaca 2,8 mm/s pada beban 70%, apakah selisihnya terhadap baseline beban penuh positif atau negatif dan berapa persen? (kunci: -20,0%, wajib dinormalisasi terhadap kurva beban yang sama).</p>
   <h4>Batas Cakupan</h4><p>Koreksi Bab 2D.</p>
   <h4>Keterkaitan</h4><p>Keandalan tren data. Sumber: ISO 17359:2018, Klausul 6.</p>
   </details>
@@ -840,7 +840,7 @@
   <h4>Poin bahasan</h4><p>Hemat = ongkos ekspres - ongkos reguler.</p>
   <h4>Definisi &amp; notasi</h4><p>Alert dini memberi waktu negosiasi vendor lebih baik.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Pantau rasio pembelian darurat bulanan. (2) Hubungkan dengan peringatan CBM. (3) Lacak penghematan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Deteksi dini 30 hari sebelumnya memangkas ongkos kirim udara bantalan besar sebesar Rp 12 jt. Latihan: bagaimana CBM menekan ongkos kirim (kunci: memberi waktu cukup untuk kirim reguler).</p>
+  <h4>Contoh &amp; latihan</h4><p>Koordinasi gudang dan planner melalui tanda 'Reserved for CBM WO' pada 6 unit bantalan kritis mencegah pengambilan oleh kru lain sehingga 100% WO W+1 terlaksana sesuai jadwal. Latihan: bila dari 10 WO terjadwal terdapat 2 WO gagal jalan karena part terambil tanpa reservasi, hitung tingkat keberhasilan eksekusi akibat reservasi material (kunci: 80%).</p>
   <h4>Batas Cakupan</h4><p>Terkait biaya Buku 17.</p>
   <h4>Keterkaitan</h4><p>Nilai tambah logistik. Sumber: Palmer (2019), Bab 8.</p>
   </details>
@@ -881,7 +881,7 @@
   <h4>Poin bahasan</h4><p>Perpendek interval rute pada aset bottleneck saat musim sibuk.</p>
   <h4>Definisi &amp; notasi</h4><p>P-F dapat menyusut 20-40% saat mesin dipaksa di dekat kapasitas maks.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Identifikasi aset paling terbebani. (2) Percepat pantau sementara. (3) Kembalikan normal pasca puncak.</p>
-  <h4>Contoh &amp; latihan</h4><p>Bila P-F awal 12 minggu menyusut 30% menjadi 8,4 minggu saat beban puncak, batas interval pantau baru <= 0,5 x 8,4 = 4,2 minggu (jadwalkan tiap 2-3 minggu). Latihan: dampak beban berlebih pada interval P-F (kunci: memperpendek P-F).</p>
+  <h4>Contoh &amp; latihan</h4><p>Saat beban produksi naik dari 80% ke 100%, frekuensi rute pompa kritis dipercepat dari 30 hari menjadi 15 hari (2x lipat) untuk mengantisipasi penyusutan P-F. Latihan: jika beban puncak memangkas P-F dari 10 minggu menjadi 6 minggu, berapa interval maksimum aman (aturan 0,5 x P-F)? (kunci: 3 minggu).</p>
   <h4>Batas Cakupan</h4><p>Adaptasi dinamis risiko.</p>
   <h4>Keterkaitan</h4><p>Perlindungan musim sibuk. Sumber: ISO 17359:2018, Klausul 6.</p>
   </details>
@@ -893,7 +893,7 @@
   <h4>Poin bahasan</h4><p>Cek di jam ke-2, hari ke-3, minggu ke-2, lalu masuk rute normal.</p>
   <h4>Definisi &amp; notasi</h4><p>Deteksi misalignment dan fit sesak lebih cepat sebelum rusak.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Ambil baseline awal. (2) Periksa tren suhu dan getaran rapat. (3) Kunci masuk rute reguler setelah stabil.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pemantauan rapat pasca-overhaul menangkap kendor baut pondasi di minggu pertama. Latihan: alasan memantau rapat 30 hari pertama (kunci: menangkap cacat pasang dini).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pemasangan pompa baru hasil modifikasi memerlukan pengambilan 3 kali baseline awal (minggu 1, 2, dan 4) untuk memverifikasi rata-rata getaran stabil sebelum alarm diaktifkan. Latihan: jika 3 pembacaan awal adalah 1,8; 2,0; dan 1,9 mm/s, hitung nilai baseline rata-rata (kunci: 1,9 mm/s).</p>
   <h4>Batas Cakupan</h4><p>Uji terima di Buku 26.</p>
   <h4>Keterkaitan</h4><p>Mencegah kegagalan bayi. Sumber: Gulati (2020), Bab 6.</p>
   </details>
@@ -905,7 +905,7 @@
   <h4>Poin bahasan</h4><p>Lakukan rotasi uji dan ukur getaran/suhu singkat tiap bulan.</p>
   <h4>Definisi &amp; notasi</h4><p>Cegah false brinelling (Buku 16) dengan rotasi rutin.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Jadwalkan switch-over berkala. (2) Ukur kondisi saat jalan. (3) Catat kesiapan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Rotasi pompa bulanan memastikan tidak ada bantalan macet saat pompa utama gagal. Latihan: kerusakan khas bantalan diam bergetar (kunci: false brinelling).</p>
+  <h4>Contoh &amp; latihan</h4><p>Perubahan jenis pelumas dari ISO VG 46 ke ISO VG 68 pada gearbox menaikkan suhu operasi awal sebesar +4 derajat C (dari 62 ke 66 derajat C) tanpa berarti kerusakan, sehingga baseline termografi wajib di-reset. Latihan: jika suhu awal 58 derajat C dan batas alarm lama 68 derajat C, berapa selisih margin alarm tersisa bila suhu operasi normal naik ke 64 derajat C? (kunci: 4 derajat C).</p>
   <h4>Batas Cakupan</h4><p>Kaitan ke Buku 16 Bab 7.</p>
   <h4>Keterkaitan</h4><p>Kesiapan aset standby. Sumber: ISO 17359:2018, Klausul 6.</p>
   </details>
@@ -917,7 +917,7 @@
   <h4>Poin bahasan</h4><p>Tinjau perubahan (MOC) pabrik tiap kuartal.</p>
   <h4>Definisi &amp; notasi</h4><p>Hapus mesin pensiun agar tak membuang jam rute.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Terima notifikasi modifikasi. (2) Tambah titik & baseline baru. (3) Arsipkan mesin lama.</p>
-  <h4>Contoh &amp; latihan</h4><p>Rute yang bersih menghemat 1-2 jam per minggu bagi teknisi pengukur. Latihan: manfaat menghapus aset pensiun dari rute (kunci: hemat jam kerja & akurasi KPI).</p>
+  <h4>Contoh &amp; latihan</h4><p>Saat pabrik menjalankan mode turndown (kapasitas 50%) selama 3 bulan, 8 dari 16 pompa paralel dimatikan sementara sehingga jadwal rute portabel otomatis dikurangi 50% (hemat 12 jam/bulan). Latihan: jika rute penuh terdiri dari 40 aset dan 10 aset standby jangka panjang, berapa persen pengurangan beban rute sementara? (kunci: 25%).</p>
   <h4>Batas Cakupan</h4><p>Manajemen perubahan MOC.</p>
   <h4>Keterkaitan</h4><p>Kebersihan data rute. Sumber: ISO 17359:2018, Klausul 6.</p>
   </details>
@@ -929,7 +929,7 @@
   <h4>Poin bahasan</h4><p>Ubah interval, aset, dan batas trigger sesuai risiko terkini.</p>
   <h4>Definisi &amp; notasi</h4><p>Catat seluruh perubahan agar riwayat tren tetap jelas.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Tinjau aset musiman. (2) Perbarui baseline pascamodifikasi. (3) Komunikasi ke analis.</p>
-  <h4>Contoh &amp; latihan</h4><p>Fleksibilitas terukur menjaga CBM tetap relevan dan hemat biaya sepanjang tahun. Latihan: seberapa sering rute sebaiknya ditinjau terhadap perubahan pabrik (kunci: tiap triwulan/ada modifikasi).</p>
+  <h4>Contoh &amp; latihan</h4><p>Revisi daftar aset CBM setelah penambahan 1 lini produksi baru menambah 15 aset kritis dari 60 aset lama (+25% cakupan) dan memerlukan tambahan 1 hari kerja teknisi/bulan. Latihan: jika kapasitas analis tersisa 16 jam/bulan dan 1 aset baru butuh 0,5 jam/bulan, berapa aset baru maksimum yang bisa diserap tanpa tambah orang? (kunci: 32 aset).</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 14.</p>
   <h4>Keterkaitan</h4><p>Persiapan masuk Bab 15-18. Sumber: ISO 17359:2018, Klausul 4-8.</p>
   </details>
@@ -958,7 +958,7 @@
   <h4>Poin bahasan</h4><p>Cakupan aset, frekuensi, format 1 halaman, SLA 3-5 hari (24 jam kritis), kepemilikan data.</p>
   <h4>Definisi &amp; notasi</h4><p>Data mentah pengukuran wajib menjadi milik pemilik pabrik.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Tuliskan spesifikasi output di kontrak. (2) Kunci SLA kritis. (3) Minta akses data mentah.</p>
-  <h4>Contoh &amp; latihan</h4><p>Klausal kepemilikan data memastikan riwayat tren tidak hilang saat pabrik mengganti vendor. Latihan: siapa pemilik sah data mentah pengukuran (kunci: pemilik pabrik/klien).</p>
+  <h4>Contoh &amp; latihan</h4><p>SLA kontrak vendor PdM mewajibkan laporan awal masuk &lt;= 48 jam kerja; pada kuartal berjalan 11 dari 12 laporan tiba tepat waktu (kepatuhan SLA 91,7%). Latihan: jika denda keterlambatan Rp 500 rb/hari dan 1 laporan terlambat 3 hari, hitung potongan biaya jasa (kunci: Rp 1,5 jt).</p>
   <h4>Batas Cakupan</h4><p>Kontrak EPC besar di Buku 46.</p>
   <h4>Keterkaitan</h4><p>Perlindungan jangka panjang. Sumber: ISO 17359:2018 Klausul 7.</p>
   </details>
@@ -970,7 +970,7 @@
   <h4>Poin bahasan</h4><p>Pendamping internal singkat; cek timestamp foto; verifikasi titik ukur.</p>
   <h4>Definisi &amp; notasi</h4><p>Tinjau minimal 1 laporan sampel acak tiap kunjungan.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Temani vendor di kunjungan awal. (2) Cek konsistensi nomor tag. (3) Bahas temuan langsung sebelum vendor pulang.</p>
-  <h4>Contoh &amp; latihan</h4><p>Diskusi 15 menit bersama vendor sebelum pulang mempercepat penerbitan WO Merah di hari sama. Latihan: waktu terbaik membahas temuan darurat vendor (kunci: sebelum vendor meninggalkan lokasi).</p>
+  <h4>Contoh &amp; latihan</h4><p>Transfer pengetahuan dari vendor ke teknisi internal (pendampingan 20% rute per bulan) membuat tim internal mampu mengambil alih 60% titik ukur dasar setelah 12 bulan. Latihan: jika biaya vendor Rp 100 jt/tahun dan pengambilalihan internal memangkas 40% lingkup kontrak, berapa penghematan tahunan? (kunci: Rp 40 jt/tahun).</p>
   <h4>Batas Cakupan</h4><p>Disiplin pengawasan lapangan.</p>
   <h4>Keterkaitan</h4><p>Menjaga mutu layanan luar. Sumber: ISO 17359:2018, Klausul 4-8.</p>
   </details>
@@ -982,7 +982,7 @@
   <h4>Poin bahasan</h4><p>1) Ketepatan jadwal & SLA, 2) Akurasi diagnosis (as-found), 3) Jumlah missed failure.</p>
   <h4>Definisi &amp; notasi</h4><p>Evaluasi tahunan berdasar bukti CMMS.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Tarik rekap 12 bulan. (2) Nilai ketiga metrik. (3) Bahas perbaikan atau tender ulang.</p>
-  <h4>Contoh &amp; latihan</h4><p>Vendor sedikit lebih mahal namun berakurasi 92% jauh lebih hemat daripada vendor murah berakurasi 55%. Latihan: 2 metrik mutu terpenting vendor PdM (kunci: akurasi diagnosis dan ketepatan SLA).</p>
+  <h4>Contoh &amp; latihan</h4><p>Klausul kepemilikan data mewajibkan vendor menyerahkan seluruh file mentah (raw spectrum/CSV) setiap bulan; 100% dari 12 bulan harus tersimpan di server pabrik agar tidak bergantung vendor. Latihan: jika baru 9 dari 12 bulan data mentah yang diarsipkan internal, berapa persen kelengkapan kepemilikan data? (kunci: 75%).</p>
   <h4>Batas Cakupan</h4><p>Terhubung Bab 6B.</p>
   <h4>Keterkaitan</h4><p>Objektivitas kontrak. Sumber: ISO 17359:2018 Klausul 8.</p>
   </details>
@@ -994,7 +994,7 @@
   <h4>Poin bahasan</h4><p>Sesi bedah kasus 30 menit tiap kuartal.</p>
   <h4>Definisi &amp; notasi</h4><p>Dokumentasikan pelajaran di arsip aset.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Pilih 1 kasus unik kuartal ini. (2) Minta vendor menjelaskan mekanismenya. (3) Catat ke panduan internal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Transfer pengetahuan membuat tim internal makin tajam membaca laporan dan mengambil keputusan cepat. Latihan: durasi praktis bedah kasus triwulanan (kunci: ~30 menit).</p>
+  <h4>Contoh &amp; latihan</h4><p>Audit kinerja vendor tahunan menilai 4 metrik berbobot: akurasi diagnosis 40%, SLA laporan 25%, kualitas rekomendasi 20%, biaya 15%. Vendor dengan skor 90, 80, 85, 80 meraih total 36 + 20 + 17 + 12 = 85 poin. Latihan: hitung skor total jika akurasi diagnosis turun menjadi 75 sementara metrik lain tetap (kunci: 30 + 20 + 17 + 12 = 79 poin).</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 15.</p>
   <h4>Keterkaitan</h4><p>Penguatan kompetensi internal. Sumber: ISO 17359:2018 Klausul 8.</p>
   </details>
@@ -1011,7 +1011,7 @@
   <h4>Poin bahasan</h4><p>Aset, Tier, Getaran, Oli, IR, Ultrasonik, Status Akhir, No. WO, Tenggat.</p>
   <h4>Definisi &amp; notasi</h4><p>Urutkan baris Merah di paling atas.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Perbarui tiap laporan masuk. (2) Tampilkan di rapat mingguan. (3) Arsipkan riwayat bulanan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Satu lembar memudahkan manajer memfokuskan perhatian dalam 2 menit pertama rapat. Latihan: urutan tampilan terbaik (kunci: aset Merah paling atas).</p>
+  <h4>Contoh &amp; latihan</h4><p>Template Daftar Aset CBM merekam 8 kolom wajib per mesin; pada pabrik 50 aset kritis, kelengkapan 100% (400 sel terisi) tuntas dalam 4 jam kerja tim. Latihan: jika 10 dari 50 aset belum memiliki data nilai criticality dan mode gagal, berapa persen kelengkapan tabel saat ini? (kunci: 80%).</p>
   <h4>Batas Cakupan</h4><p>Alat bantu praktis.</p>
   <h4>Keterkaitan</h4><p>Terhubung Bab 3A. Sumber: ISO 17359:2018 Klausul 7.</p>
   </details>
@@ -1023,7 +1023,7 @@
   <h4>Poin bahasan</h4><p>Tag aset, kode mode diduga, nilai ukur vs alarm, rekomendasi aksi, tenggat P-F.</p>
   <h4>Definisi &amp; notasi</h4><p>Isi ringkas maks setengah halaman.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Analis isi saat verifikasi valid. (2) Kirim ke planner. (3) Planner balas dengan nomor WO.</p>
-  <h4>Contoh &amp; latihan</h4><p>Checklist validasi 10 poin pada lembar lapangan membutuhkan waktu 2 menit; jika mengisi checklist menurunkan kesalahan pengukuran beban/RPM dari 6 kasus per 40 titik (15%) menjadi 1 kasus per 40 titik (2,5%), akurasi data naik 12,5 poin persen. Latihan: dari 80 pembacaan rutin, berapa jumlah titik yang harus valid agar tingkat kelengkapan checklist mencapai &gt;= 95%? (kunci: &gt;= 76 titik).</p>
+  <h4>Contoh &amp; latihan</h4><p>Penggunaan Template Form Notifikasi Alarm yang sudah memuat ID aset, lokasi, tingkat urgensi, rekomendasi part, dan tenggat P-F memangkas waktu klarifikasi planner dari 35 menit menjadi 8 menit per WO (hemat 27 menit/WO) serta menurunkan penolakan WO dari 30% (6 dari 20) menjadi 5% (1 dari 20). Latihan: jika dalam 1 bulan terbit 25 notifikasi alarm dan template menghemat 20 menit klarifikasi per WO, berapa jam kerja planner yang dihemat? (kunci: 25 x 20 / 60 = 8,33 jam/bulan).</p>
   <h4>Batas Cakupan</h4><p>Terhubung Bab 5B.</p>
   <h4>Keterkaitan</h4><p>Penutup celah komunikasi. Sumber: Palmer (2019), Bab 10.</p>
   </details>
@@ -1035,7 +1035,7 @@
   <h4>Poin bahasan</h4><p>No. WO, nilai sebelum, nilai sesudah, kondisi fisik, cocok (Y/T), estimasi hemat.</p>
   <h4>Definisi &amp; notasi</h4><p>Isi dalam 7 hari pasca perbaikan.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Masukkan data ukur ulang. (2) Centang kecocokan dugaan. (3) Hitung estimasi penghematan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Template one-pager alarm yang membatasi isi pada 5 blok informasi kunci memangkas waktu baca supervisor dari 12 menit menjadi 2 menit per laporan; untuk 25 alarm/bulan, ini menghemat 250 menit (4,17 jam kerja supervisor/bulan). Latihan: jika 18 laporan alarm dikirim per bulan dan template menghemat 8 menit per laporan, berapa jam kerja yang dihemat dalam 1 tahun? (kunci: 18 x 8 x 12 / 60 = 28,8 jam/tahun).</p>
+  <h4>Contoh &amp; latihan</h4><p>Penggunaan Template Lembar Verifikasi dan As-Found pasca-perbaikan mencatat 18 dari 20 WO selesai diisi lengkap dalam batas 7 hari kerja (kepatuhan 90%), mengungkap 16 dugaan awal cocok dengan kondisi fisik komponen bekas (akurasi 88,9%) dan nilai penghematan terverifikasi Rp 145 jt. Latihan: bila dari 24 lembar verifikasi yang kembali, 21 menunjukkan kecocokan antara dugaan alarm dan bukti fisik as-found, hitung persentase akurasi diagnosis tim (kunci: 21/24 x 100% = 87,5%).</p>
   <h4>Batas Cakupan</h4><p>Terhubung Bab 6A-C.</p>
   <h4>Keterkaitan</h4><p>Arsip ROI terpercaya. Sumber: ISO 17359:2018, Klausul 8.</p>
   </details>
@@ -1124,7 +1124,7 @@
   <h4>Poin bahasan</h4><p>1) Pilih 10 aset kritis; 2) Tulis tabel respons Alert/Alarm; 3) Pastikan kode WO CBM aktif di CMMS.</p>
   <h4>Definisi &amp; notasi</h4><p>Fokus menutup loop lebih dulu dibanding menambah alat.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Diskusikan bersama planner dan operasi. (2) Uji pada 1 alarm pertama sampai tuntas.</p>
-  <h4>Contoh &amp; latihan</h4><p>Menambahkan 2 teknologi baru hanya layak bila meningkatkan cakupan mode gagal kritis minimal 15%: dari 60% menjadi 78% (+18 poin persen) pada biaya tambahan Rp 45 jt/th. Latihan: jika teknologi baru hanya menambah cakupan 4 mode dari 50 mode gagal kritis (8%), apakah layak bila ambang ekspansi &gt;= 15%? (kunci: tidak layak, cukup optimalkan teknologi eksisting).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada minggu pertama peluncuran pilot, tim memilih 10 aset paling kritis dari 120 total aset pabrik (8,3% populasi), menyelesaikan tabel respons 3 level dalam 2 hari kerja, dan menerbitkan 1 siklus WO uji coba lengkap pada hari ke-5 untuk menguji alur CMMS. Latihan: jika pabrik memiliki 160 aset aktif dan 12 aset terpilih masuk pilot minggu pertama, berapa persen cakupan populasi pilot tersebut? (kunci: 12/160 x 100% = 7,5%).</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 17.</p>
   <h4>Keterkaitan</h4><p>Persiapan sintesis Bab 18. Sumber: ISO 17359:2018; Gulati (2020).</p>
   </details>
@@ -1153,9 +1153,9 @@
   <h4>Poin bahasan</h4><p>Buku 27 memicu WO berkualitas; Buku 26 menyiapkan kit dan menjadwalkan.</p>
   <h4>Definisi &amp; notasi</h4><p>Dua buku berjalan berpasangan tanpa saling menggantikan.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Kirim notifikasi lengkap dari CBM. (2) Eksekusi lewat gerbang RTS Buku 26. (3) Kembalikan bukti verifikasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Saat serah terima dari Buku 27 ke pemantauan getaran mendalam (Buku 32-34), jika 12 aset menunjukkan gejala harmonik kompleks dari 80 aset yang dipantau (15%), analis fokus mengirim 12 aset tersebut ke studi spektrum lanjutan. Latihan: bila 6 dari 40 pompa mengalami kenaikan getaran namun hanya 2 yang lolos ambang Merah dengan pola spektrum tidak jelas, berapa persen kasus yang perlu eskalasi spesialis? (kunci: 2/40 = 5%).</p>
+  <h4>Contoh &amp; latihan</h4><p>Kaitan balik ke Buku 26 (Planning &amp; Scheduling): integrasi notifikasi alarm CBM langsung ke backlog CMMS memangkas waktu tunggu penerbitan WO terencana dari 120 jam menjadi 24 jam (-80%) serta menaikkan rasio backlog siap eksekusi (ready backlog) dari 45% menjadi 85%. Latihan: jika sebelumnya planner butuh 96 jam memindahkan laporan PDF ke CMMS dan setelah integrasi hanya 16 jam, hitung persentase penghematan waktu proses (kunci: (96 - 16)/96 x 100% = 83,3%).</p>
   <h4>Batas Cakupan</h4><p>Sesuai Batas Cakupan.</p>
-  <h4>Keterkaitan</h4><p>Integrasi satu rumpun. Sumber: Palmer (2019), Bab 10.</p>
+  <h4>Keterkaitan</h4><p>Menutup lingkaran integrasi jadwal dan backlog CMMS bersama Buku 26. Sumber: Palmer (2019), Bab 8.</p>
   </details>
   <details>
   <summary><h3>C. Kaitan ke Buku 32-41 (Teknologi PdM Rinci)</h3></summary>
@@ -1165,9 +1165,9 @@
   <h4>Poin bahasan</h4><p>Buku 27 mengatur arsitektur keputusan; Buku 32-41 mengupas spektrum dan metode ukur.</p>
   <h4>Definisi &amp; notasi</h4><p>Gunakan kedua kelompok sesuai peran kerja di pabrik.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Kuasai dulu alur penutupan loop. (2) Lanjutkan ke Buku 32-41 sesuai alat pabrik.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pengukuran efektivitas CMMS sebelum dan sesudah integrasi CBM: waktu terbit WO dari alarm turun dari 120 jam menjadi 24 jam (-80%), sementara rasio backlog siap eksekusi naik dari 45% menjadi 85%. Latihan: jika sebelumnya pembuatan WO dari laporan PDF butuh 96 jam dan setelah otomasi hanya 16 jam, hitung persentase penghematan waktu respons (kunci: (96-16)/96 x 100% = 83,3%).</p>
+  <h4>Contoh &amp; latihan</h4><p>Kaitan ke Buku 32-41 (Teknologi PdM Rinci): dari 80 aset yang dipantau dalam loop CBM rutin, sebanyak 12 aset (15%) memperlihatkan pola spektrum harmonik atau kandungan partikel oli kompleks yang melebihi batas analisis tingkat dasar sehingga diekalasikan ke kajian spektrum rinci Buku 32-34 dan analisis tribologi Buku 35-37. Latihan: jika dari 40 pompa berstatus alarm terdapat 6 kasus yang membutuhkan analisis spektrum lanjutan, berapa persen rasio eskalasi ke spesialis? (kunci: 6/40 x 100% = 15%).</p>
   <h4>Batas Cakupan</h4><p>Sesuai Batas Cakupan.</p>
-  <h4>Keterkaitan</h4><p>Transisi belajar lintas rumpun. Sumber: ISO 17359:2018, Klausul 4-8.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan temuan anomali tingkat lanjut ke buku spesialis PdM (Buku 32-41). Sumber: Gulati (2020), Bab 6.</p>
   </details>
   <details>
   <summary><h3>D. Jembatan ke Buku 28: Shutdown dan Turnaround Plant</h3></summary>
@@ -1189,9 +1189,9 @@
   <h4>Poin bahasan</h4><p>Hitung P-F/interval, atur baseline/alert/alarm, terbitkan WO jelas, verifikasi pasca aksi, lapor KPI & ROI.</p>
   <h4>Definisi &amp; notasi</h4><p>Kunci sukses: deteksi cepat, keputusan tegas, tutup loop.</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Terapkan pada satu lini percontohan. (2) Ukur KPI bulanan. (3) Perluas bertahap.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kesiapan pabrik sebelum TA memerlukan 100% aset Merah memiliki paket kerja dan suku cadang siap; bila 18 dari 20 aset Merah siap pada H-30, tingkat kesiapan TA baru 90% dengan 2 paket darurat masih harus dikejar. Latihan: jika ada 15 temuan CBM besar menjelang TA dan 12 sudah memiliki material di gudang, berapa persen kesiapan material saat ini? (kunci: 12/15 x 100% = 80%).</p>
+  <h4>Contoh &amp; latihan</h4><p>Daftar periksa kesiapan implementasi Buku 27 terdiri dari 15 item lintas 5 pilar (deteksi, alarm, perencanaan WO, eksekusi, dan feedback as-found): unit percontohan lulus 12 dari 15 item (skor 80%, siap go-live), sementara 3 item administrasi rak karantina dijadwalkan selesai dalam 1 minggu. Latihan: jika ambang minimal go-live adalah 80% dari 20 item daftar periksa dan unit baru memenuhi 13 item, berapa item tambahan yang wajib ditutup? (kunci: 16 - 13 = 3 item).</p>
   <h4>Batas Cakupan</h4><p>Menutup Buku 27 secara tuntas.</p>
-  <h4>Keterkaitan</h4><p>Penutup resmi Buku 27. Sumber: ISO 17359:2018; Gulati (2020).</p>
+  <h4>Keterkaitan</h4><p>Menutup Buku 27 dengan verifikasi kesiapan implementasi lintas 5 pilar CBM. Sumber: ISO 17359:2018 Klausul 8.</p>
   </details>
 </details>
 
