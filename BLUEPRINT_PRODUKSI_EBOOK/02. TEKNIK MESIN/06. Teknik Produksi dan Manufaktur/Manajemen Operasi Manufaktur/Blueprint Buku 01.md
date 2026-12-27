@@ -9,6 +9,7 @@
   <li>Groover, M. P. (2019). <em>Automation, Production Systems, and Computer-Integrated Manufacturing</em> (ed. ke-5). Pearson Education.</li>
   <li>Hopp, W. J., & Spearman, M. L. (2008). <em>Factory Physics</em> (ed. ke-3). New York, NY: McGraw-Hill/Irwin. ISBN 978-0-07-282403-2.</li>
   <li>Liker, J. K. (2021). <em>The Toyota Way</em> (ed. ke-2). New York, NY: McGraw-Hill. ISBN 978-1-260-46851-9.</li>
+  <li>Rother, M., & Shook, J. (2018). <em>Learning to See</em>. Cambridge, MA: Lean Enterprise Institute. ISBN 978-0-9667843-0-5.</li>
 </ul>
 
 <ol>
@@ -1403,7 +1404,7 @@
 <p>Standar pengemasan dan pelabelan barang jadi.</p>
 
 <h4>Keterkaitan</h4>
-<p>Melanjutkan Subbab 8.B dan menyiapkan dasar menuju Subbab 8.D. Merujuk praktik logistik industri manufaktur.</p>
+<p>Melanjutkan Subbab 8.B dan menyiapkan dasar menuju Subbab 8.D. Merujuk Groover (2019) Bab 2 dan standar kemasan kayu ekspor ISPM 15 (FAO).</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menghemat biaya kardus tipis sehingga produk presisi penyok selama perjalanan darat antar kota.</p>
@@ -1900,7 +1901,7 @@
 <p>Prosedur pengendalian energi berbahaya di lantai produksi.</p>
 
 <h4>Keterkaitan</h4>
-<p>Melanjutkan Subbab 11.A dan menyiapkan dasar menuju Subbab 11.C. Merujuk praktik K3 manufaktur.</p>
+<p>Melanjutkan Subbab 11.A dan menyiapkan dasar menuju Subbab 11.C. Merujuk standar pengendalian energi berbahaya OSHA 29 CFR 1910.147 dan ISO 45001.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Hanya menekan tombol <em>Emergency Stop</em> merah lalu langsung memasukkan tangan ke dalam mesin pemotong.</p>
@@ -2003,7 +2004,7 @@
 <p>Sistem pelaporan dini pencegahan kecelakaan kerja.</p>
 
 <h4>Keterkaitan</h4>
-<p>Melanjutkan Subbab 11.D dan menyiapkan dasar menuju Subbab 12.A. Merujuk praktik K3 manufaktur.</p>
+<p>Melanjutkan Subbab 11.D dan menyiapkan dasar menuju Subbab 12.A. Merujuk standar pengendalian energi berbahaya OSHA 29 CFR 1910.147 dan ISO 45001.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menertawakan atau mengabaikan laporan 'nyaris terpeleset oli' sampai benar-benar terjadi patah tulang.</p>
@@ -2607,7 +2608,7 @@
 <p>Standar kualitas catatan gangguan harian lantai pabrik.</p>
 
 <h4>Keterkaitan</h4>
-<p>Melanjutkan Subbab 15.A dan menyiapkan dasar menuju Subbab 15.C. Merujuk praktik manajemen operasi modern.</p>
+<p>Melanjutkan Subbab 15.A dan menyiapkan dasar menuju Subbab 15.C. Merujuk Liker (2021) Prinsip 7 & 12 serta Hopp & Spearman (2008) Bab 15.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menulis 'mesin kadang error, sudah di-reset' tanpa mencatat kode alarm atau jam kejadian.</p>
@@ -3235,7 +3236,7 @@
 <p>(1) Beri nilai <code>Ya / Parsial / Belum</code> tiap pilar. (2) Selesaikan celah <code>Belum</code> secara terfokus. (3) Lanjutkan membaca <strong>Buku 02: Kapasitas dan Beban</strong>.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Hasil cek pabrik menunjukkan <code>4</code> pilar <code>Ya</code> (<code>80%</code>) dan <code>1</code> pilar (*akurasi stok <code>92%</code>*) berstatus <code>Parsial</code>. Tim menjalankan <em>cycle count</em> terfokus kelas <em>A</em> selama <code>2 minggu</code> hingga mencapai <code>97%</code> (<code>5/5 = 100%</code> siap). Latihan: Berapa poin persen kenaikan akurasi stok yang dicapai? Jawaban: <code>97% - 92% = +5 poin persen</code>.</p>
+<p>Hasil cek pabrik menunjukkan <code>4</code> pilar <code>Ya</code> (<code>80%</code>) dan <code>1</code> pilar (akurasi stok <code>92%</code>) berstatus <code>Parsial</code>. Tim menjalankan <em>cycle count</em> terfokus kelas <em>A</em> selama <code>2 minggu</code> hingga mencapai <code>97%</code> (<code>5/5 = 100%</code> siap). Latihan: Berapa poin persen kenaikan akurasi stok yang dicapai? Jawaban: <code>97% - 92% = +5 poin persen</code>.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Daftar periksa penutup kesiapan alur operasi Buku 01.</p>
