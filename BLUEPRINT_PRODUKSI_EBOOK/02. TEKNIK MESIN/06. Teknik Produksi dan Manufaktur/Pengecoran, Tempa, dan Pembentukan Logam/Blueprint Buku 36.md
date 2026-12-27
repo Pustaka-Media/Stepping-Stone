@@ -2,5724 +2,3043 @@
 
 <h2>Daftar Bab Buku 36</h2>
 
-<p><strong>Batas Cakupan:</strong> Ekstrusi dan proses pengerolan: ekstrusi langsung/tidak langsung untuk aluminium dan baja; cold heading untuk baut dan paku; rolling sheet dan section; roll forming; ring rolling; prinsip kerja, peralatan, dan produk; lubrication dan die wear pengantar; contoh produk (kusen aluminium, rel, baut). TIDAK membahas tribologi dan pelumasan mendalam (milik rumpun Tribologi dan Pelumasan di Konstruksi dan Perancangan Mekanikal), tidak membahas desain die detail (milik Buku 40 — Studi Kasus Pengecoran dan Pembentukan: Komponen Otomotif (Teknik Produksi dan Manufaktur)), dan tidak membahas tempa umum (milik Buku 35 (Teknik Produksi dan Manufaktur))</p>
+<p><strong>Batas Cakupan:</strong> Buku ini memfokuskan bahasan pada proses ekstrusi (langsung, tidak langsung, impak, hidrostatik), penarikan kawat/batang, dan pengerolan dingin (geometri rol, gaya/torsi, profil/roll forming, cacat, pelumasan, dan kendali mutu). Pembahasan tempa open/impression-die berada di Buku 35, pembentukan lembaran dalam (deep drawing dan hydroforming) berada di Buku 37, dan pengujian tak merusak lanjut berada di Buku 49.</p>
+
+<p><strong>Rujukan Utama:</strong> Groover, M. P. (2010) <em>Fundamentals of Modern Manufacturing</em> (4th ed., John Wiley &amp; Sons); Kalpakjian, S. &amp; Schmid, S. R. (2023) <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units, Pearson); Altan, T., Ngaile, G. &amp; Shen, G. (Eds.) (2005) <em>Cold and Hot Forging: Fundamentals and Applications</em> (ASM International).</p>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil</h2></summary>
+<summary><h2>Bab 1: Pengantar ekstrusi dan pengerolan logam</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengecoran, Tempa, dan Pembentukan Logam). Isi bab bergerak melalui pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini; Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah; Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini; Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Pengantar ekstrusi dan pengerolan logam melalui rangkaian materi: Prinsip ekstrusi sebagai pembentukan profil berpenampang konstan, Prinsip pengerolan (rolling) untuk pelat, lembaran, dan batang, Perbedaan ekstrusi langsung (direct) vs tidak langsung (indirect), Peran suhu kerja: panas vs hangat vs dingin, Produk utama industri dan posisi dalam rantai manufaktur.</p>
 
   <details>
-  <summary><h3>A. Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Prinsip ekstrusi sebagai pembentukan profil berpenampang konstan</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memahami mekanisme billet didorong melewati lubang cetakan (die).</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu memahami mekanisme billet didorong melewati lubang cetakan (die).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian peta dalam peta dan kedudukan bahasan: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: riser memberi makan penyusutan; gating mengatur aliran; dimensi hitung terkait: porositas susut dan gas adalah cacat cor utama</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Sasaran teknis Prinsip ekstrusi sebagai pembentukan profil berpenampang konstan: memastikan pembaca mampu memahami mekanisme billet didorong melewati lubang cetakan (die).</li><li>Fokus prosedur (3 langkah): Evaluasi rasio ekstrusi $r_x = A_0 / A_f$.</li><li>Batasan pembahasan: Tidak membahas proses tempa diskrit (Buku 35) maupun ekstrusi plastik (Buku 81).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: deep drawing dan ekstrusi membentuk profil panjang. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Ekstrusi mendorong billet logam padat melalui lubang die bergeometri tertentu sehingga menghasilkan produk panjang berpenampang seragam seperti profil kusen aluminium, pipa, atau batang.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pengerjaan panas di atas suhu rekristalisasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Hitung luas penampang billet $A_0$ dan penampang profil $A_f$; 2. Evaluasi rasio ekstrusi $r_x = A_0 / A_f$; 3. Pastikan gaya press melampaui tegangan alir dan gesekan kontainer.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Billet diameter $200\text{ mm}$ ($A_0 \approx 31.416\text{ mm}^2$) diekstrusi menjadi profil berluas $A_f = 1570\text{ mm}^2$. Berapa rasio ekstrusi $r_x$? <em>Kunci singkat:</em> $31.416 / 1570 \approx 20{,}0$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil. Ruang subbab berikutnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas proses tempa diskrit (Buku 35) maupun ekstrusi plastik (Buku 81).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil. Ke depan, hasilnya diteruskan ke "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem porositas susut dan gas adalah cacat cor utama dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme peta dalam peta dan kedudukan bahasan: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil</li>
-    <li>Pokok kedudukan bahasan buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: pengerjaan panas di atas suhu rekristalisasi; dimensi hitung terkait: pembentukan mengubah bentuk lewat deformasi plastis</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: deep drawing dan ekstrusi membentuk profil panjang. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: riser memberi makan penyusutan; gating mengatur aliran. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem pembentukan mengubah bentuk lewat deformasi plastis pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
+  <p>Subbab pembuka ini menyiapkan pijakan teknis langsung menuju <em>Prinsip pengerolan (rolling) untuk pelat, lembaran, dan batang</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem riser memberi makan penyusutan; gating mengatur aliran, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mendesain profil dengan rasio ekstrusi terlalu besar hingga melampaui kapasitas tonase press.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>B. Prinsip pengerolan (rolling) untuk pelat, lembaran, dan batang</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memahami reduksi tebal kontinu di antara dua rol berputar berlawanan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu memahami reduksi tebal kontinu di antara dua rol berputar berlawanan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam peta dan kedudukan bahasan: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil</li>
-    <li>Pokok kegagalan model peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: riser memberi makan penyusutan; gating mengatur aliran; kerangka kerja terkait: pembentukan mengubah bentuk lewat deformasi plastis</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Sasaran teknis Prinsip pengerolan (rolling) untuk pelat, lembaran, dan batang: memastikan pembaca mampu memahami reduksi tebal kontinu di antara dua rol berputar berlawanan.</li><li>Fokus prosedur (3 langkah): Hitung draft $d = h_0 - h_f$.</li><li>Batasan pembahasan: Tidak membahas pemrosesan lembaran lanjutan deep drawing (Buku 37).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: deep drawing dan ekstrusi membentuk profil panjang. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pengerolan menjepit logam di celah rol (roll gap) hingga tebal berkurang dari $h_0$ ke $h_f$ melalui gaya tekan dan gesekan tarik yang menarik benda kerja maju.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: pengerjaan panas di atas suhu rekristalisasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Tentukan tebal masuk $h_0$ dan tebal keluar $h_f$; 2. Hitung draft $d = h_0 - h_f$; 3. Pastikan draft tidak melampaui batas sudut gigit rol ($d_{\text{maks}} = \mu^2 R$).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem porositas susut dan gas adalah cacat cor utama pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Rol berjari-jari $R = 250\text{ mm}$ memiliki koefisien gesek $\mu = 0{,}10$. Berapa draft maksimum yang bisa digigit tanpa selip? <em>Kunci singkat:</em> $d_{\text{maks}} = 0{,}10^2 \times 250 = 2{,}5\text{ mm}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil. Ruang subbab sebelumnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pemrosesan lembaran lanjutan deep drawing (Buku 37).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai peta dalam peta dan kedudukan bahasan: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: die casting: siklus detik sampai menit; dimensi hitung terkait: pembekuan: pendinginan cair, kristalisasi, penyusutan padat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: deep drawing dan ekstrusi membentuk profil panjang. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: riser memberi makan penyusutan; gating mengatur aliran. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem porositas susut dan gas adalah cacat cor utama pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem pengerjaan panas di atas suhu rekristalisasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Prinsip ekstrusi sebagai pembentukan profil berpenampang konstan</em>, subbab ini menjadi fondasi langsung untuk <em>Perbedaan ekstrusi langsung (direct) vs tidak langsung (indirect)</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem riser memberi makan penyusutan; gating mengatur aliran, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menetapkan reduksi tebal melebihi batas $d_{\text{maks}}$ sehingga benda kerja hanya selip di mulut rol.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>C. Perbedaan ekstrusi langsung (direct) vs tidak langsung (indirect)</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memilih jenis ekstrusi berdasarkan rugi gesekan kontainer.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu memilih jenis ekstrusi berdasarkan rugi gesekan kontainer.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang peta dalam peta dan kedudukan bahasan: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: porositas susut dan gas adalah cacat cor utama; dimensi hitung terkait: riser memberi makan penyusutan; gating mengatur aliran</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Sasaran teknis Perbedaan ekstrusi langsung (direct) vs tidak langsung (indirect): memastikan pembaca mampu memilih jenis ekstrusi berdasarkan rugi gesekan kontainer.</li><li>Fokus prosedur (3 langkah): Pertimbangkan keterbatasan geometri penampang berongga pada die bergerak.</li><li>Batasan pembahasan: Tidak mencakup ekstrusi hidrostatik cairan bertekanan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: deep drawing dan ekstrusi membentuk profil panjang. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pada ekstrusi langsung, billet bergeser sepanjang dinding kontainer sehingga gaya awal tinggi; pada ekstrusi tidak langsung, die bergerak masuk ke billet diam sehingga gesekan dinding kontainer nol.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: pembentukan mengubah bentuk lewat deformasi plastis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Bandingkan kebutuhan gaya awal untuk panjang billet besar; 2. Pertimbangkan keterbatasan geometri penampang berongga pada die bergerak; 3. Pilih direct untuk fleksibilitas umum dan indirect untuk efisiensi energi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem pengerjaan panas di atas suhu rekristalisasi pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Gesekan kontainer menambah $35\%$ pada gaya ekstrusi langsung $20\text{ MN}$. Berapa gaya efektif tanpa gesekan dinding (mendekati indirect)? <em>Kunci singkat:</em> $20 / 1{,}35 \approx 14{,}8\text{ MN}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup ekstrusi hidrostatik cairan bertekanan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada roll forming". Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem porositas susut dan gas adalah cacat cor utama; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Prinsip pengerolan (rolling) untuk pelat, lembaran, dan batang</em>, subbab ini menjadi fondasi langsung untuk <em>Peran suhu kerja: panas vs hangat vs dingin</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan perhitungan gaya indirect untuk press direct panjang sehingga mesin berhenti di awal langkah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Peran suhu kerja: panas vs hangat vs dingin</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menyeimbangkan kebutuhan gaya tekan terhadap akurasi dimensi dan permukaan.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyeimbangkan kebutuhan gaya tekan terhadap akurasi dimensi dan permukaan.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Sasaran teknis Peran suhu kerja: panas vs hangat vs dingin: memastikan pembaca mampu menyeimbangkan kebutuhan gaya tekan terhadap akurasi dimensi dan permukaan.</li><li>Fokus prosedur (3 langkah): Pilih proses panas untuk billet besar dan reduksi ekstrem.</li><li>Batasan pembahasan: Tidak mengulas diagram fasa aluminium-silikon.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ekstrusi dan pengerolan panas memakai billet di atas suhu rekristalisasi agar gaya tekan rendah; proses dingin menghasilkan toleransi ketat, permukaan mengilap, serta penguatan regangan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Evaluasi kekuatan alir material pada suhu kerja; 2. Pilih proses panas untuk billet besar dan reduksi ekstrem; 3. Akhiri dengan proses dingin (skin pass) untuk toleransi dan kekasaran akhir.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Aluminium 6063 diekstrusi panas di $470^\circ\text{C}$ ($\approx 743\text{ K}$) dari titik leleh $928\text{ K}$. Berapa suhu homolognya? <em>Kunci singkat:</em> $743 / 928 \approx 0{,}80$ (sangat ulet).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulas diagram fasa aluminium-silikon.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan pembahasan <em>Perbedaan ekstrusi langsung (direct) vs tidak langsung (indirect)</em>, subbab ini menjadi fondasi langsung untuk <em>Produk utama industri dan posisi dalam rantai manufaktur</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba mengerol dingin pelat tebal baja karbon rendah dalam satu lintasan tanpa tahap panas.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Produk utama industri dan posisi dalam rantai manufaktur</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memetakan hasil ekstrusi, rolling, cold heading, dan ring rolling.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memetakan hasil ekstrusi, rolling, cold heading, dan ring rolling.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Sasaran teknis Produk utama industri dan posisi dalam rantai manufaktur: memastikan pembaca mampu memetakan hasil ekstrusi, rolling, cold heading, dan ring rolling.</li><li>Fokus prosedur (3 langkah): Pertimbangkan volume produksi tahunan.</li><li>Batasan pembahasan: Bab ini memetakan aplikasi industri proses deformasi bulk tanpa membahas detail desain cetakan penarikan lembaran dalam (Buku 37).</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ekstrusi menghasilkan kusen, heatsink, dan pipa mulus; rolling menghasilkan pelat, koil, baja kanal I/H; cold heading membuat baut/paku; ring rolling menghasilkan cincin bantalan dan flensa besar.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Cocokkan bentuk produk (penampang konstan, pelat tipis, kepala baut, cincin) dengan proses yang paling tepat; 2. Pertimbangkan volume produksi tahunan; 3. Evaluasi kebutuhan finishing lanjutan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Satu pabrik memproduksi $10.000$ baut M10 per jam. Proses mana yang paling ekonomis? <em>Kunci singkat:</em> Cold heading kecepatan tinggi, bukan pembubutan CNC satu per satu.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Bab ini memetakan aplikasi industri proses deformasi bulk tanpa membahas detail desain cetakan penarikan lembaran dalam (Buku 37).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan pembahasan <em>Peran suhu kerja: panas vs hangat vs dingin</em>, subbab ini menjadi fondasi langsung untuk <em>Rasio ekstrusi ($r_x$), regangan sejati, dan faktor bentuk ($K_x$)</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memilih pembubutan batang padat untuk jutaan baut sehingga biaya dan limbah serpih melonjak.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Besaran dan hubungan kunci pada roll forming</h2></summary>
+<summary><h2>Bab 2: Mekanika dan gaya pada proses ekstrusi</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengecoran, Tempa, dan Pembentukan Logam). Isi bab bergerak melalui besaran penentu dan hubungan dasar roll forming; Mekanisme roll forming langkah demi langkah; Sejarah singkat pemahaman tentang roll forming; Teknik pengukuran yang terkait dengan roll forming. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada roll forming sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Mekanika dan gaya pada proses ekstrusi melalui rangkaian materi: Rasio ekstrusi ($r_x$), regangan sejati, dan faktor bentuk ($K_x$), Persamaan gaya ekstrusi langsung (Johnson formula), Kecepatan ram vs kecepatan keluar profil (kekekalan volume), Aliran logam, zona mati (dead metal zone), dan butt discard, Ekstrusi profil berongga memakai porthole / bridge die.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar roll forming</h3></summary>
+  <summary><h3>A. Rasio ekstrusi ($r_x$), regangan sejati, dan faktor bentuk ($K_x$)</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menghitung tingkat deformasi untuk profil sederhana maupun rumit.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan roll forming secara tepat dalam rangkaian besaran dan hubungan kunci pada roll forming. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai roll forming — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu menghitung tingkat deformasi untuk profil sederhana maupun rumit.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam besaran dan hubungan kunci pada roll forming</li>
-    <li>Pokok hubungan dasar roll forming pada subbab ini</li>
-    <li>Kerangka: riser memberi makan penyusutan; gating mengatur aliran; dimensi hitung terkait: pembekuan: pendinginan cair, kristalisasi, penyusutan padat</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Sasaran teknis Rasio ekstrusi ($r_x$), regangan sejati, dan faktor bentuk ($K_x$): memastikan pembaca mampu menghitung tingkat deformasi untuk profil sederhana maupun rumit.</li><li>Fokus prosedur (3 langkah): Bandingkan dengan keliling lingkaran berluas sama ($C_c = 2\sqrt{\pi A_f}$).</li><li>Batasan pembahasan: Tidak membahas optimasi CAD aliran die.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti roll forming sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pembentukan mengubah bentuk lewat deformasi plastis. Pembaca dikenalkan pada kosakata pokoknya — roll forming — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada roll forming, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Rasio ekstrusi $r_x = A_0 / A_f$ menghasilkan regangan ideal $\varepsilon = \ln(r_x)$, yang kemudian dikoreksi faktor bentuk profil $K_x = 0{,}98 + 0{,}02 (C_x / C_c)^{2{,}25}$ berdasarkan rasio keliling.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur roll forming diringkas oleh pakem kelompok berikut: riser memberi makan penyusutan; gating mengatur aliran. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi roll forming pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Hitung luas dan keliling penampang profil jadi ($A_f, C_x$); 2. Bandingkan dengan keliling lingkaran berluas sama ($C_c = 2\sqrt{\pi A_f}$); 3. Hitung $K_x$ dan gaya tekan ekstrusi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus roll forming dari awal sampai akhir: rumusan soal, penerapan pakem deep drawing dan ekstrusi membentuk profil panjang pada roll forming, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data roll forming yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang roll forming dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Profil memiliki $r_x = 16$ ($\ln 16 \approx 2{,}77$) dan keliling $C_x = 2 C_c$. Berapa $K_x$? <em>Kunci singkat:</em> $0{,}98 + 0{,}02(2)^{2{,}25} \approx 0{,}98 + 0{,}095 = 1{,}075$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada roll forming. Ruang subbab berikutnya ("Mekanisme roll forming langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas optimasi CAD aliran die.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, roll forming meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada roll forming. Ke depan, hasilnya diteruskan ke "Mekanisme roll forming langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem pengerjaan panas di atas suhu rekristalisasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil roll forming sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Produk utama industri dan posisi dalam rantai manufaktur</em>, subbab ini menjadi fondasi langsung untuk <em>Persamaan gaya ekstrusi langsung (Johnson formula)</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada roll forming rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada roll forming. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem riser memberi makan penyusutan; gating mengatur aliran, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menganggap profil bersirip tipis heatsink membutuhkan gaya sama persis dengan batang bulat berluas sama.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme roll forming langkah demi langkah</h3></summary>
+  <summary><h3>B. Persamaan gaya ekstrusi langsung (Johnson formula)</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memperkirakan kapasitas press termasuk gesekan dinding kontainer.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan roll forming secara tepat dalam rangkaian besaran dan hubungan kunci pada roll forming. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok roll forming tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu memperkirakan kapasitas press termasuk gesekan dinding kontainer.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme roll forming langkah demi langkah dalam besaran dan hubungan kunci pada roll forming</li>
-    <li>Kerangka: pembekuan: pendinginan cair, kristalisasi, penyusutan padat; kerangka kerja terkait: porositas susut dan gas adalah cacat cor utama</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Sasaran teknis Persamaan gaya ekstrusi langsung (Johnson formula): memastikan pembaca mampu memperkirakan kapasitas press termasuk gesekan dinding kontainer.</li><li>Fokus prosedur (3 langkah): Tambahkan suku gesek $2L/D_0$.</li><li>Batasan pembahasan: Tidak mencakup pemodelan FEM tiga dimensi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti roll forming sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Unsur istilah yang menyusunnya (roll forming) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada roll forming umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Gaya ekstrusi langsung didekati oleh $F = K_x A_0 \bar{Y}_f (\varepsilon_x + \frac{2L}{D_0})$, di mana suku $2L/D_0$ merepresentasikan beban gesekan panjang billet $L$ di dalam kontainer diameter $D_0$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur roll forming diringkas oleh pakem kelompok berikut: pembentukan mengubah bentuk lewat deformasi plastis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi roll forming pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Hitung regangan Johnson $\varepsilon_x = a + b\ln(r_x)$ (tipikal $a=0{,}8, b=1{,}5$); 2. Tambahkan suku gesek $2L/D_0$; 3. Kalikan $K_x A_0 \bar{Y}_f$ untuk gaya puncak awal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus roll forming dari awal sampai akhir: rumusan soal, penerapan pakem die casting: siklus detik sampai menit pada roll forming, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data roll forming yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang roll forming dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Dengan $a=0{,}8, b=1{,}5, r_x=10$ ($\ln 10 \approx 2{,}30$), berapa $\varepsilon_x$? <em>Kunci singkat:</em> $0{,}8 + 1{,}5(2{,}30) = 4{,}25$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada roll forming dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar roll forming") dan subbab berikutnya ("Sejarah singkat pemahaman tentang roll forming") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup pemodelan FEM tiga dimensi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar roll forming" sebagai bekal masuk; tanpa bekal itu, roll forming kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang roll forming", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem pengerjaan panas di atas suhu rekristalisasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil roll forming sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Rasio ekstrusi ($r_x$), regangan sejati, dan faktor bentuk ($K_x$)</em>, subbab ini menjadi fondasi langsung untuk <em>Kecepatan ram vs kecepatan keluar profil (kekekalan volume)</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada roll forming rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada roll forming. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pembentukan mengubah bentuk lewat deformasi plastis, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menghitung gaya press memakai panjang billet akhir alih-alih panjang billet awal saat gaya puncak terjadi.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang roll forming</h3></summary>
+  <summary><h3>C. Kecepatan ram vs kecepatan keluar profil (kekekalan volume)</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu mencegah overheating permukaan profil akibat kecepatan keluar terlalu tinggi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan roll forming secara tepat dalam rangkaian besaran dan hubungan kunci pada roll forming. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok roll forming tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu mencegah overheating permukaan profil akibat kecepatan keluar terlalu tinggi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang roll forming dalam besaran dan hubungan kunci pada roll forming</li>
-    <li>Kerangka: deep drawing dan ekstrusi membentuk profil panjang; dimensi hitung terkait: pengerjaan panas di atas suhu rekristalisasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Sasaran teknis Kecepatan ram vs kecepatan keluar profil (kekekalan volume): memastikan pembaca mampu mencegah overheating permukaan profil akibat kecepatan keluar terlalu tinggi.</li><li>Fokus prosedur (3 langkah): Bagi dengan $r_x$ untuk mendapatkan kecepatan ram $v_0$.</li><li>Batasan pembahasan: Tidak membahas kontrol PID kecepatan press.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: roll forming dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — die casting: siklus detik sampai menit. Unsur istilah yang menyusunnya (roll forming) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada roll forming umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Berdasarkan kekekalan laju volume ($A_0 v_0 = A_f v_f$), kecepatan profil keluar dari die berbanding lurus dengan rasio ekstrusi: $v_f = r_x \cdot v_0$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada roll forming bertumpu pada pakem kelompok ini: riser memberi makan penyusutan; gating mengatur aliran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal roll forming dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Tentukan kecepatan keluar maksimum yang aman bagi paduan (tanpa retak panas); 2. Bagi dengan $r_x$ untuk mendapatkan kecepatan ram $v_0$; 3. Pantau suhu keluar profil dengan pirometer.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada roll forming diambil kasus yang memuat roll forming, lalu roll forming dikerjakan mengikuti pakem porositas susut dan gas adalah cacat cor utama sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data roll forming dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga roll forming harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Jika $r_x = 25$ dan batas aman kecepatan keluar profil $15\text{ m/menit}$, berapa kecepatan ram maksimum? <em>Kunci singkat:</em> $15 / 25 = 0{,}60\text{ m/menit}$ ($10\text{ mm/s}$).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada roll forming. Ruang subbab sebelumnya ("Mekanisme roll forming langkah demi langkah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan roll forming") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas kontrol PID kecepatan press.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme roll forming langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, roll forming kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan roll forming", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada roll forming dengan pakem deep drawing dan ekstrusi membentuk profil panjang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan roll forming</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan roll forming secara tepat dalam rangkaian besaran dan hubungan kunci pada roll forming. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai roll forming — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan roll forming dalam besaran dan hubungan kunci pada roll forming</li>
-    <li>Kerangka: riser memberi makan penyusutan; gating mengatur aliran; kerangka kerja terkait: die casting: siklus detik sampai menit</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: roll forming dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — die casting: siklus detik sampai menit. Istilah penyusunnya — roll forming — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada roll forming. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada roll forming bertumpu pada pakem kelompok ini: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal roll forming dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada roll forming diambil kasus yang memuat roll forming, lalu roll forming dikerjakan mengikuti pakem deep drawing dan ekstrusi membentuk profil panjang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data roll forming dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga roll forming harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada roll forming. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang roll forming") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam roll forming") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang roll forming" sebagai bekal masuk; tanpa bekal itu, roll forming kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam roll forming", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada roll forming dengan pakem pengerjaan panas di atas suhu rekristalisasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pembahasan <em>Persamaan gaya ekstrusi langsung (Johnson formula)</em>, subbab ini menjadi fondasi langsung untuk <em>Aliran logam, zona mati (dead metal zone), dan butt discard</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada roll forming, kekeliruan khas pembaca adalah tertukar antara roll forming dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menyetel kecepatan ram tinggi pada profil tipis hingga profil keluar melampaui batas suhu dan retak (hot shortness).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam roll forming</h3></summary>
+  <summary><h3>D. Aliran logam, zona mati (dead metal zone), dan butt discard</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memahami mengapa ujung belakang billet selalu disisakan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan roll forming secara tepat dalam rangkaian besaran dan hubungan kunci pada roll forming. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai roll forming — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu memahami mengapa ujung belakang billet selalu disisakan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam roll forming dalam besaran dan hubungan kunci pada roll forming</li>
-    <li>Kerangka: pengerjaan panas di atas suhu rekristalisasi; dimensi hitung terkait: riser memberi makan penyusutan; gating mengatur aliran</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <ul><li>Sasaran teknis Aliran logam, zona mati (dead metal zone), dan butt discard: memastikan pembaca mampu memahami mengapa ujung belakang billet selalu disisakan.</li><li>Fokus prosedur (3 langkah): Potong butt bersih setelah tiap siklus sebelum memuat billet baru.</li><li>Batasan pembahasan: Tidak membahas die sudut kerucut ekstrusi tembaga.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah roll forming, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pengerjaan panas di atas suhu rekristalisasi. Istilah penyusunnya — roll forming — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada roll forming. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Di sudut antara kontainer dan cetakan datar terbentuk zona mati logam tak bergerak; bagian akhir billet (butt discard) harus disisakan agar oksida kulit tidak tersedot masuk ke produk jadi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: porositas susut dan gas adalah cacat cor utama. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks roll forming.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada roll forming, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Tetapkan panjang butt discard standar (tipikal $10$–$15\%$ panjang billet); 2. Potong butt bersih setelah tiap siklus sebelum memuat billet baru; 3. Audit permukaan belahan terhadap kotoran oksida.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada roll forming yang memuat roll forming: diketahui dan ditanyakan ditulis lebih dulu, pakem die casting: siklus detik sampai menit diterapkan pada roll forming baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada roll forming diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada roll forming, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Billet sepanjang $800\text{ mm}$ menyisakan butt $12\%$. Berapa panjang butt yang dibuang dan panjang efektif yang diekstrusi? <em>Kunci singkat:</em> Butt $96\text{ mm}$; panjang efektif $704\text{ mm}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada roll forming. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan roll forming") dan subbab berikutnya ("Sintesis sementara mengenai roll forming") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas die sudut kerucut ekstrusi tembaga.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan roll forming" sebagai bekal masuk; tanpa bekal itu, roll forming kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai roll forming", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem pembentukan mengubah bentuk lewat deformasi plastis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Kecepatan ram vs kecepatan keluar profil (kekekalan volume)</em>, subbab ini menjadi fondasi langsung untuk <em>Ekstrusi profil berongga memakai porthole / bridge die</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mendorong ram hingga terlalu tipis mendekati die demi menghemat bahan sehingga kerak oksida merusak profil.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai roll forming</h3></summary>
+  <summary><h3>E. Ekstrusi profil berongga memakai porthole / bridge die</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu membentuk pipa dan rangka persegi berongga aluminium tanpa mandrel panjang.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan roll forming secara tepat dalam rangkaian besaran dan hubungan kunci pada roll forming. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil roll forming dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu membentuk pipa dan rangka persegi berongga aluminium tanpa mandrel panjang.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai roll forming dalam besaran dan hubungan kunci pada roll forming</li>
-    <li>Kerangka: deep drawing dan ekstrusi membentuk profil panjang; dimensi hitung terkait: pembekuan: pendinginan cair, kristalisasi, penyusutan padat</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Sasaran teknis Ekstrusi profil berongga memakai porthole / bridge die: memastikan pembaca mampu membentuk pipa dan rangka persegi berongga aluminium tanpa mandrel panjang.</li><li>Fokus prosedur (3 langkah): Hindari kontaminasi pelumas di dalam porthole.</li><li>Batasan pembahasan: Tidak membahas desain aliran ruang las berbasis CFD.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah roll forming, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pembentukan mengubah bentuk lewat deformasi plastis. Istilah penyusunnya — roll forming — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada roll forming. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pada porthole die, aliran logam panas terbelah melewati beberapa saluran penyangga lalu menyatu kembali (solid-state weld) di dalam ruang las (welding chamber) bertekanan tinggi sebelum keluar membentuk rongga.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: die casting: siklus detik sampai menit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks roll forming.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada roll forming, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Pastikan suhu dan tekanan ruang las cukup agar sambungan menyatu sempurna; 2. Hindari kontaminasi pelumas di dalam porthole; 3. Uji tekan atau uji kembang sampel pipa untuk memvalidasi lasan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada roll forming yang memuat roll forming: diketahui dan ditanyakan ditulis lebih dulu, pakem pengerjaan panas di atas suhu rekristalisasi diterapkan pada roll forming baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada roll forming diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada roll forming, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Jika kekuatan sambungan las internal mencapai $95\%$ kekuatan logam dasar $240\text{ MPa}$, berapa kekuatannya? <em>Kunci singkat:</em> $0{,}95 \times 240 = 228\text{ MPa}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada roll forming. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam roll forming") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas desain aliran ruang las berbasis CFD.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam roll forming" sebagai bekal masuk; tanpa bekal itu, roll forming kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada roll forming untuk dipakai pada bab berikutnya, "Pendalaman: lubrication dan die wear pengantar". Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem deep drawing dan ekstrusi membentuk profil panjang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Aliran logam, zona mati (dead metal zone), dan butt discard</em>, subbab ini menjadi fondasi langsung untuk <em>Ekstrusi aluminium (seri 6xxx) dan pendinginan kuench di garis keluar</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memberikan pelumas grafit di dalam saluran porthole die sehingga sambungan las internal gagal menyatu.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Pendalaman: lubrication dan die wear pengantar</h2></summary>
+<summary><h2>Bab 3: Ekstrusi aluminium vs baja dan pemilihan die</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengecoran, Tempa, dan Pembentukan Logam). Isi bab bergerak melalui bukti, data, dan contoh pendukung lubrication dan die wear pengantar; Penerapan lubrication dan die wear pengantar pada kasus nyata; Batas keabsahan dan kegagalan model lubrication dan die wear pengantar; Sejarah singkat pemahaman tentang lubrication dan die wear pengantar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: lubrication dan die wear pengantar sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Ekstrusi aluminium vs baja dan pemilihan die melalui rangkaian materi: Ekstrusi aluminium (seri 6xxx) dan pendinginan kuench di garis keluar, Ekstrusi panas baja menggunakan pelumas kaca cair (Sejournet), Perancangan bearing length die untuk menyeimbangkan aliran profil, Stretching (peregangan pelurusan) pasca-ekstrusi, Penanganan cacat ekstrusi: surface cracking, piping, dan center burst.</p>
 
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung lubrication dan die wear pengantar</h3></summary>
+  <summary><h3>A. Ekstrusi aluminium (seri 6xxx) dan pendinginan kuench di garis keluar</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu mengoptimalkan sifat mekanik langsung di run-out table.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lubrication dan die wear pengantar secara tepat dalam rangkaian pendalaman: lubrication dan die wear pengantar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai lubrication — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu mengoptimalkan sifat mekanik langsung di run-out table.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pendalaman: lubrication dan die wear pengantar</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung lubrication pada subbab ini</li>
-    <li>Kerangka: riser memberi makan penyusutan; gating mengatur aliran; dimensi hitung terkait: porositas susut dan gas adalah cacat cor utama</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Sasaran teknis Ekstrusi aluminium (seri 6xxx) dan pendinginan kuench di garis keluar: memastikan pembaca mampu mengoptimalkan sifat mekanik langsung di run-out table.</li><li>Fokus prosedur (3 langkah): Dinginkan cepat melewati zona kritis agar presipitat tidak mengendap kasar.</li><li>Batasan pembahasan: Tidak membahas proses anodisasi warna kusen aluminium.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: lubrication dan die wear pengantar dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — porositas susut dan gas adalah cacat cor utama. Unsur istilah yang menyusunnya (lubrication; die wear pengantar) diurai lebih dulu, sebab kekeliruan pada pendalaman: lubrication dan die wear pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Paduan Al 6061/6063 mudah diekstrusi pada $450$–$500^\circ\text{C}$ memakai die baja H13; pendinginan udara paksa atau kabut air tepat di luar die berfungsi sebagai quench awal menuju penuaan T5/T6.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada lubrication dan die wear pengantar bertumpu pada pakem kelompok ini: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal lubrication dan die wear pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Jaga suhu profil keluar sekitar $510$–$530^\circ\text{C}$ untuk pelarutan optimum; 2. Dinginkan cepat melewati zona kritis agar presipitat tidak mengendap kasar; 3. Lanjutkan penuaan buatan di oven.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: lubrication dan die wear pengantar diambil kasus yang memuat lubrication, lalu lubrication dan die wear pengantar dikerjakan mengikuti pakem pembentukan mengubah bentuk lewat deformasi plastis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data lubrication dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga lubrication dan die wear pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Profil Al 6063 berkecepatan $20\text{ m/menit}$ melewati zona quench sepanjang $5\text{ m}$. Berapa lama waktu pendinginan di zona tersebut? <em>Kunci singkat:</em> $5 / (20/60) = 15\text{ detik}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: lubrication dan die wear pengantar. Ruang subbab berikutnya ("Penerapan lubrication dan die wear pengantar pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas proses anodisasi warna kusen aluminium.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, lubrication dan die wear pengantar meletakkan bekal bagi seluruh rangkaian pendalaman: lubrication dan die wear pengantar. Ke depan, hasilnya diteruskan ke "Penerapan lubrication dan die wear pengantar pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan pendalaman: lubrication dan die wear pengantar dengan pakem riser memberi makan penyusutan; gating mengatur aliran; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan lubrication dan die wear pengantar pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lubrication dan die wear pengantar secara tepat dalam rangkaian pendalaman: lubrication dan die wear pengantar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok lubrication tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan lubrication dalam pendalaman: lubrication dan die wear pengantar</li>
-    <li>Pokok die wear pengantar pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: die casting: siklus detik sampai menit; dimensi hitung terkait: pembekuan: pendinginan cair, kristalisasi, penyusutan padat</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah lubrication dan die wear pengantar, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: porositas susut dan gas adalah cacat cor utama. Istilah penyusunnya — lubrication; die wear pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: lubrication dan die wear pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pengerjaan panas di atas suhu rekristalisasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks lubrication dan die wear pengantar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada lubrication dan die wear pengantar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: lubrication dan die wear pengantar yang memuat lubrication: diketahui dan ditanyakan ditulis lebih dulu, pakem deep drawing dan ekstrusi membentuk profil panjang diterapkan pada lubrication dan die wear pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada lubrication diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada lubrication dan die wear pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: lubrication dan die wear pengantar. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung lubrication dan die wear pengantar") dan subbab berikutnya ("Batas keabsahan dan kegagalan model lubrication dan die wear pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung lubrication dan die wear pengantar" sebagai bekal masuk; tanpa bekal itu, lubrication dan die wear pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model lubrication dan die wear pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem pembentukan mengubah bentuk lewat deformasi plastis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Ekstrusi profil berongga memakai porthole / bridge die</em>, subbab ini menjadi fondasi langsung untuk <em>Ekstrusi panas baja menggunakan pelumas kaca cair (Sejournet)</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada lubrication dan die wear pengantar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pengerjaan panas di atas suhu rekristalisasi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Membiarkan profil Al 6063 mendingin lambat di udara diam lalu berharap kekerasan T5 tercapai penuh.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model lubrication dan die wear pengantar</h3></summary>
+  <summary><h3>B. Ekstrusi panas baja menggunakan pelumas kaca cair (Sejournet)</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu mengatasi suhu tinggi $1150$–$1250^\circ\text{C}$ yang cepat merusak die.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lubrication dan die wear pengantar secara tepat dalam rangkaian pendalaman: lubrication dan die wear pengantar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok lubrication tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu mengatasi suhu tinggi $1150$–$1250^\circ\text{C}$ yang cepat merusak die.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pendalaman: lubrication dan die wear pengantar</li>
-    <li>Pokok kegagalan model lubrication pada subbab ini</li>
-    <li>Pokok die wear pengantar pada subbab ini</li>
-    <li>Kerangka: riser memberi makan penyusutan; gating mengatur aliran; dimensi hitung terkait: porositas susut dan gas adalah cacat cor utama</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Sasaran teknis Ekstrusi panas baja menggunakan pelumas kaca cair (Sejournet): memastikan pembaca mampu mengatasi suhu tinggi $1150$–$1250^\circ\text{C}$ yang cepat merusak die.</li><li>Fokus prosedur (3 langkah): Lapisi permukaan luar dengan bubuk kaca sebelum masuk kontainer.</li><li>Batasan pembahasan: Tidak mencakup spesifikasi kimia serbuk kaca industri.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: lubrication dan die wear pengantar dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — pengerjaan panas di atas suhu rekristalisasi. Istilah penyusunnya — lubrication; die wear pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: lubrication dan die wear pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Karena baja jauh lebih keras dan panas daripada aluminium, proses Sejournet menempatkan bantalan kaca tipis di depan die yang meleleh membentuk lapisan pelumas dan isolator termal kontinu.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada lubrication dan die wear pengantar bertumpu pada pakem kelompok ini: pembentukan mengubah bentuk lewat deformasi plastis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal lubrication dan die wear pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Panaskan billet baja secara cepat dalam tungku induksi untuk menekan kerak; 2. Lapisi permukaan luar dengan bubuk kaca sebelum masuk kontainer; 3. Bersihkan lapisan kaca sisa pasca-ekstrusi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: lubrication dan die wear pengantar diambil kasus yang memuat lubrication, lalu lubrication dan die wear pengantar dikerjakan mengikuti pakem deep drawing dan ekstrusi membentuk profil panjang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data lubrication dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga lubrication dan die wear pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Bantalan kaca setebal $10\text{ mm}$ mengisolasi die baja dari billet $1200^\circ\text{C}$ agar suhu permukaan die tetap di bawah $600^\circ\text{C}$. Berapa beda suhu yang ditahan? <em>Kunci singkat:</em> $600^\circ\text{C}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: lubrication dan die wear pengantar. Ruang subbab sebelumnya ("Penerapan lubrication dan die wear pengantar pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang lubrication dan die wear pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup spesifikasi kimia serbuk kaca industri.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan lubrication dan die wear pengantar pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, lubrication dan die wear pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang lubrication dan die wear pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan pendalaman: lubrication dan die wear pengantar dengan pakem die casting: siklus detik sampai menit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pembahasan <em>Ekstrusi aluminium (seri 6xxx) dan pendinginan kuench di garis keluar</em>, subbab ini menjadi fondasi langsung untuk <em>Perancangan bearing length die untuk menyeimbangkan aliran profil</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengekstrusi baja karbon panas menggunakan pelumas oli biasa yang langsung terbakar dan membuat die macet.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang lubrication dan die wear pengantar</h3></summary>
+  <summary><h3>C. Perancangan bearing length die untuk menyeimbangkan aliran profil</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu membuat dinding tipis dan tebal keluar dengan kecepatan sama lurus.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lubrication dan die wear pengantar secara tepat dalam rangkaian pendalaman: lubrication dan die wear pengantar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil lubrication dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu membuat dinding tipis dan tebal keluar dengan kecepatan sama lurus.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang lubrication dalam pendalaman: lubrication dan die wear pengantar</li>
-    <li>Pokok die wear pengantar pada subbab ini</li>
-    <li>Kerangka: deep drawing dan ekstrusi membentuk profil panjang; kerangka kerja terkait: porositas susut dan gas adalah cacat cor utama</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Sasaran teknis Perancangan bearing length die untuk menyeimbangkan aliran profil: memastikan pembaca mampu membuat dinding tipis dan tebal keluar dengan kecepatan sama lurus.</li><li>Fokus prosedur (3 langkah): Beri bearing length lebih panjang pada zona tebal.</li><li>Batasan pembahasan: Tidak mencakup koreksi die memakai mesin EDM kawat.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: lubrication dan die wear pengantar dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — riser memberi makan penyusutan; gating mengatur aliran. Unsur istilah yang menyusunnya (lubrication; die wear pengantar) diurai lebih dulu, sebab kekeliruan pada pendalaman: lubrication dan die wear pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Logam selalu mengalir lebih cepat melalui celah tebal daripada celah tipis; desainer die memperpanjang permukaan gesek (bearing length) di bagian tebal untuk memperlambatnya agar profil tidak melengkung.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada lubrication dan die wear pengantar bertumpu pada pakem kelompok ini: porositas susut dan gas adalah cacat cor utama. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal lubrication dan die wear pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Identifikasi segmen profil tebal vs tipis; 2. Beri bearing length lebih panjang pada zona tebal; 3. Lakukan uji ekstrusi awal dan koreksi panjang bearing (die correction).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: lubrication dan die wear pengantar diambil kasus yang memuat lubrication, lalu lubrication dan die wear pengantar dikerjakan mengikuti pakem pembentukan mengubah bentuk lewat deformasi plastis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data lubrication dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga lubrication dan die wear pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Segmen tebal memiliki bearing length $10\text{ mm}$, sedangkan segmen rusuk tipis $4\text{ mm}$. Berapa rasio hambatannya? <em>Kunci singkat:</em> $10 / 4 = 2{,}5$ kali lebih panjang pada bagian tebal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: lubrication dan die wear pengantar. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model lubrication dan die wear pengantar") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam lubrication dan die wear pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup koreksi die memakai mesin EDM kawat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model lubrication dan die wear pengantar" sebagai bekal masuk; tanpa bekal itu, lubrication dan die wear pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam lubrication dan die wear pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan pendalaman: lubrication dan die wear pengantar dengan pakem pengerjaan panas di atas suhu rekristalisasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pembahasan <em>Ekstrusi panas baja menggunakan pelumas kaca cair (Sejournet)</em>, subbab ini menjadi fondasi langsung untuk <em>Stretching (peregangan pelurusan) pasca-ekstrusi</em>. <em>Sumber:</em> Altan, T., Ngaile, G., &amp; Shen, G. (Eds.). (2005). <em>Cold and Hot Forging: Fundamentals and Applications</em>. ASM International.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membuat bearing length seragam di seluruh keliling profil tak simetris sehingga profil melenting keluar die.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam lubrication dan die wear pengantar</h3></summary>
+  <summary><h3>D. Stretching (peregangan pelurusan) pasca-ekstrusi</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu meluruskan profil panjang sekaligus menghilangkan tegangan sisa termal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lubrication dan die wear pengantar secara tepat dalam rangkaian pendalaman: lubrication dan die wear pengantar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok lubrication tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu meluruskan profil panjang sekaligus menghilangkan tegangan sisa termal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam lubrication dalam pendalaman: lubrication dan die wear pengantar</li>
-    <li>Pokok die wear pengantar pada subbab ini</li>
-    <li>Kerangka: pembentukan mengubah bentuk lewat deformasi plastis; kerangka kerja terkait: porositas susut dan gas adalah cacat cor utama</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Sasaran teknis Stretching (peregangan pelurusan) pasca-ekstrusi: memastikan pembaca mampu meluruskan profil panjang sekaligus menghilangkan tegangan sisa termal.</li><li>Fokus prosedur (3 langkah): Tarik hingga regangan permanen $1$–$2\%$.</li><li>Batasan pembahasan: Tidak membahas penuaan oven otomatis.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: lubrication dan die wear pengantar dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — pembentukan mengubah bentuk lewat deformasi plastis. Istilah penyusunnya — lubrication; die wear pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: lubrication dan die wear pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Setelah mendingin di run-out table, profil aluminium ditarik sedikit melewati batas luluhnya ($0{,}5$–$2\%$ regangan) untuk meluruskan puntiran dan menstabilkan bentuk sebelum dipotong sesuai panjang jual.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada lubrication dan die wear pengantar bertumpu pada pakem kelompok ini: deep drawing dan ekstrusi membentuk profil panjang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal lubrication dan die wear pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Pastikan kedua ujung profil terjepit rata di rahang stretcher; 2. Tarik hingga regangan permanen $1$–$2\%$; 3. Potong kedua ujung bekas penjepit sebagai skrap bersih.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: lubrication dan die wear pengantar diambil kasus yang memuat lubrication, lalu lubrication dan die wear pengantar dikerjakan mengikuti pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data lubrication dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga lubrication dan die wear pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Profil panjang $12\text{ m}$ ($12.000\text{ mm}$) diregangkan $1{,}5\%$. Berapa pertambahan panjangnya? <em>Kunci singkat:</em> $12.000 \times 0{,}015 = 180\text{ mm}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: lubrication dan die wear pengantar. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang lubrication dan die wear pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas penuaan oven otomatis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang lubrication dan die wear pengantar" sebagai bekal masuk; tanpa bekal itu, lubrication dan die wear pengantar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: lubrication dan die wear pengantar untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang cold heading untuk baut dan paku". Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan pendalaman: lubrication dan die wear pengantar dengan pakem die casting: siklus detik sampai menit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pembahasan <em>Perancangan bearing length die untuk menyeimbangkan aliran profil</em>, subbab ini menjadi fondasi langsung untuk <em>Penanganan cacat ekstrusi: surface cracking, piping, dan center burst</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melakukan stretching melebihi $3\%$ hingga ukuran penampang profil mengecil keluar batas toleransi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Penanganan cacat ekstrusi: surface cracking, piping, dan center burst</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu mendiagnosis penyebab retak permukaan dan rongga tengah profil.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mendiagnosis penyebab retak permukaan dan rongga tengah profil.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Sasaran teknis Penanganan cacat ekstrusi: surface cracking, piping, dan center burst: memastikan pembaca mampu mendiagnosis penyebab retak permukaan dan rongga tengah profil.</li><li>Fokus prosedur (3 langkah): Tingkatkan panjang butt discard bila ditemukan piping.</li><li>Batasan pembahasan: Tidak mencakup inspeksi arus pusar (eddy current) otomatis.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Surface cracking (fir-tree) muncul akibat suhu dan kecepatan berlebih; piping (lubang tengah ekor) muncul saat oksida tertarik masuk karena ram didorong terlalu dekat die; internal cracking muncul akibat regangan tarik pusat.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Turunkan kecepatan ram bila muncul retak sirip ikan di tepi; 2. Tingkatkan panjang butt discard bila ditemukan piping; 3. Cek keseragaman suhu billet dan sudut die.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Setelah kecepatan keluar diturunkan dari $30\text{ m/menit}$ ke $20\text{ m/menit}$, cacat surface cracking turun dari $8\%$ ke $0{,}5\%$. Berapa persen pengurangan relatif cacatnya? <em>Kunci singkat:</em> $((8 - 0{,}5)/8)\times 100\% = 93{,}75\%$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup inspeksi arus pusar (eddy current) otomatis.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan pembahasan <em>Stretching (peregangan pelurusan) pasca-ekstrusi</em>, subbab ini menjadi fondasi langsung untuk <em>Prinsip cold heading berkecepatan tinggi untuk baut dan sekrup</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menaikkan suhu tungku saat melihat retak panas di permukaan sehingga masalah justru makin parah.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Batas keabsahan uraian tentang cold heading untuk baut dan paku</h2></summary>
+<summary><h2>Bab 4: Cold heading dan ekstrusi impak (impact extrusion)</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengecoran, Tempa, dan Pembentukan Logam). Isi bab bergerak melalui pengertian cold heading untuk baut dan paku dan kedudukannya dalam bab ini; Mekanisme cold heading untuk baut dan paku langkah demi langkah; Bukti, data, dan contoh pendukung cold heading untuk baut dan paku; Sejarah singkat pemahaman tentang cold heading untuk baut dan paku. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang cold heading untuk baut dan paku sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Cold heading dan ekstrusi impak (impact extrusion) melalui rangkaian materi: Prinsip cold heading berkecepatan tinggi untuk baut dan sekrup, Mengapa ekstrusi impak ideal untuk tabung aluminium dan kaleng, Cold extrusion maju (forward) untuk poros bertingkat, Peran penggulungan ulir (thread rolling) pasca-cold heading, Evaluasi keekonomian cold heading vs pembubutan CNC.</p>
 
   <details>
-  <summary><h3>A. Pengertian cold heading untuk baut dan paku dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Prinsip cold heading berkecepatan tinggi untuk baut dan sekrup</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu membentuk kepala baut tanpa pemotongan dan tanpa limbah serpih.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cold heading untuk baut dan paku secara tepat dalam rangkaian batas keabsahan uraian tentang cold heading untuk baut dan paku. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cold heading untuk baut — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu membentuk kepala baut tanpa pemotongan dan tanpa limbah serpih.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian cold heading untuk baut dalam batas keabsahan uraian tentang cold heading untuk baut dan paku</li>
-    <li>Pokok paku pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: pengerjaan panas di atas suhu rekristalisasi; dimensi hitung terkait: die casting: siklus detik sampai menit</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Sasaran teknis Prinsip cold heading berkecepatan tinggi untuk baut dan sekrup: memastikan pembaca mampu membentuk kepala baut tanpa pemotongan dan tanpa limbah serpih.</li><li>Fokus prosedur (3 langkah): Gunakan 2 atau 3 pukulan bertahap untuk kepala baut lebar.</li><li>Batasan pembahasan: Tidak membahas proses penggulungan ulir (thread rolling) rinci.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cold heading untuk baut dan paku sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: die casting: siklus detik sampai menit. Unsur istilah yang menyusunnya (cold heading untuk baut; paku) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang cold heading untuk baut dan paku umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Cold heading mengumpankan kawat logam dingin, memotong slug pendek, lalu memukulnya dalam beberapa tahap cetakan tertutup (upsetting) hingga kepala baut terbentuk dengan aliran butir kontinu.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cold heading untuk baut dan paku diringkas oleh pakem kelompok berikut: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cold heading untuk baut dan paku pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Hitung rasio kelangsingan kawat yang menonjol ($h/d \le 2{,}2$ per pukulan); 2. Gunakan 2 atau 3 pukulan bertahap untuk kepala baut lebar; 3. Terapkan pelumasan fosfat-sabun memadai.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cold heading untuk baut dari awal sampai akhir: rumusan soal, penerapan pakem deep drawing dan ekstrusi membentuk profil panjang pada cold heading untuk baut dan paku, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cold heading untuk baut yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cold heading untuk baut dan paku dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Kawat diameter $d = 10\text{ mm}$ akan membentuk kepala baut yang butuh panjang kawat $45\text{ mm}$. Berapa rasio $h/d$ dan berapa tahap pukulan? <em>Kunci singkat:</em> $45/10 = 4{,}5$ (wajib minimal $2$–$3$ tahap agar tidak buckling).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang cold heading untuk baut dan paku. Ruang subbab berikutnya ("Mekanisme cold heading untuk baut dan paku langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas proses penggulungan ulir (thread rolling) rinci.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, cold heading untuk baut dan paku meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang cold heading untuk baut dan paku. Ke depan, hasilnya diteruskan ke "Mekanisme cold heading untuk baut dan paku langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem riser memberi makan penyusutan; gating mengatur aliran; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cold heading untuk baut dan paku sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme cold heading untuk baut dan paku langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cold heading untuk baut dan paku secara tepat dalam rangkaian batas keabsahan uraian tentang cold heading untuk baut dan paku. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cold heading untuk baut dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme cold heading untuk baut dalam batas keabsahan uraian tentang cold heading untuk baut dan paku</li>
-    <li>Pokok paku langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: riser memberi makan penyusutan; gating mengatur aliran; dimensi hitung terkait: pembekuan: pendinginan cair, kristalisasi, penyusutan padat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cold heading untuk baut dan paku, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pembentukan mengubah bentuk lewat deformasi plastis. Unsur istilah yang menyusunnya (cold heading untuk baut; paku) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang cold heading untuk baut dan paku umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: porositas susut dan gas adalah cacat cor utama. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cold heading untuk baut dan paku.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cold heading untuk baut dan paku, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang cold heading untuk baut dan paku yang memuat cold heading untuk baut: diketahui dan ditanyakan ditulis lebih dulu, pakem riser memberi makan penyusutan; gating mengatur aliran diterapkan pada cold heading untuk baut dan paku baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cold heading untuk baut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cold heading untuk baut dan paku, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang cold heading untuk baut dan paku dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian cold heading untuk baut dan paku dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung cold heading untuk baut dan paku") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian cold heading untuk baut dan paku dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, cold heading untuk baut dan paku kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung cold heading untuk baut dan paku", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem pengerjaan panas di atas suhu rekristalisasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Penanganan cacat ekstrusi: surface cracking, piping, dan center burst</em>, subbab ini menjadi fondasi langsung untuk <em>Mengapa ekstrusi impak ideal untuk tabung aluminium dan kaleng</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada cold heading untuk baut dan paku ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (porositas susut dan gas adalah cacat cor utama); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Memaksa kepala baut besar dibentuk satu pukulan sehingga kawat tertekuk miring membentuk cacat lipatan.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung cold heading untuk baut dan paku</h3></summary>
+  <summary><h3>B. Mengapa ekstrusi impak ideal untuk tabung aluminium dan kaleng</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menghasilkan dinding tipis berkecepatan sangat tinggi dalam satu pukulan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cold heading untuk baut dan paku secara tepat dalam rangkaian batas keabsahan uraian tentang cold heading untuk baut dan paku. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok cold heading untuk baut tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu menghasilkan dinding tipis berkecepatan sangat tinggi dalam satu pukulan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam batas keabsahan uraian tentang cold heading untuk baut dan paku</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung cold heading untuk baut pada subbab ini</li>
-    <li>Kerangka: deep drawing dan ekstrusi membentuk profil panjang; kerangka kerja terkait: pembekuan: pendinginan cair, kristalisasi, penyusutan padat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Sasaran teknis Mengapa ekstrusi impak ideal untuk tabung aluminium dan kaleng: memastikan pembaca mampu menghasilkan dinding tipis berkecepatan sangat tinggi dalam satu pukulan.</li><li>Fokus prosedur (3 langkah): Pastikan keselarasan konsentris punch-die sangat ketat agar dinding seragam.</li><li>Batasan pembahasan: Tidak mencakup pelapisan lak interior kaleng minuman.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cold heading untuk baut dan paku, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: porositas susut dan gas adalah cacat cor utama. Unsur istilah yang menyusunnya (cold heading untuk baut; paku) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang cold heading untuk baut dan paku umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Impact extrusion memukul slug logam lunak (aluminium, timah, seng) secara cepat menggunakan punch sehingga logam mengalir tajam ke belakang (backward) menyusuri celah punch dan die membentuk tabung.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: die casting: siklus detik sampai menit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cold heading untuk baut dan paku.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cold heading untuk baut dan paku, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Siapkan slug bervolume presisi dan terlumasi merata; 2. Pastikan keselarasan konsentris punch-die sangat ketat agar dinding seragam; 3. Bersihkan dan potong tepi atas tabung.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang cold heading untuk baut dan paku yang memuat cold heading untuk baut: diketahui dan ditanyakan ditulis lebih dulu, pakem pengerjaan panas di atas suhu rekristalisasi diterapkan pada cold heading untuk baut dan paku baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cold heading untuk baut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cold heading untuk baut dan paku, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Slug diameter $40\text{ mm}$ membentuk tabung berdinding tebal $0{,}5\text{ mm}$ (diameter luar $40\text{ mm}$, dalam $39\text{ mm}$). Berapa rasio ekstrusi $A_0/A_f$? <em>Kunci singkat:</em> $A_0 = 1256{,}6\text{ mm}^2$, $A_f \approx 62{,}0\text{ mm}^2 \implies r_x \approx 20{,}3$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang cold heading untuk baut dan paku. Ruang subbab sebelumnya ("Mekanisme cold heading untuk baut dan paku langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang cold heading untuk baut dan paku") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup pelapisan lak interior kaleng minuman.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme cold heading untuk baut dan paku langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, cold heading untuk baut dan paku kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang cold heading untuk baut dan paku", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Prinsip cold heading berkecepatan tinggi untuk baut dan sekrup</em>, subbab ini menjadi fondasi langsung untuk <em>Cold extrusion maju (forward) untuk poros bertingkat</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan slug yang tidak terpusat sehingga satu sisi dinding tabung sangat tipis dan sisi lain tebal.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang cold heading untuk baut dan paku</h3></summary>
+  <summary><h3>C. Cold extrusion maju (forward) untuk poros bertingkat</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu mengecilkan diameter batang sambil menguatkan permukaan melalui pengerasan regangan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cold heading untuk baut dan paku secara tepat dalam rangkaian batas keabsahan uraian tentang cold heading untuk baut dan paku. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cold heading untuk baut — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu mengecilkan diameter batang sambil menguatkan permukaan melalui pengerasan regangan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang cold heading untuk baut dalam batas keabsahan uraian tentang cold heading untuk baut dan paku</li>
-    <li>Pokok paku pada subbab ini</li>
-    <li>Kerangka: porositas susut dan gas adalah cacat cor utama; dimensi hitung terkait: deep drawing dan ekstrusi membentuk profil panjang</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Sasaran teknis Cold extrusion maju (forward) untuk poros bertingkat: memastikan pembaca mampu mengecilkan diameter batang sambil menguatkan permukaan melalui pengerasan regangan.</li><li>Fokus prosedur (3 langkah): Lakukan pelapisan fosfat-sabun (zinc phosphate) untuk menahan tekanan ekstrem.</li><li>Batasan pembahasan: Tidak membahas desain cincin penguat die (shrink ring).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cold heading untuk baut dan paku sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: deep drawing dan ekstrusi membentuk profil panjang. Istilah penyusunnya — cold heading untuk baut; paku — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang cold heading untuk baut dan paku. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Forward cold extrusion mendorong slug padat melewati die meruncing untuk membuat poros transmisi atau as roda berdimensi akurat dan halus tanpa perlu bubut berat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cold heading untuk baut dan paku diringkas oleh pakem kelompok berikut: pengerjaan panas di atas suhu rekristalisasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cold heading untuk baut dan paku pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Hitung reduksi luas penampang per tahap; 2. Lakukan pelapisan fosfat-sabun (zinc phosphate) untuk menahan tekanan ekstrem; 3. Lakukan anil bila reduksi total melampaui batas keuletan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cold heading untuk baut dari awal sampai akhir: rumusan soal, penerapan pakem die casting: siklus detik sampai menit pada cold heading untuk baut dan paku, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cold heading untuk baut yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cold heading untuk baut dan paku dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Poros diameter awal $30\text{ mm}$ diekstrusi dingin ke $20\text{ mm}$. Berapa persen reduksi luasnya? <em>Kunci singkat:</em> $(1 - (20/30)^2)\times 100\% \approx 55{,}6\%$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang cold heading untuk baut dan paku. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung cold heading untuk baut dan paku") dan subbab berikutnya ("Sintesis sementara mengenai cold heading untuk baut dan paku") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas desain cincin penguat die (shrink ring).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung cold heading untuk baut dan paku" sebagai bekal masuk; tanpa bekal itu, cold heading untuk baut dan paku kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai cold heading untuk baut dan paku", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem pembentukan mengubah bentuk lewat deformasi plastis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cold heading untuk baut dan paku sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Mengapa ekstrusi impak ideal untuk tabung aluminium dan kaleng</em>, subbab ini menjadi fondasi langsung untuk <em>Peran penggulungan ulir (thread rolling) pasca-cold heading</em>. <em>Sumber:</em> Altan, T., Ngaile, G., &amp; Shen, G. (Eds.). (2005). <em>Cold and Hot Forging: Fundamentals and Applications</em>. ASM International.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengekstrusi dingin baja paduan tanpa lapisan fosfat sehingga logam langsung menempel (galling) pada die.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai cold heading untuk baut dan paku</h3></summary>
+  <summary><h3>D. Peran penggulungan ulir (thread rolling) pasca-cold heading</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu membentuk ulir lebih kuat tahan lelah dibanding ulir hasil bubut.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cold heading untuk baut dan paku secara tepat dalam rangkaian batas keabsahan uraian tentang cold heading untuk baut dan paku. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok cold heading untuk baut tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu membentuk ulir lebih kuat tahan lelah dibanding ulir hasil bubut.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai cold heading untuk baut dalam batas keabsahan uraian tentang cold heading untuk baut dan paku</li>
-    <li>Pokok paku pada subbab ini</li>
-    <li>Kerangka: deep drawing dan ekstrusi membentuk profil panjang; dimensi hitung terkait: pembekuan: pendinginan cair, kristalisasi, penyusutan padat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Sasaran teknis Peran penggulungan ulir (thread rolling) pasca-cold heading: memastikan pembaca mampu membentuk ulir lebih kuat tahan lelah dibanding ulir hasil bubut.</li><li>Fokus prosedur (3 langkah): Sinkronkan posisi awal rol penggulung.</li><li>Batasan pembahasan: Tidak membahas detail geometri standar ulir ISO metrik.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cold heading untuk baut dan paku sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pembentukan mengubah bentuk lewat deformasi plastis. Unsur istilah yang menyusunnya (cold heading untuk baut; paku) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang cold heading untuk baut dan paku umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Thread rolling menekan benda kerja di antara dua pelat atau rol berulir sehingga alur ulir terbentuk lewat deformasi plastis dingin dengan aliran butir mengikuti profil puncak ulir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cold heading untuk baut dan paku diringkas oleh pakem kelompok berikut: riser memberi makan penyusutan; gating mengatur aliran. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cold heading untuk baut dan paku pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Siapkan diameter blank awal tepat di dekat diameter pitch ulir; 2. Sinkronkan posisi awal rol penggulung; 3. Verifikasi profil ulir dengan pengukur go/no-go.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cold heading untuk baut dari awal sampai akhir: rumusan soal, penerapan pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat pada cold heading untuk baut dan paku, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cold heading untuk baut yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cold heading untuk baut dan paku dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika batas kekuatan lelah baut ulir gulung meningkat $40\%$ dibanding ulir potong dari $150\text{ MPa}$, berapa nilai barunya? <em>Kunci singkat:</em> $150 \times 1{,}40 = 210\text{ MPa}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang cold heading untuk baut dan paku. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang cold heading untuk baut dan paku") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas detail geometri standar ulir ISO metrik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang cold heading untuk baut dan paku" sebagai bekal masuk; tanpa bekal itu, cold heading untuk baut dan paku kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang cold heading untuk baut dan paku untuk dipakai pada bab berikutnya, "Prinsip kerja, peralatan, dan produk". Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem deep drawing dan ekstrusi membentuk profil panjang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cold heading untuk baut dan paku sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Cold extrusion maju (forward) untuk poros bertingkat</em>, subbab ini menjadi fondasi langsung untuk <em>Evaluasi keekonomian cold heading vs pembubutan CNC</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan diameter blank sama dengan diameter mayor ulir sehingga die ulir kelebihan bahan dan pecah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Evaluasi keekonomian cold heading vs pembubutan CNC</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menghitung penghematan bahan baku dan waktu siklus pada volume masif.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung penghematan bahan baku dan waktu siklus pada volume masif.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Sasaran teknis Evaluasi keekonomian cold heading vs pembubutan CNC: memastikan pembaca mampu menghitung penghematan bahan baku dan waktu siklus pada volume masif.</li><li>Fokus prosedur (3 langkah): Bandingkan waktu siklus ($0{,}2\text{ s}$ vs $15\text{ s}$).</li><li>Batasan pembahasan: Tidak mencakup pembiayaan kredit mesin industri.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada baut dan poros kecil volume jutaan unit, pemborosan serpih bubut ($30$–$70\%$) menjadikan cold heading jauh lebih murah meski investasi mesin multi-stage sangat tinggi.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung rasio bahan baku mentah per unit (cold heading $\approx 1{,}02\times$ vs bubut $\approx 1{,}8\times$); 2. Bandingkan waktu siklus ($0{,}2\text{ s}$ vs $15\text{ s}$); 3. Hitung titik impas volume produksi.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Baut massal butuh $0{,}04\text{ kg}$ di cold heading vs $0{,}08\text{ kg}$ di bubut (USD 1/kg). Untuk $1.000.000$ unit, berapa penghematan baja? <em>Kunci singkat:</em> $40.000\text{ kg} =$ USD $40.000$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup pembiayaan kredit mesin industri.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan pembahasan <em>Peran penggulungan ulir (thread rolling) pasca-cold heading</em>, subbab ini menjadi fondasi langsung untuk <em>Geometri celah rol, panjang kontak ($L_p$), dan reduksi</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan cold heading untuk pesanan kecil 500 unit di mana waktu setel mesin lebih lama dari waktu produksi.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Prinsip kerja, peralatan, dan produk</h2></summary>
+<summary><h2>Bab 5: Mekanika pengerolan datar (flat rolling)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengecoran, Tempa, dan Pembentukan Logam). Isi bab bergerak melalui pengertian prinsip kerja, peralatan, dan produk dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar prinsip kerja, peralatan, dan produk; Mekanisme prinsip kerja, peralatan, dan produk langkah demi langkah; Penerapan prinsip kerja, peralatan, dan produk pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan prinsip kerja, peralatan, dan produk sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Mekanika pengerolan datar (flat rolling) melalui rangkaian materi: Geometri celah rol, panjang kontak ($L_p$), dan reduksi, Gaya pengerolan ($F$) dan kebutuhan torsi/daya motor, Slip maju (forward slip) dan titik netral di celah rol, Pengaturan mahkota rol (roll camber/crowning) untuk kerataan, Pengerolan multi-stand (tandem mill) dan skin pass.</p>
 
   <details>
-  <summary><h3>A. Pengertian prinsip kerja, peralatan, dan produk dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Geometri celah rol, panjang kontak ($L_p$), dan reduksi</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menghitung panjang busur kontak benda kerja dengan rol silinder.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip kerja, peralatan, dan produk secara tepat dalam rangkaian prinsip kerja, peralatan, dan produk. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok prinsip kerja tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu menghitung panjang busur kontak benda kerja dengan rol silinder.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian prinsip kerja dalam prinsip kerja, peralatan, dan produk</li>
-    <li>Pokok peralatan pada subbab ini</li>
-    <li>Pokok dan produk pada subbab ini</li>
-    <li>Kerangka: pembentukan mengubah bentuk lewat deformasi plastis; dimensi hitung terkait: pengerjaan panas di atas suhu rekristalisasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Sasaran teknis Geometri celah rol, panjang kontak ($L_p$), dan reduksi: memastikan pembaca mampu menghitung panjang busur kontak benda kerja dengan rol silinder.</li><li>Fokus prosedur (3 langkah): Hitung $L_p = \sqrt{R \cdot d}$.</li><li>Batasan pembahasan: Tidak membahas kelenturan elastis rol (flattening Hitchcock).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti prinsip kerja, peralatan, dan produk sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pengerjaan panas di atas suhu rekristalisasi. Pembaca dikenalkan pada kosakata pokoknya — prinsip kerja; peralatan; dan produk — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di prinsip kerja, peralatan, dan produk, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Panjang kontak proyeksi didekati oleh $L_p = \sqrt{R(h_0 - h_f)}$, di mana $R$ adalah jari-jari rol dan $h_0 - h_f$ adalah draft tebal per lintasan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur prinsip kerja, peralatan, dan produk diringkas oleh pakem kelompok berikut: porositas susut dan gas adalah cacat cor utama. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi prinsip kerja, peralatan, dan produk pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Ukur jari-jari rol $R$ dan draft $d = h_0 - h_f$; 2. Hitung $L_p = \sqrt{R \cdot d}$; 3. Periksa rasio $L_p / h_{\text{rata}}$ untuk mengevaluasi pengaruh gesekan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus prinsip kerja dari awal sampai akhir: rumusan soal, penerapan pakem die casting: siklus detik sampai menit pada prinsip kerja, peralatan, dan produk, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data prinsip kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang prinsip kerja, peralatan, dan produk dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Rol berjari-jari $R = 300\text{ mm}$ mereduksi pelat dari $h_0 = 20\text{ mm}$ ke $h_f = 16\text{ mm}$ ($d = 4\text{ mm}$). Berapa $L_p$? <em>Kunci singkat:</em> $\sqrt{300 \times 4} = \sqrt{1200} \approx 34{,}6\text{ mm}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam prinsip kerja, peralatan, dan produk. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar prinsip kerja, peralatan, dan produk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas kelenturan elastis rol (flattening Hitchcock).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, prinsip kerja, peralatan, dan produk meletakkan bekal bagi seluruh rangkaian prinsip kerja, peralatan, dan produk. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar prinsip kerja, peralatan, dan produk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil prinsip kerja, peralatan, dan produk sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar prinsip kerja, peralatan, dan produk</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip kerja, peralatan, dan produk secara tepat dalam rangkaian prinsip kerja, peralatan, dan produk. Pada akhir subbab, pembaca sanggup membedakan prinsip kerja dari peralatan dan memilih pendekatan yang tepat untuk masing-masing di dalam prinsip kerja, peralatan, dan produk.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam prinsip kerja, peralatan, dan produk</li>
-    <li>Pokok hubungan dasar prinsip kerja pada subbab ini</li>
-    <li>Pokok peralatan pada subbab ini</li>
-    <li>Kerangka: deep drawing dan ekstrusi membentuk profil panjang; dimensi hitung terkait: pembekuan: pendinginan cair, kristalisasi, penyusutan padat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah prinsip kerja, peralatan, dan produk, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Pembaca dikenalkan pada kosakata pokoknya — prinsip kerja; peralatan; dan produk — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di prinsip kerja, peralatan, dan produk, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: riser memberi makan penyusutan; gating mengatur aliran. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks prinsip kerja, peralatan, dan produk.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada prinsip kerja, peralatan, dan produk, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang prinsip kerja, peralatan, dan produk yang memuat prinsip kerja: diketahui dan ditanyakan ditulis lebih dulu, pakem deep drawing dan ekstrusi membentuk profil panjang diterapkan pada prinsip kerja, peralatan, dan produk baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada prinsip kerja diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada prinsip kerja, peralatan, dan produk, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam prinsip kerja, peralatan, dan produk. Ruang subbab sebelumnya ("Pengertian prinsip kerja, peralatan, dan produk dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme prinsip kerja, peralatan, dan produk langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian prinsip kerja, peralatan, dan produk dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, prinsip kerja, peralatan, dan produk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme prinsip kerja, peralatan, dan produk langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem die casting: siklus detik sampai menit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Evaluasi keekonomian cold heading vs pembubutan CNC</em>, subbab ini menjadi fondasi langsung untuk <em>Gaya pengerolan ($F$) dan kebutuhan torsi/daya motor</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada prinsip kerja, peralatan, dan produk ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (riser memberi makan penyusutan; gating mengatur aliran); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menggunakan diameter rol $D$ alih-alih jari-jari $R$ dalam rumus $L_p = \sqrt{R d}$.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme prinsip kerja, peralatan, dan produk langkah demi langkah</h3></summary>
+  <summary><h3>B. Gaya pengerolan ($F$) dan kebutuhan torsi/daya motor</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menentukan kapasitas rangka mill dan motor penggerak rol.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip kerja, peralatan, dan produk secara tepat dalam rangkaian prinsip kerja, peralatan, dan produk. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai prinsip kerja — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu menentukan kapasitas rangka mill dan motor penggerak rol.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme prinsip kerja dalam prinsip kerja, peralatan, dan produk</li>
-    <li>Pokok peralatan pada subbab ini</li>
-    <li>Pokok dan produk langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: riser memberi makan penyusutan; gating mengatur aliran; dimensi hitung terkait: pengerjaan panas di atas suhu rekristalisasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Sasaran teknis Gaya pengerolan ($F$) dan kebutuhan torsi/daya motor: memastikan pembaca mampu menentukan kapasitas rangka mill dan motor penggerak rol.</li><li>Fokus prosedur (3 langkah): Kalikan $F = \bar{Y}_f w L_p$.</li><li>Batasan pembahasan: Tidak mencakup tegangan tarik masuk-keluar (front/back tension).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti prinsip kerja, peralatan, dan produk sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pengerjaan panas di atas suhu rekristalisasi. Pembaca dikenalkan pada kosakata pokoknya — prinsip kerja; peralatan; dan produk — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di prinsip kerja, peralatan, dan produk, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Gaya pengerolan diperkirakan oleh $F = \bar{Y}_f w L_p$ (dengan $w$ lebar pelat), torsi per rol $T = F \cdot (0{,}5 L_p)$, dan daya total dua rol $P = 2 \pi N F L_p$ (dengan $N$ putaran/detik).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur prinsip kerja, peralatan, dan produk diringkas oleh pakem kelompok berikut: die casting: siklus detik sampai menit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi prinsip kerja, peralatan, dan produk pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Hitung tegangan alir rata-rata $\bar{Y}_f$ pada regangan $\varepsilon = \ln(h_0/h_f)$; 2. Kalikan $F = \bar{Y}_f w L_p$; 3. Evaluasi daya motor termasuk faktor efisiensi transmisi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus prinsip kerja dari awal sampai akhir: rumusan soal, penerapan pakem pembentukan mengubah bentuk lewat deformasi plastis pada prinsip kerja, peralatan, dan produk, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data prinsip kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang prinsip kerja, peralatan, dan produk dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Dengan $w = 1{,}0\text{ m}$, $L_p = 0{,}04\text{ m}$, dan $\bar{Y}_f = 150\text{ MPa}$, berapa gaya pengerolan $F$? <em>Kunci singkat:</em> $150\times 10^6 \times 1{,}0 \times 0{,}04 = 6{,}0\text{ MN}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam prinsip kerja, peralatan, dan produk. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar prinsip kerja, peralatan, dan produk") dan subbab berikutnya ("Penerapan prinsip kerja, peralatan, dan produk pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup tegangan tarik masuk-keluar (front/back tension).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar prinsip kerja, peralatan, dan produk" sebagai bekal masuk; tanpa bekal itu, prinsip kerja, peralatan, dan produk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan prinsip kerja, peralatan, dan produk pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil prinsip kerja, peralatan, dan produk sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Geometri celah rol, panjang kontak ($L_p$), dan reduksi</em>, subbab ini menjadi fondasi langsung untuk <em>Slip maju (forward slip) dan titik netral di celah rol</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada prinsip kerja, peralatan, dan produk rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam prinsip kerja, peralatan, dan produk. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem die casting: siklus detik sampai menit, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Lupa faktor dua rol saat menghitung daya total penggerak rolling mill.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Penerapan prinsip kerja, peralatan, dan produk pada kasus nyata</h3></summary>
+  <summary><h3>C. Slip maju (forward slip) dan titik netral di celah rol</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memahami mengapa pelat keluar lebih cepat dari kecepatan keliling rol.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip kerja, peralatan, dan produk secara tepat dalam rangkaian prinsip kerja, peralatan, dan produk. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai prinsip kerja — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu memahami mengapa pelat keluar lebih cepat dari kecepatan keliling rol.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan prinsip kerja dalam prinsip kerja, peralatan, dan produk</li>
-    <li>Pokok peralatan pada subbab ini</li>
-    <li>Pokok dan produk pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: porositas susut dan gas adalah cacat cor utama; kerangka kerja terkait: die casting: siklus detik sampai menit</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Sasaran teknis Slip maju (forward slip) dan titik netral di celah rol: memastikan pembaca mampu memahami mengapa pelat keluar lebih cepat dari kecepatan keliling rol.</li><li>Fokus prosedur (3 langkah): Hitung rasio forward slip $s$.</li><li>Batasan pembahasan: Tidak membahas model analitik distribusi tekanan friction hill.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah prinsip kerja, peralatan, dan produk, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: porositas susut dan gas adalah cacat cor utama. Istilah penyusunnya — prinsip kerja; peralatan; dan produk — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam prinsip kerja, peralatan, dan produk. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Di titik masuk kecepatan pelat lebih lambat dari rol ($v_0 < v_r$); di titik netral keduanya sama; di titik keluar pelat bergerak lebih cepat ($v_f > v_r$), didefinisikan sebagai forward slip $s = \frac{v_f - v_r}{v_r}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pembentukan mengubah bentuk lewat deformasi plastis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks prinsip kerja, peralatan, dan produk.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada prinsip kerja, peralatan, dan produk, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Ukur kecepatan permukaan rol $v_r$ dan kecepatan pelat keluar $v_f$; 2. Hitung rasio forward slip $s$; 3. Gunakan nilai $s$ untuk menyinkronkan kecepatan stand mill berurutan (tandem mill).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang prinsip kerja, peralatan, dan produk yang memuat prinsip kerja: diketahui dan ditanyakan ditulis lebih dulu, pakem die casting: siklus detik sampai menit diterapkan pada prinsip kerja, peralatan, dan produk baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada prinsip kerja diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada prinsip kerja, peralatan, dan produk, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Kecepatan keliling rol $v_r = 2{,}0\text{ m/s}$ dan kecepatan pelat keluar $v_f = 2{,}1\text{ m/s}$. Berapa forward slip-nya? <em>Kunci singkat:</em> $(2{,}1 - 2{,}0)/2{,}0 = 0{,}05$ ($5\%$).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam prinsip kerja, peralatan, dan produk. Ruang subbab sebelumnya ("Mekanisme prinsip kerja, peralatan, dan produk langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai prinsip kerja, peralatan, dan produk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas model analitik distribusi tekanan friction hill.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme prinsip kerja, peralatan, dan produk langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, prinsip kerja, peralatan, dan produk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai prinsip kerja, peralatan, dan produk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem riser memberi makan penyusutan; gating mengatur aliran dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Gaya pengerolan ($F$) dan kebutuhan torsi/daya motor</em>, subbab ini menjadi fondasi langsung untuk <em>Pengaturan mahkota rol (roll camber/crowning) untuk kerataan</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada prinsip kerja, peralatan, dan produk ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pembentukan mengubah bentuk lewat deformasi plastis); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menyetel kecepatan rol pada dua stand tandem identik tanpa memperhitungkan elongasi dan forward slip.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai prinsip kerja, peralatan, dan produk</h3></summary>
+  <summary><h3>D. Pengaturan mahkota rol (roll camber/crowning) untuk kerataan</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu mengatasi pelengkungan rol agar tepi pelat tidak lebih tipis dari tengah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip kerja, peralatan, dan produk secara tepat dalam rangkaian prinsip kerja, peralatan, dan produk. Pada akhir subbab, pembaca sanggup membedakan prinsip kerja dari peralatan dan memilih pendekatan yang tepat untuk masing-masing di dalam prinsip kerja, peralatan, dan produk.</p>
+  <p>Pembaca mampu mengatasi pelengkungan rol agar tepi pelat tidak lebih tipis dari tengah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai prinsip kerja dalam prinsip kerja, peralatan, dan produk</li>
-    <li>Pokok peralatan pada subbab ini</li>
-    <li>Pokok dan produk pada subbab ini</li>
-    <li>Kerangka: pembekuan: pendinginan cair, kristalisasi, penyusutan padat; kerangka kerja terkait: porositas susut dan gas adalah cacat cor utama</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Sasaran teknis Pengaturan mahkota rol (roll camber/crowning) untuk kerataan: memastikan pembaca mampu mengatasi pelengkungan rol agar tepi pelat tidak lebih tipis dari tengah.</li><li>Fokus prosedur (3 langkah): Gunakan konfigurasi four-high atau cluster mill (Sendzimir) untuk kekakuan tinggi.</li><li>Batasan pembahasan: Tidak membahas kendali hidrolik roll bending otomatis.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah prinsip kerja, peralatan, dan produk, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pembentukan mengubah bentuk lewat deformasi plastis. Istilah penyusunnya — prinsip kerja; peralatan; dan produk — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam prinsip kerja, peralatan, dan produk. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Gaya tekan jutaan newton melenturkan rol di bagian tengah sehingga membuat pelat keluar lebih tebal di tengah (crown); solusinya adalah membuat permukaan rol sedikit cembung (camber) atau memakai backing roll raksasa.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: riser memberi makan penyusutan; gating mengatur aliran. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks prinsip kerja, peralatan, dan produk.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada prinsip kerja, peralatan, dan produk, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Hitung lendutan elastis rol pada beban kerja puncak; 2. Gunakan konfigurasi four-high atau cluster mill (Sendzimir) untuk kekakuan tinggi; 3. Ukur profil tebal pelat melintang (edge-center-edge).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang prinsip kerja, peralatan, dan produk yang memuat prinsip kerja: diketahui dan ditanyakan ditulis lebih dulu, pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat diterapkan pada prinsip kerja, peralatan, dan produk baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada prinsip kerja diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada prinsip kerja, peralatan, dan produk, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pelat keluar memiliki tebal tengah $2{,}08\text{ mm}$ dan tepi $2{,}00\text{ mm}$. Berapa besar crown pelat tersebut? <em>Kunci singkat:</em> $2{,}08 - 2{,}00 = 0{,}08\text{ mm}$ ($80\,\mu\text{m}$).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam prinsip kerja, peralatan, dan produk. Ruang subbab sebelumnya ("Penerapan prinsip kerja, peralatan, dan produk pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang prinsip kerja, peralatan, dan produk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas kendali hidrolik roll bending otomatis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan prinsip kerja, peralatan, dan produk pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, prinsip kerja, peralatan, dan produk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang prinsip kerja, peralatan, dan produk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem pengerjaan panas di atas suhu rekristalisasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Slip maju (forward slip) dan titik netral di celah rol</em>, subbab ini menjadi fondasi langsung untuk <em>Pengerolan multi-stand (tandem mill) dan skin pass</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada prinsip kerja, peralatan, dan produk ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (riser memberi makan penyusutan; gating mengatur aliran); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengerol pelat lebar tipis memakai rolling mill two-high ramping tanpa roll crowning.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang prinsip kerja, peralatan, dan produk</h3></summary>
+  <summary><h3>E. Pengerolan multi-stand (tandem mill) dan skin pass</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu mencapai ketebalan presisi tinggi dengan kelajuan produksi kontinu.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip kerja, peralatan, dan produk secara tepat dalam rangkaian prinsip kerja, peralatan, dan produk. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil prinsip kerja dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu mencapai ketebalan presisi tinggi dengan kelajuan produksi kontinu.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang prinsip kerja dalam prinsip kerja, peralatan, dan produk</li>
-    <li>Pokok peralatan pada subbab ini</li>
-    <li>Pokok dan produk pada subbab ini</li>
-    <li>Kerangka: deep drawing dan ekstrusi membentuk profil panjang; kerangka kerja terkait: pembekuan: pendinginan cair, kristalisasi, penyusutan padat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Sasaran teknis Pengerolan multi-stand (tandem mill) dan skin pass: memastikan pembaca mampu mencapai ketebalan presisi tinggi dengan kelajuan produksi kontinu.</li><li>Fokus prosedur (3 langkah): Jaga tegangan tarik stabil agar pelat tak putus atau berkerut.</li><li>Batasan pembahasan: Tidak membahas sistem pemantauan ketebalan sinar-X online.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti prinsip kerja, peralatan, dan produk sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: riser memberi makan penyusutan; gating mengatur aliran. Istilah penyusunnya — prinsip kerja; peralatan; dan produk — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam prinsip kerja, peralatan, dan produk. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Tandem mill menyusun beberapa pasang rol berurutan yang mereduksi tebal bertahap sembari memberi tarikan antar-stand; pengerolan akhir ringan (skin pass $0{,}5$–$2\%$) meratakan lembaran dan menghilangkan yield point elongation.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur prinsip kerja, peralatan, dan produk diringkas oleh pakem kelompok berikut: die casting: siklus detik sampai menit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi prinsip kerja, peralatan, dan produk pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Bagi total reduksi tebal secara proporsional antar stand; 2. Jaga tegangan tarik stabil agar pelat tak putus atau berkerut; 3. Akhiri dengan skin pass untuk permukaan halus.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus prinsip kerja dari awal sampai akhir: rumusan soal, penerapan pakem pembentukan mengubah bentuk lewat deformasi plastis pada prinsip kerja, peralatan, dan produk, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data prinsip kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang prinsip kerja, peralatan, dan produk dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pelat $4{,}0\text{ mm}$ masuk ke tandem mill dan keluar di $1{,}0\text{ mm}$. Jika laju masuk $1{,}0\text{ m/s}$ (lebar konstan), berapa laju keluar? <em>Kunci singkat:</em> $1{,}0 \times (4{,}0/1{,}0) = 4{,}0\text{ m/s}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini prinsip kerja, peralatan, dan produk dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai prinsip kerja, peralatan, dan produk") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan prinsip kerja, peralatan, dan produk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas sistem pemantauan ketebalan sinar-X online.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai prinsip kerja, peralatan, dan produk" sebagai bekal masuk; tanpa bekal itu, prinsip kerja, peralatan, dan produk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan prinsip kerja, peralatan, dan produk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil prinsip kerja, peralatan, dan produk sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan prinsip kerja, peralatan, dan produk</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip kerja, peralatan, dan produk secara tepat dalam rangkaian prinsip kerja, peralatan, dan produk. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil prinsip kerja dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan prinsip kerja dalam prinsip kerja, peralatan, dan produk</li>
-    <li>Pokok peralatan pada subbab ini</li>
-    <li>Pokok dan produk pada subbab ini</li>
-    <li>Kerangka: die casting: siklus detik sampai menit; kerangka kerja terkait: porositas susut dan gas adalah cacat cor utama</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti prinsip kerja, peralatan, dan produk sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: deep drawing dan ekstrusi membentuk profil panjang. Istilah penyusunnya — prinsip kerja; peralatan; dan produk — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam prinsip kerja, peralatan, dan produk. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur prinsip kerja, peralatan, dan produk diringkas oleh pakem kelompok berikut: pembentukan mengubah bentuk lewat deformasi plastis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi prinsip kerja, peralatan, dan produk pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus prinsip kerja dari awal sampai akhir: rumusan soal, penerapan pakem die casting: siklus detik sampai menit pada prinsip kerja, peralatan, dan produk, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data prinsip kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang prinsip kerja, peralatan, dan produk dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam prinsip kerja, peralatan, dan produk. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang prinsip kerja, peralatan, dan produk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang prinsip kerja, peralatan, dan produk" sebagai bekal masuk; tanpa bekal itu, prinsip kerja, peralatan, dan produk kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal prinsip kerja, peralatan, dan produk untuk dipakai pada bab berikutnya, "Pendalaman: contoh produk (kusen aluminium, rel, baut)". Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem porositas susut dan gas adalah cacat cor utama; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil prinsip kerja, peralatan, dan produk sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Pengaturan mahkota rol (roll camber/crowning) untuk kerataan</em>, subbab ini menjadi fondasi langsung untuk <em>Pengerolan profil (shape rolling) untuk balok I, H, kanal, dan rel</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada prinsip kerja, peralatan, dan produk rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam prinsip kerja, peralatan, dan produk. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pembentukan mengubah bentuk lewat deformasi plastis, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Melewatkan tahap skin pass pada baja karbon rendah untuk panel otomotif sehingga muncul garis Stretcher strain (Lüders bands).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Pendalaman: contoh produk (kusen aluminium, rel, baut)</h2></summary>
+<summary><h2>Bab 6: Pengerolan profil (section rolling), roll forming, dan ring rolling</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengecoran, Tempa, dan Pembentukan Logam). Isi bab bergerak melalui pengertian contoh produk (kusen aluminium, rel, baut) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar contoh produk (kusen aluminium, rel, baut); Penerapan contoh produk (kusen aluminium, rel, baut) pada kasus nyata; Batas keabsahan dan kegagalan model contoh produk (kusen aluminium, rel, baut). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: contoh produk (kusen aluminium, rel, baut) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Pengerolan profil (section rolling), roll forming, dan ring rolling melalui rangkaian materi: Pengerolan profil (shape rolling) untuk balok I, H, kanal, dan rel, Roll forming dingin untuk lembaran profil panjang, Ring rolling untuk cincin bantalan dan flensa berdiameter besar, Cacat pengerolan datar: wavy edges, zipper cracks, dan alligatoring, Perbandingan roll forming vs press brake untuk profil panjang.</p>
 
   <details>
-  <summary><h3>A. Pengertian contoh produk (kusen aluminium, rel, baut) dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Pengerolan profil (shape rolling) untuk balok I, H, kanal, dan rel</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu membentuk penampang struktural berat dari bloom panas bertahap.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh produk (kusen aluminium, rel, baut) secara tepat dalam rangkaian pendalaman: contoh produk (kusen aluminium, rel, baut). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh produk (kusen aluminium dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu membentuk penampang struktural berat dari bloom panas bertahap.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian contoh produk (kusen aluminium dalam pendalaman: contoh produk (kusen aluminium, rel, baut)</li>
-    <li>Pokok baut) pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: porositas susut dan gas adalah cacat cor utama; dimensi hitung terkait: pembekuan: pendinginan cair, kristalisasi, penyusutan padat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Sasaran teknis Pengerolan profil (shape rolling) untuk balok I, H, kanal, dan rel: memastikan pembaca mampu membentuk penampang struktural berat dari bloom panas bertahap.</li><li>Fokus prosedur (3 langkah): Hindari kelebihan regangan di sayap tipis dibanding badan tebal.</li><li>Batasan pembahasan: Tidak membahas perhitungan standar profil konstruksi baja WF.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh produk (kusen aluminium, rel, baut) sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: deep drawing dan ekstrusi membentuk profil panjang. Pembaca dikenalkan pada kosakata pokoknya — contoh produk (kusen aluminium; baut) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: contoh produk (kusen aluminium, rel, baut), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Shape rolling memakai serangkaian rol beralur (pass design) untuk mengubah bloom persegi menjadi profil rumit seperti balok H atau rel kereta api secara bertahap.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh produk (kusen aluminium, rel, baut) diringkas oleh pakem kelompok berikut: riser memberi makan penyusutan; gating mengatur aliran. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh produk (kusen aluminium, rel, baut) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Rancang urutan alur rol bertahap agar tiap zona penampang menerima reduksi merata; 2. Hindari kelebihan regangan di sayap tipis dibanding badan tebal; 3. Cek kelurusan balok akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh produk (kusen aluminium dari awal sampai akhir: rumusan soal, penerapan pakem porositas susut dan gas adalah cacat cor utama pada contoh produk (kusen aluminium, rel, baut), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh produk (kusen aluminium yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh produk (kusen aluminium, rel, baut) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Bloom penampang $200\times 200\text{ mm}$ ($40.000\text{ mm}^2$) digiling menjadi profil baja seluas $5000\text{ mm}^2$. Berapa total faktor pemanjangannya? <em>Kunci singkat:</em> $40.000 / 5000 = 8{,}0$ kali panjang awal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: contoh produk (kusen aluminium, rel, baut). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar contoh produk (kusen aluminium, rel, baut)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas perhitungan standar profil konstruksi baja WF.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh produk (kusen aluminium, rel, baut) meletakkan bekal bagi seluruh rangkaian pendalaman: contoh produk (kusen aluminium, rel, baut). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar contoh produk (kusen aluminium, rel, baut)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem pengerjaan panas di atas suhu rekristalisasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh produk (kusen aluminium, rel, baut) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar contoh produk (kusen aluminium, rel, baut)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh produk (kusen aluminium, rel, baut) secara tepat dalam rangkaian pendalaman: contoh produk (kusen aluminium, rel, baut). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh produk (kusen aluminium dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pendalaman: contoh produk (kusen aluminium, rel, baut)</li>
-    <li>Pokok hubungan dasar contoh produk (kusen aluminium pada subbab ini</li>
-    <li>Pokok baut) pada subbab ini</li>
-    <li>Kerangka: riser memberi makan penyusutan; gating mengatur aliran; kerangka kerja terkait: porositas susut dan gas adalah cacat cor utama</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh produk (kusen aluminium, rel, baut) dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — riser memberi makan penyusutan; gating mengatur aliran. Unsur istilah yang menyusunnya (contoh produk (kusen aluminium; baut)) diurai lebih dulu, sebab kekeliruan pada pendalaman: contoh produk (kusen aluminium, rel, baut) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh produk (kusen aluminium, rel, baut) bertumpu pada pakem kelompok ini: die casting: siklus detik sampai menit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh produk (kusen aluminium, rel, baut) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: contoh produk (kusen aluminium, rel, baut) diambil kasus yang memuat contoh produk (kusen aluminium, lalu contoh produk (kusen aluminium, rel, baut) dikerjakan mengikuti pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh produk (kusen aluminium dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh produk (kusen aluminium, rel, baut) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: contoh produk (kusen aluminium, rel, baut) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian contoh produk (kusen aluminium, rel, baut) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan contoh produk (kusen aluminium, rel, baut) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian contoh produk (kusen aluminium, rel, baut) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, contoh produk (kusen aluminium, rel, baut) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan contoh produk (kusen aluminium, rel, baut) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan pendalaman: contoh produk (kusen aluminium, rel, baut) dengan pakem pembentukan mengubah bentuk lewat deformasi plastis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pembahasan <em>Pengerolan multi-stand (tandem mill) dan skin pass</em>, subbab ini menjadi fondasi langsung untuk <em>Roll forming dingin untuk lembaran profil panjang</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh produk (kusen aluminium, rel, baut), kekeliruan khas pembaca adalah tertukar antara contoh produk (kusen aluminium dan baut), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Merancang reduksi drastis pada satu pasang alur rol sehingga sayap balok robek atau bergelombang.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan contoh produk (kusen aluminium, rel, baut) pada kasus nyata</h3></summary>
+  <summary><h3>B. Roll forming dingin untuk lembaran profil panjang</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menekuk pita lembaran secara kontinu melalui banyak stasiun rol.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh produk (kusen aluminium, rel, baut) secara tepat dalam rangkaian pendalaman: contoh produk (kusen aluminium, rel, baut). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh produk (kusen aluminium — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu menekuk pita lembaran secara kontinu melalui banyak stasiun rol.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan contoh produk (kusen aluminium dalam pendalaman: contoh produk (kusen aluminium, rel, baut)</li>
-    <li>Pokok baut) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: pembekuan: pendinginan cair, kristalisasi, penyusutan padat; dimensi hitung terkait: riser memberi makan penyusutan; gating mengatur aliran</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Sasaran teknis Roll forming dingin untuk lembaran profil panjang: memastikan pembaca mampu menekuk pita lembaran secara kontinu melalui banyak stasiun rol.</li><li>Fokus prosedur (3 langkah): Buat bagan flower pattern penampang.</li><li>Batasan pembahasan: Tidak membahas mesin pemotong flying cutoff.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh produk (kusen aluminium, rel, baut), dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pengerjaan panas di atas suhu rekristalisasi. Istilah penyusunnya — contoh produk (kusen aluminium; baut) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: contoh produk (kusen aluminium, rel, baut). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Roll forming membengkokkan pita logam tipis (sheet) bertahap melewati 10–30 pasang rol tanpa mengurangi ketebalan secara berarti, ideal untuk atap baja ringan, talang, dan rangka C.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: die casting: siklus detik sampai menit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh produk (kusen aluminium, rel, baut).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh produk (kusen aluminium, rel, baut), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Bagi sudut tekuk akhir $90^\circ$ ke banyak tahap kecil (mis. $10$–$15^\circ$/stasiun); 2. Buat bagan flower pattern penampang; 3. Kendalikan kelurusan dan springback di stasiun akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: contoh produk (kusen aluminium, rel, baut) yang memuat contoh produk (kusen aluminium: diketahui dan ditanyakan ditulis lebih dulu, pakem deep drawing dan ekstrusi membentuk profil panjang diterapkan pada contoh produk (kusen aluminium, rel, baut) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh produk (kusen aluminium diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh produk (kusen aluminium, rel, baut), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Untuk menekuk sudut $90^\circ$ secara bertahap dengan maksimum $15^\circ$ per stasiun, berapa minimal stasiun rol yang dibutuhkan? <em>Kunci singkat:</em> $90 / 15 = 6$ stasiun.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: contoh produk (kusen aluminium, rel, baut). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar contoh produk (kusen aluminium, rel, baut)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model contoh produk (kusen aluminium, rel, baut)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas mesin pemotong flying cutoff.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar contoh produk (kusen aluminium, rel, baut)" sebagai bekal masuk; tanpa bekal itu, contoh produk (kusen aluminium, rel, baut) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model contoh produk (kusen aluminium, rel, baut)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Pengerolan profil (shape rolling) untuk balok I, H, kanal, dan rel</em>, subbab ini menjadi fondasi langsung untuk <em>Ring rolling untuk cincin bantalan dan flensa berdiameter besar</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh produk (kusen aluminium, rel, baut) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (die casting: siklus detik sampai menit); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menekuk sudut tajam $90^\circ$ dalam satu stasiun roll forming sehingga pita lembaran mengalami gelombang tepi (edge wave).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model contoh produk (kusen aluminium, rel, baut)</h3></summary>
+  <summary><h3>C. Ring rolling untuk cincin bantalan dan flensa berdiameter besar</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu mengembangkan cincin tebal menjadi cincin tipis berdiameter lebar.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh produk (kusen aluminium, rel, baut) secara tepat dalam rangkaian pendalaman: contoh produk (kusen aluminium, rel, baut). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh produk (kusen aluminium tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu mengembangkan cincin tebal menjadi cincin tipis berdiameter lebar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pendalaman: contoh produk (kusen aluminium, rel, baut)</li>
-    <li>Pokok kegagalan model contoh produk (kusen aluminium pada subbab ini</li>
-    <li>Pokok baut) pada subbab ini</li>
-    <li>Kerangka: deep drawing dan ekstrusi membentuk profil panjang; dimensi hitung terkait: pembekuan: pendinginan cair, kristalisasi, penyusutan padat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Sasaran teknis Ring rolling untuk cincin bantalan dan flensa berdiameter besar: memastikan pembaca mampu mengembangkan cincin tebal menjadi cincin tipis berdiameter lebar.</li><li>Fokus prosedur (3 langkah): Kendalikan rol aksial atas-bawah untuk menjaga tinggi cincin konstan.</li><li>Batasan pembahasan: Tidak membahas sistem pengukur diameter laser online.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh produk (kusen aluminium, rel, baut), dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: porositas susut dan gas adalah cacat cor utama. Pembaca dikenalkan pada kosakata pokoknya — contoh produk (kusen aluminium; baut) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: contoh produk (kusen aluminium, rel, baut), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Ring rolling menjepit cincin preform di antara rol utama luar dan mandrel dalam sehingga ketebalan dinding menipis sementara diameter cincin terus membesar dengan aliran butir melingkar kontinu.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: deep drawing dan ekstrusi membentuk profil panjang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh produk (kusen aluminium, rel, baut).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh produk (kusen aluminium, rel, baut), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Siapkan preform hasil upset dan piercing (dari Buku 35); 2. Kendalikan rol aksial atas-bawah untuk menjaga tinggi cincin konstan; 3. Hentikan ekspansi tepat pada diameter target.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: contoh produk (kusen aluminium, rel, baut) yang memuat contoh produk (kusen aluminium: diketahui dan ditanyakan ditulis lebih dulu, pakem riser memberi makan penyusutan; gating mengatur aliran diterapkan pada contoh produk (kusen aluminium, rel, baut) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh produk (kusen aluminium diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh produk (kusen aluminium, rel, baut), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Cincin tinggi tetap memiliki diameter dalam awal $100\text{ mm}$, luar $200\text{ mm}$ ($A=23.562\text{ mm}^2$). Setelah di-roll hingga tebal dinding $25\text{ mm}$, kira-kira berapa diameter rata-ratanya? <em>Kunci singkat:</em> $A = \pi D_m t \implies D_m = 23.562 / (\pi \times 25) \approx 300\text{ mm}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: contoh produk (kusen aluminium, rel, baut). Ruang subbab sebelumnya ("Penerapan contoh produk (kusen aluminium, rel, baut) pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan contoh produk (kusen aluminium, rel, baut)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas sistem pengukur diameter laser online.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan contoh produk (kusen aluminium, rel, baut) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, contoh produk (kusen aluminium, rel, baut) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan contoh produk (kusen aluminium, rel, baut)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan contoh produk (kusen aluminium, rel, baut)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh produk (kusen aluminium, rel, baut) secara tepat dalam rangkaian pendalaman: contoh produk (kusen aluminium, rel, baut). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh produk (kusen aluminium — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan contoh produk (kusen aluminium dalam pendalaman: contoh produk (kusen aluminium, rel, baut)</li>
-    <li>Pokok baut) pada subbab ini</li>
-    <li>Kerangka: pembekuan: pendinginan cair, kristalisasi, penyusutan padat; kerangka kerja terkait: riser memberi makan penyusutan; gating mengatur aliran</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh produk (kusen aluminium, rel, baut), dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Istilah penyusunnya — contoh produk (kusen aluminium; baut) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: contoh produk (kusen aluminium, rel, baut). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: deep drawing dan ekstrusi membentuk profil panjang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh produk (kusen aluminium, rel, baut).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh produk (kusen aluminium, rel, baut), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: contoh produk (kusen aluminium, rel, baut) yang memuat contoh produk (kusen aluminium: diketahui dan ditanyakan ditulis lebih dulu, pakem riser memberi makan penyusutan; gating mengatur aliran diterapkan pada contoh produk (kusen aluminium, rel, baut) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh produk (kusen aluminium diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh produk (kusen aluminium, rel, baut), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: contoh produk (kusen aluminium, rel, baut) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model contoh produk (kusen aluminium, rel, baut)") dan subbab berikutnya ("Sintesis sementara mengenai contoh produk (kusen aluminium, rel, baut)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model contoh produk (kusen aluminium, rel, baut)" sebagai bekal masuk; tanpa bekal itu, contoh produk (kusen aluminium, rel, baut) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai contoh produk (kusen aluminium, rel, baut)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem pengerjaan panas di atas suhu rekristalisasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Roll forming dingin untuk lembaran profil panjang</em>, subbab ini menjadi fondasi langsung untuk <em>Cacat pengerolan datar: wavy edges, zipper cracks, dan alligatoring</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh produk (kusen aluminium, rel, baut) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (deep drawing dan ekstrusi membentuk profil panjang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengabaikan peran rol aksial sehingga tepi cincin melebar membentuk bentuk tong (fish-tail).</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai contoh produk (kusen aluminium, rel, baut)</h3></summary>
+  <summary><h3>D. Cacat pengerolan datar: wavy edges, zipper cracks, dan alligatoring</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu mendiagnosis penyebab cacat bentuk akibat lendutan rol dan gesekan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh produk (kusen aluminium, rel, baut) secara tepat dalam rangkaian pendalaman: contoh produk (kusen aluminium, rel, baut). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh produk (kusen aluminium tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu mendiagnosis penyebab cacat bentuk akibat lendutan rol dan gesekan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai contoh produk (kusen aluminium dalam pendalaman: contoh produk (kusen aluminium, rel, baut)</li>
-    <li>Pokok baut) pada subbab ini</li>
-    <li>Kerangka: pembentukan mengubah bentuk lewat deformasi plastis; kerangka kerja terkait: pengerjaan panas di atas suhu rekristalisasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Sasaran teknis Cacat pengerolan datar: wavy edges, zipper cracks, dan alligatoring: memastikan pembaca mampu mendiagnosis penyebab cacat bentuk akibat lendutan rol dan gesekan.</li><li>Fokus prosedur (3 langkah): Setel pendinginan rol dan tekanan rol bending.</li><li>Batasan pembahasan: Tidak mencakup pemodelan ketidakstabilan pelat tipis.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh produk (kusen aluminium, rel, baut) sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: die casting: siklus detik sampai menit. Istilah penyusunnya — contoh produk (kusen aluminium; baut) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: contoh produk (kusen aluminium, rel, baut). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Wavy edges muncul saat tepi pelat memanjang lebih cepat dari tengah akibat lendutan rol; center buckling terjadi sebaliknya; alligatoring terjadi saat lapisan atas dan bawah terbelah akibat gesekan tak merata.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh produk (kusen aluminium, rel, baut) diringkas oleh pakem kelompok berikut: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh produk (kusen aluminium, rel, baut) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Periksa profil crown rol saat terjadi gelombang tepi atau tengah; 2. Setel pendinginan rol dan tekanan rol bending; 3. Kurangi draft per lintasan bila muncul retak tepi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh produk (kusen aluminium dari awal sampai akhir: rumusan soal, penerapan pakem pengerjaan panas di atas suhu rekristalisasi pada contoh produk (kusen aluminium, rel, baut), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh produk (kusen aluminium yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh produk (kusen aluminium, rel, baut) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Panjang gelombang tepi terukur $5\text{ mm}$ lebih panjang per meter dibanding garis tengah. Berapa persen selisih regangannya? <em>Kunci singkat:</em> $(5 / 1000)\times 100\% = 0{,}5\%$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: contoh produk (kusen aluminium, rel, baut). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan contoh produk (kusen aluminium, rel, baut)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup pemodelan ketidakstabilan pelat tipis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan contoh produk (kusen aluminium, rel, baut)" sebagai bekal masuk; tanpa bekal itu, contoh produk (kusen aluminium, rel, baut) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: contoh produk (kusen aluminium, rel, baut) untuk dipakai pada bab berikutnya, "Model teoretis untuk cold heading untuk baut dan paku". Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem riser memberi makan penyusutan; gating mengatur aliran; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh produk (kusen aluminium, rel, baut) sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Ring rolling untuk cincin bantalan dan flensa berdiameter besar</em>, subbab ini menjadi fondasi langsung untuk <em>Perbandingan roll forming vs press brake untuk profil panjang</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengencangkan tekanan rol lebih kuat saat melihat gelombang tepi yang justru memperburuk lendutan rol.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Perbandingan roll forming vs press brake untuk profil panjang</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menentukan titik impas volume produksi untuk masing-masing metode.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan titik impas volume produksi untuk masing-masing metode.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Sasaran teknis Perbandingan roll forming vs press brake untuk profil panjang: memastikan pembaca mampu menentukan titik impas volume produksi untuk masing-masing metode.</li><li>Fokus prosedur (3 langkah): Hitung biaya set rol terhadap penghematan jam tenaga kerja.</li><li>Batasan pembahasan: Tidak mencakup analisis penyusutan mesin pabrik.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Press brake murah untuk investasi awal dan fleksibel untuk berbagai ukuran pendek; roll forming menuntut set rol mahal namun menghasilkan kecepatan puluhan meter/menit untuk panjang tak terbatas.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Evaluasi panjang produk dan volume meter tahunan; 2. Hitung biaya set rol terhadap penghematan jam tenaga kerja; 3. Pilih roll forming hanya untuk volume besar stabil.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Mesin roll forming memproduksi $30\text{ m/menit}$ dibanding press brake $1\text{ m/menit}$. Untuk pesanan $30.000\text{ m}$, berapa jam kerja masing-masing? <em>Kunci singkat:</em> Roll forming $16{,}7\text{ jam}$ vs press brake $500\text{ jam}$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup analisis penyusutan mesin pabrik.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan pembahasan <em>Cacat pengerolan datar: wavy edges, zipper cracks, dan alligatoring</em>, subbab ini menjadi fondasi langsung untuk <em>Prinsip tarik (drawing) vs dorong (extrusion)</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membeli lini roll forming mahal untuk produk kustom berpanjang pendek yang sering ganti dimensi.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Model teoretis untuk cold heading untuk baut dan paku</h2></summary>
+<summary><h2>Bab 7: Penarikan kawat dan batang (wire & bar drawing)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengecoran, Tempa, dan Pembentukan Logam). Isi bab bergerak melalui mekanisme cold heading untuk baut dan paku langkah demi langkah; Salah tafsir yang lazim mengenai cold heading untuk baut dan paku; Sejarah singkat pemahaman tentang cold heading untuk baut dan paku; Teknik pengukuran yang terkait dengan cold heading untuk baut dan paku. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk cold heading untuk baut dan paku sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Penarikan kawat dan batang (wire & bar drawing) melalui rangkaian materi: Prinsip tarik (drawing) vs dorong (extrusion), Sudut die optimal dan pengendalian gesekan, Multi-die tandem drawing dan anil antara, Cacat chevron cracking (central burst) pada wire/bar drawing, Aplikasi industri kawat baja pegas, kabel listrik, dan batang presisi.</p>
 
   <details>
-  <summary><h3>A. Mekanisme cold heading untuk baut dan paku langkah demi langkah</h3></summary>
+  <summary><h3>A. Prinsip tarik (drawing) vs dorong (extrusion)</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memahami batas reduksi agar kawat tidak putus di sisi keluar die.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cold heading untuk baut dan paku secara tepat dalam rangkaian model teoretis untuk cold heading untuk baut dan paku. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cold heading untuk baut dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu memahami batas reduksi agar kawat tidak putus di sisi keluar die.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme cold heading untuk baut dalam model teoretis untuk cold heading untuk baut dan paku</li>
-    <li>Pokok paku langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: pengerjaan panas di atas suhu rekristalisasi; dimensi hitung terkait: pembentukan mengubah bentuk lewat deformasi plastis</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Sasaran teknis Prinsip tarik (drawing) vs dorong (extrusion): memastikan pembaca mampu memahami batas reduksi agar kawat tidak putus di sisi keluar die.</li><li>Fokus prosedur (3 langkah): Pastikan tegangan tarik keluar tidak melampaui tegangan luluh akhir material.</li><li>Batasan pembahasan: Tidak membahas penarikan pipa dengan floating plug.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cold heading untuk baut dan paku sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: porositas susut dan gas adalah cacat cor utama. Pembaca dikenalkan pada kosakata pokoknya — cold heading untuk baut; paku — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk cold heading untuk baut dan paku, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Drawing menarik kawat/batang melalui lubang die konis menggunakan tegangan tarik keluar; batas reduksi teoretis per lintasan tunggal tanpa gesek adalah $1 - e^{-1} \approx 63{,}2\%$, namun praktik aman $20$–$40\%$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cold heading untuk baut dan paku diringkas oleh pakem kelompok berikut: pembentukan mengubah bentuk lewat deformasi plastis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cold heading untuk baut dan paku pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Hitung rasio reduksi luas $r = (A_0 - A_f)/A_0$; 2. Pastikan tegangan tarik keluar tidak melampaui tegangan luluh akhir material; 3. Bagi reduksi besar ke beberapa stasiun die (multi-pass).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cold heading untuk baut dari awal sampai akhir: rumusan soal, penerapan pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat pada cold heading untuk baut dan paku, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cold heading untuk baut yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cold heading untuk baut dan paku dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Kawat diameter $10\text{ mm}$ ditarik menjadi $8\text{ mm}$. Berapa persen reduksi luasnya? <em>Kunci singkat:</em> $(1 - (8/10)^2)\times 100\% = 36\%$ (masih dalam batas aman).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk cold heading untuk baut dan paku. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai cold heading untuk baut dan paku") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas penarikan pipa dengan floating plug.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, cold heading untuk baut dan paku meletakkan bekal bagi seluruh rangkaian model teoretis untuk cold heading untuk baut dan paku. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai cold heading untuk baut dan paku", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem die casting: siklus detik sampai menit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cold heading untuk baut dan paku sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Perbandingan roll forming vs press brake untuk profil panjang</em>, subbab ini menjadi fondasi langsung untuk <em>Sudut die optimal dan pengendalian gesekan</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada cold heading untuk baut dan paku rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk cold heading untuk baut dan paku. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pembentukan mengubah bentuk lewat deformasi plastis, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mencoba menarik kawat baja reduksi $60\%$ dalam satu lintasan sehingga kawat langsung putus.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai cold heading untuk baut dan paku</h3></summary>
+  <summary><h3>B. Sudut die optimal dan pengendalian gesekan</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu meminimalkan gaya tarik agar umur die karbida panjang.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cold heading untuk baut dan paku secara tepat dalam rangkaian model teoretis untuk cold heading untuk baut dan paku. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cold heading untuk baut dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu meminimalkan gaya tarik agar umur die karbida panjang.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai cold heading untuk baut dalam model teoretis untuk cold heading untuk baut dan paku</li>
-    <li>Pokok paku pada subbab ini</li>
-    <li>Kerangka: pembentukan mengubah bentuk lewat deformasi plastis; kerangka kerja terkait: die casting: siklus detik sampai menit</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <ul><li>Sasaran teknis Sudut die optimal dan pengendalian gesekan: memastikan pembaca mampu meminimalkan gaya tarik agar umur die karbida panjang.</li><li>Fokus prosedur (3 langkah): Gunakan pelumas sabun kering (baja) atau emulsi oli (tembaga/Al).</li><li>Batasan pembahasan: Tidak membahas pembuatan die intan PCD.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cold heading untuk baut dan paku dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — pembentukan mengubah bentuk lewat deformasi plastis. Istilah penyusunnya — cold heading untuk baut; paku — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk cold heading untuk baut dan paku. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Sudut setengah die ($\alpha$) terlalu kecil memperbesar panjang kontak dan gesekan, sedangkan sudut terlalu besar menaikkan kerja deformasi berlebih (redundant work); sudut optimum tipikal $6^\circ$–$15^\circ$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cold heading untuk baut dan paku bertumpu pada pakem kelompok ini: deep drawing dan ekstrusi membentuk profil panjang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cold heading untuk baut dan paku dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Pilih sudut die sesuai jenis logam dan persentase reduksi; 2. Gunakan pelumas sabun kering (baja) atau emulsi oli (tembaga/Al); 3. Pantau kehausan lubang die secara berkala.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk cold heading untuk baut dan paku diambil kasus yang memuat cold heading untuk baut, lalu cold heading untuk baut dan paku dikerjakan mengikuti pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cold heading untuk baut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cold heading untuk baut dan paku harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Diameter kawat keluar melebar dari $2{,}00\text{ mm}$ ke $2{,}05\text{ mm}$ akibat aus. Berapa persen perubahan luas penampangnya? <em>Kunci singkat:</em> $((2{,}05/2{,}00)^2 - 1)\times 100\% \approx 5{,}1\%$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk cold heading untuk baut dan paku. Ruang subbab sebelumnya ("Mekanisme cold heading untuk baut dan paku langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang cold heading untuk baut dan paku") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pembuatan die intan PCD.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme cold heading untuk baut dan paku langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, cold heading untuk baut dan paku kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang cold heading untuk baut dan paku", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan model teoretis untuk cold heading untuk baut dan paku dengan pakem porositas susut dan gas adalah cacat cor utama; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pembahasan <em>Prinsip tarik (drawing) vs dorong (extrusion)</em>, subbab ini menjadi fondasi langsung untuk <em>Multi-die tandem drawing dan anil antara</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada cold heading untuk baut dan paku, kekeliruan khas pembaca adalah tertukar antara cold heading untuk baut dan paku, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menjalankan wire drawing kecepatan tinggi tanpa pelumasan pendingin sehingga die langsung macet dan panas.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang cold heading untuk baut dan paku</h3></summary>
+  <summary><h3>C. Multi-die tandem drawing dan anil antara</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memproduksi kawat halus kilometer panjang secara kontinu.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cold heading untuk baut dan paku secara tepat dalam rangkaian model teoretis untuk cold heading untuk baut dan paku. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok cold heading untuk baut tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu memproduksi kawat halus kilometer panjang secara kontinu.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang cold heading untuk baut dalam model teoretis untuk cold heading untuk baut dan paku</li>
-    <li>Pokok paku pada subbab ini</li>
-    <li>Kerangka: pengerjaan panas di atas suhu rekristalisasi; kerangka kerja terkait: deep drawing dan ekstrusi membentuk profil panjang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Sasaran teknis Multi-die tandem drawing dan anil antara: memastikan pembaca mampu memproduksi kawat halus kilometer panjang secara kontinu.</li><li>Fokus prosedur (3 langkah): Pantau peningkatan kekuatan tarik akibat pengerasan regangan.</li><li>Batasan pembahasan: Tidak mencakup sistem gulungan spul otomatis.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cold heading untuk baut dan paku dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Pembaca dikenalkan pada kosakata pokoknya — cold heading untuk baut; paku — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk cold heading untuk baut dan paku, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Kawat ditarik melewati belasan die berurutan dengan capstan penarik yang kecepatannya meningkat mengikuti pengurangan luas penampang; bila terlalu keras, dilakukan anil antara.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cold heading untuk baut dan paku bertumpu pada pakem kelompok ini: riser memberi makan penyusutan; gating mengatur aliran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cold heading untuk baut dan paku dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Sinkronkan rasio kecepatan tiap capstan terhadap luas kawat; 2. Pantau peningkatan kekuatan tarik akibat pengerasan regangan; 3. Lakukan anil untuk memulihkan keuletan bila diperlukan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk cold heading untuk baut dan paku diambil kasus yang memuat cold heading untuk baut, lalu cold heading untuk baut dan paku dikerjakan mengikuti pakem die casting: siklus detik sampai menit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cold heading untuk baut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cold heading untuk baut dan paku harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Kawat melewati reduksi $20\%$ pada $3$ die berturut-turut. Berapa total reduksi luas akhirnya? <em>Kunci singkat:</em> $(1 - 0{,}8^3)\times 100\% = 48{,}8\%$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk cold heading untuk baut dan paku. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai cold heading untuk baut dan paku") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan cold heading untuk baut dan paku") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup sistem gulungan spul otomatis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai cold heading untuk baut dan paku" sebagai bekal masuk; tanpa bekal itu, cold heading untuk baut dan paku kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan cold heading untuk baut dan paku", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan model teoretis untuk cold heading untuk baut dan paku dengan pakem pembentukan mengubah bentuk lewat deformasi plastis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan cold heading untuk baut dan paku</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cold heading untuk baut dan paku secara tepat dalam rangkaian model teoretis untuk cold heading untuk baut dan paku. Pada akhir subbab, pembaca sanggup membedakan cold heading untuk baut dari paku dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk cold heading untuk baut dan paku.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan cold heading untuk baut dalam model teoretis untuk cold heading untuk baut dan paku</li>
-    <li>Pokok paku pada subbab ini</li>
-    <li>Kerangka: die casting: siklus detik sampai menit; kerangka kerja terkait: pembentukan mengubah bentuk lewat deformasi plastis</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cold heading untuk baut dan paku, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: die casting: siklus detik sampai menit. Pembaca dikenalkan pada kosakata pokoknya — cold heading untuk baut; paku — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk cold heading untuk baut dan paku, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pembentukan mengubah bentuk lewat deformasi plastis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cold heading untuk baut dan paku.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cold heading untuk baut dan paku, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk cold heading untuk baut dan paku yang memuat cold heading untuk baut: diketahui dan ditanyakan ditulis lebih dulu, pakem riser memberi makan penyusutan; gating mengatur aliran diterapkan pada cold heading untuk baut dan paku baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cold heading untuk baut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cold heading untuk baut dan paku, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk cold heading untuk baut dan paku dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang cold heading untuk baut dan paku") dan subbab berikutnya ("Sintesis sementara mengenai cold heading untuk baut dan paku") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang cold heading untuk baut dan paku" sebagai bekal masuk; tanpa bekal itu, cold heading untuk baut dan paku kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai cold heading untuk baut dan paku", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem porositas susut dan gas adalah cacat cor utama dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Sudut die optimal dan pengendalian gesekan</em>, subbab ini menjadi fondasi langsung untuk <em>Cacat chevron cracking (central burst) pada wire/bar drawing</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada cold heading untuk baut dan paku ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pembentukan mengubah bentuk lewat deformasi plastis); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengabaikan pengerasan regangan kumulatif sehingga kawat patah di die terakhir.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai cold heading untuk baut dan paku</h3></summary>
+  <summary><h3>D. Cacat chevron cracking (central burst) pada wire/bar drawing</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu mengenali retak berbentuk panah di inti batang akibat sudut die terlalu besar.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cold heading untuk baut dan paku secara tepat dalam rangkaian model teoretis untuk cold heading untuk baut dan paku. Pada akhir subbab, pembaca sanggup membedakan cold heading untuk baut dari paku dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk cold heading untuk baut dan paku.</p>
+  <p>Pembaca mampu mengenali retak berbentuk panah di inti batang akibat sudut die terlalu besar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai cold heading untuk baut dalam model teoretis untuk cold heading untuk baut dan paku</li>
-    <li>Pokok paku pada subbab ini</li>
-    <li>Kerangka: pembentukan mengubah bentuk lewat deformasi plastis; dimensi hitung terkait: die casting: siklus detik sampai menit</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Sasaran teknis Cacat chevron cracking (central burst) pada wire/bar drawing: memastikan pembaca mampu mengenali retak berbentuk panah di inti batang akibat sudut die terlalu besar.</li><li>Fokus prosedur (3 langkah): Lakukan uji ultrasonik berkala pada batang kritis.</li><li>Batasan pembahasan: Tidak membahas pemodelan kriteria batas retak Avitzur.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cold heading untuk baut dan paku, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: deep drawing dan ekstrusi membentuk profil panjang. Istilah penyusunnya — cold heading untuk baut; paku — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk cold heading untuk baut dan paku. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kombinasi sudut die terlalu lebar dan reduksi terlalu kecil menghasilkan tegangan tarik hidrostatis di pusat sumbu hingga membentuk retak internal beruntun berbentuk huruf V (chevron).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: riser memberi makan penyusutan; gating mengatur aliran. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cold heading untuk baut dan paku.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cold heading untuk baut dan paku, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Kecilkan sudut setengah die atau perbesar reduksi per lintasan; 2. Lakukan uji ultrasonik berkala pada batang kritis; 3. Hindari reduksi ringan berulang dengan die bersudut besar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk cold heading untuk baut dan paku yang memuat cold heading untuk baut: diketahui dan ditanyakan ditulis lebih dulu, pakem die casting: siklus detik sampai menit diterapkan pada cold heading untuk baut dan paku baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cold heading untuk baut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cold heading untuk baut dan paku, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Penarikan memakai $\alpha = 20^\circ$ dengan reduksi hanya $8\%$ memicu retak inti. Apa koreksi tercepat? <em>Kunci singkat:</em> Ganti die ke sudut $8^\circ$–$12^\circ$ atau naikkan reduksi ke $20\%$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk cold heading untuk baut dan paku. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan cold heading untuk baut dan paku") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pemodelan kriteria batas retak Avitzur.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan cold heading untuk baut dan paku" sebagai bekal masuk; tanpa bekal itu, cold heading untuk baut dan paku kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk cold heading untuk baut dan paku untuk dipakai pada bab berikutnya, "Pendalaman: prinsip kerja, peralatan, dan produk". Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem pembentukan mengubah bentuk lewat deformasi plastis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Multi-die tandem drawing dan anil antara</em>, subbab ini menjadi fondasi langsung untuk <em>Aplikasi industri kawat baja pegas, kabel listrik, dan batang presisi</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memotong sampel ujung luar saja tanpa mengecek kondisi retak di pusat sumbu batang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Aplikasi industri kawat baja pegas, kabel listrik, dan batang presisi</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memilih kombinasi pengerolan panas dan drawing dingin untuk mutu tertinggi.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih kombinasi pengerolan panas dan drawing dingin untuk mutu tertinggi.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Sasaran teknis Aplikasi industri kawat baja pegas, kabel listrik, dan batang presisi: memastikan pembaca mampu memilih kombinasi pengerolan panas dan drawing dingin untuk mutu tertinggi.</li><li>Fokus prosedur (3 langkah): Pilih proses finishing tarik dingin untuk batang bebas kerak.</li><li>Batasan pembahasan: Tidak membahas proses insulasi PVC kabel listrik.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Batang baja hasil hot rolling selanjutnya diberi cold drawing ringan untuk mengoreksi kebulatan, menghaluskan permukaan, serta meningkatkan kekuatan luluh sebelum masuk mesin bubut otomatis.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Evaluasi toleransi diameter akhir (mis. h9 atau h11); 2. Pilih proses finishing tarik dingin untuk batang bebas kerak; 3. Uji kekuatan tarik dan puntir kawat sesuai aplikasi.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Kawat tembaga $8\text{ mm}$ ditarik menjadi $1\text{ mm}$. Berapa kali lipat panjang kawat meningkat? <em>Kunci singkat:</em> $(8/1)^2 = 64$ kali panjang awal.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas proses insulasi PVC kabel listrik.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan pembahasan <em>Cacat chevron cracking (central burst) pada wire/bar drawing</em>, subbab ini menjadi fondasi langsung untuk <em>Rezim pelumasan batas (boundary) vs hidrodinamik</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membeli batang baja hot-rolled kasar langsung untuk umpan collet mesin bubut Swiss presisi.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Pendalaman: prinsip kerja, peralatan, dan produk</h2></summary>
+<summary><h2>Bab 8: Pelumasan, gesekan, dan tribologi pembentukan profil</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengecoran, Tempa, dan Pembentukan Logam). Isi bab bergerak melalui besaran penentu dan hubungan dasar prinsip kerja, peralatan, dan produk; Batas keabsahan dan kegagalan model prinsip kerja, peralatan, dan produk; Salah tafsir yang lazim mengenai prinsip kerja, peralatan, dan produk; Teknik pengukuran yang terkait dengan prinsip kerja, peralatan, dan produk. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: prinsip kerja, peralatan, dan produk sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Pelumasan, gesekan, dan tribologi pembentukan profil melalui rangkaian materi: Rezim pelumasan batas (boundary) vs hidrodinamik, Pelapisan konversi fosfat-sabun pada baja dingin, Peran pendinginan emulsi pada cold rolling berkecepatan tinggi, Dampak gesekan berlebih terhadap keausan die dan cacat permukaan, Pembersihan permukaan (degreasing) pasca-pembentukan.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar prinsip kerja, peralatan, dan produk</h3></summary>
+  <summary><h3>A. Rezim pelumasan batas (boundary) vs hidrodinamik</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memahami ketebalan lapisan oli di antara logam kerja dan cetakan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip kerja, peralatan, dan produk secara tepat dalam rangkaian pendalaman: prinsip kerja, peralatan, dan produk. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai prinsip kerja — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu memahami ketebalan lapisan oli di antara logam kerja dan cetakan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pendalaman: prinsip kerja, peralatan, dan produk</li>
-    <li>Pokok hubungan dasar prinsip kerja pada subbab ini</li>
-    <li>Pokok peralatan pada subbab ini</li>
-    <li>Kerangka: deep drawing dan ekstrusi membentuk profil panjang; kerangka kerja terkait: die casting: siklus detik sampai menit</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Sasaran teknis Rezim pelumasan batas (boundary) vs hidrodinamik: memastikan pembaca mampu memahami ketebalan lapisan oli di antara logam kerja dan cetakan.</li><li>Fokus prosedur (3 langkah): Jaga kebersihan filtrasi oli dari partikel gram logam.</li><li>Batasan pembahasan: Tidak mencakup kimia aditif sulfur-fosfor penuh.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: prinsip kerja, peralatan, dan produk dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Pembaca dikenalkan pada kosakata pokoknya — prinsip kerja; peralatan; dan produk — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: prinsip kerja, peralatan, dan produk, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pada tekanan kontak ratusan MPa selama ekstrusi dan rolling, lapisan oli mudah terperas tipis hingga terjadi pelumasan batas; aditif tekanan ekstrem (EP) mencegah kontak logam-ke-logam langsung.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada prinsip kerja, peralatan, dan produk bertumpu pada pakem kelompok ini: die casting: siklus detik sampai menit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal prinsip kerja, peralatan, dan produk dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Pilih viskositas dan aditif EP sesuai tekanan kontak proses; 2. Jaga kebersihan filtrasi oli dari partikel gram logam; 3. Kendalikan suhu cairan agar film tak pecah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: prinsip kerja, peralatan, dan produk diambil kasus yang memuat prinsip kerja, lalu prinsip kerja, peralatan, dan produk dikerjakan mengikuti pakem porositas susut dan gas adalah cacat cor utama sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data prinsip kerja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga prinsip kerja, peralatan, dan produk harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Koefisien gesek turun dari $0{,}25$ (kering) ke $0{,}08$ (terlumasi). Berapa persen reduksi gaya gesek? <em>Kunci singkat:</em> $((0{,}25 - 0{,}08)/0{,}25)\times 100\% = 68\%$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: prinsip kerja, peralatan, dan produk. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model prinsip kerja, peralatan, dan produk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup kimia aditif sulfur-fosfor penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, prinsip kerja, peralatan, dan produk meletakkan bekal bagi seluruh rangkaian pendalaman: prinsip kerja, peralatan, dan produk. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model prinsip kerja, peralatan, dan produk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan pendalaman: prinsip kerja, peralatan, dan produk dengan pakem pengerjaan panas di atas suhu rekristalisasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pembahasan <em>Aplikasi industri kawat baja pegas, kabel listrik, dan batang presisi</em>, subbab ini menjadi fondasi langsung untuk <em>Pelapisan konversi fosfat-sabun pada baja dingin</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada prinsip kerja, peralatan, dan produk, kekeliruan khas pembaca adalah tertukar antara prinsip kerja dan peralatan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menggunakan oli pelumas mesin biasa untuk operasi cold forging bertekanan tinggi.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model prinsip kerja, peralatan, dan produk</h3></summary>
+  <summary><h3>B. Pelapisan konversi fosfat-sabun pada baja dingin</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menciptakan lapisan pembawa pelumas yang tidak terkelupas saat logam memanjang.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip kerja, peralatan, dan produk secara tepat dalam rangkaian pendalaman: prinsip kerja, peralatan, dan produk. Pada akhir subbab, pembaca sanggup membedakan prinsip kerja dari peralatan dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: prinsip kerja, peralatan, dan produk.</p>
+  <p>Pembaca mampu menciptakan lapisan pembawa pelumas yang tidak terkelupas saat logam memanjang.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pendalaman: prinsip kerja, peralatan, dan produk</li>
-    <li>Pokok kegagalan model prinsip kerja pada subbab ini</li>
-    <li>Pokok peralatan pada subbab ini</li>
-    <li>Kerangka: riser memberi makan penyusutan; gating mengatur aliran; dimensi hitung terkait: porositas susut dan gas adalah cacat cor utama</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Sasaran teknis Pelapisan konversi fosfat-sabun pada baja dingin: memastikan pembaca mampu menciptakan lapisan pembawa pelumas yang tidak terkelupas saat logam memanjang.</li><li>Fokus prosedur (3 langkah): Kendalikan bobot lapisan fosfat per $\text{m}^2$.</li><li>Batasan pembahasan: Tidak membahas sistem pengolahan limbah cair tangki fosfat.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti prinsip kerja, peralatan, dan produk sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: deep drawing dan ekstrusi membentuk profil panjang. Unsur istilah yang menyusunnya (prinsip kerja; peralatan; dan produk) diurai lebih dulu, sebab kekeliruan pada pendalaman: prinsip kerja, peralatan, dan produk umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pada cold extrusion dan cold heading, permukaan baja direaksikan membentuk kristal seng fosfat berpori yang mengikat erat sabun pelumas sehingga tidak sobek saat luas permukaan naik berlipat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur prinsip kerja, peralatan, dan produk diringkas oleh pakem kelompok berikut: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi prinsip kerja, peralatan, dan produk pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Lakukan pembersihan asam (pickling) sebelum pelapisan fosfat; 2. Kendalikan bobot lapisan fosfat per $\text{m}^2$; 3. Bilas dan keringkan merata sebelum masuk press.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus prinsip kerja dari awal sampai akhir: rumusan soal, penerapan pakem die casting: siklus detik sampai menit pada prinsip kerja, peralatan, dan produk, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data prinsip kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang prinsip kerja, peralatan, dan produk dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika luas permukaan benda kerja bertambah $3$ kali lipat selama ekstrusi dingin, berapa persen kenaikan luas yang harus tetap tertutup pelumas? <em>Kunci singkat:</em> $200\%$ tambahan luas baru.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: prinsip kerja, peralatan, dan produk. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar prinsip kerja, peralatan, dan produk") dan subbab berikutnya ("Salah tafsir yang lazim mengenai prinsip kerja, peralatan, dan produk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas sistem pengolahan limbah cair tangki fosfat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar prinsip kerja, peralatan, dan produk" sebagai bekal masuk; tanpa bekal itu, prinsip kerja, peralatan, dan produk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai prinsip kerja, peralatan, dan produk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem pembentukan mengubah bentuk lewat deformasi plastis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil prinsip kerja, peralatan, dan produk sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai prinsip kerja, peralatan, dan produk</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip kerja, peralatan, dan produk secara tepat dalam rangkaian pendalaman: prinsip kerja, peralatan, dan produk. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai prinsip kerja — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai prinsip kerja dalam pendalaman: prinsip kerja, peralatan, dan produk</li>
-    <li>Pokok peralatan pada subbab ini</li>
-    <li>Pokok dan produk pada subbab ini</li>
-    <li>Kerangka: pembentukan mengubah bentuk lewat deformasi plastis; dimensi hitung terkait: die casting: siklus detik sampai menit</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah prinsip kerja, peralatan, dan produk, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: porositas susut dan gas adalah cacat cor utama. Unsur istilah yang menyusunnya (prinsip kerja; peralatan; dan produk) diurai lebih dulu, sebab kekeliruan pada pendalaman: prinsip kerja, peralatan, dan produk umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks prinsip kerja, peralatan, dan produk.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada prinsip kerja, peralatan, dan produk, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: prinsip kerja, peralatan, dan produk yang memuat prinsip kerja: diketahui dan ditanyakan ditulis lebih dulu, pakem pembentukan mengubah bentuk lewat deformasi plastis diterapkan pada prinsip kerja, peralatan, dan produk baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada prinsip kerja diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada prinsip kerja, peralatan, dan produk, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: prinsip kerja, peralatan, dan produk. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model prinsip kerja, peralatan, dan produk") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan prinsip kerja, peralatan, dan produk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model prinsip kerja, peralatan, dan produk" sebagai bekal masuk; tanpa bekal itu, prinsip kerja, peralatan, dan produk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan prinsip kerja, peralatan, dan produk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem pengerjaan panas di atas suhu rekristalisasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Rezim pelumasan batas (boundary) vs hidrodinamik</em>, subbab ini menjadi fondasi langsung untuk <em>Peran pendinginan emulsi pada cold rolling berkecepatan tinggi</em>. <em>Sumber:</em> Altan, T., Ngaile, G., &amp; Shen, G. (Eds.). (2005). <em>Cold and Hot Forging: Fundamentals and Applications</em>. ASM International.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada prinsip kerja, peralatan, dan produk ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pembekuan: pendinginan cair, kristalisasi, penyusutan padat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Melompati tahap pickling sehingga lapisan fosfat gagal menempel dan die cepat tergores.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan prinsip kerja, peralatan, dan produk</h3></summary>
+  <summary><h3>C. Peran pendinginan emulsi pada cold rolling berkecepatan tinggi</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu membuang panas gesek dan menjaga stabilitas termal profil rol.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip kerja, peralatan, dan produk secara tepat dalam rangkaian pendalaman: prinsip kerja, peralatan, dan produk. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai prinsip kerja — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu membuang panas gesek dan menjaga stabilitas termal profil rol.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan prinsip kerja dalam pendalaman: prinsip kerja, peralatan, dan produk</li>
-    <li>Pokok peralatan pada subbab ini</li>
-    <li>Pokok dan produk pada subbab ini</li>
-    <li>Kerangka: die casting: siklus detik sampai menit; kerangka kerja terkait: riser memberi makan penyusutan; gating mengatur aliran</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Sasaran teknis Peran pendinginan emulsi pada cold rolling berkecepatan tinggi: memastikan pembaca mampu membuang panas gesek dan menjaga stabilitas termal profil rol.</li><li>Fokus prosedur (3 langkah): Jaga suhu semprotan dan arah nosel pendingin melintang lebar rol.</li><li>Batasan pembahasan: Tidak membahas kontrol bakteri emulsi air pabrik.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah prinsip kerja, peralatan, dan produk, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Unsur istilah yang menyusunnya (prinsip kerja; peralatan; dan produk) diurai lebih dulu, sebab kekeliruan pada pendalaman: prinsip kerja, peralatan, dan produk umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pada cold rolling, sebagian besar kerja deformasi berubah menjadi panas; emulsi minyak-air berfungsi ganda sebagai pelumas sekaligus pendingin cepat agar suhu rol tak merusak kerataan pelat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: die casting: siklus detik sampai menit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks prinsip kerja, peralatan, dan produk.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada prinsip kerja, peralatan, dan produk, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Pantau konsentrasi emulsi (tipikal $2$–$5\%$) tiap shift; 2. Jaga suhu semprotan dan arah nosel pendingin melintang lebar rol; 3. Saring endapan oksida halus secara kontinu.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: prinsip kerja, peralatan, dan produk yang memuat prinsip kerja: diketahui dan ditanyakan ditulis lebih dulu, pakem pembentukan mengubah bentuk lewat deformasi plastis diterapkan pada prinsip kerja, peralatan, dan produk baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada prinsip kerja diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada prinsip kerja, peralatan, dan produk, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Emulsi sebanyak $10.000\text{ L}$ bersirkulasi pada kadar minyak $4\%$. Berapa volume minyak murni di dalam tangki? <em>Kunci singkat:</em> $10.000 \times 0{,}04 = 400\text{ L}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: prinsip kerja, peralatan, dan produk. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai prinsip kerja, peralatan, dan produk") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam prinsip kerja, peralatan, dan produk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas kontrol bakteri emulsi air pabrik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai prinsip kerja, peralatan, dan produk" sebagai bekal masuk; tanpa bekal itu, prinsip kerja, peralatan, dan produk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam prinsip kerja, peralatan, dan produk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem deep drawing dan ekstrusi membentuk profil panjang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Pelapisan konversi fosfat-sabun pada baja dingin</em>, subbab ini menjadi fondasi langsung untuk <em>Dampak gesekan berlebih terhadap keausan die dan cacat permukaan</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada prinsip kerja, peralatan, dan produk ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (die casting: siklus detik sampai menit); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Membiarkan kadar emulsi turun hingga $0{,}5\%$ sehingga permukaan pelat tergores (heat streaks).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam prinsip kerja, peralatan, dan produk</h3></summary>
+  <summary><h3>D. Dampak gesekan berlebih terhadap keausan die dan cacat permukaan</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu mengenali gejala galling, gores memanjang, dan naiknya tonase.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip kerja, peralatan, dan produk secara tepat dalam rangkaian pendalaman: prinsip kerja, peralatan, dan produk. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok prinsip kerja tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu mengenali gejala galling, gores memanjang, dan naiknya tonase.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam prinsip kerja dalam pendalaman: prinsip kerja, peralatan, dan produk</li>
-    <li>Pokok peralatan pada subbab ini</li>
-    <li>Pokok dan produk pada subbab ini</li>
-    <li>Kerangka: pembekuan: pendinginan cair, kristalisasi, penyusutan padat; kerangka kerja terkait: riser memberi makan penyusutan; gating mengatur aliran</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Sasaran teknis Dampak gesekan berlebih terhadap keausan die dan cacat permukaan: memastikan pembaca mampu mengenali gejala galling, gores memanjang, dan naiknya tonase.</li><li>Fokus prosedur (3 langkah): Hentikan lini segera saat muncul garis gores tipis.</li><li>Batasan pembahasan: Tidak mencakup analisis kekasaran permukaan 3D profilometer.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah prinsip kerja, peralatan, dan produk, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: deep drawing dan ekstrusi membentuk profil panjang. Pembaca dikenalkan pada kosakata pokoknya — prinsip kerja; peralatan; dan produk — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: prinsip kerja, peralatan, dan produk, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Begitu lapisan pelumas gagal, partikel logam kerja menempel keras pada permukaan die (galling) dan langsung menggores seluruh profil atau lembaran berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pengerjaan panas di atas suhu rekristalisasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks prinsip kerja, peralatan, dan produk.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada prinsip kerja, peralatan, dan produk, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Pantau grafik arus motor atau gaya press untuk mendeteksi lonjakan gesek; 2. Hentikan lini segera saat muncul garis gores tipis; 3. Poles hilang bekas logam menempel sebelum melanjutkan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: prinsip kerja, peralatan, dan produk yang memuat prinsip kerja: diketahui dan ditanyakan ditulis lebih dulu, pakem die casting: siklus detik sampai menit diterapkan pada prinsip kerja, peralatan, dan produk baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada prinsip kerja diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada prinsip kerja, peralatan, dan produk, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Arus motor rolling naik dari $400\text{ A}$ ke $480\text{ A}$ pada tebal sama. Berapa persen lonjakan bebannya? <em>Kunci singkat:</em> $((480 - 400)/400)\times 100\% = 20\%$ (indikasi pelumasan memburuk).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: prinsip kerja, peralatan, dan produk dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan prinsip kerja, peralatan, dan produk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup analisis kekasaran permukaan 3D profilometer.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan prinsip kerja, peralatan, dan produk" sebagai bekal masuk; tanpa bekal itu, prinsip kerja, peralatan, dan produk kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: prinsip kerja, peralatan, dan produk untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada rolling sheet dan section". Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem porositas susut dan gas adalah cacat cor utama dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Peran pendinginan emulsi pada cold rolling berkecepatan tinggi</em>, subbab ini menjadi fondasi langsung untuk <em>Pembersihan permukaan (degreasing) pasca-pembentukan</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Terus memproduksi ratusan meter pelat saat sudah muncul satu garis gores akibat galling die.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Pembersihan permukaan (degreasing) pasca-pembentukan</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menyiapkan profil bersih siap cat, anodisasi, atau pengelasan.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyiapkan profil bersih siap cat, anodisasi, atau pengelasan.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Sasaran teknis Pembersihan permukaan (degreasing) pasca-pembentukan: memastikan pembaca mampu menyiapkan profil bersih siap cat, anodisasi, atau pengelasan.</li><li>Fokus prosedur (3 langkah): Gunakan bilas air bebas mineral sebelum pengeringan.</li><li>Batasan pembahasan: Tidak membahas desain tangki pencucian ultrasonik industri.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sisa pelumas oli atau sabun pasca-pengerolan dingin harus dibersihkan bersih sebelum proses pelapisan cat atau perlakuan panas agar tidak meninggalkan noda karbon atau gelembung.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pilih cairan pembersih sesuai jenis pelumas dan logam; 2. Gunakan bilas air bebas mineral sebelum pengeringan; 3. Uji kebersihan memakai metode water-break.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dari $100$ sampel pelat uji cat, $5$ mengalami pengelupasan akibat residu oli. Berapa tingkat kegagalan adhesinya? <em>Kunci singkat:</em> $(5 / 100)\times 100\% = 5{,}0\%$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas desain tangki pencucian ultrasonik industri.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan pembahasan <em>Dampak gesekan berlebih terhadap keausan die dan cacat permukaan</em>, subbab ini menjadi fondasi langsung untuk <em>Hubungan pengerasan regangan (cold work %) dengan kekuatan luluh</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Langsung mengelas atau mengecat profil cold-rolled tanpa membersihkan lapisan pelumas anti-karat.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Besaran dan hubungan kunci pada rolling sheet dan section</h2></summary>
+<summary><h2>Bab 9: Pengendalian sifat mekanik, tekstur, dan anil</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengecoran, Tempa, dan Pembentukan Logam). Isi bab bergerak melalui besaran penentu dan hubungan dasar rolling sheet dan section; Penerapan rolling sheet dan section pada kasus nyata; Salah tafsir yang lazim mengenai rolling sheet dan section; Sejarah singkat pemahaman tentang rolling sheet dan section. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada rolling sheet dan section sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Pengendalian sifat mekanik, tekstur, dan anil melalui rangkaian materi: Hubungan pengerasan regangan (cold work %) dengan kekuatan luluh, Proses anil rekristalisasi untuk memulihkan keuletan, Anisotropi dan arah butir memanjang pada pelat rol, Tegangan sisa (residual stress) pada profil dan batang dingin, Penuaan buatan T5 dan T6 pada profil aluminium ekstrusi.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar rolling sheet dan section</h3></summary>
+  <summary><h3>A. Hubungan pengerasan regangan (cold work %) dengan kekuatan luluh</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memperkirakan kenaikan kekuatan dan penurunan keuletan akibat proses dingin.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rolling sheet dan section secara tepat dalam rangkaian besaran dan hubungan kunci pada rolling sheet dan section. Pada akhir subbab, pembaca sanggup membedakan rolling sheet dari section dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada rolling sheet dan section.</p>
+  <p>Pembaca mampu memperkirakan kenaikan kekuatan dan penurunan keuletan akibat proses dingin.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam besaran dan hubungan kunci pada rolling sheet dan section</li>
-    <li>Pokok hubungan dasar rolling sheet pada subbab ini</li>
-    <li>Pokok section pada subbab ini</li>
-    <li>Kerangka: porositas susut dan gas adalah cacat cor utama; dimensi hitung terkait: die casting: siklus detik sampai menit</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Sasaran teknis Hubungan pengerasan regangan (cold work %) dengan kekuatan luluh: memastikan pembaca mampu memperkirakan kenaikan kekuatan dan penurunan keuletan akibat proses dingin.</li><li>Fokus prosedur (3 langkah): Baca kurva sifat mekanik paduan terhadap $\%CW$.</li><li>Batasan pembahasan: Tidak membahas mekanisme dislokasi tingkat atomik.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah rolling sheet dan section, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: porositas susut dan gas adalah cacat cor utama. Unsur istilah yang menyusunnya (rolling sheet; section) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada rolling sheet dan section umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Semakin besar persen pekerjaan dingin ($\%CW = \frac{A_0 - A_f}{A_0}\times 100\%$), semakin tinggi kerapatan dislokasi yang menaikkan kekuatan luluh dan tarik namun memangkas keuletan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: deep drawing dan ekstrusi membentuk profil panjang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks rolling sheet dan section.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada rolling sheet dan section, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Hitung $\%CW$ dari pengurangan luas penampang; 2. Baca kurva sifat mekanik paduan terhadap $\%CW$; 3. Hentikan reduksi sebelum keuletan turun di bawah syarat pembentukan lanjut.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada rolling sheet dan section yang memuat rolling sheet: diketahui dan ditanyakan ditulis lebih dulu, pakem pengerjaan panas di atas suhu rekristalisasi diterapkan pada rolling sheet dan section baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada rolling sheet diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada rolling sheet dan section, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Lembaran tebal $4{,}0\text{ mm}$ digiling dingin ke $2{,}8\text{ mm}$ (lebar konstan). Berapa $\%CW$? <em>Kunci singkat:</em> $((4{,}0 - 2{,}8)/4{,}0)\times 100\% = 30\%$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada rolling sheet dan section dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan rolling sheet dan section pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas mekanisme dislokasi tingkat atomik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, rolling sheet dan section meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada rolling sheet dan section. Ke depan, hasilnya diteruskan ke "Penerapan rolling sheet dan section pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem riser memberi makan penyusutan; gating mengatur aliran dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Pembersihan permukaan (degreasing) pasca-pembentukan</em>, subbab ini menjadi fondasi langsung untuk <em>Proses anil rekristalisasi untuk memulihkan keuletan</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada rolling sheet dan section ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (deep drawing dan ekstrusi membentuk profil panjang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengekstrusi dingin terlalu berat tanpa anil sehingga komponen patah getas saat dibengkokkan.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Penerapan rolling sheet dan section pada kasus nyata</h3></summary>
+  <summary><h3>B. Proses anil rekristalisasi untuk memulihkan keuletan</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menghitung suhu dan waktu anil agar butir baru terbentuk halus.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rolling sheet dan section secara tepat dalam rangkaian besaran dan hubungan kunci pada rolling sheet dan section. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil rolling sheet dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu menghitung suhu dan waktu anil agar butir baru terbentuk halus.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan rolling sheet dalam besaran dan hubungan kunci pada rolling sheet dan section</li>
-    <li>Pokok section pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: pengerjaan panas di atas suhu rekristalisasi; kerangka kerja terkait: die casting: siklus detik sampai menit</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Sasaran teknis Proses anil rekristalisasi untuk memulihkan keuletan: memastikan pembaca mampu menghitung suhu dan waktu anil agar butir baru terbentuk halus.</li><li>Fokus prosedur (3 langkah): Tahan cukup lama untuk rekristalisasi penuh tanpa pertumbuhan butir kasar.</li><li>Batasan pembahasan: Tidak mencakup detail konstruksi tungku bright annealing.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: rolling sheet dan section dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — porositas susut dan gas adalah cacat cor utama. Istilah penyusunnya — rolling sheet; section — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada rolling sheet dan section. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Anil dilakukan di atas suhu rekristalisasi (sekitar $0{,}4$–$0{,}5 T_m$ pada logam dingin yang terdeformasi berat) guna menghapus pengerasan regangan dan mengembalikan keuletan penuh.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada rolling sheet dan section bertumpu pada pakem kelompok ini: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal rolling sheet dan section dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Pilih suhu anil berdasarkan paduan dan persen cold work sebelumnya; 2. Tahan cukup lama untuk rekristalisasi penuh tanpa pertumbuhan butir kasar; 3. Gunakan atmosfer inert agar permukaan tetap mengilap (bright annealing).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada rolling sheet dan section diambil kasus yang memuat rolling sheet, lalu rolling sheet dan section dikerjakan mengikuti pakem riser memberi makan penyusutan; gating mengatur aliran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data rolling sheet dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga rolling sheet dan section harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Tembaga ($T_m = 1358\text{ K}$) terdeformasi berat mengalami rekristalisasi di sekitar $0{,}4 T_m$. Berapa suhu perkiraannya? <em>Kunci singkat:</em> $0{,}4 \times 1358 \approx 543\text{ K} \approx 270^\circ\text{C}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada rolling sheet dan section. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar rolling sheet dan section") dan subbab berikutnya ("Salah tafsir yang lazim mengenai rolling sheet dan section") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup detail konstruksi tungku bright annealing.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar rolling sheet dan section" sebagai bekal masuk; tanpa bekal itu, rolling sheet dan section kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai rolling sheet dan section", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada rolling sheet dan section dengan pakem pembentukan mengubah bentuk lewat deformasi plastis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pembahasan <em>Hubungan pengerasan regangan (cold work %) dengan kekuatan luluh</em>, subbab ini menjadi fondasi langsung untuk <em>Anisotropi dan arah butir memanjang pada pelat rol</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada rolling sheet dan section, kekeliruan khas pembaca adalah tertukar antara rolling sheet dan section, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melakukan anil pada baja terdeformasi sangat ringan ($<5\%$) sehingga butir justru tumbuh sangat kasar.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai rolling sheet dan section</h3></summary>
+  <summary><h3>C. Anisotropi dan arah butir memanjang pada pelat rol</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memahami perbedaan sifat tarik dan tekuk searah vs melintang arah rol.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rolling sheet dan section secara tepat dalam rangkaian besaran dan hubungan kunci pada rolling sheet dan section. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai rolling sheet — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu memahami perbedaan sifat tarik dan tekuk searah vs melintang arah rol.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai rolling sheet dalam besaran dan hubungan kunci pada rolling sheet dan section</li>
-    <li>Pokok section pada subbab ini</li>
-    <li>Kerangka: porositas susut dan gas adalah cacat cor utama; kerangka kerja terkait: die casting: siklus detik sampai menit</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Sasaran teknis Anisotropi dan arah butir memanjang pada pelat rol: memastikan pembaca mampu memahami perbedaan sifat tarik dan tekuk searah vs melintang arah rol.</li><li>Fokus prosedur (3 langkah): Orientasikan garis tekuk utama tegak lurus terhadap RD bila radius tekuk sangat tajam.</li><li>Batasan pembahasan: Pembahasan nilai $r$-value mendalam dilanjutkan di Buku 37.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti rolling sheet dan section sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: porositas susut dan gas adalah cacat cor utama. Unsur istilah yang menyusunnya (rolling sheet; section) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada rolling sheet dan section umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pengerolan memanjangkan butir dan tekstur kristal searah arah giling (rolling direction); akibatnya, pelat lebih tahan ditekuk melintang arah giling dibanding sejajar arah giling.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur rolling sheet dan section diringkas oleh pakem kelompok berikut: pembentukan mengubah bentuk lewat deformasi plastis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi rolling sheet dan section pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Tandai arah pengerolan (RD) pada lembar gambar potong; 2. Orientasikan garis tekuk utama tegak lurus terhadap RD bila radius tekuk sangat tajam; 3. Uji nilai $r$-value (Lankford) untuk deep drawing.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus rolling sheet dari awal sampai akhir: rumusan soal, penerapan pakem pengerjaan panas di atas suhu rekristalisasi pada rolling sheet dan section, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data rolling sheet yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang rolling sheet dan section dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pelat gagal retak saat ditekuk sejajar arah rol pada radius $1t$, namun mulus saat ditekuk tegak lurus arah rol. Mengapa? <em>Kunci singkat:</em> Karena keuletan melintang lebih rendah akibat inklusi dan butir memanjang sejajar RD.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada rolling sheet dan section. Ruang subbab sebelumnya ("Penerapan rolling sheet dan section pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang rolling sheet dan section") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan nilai $r$-value mendalam dilanjutkan di Buku 37.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan rolling sheet dan section pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, rolling sheet dan section kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang rolling sheet dan section", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem riser memberi makan penyusutan; gating mengatur aliran; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil rolling sheet dan section sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Proses anil rekristalisasi untuk memulihkan keuletan</em>, subbab ini menjadi fondasi langsung untuk <em>Tegangan sisa (residual stress) pada profil dan batang dingin</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada rolling sheet dan section rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada rolling sheet dan section. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pembentukan mengubah bentuk lewat deformasi plastis, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memotong komponen tekuk tajam secara acak tanpa memperhatikan arah serat pengerolan koil.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang rolling sheet dan section</h3></summary>
+  <summary><h3>D. Tegangan sisa (residual stress) pada profil dan batang dingin</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu mencegah pelengkungan mendadak saat profil dingin dibubut atau dibelah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rolling sheet dan section secara tepat dalam rangkaian besaran dan hubungan kunci pada rolling sheet dan section. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil rolling sheet dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu mencegah pelengkungan mendadak saat profil dingin dibubut atau dibelah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang rolling sheet dalam besaran dan hubungan kunci pada rolling sheet dan section</li>
-    <li>Pokok section pada subbab ini</li>
-    <li>Kerangka: porositas susut dan gas adalah cacat cor utama; dimensi hitung terkait: pembekuan: pendinginan cair, kristalisasi, penyusutan padat</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Sasaran teknis Tegangan sisa (residual stress) pada profil dan batang dingin: memastikan pembaca mampu mencegah pelengkungan mendadak saat profil dingin dibubut atau dibelah.</li><li>Fokus prosedur (3 langkah): Gunakan pelurus rol (roller leveler) untuk menyeimbangkan tegangan.</li><li>Batasan pembahasan: Tidak membahas pengukuran tegangan sisa neutron diffraction.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti rolling sheet dan section sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: riser memberi makan penyusutan; gating mengatur aliran. Unsur istilah yang menyusunnya (rolling sheet; section) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada rolling sheet dan section umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Deformasi tak merata antara permukaan dan inti pada drawing atau rolling dingin meninggalkan tegangan sisa internal yang membuat benda kerja melenting saat salah satu sisi dipotong.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur rolling sheet dan section diringkas oleh pakem kelompok berikut: die casting: siklus detik sampai menit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi rolling sheet dan section pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Lakukan pemanasan penghilang tegangan (stress relief annealing) suhu rendah bila diperlukan; 2. Gunakan pelurus rol (roller leveler) untuk menyeimbangkan tegangan; 3. Potong material simetris saat pemesinan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus rolling sheet dari awal sampai akhir: rumusan soal, penerapan pakem pengerjaan panas di atas suhu rekristalisasi pada rolling sheet dan section, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data rolling sheet yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang rolling sheet dan section dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Stress relief baja dilakukan di $550^\circ\text{C}$ untuk menghilangkan tegangan tanpa menurunkan kekuatan secara drastis. Berapa margin di bawah suhu kritis $727^\circ\text{C}$? <em>Kunci singkat:</em> $177^\circ\text{C}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada rolling sheet dan section. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai rolling sheet dan section") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam rolling sheet dan section") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pengukuran tegangan sisa neutron diffraction.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai rolling sheet dan section" sebagai bekal masuk; tanpa bekal itu, rolling sheet dan section kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam rolling sheet dan section", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem pembentukan mengubah bentuk lewat deformasi plastis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil rolling sheet dan section sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Anisotropi dan arah butir memanjang pada pelat rol</em>, subbab ini menjadi fondasi langsung untuk <em>Penuaan buatan T5 dan T6 pada profil aluminium ekstrusi</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Langsung membubut satu sisi batang cold-drawn panjang tanpa mengantisipasi kelengkungan akibat tegangan sisa.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam rolling sheet dan section</h3></summary>
+  <summary><h3>E. Penuaan buatan T5 dan T6 pada profil aluminium ekstrusi</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu meningkatkan kekuatan profil struktural aluminium secara drastis.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rolling sheet dan section secara tepat dalam rangkaian besaran dan hubungan kunci pada rolling sheet dan section. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil rolling sheet dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu meningkatkan kekuatan profil struktural aluminium secara drastis.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam rolling sheet dalam besaran dan hubungan kunci pada rolling sheet dan section</li>
-    <li>Pokok section pada subbab ini</li>
-    <li>Kerangka: pembekuan: pendinginan cair, kristalisasi, penyusutan padat; dimensi hitung terkait: pembentukan mengubah bentuk lewat deformasi plastis</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Sasaran teknis Penuaan buatan T5 dan T6 pada profil aluminium ekstrusi: memastikan pembaca mampu meningkatkan kekuatan profil struktural aluminium secara drastis.</li><li>Fokus prosedur (3 langkah): Masukkan profil ke oven aging dengan suhu merata.</li><li>Batasan pembahasan: Tidak membahas kurva presipitasi mikroskop elektron TEM.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: rolling sheet dan section dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — porositas susut dan gas adalah cacat cor utama. Pembaca dikenalkan pada kosakata pokoknya — rolling sheet; section — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada rolling sheet dan section, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Profil Al 6061/6063 mencapai kekuatan puncak melalui pemanasan penuaan buatan di oven ($175$–$200^\circ\text{C}$ selama beberapa jam) untuk mengendapkan presipitat $\text{Mg}_2\text{Si}$ halus.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada rolling sheet dan section bertumpu pada pakem kelompok ini: deep drawing dan ekstrusi membentuk profil panjang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal rolling sheet dan section dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Pastikan quench awal setelah die berjalan cukup cepat; 2. Masukkan profil ke oven aging dengan suhu merata; 3. Uji kekerasan Webster atau tarik pada tiap batch oven.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada rolling sheet dan section diambil kasus yang memuat rolling sheet, lalu rolling sheet dan section dikerjakan mengikuti pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data rolling sheet dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga rolling sheet dan section harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Kekuatan luluh Al 6063 naik dari $90\text{ MPa}$ (T1) ke $215\text{ MPa}$ (T6). Berapa persen kenaikannya? <em>Kunci singkat:</em> $((215 - 90)/90)\times 100\% \approx 138{,}9\%$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada rolling sheet dan section dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang rolling sheet dan section") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas kurva presipitasi mikroskop elektron TEM.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang rolling sheet dan section" sebagai bekal masuk; tanpa bekal itu, rolling sheet dan section kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada rolling sheet dan section untuk dipakai pada bab berikutnya, "Ring rolling". Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada rolling sheet dan section dengan pakem die casting: siklus detik sampai menit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pembahasan <em>Tegangan sisa (residual stress) pada profil dan batang dingin</em>, subbab ini menjadi fondasi langsung untuk <em>Standar toleransi profil ekstrusi (EN 755 / ASTM B221)</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melebihi waktu tahan oven aging (over-aging) sehingga kekerasan profil justru turun.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Ring rolling</h2></summary>
+<summary><h2>Bab 10: Toleransi dimensi, inspeksi, dan kontrol mutu</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengecoran, Tempa, dan Pembentukan Logam). Isi bab bergerak melalui pengertian ring rolling dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar ring rolling; Salah tafsir yang lazim mengenai ring rolling; Pertanyaan terbuka terkait ring rolling. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan ring rolling sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Toleransi dimensi, inspeksi, dan kontrol mutu melalui rangkaian materi: Standar toleransi profil ekstrusi (EN 755 / ASTM B221), Pengukuran ketebalan kontinu dan profil koil hasil rolling, Inspeksi permukaan otomatis (kamera optik & eddy current), Pengujian mekanik dan uji kembang pipa (flaring/flattening), Penanganan komplain dimensi dan keterlacakan batch koil/billet.</p>
 
   <details>
-  <summary><h3>A. Pengertian ring rolling dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Standar toleransi profil ekstrusi (EN 755 / ASTM B221)</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu membaca batas ketebalan dinding, kelurusan, dan puntiran profil.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ring rolling secara tepat dalam rangkaian ring rolling. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ring rolling tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu membaca batas ketebalan dinding, kelurusan, dan puntiran profil.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian ring rolling dalam ring rolling</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: pengerjaan panas di atas suhu rekristalisasi; kerangka kerja terkait: riser memberi makan penyusutan; gating mengatur aliran</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Sasaran teknis Standar toleransi profil ekstrusi (EN 755 / ASTM B221): memastikan pembaca mampu membaca batas ketebalan dinding, kelurusan, dan puntiran profil.</li><li>Fokus prosedur (3 langkah): Ukur celah twist di meja datar kalibrasi.</li><li>Batasan pembahasan: Tidak menyalin penuh tabel standar EN 755.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ring rolling sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Unsur istilah yang menyusunnya (ring rolling) diurai lebih dulu, sebab kekeliruan pada ring rolling umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Profil ekstrusi aluminium diatur oleh standar ketat menyangkut toleransi tebal dinding, sudut, kelengkungan (bow), dan puntiran (twist) per meter panjang.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ring rolling diringkas oleh pakem kelompok berikut: deep drawing dan ekstrusi membentuk profil panjang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ring rolling pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Periksa dimensi dengan jangka sorong, mikrometer, dan profil proyektor; 2. Ukur celah twist di meja datar kalibrasi; 3. Gunakan standar EN 755/ASTM B221 saat negosiasi mutu.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ring rolling dari awal sampai akhir: rumusan soal, penerapan pakem die casting: siklus detik sampai menit pada ring rolling, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ring rolling yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ring rolling dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Toleransi twist diizinkan $1^\circ$ per meter; pada profil panjang $4\text{ m}$ terukur total $3{,}2^\circ$. Apakah masih lulus? <em>Kunci singkat:</em> Ya, karena batas total $4 \times 1^\circ = 4{,}0^\circ$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini ring rolling dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar ring rolling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menyalin penuh tabel standar EN 755.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ring rolling meletakkan bekal bagi seluruh rangkaian ring rolling. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar ring rolling", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem pengerjaan panas di atas suhu rekristalisasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ring rolling sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar ring rolling</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ring rolling secara tepat dalam rangkaian ring rolling. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ring rolling — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam ring rolling</li>
-    <li>Pokok hubungan dasar ring rolling pada subbab ini</li>
-    <li>Kerangka: porositas susut dan gas adalah cacat cor utama; kerangka kerja terkait: die casting: siklus detik sampai menit</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ring rolling, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: deep drawing dan ekstrusi membentuk profil panjang. Unsur istilah yang menyusunnya (ring rolling) diurai lebih dulu, sebab kekeliruan pada ring rolling umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pengerjaan panas di atas suhu rekristalisasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ring rolling.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ring rolling, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ring rolling yang memuat ring rolling: diketahui dan ditanyakan ditulis lebih dulu, pakem porositas susut dan gas adalah cacat cor utama diterapkan pada ring rolling baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ring rolling diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ring rolling, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini ring rolling dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian ring rolling dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai ring rolling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian ring rolling dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, ring rolling kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai ring rolling", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Penuaan buatan T5 dan T6 pada profil aluminium ekstrusi</em>, subbab ini menjadi fondasi langsung untuk <em>Pengukuran ketebalan kontinu dan profil koil hasil rolling</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada ring rolling ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pengerjaan panas di atas suhu rekristalisasi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengukur puntiran profil tipis di udara tanpa meletakkannya di atas meja referensi datar.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai ring rolling</h3></summary>
+  <summary><h3>B. Pengukuran ketebalan kontinu dan profil koil hasil rolling</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menggunakan sensor laser atau sinar-X untuk mengendalikan tebal real-time.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ring rolling secara tepat dalam rangkaian ring rolling. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ring rolling dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu menggunakan sensor laser atau sinar-X untuk mengendalikan tebal real-time.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai ring rolling dalam ring rolling</li>
-    <li>Kerangka: deep drawing dan ekstrusi membentuk profil panjang; dimensi hitung terkait: pembekuan: pendinginan cair, kristalisasi, penyusutan padat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Sasaran teknis Pengukuran ketebalan kontinu dan profil koil hasil rolling: memastikan pembaca mampu menggunakan sensor laser atau sinar-X untuk mengendalikan tebal real-time.</li><li>Fokus prosedur (3 langkah): Pantau grafik variasi ketebalan sepanjang koil.</li><li>Batasan pembahasan: Tidak membahas arsitektur loop kontrol PID AGC.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ring rolling sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Unsur istilah yang menyusunnya (ring rolling) diurai lebih dulu, sebab kekeliruan pada ring rolling umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pada rolling mill berkecepatan tinggi, pengukuran manual tidak mungkin dilakukan; sensor ketebalan online langsung memberi umpan balik ke sistem pengatur celah rol otomatis (AGC).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ring rolling diringkas oleh pakem kelompok berikut: pembentukan mengubah bentuk lewat deformasi plastis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ring rolling pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Kalibrasi sensor tebal sesuai jenis logam dan lebar koil; 2. Pantau grafik variasi ketebalan sepanjang koil; 3. Tandai segmen ujung luar toleransi untuk dipotong.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ring rolling dari awal sampai akhir: rumusan soal, penerapan pakem die casting: siklus detik sampai menit pada ring rolling, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ring rolling yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ring rolling dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Target tebal lembaran $1{,}00 \pm 0{,}03\text{ mm}$; variasi terukur sepanjang koil adalah $0{,}98$–$1{,}02\text{ mm}$. Apakah seluruhnya lulus? <em>Kunci singkat:</em> Ya, berada di dalam rentang $0{,}97$–$1{,}03\text{ mm}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini ring rolling dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar ring rolling") dan subbab berikutnya ("Pertanyaan terbuka terkait ring rolling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas arsitektur loop kontrol PID AGC.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar ring rolling" sebagai bekal masuk; tanpa bekal itu, ring rolling kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait ring rolling", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem deep drawing dan ekstrusi membentuk profil panjang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ring rolling sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Standar toleransi profil ekstrusi (EN 755 / ASTM B221)</em>, subbab ini menjadi fondasi langsung untuk <em>Inspeksi permukaan otomatis (kamera optik & eddy current)</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada ring rolling rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam ring rolling. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pembentukan mengubah bentuk lewat deformasi plastis, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Hanya mengukur tebal di bagian tepi koil yang mudah dijangkau tanpa memantau bagian tengah.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait ring rolling</h3></summary>
+  <summary><h3>C. Inspeksi permukaan otomatis (kamera optik & eddy current)</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu mendeteksi cacat gores, lepuh, atau retak halus pada kecepatan tinggi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ring rolling secara tepat dalam rangkaian ring rolling. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ring rolling tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu mendeteksi cacat gores, lepuh, atau retak halus pada kecepatan tinggi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait ring rolling dalam ring rolling</li>
-    <li>Kerangka: porositas susut dan gas adalah cacat cor utama; kerangka kerja terkait: die casting: siklus detik sampai menit</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Sasaran teknis Inspeksi permukaan otomatis (kamera optik & eddy current): memastikan pembaca mampu mendeteksi cacat gores, lepuh, atau retak halus pada kecepatan tinggi.</li><li>Fokus prosedur (3 langkah): Hubungkan alarm ke penanda cat otomatis agar bagian cacat mudah dipotong.</li><li>Batasan pembahasan: Tidak membahas pelatihan algoritma visi komputer.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ring rolling dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — porositas susut dan gas adalah cacat cor utama. Unsur istilah yang menyusunnya (ring rolling) diurai lebih dulu, sebab kekeliruan pada ring rolling umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Sensor arus pusar (eddy current) mampu mendeteksi retak permukaan halus pada kawat/batang berkecepatan tinggi, sedangkan sistem kamera optik memantau noda dan gores pada lembaran.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ring rolling bertumpu pada pakem kelompok ini: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ring rolling dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Kalibrasi sensitivitas memakai cacat buatan standar; 2. Hubungkan alarm ke penanda cat otomatis agar bagian cacat mudah dipotong; 3. Verifikasi sampel reject secara berkala.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ring rolling diambil kasus yang memuat ring rolling, lalu ring rolling dikerjakan mengikuti pakem pengerjaan panas di atas suhu rekristalisasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ring rolling dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ring rolling harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Kawat bergerak $10\text{ m/s}$ melewati detektor eddy current. Dalam $1\text{ menit}$, berapa meter kawat yang terinspeksi penuh? <em>Kunci singkat:</em> $10 \times 60 = 600\text{ meter/menit}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini ring rolling dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai ring rolling") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan ring rolling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pelatihan algoritma visi komputer.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai ring rolling" sebagai bekal masuk; tanpa bekal itu, ring rolling kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan ring rolling", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan ring rolling dengan pakem deep drawing dan ekstrusi membentuk profil panjang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan ring rolling</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ring rolling secara tepat dalam rangkaian ring rolling. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ring rolling dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan ring rolling dalam ring rolling</li>
-    <li>Kerangka: riser memberi makan penyusutan; gating mengatur aliran; dimensi hitung terkait: deep drawing dan ekstrusi membentuk profil panjang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ring rolling sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: deep drawing dan ekstrusi membentuk profil panjang. Unsur istilah yang menyusunnya (ring rolling) diurai lebih dulu, sebab kekeliruan pada ring rolling umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ring rolling diringkas oleh pakem kelompok berikut: die casting: siklus detik sampai menit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ring rolling pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ring rolling dari awal sampai akhir: rumusan soal, penerapan pakem porositas susut dan gas adalah cacat cor utama pada ring rolling, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ring rolling yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ring rolling dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini ring rolling dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait ring rolling") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam ring rolling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait ring rolling" sebagai bekal masuk; tanpa bekal itu, ring rolling kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam ring rolling", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem pembentukan mengubah bentuk lewat deformasi plastis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ring rolling sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Pengukuran ketebalan kontinu dan profil koil hasil rolling</em>, subbab ini menjadi fondasi langsung untuk <em>Pengujian mekanik dan uji kembang pipa (flaring/flattening)</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada ring rolling rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam ring rolling. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem die casting: siklus detik sampai menit, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menjalankan inspeksi hanya di akhir shift setelah puluhan kilometer kawat sudah tergulung rapi.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam ring rolling</h3></summary>
+  <summary><h3>D. Pengujian mekanik dan uji kembang pipa (flaring/flattening)</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memverifikasi kekuatan sambungan las internal pada profil berongga.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ring rolling secara tepat dalam rangkaian ring rolling. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ring rolling tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu memverifikasi kekuatan sambungan las internal pada profil berongga.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam ring rolling dalam ring rolling</li>
-    <li>Kerangka: die casting: siklus detik sampai menit; dimensi hitung terkait: pembentukan mengubah bentuk lewat deformasi plastis</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Sasaran teknis Pengujian mekanik dan uji kembang pipa (flaring/flattening): memastikan pembaca mampu memverifikasi kekuatan sambungan las internal pada profil berongga.</li><li>Fokus prosedur (3 langkah): Tekan ujung pipa dengan kerucut standar sesuai diameter.</li><li>Batasan pembahasan: Tidak menggantikan spesifikasi penuh ASTM B241.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ring rolling dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — porositas susut dan gas adalah cacat cor utama. Unsur istilah yang menyusunnya (ring rolling) diurai lebih dulu, sebab kekeliruan pada ring rolling umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pipa hasil porthole die wajib menjalani uji tekan atau uji pemipihan/pengembangan (flaring) guna membuktikan bahwa garis las internal menyatu sempurna dan tidak sobek.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ring rolling bertumpu pada pakem kelompok ini: deep drawing dan ekstrusi membentuk profil panjang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ring rolling dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Potong sampel pipa dari awal, tengah, dan akhir tiap lot; 2. Tekan ujung pipa dengan kerucut standar sesuai diameter; 3. Periksa keliling permukaan dari retak garis las.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ring rolling diambil kasus yang memuat ring rolling, lalu ring rolling dikerjakan mengikuti pakem pengerjaan panas di atas suhu rekristalisasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ring rolling dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ring rolling harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Uji flaring melebarkan diameter luar pipa $50\text{ mm}$ sebesar $20\%$. Berapa diameter akhir ujung yang diuji? <em>Kunci singkat:</em> $50 \times 1{,}20 = 60\text{ mm}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ring rolling. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan ring rolling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menggantikan spesifikasi penuh ASTM B241.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan ring rolling" sebagai bekal masuk; tanpa bekal itu, ring rolling kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal ring rolling untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada cold heading untuk baut dan paku". Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan ring rolling dengan pakem riser memberi makan penyusutan; gating mengatur aliran; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pembahasan <em>Inspeksi permukaan otomatis (kamera optik & eddy current)</em>, subbab ini menjadi fondasi langsung untuk <em>Penanganan komplain dimensi dan keterlacakan batch koil/billet</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melewatkan uji flaring pada profil berongga struktural yang memikul beban tekan dan getaran.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Penanganan komplain dimensi dan keterlacakan batch koil/billet</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu melacak akar masalah dari nomor koil hingga nomor cetakan die.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu melacak akar masalah dari nomor koil hingga nomor cetakan die.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Sasaran teknis Penanganan komplain dimensi dan keterlacakan batch koil/billet: memastikan pembaca mampu melacak akar masalah dari nomor koil hingga nomor cetakan die.</li><li>Fokus prosedur (3 langkah): Simpan arsip parameter suhu dan kecepatan per batch.</li><li>Batasan pembahasan: Tidak mencakup detail manajemen ERP gudang.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penandaan nomor lot billet/koil, nomor seri die, dan tanggal produksi memudahkan isolasi cepat bila pelanggan menemukan penyimpangan ketebalan atau sifat mekanik.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Cetak kode lot secara inkjet pada tepi profil atau label koil; 2. Simpan arsip parameter suhu dan kecepatan per batch; 3. Audit kesesuaian data sebelum pengiriman.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Satu billet besar menghasilkan $40$ batang profil sepanjang $6\text{ m}$. Jika ditemukan cacat oksida pada batang terakhir, berapa batang yang diperiksa ulang? <em>Kunci singkat:</em> Seluruh batang terakhir dari lot terkait (minimal 40 batang dari billet tersebut).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup detail manajemen ERP gudang.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan pembahasan <em>Pengujian mekanik dan uji kembang pipa (flaring/flattening)</em>, subbab ini menjadi fondasi langsung untuk <em>Komponen utama press ekstrusi hidrolik horizontal</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur profil dari beberapa nomor die berbeda tanpa label identifikasi jelas.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Besaran dan hubungan kunci pada cold heading untuk baut dan paku</h2></summary>
+<summary><h2>Bab 11: Peralatan ekstrusi dan rolling mill modern</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengecoran, Tempa, dan Pembentukan Logam). Isi bab bergerak melalui penerapan cold heading untuk baut dan paku pada kasus nyata; Batas keabsahan dan kegagalan model cold heading untuk baut dan paku; Pertanyaan terbuka terkait cold heading untuk baut dan paku; Sejarah singkat pemahaman tentang cold heading untuk baut dan paku. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada cold heading untuk baut dan paku sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Peralatan ekstrusi dan rolling mill modern melalui rangkaian materi: Komponen utama press ekstrusi hidrolik horizontal, Konfigurasi mill: two-high, three-high, four-high, dan cluster, Sistem pergantian cetakan/rol cepat (quick die/roll change), Pemeliharaan permukaan rol (roll grinding) dan kalibrasi, Keselamatan pengoperasian press dan gulungan koil bertegangan.</p>
 
   <details>
-  <summary><h3>A. Penerapan cold heading untuk baut dan paku pada kasus nyata</h3></summary>
+  <summary><h3>A. Komponen utama press ekstrusi hidrolik horizontal</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu mengenal fungsi kontainer, ram, dummy block, die slide, dan run-out table.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cold heading untuk baut dan paku secara tepat dalam rangkaian besaran dan hubungan kunci pada cold heading untuk baut dan paku. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cold heading untuk baut — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu mengenal fungsi kontainer, ram, dummy block, die slide, dan run-out table.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan cold heading untuk baut dalam besaran dan hubungan kunci pada cold heading untuk baut dan paku</li>
-    <li>Pokok paku pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: pengerjaan panas di atas suhu rekristalisasi; dimensi hitung terkait: pembekuan: pendinginan cair, kristalisasi, penyusutan padat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Sasaran teknis Komponen utama press ekstrusi hidrolik horizontal: memastikan pembaca mampu mengenal fungsi kontainer, ram, dummy block, die slide, dan run-out table.</li><li>Fokus prosedur (3 langkah): Audit keausan cincin dummy block untuk mencegah aluminium menyelinap balik.</li><li>Batasan pembahasan: Tidak membahas perawatan katup hidrolik proporsional.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cold heading untuk baut dan paku dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Unsur istilah yang menyusunnya (cold heading untuk baut; paku) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada cold heading untuk baut dan paku umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Press ekstrusi modern terdiri atas silinder hidrolik utama, kontainer pemanas billet, blok tekan (dummy block) yang mengembang menahan bocor balik, dudukan die cepat ganti, serta meja pendingin panjang.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cold heading untuk baut dan paku bertumpu pada pakem kelompok ini: riser memberi makan penyusutan; gating mengatur aliran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cold heading untuk baut dan paku dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Periksa kondisi pemanas kontainer agar suhu stabil; 2. Audit keausan cincin dummy block untuk mencegah aluminium menyelinap balik; 3. Pastikan jalur run-out bebas goresan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada cold heading untuk baut dan paku diambil kasus yang memuat cold heading untuk baut, lalu cold heading untuk baut dan paku dikerjakan mengikuti pakem porositas susut dan gas adalah cacat cor utama sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cold heading untuk baut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cold heading untuk baut dan paku harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Silinder utama diameter $0{,}8\text{ m}$ ($A \approx 0{,}503\text{ m}^2$) bertekanan $30\text{ MPa}$. Berapa tonase press? <em>Kunci singkat:</em> $30\times 10^6 \times 0{,}503 \approx 15{,}1\text{ MN}$ ($\approx 1540\text{ ton}$).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada cold heading untuk baut dan paku. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model cold heading untuk baut dan paku") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas perawatan katup hidrolik proporsional.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, cold heading untuk baut dan paku meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada cold heading untuk baut dan paku. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model cold heading untuk baut dan paku", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada cold heading untuk baut dan paku dengan pakem pengerjaan panas di atas suhu rekristalisasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pembahasan <em>Penanganan komplain dimensi dan keterlacakan batch koil/billet</em>, subbab ini menjadi fondasi langsung untuk <em>Konfigurasi mill: two-high, three-high, four-high, dan cluster</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada cold heading untuk baut dan paku, kekeliruan khas pembaca adalah tertukar antara cold heading untuk baut dan paku, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menggunakan dummy block aus hingga logam panas membeku menempel di belakang kontainer.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model cold heading untuk baut dan paku</h3></summary>
+  <summary><h3>B. Konfigurasi mill: two-high, three-high, four-high, dan cluster</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memilih susunan rol sesuai ketebalan dan kekuatan lembaran.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cold heading untuk baut dan paku secara tepat dalam rangkaian besaran dan hubungan kunci pada cold heading untuk baut dan paku. Pada akhir subbab, pembaca sanggup membedakan cold heading untuk baut dari paku dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada cold heading untuk baut dan paku.</p>
+  <p>Pembaca mampu memilih susunan rol sesuai ketebalan dan kekuatan lembaran.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada cold heading untuk baut dan paku</li>
-    <li>Pokok kegagalan model cold heading untuk baut pada subbab ini</li>
-    <li>Pokok paku pada subbab ini</li>
-    <li>Kerangka: riser memberi makan penyusutan; gating mengatur aliran; kerangka kerja terkait: porositas susut dan gas adalah cacat cor utama</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Sasaran teknis Konfigurasi mill: two-high, three-high, four-high, dan cluster: memastikan pembaca mampu memilih susunan rol sesuai ketebalan dan kekuatan lembaran.</li><li>Fokus prosedur (3 langkah): Dukung dengan backing roll masif untuk mencegah lendutan.</li><li>Batasan pembahasan: Tidak membahas konstruksi bantalan oli morgoil.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cold heading untuk baut dan paku sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pengerjaan panas di atas suhu rekristalisasi. Pembaca dikenalkan pada kosakata pokoknya — cold heading untuk baut; paku — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada cold heading untuk baut dan paku, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Two-high cocok untuk reduksi awal panas; four-high memakai backing roll besar agar work roll kecil tak melengkung (gaya turun); cluster/Sendzimir memakai puluhan rol pendukung untuk foil ultra-tipis keras.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cold heading untuk baut dan paku diringkas oleh pakem kelompok berikut: porositas susut dan gas adalah cacat cor utama. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cold heading untuk baut dan paku pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Pilih work roll berdiameter kecil untuk mengurangi gaya tekan dan panjang kontak; 2. Dukung dengan backing roll masif untuk mencegah lendutan; 3. Sesuaikan konfigurasi dengan tebal target akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cold heading untuk baut dari awal sampai akhir: rumusan soal, penerapan pakem pembentukan mengubah bentuk lewat deformasi plastis pada cold heading untuk baut dan paku, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cold heading untuk baut yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cold heading untuk baut dan paku dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Mengecilkan jari-jari work roll dari $400\text{ mm}$ ke $100\text{ mm}$ pada draft sama menurunkan gaya pengerolan ($F \propto \sqrt{R}$) sebesar berapa persen? <em>Kunci singkat:</em> $(1 - \sqrt{100/400})\times 100\% = 50\%$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada cold heading untuk baut dan paku. Ruang subbab sebelumnya ("Penerapan cold heading untuk baut dan paku pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait cold heading untuk baut dan paku") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas konstruksi bantalan oli morgoil.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan cold heading untuk baut dan paku pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, cold heading untuk baut dan paku kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait cold heading untuk baut dan paku", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem die casting: siklus detik sampai menit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cold heading untuk baut dan paku sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pertanyaan terbuka terkait cold heading untuk baut dan paku</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cold heading untuk baut dan paku secara tepat dalam rangkaian besaran dan hubungan kunci pada cold heading untuk baut dan paku. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cold heading untuk baut dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait cold heading untuk baut dalam besaran dan hubungan kunci pada cold heading untuk baut dan paku</li>
-    <li>Pokok paku pada subbab ini</li>
-    <li>Kerangka: die casting: siklus detik sampai menit; kerangka kerja terkait: porositas susut dan gas adalah cacat cor utama</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cold heading untuk baut dan paku, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Istilah penyusunnya — cold heading untuk baut; paku — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada cold heading untuk baut dan paku. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: riser memberi makan penyusutan; gating mengatur aliran. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cold heading untuk baut dan paku.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cold heading untuk baut dan paku, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada cold heading untuk baut dan paku yang memuat cold heading untuk baut: diketahui dan ditanyakan ditulis lebih dulu, pakem deep drawing dan ekstrusi membentuk profil panjang diterapkan pada cold heading untuk baut dan paku baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cold heading untuk baut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cold heading untuk baut dan paku, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada cold heading untuk baut dan paku dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model cold heading untuk baut dan paku") dan subbab berikutnya ("Sejarah singkat pemahaman tentang cold heading untuk baut dan paku") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model cold heading untuk baut dan paku" sebagai bekal masuk; tanpa bekal itu, cold heading untuk baut dan paku kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang cold heading untuk baut dan paku", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem porositas susut dan gas adalah cacat cor utama dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang cold heading untuk baut dan paku</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cold heading untuk baut dan paku secara tepat dalam rangkaian besaran dan hubungan kunci pada cold heading untuk baut dan paku. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cold heading untuk baut dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang cold heading untuk baut dalam besaran dan hubungan kunci pada cold heading untuk baut dan paku</li>
-    <li>Pokok paku pada subbab ini</li>
-    <li>Kerangka: deep drawing dan ekstrusi membentuk profil panjang; dimensi hitung terkait: porositas susut dan gas adalah cacat cor utama</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cold heading untuk baut dan paku, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pembentukan mengubah bentuk lewat deformasi plastis. Istilah penyusunnya — cold heading untuk baut; paku — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada cold heading untuk baut dan paku. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: deep drawing dan ekstrusi membentuk profil panjang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cold heading untuk baut dan paku.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cold heading untuk baut dan paku, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada cold heading untuk baut dan paku yang memuat cold heading untuk baut: diketahui dan ditanyakan ditulis lebih dulu, pakem pengerjaan panas di atas suhu rekristalisasi diterapkan pada cold heading untuk baut dan paku baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cold heading untuk baut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cold heading untuk baut dan paku, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada cold heading untuk baut dan paku. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait cold heading untuk baut dan paku") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan cold heading untuk baut dan paku") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait cold heading untuk baut dan paku" sebagai bekal masuk; tanpa bekal itu, cold heading untuk baut dan paku kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan cold heading untuk baut dan paku", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem riser memberi makan penyusutan; gating mengatur aliran dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan cold heading untuk baut dan paku</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cold heading untuk baut dan paku secara tepat dalam rangkaian besaran dan hubungan kunci pada cold heading untuk baut dan paku. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cold heading untuk baut — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan cold heading untuk baut dalam besaran dan hubungan kunci pada cold heading untuk baut dan paku</li>
-    <li>Pokok paku pada subbab ini</li>
-    <li>Kerangka: pengerjaan panas di atas suhu rekristalisasi; kerangka kerja terkait: pembentukan mengubah bentuk lewat deformasi plastis</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cold heading untuk baut dan paku sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: porositas susut dan gas adalah cacat cor utama. Unsur istilah yang menyusunnya (cold heading untuk baut; paku) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada cold heading untuk baut dan paku umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cold heading untuk baut dan paku diringkas oleh pakem kelompok berikut: riser memberi makan penyusutan; gating mengatur aliran. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cold heading untuk baut dan paku pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cold heading untuk baut dari awal sampai akhir: rumusan soal, penerapan pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat pada cold heading untuk baut dan paku, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cold heading untuk baut yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cold heading untuk baut dan paku dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada cold heading untuk baut dan paku dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang cold heading untuk baut dan paku") dan subbab berikutnya ("Sintesis sementara mengenai cold heading untuk baut dan paku") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang cold heading untuk baut dan paku" sebagai bekal masuk; tanpa bekal itu, cold heading untuk baut dan paku kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai cold heading untuk baut dan paku", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem deep drawing dan ekstrusi membentuk profil panjang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cold heading untuk baut dan paku sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Komponen utama press ekstrusi hidrolik horizontal</em>, subbab ini menjadi fondasi langsung untuk <em>Sistem pergantian cetakan/rol cepat (quick die/roll change)</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada cold heading untuk baut dan paku rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada cold heading untuk baut dan paku. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem riser memberi makan penyusutan; gating mengatur aliran, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mencoba mengerol lembaran baja tahan karat super tipis memakai two-high mill berdiameter rol besar.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai cold heading untuk baut dan paku</h3></summary>
+  <summary><h3>C. Sistem pergantian cetakan/rol cepat (quick die/roll change)</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memangkas waktu henti (downtime) saat berpindah ukuran produk.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cold heading untuk baut dan paku secara tepat dalam rangkaian besaran dan hubungan kunci pada cold heading untuk baut dan paku. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok cold heading untuk baut tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu memangkas waktu henti (downtime) saat berpindah ukuran produk.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai cold heading untuk baut dalam besaran dan hubungan kunci pada cold heading untuk baut dan paku</li>
-    <li>Pokok paku pada subbab ini</li>
-    <li>Kerangka: riser memberi makan penyusutan; gating mengatur aliran; dimensi hitung terkait: deep drawing dan ekstrusi membentuk profil panjang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Sasaran teknis Sistem pergantian cetakan/rol cepat (quick die/roll change): memastikan pembaca mampu memangkas waktu henti (downtime) saat berpindah ukuran produk.</li><li>Fokus prosedur (3 langkah): Gunakan rel geser kaset cepat.</li><li>Batasan pembahasan: Tidak membahas metodologi lean SMED secara penuh.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cold heading untuk baut dan paku dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — die casting: siklus detik sampai menit. Unsur istilah yang menyusunnya (cold heading untuk baut; paku) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada cold heading untuk baut dan paku umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Dengan kaset die prapanas dan sistem pengunci hidrolik otomatis, pergantian profil ekstrusi maupun rol giling hanya memakan hitungan menit alih-alih berjam-jam.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cold heading untuk baut dan paku bertumpu pada pakem kelompok ini: pengerjaan panas di atas suhu rekristalisasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cold heading untuk baut dan paku dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Panaskan die berikutnya di oven terpisah sebelum giliran tiba; 2. Gunakan rel geser kaset cepat; 3. Dokumentasikan waktu changeover untuk perbaikan SMED.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada cold heading untuk baut dan paku diambil kasus yang memuat cold heading untuk baut, lalu cold heading untuk baut dan paku dikerjakan mengikuti pakem riser memberi makan penyusutan; gating mengatur aliran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cold heading untuk baut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cold heading untuk baut dan paku harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Waktu ganti die turun dari $60\text{ menit}$ menjadi $10\text{ menit}$ untuk $4$ kali ganti/hari. Berapa tambahan jam produksi per hari? <em>Kunci singkat:</em> $4 \times 50 = 200\text{ menit} \approx 3{,}33\text{ jam/hari}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada cold heading untuk baut dan paku. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan cold heading untuk baut dan paku") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas metodologi lean SMED secara penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan cold heading untuk baut dan paku" sebagai bekal masuk; tanpa bekal itu, cold heading untuk baut dan paku kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada cold heading untuk baut dan paku untuk dipakai pada bab berikutnya, "Studi kasus: ekstrusi dan proses pengerolan: ekstrusi langsung/tidak pada sistem nyata". Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada cold heading untuk baut dan paku dengan pakem porositas susut dan gas adalah cacat cor utama; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pembahasan <em>Konfigurasi mill: two-high, three-high, four-high, dan cluster</em>, subbab ini menjadi fondasi langsung untuk <em>Pemeliharaan permukaan rol (roll grinding) dan kalibrasi</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan die dingin langsung ke press sehingga produksi awal terbuang akibat suhu tak stabil.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Pemeliharaan permukaan rol (roll grinding) dan kalibrasi</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menjaga kekasaran permukaan lembaran dan mencegah cacat cetak.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjaga kekasaran permukaan lembaran dan mencegah cacat cetak.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Sasaran teknis Pemeliharaan permukaan rol (roll grinding) dan kalibrasi: memastikan pembaca mampu menjaga kekasaran permukaan lembaran dan mencegah cacat cetak.</li><li>Fokus prosedur (3 langkah): Lepas dan gerinda ulang rol tepat sebelum cacat visual muncul.</li><li>Batasan pembahasan: Subbab ini membatasi pada inspeksi dan penggerindaan ulang permukaan work roll tanpa membahas mekanika kelelahan bantalan spindel (Buku Elemen Mesin).</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Seiring waktu, rol mengalami keausan dan cacat mikro (roll mark) yang langsung tercetak berulang di setiap putaran pada permukaan pelat; penggerindaan ulang berkala mengembalikan profil crown dan kehalusan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Catat panjang tonase giling tiap pasang rol; 2. Lepas dan gerinda ulang rol tepat sebelum cacat visual muncul; 3. Ukur kembali diameter dan profil camber rol hasil gerinda.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Rol diameter $500\text{ mm}$ memiliki keliling $\pi D \approx 1{,}57\text{ m}$. Jika cacat muncul berulang tepat tiap $1{,}57\text{ m}$ di lembaran, apa penyebabnya? <em>Kunci singkat:</em> Cacat noda/penyok pada permukaan work roll.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini membatasi pada inspeksi dan penggerindaan ulang permukaan work roll tanpa membahas mekanika kelelahan bantalan spindel (Buku Elemen Mesin).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan pembahasan <em>Sistem pergantian cetakan/rol cepat (quick die/roll change)</em>, subbab ini menjadi fondasi langsung untuk <em>Keselamatan pengoperasian press dan gulungan koil bertegangan</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan rol yang memiliki bekas gores terus beroperasi sehingga ribuan meter koil ikut rusak.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Keselamatan pengoperasian press dan gulungan koil bertegangan</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu mencegah bahaya jepit rol, peledakan koil, dan panas ekstrem.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mencegah bahaya jepit rol, peledakan koil, dan panas ekstrem.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Sasaran teknis Keselamatan pengoperasian press dan gulungan koil bertegangan: memastikan pembaca mampu mencegah bahaya jepit rol, peledakan koil, dan panas ekstrem.</li><li>Fokus prosedur (3 langkah): Jangan pernah mendekatkan tangan ke celah gigit rol (in-running nip).</li><li>Batasan pembahasan: Tidak membahas prosedur audit K3 pabrik baja.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Koil lembaran menyimpan energi pegas sangat besar; bila tali pengikat putus, lembaran baja dapat melenting tajam. Zona nip point rol wajib dilengkapi pagar interlock dan penghenti darurat.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Kunci seluruh pagar pelindung selama lini berjalan; 2. Jangan pernah mendekatkan tangan ke celah gigit rol (in-running nip); 3. Gunakan alat pemotong tali koil jarak jauh.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Kecepatan lini rolling $5\text{ m/s}$ berarti tangan tertarik sejauh $1{,}0\text{ m}$ dalam berapa detik? <em>Kunci singkat:</em> $1{,}0 / 5 = 0{,}20\text{ detik}$ (lebih cepat dari refleks manusia).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas prosedur audit K3 pabrik baja.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan pembahasan <em>Pemeliharaan permukaan rol (roll grinding) dan kalibrasi</em>, subbab ini menjadi fondasi langsung untuk <em>Studi kasus heatsink aluminium ekstrusi sirip rapat</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membersihkan permukaan rol yang sedang berputar menggunakan kain lap yang dipegang langsung tangan.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Studi kasus: ekstrusi dan proses pengerolan: ekstrusi langsung/tidak pada sistem nyata</h2></summary>
+<summary><h2>Bab 12: Studi kasus terpadu: desain profil, koil, dan baut</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengecoran, Tempa, dan Pembentukan Logam). Isi bab bergerak melalui pengertian ekstrusi dan proses pengerolan: ekstrusi langsung/tidak dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar ekstrusi dan proses pengerolan: ekstrusi langsung/tidak; Bukti, data, dan contoh pendukung ekstrusi dan proses pengerolan: ekstrusi langsung/tidak; Penerapan ekstrusi dan proses pengerolan: ekstrusi langsung/tidak pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: ekstrusi dan proses pengerolan: ekstrusi langsung/tidak pada sistem nyata sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Studi kasus terpadu: desain profil, koil, dan baut melalui rangkaian materi: Studi kasus heatsink aluminium ekstrusi sirip rapat, Studi kasus pemilihan tebal koil baja untuk bodi kendaraan, Studi kasus baut otomotif M10 via cold heading + thread rolling, Studi kasus efisiensi energi dan daur ulang skrap ekstrusi, Analisis biaya profil ekstrusi vs pengelasan pelat baja.</p>
 
   <details>
-  <summary><h3>A. Pengertian ekstrusi dan proses pengerolan: ekstrusi langsung/tidak dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Studi kasus heatsink aluminium ekstrusi sirip rapat</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menyeimbangkan rasio ekstrusi, tinggi sirip (tongue ratio), dan biaya die.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekstrusi dan proses pengerolan: ekstrusi langsung/tidak secara tepat dalam rangkaian studi kasus: ekstrusi dan proses pengerolan: ekstrusi langsung/tidak pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ekstrusi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu menyeimbangkan rasio ekstrusi, tinggi sirip (tongue ratio), dan biaya die.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian ekstrusi dalam studi kasus: ekstrusi dan proses pengerolan: ekstrusi langsung/tidak pada sistem nyata</li>
-    <li>Pokok proses pengerolan: ekstrusi langsung/tidak pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: pembentukan mengubah bentuk lewat deformasi plastis; kerangka kerja terkait: pengerjaan panas di atas suhu rekristalisasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Sasaran teknis Studi kasus heatsink aluminium ekstrusi sirip rapat: memastikan pembaca mampu menyeimbangkan rasio ekstrusi, tinggi sirip (tongue ratio), dan biaya die.</li><li>Fokus prosedur (3 langkah): Jaga tongue ratio umumnya di bawah $3$–$4$ untuk ekstrusi standar.</li><li>Batasan pembahasan: Tidak membahas simulasi perpindahan panas CFD sirip.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ekstrusi dan proses pengerolan: ekstrusi langsung/tidak, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: deep drawing dan ekstrusi membentuk profil panjang. Pembaca dikenalkan pada kosakata pokoknya — ekstrusi; proses pengerolan: ekstrusi langsung/tidak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: ekstrusi dan proses pengerolan: ekstrusi langsung/tidak pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Sirip tinggi dan sempit meningkatkan luas pendinginan tetapi memperbesar rasio lidah (tongue ratio) yang berisiko mematahkan gigi baja cetakan die saat ditekan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: riser memberi makan penyusutan; gating mengatur aliran. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ekstrusi dan proses pengerolan: ekstrusi langsung/tidak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ekstrusi dan proses pengerolan: ekstrusi langsung/tidak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Hitung rasio tinggi terhadap celah antar sirip ($h/w$); 2. Jaga tongue ratio umumnya di bawah $3$–$4$ untuk ekstrusi standar; 3. Optimalkan radius akar sirip agar tahan lelah die.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: ekstrusi dan proses pengerolan: ekstrusi langsung/tidak pada sistem nyata yang memuat ekstrusi: diketahui dan ditanyakan ditulis lebih dulu, pakem porositas susut dan gas adalah cacat cor utama diterapkan pada ekstrusi dan proses pengerolan: ekstrusi langsung/tidak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ekstrusi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ekstrusi dan proses pengerolan: ekstrusi langsung/tidak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Sirip setinggi $24\text{ mm}$ memiliki celah $6\text{ mm}$. Berapa tongue ratio-nya? <em>Kunci singkat:</em> $24 / 6 = 4{,}0$ (batas aman tinggi, butuh kecepatan tekan terkendali).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: ekstrusi dan proses pengerolan: ekstrusi langsung/tidak pada sistem nyata. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar ekstrusi dan proses pengerolan: ekstrusi langsung/tidak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas simulasi perpindahan panas CFD sirip.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ekstrusi dan proses pengerolan: ekstrusi langsung/tidak meletakkan bekal bagi seluruh rangkaian studi kasus: ekstrusi dan proses pengerolan: ekstrusi langsung/tidak pada sistem nyata. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar ekstrusi dan proses pengerolan: ekstrusi langsung/tidak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem die casting: siklus detik sampai menit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar ekstrusi dan proses pengerolan: ekstrusi langsung/tidak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekstrusi dan proses pengerolan: ekstrusi langsung/tidak secara tepat dalam rangkaian studi kasus: ekstrusi dan proses pengerolan: ekstrusi langsung/tidak pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ekstrusi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam studi kasus: ekstrusi dan proses pengerolan: ekstrusi langsung/tidak pada sistem nyata</li>
-    <li>Pokok hubungan dasar ekstrusi pada subbab ini</li>
-    <li>Pokok proses pengerolan: ekstrusi langsung/tidak pada subbab ini</li>
-    <li>Kerangka: pembentukan mengubah bentuk lewat deformasi plastis; kerangka kerja terkait: die casting: siklus detik sampai menit</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ekstrusi dan proses pengerolan: ekstrusi langsung/tidak, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: deep drawing dan ekstrusi membentuk profil panjang. Unsur istilah yang menyusunnya (ekstrusi; proses pengerolan: ekstrusi langsung/tidak) diurai lebih dulu, sebab kekeliruan pada studi kasus: ekstrusi dan proses pengerolan: ekstrusi langsung/tidak pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pengerjaan panas di atas suhu rekristalisasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ekstrusi dan proses pengerolan: ekstrusi langsung/tidak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ekstrusi dan proses pengerolan: ekstrusi langsung/tidak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: ekstrusi dan proses pengerolan: ekstrusi langsung/tidak pada sistem nyata yang memuat ekstrusi: diketahui dan ditanyakan ditulis lebih dulu, pakem die casting: siklus detik sampai menit diterapkan pada ekstrusi dan proses pengerolan: ekstrusi langsung/tidak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ekstrusi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ekstrusi dan proses pengerolan: ekstrusi langsung/tidak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: ekstrusi dan proses pengerolan: ekstrusi langsung/tidak pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian ekstrusi dan proses pengerolan: ekstrusi langsung/tidak dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung ekstrusi dan proses pengerolan: ekstrusi langsung/tidak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian ekstrusi dan proses pengerolan: ekstrusi langsung/tidak dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, ekstrusi dan proses pengerolan: ekstrusi langsung/tidak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung ekstrusi dan proses pengerolan: ekstrusi langsung/tidak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem porositas susut dan gas adalah cacat cor utama dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Keselamatan pengoperasian press dan gulungan koil bertegangan</em>, subbab ini menjadi fondasi langsung untuk <em>Studi kasus pemilihan tebal koil baja untuk bodi kendaraan</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada ekstrusi dan proses pengerolan: ekstrusi langsung/tidak ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pengerjaan panas di atas suhu rekristalisasi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Meminta celah sirip $1\text{ mm}$ setinggi $30\text{ mm}$ pada ekstrusi padat (pasti mematahkan lidah die).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung ekstrusi dan proses pengerolan: ekstrusi langsung/tidak</h3></summary>
+  <summary><h3>B. Studi kasus pemilihan tebal koil baja untuk bodi kendaraan</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menggunakan pengerolan dingin terarah untuk memangkas berat tanpa kehilangan kekakuan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekstrusi dan proses pengerolan: ekstrusi langsung/tidak secara tepat dalam rangkaian studi kasus: ekstrusi dan proses pengerolan: ekstrusi langsung/tidak pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ekstrusi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu menggunakan pengerolan dingin terarah untuk memangkas berat tanpa kehilangan kekakuan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam studi kasus: ekstrusi dan proses pengerolan: ekstrusi langsung/tidak pada sistem nyata</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung ekstrusi pada subbab ini</li>
-    <li>Kerangka: deep drawing dan ekstrusi membentuk profil panjang; dimensi hitung terkait: die casting: siklus detik sampai menit</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Sasaran teknis Studi kasus pemilihan tebal koil baja untuk bodi kendaraan: memastikan pembaca mampu menggunakan pengerolan dingin terarah untuk memangkas berat tanpa kehilangan kekakuan.</li><li>Fokus prosedur (3 langkah): Evaluasi apakah reduksi ketebalan tetap mudah dibentuk di press deep drawing (Buku 37).</li><li>Batasan pembahasan: Pembahasan deep drawing panel dilanjutkan di Buku 37.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ekstrusi dan proses pengerolan: ekstrusi langsung/tidak sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: deep drawing dan ekstrusi membentuk profil panjang. Istilah penyusunnya — ekstrusi; proses pengerolan: ekstrusi langsung/tidak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: ekstrusi dan proses pengerolan: ekstrusi langsung/tidak pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Dengan mengoptimalkan reduksi dingin dan paduan baja berkekuatan tinggi (HSS), tebal lembaran panel dapat diturunkan sementara kekuatan luluh tetap tinggi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ekstrusi dan proses pengerolan: ekstrusi langsung/tidak diringkas oleh pakem kelompok berikut: pembentukan mengubah bentuk lewat deformasi plastis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ekstrusi dan proses pengerolan: ekstrusi langsung/tidak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Tentukan kebutuhan kekuatan luluh dan ketahanan penyok; 2. Evaluasi apakah reduksi ketebalan tetap mudah dibentuk di press deep drawing (Buku 37); 3. Hitung penghematan bobot per mobil.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ekstrusi dari awal sampai akhir: rumusan soal, penerapan pakem pengerjaan panas di atas suhu rekristalisasi pada ekstrusi dan proses pengerolan: ekstrusi langsung/tidak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ekstrusi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ekstrusi dan proses pengerolan: ekstrusi langsung/tidak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Menurunkan tebal koil dari $1{,}0\text{ mm}$ ke $0{,}8\text{ mm}$ pada luas panel $10\text{ m}^2$ ($\rho=7850\text{ kg/m}^3$) menghemat berapa kilogram? <em>Kunci singkat:</em> $0{,}0002 \times 10 \times 7850 = 15{,}7\text{ kg}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: ekstrusi dan proses pengerolan: ekstrusi langsung/tidak pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar ekstrusi dan proses pengerolan: ekstrusi langsung/tidak") dan subbab berikutnya ("Penerapan ekstrusi dan proses pengerolan: ekstrusi langsung/tidak pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan deep drawing panel dilanjutkan di Buku 37.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar ekstrusi dan proses pengerolan: ekstrusi langsung/tidak" sebagai bekal masuk; tanpa bekal itu, ekstrusi dan proses pengerolan: ekstrusi langsung/tidak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan ekstrusi dan proses pengerolan: ekstrusi langsung/tidak pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ekstrusi dan proses pengerolan: ekstrusi langsung/tidak sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan ekstrusi dan proses pengerolan: ekstrusi langsung/tidak pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekstrusi dan proses pengerolan: ekstrusi langsung/tidak secara tepat dalam rangkaian studi kasus: ekstrusi dan proses pengerolan: ekstrusi langsung/tidak pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan ekstrusi dari proses pengerolan: ekstrusi langsung/tidak dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: ekstrusi dan proses pengerolan: ekstrusi langsung/tidak pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan ekstrusi dalam studi kasus: ekstrusi dan proses pengerolan: ekstrusi langsung/tidak pada sistem nyata</li>
-    <li>Pokok proses pengerolan: ekstrusi langsung/tidak pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: deep drawing dan ekstrusi membentuk profil panjang; dimensi hitung terkait: pembentukan mengubah bentuk lewat deformasi plastis</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ekstrusi dan proses pengerolan: ekstrusi langsung/tidak dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — deep drawing dan ekstrusi membentuk profil panjang. Pembaca dikenalkan pada kosakata pokoknya — ekstrusi; proses pengerolan: ekstrusi langsung/tidak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: ekstrusi dan proses pengerolan: ekstrusi langsung/tidak pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ekstrusi dan proses pengerolan: ekstrusi langsung/tidak bertumpu pada pakem kelompok ini: porositas susut dan gas adalah cacat cor utama. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ekstrusi dan proses pengerolan: ekstrusi langsung/tidak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: ekstrusi dan proses pengerolan: ekstrusi langsung/tidak pada sistem nyata diambil kasus yang memuat ekstrusi, lalu ekstrusi dan proses pengerolan: ekstrusi langsung/tidak dikerjakan mengikuti pakem riser memberi makan penyusutan; gating mengatur aliran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ekstrusi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ekstrusi dan proses pengerolan: ekstrusi langsung/tidak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: ekstrusi dan proses pengerolan: ekstrusi langsung/tidak pada sistem nyata. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung ekstrusi dan proses pengerolan: ekstrusi langsung/tidak") dan subbab berikutnya ("Salah tafsir yang lazim mengenai ekstrusi dan proses pengerolan: ekstrusi langsung/tidak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung ekstrusi dan proses pengerolan: ekstrusi langsung/tidak" sebagai bekal masuk; tanpa bekal itu, ekstrusi dan proses pengerolan: ekstrusi langsung/tidak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai ekstrusi dan proses pengerolan: ekstrusi langsung/tidak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan studi kasus: ekstrusi dan proses pengerolan: ekstrusi langsung/tidak pada sistem nyata dengan pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pembahasan <em>Studi kasus heatsink aluminium ekstrusi sirip rapat</em>, subbab ini menjadi fondasi langsung untuk <em>Studi kasus baut otomotif M10 via cold heading + thread rolling</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada ekstrusi dan proses pengerolan: ekstrusi langsung/tidak, kekeliruan khas pembaca adalah tertukar antara ekstrusi dan proses pengerolan: ekstrusi langsung/tidak, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menurunkan ketebalan panel terlalu ekstrem tanpa mengecek kekakuan lentur dan bunyi getar kabin.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai ekstrusi dan proses pengerolan: ekstrusi langsung/tidak</h3></summary>
+  <summary><h3>C. Studi kasus baut otomotif M10 via cold heading + thread rolling</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menggabungkan dua proses dingin berurutan untuk kekuatan lelah puncak.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekstrusi dan proses pengerolan: ekstrusi langsung/tidak secara tepat dalam rangkaian studi kasus: ekstrusi dan proses pengerolan: ekstrusi langsung/tidak pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan ekstrusi dari proses pengerolan: ekstrusi langsung/tidak dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: ekstrusi dan proses pengerolan: ekstrusi langsung/tidak pada sistem nyata.</p>
+  <p>Pembaca mampu menggabungkan dua proses dingin berurutan untuk kekuatan lelah puncak.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai ekstrusi dalam studi kasus: ekstrusi dan proses pengerolan: ekstrusi langsung/tidak pada sistem nyata</li>
-    <li>Pokok proses pengerolan: ekstrusi langsung/tidak pada subbab ini</li>
-    <li>Kerangka: die casting: siklus detik sampai menit; dimensi hitung terkait: riser memberi makan penyusutan; gating mengatur aliran</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Sasaran teknis Studi kasus baut otomotif M10 via cold heading + thread rolling: memastikan pembaca mampu menggabungkan dua proses dingin berurutan untuk kekuatan lelah puncak.</li><li>Fokus prosedur (3 langkah): Verifikasi rasio upset di tiap stasiun head.</li><li>Batasan pembahasan: Tidak mencakup pelapisan seng anti-karat baut.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ekstrusi dan proses pengerolan: ekstrusi langsung/tidak, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: deep drawing dan ekstrusi membentuk profil panjang. Istilah penyusunnya — ekstrusi; proses pengerolan: ekstrusi langsung/tidak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: ekstrusi dan proses pengerolan: ekstrusi langsung/tidak pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Alur produksi terdiri dari penarikan kawat presisi, pemotongan slug, 3 pukulan cold heading kepala, penggulungan ulir, lalu perlakuan panas quench-temper kelas 10.9.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ekstrusi dan proses pengerolan: ekstrusi langsung/tidak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ekstrusi dan proses pengerolan: ekstrusi langsung/tidak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Hitung volume kawat awal per baut; 2. Verifikasi rasio upset di tiap stasiun head; 3. Jalankan uji tarik dan kekerasan akhir lot.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: ekstrusi dan proses pengerolan: ekstrusi langsung/tidak pada sistem nyata yang memuat ekstrusi: diketahui dan ditanyakan ditulis lebih dulu, pakem pembentukan mengubah bentuk lewat deformasi plastis diterapkan pada ekstrusi dan proses pengerolan: ekstrusi langsung/tidak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ekstrusi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ekstrusi dan proses pengerolan: ekstrusi langsung/tidak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Jika satu baut M10 bermassa $0{,}035\text{ kg}$, berapa ton kawat baja yang dibutuhkan untuk memproduksi $100.000$ baut (efisiensi $98\%$)? <em>Kunci singkat:</em> $(100.000 \times 0{,}035)/0{,}98 \approx 3571\text{ kg} \approx 3{,}57\text{ ton}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: ekstrusi dan proses pengerolan: ekstrusi langsung/tidak pada sistem nyata. Ruang subbab sebelumnya ("Penerapan ekstrusi dan proses pengerolan: ekstrusi langsung/tidak pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait ekstrusi dan proses pengerolan: ekstrusi langsung/tidak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup pelapisan seng anti-karat baut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan ekstrusi dan proses pengerolan: ekstrusi langsung/tidak pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, ekstrusi dan proses pengerolan: ekstrusi langsung/tidak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait ekstrusi dan proses pengerolan: ekstrusi langsung/tidak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem pengerjaan panas di atas suhu rekristalisasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Studi kasus pemilihan tebal koil baja untuk bodi kendaraan</em>, subbab ini menjadi fondasi langsung untuk <em>Studi kasus efisiensi energi dan daur ulang skrap ekstrusi</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada ekstrusi dan proses pengerolan: ekstrusi langsung/tidak ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pembekuan: pendinginan cair, kristalisasi, penyusutan padat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Melompati uji penggetasan hidrogen setelah pelapisan listrik pada baut kelas kekuatan tinggi.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Pertanyaan terbuka terkait ekstrusi dan proses pengerolan: ekstrusi langsung/tidak</h3></summary>
+  <summary><h3>D. Studi kasus efisiensi energi dan daur ulang skrap ekstrusi</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu mengkuantifikasi nilai jual kembali potongan ujung dan butt discard.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekstrusi dan proses pengerolan: ekstrusi langsung/tidak secara tepat dalam rangkaian studi kasus: ekstrusi dan proses pengerolan: ekstrusi langsung/tidak pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ekstrusi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu mengkuantifikasi nilai jual kembali potongan ujung dan butt discard.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait ekstrusi dalam studi kasus: ekstrusi dan proses pengerolan: ekstrusi langsung/tidak pada sistem nyata</li>
-    <li>Pokok proses pengerolan: ekstrusi langsung/tidak pada subbab ini</li>
-    <li>Kerangka: pengerjaan panas di atas suhu rekristalisasi; dimensi hitung terkait: pembekuan: pendinginan cair, kristalisasi, penyusutan padat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Sasaran teknis Studi kasus efisiensi energi dan daur ulang skrap ekstrusi: memastikan pembaca mampu mengkuantifikasi nilai jual kembali potongan ujung dan butt discard.</li><li>Fokus prosedur (3 langkah): Padatkan skrap ringan (baling) untuk memudahkan pengangkutan.</li><li>Batasan pembahasan: Tidak mencakup ekonomi makro perdagangan bauksit.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ekstrusi dan proses pengerolan: ekstrusi langsung/tidak, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: deep drawing dan ekstrusi membentuk profil panjang. Pembaca dikenalkan pada kosakata pokoknya — ekstrusi; proses pengerolan: ekstrusi langsung/tidak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: ekstrusi dan proses pengerolan: ekstrusi langsung/tidak pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Limbah aluminium murni hasil ekstrusi (butt discard dan ujung stretcher) hanya membutuhkan sekitar $5\%$ energi peleburan bijih baru sehingga wajib dikelola sebagai aset bernilai tinggi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: riser memberi makan penyusutan; gating mengatur aliran. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ekstrusi dan proses pengerolan: ekstrusi langsung/tidak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ekstrusi dan proses pengerolan: ekstrusi langsung/tidak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Pilah skrap aluminium per nomor seri (6063 vs 6061); 2. Padatkan skrap ringan (baling) untuk memudahkan pengangkutan; 3. Catat tingkat recovery skrap tiap bulan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: ekstrusi dan proses pengerolan: ekstrusi langsung/tidak pada sistem nyata yang memuat ekstrusi: diketahui dan ditanyakan ditulis lebih dulu, pakem pembentukan mengubah bentuk lewat deformasi plastis diterapkan pada ekstrusi dan proses pengerolan: ekstrusi langsung/tidak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ekstrusi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ekstrusi dan proses pengerolan: ekstrusi langsung/tidak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Dari $1000\text{ ton}$ billet masuk, profil jadi $780\text{ ton}$ dan skrap bersih $220\text{ ton}$. Berapa rasio pemulihan (recovery rate)? <em>Kunci singkat:</em> $78\%$ (standar ekstrusi umum $75$–$85\%$).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: ekstrusi dan proses pengerolan: ekstrusi langsung/tidak pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai ekstrusi dan proses pengerolan: ekstrusi langsung/tidak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup ekonomi makro perdagangan bauksit.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai ekstrusi dan proses pengerolan: ekstrusi langsung/tidak" sebagai bekal masuk; tanpa bekal itu, ekstrusi dan proses pengerolan: ekstrusi langsung/tidak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: ekstrusi dan proses pengerolan: ekstrusi langsung/tidak pada sistem nyata untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada ring rolling". Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem die casting: siklus detik sampai menit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Studi kasus baut otomotif M10 via cold heading + thread rolling</em>, subbab ini menjadi fondasi langsung untuk <em>Analisis biaya profil ekstrusi vs pengelasan pelat baja</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur skrap aluminium 6063 dan 7075 sehingga nilai jual lebur ulang turun drastis.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Analisis biaya profil ekstrusi vs pengelasan pelat baja</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu membandingkan biaya investasi die terhadap penghematan jam kerja las.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membandingkan biaya investasi die terhadap penghematan jam kerja las.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Sasaran teknis Analisis biaya profil ekstrusi vs pengelasan pelat baja: memastikan pembaca mampu membandingkan biaya investasi die terhadap penghematan jam kerja las.</li><li>Fokus prosedur (3 langkah): Bandingkan dengan harga profil ekstrusi + amortisasi die.</li><li>Batasan pembahasan: Tidak membahas perbandingan kekuatan las aluminium.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Satu profil ekstrusi kompleks mampu menggantikan 3–4 batang baja yang harus dipotong dan dilas bersama, memangkas biaya perakitan sekaligus menghilangkan distorsi panas las.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung biaya perakitan las struktur lama per meter; 2. Bandingkan dengan harga profil ekstrusi + amortisasi die; 3. Hitung titik impas panjang pesanan total.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Die ekstrusi USD 2.500 menghemat biaya las USD 5/meter. Berapa meter pesanan untuk mencapai titik impas? <em>Kunci singkat:</em> $2500 / 5 = 500\text{ meter}$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas perbandingan kekuatan las aluminium.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan pembahasan <em>Studi kasus efisiensi energi dan daur ulang skrap ekstrusi</em>, subbab ini menjadi fondasi langsung untuk <em>Mengurangi cacat lengkung (bow) dan puntir (twist) di ekstrusi</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Tetap melas 4 pelat terpisah untuk proyek panjang $10.000\text{ m}$ tanpa mengevaluasi opsi profil ekstrusi.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Parameter penentu dan sensitivitasnya pada ring rolling</h2></summary>
+<summary><h2>Bab 13: Tantangan manufaktur dan strategi perbaikan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengecoran, Tempa, dan Pembentukan Logam). Isi bab bergerak melalui besaran penentu dan hubungan dasar ring rolling; Bukti, data, dan contoh pendukung ring rolling; Batas keabsahan dan kegagalan model ring rolling; Pertanyaan terbuka terkait ring rolling. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada ring rolling sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Tantangan manufaktur dan strategi perbaikan melalui rangkaian materi: Mengurangi cacat lengkung (bow) dan puntir (twist) di ekstrusi, Mengatasi masalah chatter (getaran rol) pada cold rolling, Optimalisasi ukuran billet untuk meminimalkan limbah potong, Peran kontrol suhu induksi taper heating pada billet ekstrusi, Meningkatkan pemulihan material (yield) dari tahun ke tahun.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar ring rolling</h3></summary>
+  <summary><h3>A. Mengurangi cacat lengkung (bow) dan puntir (twist) di ekstrusi</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menyeimbangkan pendinginan kiri-kanan serta koreksi bearing length.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ring rolling secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada ring rolling. Pada akhir subbab, pembaca sanggup membedakan ring rolling dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada ring rolling.</p>
+  <p>Pembaca mampu menyeimbangkan pendinginan kiri-kanan serta koreksi bearing length.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam parameter penentu dan sensitivitasnya pada ring rolling</li>
-    <li>Pokok hubungan dasar ring rolling pada subbab ini</li>
-    <li>Kerangka: deep drawing dan ekstrusi membentuk profil panjang; dimensi hitung terkait: pengerjaan panas di atas suhu rekristalisasi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Sasaran teknis Mengurangi cacat lengkung (bow) dan puntir (twist) di ekstrusi: memastikan pembaca mampu menyeimbangkan pendinginan kiri-kanan serta koreksi bearing length.</li><li>Fokus prosedur (3 langkah): Koreksi bearing length pada sisi yang melaju terlalu cepat.</li><li>Batasan pembahasan: Tidak mencakup pemodelan distorsi termal CFD.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ring rolling dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — riser memberi makan penyusutan; gating mengatur aliran. Unsur istilah yang menyusunnya (ring rolling) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada ring rolling umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pendinginan tak seragam pada run-out table membuat satu sisi menyusut lebih cepat sehingga profil melengkung seperti pisang; menyeimbangkan kecepatan angin dan bearing length mengatasi akar masalahnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ring rolling bertumpu pada pakem kelompok ini: pengerjaan panas di atas suhu rekristalisasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ring rolling dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Periksa arah lengkungan tepat saat profil keluar die; 2. Koreksi bearing length pada sisi yang melaju terlalu cepat; 3. Pastikan semprotan udara pendingin simetris.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada ring rolling diambil kasus yang memuat ring rolling, lalu ring rolling dikerjakan mengikuti pakem deep drawing dan ekstrusi membentuk profil panjang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ring rolling dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ring rolling harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Jika profil panjang $6\text{ m}$ melengkung $12\text{ mm}$ di tengah sementara batas $3\text{ mm}$, berapa kelebihan lengkungnya? <em>Kunci singkat:</em> $12 - 3 = 9\text{ mm}$ (butuh koreksi die/stretcher).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada ring rolling. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung ring rolling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup pemodelan distorsi termal CFD.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ring rolling meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada ring rolling. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung ring rolling", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada ring rolling dengan pakem pembentukan mengubah bentuk lewat deformasi plastis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pembahasan <em>Analisis biaya profil ekstrusi vs pengelasan pelat baja</em>, subbab ini menjadi fondasi langsung untuk <em>Mengatasi masalah chatter (getaran rol) pada cold rolling</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada ring rolling, kekeliruan khas pembaca adalah tertukar antara ring rolling dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menghabiskan waktu meluruskan manual di stretcher tanpa memperbaiki pendinginan atau die.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung ring rolling</h3></summary>
+  <summary><h3>B. Mengatasi masalah chatter (getaran rol) pada cold rolling</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu mengenali pola garis melintang periodik di permukaan lembaran.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ring rolling secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada ring rolling. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ring rolling dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu mengenali pola garis melintang periodik di permukaan lembaran.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam parameter penentu dan sensitivitasnya pada ring rolling</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung ring rolling pada subbab ini</li>
-    <li>Kerangka: riser memberi makan penyusutan; gating mengatur aliran; dimensi hitung terkait: porositas susut dan gas adalah cacat cor utama</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Sasaran teknis Mengatasi masalah chatter (getaran rol) pada cold rolling: memastikan pembaca mampu mengenali pola garis melintang periodik di permukaan lembaran.</li><li>Fokus prosedur (3 langkah): Turunkan kecepatan kerja di luar zona frekuensi resonansi.</li><li>Batasan pembahasan: Tidak membahas analisis modal rangka mill penuh.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ring rolling sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pembentukan mengubah bentuk lewat deformasi plastis. Unsur istilah yang menyusunnya (ring rolling) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada ring rolling umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Getaran resonansi antara rol dan rangka mill pada kecepatan tinggi mencetak garis gelap-terang melintang (chatter marks) yang menurunkan mutu visual bodi mobil.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ring rolling diringkas oleh pakem kelompok berikut: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ring rolling pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Pasang sensor getaran akselerometer di bantalan stand mill; 2. Turunkan kecepatan kerja di luar zona frekuensi resonansi; 3. Periksa kondisi pelumas dan keausan bantalan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ring rolling dari awal sampai akhir: rumusan soal, penerapan pakem riser memberi makan penyusutan; gating mengatur aliran pada ring rolling, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ring rolling yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ring rolling dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Chatter berfrekuensi $150\text{ Hz}$ muncul pada laju pelat $15\text{ m/s}$. Berapa jarak antar garis chatter di lembaran? <em>Kunci singkat:</em> $15 / 150 = 0{,}10\text{ m}$ ($100\text{ mm}$).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada ring rolling. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar ring rolling") dan subbab berikutnya ("Batas keabsahan dan kegagalan model ring rolling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas analisis modal rangka mill penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar ring rolling" sebagai bekal masuk; tanpa bekal itu, ring rolling kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model ring rolling", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem deep drawing dan ekstrusi membentuk profil panjang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ring rolling sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model ring rolling</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ring rolling secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada ring rolling. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ring rolling — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada ring rolling</li>
-    <li>Pokok kegagalan model ring rolling pada subbab ini</li>
-    <li>Kerangka: pembentukan mengubah bentuk lewat deformasi plastis; dimensi hitung terkait: deep drawing dan ekstrusi membentuk profil panjang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ring rolling sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: die casting: siklus detik sampai menit. Istilah penyusunnya — ring rolling — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada ring rolling. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ring rolling diringkas oleh pakem kelompok berikut: riser memberi makan penyusutan; gating mengatur aliran. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ring rolling pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ring rolling dari awal sampai akhir: rumusan soal, penerapan pakem deep drawing dan ekstrusi membentuk profil panjang pada ring rolling, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ring rolling yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ring rolling dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada ring rolling. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung ring rolling") dan subbab berikutnya ("Pertanyaan terbuka terkait ring rolling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung ring rolling" sebagai bekal masuk; tanpa bekal itu, ring rolling kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait ring rolling", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem pembentukan mengubah bentuk lewat deformasi plastis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ring rolling sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait ring rolling</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ring rolling secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada ring rolling. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ring rolling — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait ring rolling dalam parameter penentu dan sensitivitasnya pada ring rolling</li>
-    <li>Kerangka: pembekuan: pendinginan cair, kristalisasi, penyusutan padat; dimensi hitung terkait: die casting: siklus detik sampai menit</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ring rolling, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Unsur istilah yang menyusunnya (ring rolling) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada ring rolling umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: riser memberi makan penyusutan; gating mengatur aliran. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ring rolling.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ring rolling, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada ring rolling yang memuat ring rolling: diketahui dan ditanyakan ditulis lebih dulu, pakem pembentukan mengubah bentuk lewat deformasi plastis diterapkan pada ring rolling baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ring rolling diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ring rolling, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada ring rolling. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model ring rolling") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan ring rolling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model ring rolling" sebagai bekal masuk; tanpa bekal itu, ring rolling kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan ring rolling", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem die casting: siklus detik sampai menit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan ring rolling</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ring rolling secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada ring rolling. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ring rolling dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan ring rolling dalam parameter penentu dan sensitivitasnya pada ring rolling</li>
-    <li>Kerangka: riser memberi makan penyusutan; gating mengatur aliran; kerangka kerja terkait: pembentukan mengubah bentuk lewat deformasi plastis</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ring rolling, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: deep drawing dan ekstrusi membentuk profil panjang. Unsur istilah yang menyusunnya (ring rolling) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada ring rolling umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pembentukan mengubah bentuk lewat deformasi plastis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ring rolling.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ring rolling, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada ring rolling yang memuat ring rolling: diketahui dan ditanyakan ditulis lebih dulu, pakem riser memberi makan penyusutan; gating mengatur aliran diterapkan pada ring rolling baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ring rolling diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ring rolling, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada ring rolling dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait ring rolling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait ring rolling" sebagai bekal masuk; tanpa bekal itu, ring rolling kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada ring rolling untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada ring rolling". Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Mengurangi cacat lengkung (bow) dan puntir (twist) di ekstrusi</em>, subbab ini menjadi fondasi langsung untuk <em>Optimalisasi ukuran billet untuk meminimalkan limbah potong</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada ring rolling ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pembentukan mengubah bentuk lewat deformasi plastis); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menaikkan tegangan tarik secara asal saat chatter muncul sehingga berisiko memutus lembaran.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Optimalisasi ukuran billet untuk meminimalkan limbah potong</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menyelaraskan panjang potong pesanan dengan panjang profil hasil tekan.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyelaraskan panjang potong pesanan dengan panjang profil hasil tekan.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Sasaran teknis Optimalisasi ukuran billet untuk meminimalkan limbah potong: memastikan pembaca mampu menyelaraskan panjang potong pesanan dengan panjang profil hasil tekan.</li><li>Fokus prosedur (3 langkah): Bagi dengan panjang potong jual pelanggan.</li><li>Batasan pembahasan: Tidak mencakup algoritma nesting 1D pemrograman linier.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dengan menghitung kelipatan tepat panjang profil jual ditambah sisa ujung stretcher dan butt, kerugian potong (scrap loss) dapat dipangkas beberapa persen.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung panjang total profil keluar dari satu billet ($L_{\text{out}} = r_x \cdot L_{\text{efektif}}$); 2. Bagi dengan panjang potong jual pelanggan; 3. Sesuaikan panjang potong billet awal agar sisa mendekati nol.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Satu billet menghasilkan profil $25\text{ m}$ untuk pesanan potong $6\text{ m}$. Berapa meter limbah sisa ujung? <em>Kunci singkat:</em> $4 \times 6 = 24\text{ m}$, sisa $1{,}0\text{ m}$ ($4\%$ limbah).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup algoritma nesting 1D pemrograman linier.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan pembahasan <em>Mengatasi masalah chatter (getaran rol) pada cold rolling</em>, subbab ini menjadi fondasi langsung untuk <em>Peran kontrol suhu induksi taper heating pada billet ekstrusi</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memotong billet dengan satu panjang seragam untuk semua pesanan sehingga sisa ujung menumpuk.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Peran kontrol suhu induksi taper heating pada billet ekstrusi</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menjaga suhu profil keluar tetap konstan dari awal hingga akhir tekan.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjaga suhu profil keluar tetap konstan dari awal hingga akhir tekan.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Sasaran teknis Peran kontrol suhu induksi taper heating pada billet ekstrusi: memastikan pembaca mampu menjaga suhu profil keluar tetap konstan dari awal hingga akhir tekan.</li><li>Fokus prosedur (3 langkah): Pantau kestabilan suhu keluar dengan pirometer.</li><li>Batasan pembahasan: Tidak membahas kontrol daya multi-zona koil induksi.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Selama ekstrusi langsung, gesekan terus memanaskan billet sehingga ujung belakang menjadi lebih panas dari ujung depan; taper heating memanaskan ujung depan lebih panas daripada belakang agar suhu keluar datar.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Terapkan gradien suhu menurun dari depan ke belakang billet (mis. $480^\circ\text{C} \to 430^\circ\text{C}$); 2. Pantau kestabilan suhu keluar dengan pirometer; 3. Naikkan kecepatan tekan rata-rata tanpa risiko retak panas.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Gradien taper $50^\circ\text{C}$ diterapkan pada billet sepanjang $1{,}0\text{ m}$. Berapa laju penurunan suhu per sentimeter? <em>Kunci singkat:</em> $50 / 100 = 0{,}5^\circ\text{C/cm}$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas kontrol daya multi-zona koil induksi.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan pembahasan <em>Optimalisasi ukuran billet untuk meminimalkan limbah potong</em>, subbab ini menjadi fondasi langsung untuk <em>Meningkatkan pemulihan material (yield) dari tahun ke tahun</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai suhu seragam lalu terpaksa memperlambat kecepatan ram di akhir tekan karena ujung belakang terlalu panas.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Meningkatkan pemulihan material (yield) dari tahun ke tahun</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menjadikan yield sebagai KPI utama profitabilitas pabrik profil.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjadikan yield sebagai KPI utama profitabilitas pabrik profil.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Sasaran teknis Meningkatkan pemulihan material (yield) dari tahun ke tahun: memastikan pembaca mampu menjadikan yield sebagai KPI utama profitabilitas pabrik profil.</li><li>Fokus prosedur (3 langkah): Pisahkan kategori skrap (butt, ujung stretcher, reject visual).</li><li>Batasan pembahasan: Tidak mencakup pelaporan laba-rugi korporasi.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap kenaikan $1\%$ recovery rate di pabrik ekstrusi atau rolling berkapasitas puluhan ribu ton setara dengan penghematan ratusan ton logam berharga setiap tahun.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Catat berat billet masuk dan berat produk jadi bersih tiap shift; 2. Pisahkan kategori skrap (butt, ujung stretcher, reject visual); 3. Prioritaskan pengurangan kategori terbesar.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Kenaikan recovery dari $78\%$ menjadi $81\%$ pada output $10.000\text{ ton/tahun}$ menghemat berapa ton logam? <em>Kunci singkat:</em> $0{,}03 \times 10.000 = 300\text{ ton/tahun}$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup pelaporan laba-rugi korporasi.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan pembahasan <em>Peran kontrol suhu induksi taper heating pada billet ekstrusi</em>, subbab ini menjadi fondasi langsung untuk <em>Pemotongan profil dengan gergaji piringan intan/karbida</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Hanya memantau total tonase output per hari sambil mengabaikan membengkaknya tumpukan skrap.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Besaran dan hubungan kunci pada ring rolling</h2></summary>
+<summary><h2>Bab 14: Kesinambungan ke proses sekunder dan pemotongan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengecoran, Tempa, dan Pembentukan Logam). Isi bab bergerak melalui besaran penentu dan hubungan dasar ring rolling; Mekanisme ring rolling langkah demi langkah; Bukti, data, dan contoh pendukung ring rolling; Penerapan ring rolling pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada ring rolling sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Kesinambungan ke proses sekunder dan pemotongan melalui rangkaian materi: Pemotongan profil dengan gergaji piringan intan/karbida, Slitting dan blanking koil hasil rolling, Pengepakan dan pencegahan gores serta korosi selama kirim, Perbedaan finishing anodisasi vs powder coating pada profil, Menyiapkan lembaran untuk tahap deep drawing (Buku 37).</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar ring rolling</h3></summary>
+  <summary><h3>A. Pemotongan profil dengan gergaji piringan intan/karbida</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menghasilkan ujung potong siku bersih bebas geram tajam.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ring rolling secara tepat dalam rangkaian besaran dan hubungan kunci pada ring rolling. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ring rolling — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu menghasilkan ujung potong siku bersih bebas geram tajam.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam besaran dan hubungan kunci pada ring rolling</li>
-    <li>Pokok hubungan dasar ring rolling pada subbab ini</li>
-    <li>Kerangka: pembekuan: pendinginan cair, kristalisasi, penyusutan padat; kerangka kerja terkait: porositas susut dan gas adalah cacat cor utama</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Sasaran teknis Pemotongan profil dengan gergaji piringan intan/karbida: memastikan pembaca mampu menghasilkan ujung potong siku bersih bebas geram tajam.</li><li>Fokus prosedur (3 langkah): Gunakan kecepatan potong dan pemakanan stabil.</li><li>Batasan pembahasan: Tidak membahas pemotongan laser pipa CNC.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ring rolling sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Pembaca dikenalkan pada kosakata pokoknya — ring rolling — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada ring rolling, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Profil aluminium hasil ekstrusi dipotong sesuai panjang pakai menggunakan gergaji circular kecepatan tinggi yang diberi pelumasan kabut tipis agar permukaan potong mengilap dan tegak lurus.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ring rolling diringkas oleh pakem kelompok berikut: porositas susut dan gas adalah cacat cor utama. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ring rolling pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Pastikan penjepit menahan profil kokoh dekat garis potong; 2. Gunakan kecepatan potong dan pemakanan stabil; 3. Bersihkan geram sisa sebelum pengepakan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ring rolling dari awal sampai akhir: rumusan soal, penerapan pakem die casting: siklus detik sampai menit pada ring rolling, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ring rolling yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ring rolling dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika satu potongan membutuhkan $3\text{ detik}$, berapa kapasitas potong per menit (efisiensi $80\%$)? <em>Kunci singkat:</em> $(60 / 3) \times 0{,}80 = 16$ potong/menit.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada ring rolling dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme ring rolling langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pemotongan laser pipa CNC.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ring rolling meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada ring rolling. Ke depan, hasilnya diteruskan ke "Mekanisme ring rolling langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem pengerjaan panas di atas suhu rekristalisasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ring rolling sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Meningkatkan pemulihan material (yield) dari tahun ke tahun</em>, subbab ini menjadi fondasi langsung untuk <em>Slitting dan blanking koil hasil rolling</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada ring rolling rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada ring rolling. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem porositas susut dan gas adalah cacat cor utama, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memotong profil aluminium tipis tanpa pengapit sehingga gigi gergaji merobek dinding profil.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme ring rolling langkah demi langkah</h3></summary>
+  <summary><h3>B. Slitting dan blanking koil hasil rolling</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu membelah koil lebar menjadi pita sempit atau lembaran siap tekan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ring rolling secara tepat dalam rangkaian besaran dan hubungan kunci pada ring rolling. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ring rolling — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu membelah koil lebar menjadi pita sempit atau lembaran siap tekan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme ring rolling langkah demi langkah dalam besaran dan hubungan kunci pada ring rolling</li>
-    <li>Kerangka: die casting: siklus detik sampai menit; kerangka kerja terkait: pembentukan mengubah bentuk lewat deformasi plastis</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Sasaran teknis Slitting dan blanking koil hasil rolling: memastikan pembaca mampu membelah koil lebar menjadi pita sempit atau lembaran siap tekan.</li><li>Fokus prosedur (3 langkah): Pantau tinggi geram (burr) pada tepi potong.</li><li>Batasan pembahasan: Pembahasan blanking dies untuk deep drawing ada di Buku 37.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ring rolling dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — die casting: siklus detik sampai menit. Pembaca dikenalkan pada kosakata pokoknya — ring rolling — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada ring rolling, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Slitting memakai pasangan pisau putar untuk membelah koil lebar menjadi beberapa gulungan sempit sesuai kebutuhan lini roll forming atau press stamping (Buku 37).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ring rolling bertumpu pada pakem kelompok ini: pembentukan mengubah bentuk lewat deformasi plastis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ring rolling dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Atur celah pisau slitting ($5$–$10\%$ tebal pelat); 2. Pantau tinggi geram (burr) pada tepi potong; 3. Gulung kembali pita secara kencang dan rapi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada ring rolling diambil kasus yang memuat ring rolling, lalu ring rolling dikerjakan mengikuti pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ring rolling dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ring rolling harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Koil lebar $1200\text{ mm}$ dibelah menjadi pita selebar $195\text{ mm}$ (maksimal 6 pita). Berapa sisa potongan tepi total? <em>Kunci singkat:</em> $1200 - (6 \times 195) = 30\text{ mm}$ ($15\text{ mm}$ per sisi).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada ring rolling. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar ring rolling") dan subbab berikutnya ("Bukti, data, dan contoh pendukung ring rolling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan blanking dies untuk deep drawing ada di Buku 37.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar ring rolling" sebagai bekal masuk; tanpa bekal itu, ring rolling kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung ring rolling", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada ring rolling dengan pakem riser memberi makan penyusutan; gating mengatur aliran; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pembahasan <em>Pemotongan profil dengan gergaji piringan intan/karbida</em>, subbab ini menjadi fondasi langsung untuk <em>Pengepakan dan pencegahan gores serta korosi selama kirim</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada ring rolling, kekeliruan khas pembaca adalah tertukar antara ring rolling dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Membiarkan celah pisau slitting tumpul sehingga geram tajam memicu retak tepi saat ditekuk.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung ring rolling</h3></summary>
+  <summary><h3>C. Pengepakan dan pencegahan gores serta korosi selama kirim</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menjaga kualitas permukaan mengilap sampai ke lantai pelanggan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ring rolling secara tepat dalam rangkaian besaran dan hubungan kunci pada ring rolling. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ring rolling — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu menjaga kualitas permukaan mengilap sampai ke lantai pelanggan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam besaran dan hubungan kunci pada ring rolling</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung ring rolling pada subbab ini</li>
-    <li>Kerangka: pembentukan mengubah bentuk lewat deformasi plastis; dimensi hitung terkait: riser memberi makan penyusutan; gating mengatur aliran</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Sasaran teknis Pengepakan dan pencegahan gores serta korosi selama kirim: memastikan pembaca mampu menjaga kualitas permukaan mengilap sampai ke lantai pelanggan.</li><li>Fokus prosedur (3 langkah): Bungkus koil baja rapat bebas embun air.</li><li>Batasan pembahasan: Tidak membahas logistik ekspor kontainer laut.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ring rolling dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — pembentukan mengubah bentuk lewat deformasi plastis. Pembaca dikenalkan pada kosakata pokoknya — ring rolling — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada ring rolling, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Profil aluminium mudah tergores bila saling bergesekan saat pengiriman, sedangkan koil baja dingin wajib dilapisi oli tipis dan kertas anti-karat (VCI) untuk mencegah bintik karat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ring rolling bertumpu pada pakem kelompok ini: pengerjaan panas di atas suhu rekristalisasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ring rolling dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Pasang sekat kertas/karton di antara profil aluminium; 2. Bungkus koil baja rapat bebas embun air; 3. Simpan di gudang kering beralas palet.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada ring rolling diambil kasus yang memuat ring rolling, lalu ring rolling dikerjakan mengikuti pakem riser memberi makan penyusutan; gating mengatur aliran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ring rolling dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ring rolling harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Dari $1000\text{ kg}$ koil kirim, $20\text{ kg}$ ditolak karena karat tepi akibat terpal bocor. Berapa persen kerugiannya? <em>Kunci singkat:</em> $(20/1000)\times 100\% = 2{,}0\%$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada ring rolling dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme ring rolling langkah demi langkah") dan subbab berikutnya ("Penerapan ring rolling pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas logistik ekspor kontainer laut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme ring rolling langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, ring rolling kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan ring rolling pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada ring rolling dengan pakem die casting: siklus detik sampai menit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan ring rolling pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ring rolling secara tepat dalam rangkaian besaran dan hubungan kunci pada ring rolling. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ring rolling tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan ring rolling pada kasus nyata dalam besaran dan hubungan kunci pada ring rolling</li>
-    <li>Kerangka: riser memberi makan penyusutan; gating mengatur aliran; kerangka kerja terkait: pembentukan mengubah bentuk lewat deformasi plastis</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ring rolling, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: die casting: siklus detik sampai menit. Istilah penyusunnya — ring rolling — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada ring rolling. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: riser memberi makan penyusutan; gating mengatur aliran. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ring rolling.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ring rolling, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada ring rolling yang memuat ring rolling: diketahui dan ditanyakan ditulis lebih dulu, pakem deep drawing dan ekstrusi membentuk profil panjang diterapkan pada ring rolling baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ring rolling diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ring rolling, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada ring rolling dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung ring rolling") dan subbab berikutnya ("Pertanyaan terbuka terkait ring rolling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung ring rolling" sebagai bekal masuk; tanpa bekal itu, ring rolling kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait ring rolling", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem porositas susut dan gas adalah cacat cor utama dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Slitting dan blanking koil hasil rolling</em>, subbab ini menjadi fondasi langsung untuk <em>Perbedaan finishing anodisasi vs powder coating pada profil</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada ring rolling ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (riser memberi makan penyusutan; gating mengatur aliran); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menumpuk profil aluminium anodisasi langsung bersentuhan tanpa lapisan pemisah pelindung.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait ring rolling</h3></summary>
+  <summary><h3>D. Perbedaan finishing anodisasi vs powder coating pada profil</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memilih pelindung permukaan sesuai estetika dan ketahanan cuaca.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ring rolling secara tepat dalam rangkaian besaran dan hubungan kunci pada ring rolling. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ring rolling dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu memilih pelindung permukaan sesuai estetika dan ketahanan cuaca.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait ring rolling dalam besaran dan hubungan kunci pada ring rolling</li>
-    <li>Kerangka: deep drawing dan ekstrusi membentuk profil panjang; dimensi hitung terkait: die casting: siklus detik sampai menit</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Sasaran teknis Perbedaan finishing anodisasi vs powder coating pada profil: memastikan pembaca mampu memilih pelindung permukaan sesuai estetika dan ketahanan cuaca.</li><li>Fokus prosedur (3 langkah): Tentukan ketebalan lapisan sesuai paparan luar ruang.</li><li>Batasan pembahasan: Tidak mencakup kimia bak elektrolisis anodisasi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ring rolling sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pembentukan mengubah bentuk lewat deformasi plastis. Istilah penyusunnya — ring rolling — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada ring rolling. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Anodisasi membentuk lapisan oksida keras menyatu dengan aluminium (tahan gores, tampilan metalik); powder coating memberi warna tebal seragam yang mampu menutupi goresan ekstrusi ringan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ring rolling diringkas oleh pakem kelompok berikut: pengerjaan panas di atas suhu rekristalisasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ring rolling pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Bersihkan dan etsa permukaan profil sebelum pelapisan; 2. Tentukan ketebalan lapisan sesuai paparan luar ruang; 3. Uji adhesi dan ketahanan UV sesuai standar arsitektur.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ring rolling dari awal sampai akhir: rumusan soal, penerapan pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat pada ring rolling, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ring rolling yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ring rolling dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Tebal lapisan anodisasi arsitektur standar $20\,\mu\text{m}$ dibandingkan powder coating $60\,\mu\text{m}$. Berapa rasio tebalnya? <em>Kunci singkat:</em> $60 / 20 = 3{,}0$ kali lebih tebal powder coating.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada ring rolling dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan ring rolling pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup kimia bak elektrolisis anodisasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan ring rolling pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, ring rolling kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada ring rolling untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang contoh produk (kusen aluminium, rel, baut)". Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem riser memberi makan penyusutan; gating mengatur aliran; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ring rolling sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Pengepakan dan pencegahan gores serta korosi selama kirim</em>, subbab ini menjadi fondasi langsung untuk <em>Menyiapkan lembaran untuk tahap deep drawing (Buku 37)</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memilih anodisasi bening tipis untuk menyamarkan cacat garis gores dalam dari die aus.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Menyiapkan lembaran untuk tahap deep drawing (Buku 37)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memastikan sifat tarik, kehalusan, dan ketebalan koil ideal sebelum ditarik.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memastikan sifat tarik, kehalusan, dan ketebalan koil ideal sebelum ditarik.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Sasaran teknis Menyiapkan lembaran untuk tahap deep drawing (Buku 37): memastikan pembaca mampu memastikan sifat tarik, kehalusan, dan ketebalan koil ideal sebelum ditarik.</li><li>Fokus prosedur (3 langkah): Periksa bebas cacat gelombang tepi.</li><li>Batasan pembahasan: Proses deep drawing dibahas penuh pada Buku 37.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kualitas lembaran hasil rolling menentukan sukses atau gagalnya proses deep drawing di Buku 37; kerataan tinggi, arah serat teratur, dan bebas geram tepi mutlak disyaratkan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Verifikasi sertifikat nilai $n$ dan $r$-value koil; 2. Periksa bebas cacat gelombang tepi; 3. Pastikan lebar koil sesuai ukuran blanking.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Koil tebal $1{,}0\text{ mm}$ diterima dengan toleransi $\pm 0{,}02\text{ mm}$; variasi terukur $0{,}99$–$1{,}01\text{ mm}$. Siapkah masuk lini deep drawing? <em>Kunci singkat:</em> Ya, sangat stabil untuk celah die presisi.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Proses deep drawing dibahas penuh pada Buku 37.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan pembahasan <em>Perbedaan finishing anodisasi vs powder coating pada profil</em>, subbab ini menjadi fondasi langsung untuk <em>Friction stir extrusion untuk mendaur ulang serpih logam padat</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengirim koil bergelombang tepi ke lini stamped otomotif hingga memicu kerutan parah.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Salah tafsir yang lazim tentang contoh produk (kusen aluminium, rel, baut)</h2></summary>
+<summary><h2>Bab 15: Inovasi proses: ekstrusi gesek, tailor-rolled blanks, dan hemat energi</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengecoran, Tempa, dan Pembentukan Logam). Isi bab bergerak melalui pengertian contoh produk (kusen aluminium, rel, baut) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar contoh produk (kusen aluminium, rel, baut); Mekanisme contoh produk (kusen aluminium, rel, baut) langkah demi langkah; Penerapan contoh produk (kusen aluminium, rel, baut) pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang contoh produk (kusen aluminium, rel, baut) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Inovasi proses: ekstrusi gesek, tailor-rolled blanks, dan hemat energi melalui rangkaian materi: Friction stir extrusion untuk mendaur ulang serpih logam padat, Tailor-rolled blanks (TRB) untuk rangka otomotif ringan, Micro-extrusion untuk komponen elektronik dan medis, Daur ulang tertutup aluminium ekstrusi dan jejak karbon rendah, Digitalisasi AGC dan optimasi energi berbasis data.</p>
 
   <details>
-  <summary><h3>A. Pengertian contoh produk (kusen aluminium, rel, baut) dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Friction stir extrusion untuk mendaur ulang serpih logam padat</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu mengubah serpih bubut langsung menjadi kawat/batang tanpa peleburan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh produk (kusen aluminium, rel, baut) secara tepat dalam rangkaian salah tafsir yang lazim tentang contoh produk (kusen aluminium, rel, baut). Pada akhir subbab, pembaca sanggup membedakan contoh produk (kusen aluminium dari baut) dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang contoh produk (kusen aluminium, rel, baut).</p>
+  <p>Pembaca mampu mengubah serpih bubut langsung menjadi kawat/batang tanpa peleburan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian contoh produk (kusen aluminium dalam salah tafsir yang lazim tentang contoh produk (kusen aluminium, rel, baut)</li>
-    <li>Pokok baut) pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: pengerjaan panas di atas suhu rekristalisasi; kerangka kerja terkait: die casting: siklus detik sampai menit</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Sasaran teknis Friction stir extrusion untuk mendaur ulang serpih logam padat: memastikan pembaca mampu mengubah serpih bubut langsung menjadi kawat/batang tanpa peleburan.</li><li>Fokus prosedur (3 langkah): Padatkan ke dalam kontainer die putar.</li><li>Batasan pembahasan: Tidak membahas desain pahat friction stir welding.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh produk (kusen aluminium, rel, baut), dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pembentukan mengubah bentuk lewat deformasi plastis. Unsur istilah yang menyusunnya (contoh produk (kusen aluminium; baut)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang contoh produk (kusen aluminium, rel, baut) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Friction stir extrusion menggunakan putaran alat bertekanan tinggi untuk memanaskan serpih aluminium atau magnesium lewat gesekan lalu mengekstrusinya menjadi batang padat dengan energi jauh lebih kecil.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh produk (kusen aluminium, rel, baut).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh produk (kusen aluminium, rel, baut), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Kumpulkan serpih bersih dari mesin CNC; 2. Padatkan ke dalam kontainer die putar; 3. Kendalikan kecepatan putar dan gaya tekan hingga batang padat keluar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang contoh produk (kusen aluminium, rel, baut) yang memuat contoh produk (kusen aluminium: diketahui dan ditanyakan ditulis lebih dulu, pakem deep drawing dan ekstrusi membentuk profil panjang diterapkan pada contoh produk (kusen aluminium, rel, baut) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh produk (kusen aluminium diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh produk (kusen aluminium, rel, baut), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Proses padat ini memangkas konsumsi energi hingga $90\%$ dibanding peleburan ulang penuh. Dari $100\text{ MJ}$, berapa sisa energi yang dibutuhkan? <em>Kunci singkat:</em> $10\text{ MJ}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang contoh produk (kusen aluminium, rel, baut). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar contoh produk (kusen aluminium, rel, baut)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas desain pahat friction stir welding.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh produk (kusen aluminium, rel, baut) meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang contoh produk (kusen aluminium, rel, baut). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar contoh produk (kusen aluminium, rel, baut)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem die casting: siklus detik sampai menit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Menyiapkan lembaran untuk tahap deep drawing (Buku 37)</em>, subbab ini menjadi fondasi langsung untuk <em>Tailor-rolled blanks (TRB) untuk rangka otomotif ringan</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan serpih bercampur oli kotor dan baja ke kontainer friction stir extrusion.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar contoh produk (kusen aluminium, rel, baut)</h3></summary>
+  <summary><h3>B. Tailor-rolled blanks (TRB) untuk rangka otomotif ringan</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu mengubah ketebalan koil secara terprogram sepanjang panjang lembaran.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh produk (kusen aluminium, rel, baut) secara tepat dalam rangkaian salah tafsir yang lazim tentang contoh produk (kusen aluminium, rel, baut). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh produk (kusen aluminium — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu mengubah ketebalan koil secara terprogram sepanjang panjang lembaran.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang contoh produk (kusen aluminium, rel, baut)</li>
-    <li>Pokok hubungan dasar contoh produk (kusen aluminium pada subbab ini</li>
-    <li>Pokok baut) pada subbab ini</li>
-    <li>Kerangka: pembentukan mengubah bentuk lewat deformasi plastis; dimensi hitung terkait: porositas susut dan gas adalah cacat cor utama</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <ul><li>Sasaran teknis Tailor-rolled blanks (TRB) untuk rangka otomotif ringan: memastikan pembaca mampu mengubah ketebalan koil secara terprogram sepanjang panjang lembaran.</li><li>Fokus prosedur (3 langkah): Kendalikan transisi miring ketebalan secara mulus.</li><li>Batasan pembahasan: Tidak membahas proses tailor-welded blanks laser.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh produk (kusen aluminium, rel, baut), dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: die casting: siklus detik sampai menit. Unsur istilah yang menyusunnya (contoh produk (kusen aluminium; baut)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang contoh produk (kusen aluminium, rel, baut) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Dengan menggerakkan celah rol secara dinamis berbasis komputer saat pengerolan dingin, satu pelat memiliki zona tebal di area beban tinggi dan zona tipis di area beban ringan tanpa sambungan las.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh produk (kusen aluminium, rel, baut).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh produk (kusen aluminium, rel, baut), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Tetapkan profil ketebalan berdasarkan peta beban tabrak kendaraan; 2. Kendalikan transisi miring ketebalan secara mulus; 3. Verifikasi keseragaman sifat mekanik di zona transisi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang contoh produk (kusen aluminium, rel, baut) yang memuat contoh produk (kusen aluminium: diketahui dan ditanyakan ditulis lebih dulu, pakem riser memberi makan penyusutan; gating mengatur aliran diterapkan pada contoh produk (kusen aluminium, rel, baut) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh produk (kusen aluminium diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh produk (kusen aluminium, rel, baut), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pelat TRB memangkas massa komponen struktural sebesar $20\%$ dari $15\text{ kg}$. Berapa bobot akhir komponen? <em>Kunci singkat:</em> $15 \times 0{,}80 = 12\text{ kg}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang contoh produk (kusen aluminium, rel, baut) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian contoh produk (kusen aluminium, rel, baut) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme contoh produk (kusen aluminium, rel, baut) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas proses tailor-welded blanks laser.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian contoh produk (kusen aluminium, rel, baut) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, contoh produk (kusen aluminium, rel, baut) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme contoh produk (kusen aluminium, rel, baut) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem pembentukan mengubah bentuk lewat deformasi plastis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Friction stir extrusion untuk mendaur ulang serpih logam padat</em>, subbab ini menjadi fondasi langsung untuk <em>Micro-extrusion untuk komponen elektronik dan medis</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh produk (kusen aluminium, rel, baut) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pembekuan: pendinginan cair, kristalisasi, penyusutan padat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Membuat transisi ketebalan terlalu curam hingga memicu robekan saat pembentukan lanjutan.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme contoh produk (kusen aluminium, rel, baut) langkah demi langkah</h3></summary>
+  <summary><h3>C. Micro-extrusion untuk komponen elektronik dan medis</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu membentuk profil mini berdimensi sub-milimeter dengan toleransi ketat.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh produk (kusen aluminium, rel, baut) secara tepat dalam rangkaian salah tafsir yang lazim tentang contoh produk (kusen aluminium, rel, baut). Pada akhir subbab, pembaca sanggup membedakan contoh produk (kusen aluminium dari baut) dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang contoh produk (kusen aluminium, rel, baut).</p>
+  <p>Pembaca mampu membentuk profil mini berdimensi sub-milimeter dengan toleransi ketat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme contoh produk (kusen aluminium dalam salah tafsir yang lazim tentang contoh produk (kusen aluminium, rel, baut)</li>
-    <li>Pokok baut) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: pembekuan: pendinginan cair, kristalisasi, penyusutan padat; dimensi hitung terkait: pengerjaan panas di atas suhu rekristalisasi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Sasaran teknis Micro-extrusion untuk komponen elektronik dan medis: memastikan pembaca mampu membentuk profil mini berdimensi sub-milimeter dengan toleransi ketat.</li><li>Fokus prosedur (3 langkah): Gunakan die berlapis intan/karbida presisi tinggi.</li><li>Batasan pembahasan: Tidak mencakup teknologi LIGA MEMS.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh produk (kusen aluminium, rel, baut) sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pembentukan mengubah bentuk lewat deformasi plastis. Pembaca dikenalkan pada kosakata pokoknya — contoh produk (kusen aluminium; baut) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang contoh produk (kusen aluminium, rel, baut), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Micro-extrusion mengolah kawat atau tabung ultra-halus untuk konektor elektronik, heatsink mini, dan komponen implan dengan kendali ukuran butir sangat halus.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh produk (kusen aluminium, rel, baut) diringkas oleh pakem kelompok berikut: riser memberi makan penyusutan; gating mengatur aliran. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh produk (kusen aluminium, rel, baut) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Pastikan ukuran butir bahan baku jauh lebih kecil daripada tebal dinding terkecil; 2. Gunakan die berlapis intan/karbida presisi tinggi; 3. Inspeksi dengan mikroskop optik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh produk (kusen aluminium dari awal sampai akhir: rumusan soal, penerapan pakem pengerjaan panas di atas suhu rekristalisasi pada contoh produk (kusen aluminium, rel, baut), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh produk (kusen aluminium yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh produk (kusen aluminium, rel, baut) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Dinding tabung mikro bertebalan $100\,\mu\text{m}$ sebaiknya memakai bahan baku berukuran butir maksimal $10\,\mu\text{m}$ (rasio $\ge 10$ butir). Berapa rasio jika butir $5\,\mu\text{m}$? <em>Kunci singkat:</em> $100/5 = 20$ butir (sangat seragam).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang contoh produk (kusen aluminium, rel, baut). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar contoh produk (kusen aluminium, rel, baut)") dan subbab berikutnya ("Penerapan contoh produk (kusen aluminium, rel, baut) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup teknologi LIGA MEMS.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar contoh produk (kusen aluminium, rel, baut)" sebagai bekal masuk; tanpa bekal itu, contoh produk (kusen aluminium, rel, baut) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan contoh produk (kusen aluminium, rel, baut) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem die casting: siklus detik sampai menit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh produk (kusen aluminium, rel, baut) sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Tailor-rolled blanks (TRB) untuk rangka otomotif ringan</em>, subbab ini menjadi fondasi langsung untuk <em>Daur ulang tertutup aluminium ekstrusi dan jejak karbon rendah</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh produk (kusen aluminium, rel, baut) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang contoh produk (kusen aluminium, rel, baut). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem riser memberi makan penyusutan; gating mengatur aliran, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memakai batang logam berbutir kasar untuk ekstrusi mikro sehingga permukaan menjadi kulit jeruk dan robek.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Penerapan contoh produk (kusen aluminium, rel, baut) pada kasus nyata</h3></summary>
+  <summary><h3>D. Daur ulang tertutup aluminium ekstrusi dan jejak karbon rendah</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memanfaatkan billet daur ulang untuk menurunkan emisi karbon produk.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh produk (kusen aluminium, rel, baut) secara tepat dalam rangkaian salah tafsir yang lazim tentang contoh produk (kusen aluminium, rel, baut). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh produk (kusen aluminium dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu memanfaatkan billet daur ulang untuk menurunkan emisi karbon produk.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan contoh produk (kusen aluminium dalam salah tafsir yang lazim tentang contoh produk (kusen aluminium, rel, baut)</li>
-    <li>Pokok baut) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: porositas susut dan gas adalah cacat cor utama; kerangka kerja terkait: die casting: siklus detik sampai menit</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Sasaran teknis Daur ulang tertutup aluminium ekstrusi dan jejak karbon rendah: memastikan pembaca mampu memanfaatkan billet daur ulang untuk menurunkan emisi karbon produk.</li><li>Fokus prosedur (3 langkah): Pisahkan skrap internal secara ketat di pabrik.</li><li>Batasan pembahasan: Tidak membahas standar pelaporan LCA ISO 14040.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh produk (kusen aluminium, rel, baut), dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pengerjaan panas di atas suhu rekristalisasi. Istilah penyusunnya — contoh produk (kusen aluminium; baut) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang contoh produk (kusen aluminium, rel, baut). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pemasok ekstrusi modern menawarkan billet rendah karbon dengan kandungan skrap tinggi yang sifat mekaniknya tetap setara billet primer bila komposisi dikendalikan ketat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh produk (kusen aluminium, rel, baut).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh produk (kusen aluminium, rel, baut), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Verifikasi sertifikat kandungan skrap dan komposisi kimia billet; 2. Pisahkan skrap internal secara ketat di pabrik; 3. Dokumentasikan penghematan emisi $\text{CO}_2$ per ton.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang contoh produk (kusen aluminium, rel, baut) yang memuat contoh produk (kusen aluminium: diketahui dan ditanyakan ditulis lebih dulu, pakem pembentukan mengubah bentuk lewat deformasi plastis diterapkan pada contoh produk (kusen aluminium, rel, baut) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh produk (kusen aluminium diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh produk (kusen aluminium, rel, baut), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Billet primer memancarkan $12\text{ kg CO}_2/\text{kg}$ dibanding daur ulang $1{,}5\text{ kg CO}_2/\text{kg}$. Berapa persen pengurangan emisinya? <em>Kunci singkat:</em> $((12 - 1{,}5)/12)\times 100\% = 87{,}5\%$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang contoh produk (kusen aluminium, rel, baut). Ruang subbab sebelumnya ("Mekanisme contoh produk (kusen aluminium, rel, baut) langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai contoh produk (kusen aluminium, rel, baut)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas standar pelaporan LCA ISO 14040.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme contoh produk (kusen aluminium, rel, baut) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, contoh produk (kusen aluminium, rel, baut) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai contoh produk (kusen aluminium, rel, baut)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem die casting: siklus detik sampai menit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Micro-extrusion untuk komponen elektronik dan medis</em>, subbab ini menjadi fondasi langsung untuk <em>Digitalisasi AGC dan optimasi energi berbasis data</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh produk (kusen aluminium, rel, baut) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pembekuan: pendinginan cair, kristalisasi, penyusutan padat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mencampur skrap berlapis cat tebal tanpa pra-pembersihan ke dalam tungku peleburan billet.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai contoh produk (kusen aluminium, rel, baut)</h3></summary>
+  <summary><h3>E. Digitalisasi AGC dan optimasi energi berbasis data</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menekan konsumsi listrik roll/press melalui penjadwalan cerdas.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh produk (kusen aluminium, rel, baut) secara tepat dalam rangkaian salah tafsir yang lazim tentang contoh produk (kusen aluminium, rel, baut). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh produk (kusen aluminium dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu menekan konsumsi listrik roll/press melalui penjadwalan cerdas.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai contoh produk (kusen aluminium dalam salah tafsir yang lazim tentang contoh produk (kusen aluminium, rel, baut)</li>
-    <li>Pokok baut) pada subbab ini</li>
-    <li>Kerangka: die casting: siklus detik sampai menit; kerangka kerja terkait: riser memberi makan penyusutan; gating mengatur aliran</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Sasaran teknis Digitalisasi AGC dan optimasi energi berbasis data: memastikan pembaca mampu menekan konsumsi listrik roll/press melalui penjadwalan cerdas.</li><li>Fokus prosedur (3 langkah): Bandingkan kWh/ton antar shift dan antar produk.</li><li>Batasan pembahasan: Tidak membahas arsitektur cloud SCADA.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh produk (kusen aluminium, rel, baut) dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — riser memberi makan penyusutan; gating mengatur aliran. Istilah penyusunnya — contoh produk (kusen aluminium; baut) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang contoh produk (kusen aluminium, rel, baut). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pemantauan arus motor dan suhu billet waktu nyata membantu pabrik mendeteksi gesekan abnormal sejak dini serta mengoptimalkan urutan produksi panas guna menekan energi idle.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh produk (kusen aluminium, rel, baut) bertumpu pada pakem kelompok ini: die casting: siklus detik sampai menit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh produk (kusen aluminium, rel, baut) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Pasang meter energi per lini utama; 2. Bandingkan kWh/ton antar shift dan antar produk; 3. Perbaiki lini yang mengalami lonjakan energi tak wajar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang contoh produk (kusen aluminium, rel, baut) diambil kasus yang memuat contoh produk (kusen aluminium, lalu contoh produk (kusen aluminium, rel, baut) dikerjakan mengikuti pakem deep drawing dan ekstrusi membentuk profil panjang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh produk (kusen aluminium dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh produk (kusen aluminium, rel, baut) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pengurangan energi idle tungku memangkas konsumsi dari $600\text{ kWh/ton}$ menjadi $540\text{ kWh/ton}$. Berapa persen penghematannya? <em>Kunci singkat:</em> $(60 / 600)\times 100\% = 10\%$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang contoh produk (kusen aluminium, rel, baut). Ruang subbab sebelumnya ("Penerapan contoh produk (kusen aluminium, rel, baut) pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan contoh produk (kusen aluminium, rel, baut)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas arsitektur cloud SCADA.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan contoh produk (kusen aluminium, rel, baut) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, contoh produk (kusen aluminium, rel, baut) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan contoh produk (kusen aluminium, rel, baut)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang contoh produk (kusen aluminium, rel, baut) dengan pakem pembentukan mengubah bentuk lewat deformasi plastis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pembahasan <em>Daur ulang tertutup aluminium ekstrusi dan jejak karbon rendah</em>, subbab ini menjadi fondasi langsung untuk <em>Matriks bentuk produk, panjang, dan ketebalan</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh produk (kusen aluminium, rel, baut), kekeliruan khas pembaca adalah tertukar antara contoh produk (kusen aluminium dan baut), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan contoh produk (kusen aluminium, rel, baut)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh produk (kusen aluminium, rel, baut) secara tepat dalam rangkaian salah tafsir yang lazim tentang contoh produk (kusen aluminium, rel, baut). Pada akhir subbab, pembaca sanggup membedakan contoh produk (kusen aluminium dari baut) dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang contoh produk (kusen aluminium, rel, baut).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan contoh produk (kusen aluminium dalam salah tafsir yang lazim tentang contoh produk (kusen aluminium, rel, baut)</li>
-    <li>Pokok baut) pada subbab ini</li>
-    <li>Kerangka: deep drawing dan ekstrusi membentuk profil panjang; dimensi hitung terkait: pembentukan mengubah bentuk lewat deformasi plastis</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh produk (kusen aluminium, rel, baut) dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — riser memberi makan penyusutan; gating mengatur aliran. Unsur istilah yang menyusunnya (contoh produk (kusen aluminium; baut)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang contoh produk (kusen aluminium, rel, baut) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh produk (kusen aluminium, rel, baut) bertumpu pada pakem kelompok ini: porositas susut dan gas adalah cacat cor utama. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh produk (kusen aluminium, rel, baut) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang contoh produk (kusen aluminium, rel, baut) diambil kasus yang memuat contoh produk (kusen aluminium, lalu contoh produk (kusen aluminium, rel, baut) dikerjakan mengikuti pakem pembentukan mengubah bentuk lewat deformasi plastis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh produk (kusen aluminium dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh produk (kusen aluminium, rel, baut) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang contoh produk (kusen aluminium, rel, baut) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai contoh produk (kusen aluminium, rel, baut)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai contoh produk (kusen aluminium, rel, baut)" sebagai bekal masuk; tanpa bekal itu, contoh produk (kusen aluminium, rel, baut) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang contoh produk (kusen aluminium, rel, baut) untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan cold heading untuk baut dan paku". Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang contoh produk (kusen aluminium, rel, baut) dengan pakem die casting: siklus detik sampai menit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh produk (kusen aluminium, rel, baut), kekeliruan khas pembaca adalah tertukar antara contoh produk (kusen aluminium dan baut), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Membiarkan press dan pompa hidrolik berjalan beban penuh selama waktu jeda panjang.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Contoh penerapan gagasan cold heading untuk baut dan paku</h2></summary>
+<summary><h2>Bab 16: Perbandingan cepat ekstrusi, rolling, dan drawing</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengecoran, Tempa, dan Pembentukan Logam). Isi bab bergerak melalui bukti, data, dan contoh pendukung cold heading untuk baut dan paku; Penerapan cold heading untuk baut dan paku pada kasus nyata; Batas keabsahan dan kegagalan model cold heading untuk baut dan paku; Salah tafsir yang lazim mengenai cold heading untuk baut dan paku. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan cold heading untuk baut dan paku sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Perbandingan cepat ekstrusi, rolling, dan drawing melalui rangkaian materi: Matriks bentuk produk, panjang, dan ketebalan, Trade-off investasi alat (die/rol) vs volume produksi, Perbandingan ketelitian dimensi dan kekasaran permukaan, Perbandingan kebutuhan energi dan efisiensi bahan, Studi pemilihan cepat lima skenario industri nyata.</p>
 
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung cold heading untuk baut dan paku</h3></summary>
+  <summary><h3>A. Matriks bentuk produk, panjang, dan ketebalan</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memilih proses paling sesuai untuk geometri target dalam satu menit.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cold heading untuk baut dan paku secara tepat dalam rangkaian contoh penerapan gagasan cold heading untuk baut dan paku. Pada akhir subbab, pembaca sanggup membedakan cold heading untuk baut dari paku dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan cold heading untuk baut dan paku.</p>
+  <p>Pembaca mampu memilih proses paling sesuai untuk geometri target dalam satu menit.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan cold heading untuk baut dan paku</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung cold heading untuk baut pada subbab ini</li>
-    <li>Kerangka: porositas susut dan gas adalah cacat cor utama; dimensi hitung terkait: die casting: siklus detik sampai menit</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Sasaran teknis Matriks bentuk produk, panjang, dan ketebalan: memastikan pembaca mampu memilih proses paling sesuai untuk geometri target dalam satu menit.</li><li>Fokus prosedur (3 langkah): Cek apakah berupa lembaran lebar (rolling).</li><li>Batasan pembahasan: Tidak mencakup proses pengecoran logam cair.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cold heading untuk baut dan paku, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pembentukan mengubah bentuk lewat deformasi plastis. Istilah penyusunnya — cold heading untuk baut; paku — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan cold heading untuk baut dan paku. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Ekstrusi unggul untuk profil 2D rumit berongga; flat rolling unggul untuk lembaran/pelat lebar; shape rolling unggul untuk baja struktural panjang; drawing unggul untuk kawat/batang halus presisi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pengerjaan panas di atas suhu rekristalisasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cold heading untuk baut dan paku.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cold heading untuk baut dan paku, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Cek apakah penampang berongga rumit (ekstrusi); 2. Cek apakah berupa lembaran lebar (rolling); 3. Cek apakah berdiameter kecil sangat panjang (drawing).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan cold heading untuk baut dan paku yang memuat cold heading untuk baut: diketahui dan ditanyakan ditulis lebih dulu, pakem porositas susut dan gas adalah cacat cor utama diterapkan pada cold heading untuk baut dan paku baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cold heading untuk baut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cold heading untuk baut dan paku, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Produk berupa bingkai pintu berongga multi-kamar aluminium panjang $6\text{ m}$. Proses mana yang paling tepat? <em>Kunci singkat:</em> Ekstrusi panas menggunakan porthole die.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan cold heading untuk baut dan paku. Ruang subbab berikutnya ("Penerapan cold heading untuk baut dan paku pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup proses pengecoran logam cair.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, cold heading untuk baut dan paku meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan cold heading untuk baut dan paku. Ke depan, hasilnya diteruskan ke "Penerapan cold heading untuk baut dan paku pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem riser memberi makan penyusutan; gating mengatur aliran dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan cold heading untuk baut dan paku pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cold heading untuk baut dan paku secara tepat dalam rangkaian contoh penerapan gagasan cold heading untuk baut dan paku. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cold heading untuk baut — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan cold heading untuk baut dalam contoh penerapan gagasan cold heading untuk baut dan paku</li>
-    <li>Pokok paku pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: die casting: siklus detik sampai menit; kerangka kerja terkait: pembentukan mengubah bentuk lewat deformasi plastis</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cold heading untuk baut dan paku, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: deep drawing dan ekstrusi membentuk profil panjang. Pembaca dikenalkan pada kosakata pokoknya — cold heading untuk baut; paku — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan cold heading untuk baut dan paku, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pengerjaan panas di atas suhu rekristalisasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cold heading untuk baut dan paku.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cold heading untuk baut dan paku, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan cold heading untuk baut dan paku yang memuat cold heading untuk baut: diketahui dan ditanyakan ditulis lebih dulu, pakem porositas susut dan gas adalah cacat cor utama diterapkan pada cold heading untuk baut dan paku baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cold heading untuk baut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cold heading untuk baut dan paku, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan cold heading untuk baut dan paku. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung cold heading untuk baut dan paku") dan subbab berikutnya ("Batas keabsahan dan kegagalan model cold heading untuk baut dan paku") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung cold heading untuk baut dan paku" sebagai bekal masuk; tanpa bekal itu, cold heading untuk baut dan paku kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model cold heading untuk baut dan paku", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem riser memberi makan penyusutan; gating mengatur aliran dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Digitalisasi AGC dan optimasi energi berbasis data</em>, subbab ini menjadi fondasi langsung untuk <em>Trade-off investasi alat (die/rol) vs volume produksi</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada cold heading untuk baut dan paku ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pengerjaan panas di atas suhu rekristalisasi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mencoba mengerol profil aluminium berongga multi-kamar yang mustahil dibuat dengan rol datar.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model cold heading untuk baut dan paku</h3></summary>
+  <summary><h3>B. Trade-off investasi alat (die/rol) vs volume produksi</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memahami kapan ekstrusi aluminium sangat ekonomis dibanding baja.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cold heading untuk baut dan paku secara tepat dalam rangkaian contoh penerapan gagasan cold heading untuk baut dan paku. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cold heading untuk baut dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu memahami kapan ekstrusi aluminium sangat ekonomis dibanding baja.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam contoh penerapan gagasan cold heading untuk baut dan paku</li>
-    <li>Pokok kegagalan model cold heading untuk baut pada subbab ini</li>
-    <li>Pokok paku pada subbab ini</li>
-    <li>Kerangka: pengerjaan panas di atas suhu rekristalisasi; kerangka kerja terkait: deep drawing dan ekstrusi membentuk profil panjang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Sasaran teknis Trade-off investasi alat (die/rol) vs volume produksi: memastikan pembaca mampu memahami kapan ekstrusi aluminium sangat ekonomis dibanding baja.</li><li>Fokus prosedur (3 langkah): Perkirakan volume pesanan tahunan dan umur produk.</li><li>Batasan pembahasan: Tidak mencakup pembiayaan investasi pabrik baru.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cold heading untuk baut dan paku, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pembentukan mengubah bentuk lewat deformasi plastis. Pembaca dikenalkan pada kosakata pokoknya — cold heading untuk baut; paku — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan cold heading untuk baut dan paku, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Biaya pembuatan satu die ekstrusi aluminium relatif murah (USD 1.000–5.000) dibanding satu set rol shape rolling baja yang menelan ratusan ribu dolar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cold heading untuk baut dan paku.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cold heading untuk baut dan paku, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Bandingkan biaya perkakas awal per kandidat proses; 2. Perkirakan volume pesanan tahunan dan umur produk; 3. Hitung titik impas biaya total per meter.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan cold heading untuk baut dan paku yang memuat cold heading untuk baut: diketahui dan ditanyakan ditulis lebih dulu, pakem porositas susut dan gas adalah cacat cor utama diterapkan pada cold heading untuk baut dan paku baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cold heading untuk baut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cold heading untuk baut dan paku, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Die ekstrusi USD 2.000 dipakai untuk $20.000\text{ m}$ profil. Berapa amortisasi die per meter? <em>Kunci singkat:</em> USD $0{,}10$/meter.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan cold heading untuk baut dan paku dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan cold heading untuk baut dan paku pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai cold heading untuk baut dan paku") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup pembiayaan investasi pabrik baru.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan cold heading untuk baut dan paku pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, cold heading untuk baut dan paku kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai cold heading untuk baut dan paku", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem die casting: siklus detik sampai menit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai cold heading untuk baut dan paku</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cold heading untuk baut dan paku secara tepat dalam rangkaian contoh penerapan gagasan cold heading untuk baut dan paku. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cold heading untuk baut dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai cold heading untuk baut dalam contoh penerapan gagasan cold heading untuk baut dan paku</li>
-    <li>Pokok paku pada subbab ini</li>
-    <li>Kerangka: pengerjaan panas di atas suhu rekristalisasi; dimensi hitung terkait: deep drawing dan ekstrusi membentuk profil panjang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cold heading untuk baut dan paku dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — die casting: siklus detik sampai menit. Pembaca dikenalkan pada kosakata pokoknya — cold heading untuk baut; paku — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan cold heading untuk baut dan paku, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cold heading untuk baut dan paku bertumpu pada pakem kelompok ini: pembentukan mengubah bentuk lewat deformasi plastis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cold heading untuk baut dan paku dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan cold heading untuk baut dan paku diambil kasus yang memuat cold heading untuk baut, lalu cold heading untuk baut dan paku dikerjakan mengikuti pakem pengerjaan panas di atas suhu rekristalisasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cold heading untuk baut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cold heading untuk baut dan paku harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan cold heading untuk baut dan paku dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model cold heading untuk baut dan paku") dan subbab berikutnya ("Pertanyaan terbuka terkait cold heading untuk baut dan paku") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model cold heading untuk baut dan paku" sebagai bekal masuk; tanpa bekal itu, cold heading untuk baut dan paku kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait cold heading untuk baut dan paku", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan cold heading untuk baut dan paku dengan pakem riser memberi makan penyusutan; gating mengatur aliran; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pembahasan <em>Matriks bentuk produk, panjang, dan ketebalan</em>, subbab ini menjadi fondasi langsung untuk <em>Perbandingan ketelitian dimensi dan kekasaran permukaan</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada cold heading untuk baut dan paku, kekeliruan khas pembaca adalah tertukar antara cold heading untuk baut dan paku, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menghindari desain profil kustom aluminium karena mengira biaya cetakannya semahal cetakan tempa raksasa.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait cold heading untuk baut dan paku</h3></summary>
+  <summary><h3>C. Perbandingan ketelitian dimensi dan kekasaran permukaan</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menentukan apakah produk perlu proses finishing sekunder.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cold heading untuk baut dan paku secara tepat dalam rangkaian contoh penerapan gagasan cold heading untuk baut dan paku. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok cold heading untuk baut tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu menentukan apakah produk perlu proses finishing sekunder.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait cold heading untuk baut dalam contoh penerapan gagasan cold heading untuk baut dan paku</li>
-    <li>Pokok paku pada subbab ini</li>
-    <li>Kerangka: porositas susut dan gas adalah cacat cor utama; dimensi hitung terkait: die casting: siklus detik sampai menit</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Sasaran teknis Perbandingan ketelitian dimensi dan kekasaran permukaan: memastikan pembaca mampu menentukan apakah produk perlu proses finishing sekunder.</li><li>Fokus prosedur (3 langkah): Pilih proses dingin untuk permukaan siap pakai tanpa bubut.</li><li>Batasan pembahasan: Tidak membahas proses penggerindaan centerless.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cold heading untuk baut dan paku dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — deep drawing dan ekstrusi membentuk profil panjang. Istilah penyusunnya — cold heading untuk baut; paku — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan cold heading untuk baut dan paku. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pengerolan panas dan shape rolling menghasilkan permukaan kasar berkerak; ekstrusi aluminium cukup halus dan akurat; cold rolling dan cold drawing memberikan toleransi paling ketat dan permukaan paling halus.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cold heading untuk baut dan paku bertumpu pada pakem kelompok ini: die casting: siklus detik sampai menit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cold heading untuk baut dan paku dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Periksa toleransi gambar teknik komponen; 2. Pilih proses dingin untuk permukaan siap pakai tanpa bubut; 3. Rencanakan pickling/shot blast bila memakai proses panas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan cold heading untuk baut dan paku diambil kasus yang memuat cold heading untuk baut, lalu cold heading untuk baut dan paku dikerjakan mengikuti pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cold heading untuk baut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cold heading untuk baut dan paku harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Toleransi batang yang dibutuhkan adalah $\pm 0{,}02\text{ mm}$. Mana yang cocok: hot rolling atau cold drawing? <em>Kunci singkat:</em> Cold drawing karena bebas kerak dan berpresisi tinggi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan cold heading untuk baut dan paku dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai cold heading untuk baut dan paku") dan subbab berikutnya ("Sejarah singkat pemahaman tentang cold heading untuk baut dan paku") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas proses penggerindaan centerless.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai cold heading untuk baut dan paku" sebagai bekal masuk; tanpa bekal itu, cold heading untuk baut dan paku kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang cold heading untuk baut dan paku", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan cold heading untuk baut dan paku dengan pakem riser memberi makan penyusutan; gating mengatur aliran; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pembahasan <em>Trade-off investasi alat (die/rol) vs volume produksi</em>, subbab ini menjadi fondasi langsung untuk <em>Perbandingan kebutuhan energi dan efisiensi bahan</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memilih hot-rolled bar untuk poros presisi bantalan tanpa menambahkan kelonggaran bubut.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang cold heading untuk baut dan paku</h3></summary>
+  <summary><h3>D. Perbandingan kebutuhan energi dan efisiensi bahan</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menilai limbah bawaan tiap proses pembentukan kontinu.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cold heading untuk baut dan paku secara tepat dalam rangkaian contoh penerapan gagasan cold heading untuk baut dan paku. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cold heading untuk baut — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu menilai limbah bawaan tiap proses pembentukan kontinu.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang cold heading untuk baut dalam contoh penerapan gagasan cold heading untuk baut dan paku</li>
-    <li>Pokok paku pada subbab ini</li>
-    <li>Kerangka: pengerjaan panas di atas suhu rekristalisasi; dimensi hitung terkait: die casting: siklus detik sampai menit</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Sasaran teknis Perbandingan kebutuhan energi dan efisiensi bahan: memastikan pembaca mampu menilai limbah bawaan tiap proses pembentukan kontinu.</li><li>Fokus prosedur (3 langkah): Pastikan skrap bersih dipisahkan untuk daur ulang.</li><li>Batasan pembahasan: Tidak mencakup analisis dampak lingkungan global.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cold heading untuk baut dan paku, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pengerjaan panas di atas suhu rekristalisasi. Pembaca dikenalkan pada kosakata pokoknya — cold heading untuk baut; paku — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan cold heading untuk baut dan paku, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Wire drawing dan rolling kontinu hampir tidak menghasilkan limbah berarti (recovery $>95\%$); ekstrusi menyisakan butt discard dan ujung stretcher sehingga recovery berada di rentang $75$–$85\%$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cold heading untuk baut dan paku.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cold heading untuk baut dan paku, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Masukkan persentase limbah proses ke dalam kalkulasi biaya bahan baku; 2. Pastikan skrap bersih dipisahkan untuk daur ulang; 3. Evaluasi konsumsi energi pemanasan billet.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan cold heading untuk baut dan paku yang memuat cold heading untuk baut: diketahui dan ditanyakan ditulis lebih dulu, pakem riser memberi makan penyusutan; gating mengatur aliran diterapkan pada cold heading untuk baut dan paku baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cold heading untuk baut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cold heading untuk baut dan paku, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Jika recovery wire drawing $96\%$ dan ekstrusi $80\%$, berapa rasio kehilangan bahan masing-masing? <em>Kunci singkat:</em> Drawing $4\%$ vs ekstrusi $20\%$ ($5\times$ lebih tinggi limbah ekstrusi).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan cold heading untuk baut dan paku. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait cold heading untuk baut dan paku") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup analisis dampak lingkungan global.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait cold heading untuk baut dan paku" sebagai bekal masuk; tanpa bekal itu, cold heading untuk baut dan paku kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan cold heading untuk baut dan paku untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang prinsip kerja, peralatan, dan produk". Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem die casting: siklus detik sampai menit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Perbandingan ketelitian dimensi dan kekasaran permukaan</em>, subbab ini menjadi fondasi langsung untuk <em>Studi pemilihan cepat lima skenario industri nyata</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung harga produk ekstrusi hanya dari massa profil jadi tanpa memasukkan $20\%$ biaya butt/skrap.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Studi pemilihan cepat lima skenario industri nyata</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menguji kemampuan memilih proses secara tepat dan beralasan.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menguji kemampuan memilih proses secara tepat dan beralasan.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Sasaran teknis Studi pemilihan cepat lima skenario industri nyata: memastikan pembaca mampu menguji kemampuan memilih proses secara tepat dan beralasan.</li><li>Fokus prosedur (3 langkah): Tetapkan proses utama dan finishingnya.</li><li>Batasan pembahasan: Tidak mencakup proses perancangan ulang komponen.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Latihan memilih proses untuk: rel kereta, kaleng minuman, kabel tembaga, bodi mobil, dan cincin bantalan turbin menegaskan batas penerapan tiap teknologi.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Baca geometri, bahan, toleransi, dan volume tiap skenario; 2. Tetapkan proses utama dan finishingnya; 3. Jelaskan alasan menolak alternatif lain.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Tentukan proses utama untuk cincin bantalan diameter $800\text{ mm}$ dan kabel listrik $2\text{ mm}$. <em>Kunci singkat:</em> Cincin = ring rolling; kabel = wire drawing.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup proses perancangan ulang komponen.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan pembahasan <em>Perbandingan kebutuhan energi dan efisiensi bahan</em>, subbab ini menjadi fondasi langsung untuk <em>Daftar periksa pra-ekstrusi aluminium</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyebut semua pembentukan panjang sebagai ekstrusi tanpa membedakan rolling dan drawing.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Sejarah perkembangan pemahaman tentang prinsip kerja, peralatan, dan produk</h2></summary>
+<summary><h2>Bab 17: Daftar periksa rekayasa dan diagnosa lapangan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengecoran, Tempa, dan Pembentukan Logam). Isi bab bergerak melalui pengertian prinsip kerja, peralatan, dan produk dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar prinsip kerja, peralatan, dan produk; Mekanisme prinsip kerja, peralatan, dan produk langkah demi langkah; Penerapan prinsip kerja, peralatan, dan produk pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang prinsip kerja, peralatan, dan produk sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Daftar periksa rekayasa dan diagnosa lapangan melalui rangkaian materi: Daftar periksa pra-ekstrusi aluminium, Daftar periksa pra-rolling dan pengaturan draft aman, Diagnosa cepat tiga cacat teratas ekstrusi dan rolling, Perhitungan cepat kebutuhan bahan baku bulanan, Evaluasi keselamatan berkala operator lini kontinu.</p>
 
   <details>
-  <summary><h3>A. Pengertian prinsip kerja, peralatan, dan produk dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Daftar periksa pra-ekstrusi aluminium</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memverifikasi suhu billet, kontainer, die, dummy block, dan kecepatan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip kerja, peralatan, dan produk secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang prinsip kerja, peralatan, dan produk. Pada akhir subbab, pembaca sanggup membedakan prinsip kerja dari peralatan dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang prinsip kerja, peralatan, dan produk.</p>
+  <p>Pembaca mampu memverifikasi suhu billet, kontainer, die, dummy block, dan kecepatan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian prinsip kerja dalam sejarah perkembangan pemahaman tentang prinsip kerja, peralatan, dan produk</li>
-    <li>Pokok peralatan pada subbab ini</li>
-    <li>Pokok dan produk pada subbab ini</li>
-    <li>Kerangka: pengerjaan panas di atas suhu rekristalisasi; kerangka kerja terkait: die casting: siklus detik sampai menit</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Sasaran teknis Daftar periksa pra-ekstrusi aluminium: memastikan pembaca mampu memverifikasi suhu billet, kontainer, die, dummy block, dan kecepatan.</li><li>Fokus prosedur (3 langkah): Cek suhu preheat die dan kontainer.</li><li>Batasan pembahasan: Tidak menggantikan SOP internal pabrik.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti prinsip kerja, peralatan, dan produk sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: riser memberi makan penyusutan; gating mengatur aliran. Istilah penyusunnya — prinsip kerja; peralatan; dan produk — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang prinsip kerja, peralatan, dan produk. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pemeriksaan awal shift mencegah cacat mahal: pastikan suhu billet tepat, die sudah dipanaskan merata, dummy block tak bocor, dan meja pendingin bersih bebas benda tajam.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur prinsip kerja, peralatan, dan produk diringkas oleh pakem kelompok berikut: pengerjaan panas di atas suhu rekristalisasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi prinsip kerja, peralatan, dan produk pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Konfirmasi kode seri billet sesuai pesanan; 2. Cek suhu preheat die dan kontainer; 3. Periksa lurus-tidaknya profil pertama sebelum menaikkan kecepatan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus prinsip kerja dari awal sampai akhir: rumusan soal, penerapan pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat pada prinsip kerja, peralatan, dan produk, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data prinsip kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang prinsip kerja, peralatan, dan produk dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Dari $8$ item cek awal, $1$ item (pirometer keluar die) rusak. Apakah produksi boleh lanjut? <em>Kunci singkat:</em> Tidak, karena tanpa pemantauan suhu keluar risiko surface cracking dan gagal quench tinggi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang prinsip kerja, peralatan, dan produk. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar prinsip kerja, peralatan, dan produk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menggantikan SOP internal pabrik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, prinsip kerja, peralatan, dan produk meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang prinsip kerja, peralatan, dan produk. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar prinsip kerja, peralatan, dan produk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem deep drawing dan ekstrusi membentuk profil panjang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil prinsip kerja, peralatan, dan produk sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar prinsip kerja, peralatan, dan produk</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip kerja, peralatan, dan produk secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang prinsip kerja, peralatan, dan produk. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok prinsip kerja tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang prinsip kerja, peralatan, dan produk</li>
-    <li>Pokok hubungan dasar prinsip kerja pada subbab ini</li>
-    <li>Pokok peralatan pada subbab ini</li>
-    <li>Kerangka: pembentukan mengubah bentuk lewat deformasi plastis; kerangka kerja terkait: deep drawing dan ekstrusi membentuk profil panjang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti prinsip kerja, peralatan, dan produk sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: riser memberi makan penyusutan; gating mengatur aliran. Unsur istilah yang menyusunnya (prinsip kerja; peralatan; dan produk) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang prinsip kerja, peralatan, dan produk umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur prinsip kerja, peralatan, dan produk diringkas oleh pakem kelompok berikut: pembentukan mengubah bentuk lewat deformasi plastis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi prinsip kerja, peralatan, dan produk pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus prinsip kerja dari awal sampai akhir: rumusan soal, penerapan pakem pengerjaan panas di atas suhu rekristalisasi pada prinsip kerja, peralatan, dan produk, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data prinsip kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang prinsip kerja, peralatan, dan produk dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang prinsip kerja, peralatan, dan produk dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian prinsip kerja, peralatan, dan produk dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme prinsip kerja, peralatan, dan produk langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian prinsip kerja, peralatan, dan produk dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, prinsip kerja, peralatan, dan produk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme prinsip kerja, peralatan, dan produk langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil prinsip kerja, peralatan, dan produk sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Studi pemilihan cepat lima skenario industri nyata</em>, subbab ini menjadi fondasi langsung untuk <em>Daftar periksa pra-rolling dan pengaturan draft aman</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada prinsip kerja, peralatan, dan produk rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang prinsip kerja, peralatan, dan produk. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pembentukan mengubah bentuk lewat deformasi plastis, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memaksa menjalankan lini meski pemanas kontainer belum mencapai suhu kerja.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme prinsip kerja, peralatan, dan produk langkah demi langkah</h3></summary>
+  <summary><h3>B. Daftar periksa pra-rolling dan pengaturan draft aman</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memastikan draft, pelumas emulsi, crown rol, dan pengaman aktif.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip kerja, peralatan, dan produk secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang prinsip kerja, peralatan, dan produk. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai prinsip kerja — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu memastikan draft, pelumas emulsi, crown rol, dan pengaman aktif.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme prinsip kerja dalam sejarah perkembangan pemahaman tentang prinsip kerja, peralatan, dan produk</li>
-    <li>Pokok peralatan pada subbab ini</li>
-    <li>Pokok dan produk langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: pembentukan mengubah bentuk lewat deformasi plastis; dimensi hitung terkait: pembekuan: pendinginan cair, kristalisasi, penyusutan padat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Sasaran teknis Daftar periksa pra-rolling dan pengaturan draft aman: memastikan pembaca mampu memastikan draft, pelumas emulsi, crown rol, dan pengaman aktif.</li><li>Fokus prosedur (3 langkah): Cek kadar emulsi dan tekanan semprot nosel.</li><li>Batasan pembahasan: Tidak mencakup daftar periksa perawatan tahunan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah prinsip kerja, peralatan, dan produk, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pembentukan mengubah bentuk lewat deformasi plastis. Pembaca dikenalkan pada kosakata pokoknya — prinsip kerja; peralatan; dan produk — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang prinsip kerja, peralatan, dan produk, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Sebelum memasukkan pelat pertama, periksa batas sudut gigit rol, konsentrasi emulsi, kondisi visual rol, serta tombol darurat dan pagar pengaman nip point.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: die casting: siklus detik sampai menit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks prinsip kerja, peralatan, dan produk.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada prinsip kerja, peralatan, dan produk, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Hitung ulang $d_{\text{maks}} = \mu^2 R$ untuk bahan baru; 2. Cek kadar emulsi dan tekanan semprot nosel; 3. Verifikasi keselarasan celah rol kiri-kanan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang prinsip kerja, peralatan, dan produk yang memuat prinsip kerja: diketahui dan ditanyakan ditulis lebih dulu, pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat diterapkan pada prinsip kerja, peralatan, dan produk baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada prinsip kerja diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada prinsip kerja, peralatan, dan produk, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Jika celah kiri $1{,}00\text{ mm}$ dan kanan $1{,}06\text{ mm}$, apa dampaknya pada pelat? <em>Kunci singkat:</em> Pelat akan keluar melengkung (camber) ke arah sisi yang lebih tebal (kanan).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang prinsip kerja, peralatan, dan produk dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar prinsip kerja, peralatan, dan produk") dan subbab berikutnya ("Penerapan prinsip kerja, peralatan, dan produk pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup daftar periksa perawatan tahunan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar prinsip kerja, peralatan, dan produk" sebagai bekal masuk; tanpa bekal itu, prinsip kerja, peralatan, dan produk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan prinsip kerja, peralatan, dan produk pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem deep drawing dan ekstrusi membentuk profil panjang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Daftar periksa pra-ekstrusi aluminium</em>, subbab ini menjadi fondasi langsung untuk <em>Diagnosa cepat tiga cacat teratas ekstrusi dan rolling</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada prinsip kerja, peralatan, dan produk ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (die casting: siklus detik sampai menit); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Langsung mengerol paduan lebih keras memakai pengaturan celah rol sisa pesanan baja lunak sebelumnya.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Penerapan prinsip kerja, peralatan, dan produk pada kasus nyata</h3></summary>
+  <summary><h3>C. Diagnosa cepat tiga cacat teratas ekstrusi dan rolling</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu membuat bagan alur pemecahan masalah siap tempel di lantai produksi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip kerja, peralatan, dan produk secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang prinsip kerja, peralatan, dan produk. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil prinsip kerja dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu membuat bagan alur pemecahan masalah siap tempel di lantai produksi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan prinsip kerja dalam sejarah perkembangan pemahaman tentang prinsip kerja, peralatan, dan produk</li>
-    <li>Pokok peralatan pada subbab ini</li>
-    <li>Pokok dan produk pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: pembentukan mengubah bentuk lewat deformasi plastis; kerangka kerja terkait: porositas susut dan gas adalah cacat cor utama</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Sasaran teknis Diagnosa cepat tiga cacat teratas ekstrusi dan rolling: memastikan pembaca mampu membuat bagan alur pemecahan masalah siap tempel di lantai produksi.</li><li>Fokus prosedur (3 langkah): Periksa parameter suhu, kecepatan, dan pelumasan.</li><li>Batasan pembahasan: Tidak membahas teknik statistik 8D/Six Sigma penuh.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah prinsip kerja, peralatan, dan produk, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Istilah penyusunnya — prinsip kerja; peralatan; dan produk — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang prinsip kerja, peralatan, dan produk. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Retak tepi ekstrusi $\to$ turunkan kecepatan/suhu; gelombang tepi rolling $\to$ perbaiki crown/bend rol; gores memanjang $\to$ bersihkan galling die dan cek pelumas.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: deep drawing dan ekstrusi membentuk profil panjang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks prinsip kerja, peralatan, dan produk.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada prinsip kerja, peralatan, dan produk, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Identifikasi lokasi dan pola pengulangan cacat; 2. Periksa parameter suhu, kecepatan, dan pelumasan; 3. Terapkan satu koreksi dalam satu waktu untuk membuktikan akar masalah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang prinsip kerja, peralatan, dan produk yang memuat prinsip kerja: diketahui dan ditanyakan ditulis lebih dulu, pakem pembentukan mengubah bentuk lewat deformasi plastis diterapkan pada prinsip kerja, peralatan, dan produk baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada prinsip kerja diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada prinsip kerja, peralatan, dan produk, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Cacat gores muncul lurus terus-menerus di lokasi sama pada profil ekstrusi. Apa penyebab paling mungkin? <em>Kunci singkat:</em> Pick-up/galling logam yang menempel di permukaan bearing die.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang prinsip kerja, peralatan, dan produk. Ruang subbab sebelumnya ("Mekanisme prinsip kerja, peralatan, dan produk langkah demi langkah") dan subbab berikutnya ("Sintesis sementara mengenai prinsip kerja, peralatan, dan produk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas teknik statistik 8D/Six Sigma penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme prinsip kerja, peralatan, dan produk langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, prinsip kerja, peralatan, dan produk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai prinsip kerja, peralatan, dan produk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem riser memberi makan penyusutan; gating mengatur aliran dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Daftar periksa pra-rolling dan pengaturan draft aman</em>, subbab ini menjadi fondasi langsung untuk <em>Perhitungan cepat kebutuhan bahan baku bulanan</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada prinsip kerja, peralatan, dan produk ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (deep drawing dan ekstrusi membentuk profil panjang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengubah suhu, kecepatan, dan pelumas sekaligus sehingga tak diketahui perbaikan mana yang berhasil.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai prinsip kerja, peralatan, dan produk</h3></summary>
+  <summary><h3>D. Perhitungan cepat kebutuhan bahan baku bulanan</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu merencanakan pesanan billet/koil dengan memasukkan faktor recovery.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip kerja, peralatan, dan produk secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang prinsip kerja, peralatan, dan produk. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok prinsip kerja tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu merencanakan pesanan billet/koil dengan memasukkan faktor recovery.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai prinsip kerja dalam sejarah perkembangan pemahaman tentang prinsip kerja, peralatan, dan produk</li>
-    <li>Pokok peralatan pada subbab ini</li>
-    <li>Pokok dan produk pada subbab ini</li>
-    <li>Kerangka: pembekuan: pendinginan cair, kristalisasi, penyusutan padat; kerangka kerja terkait: pembentukan mengubah bentuk lewat deformasi plastis</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Sasaran teknis Perhitungan cepat kebutuhan bahan baku bulanan: memastikan pembaca mampu merencanakan pesanan billet/koil dengan memasukkan faktor recovery.</li><li>Fokus prosedur (3 langkah): Bagi target berat produk bersih pelanggan dengan recovery rate.</li><li>Batasan pembahasan: Tidak mencakup manajemen arus kas pembelian logam.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah prinsip kerja, peralatan, dan produk, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Pembaca dikenalkan pada kosakata pokoknya — prinsip kerja; peralatan; dan produk — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang prinsip kerja, peralatan, dan produk, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Rumus dasar perencanaan bahan baku adalah $\text{Kebutuhan Masuk} = \frac{\text{Target Jadi}}{\text{Recovery Rate}}$, memastikan pabrik tidak kehabisan bahan sebelum pesanan terpenuhi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: die casting: siklus detik sampai menit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks prinsip kerja, peralatan, dan produk.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada prinsip kerja, peralatan, dan produk, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Ambil data recovery rate historis masing-masing lini; 2. Bagi target berat produk bersih pelanggan dengan recovery rate; 3. Tambahkan margin cadangan kecil bila profil baru.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang prinsip kerja, peralatan, dan produk yang memuat prinsip kerja: diketahui dan ditanyakan ditulis lebih dulu, pakem riser memberi makan penyusutan; gating mengatur aliran diterapkan pada prinsip kerja, peralatan, dan produk baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada prinsip kerja diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada prinsip kerja, peralatan, dan produk, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pesanan profil bersih $36\text{ ton}$ pada lini dengan recovery $80\%$. Berapa ton billet yang harus disiapkan? <em>Kunci singkat:</em> $36 / 0{,}80 = 45\text{ ton}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang prinsip kerja, peralatan, dan produk dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan prinsip kerja, peralatan, dan produk pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup manajemen arus kas pembelian logam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan prinsip kerja, peralatan, dan produk pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, prinsip kerja, peralatan, dan produk kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang prinsip kerja, peralatan, dan produk untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk". Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem porositas susut dan gas adalah cacat cor utama dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Diagnosa cepat tiga cacat teratas ekstrusi dan rolling</em>, subbab ini menjadi fondasi langsung untuk <em>Evaluasi keselamatan berkala operator lini kontinu</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memesan billet tepat $36\text{ ton}$ sehingga pesanan pelanggan kurang $7{,}2\text{ ton}$ di akhir produksi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Evaluasi keselamatan berkala operator lini kontinu</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menjaga budaya disiplin tinggi terhadap nip point, panas, dan energi koil.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjaga budaya disiplin tinggi terhadap nip point, panas, dan energi koil.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Sasaran teknis Evaluasi keselamatan berkala operator lini kontinu: memastikan pembaca mampu menjaga budaya disiplin tinggi terhadap nip point, panas, dan energi koil.</li><li>Fokus prosedur (3 langkah): Audit kepatuhan penggunaan sarung tangan dan pelindung wajah.</li><li>Batasan pembahasan: Tidak membahas standar hukum ketenagakerjaan.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pelatihan ulang rutin tentang titik jepit rol, pelepasan ikatan koil aman, dan LOTO saat mengganti die menurunkan risiko kecelakaan berat mendekati nol.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Lakukan inspeksi fisik pagar pelindung dan interlock mingguan; 2. Audit kepatuhan penggunaan sarung tangan dan pelindung wajah; 3. Evaluasi setiap kejadian hampir celaka.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pabrik mencatat $0$ kecelakaan hilang jam kerja selama $365$ hari pada $200.000$ jam kerja. Berapa frekuensi kecelakaannya? <em>Kunci singkat:</em> $0$ (wajib dijaga lewat audit proaktif).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas standar hukum ketenagakerjaan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan pembahasan <em>Perhitungan cepat kebutuhan bahan baku bulanan</em>, subbab ini menjadi fondasi langsung untuk <em>Ringkasan rumus inti ekstrusi, rolling, dan drawing</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menurunkan disiplin pengawasan keselamatan karena merasa lama tidak terjadi kecelakaan.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk</h2></summary>
+<summary><h2>Bab 18: Integrasi akhir dan jembatan ke Buku 37</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengecoran, Tempa, dan Pembentukan Logam). Isi bab bergerak melalui pengertian prinsip kerja, peralatan, dan produk dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar prinsip kerja, peralatan, dan produk; Bukti, data, dan contoh pendukung prinsip kerja, peralatan, dan produk; Penerapan prinsip kerja, peralatan, dan produk pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Integrasi akhir dan jembatan ke Buku 37 melalui rangkaian materi: Ringkasan rumus inti ekstrusi, rolling, dan drawing, Memetakan rantai pasok: ingot $\to$ rolling/ekstrusi $\to$ lembaran/profil, Menilai kelayakan proyek investasi mesin ekstrusi/rolling baru, Studi kasus penutup: rancang ulang rangka panel surya aluminium, Evaluasi mandiri pemahaman Buku 36, Peta jalan menuju Buku 37: Deep Drawing dan Hydroforming.</p>
 
   <details>
-  <summary><h3>A. Pengertian prinsip kerja, peralatan, dan produk dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Ringkasan rumus inti ekstrusi, rolling, dan drawing</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menyatukan seluruh persamaan kunci dalam satu halaman referensi cepat.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip kerja, peralatan, dan produk secara tepat dalam rangkaian perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok prinsip kerja tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu menyatukan seluruh persamaan kunci dalam satu halaman referensi cepat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian prinsip kerja dalam perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk</li>
-    <li>Pokok peralatan pada subbab ini</li>
-    <li>Pokok dan produk pada subbab ini</li>
-    <li>Kerangka: porositas susut dan gas adalah cacat cor utama; dimensi hitung terkait: die casting: siklus detik sampai menit</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Sasaran teknis Ringkasan rumus inti ekstrusi, rolling, dan drawing: memastikan pembaca mampu menyatukan seluruh persamaan kunci dalam satu halaman referensi cepat.</li><li>Fokus prosedur (3 langkah): Gunakan tegangan alir rata-rata untuk gaya.</li><li>Batasan pembahasan: Tidak mencakup derivasi plastisitas medan garis slip.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah prinsip kerja, peralatan, dan produk, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: die casting: siklus detik sampai menit. Unsur istilah yang menyusunnya (prinsip kerja; peralatan; dan produk) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Empat kelompok rumus utama adalah rasio ekstrusi $r_x = A_0/A_f$, kecepatan $v_f = r_x v_0$, panjang kontak rolling $L_p = \sqrt{R d}$ (dengan $d_{\text{maks}} = \mu^2 R$), dan $\%CW = (A_0 - A_f)/A_0 \times 100\%$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: deep drawing dan ekstrusi membentuk profil panjang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks prinsip kerja, peralatan, dan produk.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada prinsip kerja, peralatan, dan produk, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Pastikan satuan panjang konsisten (mm atau m) di seluruh suku; 2. Gunakan tegangan alir rata-rata untuk gaya; 3. Verifikasi kembali batas fisik material.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk yang memuat prinsip kerja: diketahui dan ditanyakan ditulis lebih dulu, pakem pembentukan mengubah bentuk lewat deformasi plastis diterapkan pada prinsip kerja, peralatan, dan produk baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada prinsip kerja diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada prinsip kerja, peralatan, dan produk, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Jika $A_0 = 4000\text{ mm}^2$ diekstrusi ke $A_f = 200\text{ mm}^2$ pada kecepatan ram $5\text{ mm/s}$, berapa $r_x$ dan $v_f$? <em>Kunci singkat:</em> $r_x = 20$; $v_f = 100\text{ mm/s}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar prinsip kerja, peralatan, dan produk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup derivasi plastisitas medan garis slip.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, prinsip kerja, peralatan, dan produk meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar prinsip kerja, peralatan, dan produk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar prinsip kerja, peralatan, dan produk</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip kerja, peralatan, dan produk secara tepat dalam rangkaian perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk. Pada akhir subbab, pembaca sanggup membedakan prinsip kerja dari peralatan dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk</li>
-    <li>Pokok hubungan dasar prinsip kerja pada subbab ini</li>
-    <li>Pokok peralatan pada subbab ini</li>
-    <li>Kerangka: pembekuan: pendinginan cair, kristalisasi, penyusutan padat; dimensi hitung terkait: pembentukan mengubah bentuk lewat deformasi plastis</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: prinsip kerja, peralatan, dan produk dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — riser memberi makan penyusutan; gating mengatur aliran. Unsur istilah yang menyusunnya (prinsip kerja; peralatan; dan produk) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada prinsip kerja, peralatan, dan produk bertumpu pada pakem kelompok ini: pengerjaan panas di atas suhu rekristalisasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal prinsip kerja, peralatan, dan produk dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk diambil kasus yang memuat prinsip kerja, lalu prinsip kerja, peralatan, dan produk dikerjakan mengikuti pakem porositas susut dan gas adalah cacat cor utama sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data prinsip kerja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga prinsip kerja, peralatan, dan produk harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk. Ruang subbab sebelumnya ("Pengertian prinsip kerja, peralatan, dan produk dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung prinsip kerja, peralatan, dan produk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian prinsip kerja, peralatan, dan produk dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, prinsip kerja, peralatan, dan produk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung prinsip kerja, peralatan, dan produk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk dengan pakem pembentukan mengubah bentuk lewat deformasi plastis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pembahasan <em>Evaluasi keselamatan berkala operator lini kontinu</em>, subbab ini menjadi fondasi langsung untuk <em>Memetakan rantai pasok: ingot $\to$ rolling/ekstrusi $\to$ lembaran/profil</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada prinsip kerja, peralatan, dan produk, kekeliruan khas pembaca adalah tertukar antara prinsip kerja dan peralatan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menghitung panjang kontak rolling $L_p$ memakai nilai draft negatif atau tanpa akar kuadrat.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung prinsip kerja, peralatan, dan produk</h3></summary>
+  <summary><h3>B. Memetakan rantai pasok: ingot $\to$ rolling/ekstrusi $\to$ lembaran/profil</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu memahami keterkaitan seluruh buku pada rumpun pembentukan logam.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip kerja, peralatan, dan produk secara tepat dalam rangkaian perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil prinsip kerja dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu memahami keterkaitan seluruh buku pada rumpun pembentukan logam.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung prinsip kerja pada subbab ini</li>
-    <li>Kerangka: riser memberi makan penyusutan; gating mengatur aliran; dimensi hitung terkait: porositas susut dan gas adalah cacat cor utama</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Sasaran teknis Memetakan rantai pasok: ingot $\to$ rolling/ekstrusi $\to$ lembaran/profil: memastikan pembaca mampu memahami keterkaitan seluruh buku pada rumpun pembentukan logam.</li><li>Fokus prosedur (3 langkah): Identifikasi di mana nilai tambah terbesar tercipta.</li><li>Batasan pembahasan: Tidak mencakup proses pengelasan struktural.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: prinsip kerja, peralatan, dan produk dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — riser memberi makan penyusutan; gating mengatur aliran. Unsur istilah yang menyusunnya (prinsip kerja; peralatan; dan produk) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Ingot hasil pengecoran diolah melalui hot rolling/extrusion (Buku 36) menjadi pelat, koil, dan profil; komponen diskrit diolah via tempa (Buku 35); lembaran tipis diolah via deep drawing/hydroforming (Buku 37).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada prinsip kerja, peralatan, dan produk bertumpu pada pakem kelompok ini: die casting: siklus detik sampai menit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal prinsip kerja, peralatan, dan produk dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Telusuri asal bahan baku dari billet atau slab hingga produk akhir; 2. Identifikasi di mana nilai tambah terbesar tercipta; 3. Jaga konsistensi mutu antar pemasok rantai.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk diambil kasus yang memuat prinsip kerja, lalu prinsip kerja, peralatan, dan produk dikerjakan mengikuti pakem porositas susut dan gas adalah cacat cor utama sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data prinsip kerja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga prinsip kerja, peralatan, dan produk harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Jika slab $200\text{ mm}$ di-hot roll ke $4\text{ mm}$ lalu cold roll ke $1\text{ mm}$, berapa total faktor pengurangan tebalnya? <em>Kunci singkat:</em> $200 / 1 = 200$ kali lipat.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar prinsip kerja, peralatan, dan produk") dan subbab berikutnya ("Penerapan prinsip kerja, peralatan, dan produk pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup proses pengelasan struktural.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar prinsip kerja, peralatan, dan produk" sebagai bekal masuk; tanpa bekal itu, prinsip kerja, peralatan, dan produk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan prinsip kerja, peralatan, dan produk pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk dengan pakem pembentukan mengubah bentuk lewat deformasi plastis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan prinsip kerja, peralatan, dan produk pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip kerja, peralatan, dan produk secara tepat dalam rangkaian perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk. Pada akhir subbab, pembaca sanggup membedakan prinsip kerja dari peralatan dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan prinsip kerja dalam perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk</li>
-    <li>Pokok peralatan pada subbab ini</li>
-    <li>Pokok dan produk pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: porositas susut dan gas adalah cacat cor utama; dimensi hitung terkait: pembentukan mengubah bentuk lewat deformasi plastis</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: prinsip kerja, peralatan, dan produk dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — porositas susut dan gas adalah cacat cor utama. Unsur istilah yang menyusunnya (prinsip kerja; peralatan; dan produk) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada prinsip kerja, peralatan, dan produk bertumpu pada pakem kelompok ini: deep drawing dan ekstrusi membentuk profil panjang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal prinsip kerja, peralatan, dan produk dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk diambil kasus yang memuat prinsip kerja, lalu prinsip kerja, peralatan, dan produk dikerjakan mengikuti pakem riser memberi makan penyusutan; gating mengatur aliran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data prinsip kerja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga prinsip kerja, peralatan, dan produk harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung prinsip kerja, peralatan, dan produk") dan subbab berikutnya ("Sejarah singkat pemahaman tentang prinsip kerja, peralatan, dan produk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung prinsip kerja, peralatan, dan produk" sebagai bekal masuk; tanpa bekal itu, prinsip kerja, peralatan, dan produk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang prinsip kerja, peralatan, dan produk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk dengan pakem pembentukan mengubah bentuk lewat deformasi plastis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pembahasan <em>Ringkasan rumus inti ekstrusi, rolling, dan drawing</em>, subbab ini menjadi fondasi langsung untuk <em>Menilai kelayakan proyek investasi mesin ekstrusi/rolling baru</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada prinsip kerja, peralatan, dan produk, kekeliruan khas pembaca adalah tertukar antara prinsip kerja dan peralatan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira lembaran baja bodi mobil langsung keluar dari tungku peleburan tanpa tahap rolling bertingkat.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang prinsip kerja, peralatan, dan produk</h3></summary>
+  <summary><h3>C. Menilai kelayakan proyek investasi mesin ekstrusi/rolling baru</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menggabungkan kapasitas teknis, yield, dan titik impas finansial.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip kerja, peralatan, dan produk secara tepat dalam rangkaian perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai prinsip kerja — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu menggabungkan kapasitas teknis, yield, dan titik impas finansial.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang prinsip kerja dalam perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk</li>
-    <li>Pokok peralatan pada subbab ini</li>
-    <li>Pokok dan produk pada subbab ini</li>
-    <li>Kerangka: pengerjaan panas di atas suhu rekristalisasi; dimensi hitung terkait: pembekuan: pendinginan cair, kristalisasi, penyusutan padat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Sasaran teknis Menilai kelayakan proyek investasi mesin ekstrusi/rolling baru: memastikan pembaca mampu menggabungkan kapasitas teknis, yield, dan titik impas finansial.</li><li>Fokus prosedur (3 langkah): Evaluasi margin kotor per ton dikurangi biaya energi dan skrap.</li><li>Batasan pembahasan: Tidak membahas analisis keuangan diskon IRR.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: prinsip kerja, peralatan, dan produk dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — pengerjaan panas di atas suhu rekristalisasi. Unsur istilah yang menyusunnya (prinsip kerja; peralatan; dan produk) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Sebelum membeli lini bernilai tinggi, pastikan volume pasar cukup mengisi kapasitas minimal $60$–$70\%$, ketersediaan pemasok billet stabil, dan biaya listrik lokal kompetitif.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada prinsip kerja, peralatan, dan produk bertumpu pada pakem kelompok ini: deep drawing dan ekstrusi membentuk profil panjang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal prinsip kerja, peralatan, dan produk dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Hitung kapasitas tahunan efektif (shift $\times$ efisiensi); 2. Evaluasi margin kotor per ton dikurangi biaya energi dan skrap; 3. Hitung waktu balik modal sederhana.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk diambil kasus yang memuat prinsip kerja, lalu prinsip kerja, peralatan, dan produk dikerjakan mengikuti pakem riser memberi makan penyusutan; gating mengatur aliran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data prinsip kerja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga prinsip kerja, peralatan, dan produk harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Investasi lini baru USD 2.000.000 menghasilkan margin bersih USD 500.000/tahun. Berapa waktu balik modal sederhananya? <em>Kunci singkat:</em> $2.000.000 / 500.000 = 4{,}0\text{ tahun}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk. Ruang subbab sebelumnya ("Penerapan prinsip kerja, peralatan, dan produk pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan prinsip kerja, peralatan, dan produk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas analisis keuangan diskon IRR.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan prinsip kerja, peralatan, dan produk pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, prinsip kerja, peralatan, dan produk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan prinsip kerja, peralatan, dan produk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk dengan pakem pembentukan mengubah bentuk lewat deformasi plastis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan prinsip kerja, peralatan, dan produk</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip kerja, peralatan, dan produk secara tepat dalam rangkaian perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk. Pada akhir subbab, pembaca sanggup membedakan prinsip kerja dari peralatan dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan prinsip kerja dalam perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk</li>
-    <li>Pokok peralatan pada subbab ini</li>
-    <li>Pokok dan produk pada subbab ini</li>
-    <li>Kerangka: deep drawing dan ekstrusi membentuk profil panjang; dimensi hitung terkait: die casting: siklus detik sampai menit</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: prinsip kerja, peralatan, dan produk dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — pembentukan mengubah bentuk lewat deformasi plastis. Pembaca dikenalkan pada kosakata pokoknya — prinsip kerja; peralatan; dan produk — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada prinsip kerja, peralatan, dan produk bertumpu pada pakem kelompok ini: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal prinsip kerja, peralatan, dan produk dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk diambil kasus yang memuat prinsip kerja, lalu prinsip kerja, peralatan, dan produk dikerjakan mengikuti pakem pengerjaan panas di atas suhu rekristalisasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data prinsip kerja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga prinsip kerja, peralatan, dan produk harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang prinsip kerja, peralatan, dan produk") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam prinsip kerja, peralatan, dan produk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang prinsip kerja, peralatan, dan produk" sebagai bekal masuk; tanpa bekal itu, prinsip kerja, peralatan, dan produk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam prinsip kerja, peralatan, dan produk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk dengan pakem porositas susut dan gas adalah cacat cor utama; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan pembahasan <em>Memetakan rantai pasok: ingot $\to$ rolling/ekstrusi $\to$ lembaran/profil</em>, subbab ini menjadi fondasi langsung untuk <em>Studi kasus penutup: rancang ulang rangka panel surya aluminium</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada prinsip kerja, peralatan, dan produk, kekeliruan khas pembaca adalah tertukar antara prinsip kerja dan peralatan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Membeli lini berkapasitas besar hanya untuk proyek tunggal jangka pendek 1 tahun.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam prinsip kerja, peralatan, dan produk</h3></summary>
+  <summary><h3>D. Studi kasus penutup: rancang ulang rangka panel surya aluminium</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menggabungkan desain profil ekstrusi, pelapisan anodisasi, dan pemotongan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prinsip kerja, peralatan, dan produk secara tepat dalam rangkaian perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk. Pada akhir subbab, pembaca sanggup membedakan prinsip kerja dari peralatan dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk.</p>
+  <p>Pembaca mampu menggabungkan desain profil ekstrusi, pelapisan anodisasi, dan pemotongan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam prinsip kerja dalam perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk</li>
-    <li>Pokok peralatan pada subbab ini</li>
-    <li>Pokok dan produk pada subbab ini</li>
-    <li>Kerangka: pembentukan mengubah bentuk lewat deformasi plastis; dimensi hitung terkait: pengerjaan panas di atas suhu rekristalisasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Sasaran teknis Studi kasus penutup: rancang ulang rangka panel surya aluminium: memastikan pembaca mampu menggabungkan desain profil ekstrusi, pelapisan anodisasi, dan pemotongan.</li><li>Fokus prosedur (3 langkah): Pastikan ketebalan dinding memenuhi syarat ekstrusi ($\ge 1{,}2\text{ mm}$).</li><li>Batasan pembahasan: Tidak membahas instalasi listrik modul fotovoltaik.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti prinsip kerja, peralatan, dan produk sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: die casting: siklus detik sampai menit. Unsur istilah yang menyusunnya (prinsip kerja; peralatan; dan produk) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Rangka panel surya modern memadukan profil ekstrusi berongga berdinding tipis Al 6063-T6, anodisasi tahan cuaca luar ruang, serta pemotongan miter presisi dengan limbah minimal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur prinsip kerja, peralatan, dan produk diringkas oleh pakem kelompok berikut: deep drawing dan ekstrusi membentuk profil panjang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi prinsip kerja, peralatan, dan produk pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Optimalkan penampang berongga agar kaku sekaligus ringan; 2. Pastikan ketebalan dinding memenuhi syarat ekstrusi ($\ge 1{,}2\text{ mm}$); 3. Pilih anodisasi $15$–$20\,\mu\text{m}$ untuk umur $25\text{ tahun}$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus prinsip kerja dari awal sampai akhir: rumusan soal, penerapan pakem pembentukan mengubah bentuk lewat deformasi plastis pada prinsip kerja, peralatan, dan produk, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data prinsip kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang prinsip kerja, peralatan, dan produk dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pengurangan bobot profil dari $1{,}0\text{ kg/m}$ menjadi $0{,}85\text{ kg/m}$ pada proyek $100.000\text{ m}$ menghemat berapa ton aluminium? <em>Kunci singkat:</em> $0{,}15 \times 100.000 = 15.000\text{ kg} = 15\text{ ton}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan prinsip kerja, peralatan, dan produk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas instalasi listrik modul fotovoltaik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan prinsip kerja, peralatan, dan produk" sebagai bekal masuk; tanpa bekal itu, prinsip kerja, peralatan, dan produk kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami prinsip kerja, peralatan, dan produk untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami ekstrusi dan proses pengerolan: ekstrusi langsung/tidak". Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem porositas susut dan gas adalah cacat cor utama; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil prinsip kerja, peralatan, dan produk sebagai bahan mentahnya.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 19: Perbandingan pendekatan dalam memahami ekstrusi dan proses pengerolan: ekstrusi langsung/tidak</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengecoran, Tempa, dan Pembentukan Logam). Isi bab bergerak melalui pengertian ekstrusi dan proses pengerolan: ekstrusi langsung/tidak dan kedudukannya dalam bab ini; Mekanisme ekstrusi dan proses pengerolan: ekstrusi langsung/tidak langkah demi langkah; Salah tafsir yang lazim mengenai ekstrusi dan proses pengerolan: ekstrusi langsung/tidak; Pertanyaan terbuka terkait ekstrusi dan proses pengerolan: ekstrusi langsung/tidak. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami ekstrusi dan proses pengerolan: ekstrusi langsung/tidak sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian ekstrusi dan proses pengerolan: ekstrusi langsung/tidak dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekstrusi dan proses pengerolan: ekstrusi langsung/tidak secara tepat dalam rangkaian perbandingan pendekatan dalam memahami ekstrusi dan proses pengerolan: ekstrusi langsung/tidak. Pada akhir subbab, pembaca sanggup membedakan ekstrusi dari proses pengerolan: ekstrusi langsung/tidak dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami ekstrusi dan proses pengerolan: ekstrusi langsung/tidak.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian ekstrusi dalam perbandingan pendekatan dalam memahami ekstrusi dan proses pengerolan: ekstrusi langsung/tidak</li>
-    <li>Pokok proses pengerolan: ekstrusi langsung/tidak pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: porositas susut dan gas adalah cacat cor utama; kerangka kerja terkait: die casting: siklus detik sampai menit</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ekstrusi dan proses pengerolan: ekstrusi langsung/tidak dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — deep drawing dan ekstrusi membentuk profil panjang. Pembaca dikenalkan pada kosakata pokoknya — ekstrusi; proses pengerolan: ekstrusi langsung/tidak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami ekstrusi dan proses pengerolan: ekstrusi langsung/tidak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ekstrusi dan proses pengerolan: ekstrusi langsung/tidak bertumpu pada pakem kelompok ini: riser memberi makan penyusutan; gating mengatur aliran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ekstrusi dan proses pengerolan: ekstrusi langsung/tidak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami ekstrusi dan proses pengerolan: ekstrusi langsung/tidak diambil kasus yang memuat ekstrusi, lalu ekstrusi dan proses pengerolan: ekstrusi langsung/tidak dikerjakan mengikuti pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ekstrusi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ekstrusi dan proses pengerolan: ekstrusi langsung/tidak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami ekstrusi dan proses pengerolan: ekstrusi langsung/tidak. Ruang subbab berikutnya ("Mekanisme ekstrusi dan proses pengerolan: ekstrusi langsung/tidak langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ekstrusi dan proses pengerolan: ekstrusi langsung/tidak meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami ekstrusi dan proses pengerolan: ekstrusi langsung/tidak. Ke depan, hasilnya diteruskan ke "Mekanisme ekstrusi dan proses pengerolan: ekstrusi langsung/tidak langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami ekstrusi dan proses pengerolan: ekstrusi langsung/tidak dengan pakem pembentukan mengubah bentuk lewat deformasi plastis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme ekstrusi dan proses pengerolan: ekstrusi langsung/tidak langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekstrusi dan proses pengerolan: ekstrusi langsung/tidak secara tepat dalam rangkaian perbandingan pendekatan dalam memahami ekstrusi dan proses pengerolan: ekstrusi langsung/tidak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ekstrusi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme ekstrusi dalam perbandingan pendekatan dalam memahami ekstrusi dan proses pengerolan: ekstrusi langsung/tidak</li>
-    <li>Pokok proses pengerolan: ekstrusi langsung/tidak langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: pengerjaan panas di atas suhu rekristalisasi; kerangka kerja terkait: riser memberi makan penyusutan; gating mengatur aliran</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ekstrusi dan proses pengerolan: ekstrusi langsung/tidak sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: deep drawing dan ekstrusi membentuk profil panjang. Istilah penyusunnya — ekstrusi; proses pengerolan: ekstrusi langsung/tidak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami ekstrusi dan proses pengerolan: ekstrusi langsung/tidak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ekstrusi dan proses pengerolan: ekstrusi langsung/tidak diringkas oleh pakem kelompok berikut: porositas susut dan gas adalah cacat cor utama. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ekstrusi dan proses pengerolan: ekstrusi langsung/tidak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ekstrusi dari awal sampai akhir: rumusan soal, penerapan pakem pembentukan mengubah bentuk lewat deformasi plastis pada ekstrusi dan proses pengerolan: ekstrusi langsung/tidak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ekstrusi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ekstrusi dan proses pengerolan: ekstrusi langsung/tidak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami ekstrusi dan proses pengerolan: ekstrusi langsung/tidak. Ruang subbab sebelumnya ("Pengertian ekstrusi dan proses pengerolan: ekstrusi langsung/tidak dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai ekstrusi dan proses pengerolan: ekstrusi langsung/tidak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian ekstrusi dan proses pengerolan: ekstrusi langsung/tidak dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, ekstrusi dan proses pengerolan: ekstrusi langsung/tidak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai ekstrusi dan proses pengerolan: ekstrusi langsung/tidak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem riser memberi makan penyusutan; gating mengatur aliran; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ekstrusi dan proses pengerolan: ekstrusi langsung/tidak sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan <em>Menilai kelayakan proyek investasi mesin ekstrusi/rolling baru</em>, subbab ini menjadi fondasi langsung untuk <em>Evaluasi mandiri pemahaman Buku 36</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada ekstrusi dan proses pengerolan: ekstrusi langsung/tidak rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami ekstrusi dan proses pengerolan: ekstrusi langsung/tidak. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem porositas susut dan gas adalah cacat cor utama, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menurunkan tebal dinding profil di bawah batas praktis ekstrusi sehingga melengkung saat proses anodisasi.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai ekstrusi dan proses pengerolan: ekstrusi langsung/tidak</h3></summary>
+  <summary><h3>E. Evaluasi mandiri pemahaman Buku 36</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menguji kemampuan memilih proses, menghitung gaya, dan mendiagnosis cacat.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekstrusi dan proses pengerolan: ekstrusi langsung/tidak secara tepat dalam rangkaian perbandingan pendekatan dalam memahami ekstrusi dan proses pengerolan: ekstrusi langsung/tidak. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ekstrusi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu menguji kemampuan memilih proses, menghitung gaya, dan mendiagnosis cacat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai ekstrusi dalam perbandingan pendekatan dalam memahami ekstrusi dan proses pengerolan: ekstrusi langsung/tidak</li>
-    <li>Pokok proses pengerolan: ekstrusi langsung/tidak pada subbab ini</li>
-    <li>Kerangka: die casting: siklus detik sampai menit; kerangka kerja terkait: pembentukan mengubah bentuk lewat deformasi plastis</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <ul><li>Sasaran teknis Evaluasi mandiri pemahaman Buku 36: memastikan pembaca mampu menguji kemampuan memilih proses, menghitung gaya, dan mendiagnosis cacat.</li><li>Fokus prosedur (3 langkah): Identifikasi tiga cacat lapangan beserta solusi langsungnya.</li><li>Batasan pembahasan: Tidak membahas ujian sertifikasi profesi manufaktur.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ekstrusi dan proses pengerolan: ekstrusi langsung/tidak, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: deep drawing dan ekstrusi membentuk profil panjang. Pembaca dikenalkan pada kosakata pokoknya — ekstrusi; proses pengerolan: ekstrusi langsung/tidak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami ekstrusi dan proses pengerolan: ekstrusi langsung/tidak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pembaca siap melangkah lanjut bila mampu menghitung rasio ekstrusi, draft maksimum rolling, $\%CW$, serta membedakan penyebab gelombang tepi, piping, dan chevron cracking.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pembentukan mengubah bentuk lewat deformasi plastis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ekstrusi dan proses pengerolan: ekstrusi langsung/tidak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ekstrusi dan proses pengerolan: ekstrusi langsung/tidak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Kerjakan ulang contoh terhitung tanpa melihat kunci; 2. Identifikasi tiga cacat lapangan beserta solusi langsungnya; 3. Catat rumus utama ke buku saku kerja.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami ekstrusi dan proses pengerolan: ekstrusi langsung/tidak yang memuat ekstrusi: diketahui dan ditanyakan ditulis lebih dulu, pakem riser memberi makan penyusutan; gating mengatur aliran diterapkan pada ekstrusi dan proses pengerolan: ekstrusi langsung/tidak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ekstrusi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ekstrusi dan proses pengerolan: ekstrusi langsung/tidak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Jika koil $2{,}0\text{ mm}$ digiling ke $1{,}5\text{ mm}$ (lebar tetap) dengan $R=200\text{ mm}$ dan $\mu=0{,}08$, apakah lolos batas gigit? <em>Kunci singkat:</em> $d=0{,}5\text{ mm}$; $d_{\text{maks}} = 0{,}08^2 \times 200 = 1{,}28\text{ mm}$ (lolos aman).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami ekstrusi dan proses pengerolan: ekstrusi langsung/tidak. Ruang subbab sebelumnya ("Mekanisme ekstrusi dan proses pengerolan: ekstrusi langsung/tidak langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait ekstrusi dan proses pengerolan: ekstrusi langsung/tidak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas ujian sertifikasi profesi manufaktur.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme ekstrusi dan proses pengerolan: ekstrusi langsung/tidak langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, ekstrusi dan proses pengerolan: ekstrusi langsung/tidak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait ekstrusi dan proses pengerolan: ekstrusi langsung/tidak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan <em>Studi kasus penutup: rancang ulang rangka panel surya aluminium</em>, subbab ini menjadi fondasi langsung untuk <em>Peta jalan menuju Buku 37: Deep Drawing dan Hydroforming</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada ekstrusi dan proses pengerolan: ekstrusi langsung/tidak ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pembentukan mengubah bentuk lewat deformasi plastis); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menghafal rumus tanpa mengecek apakah syarat domain gesek dan suhu terpenuhi.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait ekstrusi dan proses pengerolan: ekstrusi langsung/tidak</h3></summary>
+  <summary><h3>F. Peta jalan menuju Buku 37: Deep Drawing dan Hydroforming</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus teknis subbab ini memastikan pembaca mampu menjembatani koil lembaran hasil rolling menuju pembentukan cangkang 3D.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekstrusi dan proses pengerolan: ekstrusi langsung/tidak secara tepat dalam rangkaian perbandingan pendekatan dalam memahami ekstrusi dan proses pengerolan: ekstrusi langsung/tidak. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ekstrusi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu menjembatani koil lembaran hasil rolling menuju pembentukan cangkang 3D.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait ekstrusi dalam perbandingan pendekatan dalam memahami ekstrusi dan proses pengerolan: ekstrusi langsung/tidak</li>
-    <li>Pokok proses pengerolan: ekstrusi langsung/tidak pada subbab ini</li>
-    <li>Kerangka: deep drawing dan ekstrusi membentuk profil panjang; kerangka kerja terkait: porositas susut dan gas adalah cacat cor utama</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Sasaran teknis Peta jalan menuju Buku 37: Deep Drawing dan Hydroforming: memastikan pembaca mampu menjembatani koil lembaran hasil rolling menuju pembentukan cangkang 3D.</li><li>Fokus prosedur (3 langkah): Siapkan pemahaman dasar nilai $n$ dan $r$-value.</li><li>Batasan pembahasan: Tidak membahas pengelasan laser bodi mobil.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ekstrusi dan proses pengerolan: ekstrusi langsung/tidak dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — deep drawing dan ekstrusi membentuk profil panjang. Istilah penyusunnya — ekstrusi; proses pengerolan: ekstrusi langsung/tidak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami ekstrusi dan proses pengerolan: ekstrusi langsung/tidak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Koil tipis berpermukaan halus hasil Buku 36 menjadi bahan baku langsung bagi proses deep drawing, stretch forming, dan hydroforming yang dibahas lengkap pada Buku 37.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ekstrusi dan proses pengerolan: ekstrusi langsung/tidak bertumpu pada pakem kelompok ini: riser memberi makan penyusutan; gating mengatur aliran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ekstrusi dan proses pengerolan: ekstrusi langsung/tidak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Pastikan konsep pengerasan regangan dan anisotropi pengerolan sudah dikuasai; 2. Siapkan pemahaman dasar nilai $n$ dan $r$-value; 3. Lanjutkan ke pembentukan lembaran di Buku 37.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami ekstrusi dan proses pengerolan: ekstrusi langsung/tidak diambil kasus yang memuat ekstrusi, lalu ekstrusi dan proses pengerolan: ekstrusi langsung/tidak dikerjakan mengikuti pakem pembentukan mengubah bentuk lewat deformasi plastis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ekstrusi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ekstrusi dan proses pengerolan: ekstrusi langsung/tidak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Dengan tuntasnya Buku 35 (tempa) dan Buku 36 (ekstrusi & rolling), total bab yang telah dibangun dalam kedua buku ini adalah? <em>Kunci singkat:</em> $36$ bab dan $182$ subbab terstruktur.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami ekstrusi dan proses pengerolan: ekstrusi langsung/tidak dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai ekstrusi dan proses pengerolan: ekstrusi langsung/tidak") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan ekstrusi dan proses pengerolan: ekstrusi langsung/tidak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pengelasan laser bodi mobil.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai ekstrusi dan proses pengerolan: ekstrusi langsung/tidak" sebagai bekal masuk; tanpa bekal itu, ekstrusi dan proses pengerolan: ekstrusi langsung/tidak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan ekstrusi dan proses pengerolan: ekstrusi langsung/tidak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami ekstrusi dan proses pengerolan: ekstrusi langsung/tidak dengan pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan ekstrusi dan proses pengerolan: ekstrusi langsung/tidak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekstrusi dan proses pengerolan: ekstrusi langsung/tidak secara tepat dalam rangkaian perbandingan pendekatan dalam memahami ekstrusi dan proses pengerolan: ekstrusi langsung/tidak. Pada akhir subbab, pembaca sanggup membedakan ekstrusi dari proses pengerolan: ekstrusi langsung/tidak dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami ekstrusi dan proses pengerolan: ekstrusi langsung/tidak.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan ekstrusi dalam perbandingan pendekatan dalam memahami ekstrusi dan proses pengerolan: ekstrusi langsung/tidak</li>
-    <li>Pokok proses pengerolan: ekstrusi langsung/tidak pada subbab ini</li>
-    <li>Kerangka: pembentukan mengubah bentuk lewat deformasi plastis; kerangka kerja terkait: riser memberi makan penyusutan; gating mengatur aliran</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ekstrusi dan proses pengerolan: ekstrusi langsung/tidak sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: deep drawing dan ekstrusi membentuk profil panjang. Unsur istilah yang menyusunnya (ekstrusi; proses pengerolan: ekstrusi langsung/tidak) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami ekstrusi dan proses pengerolan: ekstrusi langsung/tidak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ekstrusi dan proses pengerolan: ekstrusi langsung/tidak diringkas oleh pakem kelompok berikut: porositas susut dan gas adalah cacat cor utama. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ekstrusi dan proses pengerolan: ekstrusi langsung/tidak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ekstrusi dari awal sampai akhir: rumusan soal, penerapan pakem pembentukan mengubah bentuk lewat deformasi plastis pada ekstrusi dan proses pengerolan: ekstrusi langsung/tidak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ekstrusi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ekstrusi dan proses pengerolan: ekstrusi langsung/tidak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami ekstrusi dan proses pengerolan: ekstrusi langsung/tidak dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait ekstrusi dan proses pengerolan: ekstrusi langsung/tidak") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam ekstrusi dan proses pengerolan: ekstrusi langsung/tidak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait ekstrusi dan proses pengerolan: ekstrusi langsung/tidak" sebagai bekal masuk; tanpa bekal itu, ekstrusi dan proses pengerolan: ekstrusi langsung/tidak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam ekstrusi dan proses pengerolan: ekstrusi langsung/tidak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ekstrusi dan proses pengerolan: ekstrusi langsung/tidak sebagai bahan mentahnya.</p>
+  <p>Subbab penutup ini merangkum alur sejak <em>Evaluasi mandiri pemahaman Buku 36</em> sebagai panduan aplikasi rekayasa. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada ekstrusi dan proses pengerolan: ekstrusi langsung/tidak rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami ekstrusi dan proses pengerolan: ekstrusi langsung/tidak. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem porositas susut dan gas adalah cacat cor utama, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam ekstrusi dan proses pengerolan: ekstrusi langsung/tidak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekstrusi dan proses pengerolan: ekstrusi langsung/tidak secara tepat dalam rangkaian perbandingan pendekatan dalam memahami ekstrusi dan proses pengerolan: ekstrusi langsung/tidak. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ekstrusi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam ekstrusi dalam perbandingan pendekatan dalam memahami ekstrusi dan proses pengerolan: ekstrusi langsung/tidak</li>
-    <li>Pokok proses pengerolan: ekstrusi langsung/tidak pada subbab ini</li>
-    <li>Kerangka: die casting: siklus detik sampai menit; kerangka kerja terkait: deep drawing dan ekstrusi membentuk profil panjang</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ekstrusi dan proses pengerolan: ekstrusi langsung/tidak, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: deep drawing dan ekstrusi membentuk profil panjang. Unsur istilah yang menyusunnya (ekstrusi; proses pengerolan: ekstrusi langsung/tidak) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami ekstrusi dan proses pengerolan: ekstrusi langsung/tidak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: porositas susut dan gas adalah cacat cor utama. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ekstrusi dan proses pengerolan: ekstrusi langsung/tidak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ekstrusi dan proses pengerolan: ekstrusi langsung/tidak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami ekstrusi dan proses pengerolan: ekstrusi langsung/tidak yang memuat ekstrusi: diketahui dan ditanyakan ditulis lebih dulu, pakem pembentukan mengubah bentuk lewat deformasi plastis diterapkan pada ekstrusi dan proses pengerolan: ekstrusi langsung/tidak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ekstrusi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ekstrusi dan proses pengerolan: ekstrusi langsung/tidak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami ekstrusi dan proses pengerolan: ekstrusi langsung/tidak. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan ekstrusi dan proses pengerolan: ekstrusi langsung/tidak") dan subbab berikutnya ("Sintesis sementara mengenai ekstrusi dan proses pengerolan: ekstrusi langsung/tidak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan ekstrusi dan proses pengerolan: ekstrusi langsung/tidak" sebagai bekal masuk; tanpa bekal itu, ekstrusi dan proses pengerolan: ekstrusi langsung/tidak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai ekstrusi dan proses pengerolan: ekstrusi langsung/tidak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem riser memberi makan penyusutan; gating mengatur aliran dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai ekstrusi dan proses pengerolan: ekstrusi langsung/tidak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ekstrusi dan proses pengerolan: ekstrusi langsung/tidak secara tepat dalam rangkaian perbandingan pendekatan dalam memahami ekstrusi dan proses pengerolan: ekstrusi langsung/tidak. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ekstrusi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai ekstrusi dalam perbandingan pendekatan dalam memahami ekstrusi dan proses pengerolan: ekstrusi langsung/tidak</li>
-    <li>Pokok proses pengerolan: ekstrusi langsung/tidak pada subbab ini</li>
-    <li>Kerangka: riser memberi makan penyusutan; gating mengatur aliran; kerangka kerja terkait: porositas susut dan gas adalah cacat cor utama</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ekstrusi dan proses pengerolan: ekstrusi langsung/tidak, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: deep drawing dan ekstrusi membentuk profil panjang. Istilah penyusunnya — ekstrusi; proses pengerolan: ekstrusi langsung/tidak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami ekstrusi dan proses pengerolan: ekstrusi langsung/tidak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ekstrusi dan proses pengerolan: ekstrusi langsung/tidak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ekstrusi dan proses pengerolan: ekstrusi langsung/tidak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami ekstrusi dan proses pengerolan: ekstrusi langsung/tidak yang memuat ekstrusi: diketahui dan ditanyakan ditulis lebih dulu, pakem die casting: siklus detik sampai menit diterapkan pada ekstrusi dan proses pengerolan: ekstrusi langsung/tidak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ekstrusi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ekstrusi dan proses pengerolan: ekstrusi langsung/tidak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami ekstrusi dan proses pengerolan: ekstrusi langsung/tidak. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam ekstrusi dan proses pengerolan: ekstrusi langsung/tidak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam ekstrusi dan proses pengerolan: ekstrusi langsung/tidak" sebagai bekal masuk; tanpa bekal itu, ekstrusi dan proses pengerolan: ekstrusi langsung/tidak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami ekstrusi dan proses pengerolan: ekstrusi langsung/tidak untuk dipakai pada bab berikutnya, "Pendalaman: roll forming". Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem riser memberi makan penyusutan; gating mengatur aliran dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 20: Pendalaman: roll forming</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengecoran, Tempa, dan Pembentukan Logam). Isi bab bergerak melalui mekanisme roll forming langkah demi langkah; Bukti, data, dan contoh pendukung roll forming; Penerapan roll forming pada kasus nyata; Batas keabsahan dan kegagalan model roll forming. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: roll forming sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mekanisme roll forming langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan roll forming secara tepat dalam rangkaian pendalaman: roll forming. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok roll forming tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme roll forming langkah demi langkah dalam pendalaman: roll forming</li>
-    <li>Kerangka: deep drawing dan ekstrusi membentuk profil panjang; dimensi hitung terkait: pembekuan: pendinginan cair, kristalisasi, penyusutan padat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti roll forming sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: deep drawing dan ekstrusi membentuk profil panjang. Pembaca dikenalkan pada kosakata pokoknya — roll forming — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: roll forming, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur roll forming diringkas oleh pakem kelompok berikut: pengerjaan panas di atas suhu rekristalisasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi roll forming pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus roll forming dari awal sampai akhir: rumusan soal, penerapan pakem riser memberi makan penyusutan; gating mengatur aliran pada roll forming, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data roll forming yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang roll forming dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: roll forming. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung roll forming") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, roll forming meletakkan bekal bagi seluruh rangkaian pendalaman: roll forming. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung roll forming", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem porositas susut dan gas adalah cacat cor utama; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil roll forming sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada roll forming rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: roll forming. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pengerjaan panas di atas suhu rekristalisasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung roll forming</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan roll forming secara tepat dalam rangkaian pendalaman: roll forming. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai roll forming — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pendalaman: roll forming</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung roll forming pada subbab ini</li>
-    <li>Kerangka: pengerjaan panas di atas suhu rekristalisasi; dimensi hitung terkait: porositas susut dan gas adalah cacat cor utama</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: roll forming dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — die casting: siklus detik sampai menit. Pembaca dikenalkan pada kosakata pokoknya — roll forming — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: roll forming, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada roll forming bertumpu pada pakem kelompok ini: pembentukan mengubah bentuk lewat deformasi plastis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal roll forming dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: roll forming diambil kasus yang memuat roll forming, lalu roll forming dikerjakan mengikuti pakem deep drawing dan ekstrusi membentuk profil panjang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data roll forming dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga roll forming harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: roll forming. Ruang subbab sebelumnya ("Mekanisme roll forming langkah demi langkah") dan subbab berikutnya ("Penerapan roll forming pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme roll forming langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, roll forming kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan roll forming pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan pendalaman: roll forming dengan pakem porositas susut dan gas adalah cacat cor utama; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan roll forming pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan roll forming secara tepat dalam rangkaian pendalaman: roll forming. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil roll forming dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan roll forming pada kasus nyata dalam pendalaman: roll forming</li>
-    <li>Kerangka: deep drawing dan ekstrusi membentuk profil panjang; dimensi hitung terkait: porositas susut dan gas adalah cacat cor utama</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah roll forming, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: deep drawing dan ekstrusi membentuk profil panjang. Istilah penyusunnya — roll forming — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: roll forming. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pengerjaan panas di atas suhu rekristalisasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks roll forming.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada roll forming, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: roll forming yang memuat roll forming: diketahui dan ditanyakan ditulis lebih dulu, pakem die casting: siklus detik sampai menit diterapkan pada roll forming baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada roll forming diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada roll forming, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: roll forming. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung roll forming") dan subbab berikutnya ("Batas keabsahan dan kegagalan model roll forming") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung roll forming" sebagai bekal masuk; tanpa bekal itu, roll forming kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model roll forming", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem pembentukan mengubah bentuk lewat deformasi plastis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada roll forming ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pengerjaan panas di atas suhu rekristalisasi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model roll forming</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan roll forming secara tepat dalam rangkaian pendalaman: roll forming. Pada akhir subbab, pembaca sanggup membedakan roll forming dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: roll forming.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pendalaman: roll forming</li>
-    <li>Pokok kegagalan model roll forming pada subbab ini</li>
-    <li>Kerangka: riser memberi makan penyusutan; gating mengatur aliran; kerangka kerja terkait: pengerjaan panas di atas suhu rekristalisasi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti roll forming sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: pengerjaan panas di atas suhu rekristalisasi. Istilah penyusunnya — roll forming — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: roll forming. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur roll forming diringkas oleh pakem kelompok berikut: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi roll forming pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus roll forming dari awal sampai akhir: rumusan soal, penerapan pakem porositas susut dan gas adalah cacat cor utama pada roll forming, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data roll forming yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang roll forming dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: roll forming. Ruang subbab sebelumnya ("Penerapan roll forming pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai roll forming") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan roll forming pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, roll forming kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai roll forming", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem deep drawing dan ekstrusi membentuk profil panjang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil roll forming sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai roll forming</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan roll forming secara tepat dalam rangkaian pendalaman: roll forming. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok roll forming tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai roll forming dalam pendalaman: roll forming</li>
-    <li>Kerangka: riser memberi makan penyusutan; gating mengatur aliran; kerangka kerja terkait: pengerjaan panas di atas suhu rekristalisasi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: roll forming dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — pembentukan mengubah bentuk lewat deformasi plastis. Unsur istilah yang menyusunnya (roll forming) diurai lebih dulu, sebab kekeliruan pada pendalaman: roll forming umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada roll forming bertumpu pada pakem kelompok ini: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal roll forming dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: roll forming diambil kasus yang memuat roll forming, lalu roll forming dikerjakan mengikuti pakem deep drawing dan ekstrusi membentuk profil panjang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data roll forming dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga roll forming harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: roll forming. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model roll forming") dan subbab berikutnya ("Pertanyaan terbuka terkait roll forming") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model roll forming" sebagai bekal masuk; tanpa bekal itu, roll forming kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait roll forming", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan pendalaman: roll forming dengan pakem riser memberi makan penyusutan; gating mengatur aliran; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada roll forming, kekeliruan khas pembaca adalah tertukar antara roll forming dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Pertanyaan terbuka terkait roll forming</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan roll forming secara tepat dalam rangkaian pendalaman: roll forming. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai roll forming — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait roll forming dalam pendalaman: roll forming</li>
-    <li>Kerangka: deep drawing dan ekstrusi membentuk profil panjang; kerangka kerja terkait: pengerjaan panas di atas suhu rekristalisasi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: roll forming dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — deep drawing dan ekstrusi membentuk profil panjang. Istilah penyusunnya — roll forming — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: roll forming. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada roll forming bertumpu pada pakem kelompok ini: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal roll forming dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: roll forming diambil kasus yang memuat roll forming, lalu roll forming dikerjakan mengikuti pakem riser memberi makan penyusutan; gating mengatur aliran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data roll forming dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga roll forming harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: roll forming. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai roll forming") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan roll forming") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai roll forming" sebagai bekal masuk; tanpa bekal itu, roll forming kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan roll forming", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan pendalaman: roll forming dengan pakem die casting: siklus detik sampai menit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan roll forming</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan roll forming secara tepat dalam rangkaian pendalaman: roll forming. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai roll forming — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan roll forming dalam pendalaman: roll forming</li>
-    <li>Kerangka: pembentukan mengubah bentuk lewat deformasi plastis; dimensi hitung terkait: pembekuan: pendinginan cair, kristalisasi, penyusutan padat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah roll forming, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: porositas susut dan gas adalah cacat cor utama. Unsur istilah yang menyusunnya (roll forming) diurai lebih dulu, sebab kekeliruan pada pendalaman: roll forming umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: die casting: siklus detik sampai menit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks roll forming.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada roll forming, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: roll forming yang memuat roll forming: diketahui dan ditanyakan ditulis lebih dulu, pakem riser memberi makan penyusutan; gating mengatur aliran diterapkan pada roll forming baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada roll forming diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada roll forming, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: roll forming. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait roll forming") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait roll forming" sebagai bekal masuk; tanpa bekal itu, roll forming kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: roll forming untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil". Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem pengerjaan panas di atas suhu rekristalisasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada roll forming ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (die casting: siklus detik sampai menit); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 21: Sintesis dan pertanyaan terbuka: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengecoran, Tempa, dan Pembentukan Logam). Isi bab bergerak melalui bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini; Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata; Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini; Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sintesis dan pertanyaan terbuka: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sintesis pada subbab ini</li>
-    <li>Kerangka: pengerjaan panas di atas suhu rekristalisasi; kerangka kerja terkait: deep drawing dan ekstrusi membentuk profil panjang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — deep drawing dan ekstrusi membentuk profil panjang. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: riser memberi makan penyusutan; gating mengatur aliran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem pengerjaan panas di atas suhu rekristalisasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil. Ke depan, hasilnya diteruskan ke "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil dengan pakem porositas susut dan gas adalah cacat cor utama; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan sintesis dalam sintesis dan pertanyaan terbuka: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil</li>
-    <li>Pokok pertanyaan terbuka buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: pembekuan: pendinginan cair, kristalisasi, penyusutan padat; kerangka kerja terkait: riser memberi makan penyusutan; gating mengatur aliran</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — deep drawing dan ekstrusi membentuk profil panjang. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: pembentukan mengubah bentuk lewat deformasi plastis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem riser memberi makan penyusutan; gating mengatur aliran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil dengan pakem pengerjaan panas di atas suhu rekristalisasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sintesis dan pertanyaan terbuka: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil</li>
-    <li>Pokok kegagalan model sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: pembekuan: pendinginan cair, kristalisasi, penyusutan padat; dimensi hitung terkait: riser memberi makan penyusutan; gating mengatur aliran</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: deep drawing dan ekstrusi membentuk profil panjang. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: die casting: siklus detik sampai menit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil. Ruang subbab sebelumnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem riser memberi makan penyusutan; gating mengatur aliran dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait sintesis dalam sintesis dan pertanyaan terbuka: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: pembekuan: pendinginan cair, kristalisasi, penyusutan padat; kerangka kerja terkait: porositas susut dan gas adalah cacat cor utama</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: deep drawing dan ekstrusi membentuk profil panjang. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem porositas susut dan gas adalah cacat cor utama pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem die casting: siklus detik sampai menit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan sintesis dalam sintesis dan pertanyaan terbuka: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: pembentukan mengubah bentuk lewat deformasi plastis; dimensi hitung terkait: pembekuan: pendinginan cair, kristalisasi, penyusutan padat</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam: deep drawing dan ekstrusi membentuk profil panjang. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pembentukan mengubah bentuk lewat deformasi plastis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem pengerjaan panas di atas suhu rekristalisasi diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem riser memberi makan penyusutan; gating mengatur aliran dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pembentukan mengubah bentuk lewat deformasi plastis); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sintesis dalam sintesis dan pertanyaan terbuka: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: pembentukan mengubah bentuk lewat deformasi plastis; dimensi hitung terkait: porositas susut dan gas adalah cacat cor utama</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — deep drawing dan ekstrusi membentuk profil panjang. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: pembentukan mengubah bentuk lewat deformasi plastis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem riser memberi makan penyusutan; gating mengatur aliran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil dengan pakem pembekuan: pendinginan cair, kristalisasi, penyusutan padat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai sintesis dalam sintesis dan pertanyaan terbuka: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: pengerjaan panas di atas suhu rekristalisasi; kerangka kerja terkait: deep drawing dan ekstrusi membentuk profil panjang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Pengecoran, Tempa, dan Pembentukan Logam — deep drawing dan ekstrusi membentuk profil panjang. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: pembekuan: pendinginan cair, kristalisasi, penyusutan padat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem die casting: siklus detik sampai menit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Pengecoran, Tempa, dan Pembentukan Logam. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: ekstrusi dan Pengerolan Dingin: Dari Billet ke Profil dengan pakem pembentukan mengubah bentuk lewat deformasi plastis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melompat ke deep drawing tanpa memahami pengaruh arah serat koil dan skin pass.</p>
 
   </details>
 
