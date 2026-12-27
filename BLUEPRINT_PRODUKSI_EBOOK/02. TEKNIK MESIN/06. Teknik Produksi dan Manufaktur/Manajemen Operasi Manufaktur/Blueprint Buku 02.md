@@ -208,37 +208,37 @@
 
 <details>
 <summary><h3>F. Peta Jalur Baca Buku 02 (Bab 2 hingga Bab 18)</h3></summary>
-<p><strong>Catatan:</strong> Subbab 1.F menjelaskan susunan sistematis buku dari pengukuran kapasitas dasar hingga optimasi <em>bottleneck</em> dan perencanaan jangka panjang.</p>
+<p><strong>Catatan:</strong> Subbab 1.F menjelaskan susunan sistematis buku dari pengukuran kapasitas dasar hingga optimasi <em>bottleneck</em>, antrean, dan perencanaan jangka panjang.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menjelaskan susunan sistematis buku dari pengukuran kapasitas dasar hingga optimasi <em>bottleneck</em> dan perencanaan jangka panjang.</p>
+<p>Menjelaskan susunan sistematis buku dari pengukuran kapasitas dasar hingga optimasi <em>bottleneck</em>, antrean, dan perencanaan jangka panjang.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
-  <li>Blok 1 (<code>Bab 2–4</code>): <em>Kapasitas Terpasang & Efektif</em>, <em>Waktu Standar & Efisiensi</em>, serta <em>Capacity Cushion & Variabilitas</em>.</li>
-  <li>Blok 2 (<code>Bab 5–8</code>): <em>Menghitung Beban per Pusat Kerja</em>, <em>Load Report & Grafik Beban</em>, <em>Rough-Cut Capacity Planning (RCCP)</em>, serta <em>Kapasitas Tenaga Kerja</em>.</li>
-  <li>Blok 3 (<code>Bab 9–12</code>): <em>Mengenali Bottleneck</em>, <em>Pengantar Theory of Constraints (TOC)</em>, <em>Drum-Buffer-Rope</em>, serta <em>Eksploitasi Bottleneck</em>.</li>
-  <li>Blok 4 (<code>Bab 13–15</code>): <em>Kapasitas Taktis Jangka Pendek</em>, <em>Perencanaan Kapasitas Jangka Panjang</em>, dan <em>Analisis Biaya & Breakeven</em>.</li>
-  <li>Blok 5 (<code>Bab 16–18</code>): <em>Studi Kasus Numerik Lengkap</em>, <em>Integrasi dengan Buku 01 & 03</em>, serta <em>Sintesis & Daftar Periksa</em>.</li>
+  <li>Blok 1 (<code>Bab 2–4</code>): <em>Mengukur Kapasitas Terpasang, Tersedia, dan Efektif</em>; <em>Waktu Standar, Rating, dan Kelonggaran Kerja</em>; serta <em>Variabilitas dan Penyangga Kapasitas (Capacity Cushion)</em>.</li>
+  <li>Blok 2 (<code>Bab 5–7</code>): <em>Menghitung Beban Kerja (Load) per Pusat Kerja</em>; <em>Load Report dan Rough-Cut Capacity Planning (RCCP)</em>; serta <em>Kapasitas Tenaga Kerja dan Keseimbangan Lini</em>.</li>
+  <li>Blok 3 (<code>Bab 8–11</code>): <em>Mengenali Bottleneck dan Kendala Sistem</em>; <em>Pengantar Theory of Constraints (TOC)</em>; <em>Kapasitas Taktis Jangka Pendek</em>; serta <em>Dampak Lot Sizing dan Frekuensi Changeover pada Kapasitas</em>.</li>
+  <li>Blok 4 (<code>Bab 12–15</code>): <em>Dasar Antrean dan Alat Bantu Perencanaan Kapasitas</em>; <em>Perencanaan Kapasitas Jangka Panjang (Strategis)</em>; <em>Analisis Biaya Kapasitas dan Titik Impas (Breakeven)</em>; serta <em>Perencanaan Kapasitas pada Industri Jasa dan Proses</em>.</li>
+  <li>Blok 5 (<code>Bab 16–18</code>): <em>Studi Kasus Numerik Lengkap: Menyusun Load Report & RCCP</em>; <em>Integrasi Perencanaan Kapasitas dengan Operasi dan Lean</em>; serta <em>Sintesis Kapasitas dan Daftar Periksa Akhir</em>.</li>
 </ul>
 
 <h4>Definisi &amp; notasi</h4>
 <p>Struktur buku: <code>18 bab</code> dan <code>91 subbab</code> (<code>6</code> subbab pada Bab 1; <code>5</code> subbab pada Bab 2–18).</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>(1) Kuasai Blok 1–2 untuk membangun <em>load report</em> yang akurat. (2) Pelajari Blok 3 untuk mengelola <em>bottleneck</em>. (3) Gunakan Blok 4–5 guna mengambil keputusan investasi kapasitas.</p>
+<p>(1) Kuasai Blok 1–2 untuk membangun <em>load report</em> dan <em>RCCP</em> yang akurat. (2) Pelajari Blok 3 untuk mengelola <em>bottleneck</em>, <em>TOC</em>, dan taktis jangka pendek. (3) Gunakan Blok 4–5 guna memahami antrean, keputusan investasi, dan sintesis akhir.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Dari <code>17</code> bab lanjutan (Bab 2–18), <code>4</code> bab berada pada Blok 3 (<code>23,5%</code>) yang khusus mengupas <em>bottleneck</em> dan <em>TOC</em>. Latihan: Berapa bab pada Blok 1–2 (<code>3 + 4</code>)? Jawaban: <code>7</code> bab (<code>41,2%</code>).</p>
+<p>Dari <code>17</code> bab lanjutan (Bab 2–18), Blok 1 memuat <code>3</code> bab (<code>17,6%</code>), Blok 2 memuat <code>3</code> bab (<code>17,6%</code>), Blok 3 memuat <code>4</code> bab (<code>23,5%</code>), Blok 4 memuat <code>4</code> bab (<code>23,5%</code>), dan Blok 5 memuat <code>3</code> bab (<code>17,6%</code>). Latihan: Berapa total bab pada Blok 1–2 (<code>3 + 3</code>)? Jawaban: <code>6</code> bab (<code>35,3%</code>).</p>
 
 <h4>Batas Cakupan</h4>
 <p>Peta navigasi struktur aktual Bab 2 hingga Bab 18.</p>
 
 <h4>Keterkaitan</h4>
-<p>Melanjutkan Subbab 1.E dan menyiapkan dasar menuju Subbab 2.A. Merujuk Hopp & Spearman (2008) dan Groover (2019).</p>
+<p>Melanjutkan Subbab 1.E dan menyiapkan dasar menuju Subbab 2.A. Merujuk Hopp & Spearman (2008) Bab 2 & Bab 7 serta Groover (2019) Bab 2.</p>
 
 <h4>Kesalahan umum</h4>
-<p>Membeli mesin baru (Bab 14) sebelum menghitung <em>load report</em> aktual dan menemukan <em>bottleneck</em> sejati (Bab 6 & 9).</p>
+<p>Membeli mesin baru (Bab 13) sebelum menghitung <em>load report</em> aktual dan menemukan <em>bottleneck</em> sejati (Bab 6 & Bab 8).</p>
 
 </details>
 
@@ -1394,7 +1394,7 @@
 <p>(1) Hitung margin kontribusi (<code>Harga - Biaya Bahan</code>) per jam <em>bottleneck</em>. (2) Pastikan bahan baku yang masuk <em>bottleneck</em> sudah lolos cek mutu (<em>jangan buang waktu memproses barang cacat!</em>). (3) Lindungi jam istirahat <em>bottleneck</em> dengan operator pengganti (<em>relief operator</em>).</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Lini pabrik menghasilkan margin <code>Rp10 juta/jam</code> lewat mesin <em>bottleneck</em>. Jika <code>1</code>operator istirahat makan <code>30 menit</code> tanpa pengganti sehingga mesin mati, kerugian output hari itu adalah <code>0,5 × 10 = Rp5 juta</code> (berulang <code>Rp100 juta/bulan</code>!). Latihan: Jika biaya gaji <code>1</code> operator pengganti hanya <code>Rp5 juta/bulan</code>, apakah layak? Jawaban: sangat layak (<code>20×</code> rasio manfaat).</p>
+<p>Lini pabrik menghasilkan margin <code>Rp10 juta/jam</code> lewat mesin <em>bottleneck</em>. Jika <code>1</code> operator istirahat makan <code>30 menit</code> tanpa pengganti sehingga mesin mati, kerugian output hari itu adalah <code>0,5 × 10 = Rp5 juta</code> (berulang <code>Rp100 juta/bulan</code>!). Latihan: Jika biaya gaji <code>1</code> operator pengganti hanya <code>Rp5 juta/bulan</code>, apakah layak? Jawaban: sangat layak (<code>20×</code> rasio manfaat).</p>
 
 <h4>Batas Cakupan</h4>
 <p>Valuasi ekonomi waktu pada stasiun kendala.</p>
@@ -1669,7 +1669,7 @@
 
 <h4>Poin bahasan</h4>
 <ul>
-  <li>Fokuskan lembur <strong>hanya pada stasiun <em>bottleneck</strong></em> (bukan seluruh pabrik).</li>
+  <li>Fokuskan lembur <strong>hanya pada stasiun</strong> <strong><em>bottleneck</strong></em> (bukan seluruh pabrik).</li>
   <li>Batasi jam lembur sesuai regulasi ketenagakerjaan dan batas aman kelelahan.</li>
   <li>Pantau tren <em>scrap</em> dan absensi: bila naik drastis, lembur sudah melewati titik efektif.</li>
 </ul>
@@ -2033,7 +2033,7 @@
 <p>(1) Satukan antrean pekerjaan serupa ke <code>1</code> rak <em>FIFO</em> bersama. (2) Latih operator agar dapat menangani beberapa jenis produk. (3) Ukur penurunan waktu tunggu aktual.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Jika <code>1</code> mesin sibuk dan <code>1</code> mesin kosong karena antrean terpisah kaku, utilisasi efektif jatuh sementara pelanggan menunggu. Antrean gabungan menjaga kedua mesin tetap rata bekerja. Latihan: Berapa pengurangan peluang menganggur asimetris? Sangat besar saat <em>CV</em> kedatangan tinggi.</p>
+<p>Dua mesin identik masing-masing berkapasitas <code>10 unit/jam</code> (total <code>20 unit/jam</code>). Bila memakai <code>2</code> antrean terpisah dengan kedatangan tidak merata (<code>12 unit/jam</code> di Mesin 1 dan <code>4 unit/jam</code> di Mesin 2), Mesin 1 mengalami <em>overload</em> (<code>12 / 10 = 120%</code>) sementara Mesin 2 hanya terpakai <code>4 / 10 = 40%</code>. Jika disatukan menjadi <code>1</code> antrean gabungan (<em>pooled queue</em>), beban total <code>16 unit/jam</code> terbagi rata pada utilisasi <code>16 / 20 = 80%</code>. Latihan: Jika kedatangan di Mesin 1 naik menjadi <code>13 unit/jam</code> dan Mesin 2 tetap <code>4 unit/jam</code>, berapa utilisasi rata-rata pada antrean gabungan? Jawaban: <code>(13 + 4) / 20 = 85%</code> (kedua mesin tetap di bawah <code>100%</code>).</p>
 
 <h4>Batas Cakupan</h4>
 <p>Intuisi dasar <em>queueing theory</em> untuk desain <em>work center</em>.</p>
@@ -2252,7 +2252,7 @@
 <p>Melanjutkan Subbab 13.A dan menyiapkan dasar menuju Subbab 13.C. Merujuk Groover (2019) Bab 2.</p>
 
 <h4>Kesalahan umum</h4>
-<p>Membulatkan <code>3,06</code> mesin turun menjadi <code>3</code> mesin lalu memaksalembur sepanjang tahun.</p>
+<p>Membulatkan <code>3,06</code> mesin turun menjadi <code>3</code> mesin lalu memaksa lembur sepanjang tahun.</p>
 
 </details>
 
