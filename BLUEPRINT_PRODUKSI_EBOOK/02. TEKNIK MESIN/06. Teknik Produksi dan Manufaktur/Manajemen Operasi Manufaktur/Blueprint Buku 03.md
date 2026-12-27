@@ -9,6 +9,7 @@
   <li>Liker, J. K. (2021). <em>The Toyota Way</em> (ed. ke-2). New York, NY: McGraw-Hill. ISBN 978-1-260-46851-9.</li>
   <li>Rother, M., & Shook, J. (2018). <em>Learning to See</em>. Cambridge, MA: Lean Enterprise Institute. ISBN 978-0-9667843-0-5.</li>
   <li>Hopp, W. J., & Spearman, M. L. (2008). <em>Factory Physics</em> (ed. ke-3). New York, NY: McGraw-Hill/Irwin. ISBN 978-0-07-282403-2.</li>
+  <li>Groover, M. P. (2019). <em>Automation, Production Systems, and Computer-Integrated Manufacturing</em> (ed. ke-5). Pearson Education.</li>
 </ul>
 
 <ol>
@@ -216,8 +217,8 @@
 <h4>Poin bahasan</h4>
 <ul>
   <li>Blok 1 (<code>Bab 2–4</code>): <em>Bedah Mendalam 8 Pemborosan</em>, <em>5S & Visual Workplace</em>, serta <em>Kerja Standar (Standard Work)</em>.</li>
-  <li>Blok 2 (<code>Bab 5–8</code>): <em>VSM Current State</em>, <em>Analisis Aliran & Lead Time</em>, <em>VSM Future State</em>, dan <em>Rencana Aksi VSM</em>.</li>
-  <li>Blok 3 (<code>Bab 9–12</code>): <em>Push vs Pull (Pengantar)</em>, <em>Heijunka & Aliran Halus</em>, <em>SMED: Memangkas Setup</em>, serta <em>Jidoka & Poka-Yoke</em>.</li>
+  <li>Blok 2 (<code>Bab 5–7</code>): <em>Value Stream Mapping (VSM): Memetakan Kondisi Saat Ini</em>, <em>Merancang VSM Future State dan Memangkas Lead Time</em>, serta <em>Analisis Aliran, Bottleneck, dan Pengurangan Lead Time</em>.</li>
+  <li>Blok 3 (<code>Bab 8–12</code>): <em>Konsep Push vs Pull System (Pengantar)</em>, <em>Heijunka</em>, <em>SMED: Memangkas Waktu Setup</em>, <em>Jidoka & Poka-Yoke</em>, serta <em>Lean di Luar Lantai Pabrik: Kantor, Gudang, dan Pemeliharaan</em>.</li>
   <li>Blok 4 (<code>Bab 13–15</code>): <em>Manajemen Visual & Andon</em>, <em>Pengantar TPM Dasar</em>, serta <em>Problem Solving A3 & 5-Why</em>.</li>
   <li>Blok 5 (<code>Bab 16–18</code>): <em>Studi Kasus Perakitan</em>, <em>Jembatan ke Buku 04 (JIT/Kanban)</em>, serta <em>Sintesis & Checklist Lean</em>.</li>
 </ul>
@@ -229,7 +230,7 @@
 <p>(1) Kuasai Blok 1 untuk menstabilkan area kerja. (2) Gunakan Blok 2 guna memetakan seluruh aliran nilai. (3) Terapkan Blok 3–5 untuk memperbaiki kecepatan dan mutu.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Dari <code>17</code> bab lanjutan (Bab 2–18), <code>4</code> bab berada pada Blok 2 (<code>23,5%</code>) yang fokus memetakan <em>Value Stream Mapping</em>. Latihan: Berapa bab pada Blok 3 (<code>Push/Pull, Heijunka, SMED, Jidoka</code>)? Jawaban: <code>4</code> bab (<code>23,5%</code>).</p>
+<p>Dari <code>17</code> bab lanjutan (Bab 2–18), <code>3</code> bab berada pada Blok 2 (<code>17,6%</code>) yang fokus memetakan <em>Value Stream Mapping</em> dan analisis aliran. Latihan: Berapa bab pada Blok 3 (<code>Push/Pull, Heijunka, SMED, Jidoka/Poka-Yoke, dan Lean di Luar Lantai Pabrik</code>)? Jawaban: <code>5</code> bab (<code>29,4%</code>).</p>
 
 <h4>Batas Cakupan</h4>
 <p>Peta navigasi struktur aktual Bab 2 hingga Bab 18.</p>
@@ -238,7 +239,7 @@
 <p>Melanjutkan Subbab 1.E dan menyiapkan dasar menuju Subbab 2.A. Merujuk Liker (2021) dan Rother & Shook (2018).</p>
 
 <h4>Kesalahan umum</h4>
-<p>Langsung menerapkan <em>pull system</em> (Bab 9) pada lantai pabrik yang masih kacau tanpa <em>5S</em> dan <em>Standard Work</em>.</p>
+<p>Langsung menerapkan <em>pull system</em> (Bab 8) pada lantai pabrik yang masih kacau tanpa <em>5S</em> dan <em>Standard Work</em>.</p>
 
 </details>
 
@@ -930,7 +931,7 @@
 <p>Prinsip fokus: jangan mencoba membetulkan semua sudut peta secara bersamaan.</p>
 
 <h4>Rumus &amp; prosedur</h4>
-<p>(1) Tempel peta <em>Current State</em> di dinding ruang kerja. (2) Diskusikan bersama tim lintas fungsi titik mana paling menghambat aliran. (3) Gunakan <code>Kaizen Burst</code> sebagai masukan langsung menuju peta <em>Future State</em> (Bab 7).</p>
+<p>(1) Tempel peta <em>Current State</em> di dinding ruang kerja. (2) Diskusikan bersama tim lintas fungsi titik mana paling menghambat aliran. (3) Gunakan <code>Kaizen Burst</code> sebagai masukan langsung menuju peta <em>Future State</em> (Bab 6).</p>
 
 <h4>Contoh &amp; latihan</h4>
 <p>Dari <code>12</code> masalah yang terlihat di peta, tim memilih <code>4</code> <em>Kaizen Burst</em> terbesar (memangkas <code>C/O</code>, menggabungkan sel, menaikkan <em>Uptime</em>, dan sistem <em>pull</em>). Keempatnya ditargetkan memotong <em>lead time</em> <code>&gt;= 50%</code>. Latihan: Berapa persen dari <code>12</code> masalah yang diprioritaskan pada gelombang pertama? Jawaban: <code>4 / 12 = 33,3%</code>.</p>
@@ -2591,7 +2592,7 @@
 <p>(1) Kumpulkan orang yang melihat langsung kejadian. (2) Tulis rantai <code>Why 1 -&gt; Why 5</code> di papan. (3) Uji logika terbalik apakah setiap tahap benar-benar nyambung.</p>
 
 <h4>Contoh &amp; latihan</h4>
-<p>Masalah: mesin berhenti. <em>Why 1</em>: sekring putus (beban lebih). <em>Why 2</em>: <em>bearing</em> kurang pelumas. <em>Why 3</em>: pompa pelumas tidak menyedot. <em>Why 4</em>: poros pompa aus tergores serbuk besi. <em>Why 5</em>: tidak ada saringan (<em>strainer</em>) di saluran hisap. Solusi permanen: pasang <em>strainer</em>! Latihan: Berapa biaya jauh lebih kecil dibanding mengganti motor? Sangat kecil dibanding <em>downtime</em> dan gulung ulang motor.</p>
+<p>Masalah: mesin berhenti. <em>Why 1</em>: sekring putus (beban lebih). <em>Why 2</em>: <em>bearing</em> kurang pelumas. <em>Why 3</em>: pompa pelumas tidak menyedot. <em>Why 4</em>: poros pompa aus tergores serbuk besi. <em>Why 5</em>: tidak ada saringan (<em>strainer</em>) di saluran hisap. Solusi permanen: pasang <em>strainer</em>! Latihan: Jika biaya pemasangan <em>strainer</em> adalah <code>Rp150.000</code> sementara biaya gulung ulang motor yang terbakar adalah <code>Rp4.500.000</code>, berapa persen penghematan biaya pencegahan dibanding perbaikan? Jawaban: <code>(4.500.000 - 150.000) / 4.500.000 = 96,7%</code> (belum termasuk biaya <em>downtime</em>).</p>
 
 <h4>Batas Cakupan</h4>
 <p>Penerapan analisis akar masalah <em>5-Why</em> yang benar.</p>
