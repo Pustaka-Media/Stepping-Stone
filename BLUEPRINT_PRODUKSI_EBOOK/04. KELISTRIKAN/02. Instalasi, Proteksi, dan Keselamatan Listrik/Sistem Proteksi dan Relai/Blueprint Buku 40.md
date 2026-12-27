@@ -2,6202 +2,4321 @@
 
 <h2>Daftar Bab Buku 40</h2>
 
-<p><strong>Batas Cakupan:</strong> Karakteristik IEC 60255: Standard Inverse (SI); Very Inverse (VI); Extremely Inverse (EI); definite time; setting pickup dan dial. TIDAK membahas differential relay (dibahas di Buku 41, rumpun Sistem Proteksi dan Relai)</p>
+<p><strong>Batas Cakupan:</strong> Karakteristik IEC 60255: Standard Inverse (SI); Very Inverse (VI); Extremely Inverse (EI); definite time; setting pickup dan dial. TIDAK membahas differential relay (dibahas di Buku 41, rumpun Sistem Proteksi dan Relai). Selain itu, tidak membahas rele jarak (Buku 42), rele Buchholz (Buku 43), Restricted Earth Fault / REF (Buku 44), studi koordinasi TCC/ETAP/SKM menyeluruh (Buku 45), maupun arsitektur internal numerical relay dan protokol IEC 61850 (Buku 46).</p>
+
+<p><strong>Daftar Pustaka Utama:</strong></p>
+<ul>
+  <li>IEC 60255-151:2009 — <em>Measuring relays and protection equipment — Part 151: Functional requirements for over/under current protection</em> (Clause 4.4.1.3 Eq. 1, Annex A Table A.1).</li>
+  <li>IEC 60255-1:2022 — <em>Measuring relays and protection equipment — Part 1: Common requirements</em>.</li>
+  <li>IEEE Std C37.112-2018 — <em>IEEE Standard for Inverse-Time Characteristics Equations for Overcurrent Relays</em>.</li>
+  <li>ANSI/IEEE Std C37.2-2022 — <em>IEEE Standard for Electrical Power System Device Function Numbers, Acronyms, and Contact Designations</em>.</li>
+  <li>IEC 61869-2:2012 — <em>Instrument transformers — Part 2: Additional requirements for current transformers</em> (kelas proteksi 5P/10P dan ALF).</li>
+  <li>IEC 60909-0:2016 — <em>Short-circuit currents in three-phase a.c. systems — Part 0: Calculation of currents</em>.</li>
+  <li>IEC 60076-5:2006 — <em>Power transformers — Part 5: Ability to withstand short circuit</em>.</li>
+  <li>IEC 60287-1-1:2023 — <em>Electric cables — Calculation of the current rating</em> (acuan dasar KHA).</li>
+  <li>IEEE Std C57.109-2018 — <em>IEEE Guide for Liquid-Immersed Transformers Through-Fault-Current Duration</em>.</li>
+  <li>IEC 60871-1:2014 — <em>Shunt capacitors for a.c. power systems having a rated voltage above 1 000 V</em>.</li>
+</ul>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse</h2></summary>
+<summary><h2>Bab 1: Kedudukan Rele Arus Lebih (OCR) dalam Arsitektur Proteksi Tenaga Listrik</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse" (Bidang Kelistrikan, cabang Instalasi, Proteksi, dan Keselamatan Listrik, kelompok Sistem Proteksi dan Relai). Isi bab bergerak melalui pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini; Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah; Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata; Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab pembuka ini memosisikan OCR sebagai tulang punggung proteksi non-unit arus berlebih, menguraikan rantai perangkat keras eksternal, lima kriteria mutu proteksi, peran utama serta cadangan, dan batas tegas buku ini terhadap rumpun proteksi lain.</p>
 
   <details>
-  <summary><h3>A. Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Peran proteksi arus lebih terhadap gangguan hubung singkat dan beban lebih</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse.</p>
+  <p>Menguraikan alasan fisik pemasangan rele arus lebih (OCR) pada jaringan tenaga untuk memutus arus gangguan sebelum merusak isolasi maupun konduktor.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian peta dalam peta dan kedudukan bahasan: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: koordinasi waktu dan arus memberi selektivitas; kerangka kerja terkait: relai arus lebih membaca CT dan memerintah PMT trip</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pembedaan lonjakan arus beban lebih termal terhadap lonjakan arus hubung singkat tiga fasa dan fasa-ke-tanah.</li>
+    <li>Dampak kuadrat arus terhadap pemanasan kabel serta gaya elektrodinamik pada rel daya (busbar).</li>
+    <li>Konsep pemutusan cepat agar hanya segmen terganggu yang terisolasi dari sumber utama.</li>
+    <li>Acuan fungsi proteksi sesuai IEC 60255-151:2009 dan prinsip zona proteksi Sistem Tenaga.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Sistem Proteksi dan Relai: relai arus lebih membaca CT dan memerintah PMT trip. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Arus gangguan I_f merupakan arus berlebih akibat kegagalan isolasi, sedangkan arus beban lebih I_L melampaui arus nominal konduktor I_n tanpa kehilangan jalur normal; energi termal sebanding dengan integral I²·t (A²·s).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: koordinasi waktu dan arus memberi selektivitas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
+  <p>Kriteria bahaya termal konduktor menggunakan batas ketahanan adiabatik I²·t ≤ k²·S² sehingga waktu kerja rele harus lebih singkat dari waktu batas kerusakan isolasi.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tetapkan arus nominal beban I_n dan arus hubung singkat minimum serta maksimum pada titik proteksi.</li>
+    <li>Hitung batas energi termal izin konduktor berdasarkan luas penampang S dan konstanta bahan k.</li>
+    <li>Bandingkan durasi pemutusan gabungan rele ditambah waktu buka pemutus tenaga (PMT) terhadap kurva termal tersebut.</li>
+    <li>Pastikan arus beban normal tetap jauh di bawah ambang mulai kerja (pickup) rele.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem recloser menutup kembali pada gangguan temporer 20 kV diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Penyalur 20 kV dengan kabel tembaga XLPE 150 mm² (k = 143 A·√s/mm²) menahan gangguan 10 kA maksimum sekitar (143 × 150 / 10000)² = 4,60 s; OCR dengan waktu total pemutusan 0,45 s jauh aman dari batas termal.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Hitung batas waktu adiabatik bila penampang kabel turun menjadi 95 mm² pada arus gangguan 8 kA.</li>
+    <li>Jelaskan mengapa gaya mekanik antar-konduktor justru ditentukan oleh puncak sesaat I_p alih-alih I_rms.</li>
+    <li>Tentukan kondisi ketika arus beban lebih 1,15 I_n tidak boleh memicu pemutusan seketika.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse. Ruang subbab berikutnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya menempatkan fungsi OCR sebagai pelindung termal dan mekanik dasar; analisis stabilitas sudut rotor dan diferensial unit dibahas terpisah pada Buku 41.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse. Ke depan, hasilnya diteruskan ke "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem zona proteksi tumpang tindih tanpa daerah buta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme peta dalam peta dan kedudukan bahasan: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse</li>
-    <li>Pokok kedudukan bahasan buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: relai arus lebih membaca CT dan memerintah PMT trip; kerangka kerja terkait: koordinasi waktu dan arus memberi selektivitas</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Sistem Proteksi dan Relai: relai arus lebih membaca CT dan memerintah PMT trip. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: koordinasi waktu dan arus memberi selektivitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem relai diferensial bekerja instan untuk gangguan internal pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem zona proteksi tumpang tindih tanpa daerah buta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
+  <p>Menjadi pijakan bagi seluruh pembahasan kode fungsi pada Bab 2.A serta penentuan batas termal kurva pada Bab 12.A. <strong>Sumber:</strong> IEC 60255-151:2009 Clause 4; IEC 60255-1:2022.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem koordinasi waktu dan arus memberi selektivitas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menganggap semua arus di atas arus nominal selalu berupa hubung singkat sehingga memasang waktu tunda nol detik yang memicu trip palsu.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata</h3></summary>
+  <summary><h3>B. Rantai kerja proteksi: CT, rele OCR, sumber DC, kumparan trip, dan PMT</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse.</p>
+  <p>Menjelaskan urutan fisik aliran sinyal sejak arus gangguan muncul di saluran hingga kontak pemutus tenaga terbuka penuh.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan peta dalam peta dan kedudukan bahasan: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse</li>
-    <li>Pokok kedudukan bahasan buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: relai diferensial bekerja instan untuk gangguan internal; dimensi hitung terkait: zona proteksi tumpang tindih tanpa daerah buta</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Fungsi transformator arus (CT) menurunkan arus primer ratusan hingga ribuan ampere ke nilai sekunder standar 1 A atau 5 A.</li>
+    <li>Peran sumber tegangan searah (baterai gardu) menjamin keandalan kumparan trip saat tegangan AC sistem kolaps.</li>
+    <li>Alokasi total waktu pembersihan gangguan (fault clearing time): waktu rele, waktu kontak bantu, dan waktu busur PMT.</li>
+    <li>Skema sambungan tipikal satu fasa dan tiga fasa menuju rangkaian pemutusan pemutus tenaga.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Sistem Proteksi dan Relai: relai arus lebih membaca CT dan memerintah PMT trip. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Total waktu pembersihan gangguan t_clear = t_relay + t_cb + t_arc (s), dengan t_relay waktu operasi OCR, t_cb waktu mekanik pemutus tenaga, dan t_arc durasi pemadaman busur.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: koordinasi waktu dan arus memberi selektivitas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
+  <p>Setiap elemen dalam rantai proteksi terhubung seri secara fungsional; kegagalan satu mata rantai meniadakan pemutusan utama dan memaksa proteksi cadangan bekerja.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gambar diagram satu garis dari rel daya, CT, terminal masukan OCR, kontak trip, hingga kumparan pemutus PMT.</li>
+    <li>Catat waktu buka mekanik PMT dari lembar uji pabrik (lazimnya 40–80 ms pada tegangan menengah).</li>
+    <li>Periksa kapasitas jatuh tegangan kabel kontrol DC agar tegangan di kumparan trip tetap di atas 80% nominal.</li>
+    <li>Jumlahkan t_relay dan t_cb guna memverifikasi pemenuhan batas t_clear gardu.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem relai diferensial bekerja instan untuk gangguan internal diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>OCR bekerja pada 0,30 s, relai trip bantu 0,01 s, dan PMT memadamkan busur pada 0,06 s sehingga t_clear = 0,37 s.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Hitung waktu maksimum yang tersisa untuk t_relay jika standar gardu menuntut t_clear tidak melebihi 0,50 s dan PMT butuh 70 ms.</li>
+    <li>Uraikan akibat jika sumber DC proteksi terhubung melalui MCB bersama penerangan ruang kontrol.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse. Ruang subbab sebelumnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membahas rantai fungsional eksternal OCR saja; sirkuit optoisolator dan konversi analog-ke-digital internal rele diuraikan di Buku 46.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem zona proteksi tumpang tindih tanpa daerah buta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (koordinasi waktu dan arus memberi selektivitas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Berkaitan langsung dengan konversi rasio CT di Bab 3.A dan verifikasi pengujian trip di Bab 19.B. <strong>Sumber:</strong> IEC 60255-151:2009 Clause 4; IEC 60255-1:2022.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>C. Lima kriteria kinerja proteksi: sensitivitas, selektivitas, kecepatan, keandalan, dan ekonomi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse.</p>
+  <p>Menghubungkan lima sifat mutu sistem proteksi agar pembaca memahami kompromi rekayasa ketika memilih karakteristik kurva OCR.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam peta dan kedudukan bahasan: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse</li>
-    <li>Pokok kegagalan model peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: koordinasi waktu dan arus memberi selektivitas; dimensi hitung terkait: recloser menutup kembali pada gangguan temporer 20 kV</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Arti keandalan ganda: dependability (pasti bekerja saat gangguan) versus security (tidak salah kerja saat normal).</li>
+    <li>Pertukaran antara kecepatan pemutusan gangguan dekat sumber dan kejelasan selektivitas bertingkat.</li>
+    <li>Sensitivitas deteksi gangguan impedansi tinggi di ujung saluran terpanjang.</li>
+    <li>Keseimbangan biaya proteksi terhadap nilai aset yang dilindungi pada jaringan tegangan menengah.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Sistem Proteksi dan Relai: relai arus lebih membaca CT dan memerintah PMT trip. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Margin selektivitas Δt (s) adalah selisih waktu kerja minimum antara proteksi hulu dan hilir pada arus gangguan yang sama; sensitivitas K_s = I_f,min / I_pickup (tanpa satuan).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: koordinasi waktu dan arus memberi selektivitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Pemilihan jenis kurva OCR selalu mencari kompromi antara meminimalkan Δt di daerah hulu dan menjaga K_s ≥ 1,2–1,5 untuk gangguan ujung saluran.</p>
   <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Evaluasi rasio K_s terhadap arus gangguan minimum di titik terjauh zona lindung.</li>
+    <li>Tetapkan apakah aset menuntut keamanan tinggi (hindari trip palsu) atau kecepatan mutlak (cegah kerusakan berat).</li>
+    <li>Periksa kesesuaian waktu kerja berjenjang terhadap batas kerusakan peralatan utama.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem zona proteksi tumpang tindih tanpa daerah buta pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Pada penyulang ujung dengan I_f,min = 420 A dan pickup OCR 300 A, nilai K_s = 420 / 300 = 1,40 sehingga masih sensitif mendeteksi gangguan minimum.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Sebutkan skenario saat kenaikan security justru berisiko menurunkan dependability pada rele arus lebih.</li>
+    <li>Hitung arus gangguan minimum yang diperlukan agar K_s mencapai 1,5 jika pickup disetel 240 A.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas studi selektivitas TCC multi-level menggunakan perangkat lunak seperti ETAP atau SKM yang menjadi topik Buku 45.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem relai jarak mengukur impedansi saluran ke titik gangguan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
+  <p>Menjadi dasar evaluasi trade-off antara definite time (Bab 4.B) dan inverse time (Bab 5.A). <strong>Sumber:</strong> IEC 60255-151:2009 Clause 4; IEC 60255-1:2022.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>D. Proteksi utama dan proteksi cadangan berbasis OCR</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membedakan tugas OCR sebagai pengaman primer pada penyulang distribusi dibandingkan perannya sebagai cadangan jauh bagi proteksi unit.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang peta dalam peta dan kedudukan bahasan: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: relai diferensial bekerja instan untuk gangguan internal; dimensi hitung terkait: relai arus lebih membaca CT dan memerintah PMT trip</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Peran primer OCR pada jaringan radial tegangan menengah dan instalasi industri.</li>
+    <li>Peran cadangan lokal (local backup) dan cadangan jarak jauh (remote backup) pada gardu induk.</li>
+    <li>Konsep tumpang tindih zona proteksi tanpa menyisakan daerah buta (blind spot).</li>
+    <li>Keterbatasan proteksi cadangan akibat efek arus cabang masuk (infeed) pada bus antara.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Sistem Proteksi dan Relai: relai arus lebih membaca CT dan memerintah PMT trip. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Faktor arus cabang masuk (infeed factor) didefinisikan sebagai perbandingan arus gangguan yang melewati rele cadangan terhadap arus gangguan total pada titik gangguan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: koordinasi waktu dan arus memberi selektivitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Proteksi cadangan OCR harus tetap aktif apabila rele utama atau PMT hilir gagal memutus gangguan, tetapi waktu tundanya wajib melampaui total t_clear proteksi utama.</p>
   <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Identifikasi zona utama yang dilindungi langsung oleh masing-masing PMT.</li>
+    <li>Tentukan titik sambung CT sehingga proteksi hulu dan hilir saling tumpang tindih melewati PMT.</li>
+    <li>Periksa penurunan arus gangguan terukur pada rele cadangan ketika lebih dari satu sumber menyuplai bus antara.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem relai jarak mengukur impedansi saluran ke titik gangguan pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Bila dua penyulang paralel masing-masing menyumbang 1,8 kA ke gangguan bus 3,6 kA, rele cadangan di satu sisi hanya melihat 1,8 kA sehingga waktu kerjanya memanjang dibanding perkiraan tanpa infeed.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Jelaskan risiko penempatan CT di sisi busbar saja tanpa tumpang tindih ke arah penyulang.</li>
+    <li>Tunjukkan dampak infeed terhadap pemilihan kurva SI versus EI pada rele cadangan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas fungsi breaker failure (50BF) secara mendalam maupun skema teleproteksi saluran transmisi pada Buku 42.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem zona proteksi tumpang tindih tanpa daerah buta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
+  <p>Berlanjut pada pembahasan penempatan pickup dan zona proteksi penyulang pada Bab 15.A dan sisi primer trafo pada Bab 16.A. <strong>Sumber:</strong> IEC 60255-151:2009 Clause 4; IEC 60255-1:2022.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>E. Peta batas cakupan OCR terhadap rele diferensial, jarak, Buchholz, dan REF</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memberikan peta tegas agar pembaca tidak mencampuradukkan peran OCR dengan keluarga rele proteksi lain dalam rumpun Sistem Proteksi dan Relai.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan peta dalam peta dan kedudukan bahasan: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: relai arus lebih membaca CT dan memerintah PMT trip; kerangka kerja terkait: relai jarak mengukur impedansi saluran ke titik gangguan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Batas cakupan buku ini: karakteristik IEC 60255, IEEE C37.112, definite time, pickup, dial, serta aplikasi dasar.</li>
+    <li>Perbedaan sifat non-unit (OCR) terhadap sifat unit absolut (diferensial, Buchholz, dan REF).</li>
+    <li>Kaitan buku ini dengan buku tetangga dalam rumpun yang sama agar rujukan belajar tersusun rapi.</li>
+    <li>Skenario industri ketika OCR cukup sendiri dibanding ketika wajib didampingi rele unit.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — relai arus lebih membaca CT dan memerintah PMT trip. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Proteksi non-unit mengukur arus lokal satu ujung saluran tanpa batas fisik tetap, sedangkan proteksi unit membandingkan besaran dua sisi batas peralatan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: koordinasi waktu dan arus memberi selektivitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Sebelum menentukan jenis rele, petakan nilai ekonomis aset, panjang saluran, serta tuntutan waktu pemutusan gangguan internal.</p>
   <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tentukan apakah gangguan di luar zona perlu ditunda atau ditolak sepenuhnya.</li>
+    <li>Gunakan OCR untuk penyulang distribusi, cadangan trafo, dan motor standar.</li>
+    <li>Rujuk buku khusus bila sistem menuntut proteksi unit cepat atau pengukuran impedansi transmisi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem zona proteksi tumpang tindih tanpa daerah buta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Transformator distribusi 1000 kVA umumnya memakai OCR sisi primer dan sekunder (serta Buchholz bila berpendingin minyak), sedangkan trafo daya 60 MVA menambahkan rele diferensial 87T dan REF.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Bandingkan kelebihan utama OCR dibanding rele diferensial dalam hal kebutuhan komunikasi dan biaya CT.</li>
+    <li>Identifikasi nomor buku tetangga yang tepat jika persoalan menyangkut kegagalan gas minyak trafo atau zona impedansi saluran 150 kV.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sintesis sementara mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menegaskan secara eksplisit bahwa buku ini tidak membahas rele diferensial (Buku 41), rele jarak (Buku 42), Buchholz (Buku 43), REF (Buku 44), studi koordinasi TCC menyeluruh (Buku 45), dan arsitektur digital IEC 61850 (Buku 46).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse dengan pakem recloser menutup kembali pada gangguan temporer 20 kV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai peta dalam peta dan kedudukan bahasan: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: koordinasi waktu dan arus memberi selektivitas; kerangka kerja terkait: relai arus lebih membaca CT dan memerintah PMT trip</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — relai arus lebih membaca CT dan memerintah PMT trip. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: koordinasi waktu dan arus memberi selektivitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem zona proteksi tumpang tindih tanpa daerah buta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang definite time". Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse dengan pakem relai jarak mengukur impedansi saluran ke titik gangguan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup pengantar arsitektur di Bab 1 dan mengantarkan pembaca ke terminologi resmi ANSI/IEEE C37.2 pada Bab 2. <strong>Sumber:</strong> IEC 60255-151:2009 Clause 4; IEC 60255-1:2022.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Batas keabsahan uraian tentang definite time</h2></summary>
+<summary><h2>Bab 2: Nomor Fungsi ANSI/IEEE C37.2 dan Pemetaan Kode IEC 61850 untuk Arus Lebih</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse" (Bidang Kelistrikan, cabang Instalasi, Proteksi, dan Keselamatan Listrik, kelompok Sistem Proteksi dan Relai). Isi bab bergerak melalui pengertian definite time dan kedudukannya dalam bab ini; Mekanisme definite time langkah demi langkah; Bukti, data, dan contoh pendukung definite time; Batas keabsahan dan kegagalan model definite time. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang definite time sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyeragamkan kosakata simbol proteksi arus lebih agar pembaca fasih membaca kode ANSI 50/51/50N/51N/50G/51G/51V/67/67N, mengenali padanan node logika IEC 61850, serta menulis lembar setting yang akurat.</p>
 
   <details>
-  <summary><h3>A. Pengertian definite time dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Klasifikasi nomor fungsi ANSI/IEEE C37.2: kode 50 dan 51</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan definite time secara tepat dalam rangkaian batas keabsahan uraian tentang definite time. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai definite time — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membedakan nomor perangkat standar ANSI/IEEE C37.2-2022 untuk proteksi arus lebih seketika (50) dan arus lebih berwaktu tunda (51).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian definite time dalam batas keabsahan uraian tentang definite time</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: relai arus lebih membaca CT dan memerintah PMT trip; dimensi hitung terkait: zona proteksi tumpang tindih tanpa daerah buta</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Makna resmi kode 50 (Instantaneous Overcurrent) dan kode 51 (AC Inverse-Time Overcurrent).</li>
+    <li>Penggunaan gabungan 50/51 dalam satu rele proteksi modern pada diagram satu garis.</li>
+    <li>Konvensi penandaan huruf tambahan seperti 50P/51P untuk elemen fasa.</li>
+    <li>Pembedaan simbol grafik dan label gambar teknik gardu antara standar ANSI dan IEC.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah definite time, dibaca persis dalam pakem kelompok Sistem Proteksi dan Relai: koordinasi waktu dan arus memberi selektivitas. Pembaca dikenalkan pada kosakata pokoknya — definite time — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang definite time, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>ANSI 50 menyatakan fungsi pemutusan arus lebih tanpa waktu tunda disengaja (instantaneous), sedangkan ANSI 51 menyatakan fungsi arus lebih yang bekerja menurut karakteristik waktu tunda (definite atau inverse).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: relai jarak mengukur impedansi saluran ke titik gangguan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks definite time.</p>
+  <p>Pembacaan diagram satu garis dilakukan dengan memetakan nomor ANSI ke lokasi CT serta arah pengawatan sinyal trip menuju PMT.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada definite time, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Identifikasi simbol lingkaran rele pada gambar satu garis beserta angka kodenya.</li>
+    <li>Pisahkan fungsi seketika (50) untuk arus sangat tinggi dari fungsi tunda (51) untuk selektivitas.</li>
+    <li>Periksa sufiks huruf untuk memastikan elemen yang dimaksud mengukur arus fasa atau tanah.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang definite time yang memuat definite time: diketahui dan ditanyakan ditulis lebih dulu, pakem relai arus lebih membaca CT dan memerintah PMT trip diterapkan pada definite time baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Label 50/51P pada penyulang 20 kV menunjukkan rele fasa memiliki tingkat tunda waktu (51) untuk arus gangguan jauh sekaligus tingkat seketika (50) untuk hubung singkat dekat gardu.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada definite time diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada definite time, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Sebutkan arti label 50/51 pada sisi primer transformator 20/0,4 kV.</li>
+    <li>Jelaskan risiko gambar teknik bila angka 51 tertulis tanpa keterangan apakah kurvanya definite time atau inverse.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang definite time. Ruang subbab berikutnya ("Mekanisme definite time langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya mengulas penomoran standar ANSI/IEEE C37.2-2022 untuk elemen arus lebih; perangkat tegangan, frekuensi, dan sinkronisasi tidak dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, definite time meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang definite time. Ke depan, hasilnya diteruskan ke "Mekanisme definite time langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem relai diferensial bekerja instan untuk gangguan internal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan kerangka Bab 1.A dan menyiapkan notasi kerja untuk Bab 4 (definite/instantaneous) serta Bab 5 (inverse). <strong>Sumber:</strong> ANSI/IEEE Std C37.2-2022; IEC 61850-7-4 (kelas PTOC/PIOC/RDIR/PVOC).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme definite time langkah demi langkah</h3></summary>
+  <summary><h3>B. Elemen gangguan tanah: perbedaan kode 50N/51N dan 50G/51G</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan definite time secara tepat dalam rangkaian batas keabsahan uraian tentang definite time. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai definite time — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghindari kerancuan klasik antara arus residual tiga CT fasa (N) dan arus tanah terukur langsung melalui CT netral atau core-balance (G).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme definite time langkah demi langkah dalam batas keabsahan uraian tentang definite time</li>
-    <li>Kerangka: relai arus lebih membaca CT dan memerintah PMT trip; kerangka kerja terkait: koordinasi waktu dan arus memberi selektivitas</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengawatan penjumlahan vektor tiga CT fasa (Holmgreen) untuk membentuk 3I₀ pada 50N/51N.</li>
+    <li>Pengawatan CT inti keseimbangan (CBCT) atau CT titik bintang netral untuk 50G/51G.</li>
+    <li>Kepekaan deteksi gangguan tanah kecil pada masing-masing metode pengukuran.</li>
+    <li>Pengaruh ketidakseimbangan rasio dan kejenuhan salah satu CT fasa terhadap arus residual palsu.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah definite time, dibaca persis dalam pakem kelompok Sistem Proteksi dan Relai: relai arus lebih membaca CT dan memerintah PMT trip. Pembaca dikenalkan pada kosakata pokoknya — definite time — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang definite time, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Arus residual I_res = I_a + I_b + I_c = 3I₀ (A), dihitung dari penjumlahan vektor tiga CT fasa; arus tanah langsung I_G diukur tunggal melalui CT netral atau CBCT.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: relai diferensial bekerja instan untuk gangguan internal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks definite time.</p>
+  <p>Pada kondisi seimbang ideal tanpa gangguan tanah, jumlah vektor I_a + I_b + I_c bernilai nol sehingga elemen 51N maupun 51G hanya membaca arus bocor atau gangguan tanah nyata.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada definite time, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Periksa gambar skematik sambungan sekunder CT: apakah tiga sekunder dirangkai paralel menuju masukan N atau berasal dari satu CT khusus G.</li>
+    <li>Catat nilai pickup minimum masing-masing skema dalam persen terhadap arus nominal CT.</li>
+    <li>Evaluasi potensi arus salah ukur ketika gangguan fasa-ke-fasa menyebabkan salah satu CT jenuh.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang definite time yang memuat definite time: diketahui dan ditanyakan ditulis lebih dulu, pakem koordinasi waktu dan arus memberi selektivitas diterapkan pada definite time baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Jika rasio tiga CT fasa adalah 600/5 A, arus gangguan tanah 30 A sangat sulit dibaca akurat oleh 51N (hanya 5% dari I_n), tetapi terbaca jernih pada 51G memakai CBCT 50/1 A.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada definite time diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada definite time, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Gambarkan perbedaan sumber arus masukan antara 51N dan 51G pada kabel tiga inti berisolasi tanah.</li>
+    <li>Mengapa sistem netral mengambang atau ditanahkan melalui tahanan tinggi lebih memilih CBCT dibanding skema Holmgreen?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang definite time. Ruang subbab sebelumnya ("Pengertian definite time dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung definite time") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas proteksi gangguan tanah terbatas (64REF) yang merupakan cakupan khusus Buku 44.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian definite time dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, definite time kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung definite time", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem relai jarak mengukur impedansi saluran ke titik gangguan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada definite time ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (relai diferensial bekerja instan untuk gangguan internal); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menjadi prasyarat teknis untuk perancangan setting gangguan tanah pada Bab 18.A dan Bab 18.B. <strong>Sumber:</strong> ANSI/IEEE Std C37.2-2022; IEC 61850-7-4 (kelas PTOC/PIOC/RDIR/PVOC).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung definite time</h3></summary>
+  <summary><h3>C. Elemen arus lebih berarah (67/67N) dan terkendali tegangan (51V)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan definite time secara tepat dalam rangkaian batas keabsahan uraian tentang definite time. Pada akhir subbab, pembaca sanggup membedakan definite time dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang definite time.</p>
+  <p>Mengenalkan fungsi lanjutan turunan OCR yang memakai tegangan referensi untuk menentukan arah aliran gangguan atau menurunkan pickup saat tegangan jatuh.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam batas keabsahan uraian tentang definite time</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung definite time pada subbab ini</li>
-    <li>Kerangka: relai arus lebih membaca CT dan memerintah PMT trip; dimensi hitung terkait: koordinasi waktu dan arus memberi selektivitas</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Kebutuhan fungsi 67/67N pada jaringan loop, cincin tertutup, dan saluran paralel dua sumber.</li>
+    <li>Prinsip perbandingan sudut fasa antara arus gangguan dan tegangan polarisasi.</li>
+    <li>Perbedaan voltage-restrained overcurrent dan voltage-controlled overcurrent pada kode 51V.</li>
+    <li>Peran 51V dalam mengamankan gangguan ujung pada generator atau sistem ber-impedansi sumber besar.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: definite time dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — zona proteksi tumpang tindih tanpa daerah buta. Unsur istilah yang menyusunnya (definite time) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang definite time umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Sudut karakteristik rele (RCA) merupakan sudut optimum antara tegangan polarisasi V_pol dan arus gangguan I_f yang menghasilkan torsi atau keputusan arah maju maksimum.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada definite time bertumpu pada pakem kelompok ini: relai diferensial bekerja instan untuk gangguan internal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Elemen 67 hanya melepas sinyal trip apabila besaran arus melampaui ambang pickup sekaligus sudut fasa berada di dalam sektor arah maju.</p>
   <ul>
-    <li>Tulis ulang soal definite time dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tentukan kebutuhan arah kerja dengan menguji apakah gangguan di belakang rele dapat menghasilkan arus lebih tinggi dari pickup.</li>
+    <li>Pilih jenis tegangan polarisasi (fasa-fasa kuadratur untuk 67 atau residual 3V₀ untuk 67N).</li>
+    <li>Pada aplikasi 51V, periksa batas penurunan tegangan yang memicu pengurangan nilai pickup.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang definite time diambil kasus yang memuat definite time, lalu definite time dikerjakan mengikuti pakem recloser menutup kembali pada gangguan temporer 20 kV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pada dua saluran paralel antara Gardu A dan B, gangguan di saluran 1 memicu arus mundur di sisi A saluran 2; hanya rele 67 yang mengarah ke saluran 2 yang menahan trip sehingga saluran sehat tetap beroperasi.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data definite time dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga definite time harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Mengapa rele non-arah 51 gagal menjaga selektivitas pada jaringan cincin tertutup?</li>
+    <li>Sebutkan bahaya jika polaritas sambungan VT terbalik ketika mengoperasikan elemen 67.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang definite time. Ruang subbab sebelumnya ("Mekanisme definite time langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model definite time") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Uraian hanya pada tingkat konsep fungsional ANSI; detail koordinasi sudut dan proteksi impedansi dibahas pada Buku 42 dan Buku 45.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme definite time langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, definite time kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model definite time", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang definite time dengan pakem relai arus lebih membaca CT dan memerintah PMT trip; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Berhubungan erat dengan kajian aplikasi lanjutan gangguan tanah berarah pada Bab 18.C. <strong>Sumber:</strong> ANSI/IEEE Std C37.2-2022; IEC 61850-7-4 (kelas PTOC/PIOC/RDIR/PVOC).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model definite time</h3></summary>
+  <summary><h3>D. Pemetaan kode ANSI ke node logika IEC 61850 untuk OCR</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan definite time secara tepat dalam rangkaian batas keabsahan uraian tentang definite time. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil definite time dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghubungkan kode konvensional ANSI/IEEE dengan nama kelas logical node (LN) pada sistem dokumentasi gardu modern.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam batas keabsahan uraian tentang definite time</li>
-    <li>Pokok kegagalan model definite time pada subbab ini</li>
-    <li>Kerangka: zona proteksi tumpang tindih tanpa daerah buta; kerangka kerja terkait: relai jarak mengukur impedansi saluran ke titik gangguan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Padanan ANSI 50 dengan PIOC (Instantaneous Overcurrent).</li>
+    <li>Padanan ANSI 51 dengan PTOC (Time Overcurrent).</li>
+    <li>Padanan ANSI 67 dengan kombinasi PTOC/PIOC dan RDIR (Directional Element).</li>
+    <li>Padanan ANSI 51V dengan PVOC serta kegunaan peta silang saat membaca daftar setting.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah definite time, dibaca persis dalam pakem kelompok Sistem Proteksi dan Relai: relai arus lebih membaca CT dan memerintah PMT trip. Istilah penyusunnya — definite time — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang definite time. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>PIOC, PTOC, RDIR, dan PVOC adalah kelas logical node standar IEC 61850 yang mendefinisikan antarmuka data fungsional proteksi arus lebih.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: koordinasi waktu dan arus memberi selektivitas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks definite time.</p>
+  <p>Penerjemahan silang dilakukan satu banding satu untuk menyamakan lembar setting, log kejadian, dan gambar sistem antara konsultan lama dan baru.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada definite time, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Identifikasi fungsi proteksi pada dokumen proyek (misal 51N atau 50P).</li>
+    <li>Cocokkan dengan nama node logika yang relevan tanpa mengubah parameter waktu atau arus.</li>
+    <li>Tambahkan keterangan nomor instansi (misal PTOC1 untuk fasa, PTOC2 untuk tanah).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang definite time yang memuat definite time: diketahui dan ditanyakan ditulis lebih dulu, pakem relai diferensial bekerja instan untuk gangguan internal diterapkan pada definite time baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Sebuah berkas konfigurasi gardu menuliskan PTOC1 untuk kurva IEC Standard Inverse fasa (51P) dan PIOC1 untuk tahap seketika (50P).</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada definite time diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada definite time, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Padankan kode ANSI 50G dan 67N ke nama kelas logical node yang sesuai.</li>
+    <li>Jelaskan manfaat mencantumkan kedua nomenklatur dalam lembar setelan proteksi gardu.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang definite time. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung definite time") dan subbab berikutnya ("Pertanyaan terbuka terkait definite time") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya memperkenalkan padanan penamaan logical node untuk pembacaan spesifikasi; struktur file SCL, pesan GOOSE, dan jaringan Ethernet gardu menjadi materi Buku 46.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung definite time" sebagai bekal masuk; tanpa bekal itu, definite time kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait definite time", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem recloser menutup kembali pada gangguan temporer 20 kV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memperkaya dokumentasi setelan dan verifikasi pengujian pada Bab 19.A. <strong>Sumber:</strong> ANSI/IEEE Std C37.2-2022; IEC 61850-7-4 (kelas PTOC/PIOC/RDIR/PVOC).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait definite time</h3></summary>
+  <summary><h3>E. Konvensi penandaan fungsi pada diagram satu garis dan lembar setting</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan definite time secara tepat dalam rangkaian batas keabsahan uraian tentang definite time. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok definite time tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menetapkan tata cara penulisan parameter OCR yang seragam, tanpa tafsir ganda, dan mudah diaudit oleh teknisi pemeliharaan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait definite time dalam batas keabsahan uraian tentang definite time</li>
-    <li>Kerangka: recloser menutup kembali pada gangguan temporer 20 kV; kerangka kerja terkait: zona proteksi tumpang tindih tanpa daerah buta</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Elemen wajib dalam satu blok label OCR: kode ANSI, rasio CT, kurva, pickup, TMS/TD, dan waktu reset.</li>
+    <li>Penulisan satuan eksplisit antara arus primer (A) dan arus sekunder (A) untuk mencegah kesalahan kelipatan rasio.</li>
+    <li>Tanda bintang atau catatan kaki pada kurva khusus pabrikan di luar daftar standar.</li>
+    <li>Pengarsipan nomor revisi lembar setting agar sesuai kondisi terpasang di panel.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: definite time dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — koordinasi waktu dan arus memberi selektivitas. Istilah penyusunnya — definite time — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang definite time. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Rasio CT ditulis N_p / N_s (misal 400/5 A); penulisan pickup wajib menyebut basisnya apakah dalam ampere sekunder (I_s,sec), primer (I_s,prim), atau kelipatan nominal (× I_n).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada definite time bertumpu pada pakem kelompok ini: relai arus lebih membaca CT dan memerintah PMT trip. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Lembar setting dianggap lengkap bila teknisi uji dapat menyetel ulang rele dari nol hanya berdasarkan lembar tersebut tanpa menebak asumsi desainer.</p>
   <ul>
-    <li>Tulis ulang soal definite time dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Cantumkan identitas penyulang, nomor bay, dan rasio CT aktif beserta inti CT yang dipakai.</li>
+    <li>Tuliskan jenis standar kurva lengkap dengan edisinya (misal IEC 60255-151 Standard Inverse).</li>
+    <li>Sertakan nilai pickup primer, sekunder, faktor pengali waktu TMS/TD, serta batas waktu reset.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang definite time diambil kasus yang memuat definite time, lalu definite time dikerjakan mengikuti pakem recloser menutup kembali pada gangguan temporer 20 kV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Contoh entri lengkap: 51P | CT 400/5 A | IEC SI | I_s = 1,00 × I_n (5,0 A sec / 400 A prim) | TMS = 0,25 | Reset = Instant.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data definite time dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga definite time harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Perbaiki entri cacat berikut menjadi entri lengkap: 'OCR 51 = 300, dial 0,2'.</li>
+    <li>Jelaskan risiko salah paham bila nilai pickup 1,2 ditulis tanpa keterangan apakah 1,2 A atau 1,2 × I_n.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang definite time. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model definite time") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan definite time") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas prosedur manajemen aset perangkat lunak SCADA atau protokol komunikasi data jarak jauh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model definite time" sebagai bekal masuk; tanpa bekal itu, definite time kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan definite time", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang definite time dengan pakem zona proteksi tumpang tindih tanpa daerah buta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan definite time</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan definite time secara tepat dalam rangkaian batas keabsahan uraian tentang definite time. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok definite time tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan definite time dalam batas keabsahan uraian tentang definite time</li>
-    <li>Kerangka: zona proteksi tumpang tindih tanpa daerah buta; kerangka kerja terkait: relai diferensial bekerja instan untuk gangguan internal</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah definite time, dibaca persis dalam pakem kelompok Sistem Proteksi dan Relai: koordinasi waktu dan arus memberi selektivitas. Pembaca dikenalkan pada kosakata pokoknya — definite time — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang definite time, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: relai arus lebih membaca CT dan memerintah PMT trip. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks definite time.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada definite time, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang definite time yang memuat definite time: diketahui dan ditanyakan ditulis lebih dulu, pakem relai diferensial bekerja instan untuk gangguan internal diterapkan pada definite time baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada definite time diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada definite time, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang definite time. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait definite time") dan subbab berikutnya ("Sintesis sementara mengenai definite time") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait definite time" sebagai bekal masuk; tanpa bekal itu, definite time kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai definite time", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem zona proteksi tumpang tindih tanpa daerah buta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada definite time ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (relai arus lebih membaca CT dan memerintah PMT trip); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai definite time</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan definite time secara tepat dalam rangkaian batas keabsahan uraian tentang definite time. Pada akhir subbab, pembaca sanggup membedakan definite time dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang definite time.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai definite time dalam batas keabsahan uraian tentang definite time</li>
-    <li>Kerangka: zona proteksi tumpang tindih tanpa daerah buta; dimensi hitung terkait: relai jarak mengukur impedansi saluran ke titik gangguan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti definite time sebagaimana dirumuskan pakem kelompok Sistem Proteksi dan Relai: relai jarak mengukur impedansi saluran ke titik gangguan. Unsur istilah yang menyusunnya (definite time) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang definite time umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur definite time diringkas oleh pakem kelompok berikut: relai arus lebih membaca CT dan memerintah PMT trip. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi definite time pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus definite time dari awal sampai akhir: rumusan soal, penerapan pakem zona proteksi tumpang tindih tanpa daerah buta pada definite time, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data definite time yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang definite time dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang definite time. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan definite time") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan definite time" sebagai bekal masuk; tanpa bekal itu, definite time kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang definite time untuk dipakai pada bab berikutnya, "Setting pickup dan dial". Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem recloser menutup kembali pada gangguan temporer 20 kV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil definite time sebagai bahan mentahnya.</p>
+  <p>Menjadi standar penulisan parameter untuk seluruh perhitungan setting dari Bab 11 hingga Bab 19. <strong>Sumber:</strong> ANSI/IEEE Std C37.2-2022; IEC 61850-7-4 (kelas PTOC/PIOC/RDIR/PVOC).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Setting pickup dan dial</h2></summary>
+<summary><h2>Bab 3: Besaran Ukur Arus, Rasio CT, dan Konversi Primer ke Sekunder</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse" (Bidang Kelistrikan, cabang Instalasi, Proteksi, dan Keselamatan Listrik, kelompok Sistem Proteksi dan Relai). Isi bab bergerak melalui besaran penentu dan hubungan dasar setting pickup dan dial; Bukti, data, dan contoh pendukung setting pickup dan dial; Salah tafsir yang lazim mengenai setting pickup dan dial; Pertanyaan terbuka terkait setting pickup dan dial. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan setting pickup dan dial sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membekali pembaca dengan dasar besaran listrik yang masuk ke terminal OCR: konversi rasio CT, sifat transien offset DC, perbedaan fundamental terhadap True RMS, arus transien sehat, serta batas ketelitian pengukuran.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar setting pickup dan dial</h3></summary>
+  <summary><h3>A. Konversi arus primer ke sekunder melalui rasio CT</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan setting pickup dan dial secara tepat dalam rangkaian setting pickup dan dial. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai setting pickup — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Melatih keterampilan dasar menghitung arus sekunder yang benar-benar dibaca terminal OCR dari arus gangguan primer di jaringan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam setting pickup dan dial</li>
-    <li>Pokok hubungan dasar setting pickup pada subbab ini</li>
-    <li>Pokok dial pada subbab ini</li>
-    <li>Kerangka: relai jarak mengukur impedansi saluran ke titik gangguan; kerangka kerja terkait: zona proteksi tumpang tindih tanpa daerah buta</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Hubungan perbandingan lilitan ideal dan rasio arus nominal pada transformator arus.</li>
+    <li>Standar arus sekunder 5 A (panel jarak dekat) versus 1 A (kabel kontrol panjang untuk tekan rugi burden).</li>
+    <li>Konversi nilai pickup primer ke ampere sekunder dan ke persen/kelipatan I_n.</li>
+    <li>Pengecekan batas beban terus-menerus terminal masukan arus rele.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: setting pickup dan dial dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — zona proteksi tumpang tindih tanpa daerah buta. Pembaca dikenalkan pada kosakata pokoknya — setting pickup; dial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di setting pickup dan dial, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Rasio transformasi arus CTR = I_p,n / I_s,n (tanpa satuan). Dalam kondisi linier, I_sec = I_prim / CTR dan I_prim = I_sec × CTR.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada setting pickup dan dial bertumpu pada pakem kelompok ini: koordinasi waktu dan arus memberi selektivitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Seluruh perhitungan kurva IEC maupun IEEE hanya peka terhadap rasio M = I / I_s, sehingga nilai M identik baik dihitung dalam basis primer maupun sekunder asalkan keduanya sebasis.</p>
   <ul>
-    <li>Tulis ulang soal setting pickup dan dial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Catat rasio CT aktif sesuai tap sambungan di kotak terminal CT, bukan hanya angka pada pelat nama maksimum.</li>
+    <li>Bagi arus beban dan arus gangguan primer dengan CTR untuk memperoleh besaran terminal rele.</li>
+    <li>Verifikasi bahwa I_pickup,sec tidak melebihi rentang pengaturan perangkat keras rele.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi setting pickup dan dial diambil kasus yang memuat setting pickup, lalu setting pickup dan dial dikerjakan mengikuti pakem relai arus lebih membaca CT dan memerintah PMT trip sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>CT 600/5 A (CTR = 120) membaca gangguan primer 3600 A sebagai I_sec = 3600 / 120 = 30 A. Jika pickup disetel 4,0 A sekunder (480 A primer), maka M = 30 / 4,0 = 7,5.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data setting pickup dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga setting pickup dan dial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung arus sekunder saat gangguan 2500 A pada CT 500/1 A dan bandingkan dengan CT 500/5 A.</li>
+    <li>Sebuah rele disetel 1,2 × I_n pada CT 300/5 A; berapa ampere primer batas mulai kerjanya?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini setting pickup dan dial dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung setting pickup dan dial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menguraikan konstruksi inti magnetik atau kurva eksitasi kejenuhan CT; batas tersebut dibahas tuntas di Bab 13.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, setting pickup dan dial meletakkan bekal bagi seluruh rangkaian setting pickup dan dial. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung setting pickup dan dial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan setting pickup dan dial dengan pakem relai diferensial bekerja instan untuk gangguan internal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada setting pickup dan dial, kekeliruan khas pembaca adalah tertukar antara setting pickup dan dial, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menjadi alat hitung wajib untuk semua studi kasus pada Bab 6, 7, 11, dan 12. <strong>Sumber:</strong> IEC 61869-2:2012; IEC 60909-0:2016; IEC 60255-151:2009 Clause 5.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung setting pickup dan dial</h3></summary>
+  <summary><h3>B. Komponen arus simetris, offset DC, dan nilai RMS dalam pengukuran OCR</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan setting pickup dan dial secara tepat dalam rangkaian setting pickup dan dial. Pada akhir subbab, pembaca sanggup membedakan setting pickup dari dial dan memilih pendekatan yang tepat untuk masing-masing di dalam setting pickup dan dial.</p>
+  <p>Menjelaskan bagaimana komponen asimetris (DC offset) pada detik awal gangguan memengaruhi pembacaan arus oleh rele arus lebih.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam setting pickup dan dial</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung setting pickup pada subbab ini</li>
-    <li>Kerangka: relai diferensial bekerja instan untuk gangguan internal; kerangka kerja terkait: recloser menutup kembali pada gangguan temporer 20 kV</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Bentuk gelombang arus hubung singkat sesaat setelah terjadi gangguan pada sudut fasa tertentu.</li>
+    <li>Konstanta waktu peluruhan L/R pada sistem tenaga di sekitar gardu induk versus penyulang jauh.</li>
+    <li>Kemampuan penyaring (filter) fundamental rele modern menolak komponen DC dibandingkan rele elektromekanik.</li>
+    <li>Pengaruh faktor puncak asimetri terhadap pemilihan pickup tahap seketika (50).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti setting pickup dan dial sebagaimana dirumuskan pakem kelompok Sistem Proteksi dan Relai: koordinasi waktu dan arus memberi selektivitas. Istilah penyusunnya — setting pickup; dial — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam setting pickup dan dial. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Arus sesaat gangguan dimodelkan sebagai i(t) = √2·I_ac·sin(ωt + α − φ) − √2·I_ac·sin(α − φ)·e^(−t/τ), dengan konstanta waktu sistem τ = L/R (s).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur setting pickup dan dial diringkas oleh pakem kelompok berikut: relai diferensial bekerja instan untuk gangguan internal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Pada gangguan dekat pembangkit (rasio X/R tinggi), komponen DC meluruh lebih lambat sehingga arus puncak dapat mendekati 1,8–2,5 kali nilai RMS simetrisnya.</p>
   <ul>
-    <li>Berangkat dari definisi setting pickup dan dial pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Hitung atau ambil rasio X/R titik gangguan dari data studi hubung singkat.</li>
+    <li>Tentukan τ = (X/R) / (2πf) untuk menilai lamanya bertahan komponen DC.</li>
+    <li>Bila elemen 50 tidak memiliki filter DC yang memadai, tambahkan faktor keamanan pickup agar tidak salah kerja karena gangguan luar.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus setting pickup dari awal sampai akhir: rumusan soal, penerapan pakem relai jarak mengukur impedansi saluran ke titik gangguan pada setting pickup dan dial, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Pada sistem 50 Hz dengan X/R = 12, konstanta waktu τ = 12 / (2π × 50) = 0,0382 s (sekitar 1,9 siklus). Pada 3 siklus (~60 ms), sisa komponen DC tinggal e^(−0,06/0,0382) = 20,8%.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data setting pickup yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang setting pickup dan dial dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Bandingkan konstanta waktu τ pada penyulang distribusi (X/R = 3) terhadap rel daya gardu induk (X/R = 15) di frekuensi 50 Hz.</li>
+    <li>Mengapa elemen inverse 51 lebih kebal terhadap offset DC dibanding elemen instan 50?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam setting pickup dan dial. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar setting pickup dan dial") dan subbab berikutnya ("Salah tafsir yang lazim mengenai setting pickup dan dial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya meninjau sifat sinyal arus masukan; penurunan transformasi Fourier diskret (DFT) pada prosesor rele diuraikan pada Buku 46.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar setting pickup dan dial" sebagai bekal masuk; tanpa bekal itu, setting pickup dan dial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai setting pickup dan dial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem relai arus lebih membaca CT dan memerintah PMT trip; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil setting pickup dan dial sebagai bahan mentahnya.</p>
+  <p>Mendukung penetapan margin aman high-set 50 di Bab 14.B dan evaluasi saturasi CT akibat DC di Bab 13.C. <strong>Sumber:</strong> IEC 61869-2:2012; IEC 60909-0:2016; IEC 60255-151:2009 Clause 5.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai setting pickup dan dial</h3></summary>
+  <summary><h3>C. Perbedaan pembacaan RMS sejati (True RMS) dan komponen fundamental</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan setting pickup dan dial secara tepat dalam rangkaian setting pickup dan dial. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil setting pickup dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membandingkan dampak harmonisa beban non-linier terhadap pembacaan arus oleh OCR yang memakai algoritma fundamental versus True RMS.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai setting pickup dalam setting pickup dan dial</li>
-    <li>Pokok dial pada subbab ini</li>
-    <li>Kerangka: relai diferensial bekerja instan untuk gangguan internal; dimensi hitung terkait: koordinasi waktu dan arus memberi selektivitas</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Cakupan harmonisa ke-3, ke-5, ke-7, dan seterusnya pada arus beban industri modern (VSD, tungku busur).</li>
+    <li>Kecenderungan elemen fundamental mengabaikan harmonisa tinggi sehingga tepat untuk proteksi hubung singkat.</li>
+    <li>Alasan elemen termal atau pengaman beban lebih kadang membutuhkan True RMS.</li>
+    <li>Potensi salah tafsir hasil ukur tang ampere non-RMS dibanding layar baca rele.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti setting pickup dan dial sebagaimana dirumuskan pakem kelompok Sistem Proteksi dan Relai: koordinasi waktu dan arus memberi selektivitas. Istilah penyusunnya — setting pickup; dial — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam setting pickup dan dial. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Arus RMS sejati I_rms = √(I₁² + I₂² + I₃² + ... + I_h²), sedangkan arus fundamental hanya mempertahankan suku I₁ (50 Hz atau 60 Hz).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur setting pickup dan dial diringkas oleh pakem kelompok berikut: recloser menutup kembali pada gangguan temporer 20 kV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Distorsi harmonisa total arus THD_I = √(Σ_{h≥2} I_h²) / I₁ menjelaskan seberapa jauh I_rms menyimpang di atas I₁.</p>
   <ul>
-    <li>Berangkat dari definisi setting pickup dan dial pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Periksa buku manual OCR untuk memastikan apakah elemen 51 membaca fundamental DFT atau True RMS.</li>
+    <li>Pada instalasi dengan THD_I di atas 15%, hitung selisih antara nilai ukur tang ampere biasa dan bacaan rele.</li>
+    <li>Sesuaikan margin pickup beban hanya bila elemen benar-benar memakai pengukuran True RMS.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus setting pickup dari awal sampai akhir: rumusan soal, penerapan pakem relai diferensial bekerja instan untuk gangguan internal pada setting pickup dan dial, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Bila I₁ = 200 A dan komponen harmonisa gabungan sebesar 80 A, maka I_rms = √(200² + 80²) = 215,4 A (naik 7,7% di atas I₁).</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data setting pickup yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang setting pickup dan dial dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung THD_I pada contoh numerik di atas dalam persen.</li>
+    <li>Jelaskan mengapa beban tungku induksi berpotensi memicu trip beban lebih palsu pada rele True RMS.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam setting pickup dan dial. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung setting pickup dan dial") dan subbab berikutnya ("Pertanyaan terbuka terkait setting pickup dan dial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas teknik mitigasi harmonisa maupun penapis aktif pada sistem tenaga.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung setting pickup dan dial" sebagai bekal masuk; tanpa bekal itu, setting pickup dan dial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait setting pickup dan dial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem zona proteksi tumpang tindih tanpa daerah buta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil setting pickup dan dial sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada setting pickup dan dial rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam setting pickup dan dial. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem recloser menutup kembali pada gangguan temporer 20 kV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menjadi acuan evaluasi arus beban nyata pada penentuan pickup di Bab 11.A. <strong>Sumber:</strong> IEC 61869-2:2012; IEC 60909-0:2016; IEC 60255-151:2009 Clause 5.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait setting pickup dan dial</h3></summary>
+  <summary><h3>D. Pengaruh arus transien penyalaan dan gangguan fasa-ke-fasa terhadap besaran ukur</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan setting pickup dan dial secara tepat dalam rangkaian setting pickup dan dial. Pada akhir subbab, pembaca sanggup membedakan setting pickup dari dial dan memilih pendekatan yang tepat untuk masing-masing di dalam setting pickup dan dial.</p>
+  <p>Mengenali pola arus sementara yang dapat memicu OCR meski bukan gangguan permanen, khususnya arus inrush dan starting motor.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait setting pickup dalam setting pickup dan dial</li>
-    <li>Pokok dial pada subbab ini</li>
-    <li>Kerangka: relai diferensial bekerja instan untuk gangguan internal; kerangka kerja terkait: relai arus lebih membaca CT dan memerintah PMT trip</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Profil puncak arus asut (starting current) motor induksi sebesar 5–8 × I_n selama beberapa detik.</li>
+    <li>Ciri gelombang asimetris bermuatan harmonisa kedua pada arus inrush transformator.</li>
+    <li>Hubungan antara arus gangguan tiga fasa (I_f3φ) dan gangguan fasa-ke-fasa (I_f2φ = 0,866 × I_f3φ).</li>
+    <li>Konsekuensi penggunaan satu nilai pickup terhadap rentang jenis gangguan berbeda.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti setting pickup dan dial sebagaimana dirumuskan pakem kelompok Sistem Proteksi dan Relai: zona proteksi tumpang tindih tanpa daerah buta. Unsur istilah yang menyusunnya (setting pickup; dial) diurai lebih dulu, sebab kekeliruan pada setting pickup dan dial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pada sistem seimbang tanpa impedansi urutan berbeda, arus gangguan dua fasa memenuhi I_f2φ = (√3 / 2) × I_f3φ ≈ 0,866 × I_f3φ.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur setting pickup dan dial diringkas oleh pakem kelompok berikut: recloser menutup kembali pada gangguan temporer 20 kV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Elemen OCR fasa harus tahan tidak bekerja selama lonjakan transien sehat (motor start, inrush), namun tetap sensitif menangkap gangguan fasa-ke-fasa terendah di ujung saluran.</p>
   <ul>
-    <li>Berangkat dari definisi setting pickup dan dial pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Susun daftar puncak arus transien sehat beserta durasinya pada penyulang yang dilindungi.</li>
+    <li>Bandingkan nilai minimum I_f2φ di ujung saluran terhadap puncak transien sehat tersebut.</li>
+    <li>Gunakan perbedaan durasi (kurva inverse) atau penundaan elemen 50 agar kedua syarat terpenuhi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus setting pickup dari awal sampai akhir: rumusan soal, penerapan pakem relai diferensial bekerja instan untuk gangguan internal pada setting pickup dan dial, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Suatu saluran memiliki I_f3φ ujung = 1200 A, maka I_f2φ ujung = 0,866 × 1200 = 1039 A. Bila pickup disetel 300 A, rasio kepekaan gangguan dua fasa masih K_s = 1039 / 300 = 3,46.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data setting pickup yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang setting pickup dan dial dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung arus gangguan dua fasa minimum bila I_f3φ = 750 A dan uji apakah pickup 400 A masih memenuhi K_s ≥ 1,5.</li>
+    <li>Bedakan sifat harmonisa arus inrush trafo terhadap arus hubung singkat murni.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam setting pickup dan dial. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai setting pickup dan dial") dan subbab berikutnya ("Sejarah singkat pemahaman tentang setting pickup dan dial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Teknik penguncian harmonisa kedua (2nd harmonic restraint) pada rele diferensial tidak dibahas di sini melainkan di Buku 41.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai setting pickup dan dial" sebagai bekal masuk; tanpa bekal itu, setting pickup dan dial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang setting pickup dan dial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem relai arus lebih membaca CT dan memerintah PMT trip; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil setting pickup dan dial sebagai bahan mentahnya.</p>
+  <p>Mengantarkan langsung ke aplikasi trafo (Bab 16.B) dan motor induksi (Bab 17.A). <strong>Sumber:</strong> IEC 61869-2:2012; IEC 60909-0:2016; IEC 60255-151:2009 Clause 5.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang setting pickup dan dial</h3></summary>
+  <summary><h3>E. Akurasi, resolusi setting, dan batas arus ukur maksimum rele</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan setting pickup dan dial secara tepat dalam rangkaian setting pickup dan dial. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai setting pickup — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memeriksa keterbatasan fisik rangkaian pengukuran OCR seperti kelas ketelitian arus, resolusi langkah setting, dan rentang arus linear maksimum.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang setting pickup dalam setting pickup dan dial</li>
-    <li>Pokok dial pada subbab ini</li>
-    <li>Kerangka: koordinasi waktu dan arus memberi selektivitas; kerangka kerja terkait: relai diferensial bekerja instan untuk gangguan internal</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Batas ketelitian arus kerja (pickup accuracy) tipikal ±2% hingga ±5% sesuai IEC 60255-151.</li>
+    <li>Batas linieritas masukan arus rele (umumnya 20 × I_n atau 40 × I_n kontinu/singkat).</li>
+    <li>Konsekuensi pembulatan langkah setting TMS (misal kelipatan 0,01 atau 0,05) terhadap waktu kerja nyata.</li>
+    <li>Perhitungan ketidakpastian gabungan dari kesalahan CT dan kesalahan rele.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah setting pickup dan dial, dibaca persis dalam pakem kelompok Sistem Proteksi dan Relai: relai jarak mengukur impedansi saluran ke titik gangguan. Istilah penyusunnya — setting pickup; dial — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam setting pickup dan dial. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Ketidakpastian gabungan arus kerja ε_total ≈ √(ε_CT² + ε_relay²), sedangkan kesalahan waktu tunda Δt_err pada kurva IDMT bergantung pada toleransi kelas IEC 60255-151.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: relai diferensial bekerja instan untuk gangguan internal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks setting pickup dan dial.</p>
+  <p>Saat mendekati ambang batas pickup (M antara 1,05 hingga 1,3), kesalahan kecil dalam pengukuran arus memicu perubahan waktu kerja yang sangat besar karena kemiringan kurva curam.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada setting pickup dan dial, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Baca kelas akurasi arus dan waktu dari lembar data resmi pabrikan OCR.</li>
+    <li>Hindari menyetel titik koordinasi di daerah M ≤ 1,3 tempat kesalahan pengukuran mendominasi.</li>
+    <li>Periksa arus puncak maksimum yang masih dibaca linier oleh terminal arus rele sebelum memotong (clipping).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang setting pickup dan dial yang memuat setting pickup: diketahui dan ditanyakan ditulis lebih dulu, pakem koordinasi waktu dan arus memberi selektivitas diterapkan pada setting pickup dan dial baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Bila rele hanya menjamin linieritas hingga 20 × I_n pada CT 5 A (yaitu 100 A sekunder), gangguan 130 A sekunder pada kurva EI akan dibaca seakan 100 A sehingga waktu trip terukur sedikit lebih lambat dari kurva teoretis.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada setting pickup diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada setting pickup dan dial, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Hitung arus primer maksimum yang terbaca linier bila CT = 400/5 A dan batas linearitas rele = 20 × I_n.</li>
+    <li>Mengapa langkah pembulatan TMS dari 0,202 ke 0,20 dapat diabaikan atau justru perlu dicatat?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini setting pickup dan dial dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait setting pickup dan dial") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam setting pickup dan dial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas uji kalibrasi metrologi laboratorium maupun sertifikasi tipe pabrik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait setting pickup dan dial" sebagai bekal masuk; tanpa bekal itu, setting pickup dan dial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam setting pickup dan dial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem relai arus lebih membaca CT dan memerintah PMT trip dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam setting pickup dan dial</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan setting pickup dan dial secara tepat dalam rangkaian setting pickup dan dial. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai setting pickup — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam setting pickup dalam setting pickup dan dial</li>
-    <li>Pokok dial pada subbab ini</li>
-    <li>Kerangka: relai arus lebih membaca CT dan memerintah PMT trip; kerangka kerja terkait: koordinasi waktu dan arus memberi selektivitas</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: setting pickup dan dial dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — relai arus lebih membaca CT dan memerintah PMT trip. Unsur istilah yang menyusunnya (setting pickup; dial) diurai lebih dulu, sebab kekeliruan pada setting pickup dan dial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada setting pickup dan dial bertumpu pada pakem kelompok ini: relai diferensial bekerja instan untuk gangguan internal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal setting pickup dan dial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi setting pickup dan dial diambil kasus yang memuat setting pickup, lalu setting pickup dan dial dikerjakan mengikuti pakem relai jarak mengukur impedansi saluran ke titik gangguan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data setting pickup dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga setting pickup dan dial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam setting pickup dan dial. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang setting pickup dan dial") dan subbab berikutnya ("Sintesis sementara mengenai setting pickup dan dial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang setting pickup dan dial" sebagai bekal masuk; tanpa bekal itu, setting pickup dan dial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai setting pickup dan dial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan setting pickup dan dial dengan pakem zona proteksi tumpang tindih tanpa daerah buta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai setting pickup dan dial</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan setting pickup dan dial secara tepat dalam rangkaian setting pickup dan dial. Pada akhir subbab, pembaca sanggup membedakan setting pickup dari dial dan memilih pendekatan yang tepat untuk masing-masing di dalam setting pickup dan dial.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai setting pickup dalam setting pickup dan dial</li>
-    <li>Pokok dial pada subbab ini</li>
-    <li>Kerangka: relai diferensial bekerja instan untuk gangguan internal; dimensi hitung terkait: relai arus lebih membaca CT dan memerintah PMT trip</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah setting pickup dan dial, dibaca persis dalam pakem kelompok Sistem Proteksi dan Relai: relai arus lebih membaca CT dan memerintah PMT trip. Unsur istilah yang menyusunnya (setting pickup; dial) diurai lebih dulu, sebab kekeliruan pada setting pickup dan dial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: recloser menutup kembali pada gangguan temporer 20 kV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks setting pickup dan dial.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada setting pickup dan dial, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang setting pickup dan dial yang memuat setting pickup: diketahui dan ditanyakan ditulis lebih dulu, pakem zona proteksi tumpang tindih tanpa daerah buta diterapkan pada setting pickup dan dial baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada setting pickup diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada setting pickup dan dial, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam setting pickup dan dial. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam setting pickup dan dial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam setting pickup dan dial" sebagai bekal masuk; tanpa bekal itu, setting pickup dan dial kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal setting pickup dan dial untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan very Inverse (VI)". Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem relai jarak mengukur impedansi saluran ke titik gangguan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mendukung evaluasi toleransi uji kurva pada Bab 19.C dan pemilihan CT di Bab 13.A. <strong>Sumber:</strong> IEC 61869-2:2012; IEC 60909-0:2016; IEC 60255-151:2009 Clause 5.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Contoh penerapan gagasan very Inverse (VI)</h2></summary>
+<summary><h2>Bab 4: Karakteristik Waktu Tetap (Definite Time) dan Elemen Seketika (Instantaneous 50)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse" (Bidang Kelistrikan, cabang Instalasi, Proteksi, dan Keselamatan Listrik, kelompok Sistem Proteksi dan Relai). Isi bab bergerak melalui besaran penentu dan hubungan dasar very Inverse (VI); Mekanisme very Inverse (VI) langkah demi langkah; Bukti, data, dan contoh pendukung very Inverse (VI); Penerapan very Inverse (VI) pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan very Inverse (VI) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas karakteristik waktu paling sederhana pada OCR—definite time dan instantaneous—beserta metode penjenjangan waktu, batas transient overreach, perbandingan awal terhadap IDMT, dan peran rasio drop-off.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar very Inverse (VI)</h3></summary>
+  <summary><h3>A. Prinsip dan struktur karakteristik waktu tetap (Definite Time / DT)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan very Inverse (VI) secara tepat dalam rangkaian contoh penerapan gagasan very Inverse (VI). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok very Inverse (VI) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan perilaku elemen arus lebih berwaktu tetap yang selalu trip pada durasi konstan begitu arus melewati ambang pickup.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan very Inverse (VI)</li>
-    <li>Pokok hubungan dasar very Inverse (VI) pada subbab ini</li>
-    <li>Kerangka: relai diferensial bekerja instan untuk gangguan internal; dimensi hitung terkait: recloser menutup kembali pada gangguan temporer 20 kV</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Bentuk kurva tangga vertikal-horizontal karakteristik Definite Time (DT).</li>
+    <li>Dua parameter utama yang cukup disetel: ambang arus pickup I_s dan waktu tunda tetap t_d.</li>
+    <li>Kelebihan DT pada jaringan dengan arus gangguan relatif konstan di sepanjang saluran.</li>
+    <li>Kelemahan utama DT ketika menghadapi gangguan arus besar dekat gardu induk.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah very Inverse (VI), dibaca persis dalam pakem kelompok Sistem Proteksi dan Relai: koordinasi waktu dan arus memberi selektivitas. Istilah penyusunnya — very Inverse (VI) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan very Inverse (VI). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Karakteristik Definite Time memenuhi: untuk I &lt; I_s waktu t = ∞ (tidak bekerja); untuk I ≥ I_s waktu t = t_d (konstan, dalam detik), lepas dari seberapa besar rasio I / I_s.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: zona proteksi tumpang tindih tanpa daerah buta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks very Inverse (VI).</p>
+  <p>Karena waktu kerja tidak mengecil saat arus gangguan membesar, DT tidak peka terhadap variasi impedansi sumber antara beban puncak dan beban rendah.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada very Inverse (VI), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tetapkan arus pickup I_s di atas arus beban maksimum dengan margin keamanan yang cukup.</li>
+    <li>Pilih waktu tunda t_d yang melebihi waktu pembersihan gangguan proteksi hilir ditambah margin selektivitas Δt.</li>
+    <li>Evaluasi apakah waktu t_d tersebut masih berada di bawah batas ketahanan termal kabel dekat sumber.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan very Inverse (VI) yang memuat very Inverse (VI): diketahui dan ditanyakan ditulis lebih dulu, pakem recloser menutup kembali pada gangguan temporer 20 kV diterapkan pada very Inverse (VI) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Rele DT dengan I_s = 300 A dan t_d = 0,60 s akan memutus gangguan 900 A maupun gangguan 6000 A sama-sama pada 0,60 s.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada very Inverse (VI) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada very Inverse (VI), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Bandingkan waktu trip DT pada contoh di atas dengan risiko kerusakan busbar jika arus gangguan 6000 A berlangsung 0,60 s.</li>
+    <li>Sebutkan satu kondisi jaringan pendek tempat kurva DT lebih menguntungkan dibanding IDMT.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan very Inverse (VI). Ruang subbab berikutnya ("Mekanisme very Inverse (VI) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas penggunaan blok definite-time bertingkat pada rele jarak zona 2/3 yang menjadi materi Buku 42.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, very Inverse (VI) meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan very Inverse (VI). Ke depan, hasilnya diteruskan ke "Mekanisme very Inverse (VI) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem relai jarak mengukur impedansi saluran ke titik gangguan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada very Inverse (VI) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (zona proteksi tumpang tindih tanpa daerah buta); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menjadi pembanding langsung sebelum masuk ke kurva inverse-time pada Bab 5.A. <strong>Sumber:</strong> IEC 60255-151:2009 Clause 4.4.1 (definite time & instantaneous); ANSI/IEEE C37.2-2022.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme very Inverse (VI) langkah demi langkah</h3></summary>
+  <summary><h3>B. Pengaturan waktu berjenjang (time grading) pada sistem Definite Time</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan very Inverse (VI) secara tepat dalam rangkaian contoh penerapan gagasan very Inverse (VI). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai very Inverse (VI) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menguraikan metode penetapan tangga waktu bertingkat dari ujung beban terjauh menuju sumber utama.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme very Inverse (VI) langkah demi langkah dalam contoh penerapan gagasan very Inverse (VI)</li>
-    <li>Kerangka: zona proteksi tumpang tindih tanpa daerah buta; kerangka kerja terkait: koordinasi waktu dan arus memberi selektivitas</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Penambahan margin diskriminasi Δt tetap (lazim 0,25–0,40 s) pada setiap tingkat PMT.</li>
+    <li>Masalah penumpukan waktu tunda total (cumulative delay) bila jumlah tingkat proteksi melebihi 3–4 jenjang.</li>
+    <li>Komponen penyusun Δt: waktu buka PMT hilir, waktu overshoot rele, dan faktor keamanan.</li>
+    <li>Strategi kombinasi DT bertingkat dengan elemen seketika (50) di dekat sumber.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: very Inverse (VI) dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — relai diferensial bekerja instan untuk gangguan internal. Pembaca dikenalkan pada kosakata pokoknya — very Inverse (VI) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan very Inverse (VI), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pada rantai N penyulang seri, waktu tunda tingkat ke-k dihitung mundur dari beban terjauh (k = 1): t_k = t_1 + (k − 1) × Δt.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada very Inverse (VI) bertumpu pada pakem kelompok ini: relai arus lebih membaca CT dan memerintah PMT trip. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Semakin dekat ke pembangkit atau gardu induk, semakin lama waktu tunda DT—padahal arus gangguan di sana justru paling besar.</p>
   <ul>
-    <li>Tulis ulang soal very Inverse (VI) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Mulai penetapan waktu dari rele paling hilir dengan waktu minimum yang masih aman dari transien.</li>
+    <li>Tambahkan margin Δt secara bertahap menuju hulu.</li>
+    <li>Periksa batas maksimum izin pemutusan di rel daya sumber; jika terlampaui, beralihlah ke kurva IDMT atau tambahkan tingkat 50.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan very Inverse (VI) diambil kasus yang memuat very Inverse (VI), lalu very Inverse (VI) dikerjakan mengikuti pakem koordinasi waktu dan arus memberi selektivitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Jika terdapat 4 tingkat seri mulai dari t_1 = 0,10 s dengan Δt = 0,35 s, maka t_2 = 0,45 s, t_3 = 0,80 s, dan t_4 = 1,15 s di sisi sumber.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data very Inverse (VI) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga very Inverse (VI) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung waktu kerja di sisi sumber jika terdapat 5 tingkat dengan t_1 = 0,15 s dan Δt = 0,30 s.</li>
+    <li>Mengapa metode DT berjenjang murni jarang dipakai pada gardu induk yang memiliki lebih dari tiga segmen penyulang?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan very Inverse (VI). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar very Inverse (VI)") dan subbab berikutnya ("Bukti, data, dan contoh pendukung very Inverse (VI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya meninjau prinsip matematis time grading sederhana; studi koordinasi TCC menyeluruh dibahas pada Buku 45.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar very Inverse (VI)" sebagai bekal masuk; tanpa bekal itu, very Inverse (VI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung very Inverse (VI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan very Inverse (VI) dengan pakem relai jarak mengukur impedansi saluran ke titik gangguan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada very Inverse (VI), kekeliruan khas pembaca adalah tertukar antara very Inverse (VI) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Berkaitan langsung dengan solusi waktu cepat untuk gangguan arus tinggi di Bab 14.A. <strong>Sumber:</strong> IEC 60255-151:2009 Clause 4.4.1 (definite time & instantaneous); ANSI/IEEE C37.2-2022.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung very Inverse (VI)</h3></summary>
+  <summary><h3>C. Elemen seketika (Instantaneous 50) dan mekanisme waktu operasi nol-tunda</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan very Inverse (VI) secara tepat dalam rangkaian contoh penerapan gagasan very Inverse (VI). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai very Inverse (VI) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membedakan elemen seketika murni tanpa waktu tunda disengaja terhadap elemen waktu tetap sangat pendek.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan very Inverse (VI)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung very Inverse (VI) pada subbab ini</li>
-    <li>Kerangka: relai diferensial bekerja instan untuk gangguan internal; dimensi hitung terkait: relai jarak mengukur impedansi saluran ke titik gangguan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Waktu operasi intrinsik rele seketika (lazimnya 10–35 ms untuk rele numerik).</li>
+    <li>Syarat mutlak pemakaian elemen 50: harus terdapat impedansi pemisah antara lokasi rele dan proteksi hilir.</li>
+    <li>Efek jangkauan berlebih (transient overreach) akibat offset DC yang dapat membuat elemen 50 salah memutus gangguan di luar zona.</li>
+    <li>Penggunaan istilah definite-time sangat pendek (misal 0,05 s) untuk mengganti seketika murni pada sistem ber-X/R tinggi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti very Inverse (VI) sebagaimana dirumuskan pakem kelompok Sistem Proteksi dan Relai: zona proteksi tumpang tindih tanpa daerah buta. Istilah penyusunnya — very Inverse (VI) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan very Inverse (VI). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Faktor transient overreach O_T = (I_sym,trip − I_pickup) / I_pickup atau perbandingan jangkauan lebih arus asimetris terhadap batas setting simetris.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur very Inverse (VI) diringkas oleh pakem kelompok berikut: relai jarak mengukur impedansi saluran ke titik gangguan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Elemen 50 disetel melampaui arus gangguan maksimum di ujung zona hilir agar tidak pernah berlomba dengan PMT di bawahnya.</p>
   <ul>
-    <li>Berangkat dari definisi very Inverse (VI) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Hitung arus gangguan maksimum di bus sekunder transformator atau ujung penyulang berikutnya.</li>
+    <li>Kalikan dengan faktor keamanan (umumnya 1,2–1,35 untuk rele numerik terfilter, lebih tinggi bila tanpa filter DC).</li>
+    <li>Pastikan nilai tersebut masih berada di bawah arus gangguan dekat sumber di zona sendiri.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus very Inverse (VI) dari awal sampai akhir: rumusan soal, penerapan pakem recloser menutup kembali pada gangguan temporer 20 kV pada very Inverse (VI), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Jika arus gangguan maksimum di sisi sekunder trafo (ditinjau dari sisi primer) setara 1100 A, elemen 50 sisi primer disetel 1,25 × 1100 = 1375 A agar hanya trip untuk gangguan internal trafo.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data very Inverse (VI) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang very Inverse (VI) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung setting aman elemen 50 sisi primer jika arus gangguan maksimum sekunder setara 800 A dan faktor keamanan 1,3.</li>
+    <li>Jelaskan mengapa elemen 50 tidak efektif bila busbar sumber dan busbar hilir dihubungkan oleh kabel pendek berimpedansi hampir nol.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan very Inverse (VI) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme very Inverse (VI) langkah demi langkah") dan subbab berikutnya ("Penerapan very Inverse (VI) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pendalaman optimasi koordinasi elemen 50 terhadap batas saturasi CT dibahas lanjut di Bab 14.B dan 14.C.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme very Inverse (VI) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, very Inverse (VI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan very Inverse (VI) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem relai diferensial bekerja instan untuk gangguan internal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil very Inverse (VI) sebagai bahan mentahnya.</p>
+  <p>Menjadi pelengkap langsung karakteristik IDMT pada proteksi penyulang (Bab 15.B). <strong>Sumber:</strong> IEC 60255-151:2009 Clause 4.4.1 (definite time & instantaneous); ANSI/IEEE C37.2-2022.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Penerapan very Inverse (VI) pada kasus nyata</h3></summary>
+  <summary><h3>D. Perbandingan kinerja Definite Time terhadap karakteristik Inverse (IDMT)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan very Inverse (VI) secara tepat dalam rangkaian contoh penerapan gagasan very Inverse (VI). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil very Inverse (VI) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyusun panduan keputusan praktis kapan insinyur harus memilih Definite Time alih-alih kurva Inverse.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan very Inverse (VI) pada kasus nyata dalam contoh penerapan gagasan very Inverse (VI)</li>
-    <li>Kerangka: zona proteksi tumpang tindih tanpa daerah buta; kerangka kerja terkait: relai diferensial bekerja instan untuk gangguan internal</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Perilaku waktu terhadap variasi arus gangguan: datar pada DT versus menurun drastis pada IDMT.</li>
+    <li>Kemudahan koordinasi DT pada sistem pembangkitan lemah atau jaringan terisolasi (microgrid).</li>
+    <li>Keunggulan IDMT pada penyulang panjang dengan perbedaan besar antara arus gangguan pangkal dan ujung.</li>
+    <li>Kesesuaian kombinasi kedua karakteristik dalam satu skema multi-stage (51 IDMT + 50/50DT).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah very Inverse (VI), dibaca persis dalam pakem kelompok Sistem Proteksi dan Relai: relai jarak mengukur impedansi saluran ke titik gangguan. Pembaca dikenalkan pada kosakata pokoknya — very Inverse (VI) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan very Inverse (VI), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Rasio variasi arus gangguan R_f = I_f,max / I_f,min mengukur seberapa besar perbedaan arus gangguan pangkal terhadap ujung zona lindung.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: koordinasi waktu dan arus memberi selektivitas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks very Inverse (VI).</p>
+  <p>Semakin besar nilai R_f, semakin besar manfaat kurva IDMT dalam mempercepat pemutusan gangguan pangkal tanpa kehilangan selektivitas di ujung.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada very Inverse (VI), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Hitung R_f pada segmen saluran yang sedang dievaluasi.</li>
+    <li>Jika R_f kurang dari 1,5, evaluasi kemudahan DT sebagai pilihan sederhana.</li>
+    <li>Jika R_f lebih dari 2–3, utamakan kurva inverse (SI, VI, atau EI) dan tambahkan tahap 50 bila perlu.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan very Inverse (VI) yang memuat very Inverse (VI): diketahui dan ditanyakan ditulis lebih dulu, pakem relai diferensial bekerja instan untuk gangguan internal diterapkan pada very Inverse (VI) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Penyulang dengan I_f,min = 1800 A dan I_f,max = 6000 A (R_f = 3,33) bila memakai pickup 300 A (M = 6 sampai 20) dengan SI TMS = 0,30 menghasilkan t = 1,151 s di ujung dan t = 0,680 s di pangkal — memangkas energi termal gangguan pangkal dibanding DT konstan 1,151 s.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada very Inverse (VI) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada very Inverse (VI), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Bandingkan waktu trip contoh di atas bila menggunakan kurva VI TMS = 0,30 (M = 6 menghasilkan 0,810 s; M = 20 menghasilkan 0,213 s).</li>
+    <li>Sebutkan skenario mikrogrid tenaga surya/baterai dengan arus gangguan terbatas sehingga DT lebih disukai.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan very Inverse (VI). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung very Inverse (VI)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai very Inverse (VI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perbandingan hanya meninjau aspek karakter arus-waktu; tidak mencakup aspek ekonomi pengadaan panel maupun SCADA.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung very Inverse (VI)" sebagai bekal masuk; tanpa bekal itu, very Inverse (VI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai very Inverse (VI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem relai arus lebih membaca CT dan memerintah PMT trip dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada very Inverse (VI) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (koordinasi waktu dan arus memberi selektivitas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menjadi jembatan langsung dari Bab 4 (waktu tetap) ke Bab 5 (prinsip inverse). <strong>Sumber:</strong> IEC 60255-151:2009 Clause 4.4.1 (definite time & instantaneous); ANSI/IEEE C37.2-2022.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai very Inverse (VI)</h3></summary>
+  <summary><h3>E. Karakteristik hysteresis, rasio drop-off, dan waktu reset Definite Time</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan very Inverse (VI) secara tepat dalam rangkaian contoh penerapan gagasan very Inverse (VI). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai very Inverse (VI) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan bagaimana elemen DT kembali ke kondisi siap setelah arus gangguan turun di bawah nilai ambang pickup.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai very Inverse (VI) dalam contoh penerapan gagasan very Inverse (VI)</li>
-    <li>Kerangka: zona proteksi tumpang tindih tanpa daerah buta; dimensi hitung terkait: recloser menutup kembali pada gangguan temporer 20 kV</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Arti rasio drop-off (kembali/k_r) antara arus lepas terhadap arus mulai kerja.</li>
+    <li>Mengapa nilai k_r selalu kurang dari 100% (lazimnya 95%–98% pada rele numerik).</li>
+    <li>Peran waktu tunda reset (reset delay) pada gangguan busur yang menyala-padam secara berulang.</li>
+    <li>Dampak tidak langsung drop-off rendah terhadap risiko kegagalan kembali normal saat arus beban tinggi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah very Inverse (VI), dibaca persis dalam pakem kelompok Sistem Proteksi dan Relai: koordinasi waktu dan arus memberi selektivitas. Unsur istilah yang menyusunnya (very Inverse (VI)) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan very Inverse (VI) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Rasio drop-off k_r = I_reset / I_pickup × 100%. Syarat operasi aman menuntut arus beban normal maksimum I_L,max &lt; I_reset = k_r × I_pickup.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: relai arus lebih membaca CT dan memerintah PMT trip. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks very Inverse (VI).</p>
+  <p>Rasio drop-off yang rendah memaksa insinyur menaikkan setting pickup agar rele mampu lepas kembali setelah beban kembali normal.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada very Inverse (VI), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Baca nilai k_r dari spesifikasi pabrik rele (umumnya 0,95 untuk numerik modern, bisa 0,80–0,85 pada rele lama).</li>
+    <li>Pastikan I_pickup &gt; I_L,max / k_r untuk mencegah rele tetap terkunci (chattering/hanging) sesudah gangguan.</li>
+    <li>Setel waktu reset DT bila terdapat kebutuhan meredam gangguan intermiten.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan very Inverse (VI) yang memuat very Inverse (VI): diketahui dan ditanyakan ditulis lebih dulu, pakem relai jarak mengukur impedansi saluran ke titik gangguan diterapkan pada very Inverse (VI) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Dengan I_L,max = 280 A dan k_r = 0,95, batas minimum pickup agar rele pasti lepas kembali adalah I_pickup &gt; 280 / 0,95 = 294,7 A (praktis dipilih 300 A atau lebih).</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada very Inverse (VI) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada very Inverse (VI), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Hitung arus pickup minimum bila I_L,max = 280 A tetapi rele elektromekanik lama hanya memiliki k_r = 0,85.</li>
+    <li>Uraikan risiko jika arus beban kembali ke 290 A saat rele dengan pickup 300 A dan k_r = 0,90 belum sempat reset.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan very Inverse (VI). Ruang subbab sebelumnya ("Penerapan very Inverse (VI) pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait very Inverse (VI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis mendalam dinamika reset inverse dan emulasi piringan induksi dibahas tersendiri pada Bab 10.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan very Inverse (VI) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, very Inverse (VI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait very Inverse (VI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem recloser menutup kembali pada gangguan temporer 20 kV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada very Inverse (VI) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (relai arus lebih membaca CT dan memerintah PMT trip); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Pertanyaan terbuka terkait very Inverse (VI)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan very Inverse (VI) secara tepat dalam rangkaian contoh penerapan gagasan very Inverse (VI). Pada akhir subbab, pembaca sanggup membedakan very Inverse (VI) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan very Inverse (VI).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait very Inverse (VI) dalam contoh penerapan gagasan very Inverse (VI)</li>
-    <li>Kerangka: koordinasi waktu dan arus memberi selektivitas; dimensi hitung terkait: relai arus lebih membaca CT dan memerintah PMT trip</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: very Inverse (VI) dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — koordinasi waktu dan arus memberi selektivitas. Pembaca dikenalkan pada kosakata pokoknya — very Inverse (VI) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan very Inverse (VI), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada very Inverse (VI) bertumpu pada pakem kelompok ini: relai arus lebih membaca CT dan memerintah PMT trip. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal very Inverse (VI) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan very Inverse (VI) diambil kasus yang memuat very Inverse (VI), lalu very Inverse (VI) dikerjakan mengikuti pakem relai diferensial bekerja instan untuk gangguan internal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data very Inverse (VI) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga very Inverse (VI) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan very Inverse (VI). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai very Inverse (VI)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam very Inverse (VI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai very Inverse (VI)" sebagai bekal masuk; tanpa bekal itu, very Inverse (VI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam very Inverse (VI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan very Inverse (VI) dengan pakem recloser menutup kembali pada gangguan temporer 20 kV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam very Inverse (VI)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan very Inverse (VI) secara tepat dalam rangkaian contoh penerapan gagasan very Inverse (VI). Pada akhir subbab, pembaca sanggup membedakan very Inverse (VI) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan very Inverse (VI).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam very Inverse (VI) dalam contoh penerapan gagasan very Inverse (VI)</li>
-    <li>Kerangka: relai arus lebih membaca CT dan memerintah PMT trip; dimensi hitung terkait: koordinasi waktu dan arus memberi selektivitas</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: very Inverse (VI) dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — koordinasi waktu dan arus memberi selektivitas. Unsur istilah yang menyusunnya (very Inverse (VI)) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan very Inverse (VI) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada very Inverse (VI) bertumpu pada pakem kelompok ini: zona proteksi tumpang tindih tanpa daerah buta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal very Inverse (VI) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan very Inverse (VI) diambil kasus yang memuat very Inverse (VI), lalu very Inverse (VI) dikerjakan mengikuti pakem relai diferensial bekerja instan untuk gangguan internal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data very Inverse (VI) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga very Inverse (VI) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan very Inverse (VI) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait very Inverse (VI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait very Inverse (VI)" sebagai bekal masuk; tanpa bekal itu, very Inverse (VI) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan very Inverse (VI) untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami very Inverse (VI)". Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan very Inverse (VI) dengan pakem recloser menutup kembali pada gangguan temporer 20 kV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup uraian DT dan melengkapi pemahaman siklus hidup satu kejadian gangguan sebelum memasuki kurva IDMT. <strong>Sumber:</strong> IEC 60255-151:2009 Clause 4.4.1 (definite time & instantaneous); ANSI/IEEE C37.2-2022.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Perbandingan pendekatan dalam memahami very Inverse (VI)</h2></summary>
+<summary><h2>Bab 5: Prinsip Karakteristik Inverse-Time (IDMT) dan Indeks Multiple of Pickup</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse" (Bidang Kelistrikan, cabang Instalasi, Proteksi, dan Keselamatan Listrik, kelompok Sistem Proteksi dan Relai). Isi bab bergerak melalui penerapan very Inverse (VI) pada kasus nyata; Batas keabsahan dan kegagalan model very Inverse (VI); Salah tafsir yang lazim mengenai very Inverse (VI); Sejarah singkat pemahaman tentang very Inverse (VI). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami very Inverse (VI) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan dasar teoretis kurva waktu terbalik (IDMT), variabel tak berdimensi M/PSM, anatomi konstanta kurva IEC dan IEEE, kemiringan pada plot log-log, serta batas keabsahan matematis dan fisiknya.</p>
 
   <details>
-  <summary><h3>A. Penerapan very Inverse (VI) pada kasus nyata</h3></summary>
+  <summary><h3>A. Konsep dasar IDMT (Inverse Definite Minimum Time)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan very Inverse (VI) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami very Inverse (VI). Pada akhir subbab, pembaca sanggup membedakan very Inverse (VI) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami very Inverse (VI).</p>
+  <p>Menjelaskan gagasan inti kurva waktu terbalik: semakin besar arus gangguan, semakin cepat rele memutus sirkuit.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan very Inverse (VI) pada kasus nyata dalam perbandingan pendekatan dalam memahami very Inverse (VI)</li>
-    <li>Kerangka: recloser menutup kembali pada gangguan temporer 20 kV; kerangka kerja terkait: zona proteksi tumpang tindih tanpa daerah buta</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Akar sejarah piringan induksi elektromekanik yang menghasilkan torsi sebanding kuadrat arus.</li>
+    <li>Pengertian zona inverse dan daerah datar minimum time akibat kejenuhan magnetik rele lama.</li>
+    <li>Alasan istilah IDMT tetap dipertahankan pada era rele numerik berstandar IEC 60255.</li>
+    <li>Manfaat langsung sifat inverse terhadap pengurangan energi kerusakan I²·t.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah very Inverse (VI), dibaca persis dalam pakem kelompok Sistem Proteksi dan Relai: zona proteksi tumpang tindih tanpa daerah buta. Pembaca dikenalkan pada kosakata pokoknya — very Inverse (VI) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami very Inverse (VI), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Karakteristik IDMT menghubungkan waktu operasi t (s) sebagai fungsi menurun monoton terhadap arus gangguan I (A), dengan bentuk asimtotik mendekati nilai minimum pada arus sangat besar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: relai diferensial bekerja instan untuk gangguan internal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks very Inverse (VI).</p>
+  <p>Secara kualitatif, waktu t mendekati tak hingga saat I mendekati pickup dari atas dan mengecil cepat ketika I jauh melampaui pickup.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada very Inverse (VI), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Petakan rentang arus gangguan minimum hingga maksimum pada sumbu mendatar berskala logaritmik.</li>
+    <li>Amati kemiringan kurva pada daerah kerja utama untuk menilai sensitivitas waktu terhadap perubahan arus.</li>
+    <li>Verifikasi bahwa waktu minimum pada arus tertinggi masih memenuhi batas selektivitas dan termal.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami very Inverse (VI) yang memuat very Inverse (VI): diketahui dan ditanyakan ditulis lebih dulu, pakem koordinasi waktu dan arus memberi selektivitas diterapkan pada very Inverse (VI) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Pada kurva SI dengan TMS = 0,5, kenaikan arus dari M = 2 ke M = 10 memangkas waktu trip dari 5,015 s menjadi 1,485 s — jauh lebih adaptif dibanding waktu tetap.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada very Inverse (VI) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada very Inverse (VI), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Jelaskan mengapa kurva IDMT memiliki sumbu ganda log-log saat digambar pada kertas koordinasi proteksi.</li>
+    <li>Apa yang terjadi pada rumus teoretis bila arus tepat sama dengan arus pickup (M = 1)?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami very Inverse (VI). Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model very Inverse (VI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rumus spesifik untuk masing-masing keluarga standar dibahas terperinci pada Bab 6 sampai Bab 9.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, very Inverse (VI) meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami very Inverse (VI). Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model very Inverse (VI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem relai arus lebih membaca CT dan memerintah PMT trip dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada very Inverse (VI) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (relai diferensial bekerja instan untuk gangguan internal); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menjadi kerangka konseptual bagi kurva IEC SI, VI, EI, LTI, dan IEEE C37.112. <strong>Sumber:</strong> IEC 60255-151:2009 Clause 4.4.1.3 Eq. (1); IEEE Std C37.112-2018.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model very Inverse (VI)</h3></summary>
+  <summary><h3>B. Indeks Multiple of Pickup (M) atau Plug Setting Multiplier (PSM)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan very Inverse (VI) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami very Inverse (VI). Pada akhir subbab, pembaca sanggup membedakan very Inverse (VI) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami very Inverse (VI).</p>
+  <p>Membakukan definisi rasio arus gangguan terhadap nilai pickup sebagai variabel bebas utama seluruh persamaan kurva OCR.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam perbandingan pendekatan dalam memahami very Inverse (VI)</li>
-    <li>Pokok kegagalan model very Inverse (VI) pada subbab ini</li>
-    <li>Kerangka: recloser menutup kembali pada gangguan temporer 20 kV; dimensi hitung terkait: koordinasi waktu dan arus memberi selektivitas</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Kesamaan makna notasi M (standar IEC/IEEE) dan PSM (terminologi elektromekanik klasik).</li>
+    <li>Sifat M yang tak berdimensi sehingga nilainya sama di sisi primer maupun sekunder CT.</li>
+    <li>Syarat domain matematis M &gt; 1 agar penyebut persamaan inverse selalu bernilai positif.</li>
+    <li>Rentang praktis nilai M yang lazim digunakan dalam evaluasi kurva (umumnya 1,2 sampai 20).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: very Inverse (VI) dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — koordinasi waktu dan arus memberi selektivitas. Pembaca dikenalkan pada kosakata pokoknya — very Inverse (VI) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami very Inverse (VI), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>M = PSM = I / I_s (tanpa satuan), dengan I adalah arus gangguan aktual dan I_s adalah arus pickup pada basis satuan yang sama.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada very Inverse (VI) bertumpu pada pakem kelompok ini: relai diferensial bekerja instan untuk gangguan internal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Semua standar modern menyatakan waktu trip sebagai fungsi dari M dan pengali waktu TMS/TD, bukan dari ampere absolut.</p>
   <ul>
-    <li>Tulis ulang soal very Inverse (VI) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Pastikan I dan I_s menggunakan basis yang seragam (keduanya primer atau keduanya sekunder).</li>
+    <li>Hitung rasio M = I / I_s; bila M ≤ 1, rele berada dalam kondisi tidak bekerja (non-operating).</li>
+    <li>Bila M melampaui batas puncak kurva terdefinisi (lazimnya 20 pada beberapa standar uji), periksa aturan pemotongan (clipping) pabrikan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami very Inverse (VI) diambil kasus yang memuat very Inverse (VI), lalu very Inverse (VI) dikerjakan mengikuti pakem relai jarak mengukur impedansi saluran ke titik gangguan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Arus gangguan primer 2400 A dengan CT 400/5 A (6 A → 480 A) dan setting pickup 120% dari nominal CT (6 A sec / 480 A prim) menghasilkan M = 2400 / 480 = 5,0.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data very Inverse (VI) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga very Inverse (VI) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Buktikan bahwa perhitungan M pada sisi sekunder untuk contoh di atas memberi angka identik.</li>
+    <li>Hitung nilai M jika arus gangguan hanya 528 A primer pada pickup yang sama, dan komentarilah stabilitas waktu trip di daerah tersebut.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami very Inverse (VI). Ruang subbab sebelumnya ("Penerapan very Inverse (VI) pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai very Inverse (VI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya mendefinisikan rasio untuk elemen arus fasa/tanah tunggal; faktor koreksi rasio tidak seimbang tidak dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan very Inverse (VI) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, very Inverse (VI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai very Inverse (VI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami very Inverse (VI) dengan pakem recloser menutup kembali pada gangguan temporer 20 kV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Digunakan di seluruh tabel hitung Bab 6, 7, 8, 9, dan prosedur pengujian Bab 19. <strong>Sumber:</strong> IEC 60255-151:2009 Clause 4.4.1.3 Eq. (1); IEEE Std C37.112-2018.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai very Inverse (VI)</h3></summary>
+  <summary><h3>C. Anatomi parameter persamaan umum: k, α, c, dan pengali waktu TMS/TD</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan very Inverse (VI) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami very Inverse (VI). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil very Inverse (VI) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menguraikan arti fisis setiap konstanta dalam persamaan keluarga kurva IEC 60255-151 dan IEEE C37.112.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai very Inverse (VI) dalam perbandingan pendekatan dalam memahami very Inverse (VI)</li>
-    <li>Kerangka: relai arus lebih membaca CT dan memerintah PMT trip; dimensi hitung terkait: zona proteksi tumpang tindih tanpa daerah buta</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Pengaruh konstanta k (atau A) sebagai pengali skala vertikal waktu operasi dasar.</li>
+    <li>Pengaruh eksponen α (atau p) sebagai penentu kecuraman kemiringan kurva inverse.</li>
+    <li>Peran konstanta tambahan c (atau B) sebagai batas lantai waktu minimum (floor term) di arus sangat besar.</li>
+    <li>Pengali waktu TMS (Time Multiplier Setting) atau TD (Time Dial) untuk menggeser kurva secara paralel pada sumbu waktu logaritmik.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: very Inverse (VI) dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — relai arus lebih membaca CT dan memerintah PMT trip. Pembaca dikenalkan pada kosakata pokoknya — very Inverse (VI) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami very Inverse (VI), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Bentuk umum IEC 60255-151: t(I) = TMS × [k / (M^α − 1) + c]. Bentuk IEEE C37.112: t(I) = TD × [A / (M^p − 1) + B].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada very Inverse (VI) bertumpu pada pakem kelompok ini: koordinasi waktu dan arus memberi selektivitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Nilai c = 0 pada kurva standar IEC berarti waktu secara teoretis menuju nol saat M membesar tak terbatas; nilai B &gt; 0 pada kurva IEEE memberi batas waktu minimum asimtotik.</p>
   <ul>
-    <li>Tulis ulang soal very Inverse (VI) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Identifikasi apakah standar yang digunakan proyek memakai IEC (TMS, c = 0) atau IEEE (TD, B &gt; 0).</li>
+    <li>Amati eksponen α atau p: nilai α lebih besar berarti kurva jauh lebih curam.</li>
+    <li>Gunakan TMS atau TD untuk menyesuaikan waktu operasi tanpa mengubah bentuk kemiringan dasar kurva.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami very Inverse (VI) diambil kasus yang memuat very Inverse (VI), lalu very Inverse (VI) dikerjakan mengikuti pakem recloser menutup kembali pada gangguan temporer 20 kV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pada M = 10, mengganti α dari 0,02 (SI) ke 2,0 (EI) mengubah karakteristik respons dari landai menjadi sangat curam terhadap arus gangguan besar.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data very Inverse (VI) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga very Inverse (VI) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Mengapa mengubah TMS dari 0,2 menjadi 0,4 menggandakan waktu kerja pada setiap nilai M secara tepat?</li>
+    <li>Sebutkan perbedaan utama antara kurva tanpa floor term (IEC) dan dengan floor term positif (IEEE) saat M = 50.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami very Inverse (VI). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model very Inverse (VI)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang very Inverse (VI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Detail angka konstanta resmi masing-masing jenis kurva dipaparkan di Bab 6, 7, 8, dan 9.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model very Inverse (VI)" sebagai bekal masuk; tanpa bekal itu, very Inverse (VI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang very Inverse (VI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami very Inverse (VI) dengan pakem zona proteksi tumpang tindih tanpa daerah buta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada very Inverse (VI), kekeliruan khas pembaca adalah tertukar antara very Inverse (VI) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menjadi panduan umum untuk membaca seluruh persamaan matematis di paruh tengah buku. <strong>Sumber:</strong> IEC 60255-151:2009 Clause 4.4.1.3 Eq. (1); IEEE Std C37.112-2018.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang very Inverse (VI)</h3></summary>
+  <summary><h3>D. Perbandingan kemiringan kurva dalam bidang log-log</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan very Inverse (VI) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami very Inverse (VI). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil very Inverse (VI) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membiasakan pembaca membaca bentuk visual kurva SI, VI, EI, dan LTI ketika diplot bersama pada grafik waktu-arus.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang very Inverse (VI) dalam perbandingan pendekatan dalam memahami very Inverse (VI)</li>
-    <li>Kerangka: relai jarak mengukur impedansi saluran ke titik gangguan; dimensi hitung terkait: zona proteksi tumpang tindih tanpa daerah buta</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Konvensi skala sumbu: arus (atau M) mendatar logaritmik dan waktu (detik) tegak logaritmik.</li>
+    <li>Titik perpotongan antar-kurva ketika disetel memiliki waktu trip sama di satu nilai M tertentu.</li>
+    <li>Perubahan bentuk kemiringan: landai (SI), menengah (VI), hingga sangat curam (EI).</li>
+    <li>Kesesuaian bentuk kemiringan terhadap karakteristik sekering (fuse) dan kerusakan termal kabel.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: very Inverse (VI) dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — relai jarak mengukur impedansi saluran ke titik gangguan. Istilah penyusunnya — very Inverse (VI) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami very Inverse (VI). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pada plot log-log, kemiringan logaritmik kurva didefinisikan sebagai s(M) = d(log t) / d(log M) yang bernilai negatif di seluruh daerah M &gt; 1.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada very Inverse (VI) bertumpu pada pakem kelompok ini: relai diferensial bekerja instan untuk gangguan internal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Untuk dua kurva yang berpotongan pada satu titik arus, kurva yang lebih curam berada di atas (lebih lambat) di sisi kiri titik potong dan berada di bawah (lebih cepat) di sisi kanan titik potong.</p>
   <ul>
-    <li>Tulis ulang soal very Inverse (VI) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Plot minimal tiga titik (M = 2, 5, 10) untuk setiap jenis kurva pada kertas log-log yang sama.</li>
+    <li>Tentukan satu titik arus uji acuan dan samakan waktu trip seluruh kurva di titik tersebut.</li>
+    <li>Amati perbedaan waktu di M = 2 (arus kecil) dan M = 20 (arus sangat besar) untuk memahami konsekuensi koordinasi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami very Inverse (VI) diambil kasus yang memuat very Inverse (VI), lalu very Inverse (VI) dikerjakan mengikuti pakem koordinasi waktu dan arus memberi selektivitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Jika SI, VI, dan EI disetel sama-sama trip pada 0,60 s saat M = 10 (TMS masing-masing 0,20; 0,40; 0,74), maka pada M = 2 kurva EI bekerja paling lambat (19,73 s) dibanding SI (2,01 s).</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data very Inverse (VI) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga very Inverse (VI) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung waktu trip SI, VI, dan EI pada M = 20 untuk setting contoh di atas menggunakan persamaan masing-masing.</li>
+    <li>Mengapa kemiringan EI sangat cocok bila dipasang di hulu sebuah sekering lebur?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami very Inverse (VI). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai very Inverse (VI)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam very Inverse (VI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pembuatan perangkat lunak plot TCC otomatis seperti ETAP/SKM yang dibahas pada Buku 45.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai very Inverse (VI)" sebagai bekal masuk; tanpa bekal itu, very Inverse (VI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam very Inverse (VI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami very Inverse (VI) dengan pakem recloser menutup kembali pada gangguan temporer 20 kV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mempersiapkan intuisi grafis sebelum analisis kuantitatif rinci di Bab 6 dan Bab 7. <strong>Sumber:</strong> IEC 60255-151:2009 Clause 4.4.1.3 Eq. (1); IEEE Std C37.112-2018.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam very Inverse (VI)</h3></summary>
+  <summary><h3>E. Syarat batas keabsahan model kurva inverse</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan very Inverse (VI) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami very Inverse (VI). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil very Inverse (VI) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mencegah penerapan keliru persamaan IEC/IEEE di luar rentang arus, waktu, maupun asumsi keandalan perangkat yang berlaku.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam very Inverse (VI) dalam perbandingan pendekatan dalam memahami very Inverse (VI)</li>
-    <li>Kerangka: relai jarak mengukur impedansi saluran ke titik gangguan; kerangka kerja terkait: zona proteksi tumpang tindih tanpa daerah buta</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Batas bawah arus operasi efektif (lazimnya M ≥ 1,05 hingga 1,10 atau 1,20 bergantung standar pabrikan).</li>
+    <li>Batas atas linearitas M = 20 atau pemotongan nilai waktu minimum pada rele digital.</li>
+    <li>Waktu operasi aktual yang tidak mungkin lebih kecil dari waktu mekanis PMT ditambah waktu proses internal rele.</li>
+    <li>Pengaruh saturasi CT yang membuat arus ukur riil menyimpang jauh di bawah arus gangguan primer.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: very Inverse (VI) dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — relai jarak mengukur impedansi saluran ke titik gangguan. Istilah penyusunnya — very Inverse (VI) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami very Inverse (VI). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Zona ketidakpastian dekat ambang kerja berada pada 1,0 &lt; M ≤ 1,15 tempat toleransi pengukuran arus dapat menggeser status rele antara bekerja dan tidak bekerja.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada very Inverse (VI) bertumpu pada pakem kelompok ini: zona proteksi tumpang tindih tanpa daerah buta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Persamaan matematis standar berlaku akurat selama CT belum jenuh, arus berada dalam rentang linear rele, dan frekuensi sistem mendekati nilai nominal.</p>
   <ul>
-    <li>Tulis ulang soal very Inverse (VI) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Periksa batas arus kerja minimum yang dijamin oleh pabrikan (minimum operate current).</li>
+    <li>Uji apakah nilai hitung waktu trip berada di atas waktu intrinsik minimum rele (lazimnya ≥ 0,02–0,04 s).</li>
+    <li>Pastikan arus gangguan tertinggi tidak membuat CT jenuh sehingga waktu aktual melambat tak terduga.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami very Inverse (VI) diambil kasus yang memuat very Inverse (VI), lalu very Inverse (VI) dikerjakan mengikuti pakem relai diferensial bekerja instan untuk gangguan internal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pada M = 20 dan TMS = 0,05, rumus IEC EI menghasilkan t = 0,010 s. Di lapangan, waktu aktual tidak akan kurang dari ~0,025 s karena jeda pemrosesan rele dan kontak keluaran.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data very Inverse (VI) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga very Inverse (VI) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Mengapa rumus SI pada M = 1,02 secara teori menghasilkan angka ratusan detik namun tidak pernah diandalkan untuk koordinasi?</li>
+    <li>Sebutkan tiga faktor fisik lapangan yang dapat membuat kurva aktual melambat dari kurva hitung.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami very Inverse (VI) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang very Inverse (VI)") dan subbab berikutnya ("Sintesis sementara mengenai very Inverse (VI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Model fisik saturasi inti besi CT dibahas terperinci di Bab 13.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang very Inverse (VI)" sebagai bekal masuk; tanpa bekal itu, very Inverse (VI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai very Inverse (VI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami very Inverse (VI) dengan pakem recloser menutup kembali pada gangguan temporer 20 kV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai very Inverse (VI)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan very Inverse (VI) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami very Inverse (VI). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok very Inverse (VI) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai very Inverse (VI) dalam perbandingan pendekatan dalam memahami very Inverse (VI)</li>
-    <li>Kerangka: koordinasi waktu dan arus memberi selektivitas; dimensi hitung terkait: relai jarak mengukur impedansi saluran ke titik gangguan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: very Inverse (VI) dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — relai diferensial bekerja instan untuk gangguan internal. Pembaca dikenalkan pada kosakata pokoknya — very Inverse (VI) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami very Inverse (VI), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada very Inverse (VI) bertumpu pada pakem kelompok ini: relai jarak mengukur impedansi saluran ke titik gangguan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal very Inverse (VI) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami very Inverse (VI) diambil kasus yang memuat very Inverse (VI), lalu very Inverse (VI) dikerjakan mengikuti pakem koordinasi waktu dan arus memberi selektivitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data very Inverse (VI) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga very Inverse (VI) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami very Inverse (VI). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam very Inverse (VI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam very Inverse (VI)" sebagai bekal masuk; tanpa bekal itu, very Inverse (VI) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami very Inverse (VI) untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami karakteristik IEC 60255: Standard Inverse (SI)". Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami very Inverse (VI) dengan pakem recloser menutup kembali pada gangguan temporer 20 kV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi rambu kehati-hatian sebelum menggunakan rumus detail IEC 60255-151 di Bab 6 hingga Bab 8. <strong>Sumber:</strong> IEC 60255-151:2009 Clause 4.4.1.3 Eq. (1); IEEE Std C37.112-2018.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Perbandingan pendekatan dalam memahami karakteristik IEC 60255: Standard Inverse (SI)</h2></summary>
+<summary><h2>Bab 6: Persamaan Kurva IEC 60255-151: Standard Inverse (SI) dan Perilaku Matematisnya</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse" (Bidang Kelistrikan, cabang Instalasi, Proteksi, dan Keselamatan Listrik, kelompok Sistem Proteksi dan Relai). Isi bab bergerak melalui bukti, data, dan contoh pendukung karakteristik IEC 60255: Standard Inverse (SI); Salah tafsir yang lazim mengenai karakteristik IEC 60255: Standard Inverse (SI); Pertanyaan terbuka terkait karakteristik IEC 60255: Standard Inverse (SI); Sejarah singkat pemahaman tentang karakteristik IEC 60255: Standard Inverse (SI). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami karakteristik IEC 60255: Standard Inverse (SI) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengupas tuntas kurva Standard Inverse (Curve A) menurut IEC 60255-151:2009: persamaan baku, tabel acuan terverifikasi, sensitivitas kemiringan, perhitungan balik TMS, skenario ideal, dan keterbatasannya terhadap sekering.</p>
 
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung karakteristik IEC 60255: Standard Inverse (SI)</h3></summary>
+  <summary><h3>A. Persamaan resmi IEC 60255-151:2009 untuk Standard Inverse (SI / Curve A)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karakteristik IEC 60255: Standard Inverse (SI) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami karakteristik IEC 60255: Standard Inverse (SI). Pada akhir subbab, pembaca sanggup membedakan karakteristik IEC 60255: Standard Inverse (SI) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami karakteristik IEC 60255: Standard Inverse (SI).</p>
+  <p>Menurunkan dan memverifikasi persamaan standar IEC 60255-151:2009 Clause 4.4.1.3 dan Annex A Tabel A.1 untuk kurva Standard Inverse (Normal Inverse).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami karakteristik IEC 60255: Standard Inverse (SI)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung karakteristik IEC 60255: Standard Inverse (SI) pada subbab ini</li>
-    <li>Kerangka: relai jarak mengukur impedansi saluran ke titik gangguan; kerangka kerja terkait: relai arus lebih membaca CT dan memerintah PMT trip</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Nilai konstanta baku IEC SI: k = 0,14; α = 0,02; dan c = 0.</li>
+    <li>Sinonim sebutan di lapangan: Standard Inverse (SI), Normal Inverse (NI), atau Curve A.</li>
+    <li>Makna fisik eksponen sangat kecil (α = 0,02) yang membuat penurunan waktu berlangsung landai.</li>
+    <li>Rentang arus kerja normal kurva dari M = 1,05–1,10 sampai M = 20 atau lebih.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah karakteristik IEC 60255: Standard Inverse (SI), dibaca persis dalam pakem kelompok Sistem Proteksi dan Relai: koordinasi waktu dan arus memberi selektivitas. Pembaca dikenalkan pada kosakata pokoknya — karakteristik IEC 60255: Standard Inverse (SI) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami karakteristik IEC 60255: Standard Inverse (SI), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Persamaan SI menurut IEC 60255-151:2009: t(I) = TMS × [0,14 / (M^0,02 − 1)], dengan M = I / I_s (M &gt; 1) dan t dalam detik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: recloser menutup kembali pada gangguan temporer 20 kV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks karakteristik IEC 60255: Standard Inverse (SI).</p>
+  <p>Suku M^0,02 dihitung secara presisi tanpa pembulatan dini karena selisih kecil pada angka desimal kelima menggeser hasil bagi secara nyata.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada karakteristik IEC 60255: Standard Inverse (SI), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tentukan nilai M = I / I_s dari arus gangguan dan setting pickup.</li>
+    <li>Hitung nilai M^0,02 menggunakan kalkulator ilmiah atau fungsi logaritma e^(0,02 · ln M).</li>
+    <li>Kurangi hasilnya dengan 1, lalu bagi 0,14 dengan selisih tersebut.</li>
+    <li>Kalikan dengan TMS aktif untuk mendapatkan waktu operasi akhir t dalam detik.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami karakteristik IEC 60255: Standard Inverse (SI) yang memuat karakteristik IEC 60255: Standard Inverse (SI): diketahui dan ditanyakan ditulis lebih dulu, pakem relai jarak mengukur impedansi saluran ke titik gangguan diterapkan pada karakteristik IEC 60255: Standard Inverse (SI) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Pada M = 10 dan TMS = 1,0: 10^0,02 = 1,047129 sehingga t = 0,14 / 0,047129 = 2,971 s. Pada TMS = 0,10, waktu operasi menjadi 0,297 s.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada karakteristik IEC 60255: Standard Inverse (SI) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada karakteristik IEC 60255: Standard Inverse (SI), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Hitung waktu trip SI pada M = 3 dan TMS = 0,25 lalu cocokkan dengan nilai dasar M = 3 pada tabel referensi.</li>
+    <li>Tunjukkan besarnya galat persen bila seseorang membulatkan 10^0,02 menjadi 1,047 saja.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami karakteristik IEC 60255: Standard Inverse (SI) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai karakteristik IEC 60255: Standard Inverse (SI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya membahas kurva Standard Inverse IEC 60255-151; kurva VI dan EI dikupas di Bab 7.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, karakteristik IEC 60255: Standard Inverse (SI) meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami karakteristik IEC 60255: Standard Inverse (SI). Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai karakteristik IEC 60255: Standard Inverse (SI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem relai arus lebih membaca CT dan memerintah PMT trip dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi acuan hitung bagi tabel kurva SI di Bab 6.B dan studi koordinasi dasar penyulang di Bab 15.A. <strong>Sumber:</strong> IEC 60255-151:2009 Clause 4.4.1.3 & Annex A Table A.1 (Curve A — Standard Inverse).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai karakteristik IEC 60255: Standard Inverse (SI)</h3></summary>
+  <summary><h3>B. Tabel acuan waktu operasi SI untuk berbagai nilai M dan TMS</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karakteristik IEC 60255: Standard Inverse (SI) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami karakteristik IEC 60255: Standard Inverse (SI). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai karakteristik IEC 60255: Standard Inverse (SI) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyusun tabel verifikasi cepat kurva SI agar pembaca memiliki patokan numerik saat memeriksa perhitungan manual maupun hasil uji injeksi sekunder.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai karakteristik IEC 60255: Standard Inverse (SI) dalam perbandingan pendekatan dalam memahami karakteristik IEC 60255: Standard Inverse (SI)</li>
-    <li>Kerangka: relai diferensial bekerja instan untuk gangguan internal; kerangka kerja terkait: koordinasi waktu dan arus memberi selektivitas</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Titik acuan TMS = 1,0: M=1,2 (38,324 s); M=1,5 (17,194 s); M=2 (10,029 s); M=3 (6,302 s).</li>
+    <li>Titik acuan menengah TMS = 1,0: M=5 (4,280 s); M=7 (3,528 s); M=10 (2,971 s).</li>
+    <li>Titik acuan arus tinggi TMS = 1,0: M=15 (2,516 s); M=20 (2,267 s).</li>
+    <li>Cara membaca proporsionalitas linear: nilai untuk TMS sebarang diperoleh cukup dengan mengalikan angka kolom TMS = 1,0.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah karakteristik IEC 60255: Standard Inverse (SI), dibaca persis dalam pakem kelompok Sistem Proteksi dan Relai: zona proteksi tumpang tindih tanpa daerah buta. Pembaca dikenalkan pada kosakata pokoknya — karakteristik IEC 60255: Standard Inverse (SI) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami karakteristik IEC 60255: Standard Inverse (SI), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Waktu operasi dasar t_base(M) adalah waktu trip pada TMS = 1,0 sehingga untuk setiap nilai TMS berlaku t(M, TMS) = TMS × t_base(M).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: relai diferensial bekerja instan untuk gangguan internal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks karakteristik IEC 60255: Standard Inverse (SI).</p>
+  <p>Kesalahan tabel daring tak resmi kerap muncul (misal mencantumkan 3,02 s pada M = 10); verifikasi langsung memakai rumus asli wajib dilakukan sebelum penyusunan lembar setting.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada karakteristik IEC 60255: Standard Inverse (SI), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Pilih baris M terdekat atau hitung langsung dengan persamaan baku bila M berada di antara titik tabel.</li>
+    <li>Kalikan t_base dengan TMS untuk memperoleh waktu target.</li>
+    <li>Bandingkan hasil uji lapangan terhadap angka tabel terverifikasi dalam batas toleransi kelas IEC 60255-151.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami karakteristik IEC 60255: Standard Inverse (SI) yang memuat karakteristik IEC 60255: Standard Inverse (SI): diketahui dan ditanyakan ditulis lebih dulu, pakem koordinasi waktu dan arus memberi selektivitas diterapkan pada karakteristik IEC 60255: Standard Inverse (SI) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Untuk TMS = 0,40 dan M = 5: t = 0,40 × 4,280 = 1,712 s.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada karakteristik IEC 60255: Standard Inverse (SI) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada karakteristik IEC 60255: Standard Inverse (SI), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Verifikasi bahwa waktu trip SI pada M = 15 dan TMS = 0,20 adalah 0,503 s.</li>
+    <li>Jelaskan mengapa rasio waktu M=2 terhadap M=20 untuk kurva SI hanya sekitar 4,42 kali.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami karakteristik IEC 60255: Standard Inverse (SI). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung karakteristik IEC 60255: Standard Inverse (SI)") dan subbab berikutnya ("Pertanyaan terbuka terkait karakteristik IEC 60255: Standard Inverse (SI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup tabel kurva IEEE Moderately Inverse (dibahas di Bab 9.B).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung karakteristik IEC 60255: Standard Inverse (SI)" sebagai bekal masuk; tanpa bekal itu, karakteristik IEC 60255: Standard Inverse (SI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait karakteristik IEC 60255: Standard Inverse (SI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem relai arus lebih membaca CT dan memerintah PMT trip dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada karakteristik IEC 60255: Standard Inverse (SI) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (relai diferensial bekerja instan untuk gangguan internal); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menjadi rujukan verifikasi uji lapangan pada Bab 19.C. <strong>Sumber:</strong> IEC 60255-151:2009 Clause 4.4.1.3 & Annex A Table A.1 (Curve A — Standard Inverse).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait karakteristik IEC 60255: Standard Inverse (SI)</h3></summary>
+  <summary><h3>C. Sensitivitas kurva SI di daerah arus rendah versus daerah arus tinggi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karakteristik IEC 60255: Standard Inverse (SI) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami karakteristik IEC 60255: Standard Inverse (SI). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai karakteristik IEC 60255: Standard Inverse (SI) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menganalisis perbedaan laju perubahan waktu kurva SI ketika arus berubah di sekitar pickup dibanding saat arus gangguan sangat besar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait karakteristik IEC 60255: Standard Inverse (SI) dalam perbandingan pendekatan dalam memahami karakteristik IEC 60255: Standard Inverse (SI)</li>
-    <li>Kerangka: koordinasi waktu dan arus memberi selektivitas; kerangka kerja terkait: relai arus lebih membaca CT dan memerintah PMT trip</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Kemiringan sangat curam di wilayah M = 1,2–2,0 akibat penyebut (M^0,02 − 1) mendekati nol.</li>
+    <li>Perilaku relatif mendatar di wilayah M = 10–20 dibandingkan kurva VI maupun EI.</li>
+    <li>Alasan perubahan impedansi sumber gardu (beban puncak vs rendah) hanya sedikit mengganggu koordinasi SI.</li>
+    <li>Kelemahan waktu trip SI yang tetap lambat saat menghadapi gangguan hubung singkat dekat gardu.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti karakteristik IEC 60255: Standard Inverse (SI) sebagaimana dirumuskan pakem kelompok Sistem Proteksi dan Relai: relai jarak mengukur impedansi saluran ke titik gangguan. Pembaca dikenalkan pada kosakata pokoknya — karakteristik IEC 60255: Standard Inverse (SI) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami karakteristik IEC 60255: Standard Inverse (SI), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Sensitivitas relatif didefinisikan sebagai |(Δt / t) / (ΔM / M)|, menunjukkan berapa persen waktu trip berubah untuk setiap persen kenaikan arus.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur karakteristik IEC 60255: Standard Inverse (SI) diringkas oleh pakem kelompok berikut: zona proteksi tumpang tindih tanpa daerah buta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Sifat landai di arus tinggi membuat kurva SI tangguh untuk sistem yang variasi arus gangguannya sedang namun kurang optimal bila digabung dengan sekering.</p>
   <ul>
-    <li>Berangkat dari definisi karakteristik IEC 60255: Standard Inverse (SI) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Bandingkan selisih waktu antara M = 1,2 dan M = 2,0 terhadap selisih waktu antara M = 10 dan M = 20.</li>
+    <li>Periksa efek kenaikan arus 10% pada titik M = 1,5 dibanding titik M = 10.</li>
+    <li>Gunakan temuan ini untuk memutuskan apakah elemen seketika (50) perlu ditambahkan di atas kurva SI.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus karakteristik IEC 60255: Standard Inverse (SI) dari awal sampai akhir: rumusan soal, penerapan pakem relai diferensial bekerja instan untuk gangguan internal pada karakteristik IEC 60255: Standard Inverse (SI), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Pada TMS = 1,0, lonjakan arus dari M = 1,2 ke M = 2,0 memangkas waktu 38,324 s ke 10,029 s (turun 73,8%), sedangkan lonjakan serupa dari M = 10 ke M = 20 hanya memangkas 2,971 s ke 2,267 s (turun 23,7%).</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data karakteristik IEC 60255: Standard Inverse (SI) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang karakteristik IEC 60255: Standard Inverse (SI) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung persentase penurunan waktu SI saat M naik dari 5 ke 10.</li>
+    <li>Jelaskan mengapa margin selektivitas antar-rele SI relatif stabil meski arus gangguan bergeser akibat perubahan konfigurasi trafo.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami karakteristik IEC 60255: Standard Inverse (SI). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai karakteristik IEC 60255: Standard Inverse (SI)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang karakteristik IEC 60255: Standard Inverse (SI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas pemodelan stabilitas frekuensi jaringan selama gangguan berlangsung.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai karakteristik IEC 60255: Standard Inverse (SI)" sebagai bekal masuk; tanpa bekal itu, karakteristik IEC 60255: Standard Inverse (SI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang karakteristik IEC 60255: Standard Inverse (SI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem relai arus lebih membaca CT dan memerintah PMT trip; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil karakteristik IEC 60255: Standard Inverse (SI) sebagai bahan mentahnya.</p>
+  <p>Melengkapi pemilihan kurva antara SI (Bab 6) dan VI/EI (Bab 7). <strong>Sumber:</strong> IEC 60255-151:2009 Clause 4.4.1.3 & Annex A Table A.1 (Curve A — Standard Inverse).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang karakteristik IEC 60255: Standard Inverse (SI)</h3></summary>
+  <summary><h3>D. Perhitungan balik TMS dari target waktu operasi SI</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karakteristik IEC 60255: Standard Inverse (SI) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami karakteristik IEC 60255: Standard Inverse (SI). Pada akhir subbab, pembaca sanggup membedakan karakteristik IEC 60255: Standard Inverse (SI) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami karakteristik IEC 60255: Standard Inverse (SI).</p>
+  <p>Melatih penyelesaian aljabar terbalik untuk memperoleh nilai TMS ketika arus gangguan dan waktu trip yang diinginkan sudah diketahui.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang karakteristik IEC 60255: Standard Inverse (SI) dalam perbandingan pendekatan dalam memahami karakteristik IEC 60255: Standard Inverse (SI)</li>
-    <li>Kerangka: relai arus lebih membaca CT dan memerintah PMT trip; kerangka kerja terkait: recloser menutup kembali pada gangguan temporer 20 kV</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Rumus balik TMS = t_target × (M^0,02 − 1) / 0,14.</li>
+    <li>Penanganan pembulatan TMS ke langkah resolusi perangkat keras (0,01 atau 0,025 atau 0,05).</li>
+    <li>Pengecekan batas bawah TMS (lazimnya 0,05) dan batas atas (lazimnya 1,0–1,5).</li>
+    <li>Evaluasi waktu trip aktual setelah TMS dibulatkan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti karakteristik IEC 60255: Standard Inverse (SI) sebagaimana dirumuskan pakem kelompok Sistem Proteksi dan Relai: relai jarak mengukur impedansi saluran ke titik gangguan. Unsur istilah yang menyusunnya (karakteristik IEC 60255: Standard Inverse (SI)) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami karakteristik IEC 60255: Standard Inverse (SI) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>TMS_calc = t_target / t_base(M) = t_target × (M^0,02 − 1) / 0,14.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur karakteristik IEC 60255: Standard Inverse (SI) diringkas oleh pakem kelompok berikut: relai diferensial bekerja instan untuk gangguan internal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Bila TMS hasil hitung lebih kecil dari batas minimum perangkat keras rele, pilihan yang tepat adalah menaikkan pickup (jika sensitivitas masih aman) atau berpindah ke karakteristik kurva lain.</p>
   <ul>
-    <li>Berangkat dari definisi karakteristik IEC 60255: Standard Inverse (SI) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tentukan arus gangguan titik koordinasi dan hitung nilai M = I / I_s.</li>
+    <li>Tetapkan t_target = t_hilir + Δt pada arus gangguan tersebut.</li>
+    <li>Hitung TMS_calc lalu bulatkan ke atas ke kelipatan langkah setting terdekat agar margin Δt tidak berkurang.</li>
+    <li>Hitung ulang t_actual memakai TMS yang telah dibulatkan dan catat selisihnya.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus karakteristik IEC 60255: Standard Inverse (SI) dari awal sampai akhir: rumusan soal, penerapan pakem koordinasi waktu dan arus memberi selektivitas pada karakteristik IEC 60255: Standard Inverse (SI), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Target t = 0,60 s pada M = 10 dengan kurva SI menghasilkan TMS_calc = 0,60 / 2,9706 = 0,2020. Jika dibulatkan ke 0,20 waktu menjadi 0,594 s; jika harus menjaga margin ketat, bulatkan ke 0,21 (0,624 s).</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data karakteristik IEC 60255: Standard Inverse (SI) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang karakteristik IEC 60255: Standard Inverse (SI) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung TMS kurva SI untuk mencapai t_target = 0,80 s pada M = 7, lalu bulatkan ke langkah 0,05 terdekat ke atas.</li>
+    <li>Mengapa dalam koordinasi hulu-hilir pembulatan ke atas lebih aman dibanding ke bawah?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami karakteristik IEC 60255: Standard Inverse (SI). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait karakteristik IEC 60255: Standard Inverse (SI)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan karakteristik IEC 60255: Standard Inverse (SI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya membahas perhitungan TMS untuk satu titik; koordinasi multi-bus diuraikan di Buku 45.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait karakteristik IEC 60255: Standard Inverse (SI)" sebagai bekal masuk; tanpa bekal itu, karakteristik IEC 60255: Standard Inverse (SI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan karakteristik IEC 60255: Standard Inverse (SI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem recloser menutup kembali pada gangguan temporer 20 kV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil karakteristik IEC 60255: Standard Inverse (SI) sebagai bahan mentahnya.</p>
+  <p>Digunakan kembali pada perhitungan TMS kurva VI/EI di Bab 7.D dan Bab 12.A. <strong>Sumber:</strong> IEC 60255-151:2009 Clause 4.4.1.3 & Annex A Table A.1 (Curve A — Standard Inverse).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan karakteristik IEC 60255: Standard Inverse (SI)</h3></summary>
+  <summary><h3>E. Peran kurva SI pada sistem dengan arus gangguan didominasi impedansi sumber</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karakteristik IEC 60255: Standard Inverse (SI) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami karakteristik IEC 60255: Standard Inverse (SI). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok karakteristik IEC 60255: Standard Inverse (SI) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengidentifikasi tipe jaringan distribusi dan gardu yang paling diuntungkan oleh pemakaian kurva Standard Inverse.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan karakteristik IEC 60255: Standard Inverse (SI) dalam perbandingan pendekatan dalam memahami karakteristik IEC 60255: Standard Inverse (SI)</li>
-    <li>Kerangka: zona proteksi tumpang tindih tanpa daerah buta; dimensi hitung terkait: relai jarak mengukur impedansi saluran ke titik gangguan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Ciri sistem dengan variasi arus gangguan kecil sepanjang penyulang pendek hingga sedang.</li>
+    <li>Keunggulan SI ketika koordinasi melibatkan beberapa rele OCR elektromekanik dan digital seri.</li>
+    <li>Kesesuaian SI pada proteksi gangguan tanah (51N) berimpedansi tahanan netral tetap (NGR).</li>
+    <li>Situasi saat SI justru gagal mengamankan kabel dibanding VI atau EI.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: karakteristik IEC 60255: Standard Inverse (SI) dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — recloser menutup kembali pada gangguan temporer 20 kV. Pembaca dikenalkan pada kosakata pokoknya — karakteristik IEC 60255: Standard Inverse (SI) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami karakteristik IEC 60255: Standard Inverse (SI), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pada jaringan yang ditanahkan melalui tahanan netral (NGR), arus gangguan tanah maksimum hampir konstan di seluruh panjang penyulang karena didominasi R_NGR.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada karakteristik IEC 60255: Standard Inverse (SI) bertumpu pada pakem kelompok ini: koordinasi waktu dan arus memberi selektivitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Dominasi impedansi sumber membuat arus gangguan pangkal dan ujung tidak terpaut jauh, sehingga kecuraman sedang kurva SI menjaga selektivitas dengan baik.</p>
   <ul>
-    <li>Tulis ulang soal karakteristik IEC 60255: Standard Inverse (SI) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Evaluasi rasio R_f = I_f,max / I_f,min pada penyulang yang sedang dikaji.</li>
+    <li>Untuk gangguan tanah dengan NGR, periksa apakah arus gangguan ujung ≥ 80% arus gangguan pangkal.</li>
+    <li>Pilih SI jika keseragaman margin waktu di seluruh rentang arus lebih penting daripada pemutusan super cepat di arus puncak.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami karakteristik IEC 60255: Standard Inverse (SI) diambil kasus yang memuat karakteristik IEC 60255: Standard Inverse (SI), lalu karakteristik IEC 60255: Standard Inverse (SI) dikerjakan mengikuti pakem zona proteksi tumpang tindih tanpa daerah buta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Penyulang 20 kV dengan NGR 40 Ω membatasi arus gangguan tanah sekitar 288 A di pangkal dan ~275 A di ujung; kurva SI mudah dikoordinasikan tanpa waktu trip melompat ekstrem.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data karakteristik IEC 60255: Standard Inverse (SI) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga karakteristik IEC 60255: Standard Inverse (SI) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Mengapa kurva SI populer sebagai pilihan awal (default) pada hampir semua gardu distribusi 20 kV?</li>
+    <li>Sebutkan satu contoh jaringan tempat kurva SI lebih buruk kinerjanya daripada Extremely Inverse.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami karakteristik IEC 60255: Standard Inverse (SI) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang karakteristik IEC 60255: Standard Inverse (SI)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam karakteristik IEC 60255: Standard Inverse (SI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rancangan sistem pentanahan NGR sendiri tidak diulas di sini melainkan merujuk pada rumpun Pembumian dan Proteksi Petir.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang karakteristik IEC 60255: Standard Inverse (SI)" sebagai bekal masuk; tanpa bekal itu, karakteristik IEC 60255: Standard Inverse (SI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam karakteristik IEC 60255: Standard Inverse (SI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami karakteristik IEC 60255: Standard Inverse (SI) dengan pakem relai jarak mengukur impedansi saluran ke titik gangguan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada karakteristik IEC 60255: Standard Inverse (SI), kekeliruan khas pembaca adalah tertukar antara karakteristik IEC 60255: Standard Inverse (SI) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menghubungkan langsung ke aplikasi 51N pada Bab 18.A dan penyulang distribusi di Bab 15.A. <strong>Sumber:</strong> IEC 60255-151:2009 Clause 4.4.1.3 & Annex A Table A.1 (Curve A — Standard Inverse).</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam karakteristik IEC 60255: Standard Inverse (SI)</h3></summary>
+  <summary><h3>F. Keterbatasan kurva SI saat berhadapan dengan sekering (fuse) dan cold load pickup</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karakteristik IEC 60255: Standard Inverse (SI) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami karakteristik IEC 60255: Standard Inverse (SI). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai karakteristik IEC 60255: Standard Inverse (SI) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menunjukkan batas keandalan kurva SI ketika harus berkoordinasi dengan sekering tegangan menengah atau beban berarus asut tinggi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam karakteristik IEC 60255: Standard Inverse (SI) dalam perbandingan pendekatan dalam memahami karakteristik IEC 60255: Standard Inverse (SI)</li>
-    <li>Kerangka: zona proteksi tumpang tindih tanpa daerah buta; kerangka kerja terkait: koordinasi waktu dan arus memberi selektivitas</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Perbedaan mencolok kemiringan antara sekering lebur (sangat curam, mendekati I²·t) dan kurva SI (landai).</li>
+    <li>Risiko persilangan (crossing) kurva SI dengan kurva total clearing fuse bila arus gangguan tinggi.</li>
+    <li>Kerentanan trip palsu pada SI ketika beban dingin (cold load pickup) menyala serentak sesudah pemadaman lama.</li>
+    <li>Alasan beralih ke kurva VI atau EI pada kondisi beban berkarakteristik I²·t.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah karakteristik IEC 60255: Standard Inverse (SI), dibaca persis dalam pakem kelompok Sistem Proteksi dan Relai: relai diferensial bekerja instan untuk gangguan internal. Pembaca dikenalkan pada kosakata pokoknya — karakteristik IEC 60255: Standard Inverse (SI) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami karakteristik IEC 60255: Standard Inverse (SI), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Karakteristik lebur sekering mengikuti hubungan mendekati I²·t = konstan (kemiringan log-log ≈ −2), jauh lebih curam daripada SI.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: koordinasi waktu dan arus memberi selektivitas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks karakteristik IEC 60255: Standard Inverse (SI).</p>
+  <p>Menyelaraskan kurva landai (SI) di hulu kurva curam (fuse) memaksa TMS dinaikkan tinggi sehingga waktu trip di arus sedang menjadi terlalu lambat.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada karakteristik IEC 60255: Standard Inverse (SI), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tumpangkan kurva SI terhadap kurva minimum melting dan total clearing fuse pada satu bidang log-log.</li>
+    <li>Periksa titik ketika kurva SI mulai mendekati atau memotong kurva total clearing fuse.</li>
+    <li>Jika titik potong terjadi dalam rentang arus gangguan nyata, ganti kurva rele ke VI atau EI.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami karakteristik IEC 60255: Standard Inverse (SI) yang memuat karakteristik IEC 60255: Standard Inverse (SI): diketahui dan ditanyakan ditulis lebih dulu, pakem relai jarak mengukur impedansi saluran ke titik gangguan diterapkan pada karakteristik IEC 60255: Standard Inverse (SI) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Fuse 63 A yang putus pada 0,10 s saat arus 1200 A tidak dapat dilindungi baik oleh SI karena SI butuh waktu lambat di arus 400 A agar tetap di atas kurva fuse pada 1200 A.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada karakteristik IEC 60255: Standard Inverse (SI) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada karakteristik IEC 60255: Standard Inverse (SI), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Gambarkan secara konseptual mengapa kurva SI dan kurva fuse cenderung saling memotong di sisi kanan grafik.</li>
+    <li>Sebutkan dua beban rumah tangga atau industri yang menciptakan lonjakan cold load pickup.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami karakteristik IEC 60255: Standard Inverse (SI). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan karakteristik IEC 60255: Standard Inverse (SI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Studi lengkap koordinasi fuse-saving dan fuse-blowing pada jaringan distribusi dibahas di Buku 45.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan karakteristik IEC 60255: Standard Inverse (SI)" sebagai bekal masuk; tanpa bekal itu, karakteristik IEC 60255: Standard Inverse (SI) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami karakteristik IEC 60255: Standard Inverse (SI) untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada very Inverse (VI)". Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem zona proteksi tumpang tindih tanpa daerah buta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi motivasi utama mempelajari kurva Very Inverse dan Extremely Inverse pada Bab 7. <strong>Sumber:</strong> IEC 60255-151:2009 Clause 4.4.1.3 & Annex A Table A.1 (Curve A — Standard Inverse).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Besaran dan hubungan kunci pada very Inverse (VI)</h2></summary>
+<summary><h2>Bab 7: Kurva Very Inverse (VI) dan Extremely Inverse (EI) IEC 60255-151</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse" (Bidang Kelistrikan, cabang Instalasi, Proteksi, dan Keselamatan Listrik, kelompok Sistem Proteksi dan Relai). Isi bab bergerak melalui mekanisme very Inverse (VI) langkah demi langkah; Bukti, data, dan contoh pendukung very Inverse (VI); Penerapan very Inverse (VI) pada kasus nyata; Salah tafsir yang lazim mengenai very Inverse (VI). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada very Inverse (VI) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas tuntas dua kurva ber-kemiringan curam dalam IEC 60255-151:2009—Very Inverse (Curve B) dan Extremely Inverse (Curve C)—mencakup rumus, perbandingan terhadap SI, perhitungan balik TMS, kecocokan dengan sekering, dan risiko persilangan kurva.</p>
 
   <details>
-  <summary><h3>A. Mekanisme very Inverse (VI) langkah demi langkah</h3></summary>
+  <summary><h3>A. Persamaan resmi Very Inverse (VI / Curve B) IEC 60255-151:2009</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan very Inverse (VI) secara tepat dalam rangkaian besaran dan hubungan kunci pada very Inverse (VI). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai very Inverse (VI) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan rumus baku, konstanta, dan sifat fisis kurva Very Inverse sebagai jembatan kemiringan antara SI dan EI.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme very Inverse (VI) langkah demi langkah dalam besaran dan hubungan kunci pada very Inverse (VI)</li>
-    <li>Kerangka: relai diferensial bekerja instan untuk gangguan internal; dimensi hitung terkait: recloser menutup kembali pada gangguan temporer 20 kV</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Konstanta baku IEC VI: k = 13,5; α = 1,0; dan c = 0.</li>
+    <li>Kemudahan perhitungan manual karena penyebut linear (M − 1) tanpa pangkat pecahan.</li>
+    <li>Peningkatan kecuraman respons waktu terhadap arus gangguan besar dibanding kurva SI.</li>
+    <li>Aplikasi utama VI pada saluran panjang yang arus gangguannya turun tajam terhadap jarak.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: very Inverse (VI) dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — zona proteksi tumpang tindih tanpa daerah buta. Unsur istilah yang menyusunnya (very Inverse (VI)) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada very Inverse (VI) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Persamaan VI menurut IEC 60255-151:2009: t(I) = TMS × [13,5 / (M − 1)], dengan M = I / I_s (M &gt; 1).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada very Inverse (VI) bertumpu pada pakem kelompok ini: koordinasi waktu dan arus memberi selektivitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Saat nilai M berlipat ganda di daerah M besar, waktu operasi VI hampir berbanding terbalik sebanding dengan M (mendekati t ∝ 1/M).</p>
   <ul>
-    <li>Tulis ulang soal very Inverse (VI) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Hitung rasio M = I / I_s pada titik gangguan.</li>
+    <li>Kurangi M dengan 1, lalu bagi 13,5 dengan selisih tersebut.</li>
+    <li>Kalikan dengan TMS aktif untuk mendapatkan waktu operasi t dalam detik.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada very Inverse (VI) diambil kasus yang memuat very Inverse (VI), lalu very Inverse (VI) dikerjakan mengikuti pakem relai jarak mengukur impedansi saluran ke titik gangguan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pada TMS = 1,0: M = 2 memberi 13,500 s; M = 5 memberi 3,375 s; M = 10 memberi 1,500 s; dan M = 20 memberi 0,711 s. Rasio waktu M=2 terhadap M=20 mencapai 19,0 kali.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data very Inverse (VI) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga very Inverse (VI) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung waktu trip VI pada M = 4 dan TMS = 0,30 tanpa kalkulator ilmiah.</li>
+    <li>Mengapa rumus VI jauh lebih mudah diperiksa di lapangan dibanding rumus SI?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada very Inverse (VI) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung very Inverse (VI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya mengupas kurva IEC VI; kurva IEEE VI yang menggunakan p = 2 dibahas di Bab 9.C.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, very Inverse (VI) meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada very Inverse (VI). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung very Inverse (VI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada very Inverse (VI) dengan pakem relai diferensial bekerja instan untuk gangguan internal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada very Inverse (VI), kekeliruan khas pembaca adalah tertukar antara very Inverse (VI) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melengkapi perbandingan langsung dengan kurva SI (Bab 6.A) dan EI (Bab 7.B). <strong>Sumber:</strong> IEC 60255-151:2009 Annex A Table A.1 (Curve B — Very Inverse & Curve C — Extremely Inverse).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung very Inverse (VI)</h3></summary>
+  <summary><h3>B. Persamaan resmi Extremely Inverse (EI / Curve C) IEC 60255-151:2009</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan very Inverse (VI) secara tepat dalam rangkaian besaran dan hubungan kunci pada very Inverse (VI). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai very Inverse (VI) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menguraikan rumus baku Extremely Inverse yang kemiringannya mendekati karakteristik termal I²·t konduktor dan sekering lebur.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam besaran dan hubungan kunci pada very Inverse (VI)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung very Inverse (VI) pada subbab ini</li>
-    <li>Kerangka: recloser menutup kembali pada gangguan temporer 20 kV; dimensi hitung terkait: zona proteksi tumpang tindih tanpa daerah buta</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Konstanta baku IEC EI: k = 80; α = 2,0; dan c = 0.</li>
+    <li>Kesesuaian bentuk kurva EI dengan persamaan kerusakan termal kabel serta kurva lebur sekering.</li>
+    <li>Sifat sangat lambat pada arus berlebih kecil (membantu menahan cold load pickup dan starting motor).</li>
+    <li>Sifat sangat cepat memutus pada gangguan hubung singkat arus besar di dekat sumber.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: very Inverse (VI) dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — koordinasi waktu dan arus memberi selektivitas. Istilah penyusunnya — very Inverse (VI) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada very Inverse (VI). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Persamaan EI menurut IEC 60255-151:2009: t(I) = TMS × [80 / (M² − 1)], dengan M = I / I_s (M &gt; 1).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada very Inverse (VI) bertumpu pada pakem kelompok ini: zona proteksi tumpang tindih tanpa daerah buta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Untuk M ≥ 5, suku pengurang 1 menjadi kecil dibandingkan M² sehingga kurva EI mengikuti pendekatan I²·t ≈ konstan.</p>
   <ul>
-    <li>Tulis ulang soal very Inverse (VI) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Kuadratkan nilai M terlebih dahulu, kemudian kurangi dengan 1.</li>
+    <li>Bagi konstanta 80 dengan hasil (M² − 1).</li>
+    <li>Kalikan dengan TMS untuk memperoleh waktu operasi akhir.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada very Inverse (VI) diambil kasus yang memuat very Inverse (VI), lalu very Inverse (VI) dikerjakan mengikuti pakem relai arus lebih membaca CT dan memerintah PMT trip sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pada TMS = 1,0: M = 2 memberi 26,667 s; M = 3 memberi 10,000 s; M = 5 memberi 3,333 s; M = 10 memberi 0,808 s; dan M = 20 memberi 0,201 s.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data very Inverse (VI) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga very Inverse (VI) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung waktu trip EI pada M = 8 dan TMS = 0,50.</li>
+    <li>Bandingkan rasio penurunan waktu antara M = 2 dan M = 20 pada kurva EI (~132,7 kali) terhadap kurva SI (~4,42 kali).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada very Inverse (VI). Ruang subbab sebelumnya ("Mekanisme very Inverse (VI) langkah demi langkah") dan subbab berikutnya ("Penerapan very Inverse (VI) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya membahas IEC EI; kurva IEEE EI diuraikan terpisah di Bab 9.D.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme very Inverse (VI) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, very Inverse (VI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan very Inverse (VI) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada very Inverse (VI) dengan pakem recloser menutup kembali pada gangguan temporer 20 kV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi dasar koordinasi dengan sekering (Bab 7.E) dan beban inrush/cold load (Bab 11.D). <strong>Sumber:</strong> IEC 60255-151:2009 Annex A Table A.1 (Curve B — Very Inverse & Curve C — Extremely Inverse).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan very Inverse (VI) pada kasus nyata</h3></summary>
+  <summary><h3>C. Perbandingan kuantitatif SI, VI, dan EI pada titik uji seragam</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan very Inverse (VI) secara tepat dalam rangkaian besaran dan hubungan kunci pada very Inverse (VI). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai very Inverse (VI) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membandingkan ketiga kurva utama IEC 60255-151 secara berdampingan pada dua kondisi: TMS sama dan waktu target sama pada M = 10.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan very Inverse (VI) pada kasus nyata dalam besaran dan hubungan kunci pada very Inverse (VI)</li>
-    <li>Kerangka: zona proteksi tumpang tindih tanpa daerah buta; dimensi hitung terkait: koordinasi waktu dan arus memberi selektivitas</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pada TMS = 0,10 dan M = 10: SI = 0,297 s; VI = 0,150 s; EI = 0,081 s.</li>
+    <li>Pada TMS = 1,0 dan M = 2: SI = 10,029 s; VI = 13,500 s; EI = 26,667 s.</li>
+    <li>Pada TMS = 1,0 dan M = 20: SI = 2,267 s; VI = 0,711 s; EI = 0,201 s.</li>
+    <li>Interpretasi keputusan saat seluruh kurva disamakan waktu tripnya di satu titik koordinasi arus menengah.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: very Inverse (VI) dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — relai diferensial bekerja instan untuk gangguan internal. Unsur istilah yang menyusunnya (very Inverse (VI)) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada very Inverse (VI) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Normalisasi waktu pada M_ref = 10 dilakukan dengan menyetel TMS_kurva = t_ref / t_base(10), sehingga ketiga kurva berpotongan tepat di (M = 10, t = t_ref).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada very Inverse (VI) bertumpu pada pakem kelompok ini: koordinasi waktu dan arus memberi selektivitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Pada sebelah kiri titik potong (M &lt; 10), urutan dari terlambat ke tercepat adalah EI → VI → SI. Di sebelah kanan titik potong (M &gt; 10), urutannya terbalik menjadi SI → VI → EI.</p>
   <ul>
-    <li>Tulis ulang soal very Inverse (VI) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Susun tabel nilai M = 2, 5, 10, dan 20 untuk ketiga kurva pada TMS = 1,0.</li>
+    <li>Hitung faktor normalisasi masing-masing kurva agar t(10) = 0,60 s.</li>
+    <li>Bandingkan energi termal relatif I²·t pada M = 20 guna menilai keuntungan pemakaian EI.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada very Inverse (VI) diambil kasus yang memuat very Inverse (VI), lalu very Inverse (VI) dikerjakan mengikuti pakem relai jarak mengukur impedansi saluran ke titik gangguan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Agar t = 0,60 s di M = 10, dipakai TMS SI = 0,202; VI = 0,400; EI = 0,7425. Pada M = 20, waktu trip masing-masing menjadi SI = 0,458 s, VI = 0,284 s, dan EI = 0,149 s.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data very Inverse (VI) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga very Inverse (VI) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung waktu trip ketiga kurva yang dinormalisasi di atas ketika arus turun ke M = 2.</li>
+    <li>Jika energi gangguan sebanding dengan t pada arus tetap, berapa persen energi termal yang dihemat EI dibanding SI pada M = 20?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada very Inverse (VI) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung very Inverse (VI)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai very Inverse (VI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perbandingan hanya mencakup kurva standar IEC tanpa suku c &gt; 0.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung very Inverse (VI)" sebagai bekal masuk; tanpa bekal itu, very Inverse (VI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai very Inverse (VI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada very Inverse (VI) dengan pakem zona proteksi tumpang tindih tanpa daerah buta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada very Inverse (VI), kekeliruan khas pembaca adalah tertukar antara very Inverse (VI) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menjadi panduan kuantitatif utama saat memilih jenis kurva di Bab 15 dan Bab 16. <strong>Sumber:</strong> IEC 60255-151:2009 Annex A Table A.1 (Curve B — Very Inverse & Curve C — Extremely Inverse).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai very Inverse (VI)</h3></summary>
+  <summary><h3>D. Perhitungan balik TMS untuk kurva VI dan EI beserta batas praktiknya</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan very Inverse (VI) secara tepat dalam rangkaian besaran dan hubungan kunci pada very Inverse (VI). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai very Inverse (VI) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyelesaikan aljabar balik guna mencari TMS yang tepat untuk kurva VI dan EI sekaligus memeriksa kelayakan langkah pengaturannya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai very Inverse (VI) dalam besaran dan hubungan kunci pada very Inverse (VI)</li>
-    <li>Kerangka: koordinasi waktu dan arus memberi selektivitas; dimensi hitung terkait: zona proteksi tumpang tindih tanpa daerah buta</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Rumus balik VI: TMS = t_target × (M − 1) / 13,5.</li>
+    <li>Rumus balik EI: TMS = t_target × (M² − 1) / 80.</li>
+    <li>Kecenderungan nilai TMS kurva EI tampak jauh lebih besar dari SI pada arus tinggi.</li>
+    <li>Pemeriksaan waktu trip minimum pada arus gangguan puncak agar tidak melampaui batas fisik PMT.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: very Inverse (VI) dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — relai diferensial bekerja instan untuk gangguan internal. Pembaca dikenalkan pada kosakata pokoknya — very Inverse (VI) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada very Inverse (VI), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>TMS_VI = t_target · (M − 1) / 13,5 dan TMS_EI = t_target · (M² − 1) / 80.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada very Inverse (VI) bertumpu pada pakem kelompok ini: zona proteksi tumpang tindih tanpa daerah buta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Karena nilai t_base EI kecil di M besar, TMS EI yang diperlukan dapat mendekati 0,7–1,0; sebaliknya pada arus kecil (M = 2) nilai TMS yang sama menghasilkan waktu sangat panjang.</p>
   <ul>
-    <li>Tulis ulang soal very Inverse (VI) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tentukan M di titik koordinasi utama dan waktu target t_target.</li>
+    <li>Hitung TMS sesuai kurva yang dipilih lalu periksa rentang setting maksimum rele.</li>
+    <li>Verifikasi waktu trip di M_min (ujung saluran) tidak terlalu lambat hingga merusak isolasi, dan di M_max tidak lebih cepat dari margin hilir.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada very Inverse (VI) diambil kasus yang memuat very Inverse (VI), lalu very Inverse (VI) dikerjakan mengikuti pakem recloser menutup kembali pada gangguan temporer 20 kV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Target t = 0,50 s pada M = 10: untuk VI dibutuhkan TMS = 0,50 × 9 / 13,5 = 0,333 (bulat ke 0,34 → 0,510 s); untuk EI dibutuhkan TMS = 0,50 × 99 / 80 = 0,619 (bulat ke 0,62 → 0,501 s).</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data very Inverse (VI) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga very Inverse (VI) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung TMS kurva EI untuk target t = 0,40 s pada M = 6.</li>
+    <li>Periksa waktu trip pada M = 2 jika TMS EI = 0,62, dan bahas apakah waktu tersebut masih masuk akal untuk gangguan ujung saluran.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada very Inverse (VI) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan very Inverse (VI) pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait very Inverse (VI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas metode optimasi numerik multi-variabel untuk ratusan rele.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan very Inverse (VI) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, very Inverse (VI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait very Inverse (VI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada very Inverse (VI) dengan pakem relai jarak mengukur impedansi saluran ke titik gangguan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada very Inverse (VI), kekeliruan khas pembaca adalah tertukar antara very Inverse (VI) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Diterapkan kembali dalam pemilihan TMS berbasis batas termal di Bab 12. <strong>Sumber:</strong> IEC 60255-151:2009 Annex A Table A.1 (Curve B — Very Inverse & Curve C — Extremely Inverse).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait very Inverse (VI)</h3></summary>
+  <summary><h3>E. Kesesuaian VI dan EI pada jaringan ber-sekering dan saluran distribusi panjang</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan very Inverse (VI) secara tepat dalam rangkaian besaran dan hubungan kunci pada very Inverse (VI). Pada akhir subbab, pembaca sanggup membedakan very Inverse (VI) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada very Inverse (VI).</p>
+  <p>Menjelaskan kondisi jaringan yang secara alami cocok memakai kurva Very Inverse maupun Extremely Inverse.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait very Inverse (VI) dalam besaran dan hubungan kunci pada very Inverse (VI)</li>
-    <li>Kerangka: zona proteksi tumpang tindih tanpa daerah buta; dimensi hitung terkait: recloser menutup kembali pada gangguan temporer 20 kV</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pemanfaatan VI pada saluran panjang tempat rasio I_f,max / I_f,min bernilai sedang hingga besar.</li>
+    <li>Pemanfaatan EI pada penyulang distribusi perumahan dan industri yang dipenuhi sekering cut-out.</li>
+    <li>Kemampuan EI memberi ruang koordinasi dengan recloser yang memakai profil lengkung curam.</li>
+    <li>Alasan saluran dengan variasi impedansi tinggi terbantu oleh kemiringan tajam VI.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: very Inverse (VI) dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — relai jarak mengukur impedansi saluran ke titik gangguan. Pembaca dikenalkan pada kosakata pokoknya — very Inverse (VI) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada very Inverse (VI), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Sekering lebur kelas K maupun T memiliki kemiringan waktu-arus yang sangat curam di daerah lebur cepat sehingga sejajar dengan kurva IEC EI.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada very Inverse (VI) bertumpu pada pakem kelompok ini: recloser menutup kembali pada gangguan temporer 20 kV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Memilih EI di hulu sekering memungkinkan margin waktu tetap konsisten di sepanjang pita arus gangguan tanpa memperlambat pemutusan gangguan pangkal.</p>
   <ul>
-    <li>Tulis ulang soal very Inverse (VI) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Ukur rasio arus gangguan maksimum di pangkal terhadap minimum di ujung penyulang.</li>
+    <li>Periksa apakah proteksi hilir menggunakan sekering lebur, rele kurva curam, atau rele SI.</li>
+    <li>Pilih VI bila hilir berupa OCR dengan penurunan arus sedang; pilih EI bila hilir berupa sekering atau beban dingin berat.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada very Inverse (VI) diambil kasus yang memuat very Inverse (VI), lalu very Inverse (VI) dikerjakan mengikuti pakem relai arus lebih membaca CT dan memerintah PMT trip sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Penyulang pedesaan 20 kV sepanjang 18 km memiliki gangguan pangkal 4500 A dan ujung 750 A (rasio 6:1) dengan banyak cabang ber-fuse; kurva EI menjaga selektivitas cabang sambil memutus cepat gangguan pangkal.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data very Inverse (VI) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga very Inverse (VI) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Mengapa mencampur rele EI di hulu dengan rele SI di hilir bisa berbahaya pada arus gangguan rendah?</li>
+    <li>Sebutkan dua keuntungan pemakaian kurva VI dibanding SI pada jaringan distribusi industri berbeban motor besar.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada very Inverse (VI). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai very Inverse (VI)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang very Inverse (VI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas kurva TCC khusus pabrikan fuse (S&amp;C, Cooper) secara rinci yang berada di Buku 45.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai very Inverse (VI)" sebagai bekal masuk; tanpa bekal itu, very Inverse (VI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang very Inverse (VI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada very Inverse (VI) dengan pakem zona proteksi tumpang tindih tanpa daerah buta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi dasar rekomendasi aplikasi penyulang di Bab 15.A dan proteksi beban inrush di Bab 16.B. <strong>Sumber:</strong> IEC 60255-151:2009 Annex A Table A.1 (Curve B — Very Inverse & Curve C — Extremely Inverse).</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang very Inverse (VI)</h3></summary>
+  <summary><h3>F. Risiko salah pilih kurva: perpotongan tersembunyi di daerah arus kecil atau besar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan very Inverse (VI) secara tepat dalam rangkaian besaran dan hubungan kunci pada very Inverse (VI). Pada akhir subbab, pembaca sanggup membedakan very Inverse (VI) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada very Inverse (VI).</p>
+  <p>Mengajarkan cara mendeteksi risiko persilangan kurva ketika dua tingkatan proteksi memakai keluarga kurva IEC yang berbeda.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang very Inverse (VI) dalam besaran dan hubungan kunci pada very Inverse (VI)</li>
-    <li>Kerangka: relai arus lebih membaca CT dan memerintah PMT trip; kerangka kerja terkait: koordinasi waktu dan arus memberi selektivitas</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Bahaya menempatkan kurva lebih curam (EI) di hilir kurva landai (SI) tanpa verifikasi rentang arus rendah.</li>
+    <li>Bahaya menempatkan kurva landai (SI) di hulu kurva curam (EI) pada gangguan arus tinggi.</li>
+    <li>Kewajiban menguji margin selektivitas di minimal dua titik ekstrim: I_f,min dan I_f,max.</li>
+    <li>Cara memperbaiki persilangan kurva: menyamakan keluarga kurva atau menaikkan pickup/TMS.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti very Inverse (VI) sebagaimana dirumuskan pakem kelompok Sistem Proteksi dan Relai: recloser menutup kembali pada gangguan temporer 20 kV. Pembaca dikenalkan pada kosakata pokoknya — very Inverse (VI) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada very Inverse (VI), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Syarat bebas persilangan antara rele hulu (u) dan hilir (d) adalah t_u(I) − t_d(I) ≥ Δt untuk seluruh nilai I dalam rentang I_f,min ≤ I ≤ I_f,max.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur very Inverse (VI) diringkas oleh pakem kelompok berikut: relai jarak mengukur impedansi saluran ke titik gangguan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Pengecekan di satu titik arus saja tidak pernah cukup apabila kurva hulu dan hilir memiliki eksponen α yang berbeda.</p>
   <ul>
-    <li>Berangkat dari definisi very Inverse (VI) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Identifikasi jenis kurva dan pickup rele hulu serta rele hilir.</li>
+    <li>Hitung Δt = t_u − t_d pada arus gangguan terkecil dan terbesar zona tumpang tindih.</li>
+    <li>Jika salah satu ujung memberi Δt &lt; Δt_min, samakan jenis kurva atau tambahkan batas definite-time.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus very Inverse (VI) dari awal sampai akhir: rumusan soal, penerapan pakem koordinasi waktu dan arus memberi selektivitas pada very Inverse (VI), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Bila rele hulu SI disetel t = 0,80 s di I = 3000 A dan rele hilir EI disetel t = 0,40 s di I = 3000 A, keduanya terlihat rapi di 3000 A. Namun di I = 900 A kurva EI hilir melambat tajam melampaui kurva SI hulu sehingga rele hulu trip duluan.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data very Inverse (VI) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang very Inverse (VI) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung titik arus ketika kurva hulu dan hilir bersilang jika hulu memakai SI dan hilir memakai EI dengan pickup sama.</li>
+    <li>Mengapa aturan praktis di banyak utilitas mewajibkan satu penyulang memakai keluarga kurva yang seragam?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada very Inverse (VI). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait very Inverse (VI)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam very Inverse (VI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya membahas pencegahan persilangan dua tingkatan OCR; analisis multi-tingkat ada di Buku 45.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait very Inverse (VI)" sebagai bekal masuk; tanpa bekal itu, very Inverse (VI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam very Inverse (VI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem zona proteksi tumpang tindih tanpa daerah buta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil very Inverse (VI) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam very Inverse (VI)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan very Inverse (VI) secara tepat dalam rangkaian besaran dan hubungan kunci pada very Inverse (VI). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai very Inverse (VI) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam very Inverse (VI) dalam besaran dan hubungan kunci pada very Inverse (VI)</li>
-    <li>Kerangka: relai diferensial bekerja instan untuk gangguan internal; dimensi hitung terkait: relai arus lebih membaca CT dan memerintah PMT trip</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti very Inverse (VI) sebagaimana dirumuskan pakem kelompok Sistem Proteksi dan Relai: koordinasi waktu dan arus memberi selektivitas. Istilah penyusunnya — very Inverse (VI) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada very Inverse (VI). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur very Inverse (VI) diringkas oleh pakem kelompok berikut: recloser menutup kembali pada gangguan temporer 20 kV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi very Inverse (VI) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus very Inverse (VI) dari awal sampai akhir: rumusan soal, penerapan pakem relai jarak mengukur impedansi saluran ke titik gangguan pada very Inverse (VI), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data very Inverse (VI) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang very Inverse (VI) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada very Inverse (VI) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang very Inverse (VI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang very Inverse (VI)" sebagai bekal masuk; tanpa bekal itu, very Inverse (VI) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada very Inverse (VI) untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan karakteristik IEC 60255: Standard Inverse (SI)". Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem relai diferensial bekerja instan untuk gangguan internal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil very Inverse (VI) sebagai bahan mentahnya.</p>
+  <p>Melengkapi kewaspadaan teknis sebelum mempelajari kurva LTI (Bab 8) dan IEEE (Bab 9). <strong>Sumber:</strong> IEC 60255-151:2009 Annex A Table A.1 (Curve B — Very Inverse & Curve C — Extremely Inverse).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Contoh penerapan gagasan karakteristik IEC 60255: Standard Inverse (SI)</h2></summary>
+<summary><h2>Bab 8: Kurva Long-Time Inverse (LTI) dan Karakteristik Short-Time Khusus</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse" (Bidang Kelistrikan, cabang Instalasi, Proteksi, dan Keselamatan Listrik, kelompok Sistem Proteksi dan Relai). Isi bab bergerak melalui pengertian karakteristik IEC 60255: Standard Inverse (SI) dan kedudukannya dalam bab ini; Batas keabsahan dan kegagalan model karakteristik IEC 60255: Standard Inverse (SI); Salah tafsir yang lazim mengenai karakteristik IEC 60255: Standard Inverse (SI); Pertanyaan terbuka terkait karakteristik IEC 60255: Standard Inverse (SI). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan karakteristik IEC 60255: Standard Inverse (SI) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan kurva Long-Time Inverse untuk aplikasi tunda panjang (motor asut berat dan SBEF), kurva Short-Time Inverse khusus, kurva warisan (legacy), serta teknik pemotongan batas waktu minimum/maksimum pada kurva IDMT.</p>
 
   <details>
-  <summary><h3>A. Pengertian karakteristik IEC 60255: Standard Inverse (SI) dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Persamaan dan konstanta Long-Time Inverse (LTI) IEC 60255-151</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karakteristik IEC 60255: Standard Inverse (SI) secara tepat dalam rangkaian contoh penerapan gagasan karakteristik IEC 60255: Standard Inverse (SI). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok karakteristik IEC 60255: Standard Inverse (SI) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memperkenalkan kurva Long-Time Inverse (LTI) yang memiliki waktu operasi jauh lebih panjang untuk proteksi beban lebih dan gangguan tanah tertentu.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian karakteristik IEC 60255: Standard Inverse (SI) dalam contoh penerapan gagasan karakteristik IEC 60255: Standard Inverse (SI)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: zona proteksi tumpang tindih tanpa daerah buta; dimensi hitung terkait: koordinasi waktu dan arus memberi selektivitas</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Konstanta baku LTI: k = 120; α = 1,0; dan c = 0.</li>
+    <li>Perbandingan langsung skala waktu LTI (k = 120) terhadap VI (k = 13,5): tepat 8,89 kali lebih lambat pada M yang sama.</li>
+    <li>Alasan pemakaian LTI pada jaringan dengan arus gangguan tanah kecil atau motor berwaktu asut panjang.</li>
+    <li>Perbedaan penamaan pabrikan antara Long-Time Inverse dan Long-Time Standby Earth Fault.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah karakteristik IEC 60255: Standard Inverse (SI), dibaca persis dalam pakem kelompok Sistem Proteksi dan Relai: koordinasi waktu dan arus memberi selektivitas. Istilah penyusunnya — karakteristik IEC 60255: Standard Inverse (SI) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan karakteristik IEC 60255: Standard Inverse (SI). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Persamaan LTI: t(I) = TMS × [120 / (M − 1)], dengan M = I / I_s (M &gt; 1).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: relai diferensial bekerja instan untuk gangguan internal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks karakteristik IEC 60255: Standard Inverse (SI).</p>
+  <p>Meski bentuk kemiringannya identik dengan VI (eksponen α = 1), konstanta k yang besar memberi ruang tunda hingga puluhan detik tanpa membutuhkan TMS berlebihan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada karakteristik IEC 60255: Standard Inverse (SI), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan persamaan LTI ketika target waktu trip berada di rentang 5 hingga 60 detik pada arus gangguan menengah.</li>
+    <li>Hitung rasio M seperti pada kurva VI, lalu kalikan 120 / (M − 1) dengan TMS.</li>
+    <li>Periksa kesesuaian daya tahan termal peralatan terhadap waktu tunda panjang tersebut.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan karakteristik IEC 60255: Standard Inverse (SI) yang memuat karakteristik IEC 60255: Standard Inverse (SI): diketahui dan ditanyakan ditulis lebih dulu, pakem relai arus lebih membaca CT dan memerintah PMT trip diterapkan pada karakteristik IEC 60255: Standard Inverse (SI) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Pada TMS = 1,0: M = 2 memberi 120,000 s; M = 5 memberi 30,000 s; M = 10 memberi 13,333 s; dan M = 20 memberi 6,316 s. Pada TMS = 0,10 dan M = 10 hasilnya 1,333 s.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada karakteristik IEC 60255: Standard Inverse (SI) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada karakteristik IEC 60255: Standard Inverse (SI), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Hitung waktu trip LTI pada M = 5 dan TMS = 0,50.</li>
+    <li>Buktikan secara aljabar bahwa perbandingan waktu LTI terhadap VI selalu konstan sebesar 120 / 13,5 = 8,889.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan karakteristik IEC 60255: Standard Inverse (SI). Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model karakteristik IEC 60255: Standard Inverse (SI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas kurva thermal overload IEC 60255-149 (kode 49) yang memodelkan konstanta pemanasan eksponensial.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, karakteristik IEC 60255: Standard Inverse (SI) meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan karakteristik IEC 60255: Standard Inverse (SI). Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model karakteristik IEC 60255: Standard Inverse (SI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem recloser menutup kembali pada gangguan temporer 20 kV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Digunakan langsung pada proteksi motor asut berat di Bab 17.B. <strong>Sumber:</strong> IEC 60255-151:2009 Annex A (Long-Time Inverse & karakteristik khusus pabrikan).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model karakteristik IEC 60255: Standard Inverse (SI)</h3></summary>
+  <summary><h3>B. Aplikasi LTI pada proteksi gangguan tanah cadangan dan motor ber-inersi tinggi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karakteristik IEC 60255: Standard Inverse (SI) secara tepat dalam rangkaian contoh penerapan gagasan karakteristik IEC 60255: Standard Inverse (SI). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil karakteristik IEC 60255: Standard Inverse (SI) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan situasi rekayasa spesifik ketika kurva SI maupun EI tidak memadai karena waktu operasinya terlalu cepat pada arus menengah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam contoh penerapan gagasan karakteristik IEC 60255: Standard Inverse (SI)</li>
-    <li>Pokok kegagalan model karakteristik IEC 60255: Standard Inverse (SI) pada subbab ini</li>
-    <li>Kerangka: relai jarak mengukur impedansi saluran ke titik gangguan; dimensi hitung terkait: relai diferensial bekerja instan untuk gangguan internal</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pemanfaatan LTI pada proteksi Standby Earth Fault (SBEF) untuk transformator ber-pentanahan tahanan.</li>
+    <li>Pemanfaatan LTI untuk memberi kesempatan motor ber-inersi tinggi (kipas boiler, penggilingan) menyelesaikan starting 15–25 detik.</li>
+    <li>Keunggulan menjaga nilai TMS di rentang tengah (0,2–0,8) alih-alih memaksa TMS &gt; 2,0 pada kurva SI.</li>
+    <li>Kewaspadaan terhadap waktu pemutusan berlebih bila terjadi hubung singkat fasa-tanah solid.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah karakteristik IEC 60255: Standard Inverse (SI), dibaca persis dalam pakem kelompok Sistem Proteksi dan Relai: relai jarak mengukur impedansi saluran ke titik gangguan. Istilah penyusunnya — karakteristik IEC 60255: Standard Inverse (SI) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan karakteristik IEC 60255: Standard Inverse (SI). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Waktu asut motor t_start adalah durasi sejak motor diberi tegangan hingga arus turun mendekati arus nominal I_n.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: relai arus lebih membaca CT dan memerintah PMT trip. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks karakteristik IEC 60255: Standard Inverse (SI).</p>
+  <p>Syarat pengamanan motor menuntut t_relay(I_start) &gt; t_start ditambah margin keamanan, namun tetap berada di bawah batas waktu macet rotor (locked-rotor withstand time).</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada karakteristik IEC 60255: Standard Inverse (SI), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Plot titik arus asut (I_start, t_start) dan titik batas macet rotor panas pada sumbu log-log.</li>
+    <li>Uji apakah kurva LTI berada di antara kedua titik tersebut dengan TMS dalam rentang standar rele.</li>
+    <li>Pastikan terdapat elemen high-set 50 yang terpisah untuk memutus hubung singkat terminal motor secara cepat.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan karakteristik IEC 60255: Standard Inverse (SI) yang memuat karakteristik IEC 60255: Standard Inverse (SI): diketahui dan ditanyakan ditulis lebih dulu, pakem relai diferensial bekerja instan untuk gangguan internal diterapkan pada karakteristik IEC 60255: Standard Inverse (SI) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Motor 6,6 kV berarus asut M = 5,0 selama 12 s memerlukan t_op sekitar 15 s. Kurva LTI cukup memakai TMS = 0,50 (15,0 s), sedangkan SI terpaksa dinaikkan hingga TMS ≈ 3,45 (di luar batas banyak rele).</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada karakteristik IEC 60255: Standard Inverse (SI) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada karakteristik IEC 60255: Standard Inverse (SI), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Jelaskan risiko termal bila kurva LTI dipasang pada kabel penyulang tanpa pendamping elemen 50/51 biasa.</li>
+    <li>Pada proteksi SBEF trafo dengan NGR, mengapa pemutusan lambat 5–10 s justru dipilih?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan karakteristik IEC 60255: Standard Inverse (SI). Ruang subbab sebelumnya ("Pengertian karakteristik IEC 60255: Standard Inverse (SI) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai karakteristik IEC 60255: Standard Inverse (SI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Proteksi lengkap motor termasuk 49 (thermal) dan 46 (unbalance) disinggung ringkas di Bab 17 tanpa detail penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian karakteristik IEC 60255: Standard Inverse (SI) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, karakteristik IEC 60255: Standard Inverse (SI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai karakteristik IEC 60255: Standard Inverse (SI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem recloser menutup kembali pada gangguan temporer 20 kV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi acuan langsung bagi studi aplikasi motor pada Bab 17.B. <strong>Sumber:</strong> IEC 60255-151:2009 Annex A (Long-Time Inverse & karakteristik khusus pabrikan).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai karakteristik IEC 60255: Standard Inverse (SI)</h3></summary>
+  <summary><h3>C. Kurva Short-Time Inverse (STI) khusus pabrikan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karakteristik IEC 60255: Standard Inverse (SI) secara tepat dalam rangkaian contoh penerapan gagasan karakteristik IEC 60255: Standard Inverse (SI). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok karakteristik IEC 60255: Standard Inverse (SI) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengenal variasi kurva berwaktu pendek yang tersedia di sejumlah rele numerik untuk proteksi cepat di dekat rel daya atau cadangan sekunder.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai karakteristik IEC 60255: Standard Inverse (SI) dalam contoh penerapan gagasan karakteristik IEC 60255: Standard Inverse (SI)</li>
-    <li>Kerangka: recloser menutup kembali pada gangguan temporer 20 kV; kerangka kerja terkait: relai jarak mengukur impedansi saluran ke titik gangguan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Bentuk umum kurva Short-Time Inverse (misal k = 0,05; α = 0,04) yang tidak termasuk tiga kurva inti IEC.</li>
+    <li>Kegunaan STI ketika proteksi hulu tidak dapat menerima waktu tunda panjang.</li>
+    <li>Perbedaan mencolok antara STI pabrikan satu dengan pabrikan lainnya karena belum sepenuhnya diseragamkan di Annex A IEC.</li>
+    <li>Kewajiban mencantumkan rumus eksplisit pabrikan dalam lembar setting bila memakai STI.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah karakteristik IEC 60255: Standard Inverse (SI), dibaca persis dalam pakem kelompok Sistem Proteksi dan Relai: relai arus lebih membaca CT dan memerintah PMT trip. Istilah penyusunnya — karakteristik IEC 60255: Standard Inverse (SI) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan karakteristik IEC 60255: Standard Inverse (SI). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kurva Short-Time Inverse umumnya memakai bentuk IEC k / (M^α − 1) dengan konstanta k kecil sehingga waktu trip berada di kisaran 0,05–0,50 s.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: relai diferensial bekerja instan untuk gangguan internal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks karakteristik IEC 60255: Standard Inverse (SI).</p>
+  <p>Pemakaian kurva non-standar lintas pabrikan memperumit pemeliharaan dan penggantian rele di masa depan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada karakteristik IEC 60255: Standard Inverse (SI), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Salin rumus persis dari manual teknis pabrikan saat merancang kurva STI.</li>
+    <li>Uji kesesuaian waktu pada minimal tiga nilai M sebelum menerapkannya di sistem nyata.</li>
+    <li>Hindari pemakaian STI jika kurva SI/VI dengan TMS rendah sudah memenuhi batas waktu gardu.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan karakteristik IEC 60255: Standard Inverse (SI) yang memuat karakteristik IEC 60255: Standard Inverse (SI): diketahui dan ditanyakan ditulis lebih dulu, pakem zona proteksi tumpang tindih tanpa daerah buta diterapkan pada karakteristik IEC 60255: Standard Inverse (SI) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Pada kurva STI contoh k = 0,05 dan α = 0,04 di M = 10 dan TMS = 1,0: t = 0,05 / (10^0,04 − 1) = 0,518 s — hampir enam kali lebih cepat dari SI TMS = 1,0.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada karakteristik IEC 60255: Standard Inverse (SI) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada karakteristik IEC 60255: Standard Inverse (SI), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Verifikasi angka 0,518 s pada contoh di atas dengan menghitung 10^0,04 terlebih dahulu.</li>
+    <li>Mengapa standar dokumentasi gardu melarang menulis label 'STI' tanpa melampirkan rumus pabrikan?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan karakteristik IEC 60255: Standard Inverse (SI) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model karakteristik IEC 60255: Standard Inverse (SI)") dan subbab berikutnya ("Pertanyaan terbuka terkait karakteristik IEC 60255: Standard Inverse (SI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas semua varian kurva RI elektromekanik tua secara menyeluruh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model karakteristik IEC 60255: Standard Inverse (SI)" sebagai bekal masuk; tanpa bekal itu, karakteristik IEC 60255: Standard Inverse (SI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait karakteristik IEC 60255: Standard Inverse (SI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem relai jarak mengukur impedansi saluran ke titik gangguan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada karakteristik IEC 60255: Standard Inverse (SI) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (relai diferensial bekerja instan untuk gangguan internal); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Membantu pembaca saat menemui pilihan menu kurva tambahan di perangkat uji Bab 19. <strong>Sumber:</strong> IEC 60255-151:2009 Annex A (Long-Time Inverse & karakteristik khusus pabrikan).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait karakteristik IEC 60255: Standard Inverse (SI)</h3></summary>
+  <summary><h3>D. Kurva RI (Inverse-Time untuk rele elektromekanik khusus) dan kurva khusus utilitas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karakteristik IEC 60255: Standard Inverse (SI) secara tepat dalam rangkaian contoh penerapan gagasan karakteristik IEC 60255: Standard Inverse (SI). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai karakteristik IEC 60255: Standard Inverse (SI) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengenalkan keberadaan kurva warisan (legacy) seperti RI dan kurva RXIDG yang masih ditemui pada instalasi lama di lapangan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait karakteristik IEC 60255: Standard Inverse (SI) dalam contoh penerapan gagasan karakteristik IEC 60255: Standard Inverse (SI)</li>
-    <li>Kerangka: recloser menutup kembali pada gangguan temporer 20 kV; dimensi hitung terkait: relai jarak mengukur impedansi saluran ke titik gangguan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Ciri persamaan RI yang tidak mengikuti bentuk sederhana k / (M^α − 1).</li>
+    <li>Alasan rele numerik modern menyediakan emulasi kurva legacy untuk memudahkan retrofit satu unit di panel lama.</li>
+    <li>Risiko salah memadankan kurva RI dengan SI saat mengganti sebagian rele di satu gardu.</li>
+    <li>Pentingnya audit lembar setting eksisting sebelum proyek peremajaan proteksi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: karakteristik IEC 60255: Standard Inverse (SI) dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — zona proteksi tumpang tindih tanpa daerah buta. Unsur istilah yang menyusunnya (karakteristik IEC 60255: Standard Inverse (SI)) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan karakteristik IEC 60255: Standard Inverse (SI) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Kurva RI standar lama dinyatakan oleh t = 1 / [0,339 − (0,236 / M)] × K (K = pengali waktu) untuk M terbatas.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada karakteristik IEC 60255: Standard Inverse (SI) bertumpu pada pakem kelompok ini: recloser menutup kembali pada gangguan temporer 20 kV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Persamaan legacy memiliki domain berbatas bawah lebih tinggi dari 1,0; perhitungan di luar batas manual pabrikan tidak berlaku.</p>
   <ul>
-    <li>Tulis ulang soal karakteristik IEC 60255: Standard Inverse (SI) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Identifikasi apakah gardu yang diuji masih menyimpan rele elektromekanik tua.</li>
+    <li>Jika mengganti satu unit saja, periksa opsi emulasi kurva legacy pada rele numerik pengganti.</li>
+    <li>Bila seluruh penyulang diremajakan sekaligus, migrasikan seluruhnya ke standar IEC 60255-151 atau IEEE C37.112.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan karakteristik IEC 60255: Standard Inverse (SI) diambil kasus yang memuat karakteristik IEC 60255: Standard Inverse (SI), lalu karakteristik IEC 60255: Standard Inverse (SI) dikerjakan mengikuti pakem relai diferensial bekerja instan untuk gangguan internal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pada proyek penggantian satu panel penyulang lama ber-kurva RI, menyetel rele baru dengan kurva SI tanpa cek plot TCC dapat memicu persilangan waktu pada arus gangguan rendah.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data karakteristik IEC 60255: Standard Inverse (SI) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga karakteristik IEC 60255: Standard Inverse (SI) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Sebutkan keuntungan dan kerugian mengemulasi kurva lama dibanding migrasi penuh ke IEC SI/VI/EI.</li>
+    <li>Mengapa pengecekan rasio I_reset / I_pickup tetap wajib saat melakukan retrofit rele lama ke digital?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan karakteristik IEC 60255: Standard Inverse (SI). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai karakteristik IEC 60255: Standard Inverse (SI)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan karakteristik IEC 60255: Standard Inverse (SI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan hanya sebagai pengenalan identifikasi di lapangan, bukan panduan merancang ulang rele elektromekanik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai karakteristik IEC 60255: Standard Inverse (SI)" sebagai bekal masuk; tanpa bekal itu, karakteristik IEC 60255: Standard Inverse (SI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan karakteristik IEC 60255: Standard Inverse (SI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan karakteristik IEC 60255: Standard Inverse (SI) dengan pakem koordinasi waktu dan arus memberi selektivitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi wawasan varian kurva sebelum memasuki standar Amerika Utara IEEE C37.112 pada Bab 9. <strong>Sumber:</strong> IEC 60255-151:2009 Annex A (Long-Time Inverse & karakteristik khusus pabrikan).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan karakteristik IEC 60255: Standard Inverse (SI)</h3></summary>
+  <summary><h3>E. Penggabungan karakteristik waktu tetap sebagai batas atas atau bawah kurva inverse</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karakteristik IEC 60255: Standard Inverse (SI) secara tepat dalam rangkaian contoh penerapan gagasan karakteristik IEC 60255: Standard Inverse (SI). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai karakteristik IEC 60255: Standard Inverse (SI) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menunjukkan praktik menggabungkan kurva LTI/IDMT dengan pemotong waktu tetap (definite-time capping) agar perilaku tetap terkendali di ujung kurva.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan karakteristik IEC 60255: Standard Inverse (SI) dalam contoh penerapan gagasan karakteristik IEC 60255: Standard Inverse (SI)</li>
-    <li>Kerangka: zona proteksi tumpang tindih tanpa daerah buta; dimensi hitung terkait: relai jarak mengukur impedansi saluran ke titik gangguan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Konsep minimum definite time (t_min) agar kurva tidak bekerja terlalu cepat saat gangguan sangat dekat.</li>
+    <li>Konsep maximum definite time (t_max) untuk membatasi lamanya pemutusan gangguan arus kecil di ujung saluran.</li>
+    <li>Diagram bentuk kurva hibrida IDMT + DT pada layar pengaturan rele modern.</li>
+    <li>Kesesuaian fitur ini terhadap batas ketahanan termal dan koordinasi gardu induk.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: karakteristik IEC 60255: Standard Inverse (SI) dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — relai arus lebih membaca CT dan memerintah PMT trip. Pembaca dikenalkan pada kosakata pokoknya — karakteristik IEC 60255: Standard Inverse (SI) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan karakteristik IEC 60255: Standard Inverse (SI), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Kurva IDMT berbatas waktu memenuhi t_eff(I) = max(t_min, min(t_max, t_IDMT(I))) untuk I &gt; I_s.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada karakteristik IEC 60255: Standard Inverse (SI) bertumpu pada pakem kelompok ini: relai jarak mengukur impedansi saluran ke titik gangguan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Penambahan t_min efektif mencegah salah trip pada transien puncak tanpa mengubah koordinasi di rentang arus gangguan sedang.</p>
   <ul>
-    <li>Tulis ulang soal karakteristik IEC 60255: Standard Inverse (SI) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Periksa waktu trip kurva inverse pada I_f,min; jika melebihi batas termal, tetapkan batas t_max.</li>
+    <li>Periksa waktu trip pada I_f,max; jika terlalu dekat dengan waktu rele hilir, sisipkan t_min.</li>
+    <li>Catat kedua nilai batas secara eksplisit dalam lembar setting.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan karakteristik IEC 60255: Standard Inverse (SI) diambil kasus yang memuat karakteristik IEC 60255: Standard Inverse (SI), lalu karakteristik IEC 60255: Standard Inverse (SI) dikerjakan mengikuti pakem koordinasi waktu dan arus memberi selektivitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Kurva SI yang memakan waktu 4,2 s di arus gangguan sangat rendah dapat dibatasi t_max = 2,5 s sehingga tetap memutus gangguan impedansi tinggi sebelum kabel memanas berlebih.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data karakteristik IEC 60255: Standard Inverse (SI) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga karakteristik IEC 60255: Standard Inverse (SI) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Gambarkan sketsa sederhana kurva EI yang dipotong pada t_min = 0,20 s dan t_max = 5,0 s.</li>
+    <li>Jelaskan risiko memasang t_max terlalu rendah hingga menyentuh durasi cold load pickup.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan karakteristik IEC 60255: Standard Inverse (SI) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait karakteristik IEC 60255: Standard Inverse (SI)") dan subbab berikutnya ("Sintesis sementara mengenai karakteristik IEC 60255: Standard Inverse (SI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas logika blok terprogram khusus (PLC/PSL) di dalam rele digital yang masuk Buku 46.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait karakteristik IEC 60255: Standard Inverse (SI)" sebagai bekal masuk; tanpa bekal itu, karakteristik IEC 60255: Standard Inverse (SI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai karakteristik IEC 60255: Standard Inverse (SI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan karakteristik IEC 60255: Standard Inverse (SI) dengan pakem zona proteksi tumpang tindih tanpa daerah buta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada karakteristik IEC 60255: Standard Inverse (SI), kekeliruan khas pembaca adalah tertukar antara karakteristik IEC 60255: Standard Inverse (SI) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai karakteristik IEC 60255: Standard Inverse (SI)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karakteristik IEC 60255: Standard Inverse (SI) secara tepat dalam rangkaian contoh penerapan gagasan karakteristik IEC 60255: Standard Inverse (SI). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil karakteristik IEC 60255: Standard Inverse (SI) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai karakteristik IEC 60255: Standard Inverse (SI) dalam contoh penerapan gagasan karakteristik IEC 60255: Standard Inverse (SI)</li>
-    <li>Kerangka: recloser menutup kembali pada gangguan temporer 20 kV; dimensi hitung terkait: relai diferensial bekerja instan untuk gangguan internal</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: karakteristik IEC 60255: Standard Inverse (SI) dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — relai jarak mengukur impedansi saluran ke titik gangguan. Pembaca dikenalkan pada kosakata pokoknya — karakteristik IEC 60255: Standard Inverse (SI) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan karakteristik IEC 60255: Standard Inverse (SI), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada karakteristik IEC 60255: Standard Inverse (SI) bertumpu pada pakem kelompok ini: relai diferensial bekerja instan untuk gangguan internal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal karakteristik IEC 60255: Standard Inverse (SI) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan karakteristik IEC 60255: Standard Inverse (SI) diambil kasus yang memuat karakteristik IEC 60255: Standard Inverse (SI), lalu karakteristik IEC 60255: Standard Inverse (SI) dikerjakan mengikuti pakem koordinasi waktu dan arus memberi selektivitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data karakteristik IEC 60255: Standard Inverse (SI) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga karakteristik IEC 60255: Standard Inverse (SI) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan karakteristik IEC 60255: Standard Inverse (SI) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan karakteristik IEC 60255: Standard Inverse (SI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan karakteristik IEC 60255: Standard Inverse (SI)" sebagai bekal masuk; tanpa bekal itu, karakteristik IEC 60255: Standard Inverse (SI) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan karakteristik IEC 60255: Standard Inverse (SI) untuk dipakai pada bab berikutnya, "Studi kasus: definite time pada sistem nyata". Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan karakteristik IEC 60255: Standard Inverse (SI) dengan pakem recloser menutup kembali pada gangguan temporer 20 kV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup pembahasan keluarga kurva IEC dan membuka kajian kurva IEEE C37.112 di Bab 9. <strong>Sumber:</strong> IEC 60255-151:2009 Annex A (Long-Time Inverse & karakteristik khusus pabrikan).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Studi kasus: definite time pada sistem nyata</h2></summary>
+<summary><h2>Bab 9: Karakteristik IEEE C37.112: Kurva MI, VI, dan EI serta Perbandingan terhadap IEC</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse" (Bidang Kelistrikan, cabang Instalasi, Proteksi, dan Keselamatan Listrik, kelompok Sistem Proteksi dan Relai). Isi bab bergerak melalui pengertian definite time dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar definite time; Bukti, data, dan contoh pendukung definite time; Penerapan definite time pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: definite time pada sistem nyata sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas keluarga kurva standar Amerika Utara IEEE C37.112-2018 (MI, VI, EI), menekankan peran floor term B dan jebakan eksponen pada VI, membandingkannya terhadap IEC 60255-151, serta menjelaskan verifikasi skala TD antar-pabrikan.</p>
 
   <details>
-  <summary><h3>A. Pengertian definite time dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Bentuk umum persamaan IEEE C37.112-2018 dan peran konstanta lantai B</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan definite time secara tepat dalam rangkaian studi kasus: definite time pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok definite time tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memperkenalkan standar kurva arus lebih Amerika Utara IEEE C37.112-2018 beserta perbedaan mendasar dari IEC 60255-151.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian definite time dalam studi kasus: definite time pada sistem nyata</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: zona proteksi tumpang tindih tanpa daerah buta; dimensi hitung terkait: recloser menutup kembali pada gangguan temporer 20 kV</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Struktur persamaan resmi t(I) = TD × [A / (M^p − 1) + B] pada IEEE C37.112-2018.</li>
+    <li>Makna fisik konstanta positif B (floor term) sebagai sisa waktu asimtotik saat M membesar.</li>
+    <li>Perbedaan penamaan pengali waktu: Time Dial (TD) pada IEEE versus TMS pada IEC.</li>
+    <li>Catatan perbedaan skala TD antar-pabrikan (misal normalisasi TD/7 pada beberapa rele lama).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah definite time, dibaca persis dalam pakem kelompok Sistem Proteksi dan Relai: relai diferensial bekerja instan untuk gangguan internal. Pembaca dikenalkan pada kosakata pokoknya — definite time — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: definite time pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pada IEEE C37.112-2018, waktu operasi memenuhi t(I) = TD × [A / (M^p − 1) + B] untuk M &gt; 1, dengan A, B, p konstanta positif.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: recloser menutup kembali pada gangguan temporer 20 kV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks definite time.</p>
+  <p>Keberadaan B &gt; 0 mencerminkan karakter fisik piringan induksi elektromekanik yang kejenuhan fluksnya mencegah waktu operasi menyentuh nol di arus tinggi.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada definite time, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Pastikan standar kurva pada dokumen proyek memang IEEE C37.112 (bukan IEC).</li>
+    <li>Periksa manual pabrikan rele untuk memastikan apakah skala TD dipakai langsung (1–15) atau dibagi faktor tertentu (misal TD/7).</li>
+    <li>Hitung suku A / (M^p − 1), tambahkan B, lalu kalikan dengan TD.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: definite time pada sistem nyata yang memuat definite time: diketahui dan ditanyakan ditulis lebih dulu, pakem relai arus lebih membaca CT dan memerintah PMT trip diterapkan pada definite time baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Pada M → ∞, kurva IEEE VI tetap memiliki batas lantai sebesar TD × 0,4910 s, sedangkan kurva IEC VI secara matematis menuju nol detik.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada definite time diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada definite time, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Mengapa mencampur konstanta IEC ke rumus IEEE atau sebaliknya menimbulkan galat fatal pada waktu trip?</li>
+    <li>Sebutkan fungsi praktis batas lantai B &gt; 0 terhadap selektivitas arus gangguan sangat besar.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: definite time pada sistem nyata. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar definite time") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya mengupas bentuk kurva arus lebih IEEE C37.112; aturan instalasi NEC/ANSI lain tidak dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, definite time meletakkan bekal bagi seluruh rangkaian studi kasus: definite time pada sistem nyata. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar definite time", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem relai jarak mengukur impedansi saluran ke titik gangguan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melengkapi perbandingan fundamental antar-standar yang diawali di Bab 5.C. <strong>Sumber:</strong> IEEE Std C37.112-2018 (Moderately Inverse, Very Inverse, Extremely Inverse).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar definite time</h3></summary>
+  <summary><h3>B. Kurva IEEE Moderately Inverse (MI) dan perbandingannya terhadap IEC SI</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan definite time secara tepat dalam rangkaian studi kasus: definite time pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok definite time tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menguraikan konstanta resmi dan perilaku numerik kurva IEEE Moderately Inverse (MI).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam studi kasus: definite time pada sistem nyata</li>
-    <li>Pokok hubungan dasar definite time pada subbab ini</li>
-    <li>Kerangka: recloser menutup kembali pada gangguan temporer 20 kV; dimensi hitung terkait: koordinasi waktu dan arus memberi selektivitas</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Konstanta baku IEEE MI: A = 0,0515; B = 0,1140; dan p = 0,02.</li>
+    <li>Kesamaan eksponen p = 0,02 dengan IEC SI namun berbeda jauh pada konstanta skala A dan floor term B.</li>
+    <li>Nilai cek TD = 1,0: M=2 (3,803 s); M=5 (1,688 s); M=10 (1,207 s); M=20 (0,948 s).</li>
+    <li>Pengaruh dominan suku B = 0,1140 di wilayah M tinggi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti definite time sebagaimana dirumuskan pakem kelompok Sistem Proteksi dan Relai: relai jarak mengukur impedansi saluran ke titik gangguan. Unsur istilah yang menyusunnya (definite time) diurai lebih dulu, sebab kekeliruan pada studi kasus: definite time pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Persamaan IEEE MI: t(I) = TD × [0,0515 / (M^0,02 − 1) + 0,1140].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur definite time diringkas oleh pakem kelompok berikut: koordinasi waktu dan arus memberi selektivitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Pada M = 10, suku B sudah menyumbang hampir 9,4% dari total waktu operasi MI, dan porsi ini meningkat di M = 20.</p>
   <ul>
-    <li>Berangkat dari definisi definite time pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Hitung M^0,02 − 1 menggunakan ketelitian minimal 5 desimal.</li>
+    <li>Bagi 0,0515 dengan hasil tersebut, tambahkan 0,1140, lalu kalikan dengan TD.</li>
+    <li>Bandingkan profil kemiringan dengan IEC SI sebelum melakukan substitusi peralatan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus definite time dari awal sampai akhir: rumusan soal, penerapan pakem recloser menutup kembali pada gangguan temporer 20 kV pada definite time, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Pada TD = 1,0 dan M = 10: 0,0515 / 0,047129 = 1,0927 s; ditambah 0,1140 menjadi 1,207 s.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data definite time yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang definite time dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung waktu operasi IEEE MI pada M = 3 dan TD = 2,0.</li>
+    <li>Uraikan mengapa mengganti rele IEC SI dengan IEEE MI tanpa mengubah nilai dial akan menghasilkan waktu trip yang jauh lebih cepat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: definite time pada sistem nyata. Ruang subbab sebelumnya ("Pengertian definite time dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung definite time") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup kurva US CO-8 elektromekanik spesifik selain lewat pendekatan IEEE C37.112.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian definite time dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, definite time kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung definite time", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem relai arus lebih membaca CT dan memerintah PMT trip; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil definite time sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada definite time rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: definite time pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem koordinasi waktu dan arus memberi selektivitas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menjadi acuan perbandingan terhadap IEC SI (Bab 6.A). <strong>Sumber:</strong> IEEE Std C37.112-2018 (Moderately Inverse, Very Inverse, Extremely Inverse).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung definite time</h3></summary>
+  <summary><h3>C. Kurva IEEE Very Inverse (VI) dan perbedaan tajamnya terhadap IEC VI</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan definite time secara tepat dalam rangkaian studi kasus: definite time pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil definite time dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membongkar jebakan umum akibat kesamaan nama 'Very Inverse' antara standar IEEE dan IEC padahal eksponennya berbeda.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam studi kasus: definite time pada sistem nyata</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung definite time pada subbab ini</li>
-    <li>Kerangka: koordinasi waktu dan arus memberi selektivitas; kerangka kerja terkait: relai arus lebih membaca CT dan memerintah PMT trip</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Konstanta baku IEEE VI: A = 19,61; B = 0,4910; dan p = 2,00.</li>
+    <li>Perbedaan eksponen mencolok: IEEE VI memakai kuadrat (p = 2), sedangkan IEC VI memakai linear (α = 1).</li>
+    <li>Nilai cek TD = 1,0: M=2 (7,028 s); M=5 (1,308 s); M=10 (0,689 s); M=20 (0,540 s).</li>
+    <li>Konsekuensi suku lantai besar B = 0,4910 terhadap waktu trip di M ≥ 10.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti definite time sebagaimana dirumuskan pakem kelompok Sistem Proteksi dan Relai: relai diferensial bekerja instan untuk gangguan internal. Pembaca dikenalkan pada kosakata pokoknya — definite time — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: definite time pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Persamaan IEEE VI: t(I) = TD × [19,61 / (M² − 1) + 0,4910].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur definite time diringkas oleh pakem kelompok berikut: relai jarak mengukur impedansi saluran ke titik gangguan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Karena p = 2, kurva IEEE VI turun jauh lebih curam di arus rendah hingga menengah, tetapi melandai kembali karena nilai B = 0,4910 mendominasi di arus sangat tinggi.</p>
   <ul>
-    <li>Berangkat dari definisi definite time pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Verifikasi nama standar lengkap pada lembar setting agar tidak tertukar antara 'IEC Very Inverse' dan 'IEEE Very Inverse'.</li>
+    <li>Hitung (M² − 1) lalu bagi 19,61 dengan hasil tersebut.</li>
+    <li>Tambahkan 0,4910 sebelum mengalikan dengan TD.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus definite time dari awal sampai akhir: rumusan soal, penerapan pakem zona proteksi tumpang tindih tanpa daerah buta pada definite time, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Pada M = 10 dan TD = 1,0: 19,61 / 99 = 0,1981 s; ditambah 0,4910 menjadi 0,689 s. Di sini, 71% waktu operasi justru berasal dari konstanta lantai B!</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data definite time yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang definite time dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung porsi persentase konstanta B terhadap total waktu IEEE VI pada M = 20.</li>
+    <li>Jelaskan risiko salah koordinasi bila insinyur memakai tabel IEC VI padahal rele di panel disetel ke IEEE VI.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: definite time pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar definite time") dan subbab berikutnya ("Penerapan definite time pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Variasi skala pabrikan TD (seperti 0,5–10 atau 1–15) perlu dicek pada masing-masing manual produk.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar definite time" sebagai bekal masuk; tanpa bekal itu, definite time kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan definite time pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem relai arus lebih membaca CT dan memerintah PMT trip; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil definite time sebagai bahan mentahnya.</p>
+  <p>Melengkapi perbandingan terhadap IEC VI di Bab 7.A. <strong>Sumber:</strong> IEEE Std C37.112-2018 (Moderately Inverse, Very Inverse, Extremely Inverse).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Penerapan definite time pada kasus nyata</h3></summary>
+  <summary><h3>D. Kurva IEEE Extremely Inverse (EI) dan komparasi dengan IEC EI</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan definite time secara tepat dalam rangkaian studi kasus: definite time pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai definite time — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menganalisis persamaan IEEE EI serta menyoroti kemiripan eksponen kuadratnya dengan IEC EI beserta perbedaan batas lantainya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan definite time pada kasus nyata dalam studi kasus: definite time pada sistem nyata</li>
-    <li>Kerangka: recloser menutup kembali pada gangguan temporer 20 kV; dimensi hitung terkait: relai diferensial bekerja instan untuk gangguan internal</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Konstanta baku IEEE EI: A = 28,2; B = 0,1217; dan p = 2,00.</li>
+    <li>Kedua standar (IEEE dan IEC) memakai eksponen kuadrat p = α = 2,0 sehingga kemiringan daerah menengah sejajar.</li>
+    <li>Nilai cek TD = 1,0: M=2 (9,522 s); M=5 (1,297 s); M=10 (0,407 s); M=20 (0,192 s).</li>
+    <li>Perbandingan langsung waktu trip IEEE EI vs IEC EI saat disamakan di arus menengah.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: definite time dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — relai arus lebih membaca CT dan memerintah PMT trip. Istilah penyusunnya — definite time — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: definite time pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Persamaan IEEE EI: t(I) = TD × [28,2 / (M² − 1) + 0,1217].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada definite time bertumpu pada pakem kelompok ini: relai jarak mengukur impedansi saluran ke titik gangguan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Nilai A = 28,2 lebih kecil dari k = 80 (IEC), tetapi adanya B = 0,1217 membuat IEEE EI mendatar lebih awal pada gangguan sangat besar.</p>
   <ul>
-    <li>Tulis ulang soal definite time dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Hitung 28,2 / (M² − 1) untuk nilai M yang diminta.</li>
+    <li>Tambahkan 0,1217 dan kalikan dengan TD.</li>
+    <li>Bandingkan nilai waktu terhadap IEC EI pada M = 2, 10, dan 20 bila akan melakukan penggantian lintas standar.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: definite time pada sistem nyata diambil kasus yang memuat definite time, lalu definite time dikerjakan mengikuti pakem zona proteksi tumpang tindih tanpa daerah buta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pada M = 10 dan TD = 1,0: 28,2 / 99 = 0,2848 s; ditambah 0,1217 menjadi 0,407 s.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data definite time dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga definite time harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Tentukan TD pada IEEE EI agar waktu operasi di M = 10 tepat sama dengan IEC EI TMS = 0,50 (0,404 s).</li>
+    <li>Bandingkan hasil waktu pada M = 2 dan M = 20 antara kedua kurva yang sudah disamakan tersebut.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: definite time pada sistem nyata. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung definite time") dan subbab berikutnya ("Pertanyaan terbuka terkait definite time") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas variasi kurva CO-11 atau IAC spesifik pabrikan tertentu.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung definite time" sebagai bekal masuk; tanpa bekal itu, definite time kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait definite time", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan studi kasus: definite time pada sistem nyata dengan pakem relai diferensial bekerja instan untuk gangguan internal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada definite time, kekeliruan khas pembaca adalah tertukar antara definite time dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Berhubungan langsung dengan kajian IEC EI di Bab 7.B. <strong>Sumber:</strong> IEEE Std C37.112-2018 (Moderately Inverse, Very Inverse, Extremely Inverse).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait definite time</h3></summary>
+  <summary><h3>E. Tabel perbedaan fundamental IEC 60255-151 versus IEEE C37.112</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan definite time secara tepat dalam rangkaian studi kasus: definite time pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok definite time tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Merangkum seluruh perbedaan parameter, notasi, perilaku batas, dan konvensi wilayah penerapan antara kedua standar global utama.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait definite time dalam studi kasus: definite time pada sistem nyata</li>
-    <li>Kerangka: koordinasi waktu dan arus memberi selektivitas; kerangka kerja terkait: recloser menutup kembali pada gangguan temporer 20 kV</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Notasi pengali waktu: TMS (0,05–1,0 tipikal) versus TD (0,5–15 tipikal bergantung pabrikan).</li>
+    <li>Keberadaan konstanta lantai B &gt; 0 pada IEEE dibanding c = 0 pada kurva standar IEC.</li>
+    <li>Perbedaan nilai eksponen pada kelas nama yang sama (khususnya VI: α=1 vs p=2).</li>
+    <li>Dominasi IEC di Eropa/Asia/Indonesia (PLN) versus dominasi IEEE di Amerika Utara dan proyek migas tertentu.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: definite time dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — zona proteksi tumpang tindih tanpa daerah buta. Unsur istilah yang menyusunnya (definite time) diurai lebih dulu, sebab kekeliruan pada studi kasus: definite time pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Standar acuan menentukan persamaan operasi sekaligus aturan karakteristik reset yang dipakai (lihat Bab 10).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada definite time bertumpu pada pakem kelompok ini: relai jarak mengukur impedansi saluran ke titik gangguan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Saat mengerjakan proyek multinasional atau fasilitas migas, langkah pertama sebelum menghitung koordinasi adalah mengunci standar kurva yang berlaku di seluruh instalasi.</p>
   <ul>
-    <li>Tulis ulang soal definite time dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Catat standar acuan yang diminta pada spesifikasi teknis proyek.</li>
+    <li>Jangan pernah mencampur dua standar dalam satu lembar koordinasi tanpa konversi dan verifikasi grafik menyeluruh.</li>
+    <li>Periksa apakah rele mendukung standar reset yang selaras dengan standar kurva tripnya.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: definite time pada sistem nyata diambil kasus yang memuat definite time, lalu definite time dikerjakan mengikuti pakem relai arus lebih membaca CT dan memerintah PMT trip sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Kilang industri di Indonesia kerap menggunakan panel buatan Amerika (IEEE C37.112) di sisi beban proses sementara gardu penyuplai PLN memakai IEC 60255-151 — titik temu wajib dikoordinasikan melalui plot arus-waktu bersama.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data definite time dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga definite time harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Sebutkan tiga jebakan terbesar saat mengoordinasikan penyulang PLN (IEC SI) dengan panel pelanggan migas (IEEE VI).</li>
+    <li>Mengapa eksponen pada IEC VI dan IEEE VI tidak dapat saling disubstitusi?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: definite time pada sistem nyata. Ruang subbab sebelumnya ("Penerapan definite time pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang definite time") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya membandingkan kurva arus lebih waktu; perbedaan standar uji isolasi dan EMC tidak diulas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan definite time pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, definite time kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang definite time", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan studi kasus: definite time pada sistem nyata dengan pakem koordinasi waktu dan arus memberi selektivitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi rujukan silang penting sebelum memasuki dinamika reset pada Bab 10. <strong>Sumber:</strong> IEEE Std C37.112-2018 (Moderately Inverse, Very Inverse, Extremely Inverse).</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang definite time</h3></summary>
+  <summary><h3>F. Panduan normalisasi dan verifikasi skala Time Dial antar-pabrikan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan definite time secara tepat dalam rangkaian studi kasus: definite time pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil definite time dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghindarkan kesalahan berlipat ganda akibat variasi internal skala TD/TMS pada rele numerik dari berbagai produsen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang definite time dalam studi kasus: definite time pada sistem nyata</li>
-    <li>Kerangka: relai jarak mengukur impedansi saluran ke titik gangguan; dimensi hitung terkait: relai arus lebih membaca CT dan memerintah PMT trip</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Perbedaan penggunaan faktor TD/7 pada beberapa seri rele Amerika Serikat versus TD langsung pada IEEE C37.112.</li>
+    <li>Penggunaan pengali skala 0,05–1,0 versus 1–10 pada perangkat lunak pengaturan.</li>
+    <li>Cara memverifikasi skala TD hanya dengan satu titik uji sederhana pada M = 10.</li>
+    <li>Pentingnya mencatat versi firmware rele dalam berkas arsip setting.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: definite time dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — relai jarak mengukur impedansi saluran ke titik gangguan. Pembaca dikenalkan pada kosakata pokoknya — definite time — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: definite time pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Faktor skala pabrikan S_f dapat diverifikasi langsung melalui uji injeksi satu titik: S_f = t_terukur(M, TD=1) / t_rumus(M, TD=1).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada definite time bertumpu pada pakem kelompok ini: koordinasi waktu dan arus memberi selektivitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Jika hasil ukur di TD = 1 melenceng sekitar 7 kali lipat dari rumus baku IEEE, dapat dipastikan rele memakai normalisasi TD/7.</p>
   <ul>
-    <li>Tulis ulang soal definite time dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Baca bab rumus kurva pada buku manual rele spesifik yang terpasang.</li>
+    <li>Lakukan uji verifikasi cepat satu titik di M = 5 atau M = 10 sebelum menyerahkan rele untuk operasi.</li>
+    <li>Dokumentasikan setiap faktor skala non-baku di lembar setting agar tidak membingungkan tim pemeliharaan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: definite time pada sistem nyata diambil kasus yang memuat definite time, lalu definite time dikerjakan mengikuti pakem relai arus lebih membaca CT dan memerintah PMT trip sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Sebuah rele IEEE VI yang disetel TD = 1,0 ternyata trip pada 0,098 s di M = 10 alih-alih 0,689 s — perbandingan 0,689 / 0,098 ≈ 7 membuktikan adanya pembagi internal 7.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data definite time dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga definite time harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Bila rele memakai skala TD/7, berapa nilai TD yang harus dimasukkan untuk memperoleh waktu trip 0,689 s di M = 10 pada kurva IEEE VI?</li>
+    <li>Sebutkan prosedur singkat pencegahan kesalahan skala ini pada tahap komisioning.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: definite time pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait definite time") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas panduan navigasi menu perangkat lunak spesifik merek tertentu.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait definite time" sebagai bekal masuk; tanpa bekal itu, definite time kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: definite time pada sistem nyata untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada extremely Inverse (EI)". Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan studi kasus: definite time pada sistem nyata dengan pakem relai diferensial bekerja instan untuk gangguan internal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mengantarkan pembaca ke prosedur pengujian verifikasi menyeluruh di Bab 19. <strong>Sumber:</strong> IEEE Std C37.112-2018 (Moderately Inverse, Very Inverse, Extremely Inverse).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Parameter penentu dan sensitivitasnya pada extremely Inverse (EI)</h2></summary>
+<summary><h2>Bab 10: Karakteristik Reset Rele Arus Lebih pada Gangguan Intermiten dan Auto-Reclose</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse" (Bidang Kelistrikan, cabang Instalasi, Proteksi, dan Keselamatan Listrik, kelompok Sistem Proteksi dan Relai). Isi bab bergerak melalui pengertian extremely Inverse (EI) dan kedudukannya dalam bab ini; Mekanisme extremely Inverse (EI) langkah demi langkah; Batas keabsahan dan kegagalan model extremely Inverse (EI); Sejarah singkat pemahaman tentang extremely Inverse (EI). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada extremely Inverse (EI) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas perilaku pasca-gangguan OCR—reset instan, definite-time, dan inverse IEC/IEEE—menjelaskan bahaya ratcheting pada gangguan berkedip, interaksi dengan dead time auto-reclose, serta pedoman pemilihan reset pada rele digital.</p>
 
   <details>
-  <summary><h3>A. Pengertian extremely Inverse (EI) dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Tiga mode reset OCR: instan, definite-time, dan inverse (emulasi piringan)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan extremely Inverse (EI) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada extremely Inverse (EI). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok extremely Inverse (EI) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membedakan perilaku internal OCR setelah arus gangguan turun kembali di bawah batas pickup.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian extremely Inverse (EI) dalam parameter penentu dan sensitivitasnya pada extremely Inverse (EI)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: zona proteksi tumpang tindih tanpa daerah buta; dimensi hitung terkait: koordinasi waktu dan arus memberi selektivitas</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Reset instan (instantaneous reset): akumulator waktu langsung kembali ke nol begitu arus turun di bawah I_reset.</li>
+    <li>Reset waktu tetap (definite-time reset): penghitung waktu menahan nilai atau menunggu t_reset tetap sebelum nol.</li>
+    <li>Reset inverse (disk-emulation reset): akumulator meluruh secara bertahap meniru piringan induksi yang berputar balik.</li>
+    <li>Kesesuaian masing-masing mode dengan kondisi gangguan stabil versus gangguan berulang.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: extremely Inverse (EI) dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — recloser menutup kembali pada gangguan temporer 20 kV. Istilah penyusunnya — extremely Inverse (EI) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada extremely Inverse (EI). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>State akumulator termal/waktu R (0 ≤ R ≤ 1) bertambah selama I ≥ I_s hingga R = 1 (trip), dan meluruh menurut mode reset saat I &lt; I_reset.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada extremely Inverse (EI) bertumpu pada pakem kelompok ini: relai arus lebih membaca CT dan memerintah PMT trip. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Mode reset menentukan seberapa cepat rele melupakan kejadian arus lebih sebelumnya sehingga sangat berpengaruh pada gangguan busur dan siklus auto-reclose.</p>
   <ul>
-    <li>Tulis ulang soal extremely Inverse (EI) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Periksa apakah proteksi hilir menggunakan rele digital ber-reset instan atau rele elektromekanik ber-reset piringan.</li>
+    <li>Pada gangguan permanen tunggal, ketiga mode memberi waktu trip identik.</li>
+    <li>Pada urutan gangguan beruntun, hitung sisa nilai R sebelum pulsa gangguan berikutnya muncul.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada extremely Inverse (EI) diambil kasus yang memuat extremely Inverse (EI), lalu extremely Inverse (EI) dikerjakan mengikuti pakem relai jarak mengukur impedansi saluran ke titik gangguan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pada dua gangguan singkat berdurasi 0,30 s (waktu trip target 0,50 s) yang dipisahkan jeda sehat 0,20 s, rele reset instan mengulang dari 0 di gangguan kedua, sedangkan rele reset lambat dapat menjumlahkan memori dan salah trip.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data extremely Inverse (EI) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga extremely Inverse (EI) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Jelaskan secara fisis mengapa rele elektromekanik tidak mungkin memiliki reset instan.</li>
+    <li>Sebutkan satu skenario lapangan yang menuntut reset instan dan satu skenario yang membutuhkan reset inverse.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada extremely Inverse (EI). Ruang subbab berikutnya ("Mekanisme extremely Inverse (EI) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya membahas logika reset elemen 51; urutan logika auto-reclose (kode 79) tidak diuraikan penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, extremely Inverse (EI) meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada extremely Inverse (EI). Ke depan, hasilnya diteruskan ke "Mekanisme extremely Inverse (EI) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada extremely Inverse (EI) dengan pakem relai diferensial bekerja instan untuk gangguan internal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi dasar pemahaman koordinasi saat gangguan intermiten (Bab 10.C) dan auto-reclose (Bab 10.D). <strong>Sumber:</strong> IEEE Std C37.112-2018 (persamaan reset inverse); IEC 60255-151:2009 Clause 4.4.3.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme extremely Inverse (EI) langkah demi langkah</h3></summary>
+  <summary><h3>B. Persamaan reset inverse IEEE C37.112-2018</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan extremely Inverse (EI) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada extremely Inverse (EI). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil extremely Inverse (EI) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menguraikan model matematis peluruhan waktu reset pada kurva IEEE yang meniru gerak balik piringan induksi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme extremely Inverse (EI) langkah demi langkah dalam parameter penentu dan sensitivitasnya pada extremely Inverse (EI)</li>
-    <li>Kerangka: relai arus lebih membaca CT dan memerintah PMT trip; kerangka kerja terkait: relai jarak mengukur impedansi saluran ke titik gangguan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Bentuk persamaan waktu reset t_r(I) = TD × [t_r1 / (1 − M²)] untuk 0 ≤ M &lt; 1.</li>
+    <li>Pengaruh besar arus beban normal terhadap lambatnya proses reset (saat M mendekati 1 dari bawah).</li>
+    <li>Waktu reset tercepat terjadi ketika arus jatuh mendekati nol (M = 0).</li>
+    <li>Kesesuaian karakteristik reset inverse saat rele digital harus berkoordinasi dengan rele elektromekanik lama.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: extremely Inverse (EI) dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — koordinasi waktu dan arus memberi selektivitas. Istilah penyusunnya — extremely Inverse (EI) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada extremely Inverse (EI). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Dalam IEEE C37.112-2018, waktu kembali penuh dari R = 1 ke R = 0 pada arus I &lt; I_s dinyatakan oleh t_r(M) = TD × [t_r1 / (1 − M²)] dengan konstanta t_r1 spesifik tiap jenis kurva.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada extremely Inverse (EI) bertumpu pada pakem kelompok ini: relai diferensial bekerja instan untuk gangguan internal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Ketika M = 0 (saluran terputus mati), waktu reset bernilai minimum TD × t_r1; saat arus beban kembali ke 0,8 I_s (M = 0,8), penyebut menjadi 1 − 0,64 = 0,36 sehingga reset 2,78 kali lebih lambat.</p>
   <ul>
-    <li>Tulis ulang soal extremely Inverse (EI) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Catat nilai t_r1 dari standar IEEE C37.112 atau manual pabrikan (umumnya berkisar 4,85 s untuk MI, 21,6 s untuk VI, dan 29,1 s untuk EI).</li>
+    <li>Hitung rasio arus pasca-gangguan M = I_load / I_s.</li>
+    <li>Hitung waktu reset aktual untuk menilai apakah akumulator sempat kembali nol selama selang waktu mati (dead time).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada extremely Inverse (EI) diambil kasus yang memuat extremely Inverse (EI), lalu extremely Inverse (EI) dikerjakan mengikuti pakem zona proteksi tumpang tindih tanpa daerah buta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Untuk nilai acuan t_r1 = 21,6 s dan TD = 0,5, reset pada arus nol memakan 10,8 s; jika arus beban langsung pulih ke M = 0,7, waktu reset melambat menjadi 10,8 / (1 − 0,49) = 21,2 s.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data extremely Inverse (EI) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga extremely Inverse (EI) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung perbandingan waktu reset pada M = 0,5 terhadap M = 0 untuk kurva dengan konstanta t_r1 apa pun.</li>
+    <li>Mengapa rele yang hampir trip pada penyulang berbeban berat sangat rentan gagal reset sempurna?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada extremely Inverse (EI) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian extremely Inverse (EI) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model extremely Inverse (EI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas detail rangkaian damper magnetik pada piringan elektromekanik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian extremely Inverse (EI) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, extremely Inverse (EI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model extremely Inverse (EI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada extremely Inverse (EI) dengan pakem relai jarak mengukur impedansi saluran ke titik gangguan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada extremely Inverse (EI), kekeliruan khas pembaca adalah tertukar antara extremely Inverse (EI) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Digunakan untuk menganalisis bahaya ratcheting pada Bab 10.C. <strong>Sumber:</strong> IEEE Std C37.112-2018 (persamaan reset inverse); IEC 60255-151:2009 Clause 4.4.3.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model extremely Inverse (EI)</h3></summary>
+  <summary><h3>C. Fenomena ratcheting pada gangguan intermiten (pecking fault)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan extremely Inverse (EI) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada extremely Inverse (EI). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai extremely Inverse (EI) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan mekanisme salah trip akibat penumpukan sisa memori akumulator ketika terjadi rentetan gangguan busur berulang singkat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada extremely Inverse (EI)</li>
-    <li>Pokok kegagalan model extremely Inverse (EI) pada subbab ini</li>
-    <li>Kerangka: relai arus lebih membaca CT dan memerintah PMT trip; dimensi hitung terkait: koordinasi waktu dan arus memberi selektivitas</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Arti gangguan intermiten/berkedip (misal ranting pohon menyentuh saluran udara berulang kali).</li>
+    <li>Mekanisme akumulasi bertahap (ratcheting): naik cepat saat arus lebih, turun lambat saat jeda normal.</li>
+    <li>Kondisi kritis ketika rele hulu ber-reset lambat (piringan/inverse) sementara rele hilir ber-reset instan.</li>
+    <li>Cara mengatasi ratcheting: menyamakan mode reset atau memakai waktu reset pendek terkontrol.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti extremely Inverse (EI) sebagaimana dirumuskan pakem kelompok Sistem Proteksi dan Relai: relai arus lebih membaca CT dan memerintah PMT trip. Pembaca dikenalkan pada kosakata pokoknya — extremely Inverse (EI) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada extremely Inverse (EI), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Ratcheting terjadi apabila kenaikan fraksi waktu trip per siklus gangguan ΔR_on melebihi peluruhan selama jeda sehat ΔR_off.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur extremely Inverse (EI) diringkas oleh pakem kelompok berikut: recloser menutup kembali pada gangguan temporer 20 kV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Jika net ΔR = ΔR_on − ΔR_off &gt; 0 pada setiap siklus gangguan intermiten, rele akhirnya akan trip meski setiap pulsa gangguan berdurasi jauh lebih pendek dari waktu trip nominal.</p>
   <ul>
-    <li>Berangkat dari definisi extremely Inverse (EI) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Bandingkan durasi pulsa gangguan t_on terhadap waktu trip rele t_op untuk memperoleh ΔR_on = t_on / t_op.</li>
+    <li>Bandingkan durasi jeda sehat t_off terhadap waktu reset t_r untuk memperoleh ΔR_off = t_off / t_r.</li>
+    <li>Bila ΔR_on &gt; ΔR_off, evaluasi kemungkinan mengganti mode reset ke instan atau definite-time pendek.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus extremely Inverse (EI) dari awal sampai akhir: rumusan soal, penerapan pakem relai jarak mengukur impedansi saluran ke titik gangguan pada extremely Inverse (EI), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Jika setiap kedipan berlangsung 0,20 s (t_op = 1,0 s → naik 20%) dan jeda normal 0,50 s (t_r = 5,0 s → turun 10%), setiap kedipan menambah 10% akumulator; pada kedipan ke-9 rele sudah mencapai ≥ 100% dan salah trip.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data extremely Inverse (EI) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang extremely Inverse (EI) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung pada contoh di atas berapa nilai t_r maksimum agar rele tidak mengalami ratcheting.</li>
+    <li>Mengapa proteksi penyulang kabel bawah tanah dengan gangguan busur berkedip lebih peka terhadap pemilihan reset?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada extremely Inverse (EI) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme extremely Inverse (EI) langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang extremely Inverse (EI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas algoritma deteksi gangguan impedansi tinggi berbasis harmonisa.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme extremely Inverse (EI) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, extremely Inverse (EI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang extremely Inverse (EI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem koordinasi waktu dan arus memberi selektivitas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil extremely Inverse (EI) sebagai bahan mentahnya.</p>
+  <p>Membantu pemilihan parameter reset pada lembar setting Bab 2.E dan aplikasi penyulang Bab 15.C. <strong>Sumber:</strong> IEEE Std C37.112-2018 (persamaan reset inverse); IEC 60255-151:2009 Clause 4.4.3.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang extremely Inverse (EI)</h3></summary>
+  <summary><h3>D. Interaksi waktu reset dengan siklus Auto-Reclose (AR) tegangan menengah</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan extremely Inverse (EI) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada extremely Inverse (EI). Pada akhir subbab, pembaca sanggup membedakan extremely Inverse (EI) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada extremely Inverse (EI).</p>
+  <p>Menguraikan keselarasan antara waktu mati (dead time) recloser atau PMT dengan mode reset OCR hulu agar tidak terjadi trip serentak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang extremely Inverse (EI) dalam parameter penentu dan sensitivitasnya pada extremely Inverse (EI)</li>
-    <li>Kerangka: koordinasi waktu dan arus memberi selektivitas; dimensi hitung terkait: zona proteksi tumpang tindih tanpa daerah buta</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Urutan kerja auto-reclose pada gangguan temporer (trip → dead time → reclose).</li>
+    <li>Masalah yang muncul bila rele hulu belum reset penuh saat PMT hilir kembali menutup ke gangguan permanen.</li>
+    <li>Perhitungan waktu reset minimum agar margin selektivitas Δt tetap utuh pada upaya penutupan ulang kedua.</li>
+    <li>Keuntungan reset instan atau reset definite-time singkat (0,1–0,5 s) pada rele penyulang modern.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti extremely Inverse (EI) sebagaimana dirumuskan pakem kelompok Sistem Proteksi dan Relai: relai jarak mengukur impedansi saluran ke titik gangguan. Unsur istilah yang menyusunnya (extremely Inverse (EI)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada extremely Inverse (EI) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Sisa memori saat reclose R_rem = max(0, R_trip1 − t_dead / t_r) memperpendek waktu kerja efektif pada gangguan kedua menjadi t_op2 = (1 − R_rem) × t_op1.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur extremely Inverse (EI) diringkas oleh pakem kelompok berikut: koordinasi waktu dan arus memberi selektivitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Pada rele hulu yang sempat bergerak 60% menuju trip selama gangguan pertama, dead time yang terlalu singkat membuat rele hulu trip lebih dulu saat gangguan tetap ada di penutupan ulang.</p>
   <ul>
-    <li>Berangkat dari definisi extremely Inverse (EI) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Catat waktu mati (dead time) pertama dari skema auto-reclose penyulang (umumnya 0,3–1,0 s untuk cepat, 10–30 s untuk lambat).</li>
+    <li>Hitung berapa besar R yang dicapai rele hulu saat proteksi hilir memutus gangguan pertama.</li>
+    <li>Pastikan mode reset rele hulu memulihkan R ke nol atau ke tingkat aman sebelum dead time berakhir.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus extremely Inverse (EI) dari awal sampai akhir: rumusan soal, penerapan pakem relai diferensial bekerja instan untuk gangguan internal pada extremely Inverse (EI), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Rele hulu ber-waktu trip 0,80 s mencapai R = 0,40 / 0,80 = 0,50 saat hilir memutus di 0,40 s. Dengan reset instan, penutupan ulang kedua mengulang penuh 0,80 s; dengan reset inverse 5,0 s dan dead time 0,50 s, sisa R = 0,40 sehingga hulu trip hanya dalam 0,48 s.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data extremely Inverse (EI) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang extremely Inverse (EI) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung sisa margin selektivitas pada contoh di atas bila proteksi hilir masih butuh 0,40 s pada percobaan kedua.</li>
+    <li>Kapan reset inverse justru dipertahankan pada penyulang yang memakai auto-reclose?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada extremely Inverse (EI) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model extremely Inverse (EI)") dan subbab berikutnya ("Sintesis sementara mengenai extremely Inverse (EI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan tidak memasuki konfigurasi timer dan lockout siklus kode 79 secara mendetail.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model extremely Inverse (EI)" sebagai bekal masuk; tanpa bekal itu, extremely Inverse (EI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai extremely Inverse (EI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem recloser menutup kembali pada gangguan temporer 20 kV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil extremely Inverse (EI) sebagai bahan mentahnya.</p>
+  <p>Berhubungan langsung dengan studi koordinasi penyulang ber-recloser pada Bab 15.C. <strong>Sumber:</strong> IEEE Std C37.112-2018 (persamaan reset inverse); IEC 60255-151:2009 Clause 4.4.3.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai extremely Inverse (EI)</h3></summary>
+  <summary><h3>E. Reset definite-time dan rekomendasi praktik pengaturan reset pada rele digital</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan extremely Inverse (EI) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada extremely Inverse (EI). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai extremely Inverse (EI) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyusun pedoman ringkas pemilihan mode reset pada berbagai instalasi agar konsisten dan aman.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai extremely Inverse (EI) dalam parameter penentu dan sensitivitasnya pada extremely Inverse (EI)</li>
-    <li>Kerangka: relai diferensial bekerja instan untuk gangguan internal; dimensi hitung terkait: relai jarak mengukur impedansi saluran ke titik gangguan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Keunggulan reset definite-time pendek (misal 0,10–0,50 s) sebagai titik tengah antara instan dan inverse.</li>
+    <li>Kewaspadaan saat menerapkan reset instan di dekat proteksi elektromekanik lama.</li>
+    <li>Pengaturan standar untuk penyulang kabel bawah tanah versus saluran udara (SUTM).</li>
+    <li>Pengecekan hasil reset saat uji fungsi injeksi arus sekunder.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti extremely Inverse (EI) sebagaimana dirumuskan pakem kelompok Sistem Proteksi dan Relai: koordinasi waktu dan arus memberi selektivitas. Istilah penyusunnya — extremely Inverse (EI) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada extremely Inverse (EI). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Reset definite-time menjaga akumulator tidak langsung nol selama durasi t_reset, tetapi pasti mereset tuntas setelah t_reset tercapai tanpa tergantung sisa arus di bawah pickup.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur extremely Inverse (EI) diringkas oleh pakem kelompok berikut: relai jarak mengukur impedansi saluran ke titik gangguan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Pada jaringan yang seluruhnya memakai rele numerik tanpa gangguan berkoordinasi dengan disk mekanis, reset instan atau definite-time singkat (≤ 0,1 s) meminimalkan risiko salah trip.</p>
   <ul>
-    <li>Berangkat dari definisi extremely Inverse (EI) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Periksa jenis semua rele seri di satu penyulang (numerik seluruhnya atau campuran elektromekanik).</li>
+    <li>Pilih reset instan untuk jaringan numerik penuh; pilih emulasi reset inverse bila berada di hulu rele elektromekanik yang memerlukan koordinasi ketat.</li>
+    <li>Catat pilihan mode dan waktu reset pada lembar setting resmi gardu.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus extremely Inverse (EI) dari awal sampai akhir: rumusan soal, penerapan pakem relai diferensial bekerja instan untuk gangguan internal pada extremely Inverse (EI), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Satu penyulang baru ber-rele numerik penuh disetel reset instan (t_r = 0,0 s) sehingga waktu recovery sesudah gangguan temporer tidak menimbulkan akumulasi semu pada arus beban tinggi.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data extremely Inverse (EI) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang extremely Inverse (EI) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Bandingkan perilaku rele ber-reset instan vs reset definite-time 1,0 s ketika terjadi dua lonjakan starting motor berjarak 0,5 s.</li>
+    <li>Sebutkan item uji yang perlu ditambahkan bila rele disetel menggunakan emulasi reset inverse.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada extremely Inverse (EI) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang extremely Inverse (EI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas pengujian khusus karakteristik reset otomatis pabrikan perangkat uji.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang extremely Inverse (EI)" sebagai bekal masuk; tanpa bekal itu, extremely Inverse (EI) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada extremely Inverse (EI) untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada karakteristik IEC 60255: Standard Inverse (SI)". Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem relai arus lebih membaca CT dan memerintah PMT trip; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil extremely Inverse (EI) sebagai bahan mentahnya.</p>
+  <p>Menutup paruh teori kurva (Bab 4–10) dan mengantarkan ke perancangan setting nyata pada Bab 11. <strong>Sumber:</strong> IEEE Std C37.112-2018 (persamaan reset inverse); IEC 60255-151:2009 Clause 4.4.3.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Besaran dan hubungan kunci pada karakteristik IEC 60255: Standard Inverse (SI)</h2></summary>
+<summary><h2>Bab 11: Penentuan Setting Pickup (I_s, PSM) untuk Arus Beban, Overload, dan Cold Load Pickup</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse" (Bidang Kelistrikan, cabang Instalasi, Proteksi, dan Keselamatan Listrik, kelompok Sistem Proteksi dan Relai). Isi bab bergerak melalui pengertian karakteristik IEC 60255: Standard Inverse (SI) dan kedudukannya dalam bab ini; Mekanisme karakteristik IEC 60255: Standard Inverse (SI) langkah demi langkah; Bukti, data, dan contoh pendukung karakteristik IEC 60255: Standard Inverse (SI); Penerapan karakteristik IEC 60255: Standard Inverse (SI) pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada karakteristik IEC 60255: Standard Inverse (SI) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyusun metodologi penentuan ambang arus mulai kerja (pickup) dari beban puncak, rasio drop-off, KHA konduktor, sensitivitas gangguan minimum, lonjakan cold load pickup, serta pembulatan langkah setting.</p>
 
   <details>
-  <summary><h3>A. Pengertian karakteristik IEC 60255: Standard Inverse (SI) dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Penentuan arus pickup (I_s) dari arus beban maksimum dan rasio drop-off</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karakteristik IEC 60255: Standard Inverse (SI) secara tepat dalam rangkaian besaran dan hubungan kunci pada karakteristik IEC 60255: Standard Inverse (SI). Pada akhir subbab, pembaca sanggup membedakan karakteristik IEC 60255: Standard Inverse (SI) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada karakteristik IEC 60255: Standard Inverse (SI).</p>
+  <p>Menetapkan prosedur baku menghitung batas minimum setting pickup agar rele tidak pernah trip saat beban puncak maupun gagal kembali normal sesudahnya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian karakteristik IEC 60255: Standard Inverse (SI) dalam besaran dan hubungan kunci pada karakteristik IEC 60255: Standard Inverse (SI)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: zona proteksi tumpang tindih tanpa daerah buta; dimensi hitung terkait: relai diferensial bekerja instan untuk gangguan internal</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pembedaan arus beban puncak normal I_L,max terhadap arus darurat singkat (emergency overload).</li>
+    <li>Penggunaan faktor keamanan beban K_L (umumnya 1,10–1,25) dan pembagi rasio drop-off k_r.</li>
+    <li>Perhitungan batas atas pickup agar tetap sensitif menangkap gangguan minimum di ujung zona.</li>
+    <li>Konversi nilai akhir I_s ke basis primer, sekunder, serta kelipatan arus nominal CT.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti karakteristik IEC 60255: Standard Inverse (SI) sebagaimana dirumuskan pakem kelompok Sistem Proteksi dan Relai: zona proteksi tumpang tindih tanpa daerah buta. Unsur istilah yang menyusunnya (karakteristik IEC 60255: Standard Inverse (SI)) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada karakteristik IEC 60255: Standard Inverse (SI) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Batas bawah pickup memenuhi I_s,min = (K_L × I_L,max) / k_r. Batas atas sensitivitas memenuhi I_s,max = I_f,min / K_s dengan K_s ≥ 1,2–1,5.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur karakteristik IEC 60255: Standard Inverse (SI) diringkas oleh pakem kelompok berikut: relai arus lebih membaca CT dan memerintah PMT trip. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Setting pickup hanya sah apabila jendela aman I_s,min ≤ I_s ≤ I_s,max benar-benar terbuka dan tidak kosong.</p>
   <ul>
-    <li>Berangkat dari definisi karakteristik IEC 60255: Standard Inverse (SI) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Kumpulkan data arus beban puncak tahunan beserta kemungkinan manuver pengalihan beban antar-penyulang.</li>
+    <li>Hitung I_s,min menggunakan K_L dan k_r sesuai spesifikasi rele.</li>
+    <li>Hitung I_s,max dari arus gangguan minimum dua fasa di ujung penyulang.</li>
+    <li>Pilih nilai I_s yang mudah dibaca di dalam jendela tersebut, lalu konversikan ke ampere sekunder.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus karakteristik IEC 60255: Standard Inverse (SI) dari awal sampai akhir: rumusan soal, penerapan pakem koordinasi waktu dan arus memberi selektivitas pada karakteristik IEC 60255: Standard Inverse (SI), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Bila I_L,max = 240 A, K_L = 1,20, dan k_r = 0,95, maka I_s,min = 288 / 0,95 = 303,2 A. Dengan I_f,min = 1200 A dan K_s = 1,5, batas atas I_s,max = 800 A. Nilai praktis dipilih I_s = 320 A (4,0 A sec pada CT 400/5 A).</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data karakteristik IEC 60255: Standard Inverse (SI) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang karakteristik IEC 60255: Standard Inverse (SI) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Tentukan jendela pickup aman bila I_L,max = 350 A, K_L = 1,15, k_r = 0,95, dan I_f,min = 1000 A (K_s = 1,5).</li>
+    <li>Tindakan apa yang harus diambil apabila I_s,min ternyata lebih besar dari I_s,max?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada karakteristik IEC 60255: Standard Inverse (SI) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme karakteristik IEC 60255: Standard Inverse (SI) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas penentuan pickup proteksi diferensial maupun impedansi saluran.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, karakteristik IEC 60255: Standard Inverse (SI) meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada karakteristik IEC 60255: Standard Inverse (SI). Ke depan, hasilnya diteruskan ke "Mekanisme karakteristik IEC 60255: Standard Inverse (SI) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem relai jarak mengukur impedansi saluran ke titik gangguan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil karakteristik IEC 60255: Standard Inverse (SI) sebagai bahan mentahnya.</p>
+  <p>Menjadi titik awal penentuan TMS pada Bab 12.A dan studi kasus penyulang di Bab 15.A. <strong>Sumber:</strong> IEC 60255-151:2009; IEC 60287-1-1:2023 (acuan KHA); IEC 60909-0:2016.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme karakteristik IEC 60255: Standard Inverse (SI) langkah demi langkah</h3></summary>
+  <summary><h3>B. Batas pickup terhadap kemampuan hantar arus kontinu konduktor (KHA)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karakteristik IEC 60255: Standard Inverse (SI) secara tepat dalam rangkaian besaran dan hubungan kunci pada karakteristik IEC 60255: Standard Inverse (SI). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok karakteristik IEC 60255: Standard Inverse (SI) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memastikan setting pickup OCR selaras dengan batas arus kontinu kabel atau saluran udara agar tidak terjadi panas berlebih kronis.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme karakteristik IEC 60255: Standard Inverse (SI) langkah demi langkah dalam besaran dan hubungan kunci pada karakteristik IEC 60255: Standard Inverse (SI)</li>
-    <li>Kerangka: recloser menutup kembali pada gangguan temporer 20 kV; dimensi hitung terkait: zona proteksi tumpang tindih tanpa daerah buta</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Hubungan antara arus beban maksimum I_L,max dan kapasitas hantar arus KHA (I_z) kabel.</li>
+    <li>Koreksi KHA terhadap suhu lingkungan, susunan kabel, dan resistivitas termal tanah.</li>
+    <li>Alasan OCR umumnya tidak dimaksudkan menggantikan fungsi termal penuh pada kabel distribusi.</li>
+    <li>Pengaturan alarm beban lebih terpisah (misal 90%–100% KHA) sebelum mencapai pickup trip.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: karakteristik IEC 60255: Standard Inverse (SI) dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — koordinasi waktu dan arus memberi selektivitas. Pembaca dikenalkan pada kosakata pokoknya — karakteristik IEC 60255: Standard Inverse (SI) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada karakteristik IEC 60255: Standard Inverse (SI), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Syarat proteksi beban lebih sederhana mensyaratkan I_pickup ≤ 1,25 × I_z bila OCR juga diandalkan menahan pemanasan lambat kabel.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada karakteristik IEC 60255: Standard Inverse (SI) bertumpu pada pakem kelompok ini: relai arus lebih membaca CT dan memerintah PMT trip. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Pada kabel yang dioperasikan dekat KHA, celah antara I_z dan batas atas trip menjadi sempit sehingga pengamatan suhu atau alarm beban sangat membantu.</p>
   <ul>
-    <li>Tulis ulang soal karakteristik IEC 60255: Standard Inverse (SI) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Ambil data KHA kabel terpasang dari spesifikasi pabrikan setelah faktor koreksi lingkungan.</li>
+    <li>Bandingkan nilai I_s yang dihitung dari arus beban puncak terhadap I_z.</li>
+    <li>Jika I_s melebihi 1,25 I_z akibat arus gangguan atau manuver, tambahkan fungsi alarm arus lebih atau evaluasi penggantian penampang.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada karakteristik IEC 60255: Standard Inverse (SI) diambil kasus yang memuat karakteristik IEC 60255: Standard Inverse (SI), lalu karakteristik IEC 60255: Standard Inverse (SI) dikerjakan mengikuti pakem zona proteksi tumpang tindih tanpa daerah buta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Kabel XLPE 3×150 mm² dengan KHA terkoreksi 310 A jika disetel I_s = 360 A masih berada pada 1,16 × KHA (aman), tetapi bila dinaikkan menjadi 450 A (1,45 × KHA) tidak lagi menjaga kabel dari beban lebih berkelanjutan.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data karakteristik IEC 60255: Standard Inverse (SI) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga karakteristik IEC 60255: Standard Inverse (SI) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung rasio I_s / I_z bila kabel memiliki KHA 260 A dan pickup OCR disetel 300 A.</li>
+    <li>Mengapa pemakaian kurva EI pada I_s = 1,15 × I_z memberi waktu tunda sangat lama saat beban 1,3 × I_z?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada karakteristik IEC 60255: Standard Inverse (SI). Ruang subbab sebelumnya ("Pengertian karakteristik IEC 60255: Standard Inverse (SI) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung karakteristik IEC 60255: Standard Inverse (SI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menguraikan perhitungan derating KHA tanah dan pemasangan multi-sirkuit sesuai IEC 60287 secara terperinci.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian karakteristik IEC 60255: Standard Inverse (SI) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, karakteristik IEC 60255: Standard Inverse (SI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung karakteristik IEC 60255: Standard Inverse (SI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada karakteristik IEC 60255: Standard Inverse (SI) dengan pakem relai jarak mengukur impedansi saluran ke titik gangguan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada karakteristik IEC 60255: Standard Inverse (SI), kekeliruan khas pembaca adalah tertukar antara karakteristik IEC 60255: Standard Inverse (SI) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menghubungkan batas beban kontinu (Bab 11.B) ke ketahanan hubung singkat adiabatik (Bab 12.B). <strong>Sumber:</strong> IEC 60255-151:2009; IEC 60287-1-1:2023 (acuan KHA); IEC 60909-0:2016.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung karakteristik IEC 60255: Standard Inverse (SI)</h3></summary>
+  <summary><h3>C. Batas bawah pickup untuk menjamin sensitivitas gangguan ujung saluran</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karakteristik IEC 60255: Standard Inverse (SI) secara tepat dalam rangkaian besaran dan hubungan kunci pada karakteristik IEC 60255: Standard Inverse (SI). Pada akhir subbab, pembaca sanggup membedakan karakteristik IEC 60255: Standard Inverse (SI) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada karakteristik IEC 60255: Standard Inverse (SI).</p>
+  <p>Memeriksa kemampuan OCR menangkap arus gangguan terendah (terutama fasa-ke-fasa atau impedansi sedang) di titik terjauh zona lindung.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam besaran dan hubungan kunci pada karakteristik IEC 60255: Standard Inverse (SI)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung karakteristik IEC 60255: Standard Inverse (SI) pada subbab ini</li>
-    <li>Kerangka: relai jarak mengukur impedansi saluran ke titik gangguan; kerangka kerja terkait: koordinasi waktu dan arus memberi selektivitas</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Penggunaan I_f2φ minimum pada kondisi pembangkitan terendah (minimum fault level).</li>
+    <li>Perhitungan faktor kepekaan K_s = I_f,min / I_s untuk zona utama (≥ 1,5) dan zona cadangan (≥ 1,2).</li>
+    <li>Pengaruh panjang penyulang dan ukuran penampang konduktor terhadap anjloknya I_f,min.</li>
+    <li>Pertimbangan penggunaan voltage-controlled overcurrent (51V) atau rele jarak bila K_s terlalu kecil.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti karakteristik IEC 60255: Standard Inverse (SI) sebagaimana dirumuskan pakem kelompok Sistem Proteksi dan Relai: relai arus lebih membaca CT dan memerintah PMT trip. Unsur istilah yang menyusunnya (karakteristik IEC 60255: Standard Inverse (SI)) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada karakteristik IEC 60255: Standard Inverse (SI) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Faktor sensitivitas K_s = I_f,min / I_s, dengan I_f,min dihitung pada konfigurasi sumber paling lemah (jumlah trafo/generator minimum).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur karakteristik IEC 60255: Standard Inverse (SI) diringkas oleh pakem kelompok berikut: recloser menutup kembali pada gangguan temporer 20 kV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Menyetel pickup terlalu tinggi hanya demi bebas dari beban puncak berisiko menciptakan titik buta di ujung penyulang terpanjang.</p>
   <ul>
-    <li>Berangkat dari definisi karakteristik IEC 60255: Standard Inverse (SI) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Ambil nilai arus hubung singkat minimum dua fasa di ujung penyulang saat beban ringan/sistem lemah.</li>
+    <li>Hitung rasio K_s terhadap I_s yang diusulkan.</li>
+    <li>Jika K_s &lt; 1,2, turunkan I_s bila masih di atas beban puncak atau tambahkan perangkat pengaman antara seperti recloser.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus karakteristik IEC 60255: Standard Inverse (SI) dari awal sampai akhir: rumusan soal, penerapan pakem relai diferensial bekerja instan untuk gangguan internal pada karakteristik IEC 60255: Standard Inverse (SI), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Penyulang ujung berarus gangguan I_f3φ,min = 620 A memiliki I_f2φ,min = 0,866 × 620 = 537 A. Pada pickup I_s = 400 A, nilai K_s = 1,34 — cukup sebagai cadangan namun mepet untuk proteksi utama yang menuntut ≥ 1,5.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data karakteristik IEC 60255: Standard Inverse (SI) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang karakteristik IEC 60255: Standard Inverse (SI) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Berapa nilai pickup maksimum agar contoh di atas memenuhi K_s = 1,5 pada gangguan dua fasa?</li>
+    <li>Mengapa evaluasi sensitivitas selalu dilakukan pada gangguan dua fasa, bukan tiga fasa?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada karakteristik IEC 60255: Standard Inverse (SI) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme karakteristik IEC 60255: Standard Inverse (SI) langkah demi langkah") dan subbab berikutnya ("Penerapan karakteristik IEC 60255: Standard Inverse (SI) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas perhitungan impedansi jaringan urutan positif-negatif-nol secara lengkap sesuai IEC 60909-0.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme karakteristik IEC 60255: Standard Inverse (SI) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, karakteristik IEC 60255: Standard Inverse (SI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan karakteristik IEC 60255: Standard Inverse (SI) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem zona proteksi tumpang tindih tanpa daerah buta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil karakteristik IEC 60255: Standard Inverse (SI) sebagai bahan mentahnya.</p>
+  <p>Melengkapi penentuan jendela pickup pada Bab 11.A dan strategi segmentasi penyulang Bab 15.D. <strong>Sumber:</strong> IEC 60255-151:2009; IEC 60287-1-1:2023 (acuan KHA); IEC 60909-0:2016.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Penerapan karakteristik IEC 60255: Standard Inverse (SI) pada kasus nyata</h3></summary>
+  <summary><h3>D. Cold Load Pickup (CLPU): lonjakan beban pasca-pemadaman dan cara menanganinya</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karakteristik IEC 60255: Standard Inverse (SI) secara tepat dalam rangkaian besaran dan hubungan kunci pada karakteristik IEC 60255: Standard Inverse (SI). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok karakteristik IEC 60255: Standard Inverse (SI) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menganalisis lonjakan arus saat penyulang dihidupkan kembali setelah padam lama serta strategi mencegah trip palsu OCR.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan karakteristik IEC 60255: Standard Inverse (SI) pada kasus nyata dalam besaran dan hubungan kunci pada karakteristik IEC 60255: Standard Inverse (SI)</li>
-    <li>Kerangka: koordinasi waktu dan arus memberi selektivitas; dimensi hitung terkait: relai diferensial bekerja instan untuk gangguan internal</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Penyebab fisik CLPU: hilangnya faktor keragaman (diversity factor) pendingin ruangan, pemanas, pompa, dan kompresor.</li>
+    <li>Profil umum CLPU: lonjakan 2–4 × beban normal yang meluruh selama beberapa detik hingga puluhan menit.</li>
+    <li>Pilihan penanganan: memilih kurva EI, menaikkan pickup sementara (fitur CLPU timer), atau menunda elemen 50.</li>
+    <li>Perbedaan profil CLPU pada jaringan perumahan dibanding jaringan industri bermotor.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: karakteristik IEC 60255: Standard Inverse (SI) dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — relai jarak mengukur impedansi saluran ke titik gangguan. Pembaca dikenalkan pada kosakata pokoknya — karakteristik IEC 60255: Standard Inverse (SI) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada karakteristik IEC 60255: Standard Inverse (SI), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Faktor cold load K_clpu adalah perbandingan arus puncak penyalaan ulang sesaat setelah padam lama terhadap arus beban tunak sebelum padam.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada karakteristik IEC 60255: Standard Inverse (SI) bertumpu pada pakem kelompok ini: recloser menutup kembali pada gangguan temporer 20 kV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Menaikkan pickup permanen hanya demi menahan CLPU akan merusak sensitivitas gangguan ujung sepanjang waktu operasi normal.</p>
   <ul>
-    <li>Tulis ulang soal karakteristik IEC 60255: Standard Inverse (SI) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Ukur atau estimasi profil lonjakan dan lama peluruhan CLPU dari rekaman SCADA historis penyulang.</li>
+    <li>Uji apakah kurva IDMT yang dipilih (terutama EI) mampu melewati titik (I_clpu, t_clpu) tanpa trip.</li>
+    <li>Jika tidak cukup, aktifkan logika pengali pickup sementara (CLPU blocking/raise) selama durasi peluruhan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada karakteristik IEC 60255: Standard Inverse (SI) diambil kasus yang memuat karakteristik IEC 60255: Standard Inverse (SI), lalu karakteristik IEC 60255: Standard Inverse (SI) dikerjakan mengikuti pakem koordinasi waktu dan arus memberi selektivitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Penyulang berbeban normal 200 A mengalami CLPU 2,5 × (500 A) selama 15 detik. Dengan pickup 300 A (M = 1,67), kurva SI TMS = 0,20 trip terlalu cepat pada 2,42 s, sedangkan EI TMS = 0,74 bertahan hingga ~29,3 s.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data karakteristik IEC 60255: Standard Inverse (SI) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga karakteristik IEC 60255: Standard Inverse (SI) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung waktu bertahan kurva IEC VI TMS = 0,40 pada kondisi CLPU 500 A (M = 1,67) di atas.</li>
+    <li>Jelaskan mengapa fitur pengali pickup sementara lebih aman dibanding menaikkan I_s permanen.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada karakteristik IEC 60255: Standard Inverse (SI). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung karakteristik IEC 60255: Standard Inverse (SI)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang karakteristik IEC 60255: Standard Inverse (SI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pengaturan otomatis restorasi beban pada sistem DMS/SCADA.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung karakteristik IEC 60255: Standard Inverse (SI)" sebagai bekal masuk; tanpa bekal itu, karakteristik IEC 60255: Standard Inverse (SI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang karakteristik IEC 60255: Standard Inverse (SI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada karakteristik IEC 60255: Standard Inverse (SI) dengan pakem relai diferensial bekerja instan untuk gangguan internal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada karakteristik IEC 60255: Standard Inverse (SI), kekeliruan khas pembaca adalah tertukar antara karakteristik IEC 60255: Standard Inverse (SI) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Memperkuat alasan pemilihan kurva EI pada Bab 7.E dan aplikasi penyulang Bab 15.A. <strong>Sumber:</strong> IEC 60255-151:2009; IEC 60287-1-1:2023 (acuan KHA); IEC 60909-0:2016.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang karakteristik IEC 60255: Standard Inverse (SI)</h3></summary>
+  <summary><h3>E. Toleransi setting pickup pada rele elektromekanik versus rele numerik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karakteristik IEC 60255: Standard Inverse (SI) secara tepat dalam rangkaian besaran dan hubungan kunci pada karakteristik IEC 60255: Standard Inverse (SI). Pada akhir subbab, pembaca sanggup membedakan karakteristik IEC 60255: Standard Inverse (SI) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada karakteristik IEC 60255: Standard Inverse (SI).</p>
+  <p>Menjelaskan dampak resolusi langkah pengaturan (tap setting) terhadap ketepatan pencapaian nilai pickup ideal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang karakteristik IEC 60255: Standard Inverse (SI) dalam besaran dan hubungan kunci pada karakteristik IEC 60255: Standard Inverse (SI)</li>
-    <li>Kerangka: relai arus lebih membaca CT dan memerintah PMT trip; dimensi hitung terkait: recloser menutup kembali pada gangguan temporer 20 kV</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Langkah diskret besar pada plug bridge elektromekanik (misal 50%, 75%, 100%, 125%, 150%, 200% I_n).</li>
+    <li>Resolusi sangat halus pada rele numerik modern (umumnya langkah 0,01 × I_n atau 0,01 A).</li>
+    <li>Aturan pembulatan nilai pickup ideal ke tap terdekat tanpa melanggar batas beban atau sensitivitas.</li>
+    <li>Dampak pembulatan tap terhadap pergeseran nilai M dan waktu operasi seluruh kurva.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: karakteristik IEC 60255: Standard Inverse (SI) dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — zona proteksi tumpang tindih tanpa daerah buta. Pembaca dikenalkan pada kosakata pokoknya — karakteristik IEC 60255: Standard Inverse (SI) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada karakteristik IEC 60255: Standard Inverse (SI), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Galat kuantisasi pickup ε_q = |I_s,set − I_s,calc| / I_s,calc × 100%.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada karakteristik IEC 60255: Standard Inverse (SI) bertumpu pada pakem kelompok ini: relai arus lebih membaca CT dan memerintah PMT trip. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Setiap perubahan nilai pickup ikut menggeser nilai M untuk semua arus gangguan, sehingga TMS wajib dihitung ulang berdasarkan I_s,set yang benar-benar dipasang.</p>
   <ul>
-    <li>Tulis ulang soal karakteristik IEC 60255: Standard Inverse (SI) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Hitung nilai pickup ideal terlebih dahulu.</li>
+    <li>Pilih nilai tap diskret terdekat yang tersedia pada perangkat keras rele.</li>
+    <li>Gunakan nilai I_s,set terpilih (bukan nilai sebelum pembulatan) pada seluruh perhitungan TMS berikutnya.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada karakteristik IEC 60255: Standard Inverse (SI) diambil kasus yang memuat karakteristik IEC 60255: Standard Inverse (SI), lalu karakteristik IEC 60255: Standard Inverse (SI) dikerjakan mengikuti pakem koordinasi waktu dan arus memberi selektivitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Hasil hitung ideal I_s = 1,08 × I_n. Pada rele numerik bisa langsung disetel 1,08 × I_n, sedangkan pada rele elektromekanik bertap 100% dan 125% terpaksa memilih 1,25 × I_n (naik 15,7%), sehingga M di seluruh rentang gangguan turun.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data karakteristik IEC 60255: Standard Inverse (SI) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga karakteristik IEC 60255: Standard Inverse (SI) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Jika CT 400/5 A dan pickup ideal 432 A, hitung nilai M untuk gangguan 2400 A pada rele numerik (1,08 I_n) vs rele bertap 1,25 I_n.</li>
+    <li>Mengapa setelah membulatkan pickup, insinyur wajib mengulang pengecekan rasio sensitivitas K_s?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada karakteristik IEC 60255: Standard Inverse (SI) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan karakteristik IEC 60255: Standard Inverse (SI) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas teknik penggantian jembatan plug elektromekanik bertegangan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan karakteristik IEC 60255: Standard Inverse (SI) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, karakteristik IEC 60255: Standard Inverse (SI) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada karakteristik IEC 60255: Standard Inverse (SI) untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang very Inverse (VI)". Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada karakteristik IEC 60255: Standard Inverse (SI) dengan pakem recloser menutup kembali pada gangguan temporer 20 kV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi prasyarat sebelum menghitung TMS dan TD secara tuntas di Bab 12. <strong>Sumber:</strong> IEC 60255-151:2009; IEC 60287-1-1:2023 (acuan KHA); IEC 60909-0:2016.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Sejarah perkembangan pemahaman tentang very Inverse (VI)</h2></summary>
+<summary><h2>Bab 12: Pengaturan Time Multiplier Setting (TMS) dan Time Dial (TD) Berbasis Batas Termal</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse" (Bidang Kelistrikan, cabang Instalasi, Proteksi, dan Keselamatan Listrik, kelompok Sistem Proteksi dan Relai). Isi bab bergerak melalui penerapan very Inverse (VI) pada kasus nyata; Batas keabsahan dan kegagalan model very Inverse (VI); Salah tafsir yang lazim mengenai very Inverse (VI); Pertanyaan terbuka terkait very Inverse (VI). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang very Inverse (VI) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan penetapan pengali waktu TMS/TD pada titik koordinasi, verifikasi batas termal adiabatik kabel dan trafo, kompromi waktu gardu induk, penanganan TMS ekstrem, serta pengujian skenario kontingensi N−1.</p>
 
   <details>
-  <summary><h3>A. Penerapan very Inverse (VI) pada kasus nyata</h3></summary>
+  <summary><h3>A. Metodologi penetapan TMS dan TD pada satu titik koordinasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan very Inverse (VI) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang very Inverse (VI). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai very Inverse (VI) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menguraikan langkah urut menghitung pengali waktu (TMS/TD) agar kurva memenuhi waktu target sekaligus menjaga margin selektivitas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan very Inverse (VI) pada kasus nyata dalam sejarah perkembangan pemahaman tentang very Inverse (VI)</li>
-    <li>Kerangka: relai diferensial bekerja instan untuk gangguan internal; dimensi hitung terkait: relai jarak mengukur impedansi saluran ke titik gangguan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Penetapan titik koordinasi kritis (lazimnya pada arus gangguan maksimum di ujung hilir zona yang bersinggungan).</li>
+    <li>Menghitung waktu operasi proteksi hilir t_hilir pada arus tersebut, lalu menambah margin Δt.</li>
+    <li>Pemakaian persamaan balik TMS sesuai standar IEC atau TD sesuai standar IEEE.</li>
+    <li>Verifikasi mundur waktu operasi aktual setelah pembulatan langkah TMS.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: very Inverse (VI) dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — relai diferensial bekerja instan untuk gangguan internal. Istilah penyusunnya — very Inverse (VI) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang very Inverse (VI). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>t_target = t_hilir(I_k) + Δt, dengan margin diskriminasi tipikal Δt = 0,25–0,40 s untuk PMT modern dan rele numerik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada very Inverse (VI) bertumpu pada pakem kelompok ini: koordinasi waktu dan arus memberi selektivitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Penambahan margin Δt tidak cukup dilakukan sekali jika kurva hulu dan hilir memiliki kemiringan berbeda; periksa pula arus gangguan minimum.</p>
   <ul>
-    <li>Tulis ulang soal very Inverse (VI) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tentukan arus gangguan maksimum yang dilihat bersama oleh rele hulu dan rele hilir.</li>
+    <li>Hitung waktu trip rele hilir pada arus tersebut dan tambahkan Δt yang disepakati.</li>
+    <li>Hitung TMS hulu memakai rumus balik kurva terpilih.</li>
+    <li>Bulatkan TMS ke atas sesuai langkah perangkat keras rele, lalu hitung ulang waktu trip aktual.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang very Inverse (VI) diambil kasus yang memuat very Inverse (VI), lalu very Inverse (VI) dikerjakan mengikuti pakem relai jarak mengukur impedansi saluran ke titik gangguan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Bila rele hilir memutus gangguan 3000 A pada 0,25 s dan margin Δt = 0,35 s, maka t_target hulu = 0,60 s. Jika rele hulu memakai kurva SI dengan pickup 300 A (M = 10), TMS = 0,60 / 2,9706 = 0,202 → dibulatkan ke 0,21 (t = 0,624 s).</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data very Inverse (VI) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga very Inverse (VI) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Ulangi perhitungan di atas bila rele hulu menggunakan kurva VI dengan pickup 300 A.</li>
+    <li>Komponen apa saja yang memengaruhi besar kecilnya nilai margin Δt?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang very Inverse (VI). Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model very Inverse (VI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas koordinasi jaringan bertingkat lebih dari dua titik secara menyeluruh (cakupan Buku 45).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, very Inverse (VI) meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang very Inverse (VI). Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model very Inverse (VI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang very Inverse (VI) dengan pakem zona proteksi tumpang tindih tanpa daerah buta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada very Inverse (VI), kekeliruan khas pembaca adalah tertukar antara very Inverse (VI) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menerapkan rumus balik Bab 6.D dan Bab 7.D dalam konteks koordinasi nyata. <strong>Sumber:</strong> IEC 60255-151:2009; IEC 60076-5:2006 (batas tahan hubung singkat 2 s); IEC 60364-4-43.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model very Inverse (VI)</h3></summary>
+  <summary><h3>B. Pembatasan TMS oleh batas termal adiabatik kabel dan transformator</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan very Inverse (VI) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang very Inverse (VI). Pada akhir subbab, pembaca sanggup membedakan very Inverse (VI) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang very Inverse (VI).</p>
+  <p>Menghubungkan nilai TMS hasil koordinasi terhadap kurva kerusakan termal konduktor dan batas tahan hubung singkat transformator.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam sejarah perkembangan pemahaman tentang very Inverse (VI)</li>
-    <li>Pokok kegagalan model very Inverse (VI) pada subbab ini</li>
-    <li>Kerangka: recloser menutup kembali pada gangguan temporer 20 kV; dimensi hitung terkait: relai arus lebih membaca CT dan memerintah PMT trip</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Persamaan waktu tahan adiabatik kabel: t_lim = (k · S / I_f)².</li>
+    <li>Batas ketahanan hubung singkat transformator tenaga (lazimnya 2 s pada arus simetris maksimum sesuai standar IEC 60076-5).</li>
+    <li>Syarat mutlak t_clear(I_f) ≤ t_lim(I_f) untuk seluruh rentang arus gangguan.</li>
+    <li>Tindakan perbaikan jika batas termal terpotong oleh kurva OCR: percepat kurva atau pasang tingkat 50.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti very Inverse (VI) sebagaimana dirumuskan pakem kelompok Sistem Proteksi dan Relai: relai jarak mengukur impedansi saluran ke titik gangguan. Pembaca dikenalkan pada kosakata pokoknya — very Inverse (VI) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang very Inverse (VI), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Konstanta bahan k untuk isolasi XLPE: tembaga k = 143 A·√s/mm², aluminium k = 94 A·√s/mm² (batas suhu awal 90 °C ke akhir 250 °C).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur very Inverse (VI) diringkas oleh pakem kelompok berikut: relai diferensial bekerja instan untuk gangguan internal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>TMS tidak boleh dinaikkan tanpa memeriksa apakah kurva masih aman di bawah batas kerusakan termal kabel pada gangguan pangkal dan ujung.</p>
   <ul>
-    <li>Berangkat dari definisi very Inverse (VI) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Hitung waktu batas termal t_lim pada arus gangguan maksimum pangkal saluran dan arus minimum ujung.</li>
+    <li>Jumlahkan waktu trip OCR dengan waktu buka PMT untuk memperoleh t_clear.</li>
+    <li>Verifikasi bahwa t_clear berada aman di bawah t_lim (lazimnya diberi faktor keamanan minimal 10%–20%).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus very Inverse (VI) dari awal sampai akhir: rumusan soal, penerapan pakem koordinasi waktu dan arus memberi selektivitas pada very Inverse (VI), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Kabel aluminium XLPE 120 mm² (k = 94) mengalami gangguan 6 kA: t_lim = (94 × 120 / 6000)² = 3,53 s. Selama t_clear di bawah ~2,8 s, kabel aman dari kerusakan termal hubung singkat.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data very Inverse (VI) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang very Inverse (VI) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung batas waktu adiabatik bila kabel yang sama dialiri gangguan 12 kA.</li>
+    <li>Jika t_clear terhitung 0,95 s pada 12 kA, apakah kabel tersebut masih aman? Berikan langkah perbaikan bila tidak.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang very Inverse (VI). Ruang subbab sebelumnya ("Penerapan very Inverse (VI) pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai very Inverse (VI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya meninjau batas hubung singkat adiabatik pendek; pemanasan kontinu siklus beban dibahas di Bab 11.B.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan very Inverse (VI) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, very Inverse (VI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai very Inverse (VI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem relai arus lebih membaca CT dan memerintah PMT trip; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil very Inverse (VI) sebagai bahan mentahnya.</p>
+  <p>Menjadi verifikasi wajib setiap kali menetapkan TMS di Bab 15 dan Bab 16. <strong>Sumber:</strong> IEC 60255-151:2009; IEC 60076-5:2006 (batas tahan hubung singkat 2 s); IEC 60364-4-43.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai very Inverse (VI)</h3></summary>
+  <summary><h3>C. Kompromi waktu trip antara sisi gardu induk dan batas atas waktu pemutus</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan very Inverse (VI) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang very Inverse (VI). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok very Inverse (VI) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengelola keterbatasan waktu maksimum izin pemutusan di rel daya utama (incomer) ketika banyak tingkatan penyulang menumpuk.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai very Inverse (VI) dalam sejarah perkembangan pemahaman tentang very Inverse (VI)</li>
-    <li>Kerangka: koordinasi waktu dan arus memberi selektivitas; kerangka kerja terkait: zona proteksi tumpang tindih tanpa daerah buta</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Dampak penurunan Δt di tiap tingkat (misal dari 0,40 s menjadi 0,25 s saat seluruh perangkat bertipe numerik).</li>
+    <li>Penggunaan zona interlock blokir selektivitas (Reverse Interlocking / Logic Selectivity) sebagai pengurang waktu.</li>
+    <li>Batas aman waktu pembersihan gangguan busbar 20 kV untuk meminimalkan energi busur api (arc flash).</li>
+    <li>Konsekuensi penggunaan kurva EI untuk menekan waktu di arus besar agar tidak melebihi batas gardu.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah very Inverse (VI), dibaca persis dalam pakem kelompok Sistem Proteksi dan Relai: koordinasi waktu dan arus memberi selektivitas. Pembaca dikenalkan pada kosakata pokoknya — very Inverse (VI) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang very Inverse (VI), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Waktu pembersihan total di busbar sumber menentukan besarnya energi insiden busur api yang berbanding lurus dengan t_clear.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: relai jarak mengukur impedansi saluran ke titik gangguan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks very Inverse (VI).</p>
+  <p>Memangkas waktu tunda di sisi sumber tanpa kehilangan selektivitas menuntut perpaduan antara margin Δt realistis, kurva yang tepat, atau pemakaian elemen 50.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada very Inverse (VI), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Periksa jumlah total tingkatan OCR dari beban hilir hingga sisi incoming gardu induk.</li>
+    <li>Evaluasi waktu trip incoming pada arus gangguan rel daya maksimum.</li>
+    <li>Jika waktu melampaui batas gardu, turunkan Δt secara realistis sesuai akurasi rele digital/PMT atau pilih kurva lebih curam.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang very Inverse (VI) yang memuat very Inverse (VI): diketahui dan ditanyakan ditulis lebih dulu, pakem relai diferensial bekerja instan untuk gangguan internal diterapkan pada very Inverse (VI) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Mengganti empat rele elektromekanik (Δt = 0,40 s) ke rele numerik penuh (Δt = 0,25 s) menghemat 0,45 s waktu tunda kumulatif di sisi sumber tanpa mengorbankan selektivitas.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada very Inverse (VI) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada very Inverse (VI), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Hitung penghematan waktu kumulatif untuk 3 jenjang margin saat Δt diturunkan dari 0,38 s ke 0,25 s.</li>
+    <li>Mengapa proteksi incoming sering tetap dibatasi di bawah 1,0 s pada gangguan busbar maksimum?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang very Inverse (VI) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model very Inverse (VI)") dan subbab berikutnya ("Pertanyaan terbuka terkait very Inverse (VI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perhitungan detail energi insiden arc flash (IEEE 1584) tidak diulas di buku ini karena merupakan topik K3 kelistrikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model very Inverse (VI)" sebagai bekal masuk; tanpa bekal itu, very Inverse (VI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait very Inverse (VI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem recloser menutup kembali pada gangguan temporer 20 kV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada very Inverse (VI) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (relai jarak mengukur impedansi saluran ke titik gangguan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Melengkapi pertimbangan kecepatan pemutusan pada Bab 14 (high-set 50). <strong>Sumber:</strong> IEC 60255-151:2009; IEC 60076-5:2006 (batas tahan hubung singkat 2 s); IEC 60364-4-43.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait very Inverse (VI)</h3></summary>
+  <summary><h3>D. Penanganan TMS sangat kecil atau sangat besar di luar rentang perangkat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan very Inverse (VI) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang very Inverse (VI). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil very Inverse (VI) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memberikan jalan keluar teknis ketika hasil perhitungan TMS ternyata jatuh di bawah 0,05 atau melampaui batas atas rele.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait very Inverse (VI) dalam sejarah perkembangan pemahaman tentang very Inverse (VI)</li>
-    <li>Kerangka: koordinasi waktu dan arus memberi selektivitas; dimensi hitung terkait: zona proteksi tumpang tindih tanpa daerah buta</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Penyebab TMS &lt; 0,05: pickup terlalu rendah, target waktu terlalu cepat, atau kurva terlalu landai pada M kecil.</li>
+    <li>Penyebab TMS &gt; 1,0–1,5: memakai kurva SI untuk aplikasi tunda panjang atau nilai M terlalu tinggi pada kurva EI.</li>
+    <li>Langkah koreksi berurutan: sesuaikan jenis kurva, evaluasi pickup (bila masih di dalam jendela aman), atau tambah definite-time.</li>
+    <li>Bahaya memaksa pembulatan TMS ke 0,05 ketika rumus menuntut 0,02 tanpa mengecek ulang koordinasi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: very Inverse (VI) dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — koordinasi waktu dan arus memberi selektivitas. Istilah penyusunnya — very Inverse (VI) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang very Inverse (VI). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Rentang pengaturan praktis TMS pada mayoritas rele IEC 60255-151 berkisar antara 0,05 hingga 1,00 (sebagian hingga 1,50).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada very Inverse (VI) bertumpu pada pakem kelompok ini: relai jarak mengukur impedansi saluran ke titik gangguan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Nilai TMS yang menyentuh batas ekstrem menandakan ketidakcocokan antara pilihan karakteristik kurva dan kebutuhan fisik jaringan.</p>
   <ul>
-    <li>Tulis ulang soal very Inverse (VI) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Jika TMS_calc &lt; 0,05: coba beralih dari SI ke VI atau EI sehingga nilai t_base mengecil dan TMS naik ke rentang nyaman.</li>
+    <li>Jika TMS_calc &gt; 1,00 pada SI/VI: evaluasi peralihan ke LTI (k = 120) untuk motor/SBEF atau tambah penundaan DT.</li>
+    <li>Selalu verifikasi ulang seluruh titik gangguan setelah mengganti kurva.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang very Inverse (VI) diambil kasus yang memuat very Inverse (VI), lalu very Inverse (VI) dikerjakan mengikuti pakem recloser menutup kembali pada gangguan temporer 20 kV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pada M = 10 dan target waktu sangat cepat 0,10 s: kurva SI membutuhkan TMS = 0,034 (di bawah batas 0,05), sedangkan kurva VI menghasilkan TMS = 0,067 dan kurva EI menghasilkan TMS = 0,124 — keduanya masuk rentang standar.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data very Inverse (VI) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga very Inverse (VI) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Buktikan ketiga nilai TMS pada contoh di atas dengan membagi 0,10 terhadap nilai dasar masing-masing kurva.</li>
+    <li>Mengapa menaikkan TMS dari 0,034 ke 0,05 pada kurva SI dapat merusak selektivitas terhadap proteksi hulu?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang very Inverse (VI). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai very Inverse (VI)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam very Inverse (VI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas manipulasi perangkat lunak pabrikan untuk memaksa nilai di luar spesifikasi pabrik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai very Inverse (VI)" sebagai bekal masuk; tanpa bekal itu, very Inverse (VI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam very Inverse (VI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang very Inverse (VI) dengan pakem relai diferensial bekerja instan untuk gangguan internal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan langsung ke pemilihan LTI di Bab 8.A dan kurva EI di Bab 7.B. <strong>Sumber:</strong> IEC 60255-151:2009; IEC 60076-5:2006 (batas tahan hubung singkat 2 s); IEC 60364-4-43.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam very Inverse (VI)</h3></summary>
+  <summary><h3>E. Verifikasi konsistensi waktu operasi pada beban puncak, beban minimum, dan N-1</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan very Inverse (VI) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang very Inverse (VI). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok very Inverse (VI) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menguji ketangguhan setting TMS terhadap perubahan konfigurasi operasi sistem tenaga nyata sepanjang tahun.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam very Inverse (VI) dalam sejarah perkembangan pemahaman tentang very Inverse (VI)</li>
-    <li>Kerangka: zona proteksi tumpang tindih tanpa daerah buta; dimensi hitung terkait: relai arus lebih membaca CT dan memerintah PMT trip</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Perubahan level arus gangguan ketika satu transformator gardu keluar operasi (kontingensi N−1).</li>
+    <li>Pengaruh sumber terdistribusi (DG/PLTS) terhadap pergeseran arus gangguan di sepanjang penyulang.</li>
+    <li>Pengujian tiga kondisi sekaligus: beban puncak (semua sumber aktif), beban rendah, dan N−1.</li>
+    <li>Dokumentasi skenario terburuk sebagai acuan tunggal persetujuan setting.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah very Inverse (VI), dibaca persis dalam pakem kelompok Sistem Proteksi dan Relai: relai jarak mengukur impedansi saluran ke titik gangguan. Unsur istilah yang menyusunnya (very Inverse (VI)) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang very Inverse (VI) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Kontingensi N−1 menggambarkan kondisi sistem ketika satu komponen utama (trafo atau saluran paralel) terlepas sehingga impedansi sumber naik dan I_f turun.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: koordinasi waktu dan arus memberi selektivitas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks very Inverse (VI).</p>
+  <p>Setting TMS yang hanya diuji pada kondisi normal berisiko kehilangan sensitivitas atau melanggar margin saat gardu beroperasi dalam mode N−1.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada very Inverse (VI), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Ambil minimal dua himpunan nilai arus gangguan: maksimum (normal/seluruh trafo paralel) dan minimum (N−1/pembangkitan rendah).</li>
+    <li>Uji waktu trip serta margin Δt untuk masing-masing himpunan nilai.</li>
+    <li>Laporkan deviasi terbesar dan pastikan kedua skenario tetap berada di dalam batas termal dan selektivitas.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang very Inverse (VI) yang memuat very Inverse (VI): diketahui dan ditanyakan ditulis lebih dulu, pakem recloser menutup kembali pada gangguan temporer 20 kV diterapkan pada very Inverse (VI) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Dua trafo paralel menyuplai I_f = 8 kA (M = 20 pada SI TMS = 0,25 → 0,567 s). Saat satu trafo padam (N−1), I_f turun menjadi 4 kA (M = 10 → 0,743 s); waktu trip masih jauh di bawah batas termal kabel.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada very Inverse (VI) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada very Inverse (VI), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Hitung waktu trip pada kondisi normal dan N−1 untuk contoh di atas bila kurva yang dipakai adalah EI TMS = 0,50.</li>
+    <li>Mengapa pergeseran waktu trip lebih besar pada kurva EI dibanding SI saat arus turun akibat N−1?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang very Inverse (VI). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait very Inverse (VI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas studi aliran daya dan hubung singkat otomatis di perangkat lunak ETAP/DIgSILENT.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait very Inverse (VI)" sebagai bekal masuk; tanpa bekal itu, very Inverse (VI) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang very Inverse (VI) untuk dipakai pada bab berikutnya, "Keterkaitan definite time dengan bahasan lain di buku ini". Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem zona proteksi tumpang tindih tanpa daerah buta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup perancangan TMS dan menyiapkan pengecekan saturasi CT pada Bab 13. <strong>Sumber:</strong> IEC 60255-151:2009; IEC 60076-5:2006 (batas tahan hubung singkat 2 s); IEC 60364-4-43.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Keterkaitan definite time dengan bahasan lain di buku ini</h2></summary>
+<summary><h2>Bab 13: Batas Kinerja Transformator Arus (CT), Beban Sekunder, dan Risiko Saturasi</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse" (Bidang Kelistrikan, cabang Instalasi, Proteksi, dan Keselamatan Listrik, kelompok Sistem Proteksi dan Relai). Isi bab bergerak melalui besaran penentu dan hubungan dasar definite time; Mekanisme definite time langkah demi langkah; Bukti, data, dan contoh pendukung definite time; Batas keabsahan dan kegagalan model definite time. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan definite time dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan faktor fisik CT yang membatasi akurasi OCR: kelas proteksi 5P/10P, perhitungan burden dan ALF efektif, saturasi akibat arus besar serta DC offset, dampaknya pada elemen 50, dan aturan polaritas serta keselamatan pengawatan.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar definite time</h3></summary>
+  <summary><h3>A. Kelas ketelitian CT proteksi menurut IEC 61869-2 (5P, 10P, dan ALF)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan definite time secara tepat dalam rangkaian keterkaitan definite time dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil definite time dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membedakan spesifikasi transformator arus proteksi dari CT pengukuran agar OCR menerima sinyal yang tidak terpotong saat hubung singkat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam keterkaitan definite time dengan bahasan lain di buku ini</li>
-    <li>Pokok hubungan dasar definite time pada subbab ini</li>
-    <li>Kerangka: koordinasi waktu dan arus memberi selektivitas; kerangka kerja terkait: relai arus lebih membaca CT dan memerintah PMT trip</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Arti kode kelas proteksi seperti 5P10, 5P20, atau 10P20 pada pelat nama CT.</li>
+    <li>Makna Accuracy Limit Factor (ALF): kelipatan arus nominal di mana kesalahan komposit masih di bawah batas kelas.</li>
+    <li>Alasan CT pengukuran (kelas 0,5 atau 1,0) justru dirancang cepat jenuh sehingga dilarang dipakai untuk OCR.</li>
+    <li>Pemilihan nilai ALF yang memadai dibanding arus gangguan maksimum di titik pasang.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti definite time sebagaimana dirumuskan pakem kelompok Sistem Proteksi dan Relai: relai diferensial bekerja instan untuk gangguan internal. Unsur istilah yang menyusunnya (definite time) diurai lebih dulu, sebab kekeliruan pada keterkaitan definite time dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pada CT kelas 5P20, kesalahan komposit total tetap ≤ 5% hingga arus primer mencapai ALF = 20 kali arus nominal pada beban sekunder (burden) pengenalnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur definite time diringkas oleh pakem kelompok berikut: koordinasi waktu dan arus memberi selektivitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Jika rasio arus gangguan maksimum terhadap nominal CT melebihi ALF efektif, inti besi CT masuk daerah jenuh dan memicu perlambatan kerja rele.</p>
   <ul>
-    <li>Berangkat dari definisi definite time pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Baca pelat nama CT inti proteksi: daya pengenal (VA), kelas (5P/10P), dan nilai ALF.</li>
+    <li>Hitung kelipatan arus gangguan maksimum I_f,max / I_p,n.</li>
+    <li>Pastikan nilai ALF efektif (setelah memperhitungkan burden nyata) melebihi kelipatan arus gangguan maksimum tersebut.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus definite time dari awal sampai akhir: rumusan soal, penerapan pakem relai arus lebih membaca CT dan memerintah PMT trip pada definite time, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>CT 400/5 A kelas 5P20 menjamin ketelitian proteksi hingga 20 × 400 = 8000 A pada burden pengenalnya. Jika arus gangguan maksimum 6500 A (16,25 × I_n), CT bekerja di daerah linier aman.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data definite time yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang definite time dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung batas arus primer linier sebuah CT 600/1 A kelas 5P10 pada burden pengenal.</li>
+    <li>Mengapa CT inti metering kelas 0,2 tidak boleh dihubungkan ke terminal rele OCR?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan definite time dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme definite time langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya meninjau aspek CT proteksi yang relevan dengan OCR; desain inti kelas PX/TPY untuk diferensial dibahas di Buku 41.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, definite time meletakkan bekal bagi seluruh rangkaian keterkaitan definite time dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Mekanisme definite time langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem relai jarak mengukur impedansi saluran ke titik gangguan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil definite time sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada definite time rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan definite time dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem koordinasi waktu dan arus memberi selektivitas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menjadi prasyarat perhitungan burden efektif di Bab 13.B dan evaluasi saturasi di Bab 13.C. <strong>Sumber:</strong> IEC 61869-2:2012 (kelas proteksi 5P/10P, ALF, knee-point voltage).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme definite time langkah demi langkah</h3></summary>
+  <summary><h3>B. Perhitungan burden sekunder aktual dan ALF efektif</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan definite time secara tepat dalam rangkaian keterkaitan definite time dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil definite time dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung pengaruh panjang kabel kontrol dan beban rele terhadap kenaikan atau penurunan batas jenuh nyata sebuah transformator arus.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme definite time langkah demi langkah dalam keterkaitan definite time dengan bahasan lain di buku ini</li>
-    <li>Kerangka: recloser menutup kembali pada gangguan temporer 20 kV; dimensi hitung terkait: zona proteksi tumpang tindih tanpa daerah buta</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Komponen burden total: impedansi lilitan sekunder CT (R_ct), resistansi kabel pergi-pulang (R_lead), dan burden rele (R_relay).</li>
+    <li>Perbedaan mencolok rugi daya kabel pada CT sekunder 5 A dibandingkan 1 A (rasio kuadrat 25:1).</li>
+    <li>Rumus ALF efektif ketika burden terpasang lebih kecil daripada burden pengenal pelat nama.</li>
+    <li>Pemanfaatan CT 1 A untuk kabel kontrol panjang guna menjaga margin anti-saturasi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah definite time, dibaca persis dalam pakem kelompok Sistem Proteksi dan Relai: relai jarak mengukur impedansi saluran ke titik gangguan. Istilah penyusunnya — definite time — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan definite time dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>ALF_eff = ALF_rated × (S_rated + S_ct) / (S_actual + S_ct), dengan S adalah daya semu burden (VA) dan S_ct = I_s,n² · R_ct.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: recloser menutup kembali pada gangguan temporer 20 kV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks definite time.</p>
+  <p>Menurunkan burden aktual (misal memakai rele numerik berdaya kecil dan kabel besar) secara otomatis meningkatkan ALF_eff di atas angka pelat nama.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada definite time, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Hitung resistansi kabel kontrol pergi-pulang: R_lead = 2 · ρ · L / A_kabel.</li>
+    <li>Hitung daya rugi kabel S_lead = I_s,n² · R_lead dan tambahkan daya input OCR.</li>
+    <li>Masukkan ke rumus ALF_eff dan bandingkan hasilnya terhadap kelipatan gangguan maksimum.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan definite time dengan bahasan lain di buku ini yang memuat definite time: diketahui dan ditanyakan ditulis lebih dulu, pakem relai arus lebih membaca CT dan memerintah PMT trip diterapkan pada definite time baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>CT 5P10, 15 VA (5 A, R_ct = 0,2 Ω → S_ct = 5 VA) melayani kabel+rele total 5 VA (S_actual = 5 VA): ALF_eff = 10 × (15 + 5) / (5 + 5) = 20,0 — naik dua kali lipat dari angka pelat nama!</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada definite time diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada definite time, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Hitung rugi daya S_lead pada kabel 40 m (R_lead = 0,30 Ω) untuk CT sekunder 5 A dan bandingkan dengan CT sekunder 1 A.</li>
+    <li>Mengapa pemakaian CT lama 5 A yang diganti ke rele numerik biasanya membuat margin anti-saturasi membaik?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan definite time dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar definite time") dan subbab berikutnya ("Bukti, data, dan contoh pendukung definite time") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menguraikan pengukuran resistansi lilitan sekunder menggunakan jembatan Kelvin di lapangan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar definite time" sebagai bekal masuk; tanpa bekal itu, definite time kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung definite time", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem relai diferensial bekerja instan untuk gangguan internal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada definite time ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (recloser menutup kembali pada gangguan temporer 20 kV); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Langsung digunakan untuk memeriksa tegangan knee-point dan saturasi pada Bab 13.C. <strong>Sumber:</strong> IEC 61869-2:2012 (kelas proteksi 5P/10P, ALF, knee-point voltage).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung definite time</h3></summary>
+  <summary><h3>C. Dampak saturasi CT terhadap pembacaan arus OCR dan perlambatan waktu trip</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan definite time secara tepat dalam rangkaian keterkaitan definite time dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan definite time dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan definite time dengan bahasan lain di buku ini.</p>
+  <p>Menjelaskan gejala fisik gelombang arus terpotong saat inti CT jenuh serta akibat berbahaya yang ditimbulkannya terhadap OCR.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam keterkaitan definite time dengan bahasan lain di buku ini</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung definite time pada subbab ini</li>
-    <li>Kerangka: recloser menutup kembali pada gangguan temporer 20 kV; kerangka kerja terkait: zona proteksi tumpang tindih tanpa daerah buta</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Mekanisme terpotongnya puncak gelombang sekunder ketika fluks inti mencapai titik jenuh (knee-point).</li>
+    <li>Pengaruh komponen offset DC (rasio X/R tinggi) yang mempercepat terjadinya saturasi CT jauh di bawah arus simetris batasnya.</li>
+    <li>Kecenderungan nilai RMS terukur menyusut di bawah nilai gangguan riil sehingga waktu trip IDMT melambat atau gagal trip elemen 50.</li>
+    <li>Pengamatan rekaman gelombang gangguan (COMTRADE) untuk mengenali ciri saturasi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: definite time dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — recloser menutup kembali pada gangguan temporer 20 kV. Unsur istilah yang menyusunnya (definite time) diurai lebih dulu, sebab kekeliruan pada keterkaitan definite time dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Tegangan titik jenuh (knee-point voltage) V_kp adalah titik pada kurva eksitasi di mana kenaikan tegangan 10% memicu kenaikan arus eksitasi 50%.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada definite time bertumpu pada pakem kelompok ini: koordinasi waktu dan arus memberi selektivitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Saturasi CT pada proteksi OCR umumnya menghasilkan kegagalan kerja lambat (under-reaching / delayed trip), berbeda dengan rele diferensial yang bisa salah trip.</p>
   <ul>
-    <li>Tulis ulang soal definite time dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Bandingkan tegangan sekunder puncak saat gangguan V_sec = I_f,sec × (R_ct + R_lead + R_relay) terhadap V_kp CT.</li>
+    <li>Periksa rasio X/R jaringan: bila tinggi, pertimbangkan faktor asimetri DC (1 + X/R) untuk saturasi transien.</li>
+    <li>Pastikan rele tetap melihat cukup arus di periode awal setengah siklus sebelum inti CT jenuh.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan definite time dengan bahasan lain di buku ini diambil kasus yang memuat definite time, lalu definite time dikerjakan mengikuti pakem relai jarak mengukur impedansi saluran ke titik gangguan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>CT dengan V_kp = 180 V pada arus gangguan 100 A sekunder dan impedansi total loop 2,2 Ω membutuhkan tegangan 220 V — CT pasti jenuh dan memangkas arus bacaan sehingga waktu trip kurva VI/EI melambat nyata.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data definite time dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga definite time harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung kebutuhan tegangan loop sekunder bila arus gangguan 40 A (CT 1 A) dan total impedansi R = 3,5 Ω.</li>
+    <li>Sebutkan tiga tanda visual pada rekaman gelombang arus yang mengindikasikan CT mengalami saturasi.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan definite time dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Mekanisme definite time langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model definite time") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mitigasi saturasi transien khusus rele diferensial (harmonic/restraint bias) menjadi cakupan Buku 41.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme definite time langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, definite time kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model definite time", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan keterkaitan definite time dengan bahasan lain di buku ini dengan pakem zona proteksi tumpang tindih tanpa daerah buta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Berhubungan erat dengan verifikasi keandalan tahap high-set 50 di Bab 14.B. <strong>Sumber:</strong> IEC 61869-2:2012 (kelas proteksi 5P/10P, ALF, knee-point voltage).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model definite time</h3></summary>
+  <summary><h3>D. Batas saturasi CT terhadap koordinasi elemen high-set (50) dan selektivitas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan definite time secara tepat dalam rangkaian keterkaitan definite time dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok definite time tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menunjukkan bagaimana saturasi CT pada gangguan besar dapat membuat elemen 50 gagal bekerja sehingga melempar pemutusan ke tingkat 51 yang lebih lambat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam keterkaitan definite time dengan bahasan lain di buku ini</li>
-    <li>Pokok kegagalan model definite time pada subbab ini</li>
-    <li>Kerangka: relai arus lebih membaca CT dan memerintah PMT trip; kerangka kerja terkait: koordinasi waktu dan arus memberi selektivitas</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Skenario CT hilir jenuh pada gangguan besar dekat busbar sementara CT hulu tetap linier.</li>
+    <li>Efek pergeseran waktu trip antara dua tingkatan IDMT saat salah satu CT mengalami saturasi parsial.</li>
+    <li>Strategi penundaan singkat elemen 50 atau penurunan beban sekunder CT agar tidak kalah cepat.</li>
+    <li>Pengecekan kesesuaian kelas CT ketika menaikkan kapasitas sumber trafo gardu.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: definite time dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — zona proteksi tumpang tindih tanpa daerah buta. Istilah penyusunnya — definite time — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan definite time dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pada kondisi CT jenuh, arus fundamental hasil ukur I_1,sat selalu ≤ I_1,actual sehingga waktu operasi aktual t_sat ≥ t_normal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada definite time bertumpu pada pakem kelompok ini: relai jarak mengukur impedansi saluran ke titik gangguan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Jika CT di penyulang jenuh saat gangguan berat, elemen 50 yang diharapkan trip 20 ms bisa tidak aktif dan memaksa rele incoming gardu ikut trip.</p>
   <ul>
-    <li>Tulis ulang soal definite time dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Evaluasi rasio arus gangguan maksimum terhadap ALF_eff pada CT penyulang.</li>
+    <li>Bila rasio mendekati atau melampaui ALF_eff, periksa penurunan setting pickup 50 atau perbesar penampang kabel CT.</li>
+    <li>Catat potensi perlambatan waktu pada laporan kajian proteksi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan definite time dengan bahasan lain di buku ini diambil kasus yang memuat definite time, lalu definite time dikerjakan mengikuti pakem relai diferensial bekerja instan untuk gangguan internal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Penyulang yang semula memiliki I_f,max = 5 kA meningkat menjadi 11 kA setelah penambahan trafo kedua di gardu; CT 400/5 A 5P20 (batas 8 kA) mulai jenuh sehingga elemen 50 berisiko meleset.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data definite time dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga definite time harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Mengapa peningkatan kapasitas trafo gardu induk mengharuskan audit ulang ALF CT seluruh penyulang keluar?</li>
+    <li>Sebutkan dua langkah teknis termurah untuk meningkatkan ALF_eff tanpa mengganti fisik CT.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan definite time dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung definite time") dan subbab berikutnya ("Pertanyaan terbuka terkait definite time") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas penggantian CT menjadi sensor optik atau Rogowski coil modern.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung definite time" sebagai bekal masuk; tanpa bekal itu, definite time kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait definite time", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan keterkaitan definite time dengan bahasan lain di buku ini dengan pakem koordinasi waktu dan arus memberi selektivitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi jembatan langsung ke perancangan elemen high-set 50 di Bab 14. <strong>Sumber:</strong> IEC 61869-2:2012 (kelas proteksi 5P/10P, ALF, knee-point voltage).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait definite time</h3></summary>
+  <summary><h3>E. Pemeriksaan polaritas dan keamanan pengawatan rangkaian sekunder CT</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan definite time secara tepat dalam rangkaian keterkaitan definite time dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai definite time — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menekankan aturan keselamatan kerja fatal serta pengecekan polaritas yang berpengaruh pada penjumlahan arus residual 50N/51N.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait definite time dalam keterkaitan definite time dengan bahasan lain di buku ini</li>
-    <li>Kerangka: relai jarak mengukur impedansi saluran ke titik gangguan; kerangka kerja terkait: recloser menutup kembali pada gangguan temporer 20 kV</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Larangan keras membuka rangkaian sekunder CT saat sisi primer bertegangan atau berarus.</li>
+    <li>Konvensi penandaan terminal P1–P2 (primer) dan S1–S2 (sekunder) untuk arus sefasa.</li>
+    <li>Akibat fatal pembalikan polaritas satu fasa CT terhadap arus residual palsu 3I₀ pada 51N.</li>
+    <li>Fungsi shorting link dan test block di panel proteksi untuk isolasi uji aman.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah definite time, dibaca persis dalam pakem kelompok Sistem Proteksi dan Relai: zona proteksi tumpang tindih tanpa daerah buta. Pembaca dikenalkan pada kosakata pokoknya — definite time — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan definite time dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Jika satu CT fasa terbalik polaritasnya pada skema Holmgreen, arus residual palsu saat beban seimbang sebesar |I_a + I_b − I_c| = 2 × I_load.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: relai jarak mengukur impedansi saluran ke titik gangguan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks definite time.</p>
+  <p>Satu kesalahan polaritas CT saja cukup membuat rele 51N langsung trip seketika begitu penyulang diberi beban normal.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada definite time, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Pastikan semua tanda P1 menghadap ke arah sumber (busbar) secara konsisten di ketiga fasa.</li>
+    <li>Periksa koneksi S1 semua fasa terhubung ke sisi masukan sama di terminal rele dan titik bintang S2 ditanahkan hanya di satu titik.</li>
+    <li>Uji rasio dan polaritas dengan injeksi primer sebelum penyulang dioperasikan pertama kali.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan definite time dengan bahasan lain di buku ini yang memuat definite time: diketahui dan ditanyakan ditulis lebih dulu, pakem relai arus lebih membaca CT dan memerintah PMT trip diterapkan pada definite time baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Pada beban seimbang 200 A per fasa, membalik satu CT memunculkan arus residual semu 2 × 200 = 400 A primer — jauh di atas pickup normal 51N (misal 60 A).</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada definite time diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada definite time, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Buktikan secara vektor mengapa pembalikan satu CT menghasilkan magnitudo tepat dua kali arus beban fasa.</li>
+    <li>Mengapa pentanahan sekunder CT hanya boleh dilakukan di tepat satu titik?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan definite time dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model definite time") dan subbab berikutnya ("Sejarah singkat pemahaman tentang definite time") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas prosedur pengujian rasio dan tegangan knee-point detail di laboratorium.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model definite time" sebagai bekal masuk; tanpa bekal itu, definite time kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang definite time", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem koordinasi waktu dan arus memberi selektivitas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang definite time</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan definite time secara tepat dalam rangkaian keterkaitan definite time dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan definite time dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan definite time dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang definite time dalam keterkaitan definite time dengan bahasan lain di buku ini</li>
-    <li>Kerangka: koordinasi waktu dan arus memberi selektivitas; dimensi hitung terkait: zona proteksi tumpang tindih tanpa daerah buta</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah definite time, dibaca persis dalam pakem kelompok Sistem Proteksi dan Relai: zona proteksi tumpang tindih tanpa daerah buta. Unsur istilah yang menyusunnya (definite time) diurai lebih dulu, sebab kekeliruan pada keterkaitan definite time dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: recloser menutup kembali pada gangguan temporer 20 kV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks definite time.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada definite time, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan definite time dengan bahasan lain di buku ini yang memuat definite time: diketahui dan ditanyakan ditulis lebih dulu, pakem relai jarak mengukur impedansi saluran ke titik gangguan diterapkan pada definite time baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada definite time diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada definite time, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan definite time dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait definite time") dan subbab berikutnya ("Sintesis sementara mengenai definite time") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait definite time" sebagai bekal masuk; tanpa bekal itu, definite time kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai definite time", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem relai arus lebih membaca CT dan memerintah PMT trip dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai definite time</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan definite time secara tepat dalam rangkaian keterkaitan definite time dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok definite time tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai definite time dalam keterkaitan definite time dengan bahasan lain di buku ini</li>
-    <li>Kerangka: relai diferensial bekerja instan untuk gangguan internal; dimensi hitung terkait: koordinasi waktu dan arus memberi selektivitas</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah definite time, dibaca persis dalam pakem kelompok Sistem Proteksi dan Relai: recloser menutup kembali pada gangguan temporer 20 kV. Pembaca dikenalkan pada kosakata pokoknya — definite time — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan definite time dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: zona proteksi tumpang tindih tanpa daerah buta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks definite time.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada definite time, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan definite time dengan bahasan lain di buku ini yang memuat definite time: diketahui dan ditanyakan ditulis lebih dulu, pakem relai arus lebih membaca CT dan memerintah PMT trip diterapkan pada definite time baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada definite time diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada definite time, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan definite time dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang definite time") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang definite time" sebagai bekal masuk; tanpa bekal itu, definite time kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan definite time dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Teknik analisis terkait definite time". Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem koordinasi waktu dan arus memberi selektivitas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyiapkan aspek keselamatan dan validasi fisik untuk pengujian komisioning di Bab 19. <strong>Sumber:</strong> IEC 61869-2:2012 (kelas proteksi 5P/10P, ALF, knee-point voltage).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Teknik analisis terkait definite time</h2></summary>
+<summary><h2>Bab 14: Pengaturan Elemen High-Set (50) untuk Gangguan Arus Tinggi Dekat Sumber</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse" (Bidang Kelistrikan, cabang Instalasi, Proteksi, dan Keselamatan Listrik, kelompok Sistem Proteksi dan Relai). Isi bab bergerak melalui pengertian definite time dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar definite time; Penerapan definite time pada kasus nyata; Batas keabsahan dan kegagalan model definite time. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait definite time sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas perancangan tingkat arus lebih seketika (50) dan berwaktu tunda pendek (50DT) di atas kurva IDMT: penentuan margin anti-overreach, perhitungan panjang zona lindung, penanganan transien DC, dan peran pada skema fuse-saving.</p>
 
   <details>
-  <summary><h3>A. Pengertian definite time dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Tujuan pemakaian elemen high-set (50) di atas kurva IDMT (51)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan definite time secara tepat dalam rangkaian teknik analisis terkait definite time. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai definite time — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan bagaimana penambahan elemen seketika (high-set) memangkas drastis energi kerusakan di pangkal saluran tanpa merusak koordinasi ujung.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian definite time dalam teknik analisis terkait definite time</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: koordinasi waktu dan arus memberi selektivitas; kerangka kerja terkait: zona proteksi tumpang tindih tanpa daerah buta</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pemangkasan bagian atas kurva IDMT sehingga gangguan arus sangat tinggi langsung diputus cepat.</li>
+    <li>Pengurangan stres termal dan mekanik pada rel daya, kabel pangkal, dan belitan transformator.</li>
+    <li>Kemampuan mengurangi total waktu tunda berjenjang di sisi gardu induk.</li>
+    <li>Syarat mutlak adanya pemisahan impedansi (misal trafo atau saluran panjang) agar selektivitas terjaga.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti definite time sebagaimana dirumuskan pakem kelompok Sistem Proteksi dan Relai: relai diferensial bekerja instan untuk gangguan internal. Unsur istilah yang menyusunnya (definite time) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait definite time umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Kombinasi 51 + 50 menghasilkan waktu operasi t_eff(I) = min(t_51(I), t_50) untuk I ≥ I_50, dengan t_50 bernilai intrinsik (10–35 ms) atau waktu tetap sangat singkat (50–100 ms).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur definite time diringkas oleh pakem kelompok berikut: koordinasi waktu dan arus memberi selektivitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Elemen high-set memungkinkan kurva 51 tetap disetel landai atau cukup lambat untuk selektivitas gangguan jauh sekaligus memberi proteksi kilat di pangkal.</p>
   <ul>
-    <li>Berangkat dari definisi definite time pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Periksa rasio antara arus gangguan maksimum di pangkal dan arus gangguan maksimum di ujung zona.</li>
+    <li>Pastikan rasio tersebut memadai (lazimnya &gt; 1,3–1,5) sehingga ambang I_50 dapat duduk aman di antaranya.</li>
+    <li>Aktifkan elemen 50 hanya jika margin terhadap transient overreach terpenuhi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus definite time dari awal sampai akhir: rumusan soal, penerapan pakem zona proteksi tumpang tindih tanpa daerah buta pada definite time, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Pada transformator distribusi, arus gangguan di sisi primer 4500 A sedangkan gangguan maksimum sisi sekunder (dirujuk ke primer) 950 A. Setting I_50 = 1300 A memutus gangguan internal primer dalam 0,03 s alih-alih menunggu kurva 51 di 0,80 s.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data definite time yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang definite time dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung penghematan energi termal relatif I²·t saat waktu pemutusan gangguan 4500 A turun dari 0,80 s menjadi 0,03 s.</li>
+    <li>Sebutkan kondisi jaringan pendek tempat elemen high-set 50 tidak boleh diaktifkan tanpa waktu tunda.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait definite time dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar definite time") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas elemen instantaneous khusus proteksi diferensial unit pada Buku 41.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, definite time meletakkan bekal bagi seluruh rangkaian teknik analisis terkait definite time. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar definite time", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem recloser menutup kembali pada gangguan temporer 20 kV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil definite time sebagai bahan mentahnya.</p>
+  <p>Melengkapi pembahasan dasar ANSI 50 pada Bab 4.C dengan optimasi koordinasi di lapangan. <strong>Sumber:</strong> IEC 60255-151:2009; IEC 60909-0:2016 (jangkauan high-set 50).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar definite time</h3></summary>
+  <summary><h3>B. Penentuan margin aman I_50 terhadap arus gangguan ujung zona hilir</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan definite time secara tepat dalam rangkaian teknik analisis terkait definite time. Pada akhir subbab, pembaca sanggup membedakan definite time dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait definite time.</p>
+  <p>Menghitung ambang pickup I_50 agar tidak pernah berlomba trip (overreach) terhadap proteksi yang berada di sisi hilir.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam teknik analisis terkait definite time</li>
-    <li>Pokok hubungan dasar definite time pada subbab ini</li>
-    <li>Kerangka: relai arus lebih membaca CT dan memerintah PMT trip; kerangka kerja terkait: relai diferensial bekerja instan untuk gangguan internal</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pemanfaatan nilai arus gangguan tiga fasa maksimum di batas ujung zona (I_f,end,max).</li>
+    <li>Faktor keamanan K_50 terhadap kesalahan CT, toleransi rele, dan transient overreach offset DC.</li>
+    <li>Perbedaan kebutuhan K_50 untuk rele numerik berfilter DC (1,20–1,35) dibanding rele lama tanpa filter (1,5–2,0).</li>
+    <li>Pemeriksaan ulang batas bawah I_50 terhadap arus inrush trafo atau arus asut motor.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: definite time dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — relai diferensial bekerja instan untuk gangguan internal. Unsur istilah yang menyusunnya (definite time) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait definite time umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Setting pickup high-set memenuhi I_50 ≥ K_50 × I_f,end,max, dan wajib pula berada di atas puncak arus transien sehat yang melewati lokasi CT.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada definite time bertumpu pada pakem kelompok ini: zona proteksi tumpang tindih tanpa daerah buta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Menyetel I_50 terlalu dekat dengan I_f,end,max akan membuat gangguan tepat di belakang bus hilir turut memicu trip di sisi hulu.</p>
   <ul>
-    <li>Tulis ulang soal definite time dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Hitung arus gangguan maksimum di bus sekunder trafo atau di lokasi recloser hilir.</li>
+    <li>Kalikan dengan K_50 yang sesuai dengan tipe filter rele dan rasio X/R jaringan.</li>
+    <li>Bandingkan dengan arus asut maksimum beban atau inrush trafo; gunakan nilai yang lebih besar.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait definite time diambil kasus yang memuat definite time, lalu definite time dikerjakan mengikuti pakem recloser menutup kembali pada gangguan temporer 20 kV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pada saluran dengan arus gangguan ujung zona 2100 A dan rele numerik ber-X/R sedang (K_50 = 1,25), maka I_50 minimum = 1,25 × 2100 = 2625 A (praktis dipilih 2700 A).</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data definite time dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga definite time harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung nilai I_50 bila saluran tersebut terletak dekat gardu induk ber-X/R tinggi sehingga dipakai K_50 = 1,40.</li>
+    <li>Jelaskan mengapa untuk proteksi primer trafo, arus inrush trafo sering kali lebih menentukan nilai I_50 dibanding gangguan sekunder.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait definite time dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian definite time dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan definite time pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menguraikan formula kompensasi arus DC asimetris lengkap untuk pemutus tenaga.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian definite time dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, definite time kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan definite time pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan teknik analisis terkait definite time dengan pakem koordinasi waktu dan arus memberi selektivitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada definite time, kekeliruan khas pembaca adalah tertukar antara definite time dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Diterapkan langsung pada studi penyulang Bab 15.B dan trafo Bab 16.C. <strong>Sumber:</strong> IEC 60255-151:2009; IEC 60909-0:2016 (jangkauan high-set 50).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan definite time pada kasus nyata</h3></summary>
+  <summary><h3>C. Jangkauan proteksi elemen 50 (zone coverage) pada saluran seragam</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan definite time secara tepat dalam rangkaian teknik analisis terkait definite time. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok definite time tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung persentase panjang saluran yang terlindungi secara seketika oleh elemen high-set pada kondisi gangguan puncak dan minimum.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan definite time pada kasus nyata dalam teknik analisis terkait definite time</li>
-    <li>Kerangka: koordinasi waktu dan arus memberi selektivitas; kerangka kerja terkait: recloser menutup kembali pada gangguan temporer 20 kV</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Penurunan arus gangguan sebanding dengan kebalikan jumlah impedansi sumber dan saluran Z_s + x · Z_L.</li>
+    <li>Mengapa elemen 50 tidak pernah melindungi 100% panjang saluran bila harus selektif terhadap bus hilir.</li>
+    <li>Variasi panjang zona lindung saat level gangguan sumber menurun (mode N−1).</li>
+    <li>Konsep zona tumpang tindih dengan kurva 51 yang tetap melindungi ujung saluran.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah definite time, dibaca persis dalam pakem kelompok Sistem Proteksi dan Relai: recloser menutup kembali pada gangguan temporer 20 kV. Pembaca dikenalkan pada kosakata pokoknya — definite time — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait definite time, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Jangkauan panjang zona seketika x (km) diperoleh dengan menyelesaikan I_f(x) = I_50 terhadap jarak x dari gardu sumber.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: relai diferensial bekerja instan untuk gangguan internal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks definite time.</p>
+  <p>Semakin tinggi impedansi sumber relatif terhadap impedansi saluran, semakin pendek persentase panjang saluran yang dapat dicakup elemen 50.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada definite time, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Hitung impedansi sumber Z_s dan impedansi saluran per kilometer z_L.</li>
+    <li>Tentukan impedansi total maksimum Z_tot = V_ph / I_50 yang masih memicu elemen 50.</li>
+    <li>Kurangi Z_s dari Z_tot lalu bagi dengan z_L untuk memperoleh panjang zona x.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait definite time yang memuat definite time: diketahui dan ditanyakan ditulis lebih dulu, pakem zona proteksi tumpang tindih tanpa daerah buta diterapkan pada definite time baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Pada sistem 20 kV (V_ph = 11547 V) dengan Z_s = 1,5 Ω, z_L = 0,4 Ω/km, panjang total 10 km, dan I_50 = 2800 A: Z_tot = 4,12 Ω → x = (4,12 − 1,5) / 0,4 = 6,55 km (65,5% panjang saluran).</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada definite time diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada definite time, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Hitung ulang jangkauan x pada contoh di atas bila satu trafo gardu keluar sehingga Z_s naik menjadi 2,5 Ω.</li>
+    <li>Jelaskan risiko salah paham jika mengira elemen 50 melindungi seluruh panjang penyulang.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait definite time. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar definite time") dan subbab berikutnya ("Batas keabsahan dan kegagalan model definite time") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Metode perhitungan impedansi jarak terkompensasi (rele 21) berada di luar buku ini (lihat Buku 42).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar definite time" sebagai bekal masuk; tanpa bekal itu, definite time kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model definite time", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem relai arus lebih membaca CT dan memerintah PMT trip dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada definite time ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (relai diferensial bekerja instan untuk gangguan internal); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Membantu evaluasi efektivitas elemen 50 pada penyulang distribusi panjang di Bab 15.B. <strong>Sumber:</strong> IEC 60255-151:2009; IEC 60909-0:2016 (jangkauan high-set 50).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model definite time</h3></summary>
+  <summary><h3>D. Penggunaan elemen high-set berwaktu tunda sangat pendek (50DT / I&gt;&gt;)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan definite time secara tepat dalam rangkaian teknik analisis terkait definite time. Pada akhir subbab, pembaca sanggup membedakan definite time dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait definite time.</p>
+  <p>Menunjukkan manfaat memberi waktu tunda 0,04–0,10 s pada tingkat high-set untuk menangkal transien DC, inrush singkat, dan gangguan luar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam teknik analisis terkait definite time</li>
-    <li>Pokok kegagalan model definite time pada subbab ini</li>
-    <li>Kerangka: relai jarak mengukur impedansi saluran ke titik gangguan; dimensi hitung terkait: relai arus lebih membaca CT dan memerintah PMT trip</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Penyaringan komponen offset DC yang meluruh cepat dalam 2–4 siklus pertama.</li>
+    <li>Koordinasi dua tingkat high-set: I&gt;&gt; (t = 0,05 s) dan I&gt;&gt;&gt; (seketika 0,00 s).</li>
+    <li>Pengurangan sensitivitas terhadap gangguan sesaat akibat lonjakan penutupan kapasitor atau PMT.</li>
+    <li>Kompromi antara tambahan jeda 50 ms terhadap keamanan (security) yang meningkat tajam.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti definite time sebagaimana dirumuskan pakem kelompok Sistem Proteksi dan Relai: relai diferensial bekerja instan untuk gangguan internal. Istilah penyusunnya — definite time — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait definite time. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Elemen 50DT bekerja bila arus bertahan ≥ I_50 selama durasi kontinu t_d50 (umumnya 0,04–0,15 s) tanpa turun di bawah I_reset.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur definite time diringkas oleh pakem kelompok berikut: recloser menutup kembali pada gangguan temporer 20 kV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Penundaan 50 ms saja sudah cukup meluruhkan sebagian besar komponen DC transien awal pada jaringan distribusi biasa.</p>
   <ul>
-    <li>Berangkat dari definisi definite time pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tetapkan I&gt;&gt; pada nilai aman terhadap gangguan ujung zona hilir.</li>
+    <li>Tambahkan waktu tunda kecil (misal 0,05 s atau 0,08 s) bila terdapat lonjakan transien penutupan rutin.</li>
+    <li>Pertahankan I&gt;&gt;&gt; seketika murni hanya di atas batas puncak gangguan asimetris dan inrush.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus definite time dari awal sampai akhir: rumusan soal, penerapan pakem zona proteksi tumpang tindih tanpa daerah buta pada definite time, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Pada saluran udara dengan riwayat sambaran petir dan transien switching, menyetel I&gt;&gt; = 2000 A dengan t = 0,06 s memangkas trip palsu sambil tetap jauh lebih cepat dari kurva 51 (0,55 s).</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data definite time yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang definite time dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Sebutkan perbedaan manfaat antara menambah faktor K_50 versus menambah waktu tunda 0,06 s.</li>
+    <li>Kapan tingkat I&gt;&gt;&gt; seketika murni wajib dihindari pada penyulang?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait definite time. Ruang subbab sebelumnya ("Penerapan definite time pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait definite time") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas skema pemblokiran otomatis berbasis sinyal komunikasi GOOSE (Buku 46).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan definite time pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, definite time kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait definite time", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem relai jarak mengukur impedansi saluran ke titik gangguan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil definite time sebagai bahan mentahnya.</p>
+  <p>Digunakan kembali pada pengaturan pengaman primer trafo di Bab 16.C. <strong>Sumber:</strong> IEC 60255-151:2009; IEC 60909-0:2016 (jangkauan high-set 50).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait definite time</h3></summary>
+  <summary><h3>E. Interaksi elemen 50 terhadap siklus Auto-Reclose (skema fuse-saving)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan definite time secara tepat dalam rangkaian teknik analisis terkait definite time. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil definite time dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengenalkan penerapan khusus elemen seketika yang aktif hanya pada upaya trip pertama untuk menyelamatkan sekering cabang dari gangguan temporer.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait definite time dalam teknik analisis terkait definite time</li>
-    <li>Kerangka: recloser menutup kembali pada gangguan temporer 20 kV; kerangka kerja terkait: koordinasi waktu dan arus memberi selektivitas</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Prinsip kerja: trip cepat pertama memutus gangguan temporer sebelum sekering sempat leleh.</li>
+    <li>Penguncian (blocking) elemen 50 sesudah trip pertama sehingga bila gangguan permanen, kurva 51 mengambil alih.</li>
+    <li>Peluang besar menurunkan frekuensi pemadaman permanen di penyulang udara pedesaan.</li>
+    <li>Risiko kedipan tegangan yang dirasakan pelanggan industri bila diterapkan di penyulang utama.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: definite time dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — relai arus lebih membaca CT dan memerintah PMT trip. Pembaca dikenalkan pada kosakata pokoknya — definite time — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait definite time, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Dalam mode fuse-saving, elemen 50 diaktifkan pada siklus awal (shot 1) lalu dimatikan otomatis (lockout sementara) selama percobaan penutupan ulang berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada definite time bertumpu pada pakem kelompok ini: zona proteksi tumpang tindih tanpa daerah buta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Keberhasilan skema menuntut waktu total trip cepat plus buka PMT lebih singkat daripada kurva minimum melting sekering cabang.</p>
   <ul>
-    <li>Tulis ulang soal definite time dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Bandingkan waktu kerja elemen 50 ditambah waktu PMT terhadap kurva leleh minimum sekering terkecil di penyulang.</li>
+    <li>Konfigurasikan penonaktifan otomatis 50 setelah siklus reclose pertama.</li>
+    <li>Evaluasi toleransi pelanggan utama terhadap kedipan tegangan sesaat sebelum mengaktifkan skema ini.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait definite time diambil kasus yang memuat definite time, lalu definite time dikerjakan mengikuti pakem relai jarak mengukur impedansi saluran ke titik gangguan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Sekering 25 A mulai meleleh pada 0,09 s saat arus 800 A. Elemen 50 yang trip dalam 0,02 s ditambah PMT 0,05 s (total 0,07 s) berhasil menyelamatkan sekering pada gangguan ranting temporer.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data definite time dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga definite time harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Apa yang terjadi pada gangguan permanen di cabang ber-fuse jika elemen 50 lupa dimatikan pada percobaan penutupan ulang kedua?</li>
+    <li>Mengapa penyulang kawasan industri sensitif umumnya lebih memilih skema fuse-blowing?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait definite time. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model definite time") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan definite time") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Studi rinci koordinasi kurva TCC sekering-recloser dibahas penuh di Buku 45.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model definite time" sebagai bekal masuk; tanpa bekal itu, definite time kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan definite time", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan teknik analisis terkait definite time dengan pakem recloser menutup kembali pada gangguan temporer 20 kV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan definite time</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan definite time secara tepat dalam rangkaian teknik analisis terkait definite time. Pada akhir subbab, pembaca sanggup membedakan definite time dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait definite time.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan definite time dalam teknik analisis terkait definite time</li>
-    <li>Kerangka: relai diferensial bekerja instan untuk gangguan internal; kerangka kerja terkait: koordinasi waktu dan arus memberi selektivitas</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah definite time, dibaca persis dalam pakem kelompok Sistem Proteksi dan Relai: relai arus lebih membaca CT dan memerintah PMT trip. Istilah penyusunnya — definite time — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait definite time. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: relai jarak mengukur impedansi saluran ke titik gangguan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks definite time.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada definite time, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait definite time yang memuat definite time: diketahui dan ditanyakan ditulis lebih dulu, pakem zona proteksi tumpang tindih tanpa daerah buta diterapkan pada definite time baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada definite time diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada definite time, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait definite time dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait definite time") dan subbab berikutnya ("Sintesis sementara mengenai definite time") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait definite time" sebagai bekal masuk; tanpa bekal itu, definite time kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai definite time", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem koordinasi waktu dan arus memberi selektivitas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada definite time ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (relai jarak mengukur impedansi saluran ke titik gangguan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai definite time</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan definite time secara tepat dalam rangkaian teknik analisis terkait definite time. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil definite time dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai definite time dalam teknik analisis terkait definite time</li>
-    <li>Kerangka: koordinasi waktu dan arus memberi selektivitas; kerangka kerja terkait: relai arus lebih membaca CT dan memerintah PMT trip</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah definite time, dibaca persis dalam pakem kelompok Sistem Proteksi dan Relai: relai diferensial bekerja instan untuk gangguan internal. Pembaca dikenalkan pada kosakata pokoknya — definite time — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait definite time, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: koordinasi waktu dan arus memberi selektivitas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks definite time.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada definite time, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait definite time yang memuat definite time: diketahui dan ditanyakan ditulis lebih dulu, pakem zona proteksi tumpang tindih tanpa daerah buta diterapkan pada definite time baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada definite time diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada definite time, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait definite time. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan definite time") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan definite time" sebagai bekal masuk; tanpa bekal itu, definite time kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait definite time untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan setting pickup dan dial". Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem relai arus lebih membaca CT dan memerintah PMT trip dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan konsep high-set (Bab 14) ke aplikasi penyulang distribusi (Bab 15.C). <strong>Sumber:</strong> IEC 60255-151:2009; IEC 60909-0:2016 (jangkauan high-set 50).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Contoh penerapan gagasan setting pickup dan dial</h2></summary>
+<summary><h2>Bab 15: Aplikasi OCR pada Penyulang Distribusi Radial dan Percabangan Beban</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse" (Bidang Kelistrikan, cabang Instalasi, Proteksi, dan Keselamatan Listrik, kelompok Sistem Proteksi dan Relai). Isi bab bergerak melalui besaran penentu dan hubungan dasar setting pickup dan dial; Bukti, data, dan contoh pendukung setting pickup dan dial; Penerapan setting pickup dan dial pada kasus nyata; Batas keabsahan dan kegagalan model setting pickup dan dial. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan setting pickup dan dial sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menerapkan teori kurva dan setting ke jaringan distribusi 20 kV radial: perancangan paket setting terpadu, koordinasi dengan recloser dan sekering cabang, strategi penyulang sangat panjang, serta daftar periksa pra-komisioning.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar setting pickup dan dial</h3></summary>
+  <summary><h3>A. Perancangan setelan OCR terpadu pada penyulang distribusi radial 20 kV</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan setting pickup dan dial secara tepat dalam rangkaian contoh penerapan gagasan setting pickup dan dial. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai setting pickup — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Merangkum alur kerja utuh dari data jaringan hingga lembar setting final untuk satu penyulang distribusi radial.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan setting pickup dan dial</li>
-    <li>Pokok hubungan dasar setting pickup pada subbab ini</li>
-    <li>Pokok dial pada subbab ini</li>
-    <li>Kerangka: relai jarak mengukur impedansi saluran ke titik gangguan; kerangka kerja terkait: recloser menutup kembali pada gangguan temporer 20 kV</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Data wajib minimum: tegangan nominal, rasio CT, I_load,max, profil CLPU, serta I_f3φ/I_f2φ di pangkal dan ujung.</li>
+    <li>Alur keputusan memilih kurva (SI untuk jaringan standar/NGR, VI/EI untuk rasio arus tinggi dan cabang ber-fuse).</li>
+    <li>Penetapan I_pickup, TMS, dan elemen 50/50N dalam satu lembar kerja terverifikasi.</li>
+    <li>Pengecekan batas termal kabel pangkal serta sensitivitas ujung.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah setting pickup dan dial, dibaca persis dalam pakem kelompok Sistem Proteksi dan Relai: relai arus lebih membaca CT dan memerintah PMT trip. Unsur istilah yang menyusunnya (setting pickup; dial) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan setting pickup dan dial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Satu paket setting penyulang radial mencakup minimal empat fungsi: 51P, 50P, 51N/51G, dan 50N/50G.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: zona proteksi tumpang tindih tanpa daerah buta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks setting pickup dan dial.</p>
+  <p>Seluruh parameter dipilih secara berurutan mulai dari batas beban bawah, batas sensitivitas atas, koordinasi waktu hilir, hingga batas termal puncak.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada setting pickup dan dial, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Validasi rasio CT dan arus beban puncak untuk menetapkan I_s fasa.</li>
+    <li>Pilih kurva IEC sesuai karakter impedansi dan proteksi hilir.</li>
+    <li>Hitung TMS agar selektif terhadap proteksi hilir sekaligus aman di bawah batas termal kabel.</li>
+    <li>Tambahkan elemen 50 jika arus gangguan pangkal jauh melampaui ujung zona.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan setting pickup dan dial yang memuat setting pickup: diketahui dan ditanyakan ditulis lebih dulu, pakem recloser menutup kembali pada gangguan temporer 20 kV diterapkan pada setting pickup dan dial baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Penyulang 20 kV (CT 400/5 A, I_L,max = 260 A, I_f,pangkal = 5200 A, I_f,ujung = 980 A): dipilih pickup I_s = 320 A (4,0 A sec), kurva IEC VI dengan TMS = 0,28 (M=16,25 → 0,248 s; M=3,06 → 1,835 s).</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada setting pickup diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada setting pickup dan dial, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Verifikasi ulang angka waktu trip 0,248 s dan 1,835 s pada contoh numerik di atas menggunakan persamaan IEC VI.</li>
+    <li>Hitung faktor sensitivitas K_s pada gangguan dua fasa di ujung penyulang bila I_f3φ,ujung = 980 A.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan setting pickup dan dial. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung setting pickup dan dial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya membahas satu penyulang radial beserta antarmuka langsungnya; koordinasi jaringan loop dibahas pada Buku 42 dan Buku 45.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, setting pickup dan dial meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan setting pickup dan dial. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung setting pickup dan dial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem koordinasi waktu dan arus memberi selektivitas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada setting pickup dan dial ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (zona proteksi tumpang tindih tanpa daerah buta); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Memadukan konsep Bab 11, Bab 12, Bab 13, dan Bab 14 dalam satu studi kasus nyata. <strong>Sumber:</strong> IEC 60255-151:2009; IEEE Std C37.112-2018 (koordinasi penyulang radial).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung setting pickup dan dial</h3></summary>
+  <summary><h3>B. Koordinasi bertingkat antara OCR gardu induk dan recloser/sectionalizer di saluran</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan setting pickup dan dial secara tepat dalam rangkaian contoh penerapan gagasan setting pickup dan dial. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok setting pickup tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menunjukkan penyesuaian pickup, jenis kurva, dan TMS saat sebuah penyulang panjang terbagi oleh satu atau lebih recloser.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan setting pickup dan dial</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung setting pickup pada subbab ini</li>
-    <li>Kerangka: koordinasi waktu dan arus memberi selektivitas; dimensi hitung terkait: relai diferensial bekerja instan untuk gangguan internal</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Prinsip pembagian beban dan arus gangguan di titik lokasi recloser tengah saluran.</li>
+    <li>Penyelarasan jenis kurva antara OCR gardu induk (hulu) dan recloser (hilir) agar tidak bersilang.</li>
+    <li>Alokasi margin waktu Δt antara kurva lambat recloser dan kurva gardu induk.</li>
+    <li>Pertimbangan pengaruh waktu mati auto-reclose recloser terhadap reset OCR gardu.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: setting pickup dan dial dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — recloser menutup kembali pada gangguan temporer 20 kV. Pembaca dikenalkan pada kosakata pokoknya — setting pickup; dial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan setting pickup dan dial, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Margin koordinasi recloser–OCR gardu Δt = t_OCR(I_f,rec) − t_rec,slow(I_f,rec) ≥ 0,25–0,35 s.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada setting pickup dan dial bertumpu pada pakem kelompok ini: zona proteksi tumpang tindih tanpa daerah buta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Menggunakan keluarga kurva yang sama (misal keduanya IEC VI atau keduanya EI) jauh memudahkan penjagaan margin di sepanjang bentang arus gangguan.</p>
   <ul>
-    <li>Tulis ulang soal setting pickup dan dial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Peroleh kurva cepat dan kurva lambat yang aktif pada recloser lapangan.</li>
+    <li>Evaluasi waktu trip recloser lambat pada arus gangguan maksimum di titik pemasangan recloser.</li>
+    <li>Setel TMS OCR gardu sehingga memberi margin Δt memadai di atas kurva lambat recloser.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan setting pickup dan dial diambil kasus yang memuat setting pickup, lalu setting pickup dan dial dikerjakan mengikuti pakem relai jarak mengukur impedansi saluran ke titik gangguan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Recloser di tengah penyulang memiliki kurva lambat t = 0,42 s pada arus gangguan lokal 2800 A. OCR gardu induk disetel minimal t = 0,42 + 0,30 = 0,72 s pada 2800 A agar recloser selalu mengisolasi gangguan hilir lebih dulu.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data setting pickup dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga setting pickup dan dial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Sebutkan akibat operasional jika kurva gardu induk lebih cepat daripada kurva lambat recloser pada gangguan permanen di hilir recloser.</li>
+    <li>Mengapa OCR gardu sebaiknya menggunakan mode reset instan ketika berkoordinasi dengan recloser?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan setting pickup dan dial dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar setting pickup dan dial") dan subbab berikutnya ("Penerapan setting pickup dan dial pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas logika urutan hitungan sectionalizer elektronik secara rinci.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar setting pickup dan dial" sebagai bekal masuk; tanpa bekal itu, setting pickup dan dial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan setting pickup dan dial pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan setting pickup dan dial dengan pakem koordinasi waktu dan arus memberi selektivitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mengaitkan pembahasan reset Bab 10.D dengan penerapan penyulang udara nyata. <strong>Sumber:</strong> IEC 60255-151:2009; IEEE Std C37.112-2018 (koordinasi penyulang radial).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan setting pickup dan dial pada kasus nyata</h3></summary>
+  <summary><h3>C. Koordinasi awal OCR penyulang terhadap sekering cabang (cut-out)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan setting pickup dan dial secara tepat dalam rangkaian contoh penerapan gagasan setting pickup dan dial. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok setting pickup tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menetapkan aturan praktis menjaga selektivitas dasar antara OCR utama penyulang dengan sekering lebur di percabangan beban.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan setting pickup dalam contoh penerapan gagasan setting pickup dan dial</li>
-    <li>Pokok dial pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: relai jarak mengukur impedansi saluran ke titik gangguan; kerangka kerja terkait: zona proteksi tumpang tindih tanpa daerah buta</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pembedaan kurva minimum melting (awal leleh) dan total clearing (padam sempurna) sekering.</li>
+    <li>Alasan kurva Extremely Inverse (EI) menghasilkan margin paling sejajar dengan sekering cabang.</li>
+    <li>Penentuan batas arus atas koordinasi (maksimum arus di mana sekering masih sempat putus lebih dulu).</li>
+    <li>Konsekuensi penggunaan elemen 50 terhadap potensi sekering gagal melebur (fuse-saving) atau putus serentak.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti setting pickup dan dial sebagaimana dirumuskan pakem kelompok Sistem Proteksi dan Relai: recloser menutup kembali pada gangguan temporer 20 kV. Istilah penyusunnya — setting pickup; dial — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan setting pickup dan dial. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Syarat selektivitas hulu-hilir terhadap sekering menuntut t_OCR(I) ≥ K_fuse × t_fuse,total(I) (lazimnya margin minimal 0,15–0,25 s atau faktor 1,25–1,35).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur setting pickup dan dial diringkas oleh pakem kelompok berikut: relai jarak mengukur impedansi saluran ke titik gangguan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Sekering harus sudah selesai memadamkan busur sebelum OCR gardu menyelesaikan pergerakannya menuju trip.</p>
   <ul>
-    <li>Berangkat dari definisi setting pickup dan dial pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Identifikasi rating sekering terbesar yang terpasang di percabangan penyulang tersebut.</li>
+    <li>Baca kurva total clearing sekering pada arus gangguan maksimum titik cabang.</li>
+    <li>Pilih kurva EI atau VI untuk OCR penyulang agar tidak bersilangan di rentang arus menengah hingga tinggi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus setting pickup dari awal sampai akhir: rumusan soal, penerapan pakem relai diferensial bekerja instan untuk gangguan internal pada setting pickup dan dial, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Jika cabang memakai sekering 63 A dengan total clearing 0,18 s pada 1800 A, OCR penyulang harus tetap di atas 0,18 + 0,22 = 0,40 s pada 1800 A.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data setting pickup yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang setting pickup dan dial dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Mengapa rating sekering terbesar di suatu penyulang menjadi pembatas utama penyetelan kurva OCR gardu?</li>
+    <li>Bedakan tujuan menjaga jarak terhadap minimum melting versus total clearing.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan setting pickup dan dial dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung setting pickup dan dial") dan subbab berikutnya ("Batas keabsahan dan kegagalan model setting pickup dan dial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pemodelan grafik TCC lengkap multi-ukuran fuse dibahas mendalam pada Buku 45.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung setting pickup dan dial" sebagai bekal masuk; tanpa bekal itu, setting pickup dan dial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model setting pickup dan dial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem koordinasi waktu dan arus memberi selektivitas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil setting pickup dan dial sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada setting pickup dan dial rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan setting pickup dan dial. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem relai jarak mengukur impedansi saluran ke titik gangguan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menerapkan keunggulan kurva EI dari Bab 7.E. <strong>Sumber:</strong> IEC 60255-151:2009; IEEE Std C37.112-2018 (koordinasi penyulang radial).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model setting pickup dan dial</h3></summary>
+  <summary><h3>D. Strategi mengatasi penyulang sangat panjang dengan rasio I_f,min / I_L,max kecil</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan setting pickup dan dial secara tepat dalam rangkaian contoh penerapan gagasan setting pickup dan dial. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai setting pickup — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyusun opsi rekayasa ketika gangguan ujung saluran terlalu kecil untuk dibedakan jelas dari beban puncak normal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam contoh penerapan gagasan setting pickup dan dial</li>
-    <li>Pokok kegagalan model setting pickup pada subbab ini</li>
-    <li>Pokok dial pada subbab ini</li>
-    <li>Kerangka: relai arus lebih membaca CT dan memerintah PMT trip; kerangka kerja terkait: relai diferensial bekerja instan untuk gangguan internal</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Gejala klasik jendela pickup tertutup atau K_s &lt; 1,2 pada penyulang pedesaan puluhan kilometer.</li>
+    <li>Opsi 1: pemasangan recloser tengah saluran untuk memperpendek zona pengamatan OCR gardu.</li>
+    <li>Opsi 2: mengandalkan proteksi gangguan tanah (51N/51G) karena pickup jauh lebih rendah.</li>
+    <li>Opsi 3: penggunaan elemen 51V atau pemindahan ke rele jarak bila arus beban mendekati gangguan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: setting pickup dan dial dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — relai diferensial bekerja instan untuk gangguan internal. Unsur istilah yang menyusunnya (setting pickup; dial) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan setting pickup dan dial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Bila I_f2φ,ujung &lt; 1,5 × I_L,max, OCR fasa tunggal di gardu induk secara prinsip tidak dapat membedakan dengan aman beban puncak dari gangguan ujung.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada setting pickup dan dial bertumpu pada pakem kelompok ini: relai jarak mengukur impedansi saluran ke titik gangguan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Memaksakan pickup rendah pada kondisi tersebut akan menyebabkan pemadaman massal akibat trip beban lebih saat jam sibuk.</p>
   <ul>
-    <li>Tulis ulang soal setting pickup dan dial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Hitung rasio I_f2φ,ujung / I_L,max untuk setiap penyulang panjang.</li>
+    <li>Jika rasio &lt; 1,5, evaluasi penambahan recloser tengah dengan pickup lebih kecil sesuai arus beban segmen hilir.</li>
+    <li>Pastikan proteksi gangguan tanah 51N/51G tetap peka memutus gangguan fasa-tanah ujung.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan setting pickup dan dial diambil kasus yang memuat setting pickup, lalu setting pickup dan dial dikerjakan mengikuti pakem relai arus lebih membaca CT dan memerintah PMT trip sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Penyulang 28 km berbeban pangkal 260 A memiliki I_f2φ,ujung hanya 340 A (rasio 1,31). Memasang recloser di km 14 (beban hilir 90 A) memungkinkan pickup recloser disetel 120 A sehingga K_s melompat menjadi 340 / 120 = 2,83.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data setting pickup dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga setting pickup dan dial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Sebutkan keterbatasan OCR konvensional dalam melindungi penyulang berbeban besar tetapi sangat panjang.</li>
+    <li>Mengapa proteksi 51N/51G tidak terpengaruh oleh tingginya arus beban tiga fasa seimbang?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan setting pickup dan dial. Ruang subbab sebelumnya ("Penerapan setting pickup dan dial pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait setting pickup dan dial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Detail perhitungan rele jarak mho/quadrilateral untuk saluran panjang diuraikan di Buku 42.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan setting pickup dan dial pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, setting pickup dan dial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait setting pickup dan dial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan setting pickup dan dial dengan pakem zona proteksi tumpang tindih tanpa daerah buta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mengaitkan analisis sensitivitas Bab 11.C dengan arsitektur jaringan distribusi. <strong>Sumber:</strong> IEC 60255-151:2009; IEEE Std C37.112-2018 (koordinasi penyulang radial).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait setting pickup dan dial</h3></summary>
+  <summary><h3>E. Daftar periksa kelayakan akhir setting OCR penyulang sebelum komisioning</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan setting pickup dan dial secara tepat dalam rangkaian contoh penerapan gagasan setting pickup dan dial. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok setting pickup tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyediakan gerbang verifikasi sistematis agar tidak ada kesalahan angka, satuan, atau batas fisik sebelum lembar setting disahkan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait setting pickup dalam contoh penerapan gagasan setting pickup dan dial</li>
-    <li>Pokok dial pada subbab ini</li>
-    <li>Kerangka: recloser menutup kembali pada gangguan temporer 20 kV; kerangka kerja terkait: relai arus lebih membaca CT dan memerintah PMT trip</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Kecocokan rasio CT di lapangan dengan rasio yang dipakai dalam perhitungan.</li>
+    <li>Kesesuaian nilai pickup terhadap beban puncak, KHA, CLPU, dan sensitivitas ujung.</li>
+    <li>Pengecekan margin selektivitas minimal di arus gangguan maksimum serta minimum.</li>
+    <li>Kejelasan penulisan satuan primer/sekunder, standar kurva (IEC/IEEE), TMS/TD, dan mode reset.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah setting pickup dan dial, dibaca persis dalam pakem kelompok Sistem Proteksi dan Relai: zona proteksi tumpang tindih tanpa daerah buta. Istilah penyusunnya — setting pickup; dial — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan setting pickup dan dial. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Daftar periksa pra-komisioning memastikan setiap asumsi desain telah diverifikasi ulang terhadap data instalasi aktual.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: recloser menutup kembali pada gangguan temporer 20 kV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks setting pickup dan dial.</p>
+  <p>Satu kesalahan satuan (memasukkan nilai primer ke kolom sekunder) atau tertukarnya nama kurva IEC/IEEE dapat menggagalkan seluruh koordinasi.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada setting pickup dan dial, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Verifikasi ulang rasio CT dan tap aktif di panel serta kotak terminal luar.</li>
+    <li>Cek tanda tangan dan perhitungan ulang semua angka kunci (I_s, TMS, I_50, waktu trip di M = 2 dan M = 10).</li>
+    <li>Konfirmasi kesesuaian mode reset dan batas saturasi CT sebelum uji injeksi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan setting pickup dan dial yang memuat setting pickup: diketahui dan ditanyakan ditulis lebih dulu, pakem relai jarak mengukur impedansi saluran ke titik gangguan diterapkan pada setting pickup dan dial baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Audit lembar setting menemukan nilai 51N tertulis 1,0 A tanpa label 'sekunder' pada CT 400/5 A; konfirmasi berhasil mencegah teknisi menyetel 0,2 × I_n secara keliru.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada setting pickup diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada setting pickup dan dial, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Susun lima pertanyaan pemeriksaan tercepat yang wajib dijawab sebelum menyetujui lembar setting baru.</li>
+    <li>Mengapa pengecekan silang dengan dua nilai M berbeda efektif menangkap kesalahan input jenis kurva?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan setting pickup dan dial dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model setting pickup dan dial") dan subbab berikutnya ("Sintesis sementara mengenai setting pickup dan dial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Prosedur pelaksanaan uji injeksi sekunder dibahas terperinci di Bab 19.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model setting pickup dan dial" sebagai bekal masuk; tanpa bekal itu, setting pickup dan dial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai setting pickup dan dial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem koordinasi waktu dan arus memberi selektivitas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai setting pickup dan dial</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan setting pickup dan dial secara tepat dalam rangkaian contoh penerapan gagasan setting pickup dan dial. Pada akhir subbab, pembaca sanggup membedakan setting pickup dari dial dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan setting pickup dan dial.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai setting pickup dalam contoh penerapan gagasan setting pickup dan dial</li>
-    <li>Pokok dial pada subbab ini</li>
-    <li>Kerangka: relai diferensial bekerja instan untuk gangguan internal; kerangka kerja terkait: koordinasi waktu dan arus memberi selektivitas</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: setting pickup dan dial dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — zona proteksi tumpang tindih tanpa daerah buta. Pembaca dikenalkan pada kosakata pokoknya — setting pickup; dial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan setting pickup dan dial, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada setting pickup dan dial bertumpu pada pakem kelompok ini: relai jarak mengukur impedansi saluran ke titik gangguan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal setting pickup dan dial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan setting pickup dan dial diambil kasus yang memuat setting pickup, lalu setting pickup dan dial dikerjakan mengikuti pakem recloser menutup kembali pada gangguan temporer 20 kV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data setting pickup dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga setting pickup dan dial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan setting pickup dan dial. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait setting pickup dan dial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait setting pickup dan dial" sebagai bekal masuk; tanpa bekal itu, setting pickup dan dial kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan setting pickup dan dial untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang definite time". Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan setting pickup dan dial dengan pakem relai diferensial bekerja instan untuk gangguan internal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup studi aplikasi penyulang dan mengantarkan ke proteksi transformator di Bab 16. <strong>Sumber:</strong> IEC 60255-151:2009; IEEE Std C37.112-2018 (koordinasi penyulang radial).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Sejarah perkembangan pemahaman tentang definite time</h2></summary>
+<summary><h2>Bab 16: Aplikasi OCR pada Sisi Primer Transformator Tenaga dan Arus Inrush</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse" (Bidang Kelistrikan, cabang Instalasi, Proteksi, dan Keselamatan Listrik, kelompok Sistem Proteksi dan Relai). Isi bab bergerak melalui pengertian definite time dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar definite time; Mekanisme definite time langkah demi langkah; Batas keabsahan dan kegagalan model definite time. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang definite time sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan penerapan OCR non-unit pada sisi primer transformator: konversi arus nominal dan gangguan melalui impedansi serta vektor grup, ketahanan terhadap inrush magnetisasi, setting high-set 50, batas termal kerusakan, dan koordinasi primer–sekunder.</p>
 
   <details>
-  <summary><h3>A. Pengertian definite time dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Peran OCR sisi primer transformator tenaga sebagai pengaman utama dan cadangan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan definite time secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang definite time. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai definite time — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan batas tanggung jawab OCR pada sisi tegangan tinggi transformator distribusi dan daya tanpa mencampurkannya dengan rele diferensial atau Buchholz.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian definite time dalam sejarah perkembangan pemahaman tentang definite time</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: relai arus lebih membaca CT dan memerintah PMT trip; dimensi hitung terkait: zona proteksi tumpang tindih tanpa daerah buta</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pemanfaatan OCR (50/51) sebagai pengaman utama pada trafo distribusi berdaya kecil hingga menengah.</li>
+    <li>Pemanfaatan OCR sebagai cadangan eksternal (through-fault backup) pada trafo daya besar yang sudah memakai 87T.</li>
+    <li>Kewajiban memetakan arus gangguan sisi sekunder ke sisi primer melalui perbandingan rasio tegangan (vektor grup).</li>
+    <li>Batas tegas: buku ini tidak membahas rele diferensial 87T (Buku 41), Buchholz (Buku 43), maupun REF (Buku 44).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti definite time sebagaimana dirumuskan pakem kelompok Sistem Proteksi dan Relai: koordinasi waktu dan arus memberi selektivitas. Unsur istilah yang menyusunnya (definite time) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang definite time umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Arus nominal primer trafo I_n,HV = S_n / (√3 · V_HV). Arus gangguan sisi sekunder yang dirujuk ke sisi primer mengikuti perbandingan tegangan dan tipe belitan (Dyn5, Dyn11, YNd5).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur definite time diringkas oleh pakem kelompok berikut: relai jarak mengukur impedansi saluran ke titik gangguan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Proteksi OCR primer tidak boleh trip oleh arus inrush saat penyalaan maupun oleh gangguan sekunder yang seharusnya diputus PMT sisi sekunder.</p>
   <ul>
-    <li>Berangkat dari definisi definite time pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Hitung arus nominal primer I_n,HV dari daya semu S_n (MVA atau kVA) dan tegangan nominal V_HV.</li>
+    <li>Hitung arus gangguan maksimum di bus sekunder lalu konversikan ke arus fasa sisi primer.</li>
+    <li>Pastikan efek vektor grup (misal Dyn11 pada gangguan fasa-ke-fasa sekunder) diperhitungkan pada arus fasa primer.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus definite time dari awal sampai akhir: rumusan soal, penerapan pakem zona proteksi tumpang tindih tanpa daerah buta pada definite time, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Trafo 2000 kVA, 20/0,4 kV, Z_k = 6% memiliki I_n,HV = 2000 / (√3 × 20) = 57,7 A. Arus hubung singkat tiga fasa di bus sekunder (sumber tak terbatas) setara 57,7 / 0,06 = 962 A di sisi primer.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data definite time yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang definite time dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung arus nominal primer dan arus gangguan maksimum sekunder (dirujuk ke primer) untuk trafo 1000 kVA, 20/0,4 kV, Z_k = 5%.</li>
+    <li>Mengapa transformator daya besar tetap memerlukan OCR meskipun sudah dilengkapi rele diferensial 87T dan Buchholz?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang definite time. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar definite time") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rancangan bias persentase dan penguncian harmonisa kedua rele diferensial 87T dikupas khusus pada Buku 41.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, definite time meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang definite time. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar definite time", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem relai diferensial bekerja instan untuk gangguan internal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil definite time sebagai bahan mentahnya.</p>
+  <p>Melanjutkan pembahasan arus transien di Bab 3.D dan membuka perancangan elemen trafo di Bab 16.B. <strong>Sumber:</strong> IEC 60076-5:2006; IEEE Std C57.109-2018 (kurva kerusakan termal transformator).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar definite time</h3></summary>
+  <summary><h3>B. Titik arus inrush magnetisasi dan ketahanan OCR saat energisasi trafo</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan definite time secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang definite time. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai definite time — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memastikan kurva 51 dan elemen 50 pada sisi primer transformator tidak mengalami salah kerja akibat lonjakan arus magnetisasi sesaat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang definite time</li>
-    <li>Pokok hubungan dasar definite time pada subbab ini</li>
-    <li>Kerangka: relai diferensial bekerja instan untuk gangguan internal; kerangka kerja terkait: relai jarak mengukur impedansi saluran ke titik gangguan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Besar tipikal titik inrush magnetisasi: 8–12 × I_n selama 0,10 s (pedoman praktis evaluasi proteksi trafo).</li>
+    <li>Sifat asimetris satu arah arus inrush yang kaya komponen harmonisa kedua.</li>
+    <li>Kewajiban menempatkan kurva 51 dan elemen 50 secara aman di kanan-atas titik inrush.</li>
+    <li>Perbedaan ketahanan terhadap inrush antara kurva SI, VI, dan EI pada setting TMS rendah.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: definite time dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — relai jarak mengukur impedansi saluran ke titik gangguan. Pembaca dikenalkan pada kosakata pokoknya — definite time — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang definite time, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Titik uji inrush praktis dimodelkan pada (I_inrush ≈ 8–12 × I_n, t ≈ 0,10 s) untuk verifikasi cepat kurva OCR sisi primer.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada definite time bertumpu pada pakem kelompok ini: relai arus lebih membaca CT dan memerintah PMT trip. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Apabila waktu trip OCR pada 10 × I_n lebih singkat daripada 0,10 s, transformator berisiko langsung trip setiap kali PMT primer ditutup.</p>
   <ul>
-    <li>Tulis ulang soal definite time dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Plot titik inrush (misal 10 × I_n pada 0,10 s) pada grafik waktu-arus sisi primer trafo.</li>
+    <li>Uji waktu operasi kurva 51 pada M = 10 × I_n / I_pickup; pastikan ≥ 0,15–0,20 s agar memberi ruang aman.</li>
+    <li>Verifikasi pula agar setting elemen seketika I_50 tidak tersentuh oleh puncak inrush.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang definite time diambil kasus yang memuat definite time, lalu definite time dikerjakan mengikuti pakem relai diferensial bekerja instan untuk gangguan internal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Untuk trafo 2000 kVA (I_n = 57,7 A), titik inrush 10 × I_n adalah 577 A selama 0,10 s. Bila pickup 51 disetel 75 A (M = 7,69) dengan SI TMS = 0,15, waktu trip adalah 0,15 × 3,34 = 0,50 s — aman jauh di atas 0,10 s.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data definite time dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga definite time harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Uji ulang waktu trip pada contoh di atas bila kurva diganti ke EI TMS = 0,15 pada M = 7,69.</li>
+    <li>Faktor fisik apa saja yang menyebabkan besar arus inrush berbeda-beda setiap kali trafo dinyalakan?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang definite time dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian definite time dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme definite time langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas algoritma second-harmonic blocking internal rele diferensial (Buku 41).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian definite time dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, definite time kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme definite time langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang definite time dengan pakem zona proteksi tumpang tindih tanpa daerah buta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada definite time, kekeliruan khas pembaca adalah tertukar antara definite time dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Berhubungan erat dengan penetapan pickup high-set primer pada Bab 16.C. <strong>Sumber:</strong> IEC 60076-5:2006; IEEE Std C57.109-2018 (kurva kerusakan termal transformator).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme definite time langkah demi langkah</h3></summary>
+  <summary><h3>C. Setting elemen high-set (50) primer trafo terhadap gangguan sekunder dan inrush</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan definite time secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang definite time. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil definite time dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menentukan ambang pickup I_50 sisi primer agar hanya menangkap gangguan hubung singkat internal primer atau bushing HV.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme definite time langkah demi langkah dalam sejarah perkembangan pemahaman tentang definite time</li>
-    <li>Kerangka: relai jarak mengukur impedansi saluran ke titik gangguan; kerangka kerja terkait: relai arus lebih membaca CT dan memerintah PMT trip</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Batas bawah pertama: ≥ 1,25–1,35 × arus gangguan tiga fasa maksimum bus sekunder (dirujuk ke primer).</li>
+    <li>Batas bawah kedua: aman di atas puncak arus inrush magnetisasi (lazimnya 10–14 × I_n bila tanpa tunda).</li>
+    <li>Penggunaan nilai terbesar dari kedua batas bawah sebagai I_50 final.</li>
+    <li>Opsi penundaan kecil 0,06–0,10 s pada I_50 agar lebih kebal terhadap puncak transien awal inrush.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: definite time dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — relai jarak mengukur impedansi saluran ke titik gangguan. Unsur istilah yang menyusunnya (definite time) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang definite time umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>I_50,HV = max(K_50 × I_f,LV,max(ref HV), K_inrush × I_n,HV), dengan K_50 ≈ 1,25–1,35 dan K_inrush lazimnya 10–12 (tanpa tunda) atau 8–10 (tunda singkat).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada definite time bertumpu pada pakem kelompok ini: recloser menutup kembali pada gangguan temporer 20 kV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Aturan nilai maksimum menjamin elemen seketika tidak salah trip baik karena gangguan eksternal di sisi sekunder maupun karena penyalaan trafo.</p>
   <ul>
-    <li>Tulis ulang soal definite time dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Hitung arus gangguan maksimum bus sekunder yang dirujuk ke sisi primer dan kalikan 1,30.</li>
+    <li>Hitung perkalian arus nominal primer trafo dengan faktor inrush yang sesuai.</li>
+    <li>Ambil angka terbesar di antara keduanya dan pastikan masih di bawah arus gangguan bus primer.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang definite time diambil kasus yang memuat definite time, lalu definite time dikerjakan mengikuti pakem relai diferensial bekerja instan untuk gangguan internal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pada trafo 2000 kVA (I_n = 57,7 A, Z_k = 6%): 1,30 × 962 A = 1251 A, sedangkan 12 × 57,7 A = 692 A. Di sini gangguan sekunder mendominasi sehingga dipilih I_50 = 1300 A.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data definite time dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga definite time harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung I_50 pada trafo 2000 kVA dengan Z_k = 10% (arus gangguan sekunder turun) dan tentukan batas mana yang kini mendominasi.</li>
+    <li>Mengapa untuk trafo berimpedansi tinggi, batas inrush justru sering mengalahkan batas gangguan sekunder?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang definite time dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar definite time") dan subbab berikutnya ("Batas keabsahan dan kegagalan model definite time") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Batas kejenuhan CT HV dibahas mengikuti metodologi Bab 13.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar definite time" sebagai bekal masuk; tanpa bekal itu, definite time kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model definite time", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang definite time dengan pakem koordinasi waktu dan arus memberi selektivitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada definite time, kekeliruan khas pembaca adalah tertukar antara definite time dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menerapkan rumus margin high-set dari Bab 14.B ke aset transformator nyata. <strong>Sumber:</strong> IEC 60076-5:2006; IEEE Std C57.109-2018 (kurva kerusakan termal transformator).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model definite time</h3></summary>
+  <summary><h3>D. Kurva ketahanan kerusakan termal transformator (ANSI/IEEE C57.109 dan IEC 60076-5)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan definite time secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang definite time. Pada akhir subbab, pembaca sanggup membedakan definite time dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang definite time.</p>
+  <p>Memeriksa agar kurva 51 sisi primer tidak pernah memotong kurva batas ketahanan termal dan mekanik belitan transformator.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam sejarah perkembangan pemahaman tentang definite time</li>
-    <li>Pokok kegagalan model definite time pada subbab ini</li>
-    <li>Kerangka: relai jarak mengukur impedansi saluran ke titik gangguan; dimensi hitung terkait: zona proteksi tumpang tindih tanpa daerah buta</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Makna kurva batas kerusakan (damage curve) trafo: 2 detik pada arus hubung singkat simetris maksimum.</li>
+    <li>Perubahan bentuk kurva kerusakan untuk trafo kategori I–IV menurut standar internasional.</li>
+    <li>Penggunaan faktor koreksi 0,58 untuk gangguan satu fasa-ke-tanah sekunder pada trafo vektor Dyn.</li>
+    <li>Syarat koordinasi ideal: kurva 51 primer berada nyaman di antara kurva beban/inrush (bawah-kiri) dan kurva kerusakan (atas-kanan).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah definite time, dibaca persis dalam pakem kelompok Sistem Proteksi dan Relai: koordinasi waktu dan arus memberi selektivitas. Unsur istilah yang menyusunnya (definite time) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang definite time umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Batas termal sederhana memenuhi I²·t ≤ (I_sc)² × 2 s (dengan I_sc = I_n / z_k pada impedansi sumber tak terbatas).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: relai jarak mengukur impedansi saluran ke titik gangguan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks definite time.</p>
+  <p>Setiap detik tambahan pada arus hubung singkat besar memperpendek umur isolasi kertas trafo dan menaikkan risiko deformasi belitan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada definite time, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Plot titik I_sc (pada 2 s) dan tarik kurva I²·t yang sesuai spesifikasi trafo.</li>
+    <li>Verifikasi bahwa waktu total pemutusan t_clear sisi primer selalu berada di bawah kurva tersebut.</li>
+    <li>Jika trafo vektor Dyn mengalami gangguan fasa-tanah sekunder, periksa sensitivitas arus primer yang hanya sekitar 0,58 × arus sekunder dirujuk.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang definite time yang memuat definite time: diketahui dan ditanyakan ditulis lebih dulu, pakem zona proteksi tumpang tindih tanpa daerah buta diterapkan pada definite time baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Trafo 2000 kVA (I_n = 57,7 A, Z_k = 6%) memiliki I_sc = 962 A pada batas tahan 2,0 s. Kurva 51 primer harus memutus gangguan 962 A jauh sebelum 2,0 s (misal 0,65–0,90 s agar masih selektif dengan PMT sekunder).</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada definite time diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada definite time, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Hitung arus batas tahan 2 detik pada trafo 10 MVA, 20/6,6 kV, Z_k = 8% (dirujuk ke sisi 20 kV).</li>
+    <li>Mengapa proteksi trafo vektor Dyn memiliki celah sensitivitas ketika gangguan satu fasa-tanah terjadi di belitan delta atau bintang?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang definite time dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme definite time langkah demi langkah") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam definite time") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas pengujian hubung singkat dinamis pabrik maupun analisis gas terlarut (DGA).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme definite time langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, definite time kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam definite time", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem relai arus lebih membaca CT dan memerintah PMT trip dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melengkapi verifikasi batas termal dari Bab 12.B. <strong>Sumber:</strong> IEC 60076-5:2006; IEEE Std C57.109-2018 (kurva kerusakan termal transformator).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam definite time</h3></summary>
+  <summary><h3>E. Koordinasi OCR primer terhadap OCR sekunder dan penyulang hilir</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan definite time secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang definite time. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil definite time dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyusun urutan waktu berjenjang antara penyulang keluar sekunder, PMT incoming sekunder, dan PMT sisi primer trafo.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam definite time dalam sejarah perkembangan pemahaman tentang definite time</li>
-    <li>Kerangka: relai jarak mengukur impedansi saluran ke titik gangguan; kerangka kerja terkait: koordinasi waktu dan arus memberi selektivitas</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Tiga lapis pengaman pada trafo distribusi/gardu: penyulang keluar → incomer LV/MV → primer HV.</li>
+    <li>Pemilihan nilai pickup primer lazimnya 1,2–1,5 × I_n,HV agar mengizinkan beban darurat singkat trafo.</li>
+    <li>Menjaga selektivitas tetap utuh pada arus gangguan maksimum sisi sekunder tanpa menembus kurva kerusakan trafo.</li>
+    <li>Pemanfaatan elemen 50N/51N pada sisi bintang sekunder untuk melengkapi gangguan tanah yang kurang terbaca di sisi primer.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti definite time sebagaimana dirumuskan pakem kelompok Sistem Proteksi dan Relai: relai diferensial bekerja instan untuk gangguan internal. Istilah penyusunnya — definite time — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang definite time. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Margin waktu koordinasi sisi primer ke incomer sekunder Δt = t_HV(I_f,LV,max) − t_LV(I_f,LV,max) ≥ 0,25–0,40 s.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur definite time diringkas oleh pakem kelompok berikut: recloser menutup kembali pada gangguan temporer 20 kV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Jika trafo memakai pendinginan bertingkat (ONAN/ONAF), batas beban lebih pickup wajib mengacu pada kapasitas maksimum atau disertai kurva alarm termal.</p>
   <ul>
-    <li>Berangkat dari definisi definite time pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tentukan kurva dan waktu trip incomer sekunder terlebih dahulu.</li>
+    <li>Tambahkan margin Δt pada arus gangguan maksimum bus sekunder (dirujuk ke sisi primer).</li>
+    <li>Pilih kurva (umumnya SI atau VI) dan TMS sisi primer agar berada di bawah batas 2 detik trafo.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus definite time dari awal sampai akhir: rumusan soal, penerapan pakem relai jarak mengukur impedansi saluran ke titik gangguan pada definite time, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Bila incomer sekunder memutus gangguan 962 A (dirujuk ke primer) dalam 0,55 s, maka OCR primer disetel ~0,90 s pada 962 A sehingga masih menyisakan ruang lebih dari 1,0 s di bawah batas termal 2,0 s.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data definite time yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang definite time dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Mengapa gangguan satu fasa-tanah di sisi sekunder trafo Dyn lebih tepat ditangani oleh elemen 51N sekunder daripada menunggu OCR primer?</li>
+    <li>Sebutkan tiga kurva yang harus selalu tampil bersama pada satu plot proteksi arus lebih transformator.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang definite time. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model definite time") dan subbab berikutnya ("Sintesis sementara mengenai definite time") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Proteksi gangguan tanah terbatas khusus belitan (64REF) dikupas tersendiri pada Buku 44.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model definite time" sebagai bekal masuk; tanpa bekal itu, definite time kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai definite time", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem koordinasi waktu dan arus memberi selektivitas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil definite time sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai definite time</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan definite time secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang definite time. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok definite time tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai definite time dalam sejarah perkembangan pemahaman tentang definite time</li>
-    <li>Kerangka: relai diferensial bekerja instan untuk gangguan internal; kerangka kerja terkait: zona proteksi tumpang tindih tanpa daerah buta</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: definite time dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — relai arus lebih membaca CT dan memerintah PMT trip. Unsur istilah yang menyusunnya (definite time) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang definite time umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada definite time bertumpu pada pakem kelompok ini: recloser menutup kembali pada gangguan temporer 20 kV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal definite time dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang definite time diambil kasus yang memuat definite time, lalu definite time dikerjakan mengikuti pakem koordinasi waktu dan arus memberi selektivitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data definite time dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga definite time harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang definite time. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam definite time") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam definite time" sebagai bekal masuk; tanpa bekal itu, definite time kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang definite time untuk dipakai pada bab berikutnya, "Mekanisme di balik extremely Inverse (EI)". Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang definite time dengan pakem relai jarak mengukur impedansi saluran ke titik gangguan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup aplikasi trafo dan mengantarkan ke proteksi motor induksi di Bab 17. <strong>Sumber:</strong> IEC 60076-5:2006; IEEE Std C57.109-2018 (kurva kerusakan termal transformator).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Mekanisme di balik extremely Inverse (EI)</h2></summary>
+<summary><h2>Bab 17: Aplikasi OCR pada Motor Induksi Tegangan Menengah dan Beban Berdinamika Tinggi</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse" (Bidang Kelistrikan, cabang Instalasi, Proteksi, dan Keselamatan Listrik, kelompok Sistem Proteksi dan Relai). Isi bab bergerak melalui pengertian extremely Inverse (EI) dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung extremely Inverse (EI); Batas keabsahan dan kegagalan model extremely Inverse (EI); Salah tafsir yang lazim mengenai extremely Inverse (EI). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik extremely Inverse (EI) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas penerapan OCR pada motor induksi (jendela starting vs macet rotor, pemilihan kurva LTI/EI, setting high-set 50, keterbatasan dibanding kode 49) serta penyesuaian singkat pada beban kapasitor dan industri dinamis.</p>
 
   <details>
-  <summary><h3>A. Pengertian extremely Inverse (EI) dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Karakteristik arus asut (starting) dan batas waktu macet rotor motor induksi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan extremely Inverse (EI) secara tepat dalam rangkaian mekanisme di balik extremely Inverse (EI). Pada akhir subbab, pembaca sanggup membedakan extremely Inverse (EI) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik extremely Inverse (EI).</p>
+  <p>Menjelaskan dua titik kurva fisik utama yang mengapit pengaturan OCR pada motor induksi tegangan menengah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian extremely Inverse (EI) dalam mekanisme di balik extremely Inverse (EI)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: zona proteksi tumpang tindih tanpa daerah buta; dimensi hitung terkait: koordinasi waktu dan arus memberi selektivitas</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Lonjakan arus asut motor Direct-On-Line (DOL) sebesar 5–8 × I_n selama beberapa detik hingga belasan detik.</li>
+    <li>Perbedaan batas waktu macet rotor (locked-rotor withstand time) dalam kondisi dingin (cold) dan panas (hot).</li>
+    <li>Penurunan waktu asut dibanding kondisi normal bila tegangan busbar anjlok saat motor besar start.</li>
+    <li>Risiko kerusakan isolasi rotor akibat panas berlebih bila motor gagal berputar dan proteksi terlambat trip.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah extremely Inverse (EI), dibaca persis dalam pakem kelompok Sistem Proteksi dan Relai: koordinasi waktu dan arus memberi selektivitas. Pembaca dikenalkan pada kosakata pokoknya — extremely Inverse (EI) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik extremely Inverse (EI), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Jendela operasi aman motor berada di atas kurva starting (I_start, t_start) namun di bawah batas macet rotor panas (I_LR, t_LR,hot).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: relai arus lebih membaca CT dan memerintah PMT trip. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks extremely Inverse (EI).</p>
+  <p>Proteksi motor yang hanya memakai kurva SI/EI tanpa memperhatikan kedua titik tersebut dapat trip palsu saat asut atau membiarkan rotor terbakar saat macet.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada extremely Inverse (EI), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Kumpulkan lembar data motor dari pabrikan: I_n, I_start / I_n, t_start (pada 100% dan 80% tegangan), serta t_LR,hot dan t_LR,cold.</li>
+    <li>Plot kurva arus asut beserta kurva batas macet rotor pada grafik log-log.</li>
+    <li>Pastikan durasi starting tetap jelas lebih pendek daripada t_LR,hot.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik extremely Inverse (EI) yang memuat extremely Inverse (EI): diketahui dan ditanyakan ditulis lebih dulu, pakem zona proteksi tumpang tindih tanpa daerah buta diterapkan pada extremely Inverse (EI) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Motor 6,6 kV dengan I_n = 85 A, I_start = 6 × I_n (510 A), t_start = 8 s, dan t_LR,hot = 14 s memiliki ruang sempit 6 detik di mana kurva proteksi harus duduk aman.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada extremely Inverse (EI) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada extremely Inverse (EI), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Mengapa verifikasi waktu asut motor wajib ikut dicek pada kondisi tegangan 80% nominal?</li>
+    <li>Bedakan tujuan t_LR,cold dengan t_LR,hot dalam analisis pengoperasian ulang motor.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik extremely Inverse (EI). Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung extremely Inverse (EI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas desain kumparan sangkar tupai maupun metode starting soft-starter/VSD.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, extremely Inverse (EI) meletakkan bekal bagi seluruh rangkaian mekanisme di balik extremely Inverse (EI). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung extremely Inverse (EI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem recloser menutup kembali pada gangguan temporer 20 kV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi dasar pemilihan kurva LTI/EI motor di Bab 17.B. <strong>Sumber:</strong> IEC 60255-151:2009; IEC 60871-1:2014 (kapasitor); panduan proteksi motor MV.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung extremely Inverse (EI)</h3></summary>
+  <summary><h3>B. Pemilihan kurva IDMT/LTI untuk melewati arus asut namun melindungi macet rotor</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan extremely Inverse (EI) secara tepat dalam rangkaian mekanisme di balik extremely Inverse (EI). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai extremely Inverse (EI) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menunjukkan bagaimana kurva Extremely Inverse atau Long-Time Inverse disesuaikan agar melewati profil starting motor tanpa memotong batas macet rotor.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam mekanisme di balik extremely Inverse (EI)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung extremely Inverse (EI) pada subbab ini</li>
-    <li>Kerangka: relai arus lebih membaca CT dan memerintah PMT trip; kerangka kerja terkait: zona proteksi tumpang tindih tanpa daerah buta</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Penetapan pickup fasa 51 motor lazimnya 1,15–1,25 × I_n (bergantung service factor motor).</li>
+    <li>Pengujian waktu trip kurva SI, EI, dan LTI pada titik M_start = I_start / I_pickup.</li>
+    <li>Alasan LTI (k = 120) sangat efektif untuk motor ber-inersi tinggi (t_start ≥ 10–15 s).</li>
+    <li>Pemanfaatan elemen macet rotor terpisah (51LR) pada rele proteksi motor modern bila t_start mendekati t_LR,hot.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti extremely Inverse (EI) sebagaimana dirumuskan pakem kelompok Sistem Proteksi dan Relai: relai diferensial bekerja instan untuk gangguan internal. Pembaca dikenalkan pada kosakata pokoknya — extremely Inverse (EI) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik extremely Inverse (EI), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Bila I_pickup = 1,2 × I_n dan I_start = 6 × I_n, maka rasio starting M_start = 6 / 1,2 = 5,0.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur extremely Inverse (EI) diringkas oleh pakem kelompok berikut: zona proteksi tumpang tindih tanpa daerah buta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Waktu trip rele pada M_start wajib memenuhi t_start + margin ≤ t_relay(M_start) &lt; t_LR,hot.</p>
   <ul>
-    <li>Berangkat dari definisi extremely Inverse (EI) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tetapkan I_pickup di atas arus beban kontinu sesuai service factor motor.</li>
+    <li>Hitung M_start = I_start / I_pickup.</li>
+    <li>Uji TMS pada kurva EI atau LTI sehingga t_relay(M_start) duduk aman di antara t_start dan t_LR,hot.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus extremely Inverse (EI) dari awal sampai akhir: rumusan soal, penerapan pakem relai arus lebih membaca CT dan memerintah PMT trip pada extremely Inverse (EI), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Pada contoh motor 6,6 kV (I_n = 85 A, I_pickup = 102 A, I_start = 510 A → M = 5,0, t_start = 8 s, t_LR,hot = 14 s), kurva LTI dengan TMS = 0,36 menghasilkan t_op = 0,36 × 30,0 = 10,80 s — tepat di tengah jendela aman!</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data extremely Inverse (EI) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang extremely Inverse (EI) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung TMS kurva IEC EI agar memberi waktu trip yang sama (10,8 s) pada M = 5,0 dan nilai apakah angkanya masih dalam rentang rele standar.</li>
+    <li>Mengapa motor yang gagal start pada detik ke-12 tidak boleh dibiarkan menunggu kurva SI TMS tinggi?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik extremely Inverse (EI). Ruang subbab sebelumnya ("Pengertian extremely Inverse (EI) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model extremely Inverse (EI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Detail konstanta termal pemanasan dan pendinginan model kode 49 (IEC 60255-149) tidak dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian extremely Inverse (EI) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, extremely Inverse (EI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model extremely Inverse (EI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem koordinasi waktu dan arus memberi selektivitas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil extremely Inverse (EI) sebagai bahan mentahnya.</p>
+  <p>Menerapkan rumus kurva LTI dari Bab 8.B ke kasus nyata. <strong>Sumber:</strong> IEC 60255-151:2009; IEC 60871-1:2014 (kapasitor); panduan proteksi motor MV.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model extremely Inverse (EI)</h3></summary>
+  <summary><h3>C. Setting elemen seketika (50) motor terhadap arus subtransien awal starting</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan extremely Inverse (EI) secara tepat dalam rangkaian mekanisme di balik extremely Inverse (EI). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok extremely Inverse (EI) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menentukan ambang pickup I_50 motor agar memutus hubung singkat terminal seketika namun kebal terhadap lonjakan siklus pertama saat motor dinyalakan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam mekanisme di balik extremely Inverse (EI)</li>
-    <li>Pokok kegagalan model extremely Inverse (EI) pada subbab ini</li>
-    <li>Kerangka: koordinasi waktu dan arus memberi selektivitas; kerangka kerja terkait: zona proteksi tumpang tindih tanpa daerah buta</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Puncak sesaat asimetris arus starting pada setengah siklus pertama dapat melampaui 1,6–2,0 × nilai RMS I_start.</li>
+    <li>Aturan praktis faktor keamanan I_50 motor: 1,7–2,0 × I_start (seketika murni) atau 1,25–1,4 × I_start (bila tunda singkat 0,06–0,10 s).</li>
+    <li>Peran elemen 50 melindungi kabel feeder motor dan kotak terminal dari gangguan fasa-fasa besar.</li>
+    <li>Kewaspadaan terhadap arus gangguan balik motor besar ketika terjadi gangguan di busbar utama.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti extremely Inverse (EI) sebagaimana dirumuskan pakem kelompok Sistem Proteksi dan Relai: relai diferensial bekerja instan untuk gangguan internal. Pembaca dikenalkan pada kosakata pokoknya — extremely Inverse (EI) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik extremely Inverse (EI), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>I_50,motor ≥ K_asym × I_start,rms, dengan K_asym ≈ 1,7–2,0 untuk elemen seketika murni (tanpa tunda).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur extremely Inverse (EI) diringkas oleh pakem kelompok berikut: relai arus lebih membaca CT dan memerintah PMT trip. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Menyetel I_50 hanya sedikit di atas I_start,rms (misal 1,2× tanpa tunda) hampir pasti menyebabkan trip saat penyalaan pertama.</p>
   <ul>
-    <li>Berangkat dari definisi extremely Inverse (EI) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Ambil nilai arus starting RMS I_start dari kurva pabrikan.</li>
+    <li>Kalikan dengan K_asym sesuai keberadaan filter DC dan waktu tunda elemen 50.</li>
+    <li>Pastikan nilai akhir I_50 masih berada di bawah arus hubung singkat minimum terminal motor.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus extremely Inverse (EI) dari awal sampai akhir: rumusan soal, penerapan pakem recloser menutup kembali pada gangguan temporer 20 kV pada extremely Inverse (EI), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Untuk motor 6,6 kV dengan I_start = 510 A RMS, setting seketika murni memakai I_50 = 1,8 × 510 = 918 A (praktis disetel 950 A). Jika diberi tunda singkat 0,08 s, nilai dapat diturunkan menjadi 1,35 × 510 ≈ 700 A.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data extremely Inverse (EI) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang extremely Inverse (EI) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung setting I_50 murni bila motor memiliki I_n = 120 A dan rasio starting 6,5×.</li>
+    <li>Jelaskan risiko membiarkan I_50 disetel terlalu tinggi hingga melampaui arus gangguan dua fasa di terminal motor.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik extremely Inverse (EI). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung extremely Inverse (EI)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai extremely Inverse (EI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas kontribusi arus hubung singkat balik (motor backfeed) ke busbar pada analisis IEEE 1584.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung extremely Inverse (EI)" sebagai bekal masuk; tanpa bekal itu, extremely Inverse (EI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai extremely Inverse (EI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem relai jarak mengukur impedansi saluran ke titik gangguan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil extremely Inverse (EI) sebagai bahan mentahnya.</p>
+  <p>Melengkapi penerapan elemen 50 dari Bab 14.B. <strong>Sumber:</strong> IEC 60255-151:2009; IEC 60871-1:2014 (kapasitor); panduan proteksi motor MV.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai extremely Inverse (EI)</h3></summary>
+  <summary><h3>D. Keterbatasan OCR murni untuk proteksi beban lebih termal kontinu motor</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan extremely Inverse (EI) secara tepat dalam rangkaian mekanisme di balik extremely Inverse (EI). Pada akhir subbab, pembaca sanggup membedakan extremely Inverse (EI) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik extremely Inverse (EI).</p>
+  <p>Menjelaskan mengapa OCR 51 tetap tidak ideal menggantikan model termal 49 pada beban motor berfluktuasi tinggi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai extremely Inverse (EI) dalam mekanisme di balik extremely Inverse (EI)</li>
-    <li>Kerangka: relai jarak mengukur impedansi saluran ke titik gangguan; dimensi hitung terkait: relai arus lebih membaca CT dan memerintah PMT trip</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>OCR tidak memiliki memori panas kumparan sebelum motor mengalami beban berlebih ringan.</li>
+    <li>Beban berulang (intermittent duty) atau suhu ruang tinggi tidak terbaca oleh elemen arus lebih sederhana.</li>
+    <li>Peran elemen 49 (thermal overload) yang melengkapi 50/51 pada motor tegangan menengah bernilai tinggi.</li>
+    <li>Batas minimum proteksi arus lebih gangguan tanah (50G/51G) memakai CBCT untuk keselamatan personel.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: extremely Inverse (EI) dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — relai jarak mengukur impedansi saluran ke titik gangguan. Unsur istilah yang menyusunnya (extremely Inverse (EI)) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik extremely Inverse (EI) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Model termal orde satu memantau kenaikan suhu θ(t) berdasarkan konstanta waktu pemanasan τ_heat dan pendinginan τ_cool.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada extremely Inverse (EI) bertumpu pada pakem kelompok ini: zona proteksi tumpang tindih tanpa daerah buta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Kombinasi standar industri yang sehat untuk motor tegangan menengah adalah 50/51 (hubung singkat) + 49 (termal) + 50G/51G (tanah via CBCT) + 46 (ketidakseimbangan).</p>
   <ul>
-    <li>Tulis ulang soal extremely Inverse (EI) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Pisahkan tugas proteksi hubung singkat (50/51) dari tugas proteksi pemanasan lambat (49).</li>
+    <li>Jika motor hanya memakai rele OCR sederhana, tambahkan pemeriksaan suhu belitan RTD bila tersedia.</li>
+    <li>Pastikan arus gangguan tanah motor diamankan dengan CBCT peka agar tidak menunggu arus fasa membesar.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik extremely Inverse (EI) diambil kasus yang memuat extremely Inverse (EI), lalu extremely Inverse (EI) dikerjakan mengikuti pakem relai diferensial bekerja instan untuk gangguan internal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Motor yang baru saja bekerja penuh selama 5 jam lalu dimatikan 2 menit masih dalam keadaan panas; OCR 51 tanpa memori termal menganggap motor dingin sehingga mengizinkan waktu asut penuh kedua kali yang berpotensi merusak isolasi.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data extremely Inverse (EI) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga extremely Inverse (EI) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Sebutkan tiga kondisi operasional motor yang tidak dapat dideteksi secara akurat oleh OCR 51 murni.</li>
+    <li>Mengapa motor ber-tegangan menengah selalu dianjurkan memakai CBCT (50G) ketimbang hanya 51N?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik extremely Inverse (EI). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model extremely Inverse (EI)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan extremely Inverse (EI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Persamaan kurva thermal replica IEC 60255-149 berada di luar lingkup buku ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model extremely Inverse (EI)" sebagai bekal masuk; tanpa bekal itu, extremely Inverse (EI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan extremely Inverse (EI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan mekanisme di balik extremely Inverse (EI) dengan pakem koordinasi waktu dan arus memberi selektivitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada extremely Inverse (EI), kekeliruan khas pembaca adalah tertukar antara extremely Inverse (EI) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menyiapkan pembahasan pengawatan CBCT 50G/51G di Bab 18.B. <strong>Sumber:</strong> IEC 60255-151:2009; IEC 60871-1:2014 (kapasitor); panduan proteksi motor MV.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan extremely Inverse (EI)</h3></summary>
+  <summary><h3>E. Klasifikasi setting OCR untuk beban industri dinamis selain motor (kapasitor dan tungku)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan extremely Inverse (EI) secara tepat dalam rangkaian mekanisme di balik extremely Inverse (EI). Pada akhir subbab, pembaca sanggup membedakan extremely Inverse (EI) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik extremely Inverse (EI).</p>
+  <p>Memberi gambaran ringkas penyesuaian dasar pickup dan penundaan OCR pada beban non-motor yang memiliki arus transien khas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan extremely Inverse (EI) dalam mekanisme di balik extremely Inverse (EI)</li>
-    <li>Kerangka: relai arus lebih membaca CT dan memerintah PMT trip; dimensi hitung terkait: recloser menutup kembali pada gangguan temporer 20 kV</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Bank kapasitor: lonjakan arus switching frekuensi tinggi dan kandungan harmonisa menuntut pickup 1,30–1,45 × I_n.</li>
+    <li>Beban tungku busur / pengelasan: fluktuasi arus ekstrem singkat membutuhkan penundaan agar tidak trip palsu.</li>
+    <li>Penggunaan pembacaan fundamental vs True RMS pada beban penyearah (VSD/rectifier).</li>
+    <li>Pemisahan proteksi beban lokal agar gangguan cabang tidak mematikan seluruh busbar pabrik.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah extremely Inverse (EI), dibaca persis dalam pakem kelompok Sistem Proteksi dan Relai: zona proteksi tumpang tindih tanpa daerah buta. Pembaca dikenalkan pada kosakata pokoknya — extremely Inverse (EI) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik extremely Inverse (EI), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pada bank kapasitor, batas aman pickup kontinu lazimnya mengacu pada standar IEC 60871 yang mengizinkan arus hingga 1,30 × I_n akibat toleransi kapasitansi dan harmonisa tegangan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: recloser menutup kembali pada gangguan temporer 20 kV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks extremely Inverse (EI).</p>
+  <p>Menyetel pickup kapasitor ketat pada 1,10 × I_n hampir pasti memicu trip berulang saat tegangan sistem naik 5% atau harmonisa hadir.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada extremely Inverse (EI), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Identifikasi jenis beban khusus di luar motor induksi biasa.</li>
+    <li>Tambahkan margin pickup sesuai standar peralatan terkait (misal 1,35 × I_n untuk kapasitor).</li>
+    <li>Gunakan waktu tunda pendek (0,05–0,10 s) pada elemen 50 kapasitor agar kebal terhadap lonjakan switching.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik extremely Inverse (EI) yang memuat extremely Inverse (EI): diketahui dan ditanyakan ditulis lebih dulu, pakem relai jarak mengukur impedansi saluran ke titik gangguan diterapkan pada extremely Inverse (EI) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Bank kapasitor 20 kV dengan arus nominal 45 A disetel pickup 51 pada 1,35 × 45 = 60,8 A untuk menahan toleransi pabrik serta arus harmonisa jaringan tanpa salah kerja.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada extremely Inverse (EI) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada extremely Inverse (EI), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Mengapa arus inrush penyambungan antar-bank kapasitor (back-to-back) menuntut elemen 50 memiliki waktu tunda atau filter frekuensi?</li>
+    <li>Sebutkan perbedaan utama karakter arus starting motor dibanding lonjakan switching bank kapasitor.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik extremely Inverse (EI). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai extremely Inverse (EI)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam extremely Inverse (EI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya berupa panduan ringkas penyesuaian OCR; proteksi ketidakseimbangan tegangan/arus khusus bank kapasitor (60) tidak dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai extremely Inverse (EI)" sebagai bekal masuk; tanpa bekal itu, extremely Inverse (EI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam extremely Inverse (EI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem koordinasi waktu dan arus memberi selektivitas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada extremely Inverse (EI) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (recloser menutup kembali pada gangguan temporer 20 kV); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam extremely Inverse (EI)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan extremely Inverse (EI) secara tepat dalam rangkaian mekanisme di balik extremely Inverse (EI). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil extremely Inverse (EI) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam extremely Inverse (EI) dalam mekanisme di balik extremely Inverse (EI)</li>
-    <li>Kerangka: koordinasi waktu dan arus memberi selektivitas; dimensi hitung terkait: recloser menutup kembali pada gangguan temporer 20 kV</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti extremely Inverse (EI) sebagaimana dirumuskan pakem kelompok Sistem Proteksi dan Relai: recloser menutup kembali pada gangguan temporer 20 kV. Pembaca dikenalkan pada kosakata pokoknya — extremely Inverse (EI) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik extremely Inverse (EI), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur extremely Inverse (EI) diringkas oleh pakem kelompok berikut: relai jarak mengukur impedansi saluran ke titik gangguan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi extremely Inverse (EI) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus extremely Inverse (EI) dari awal sampai akhir: rumusan soal, penerapan pakem koordinasi waktu dan arus memberi selektivitas pada extremely Inverse (EI), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data extremely Inverse (EI) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang extremely Inverse (EI) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik extremely Inverse (EI) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan extremely Inverse (EI)") dan subbab berikutnya ("Sintesis sementara mengenai extremely Inverse (EI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan extremely Inverse (EI)" sebagai bekal masuk; tanpa bekal itu, extremely Inverse (EI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai extremely Inverse (EI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem zona proteksi tumpang tindih tanpa daerah buta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil extremely Inverse (EI) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai extremely Inverse (EI)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan extremely Inverse (EI) secara tepat dalam rangkaian mekanisme di balik extremely Inverse (EI). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok extremely Inverse (EI) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai extremely Inverse (EI) dalam mekanisme di balik extremely Inverse (EI)</li>
-    <li>Kerangka: relai jarak mengukur impedansi saluran ke titik gangguan; kerangka kerja terkait: zona proteksi tumpang tindih tanpa daerah buta</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah extremely Inverse (EI), dibaca persis dalam pakem kelompok Sistem Proteksi dan Relai: koordinasi waktu dan arus memberi selektivitas. Unsur istilah yang menyusunnya (extremely Inverse (EI)) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik extremely Inverse (EI) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: relai diferensial bekerja instan untuk gangguan internal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks extremely Inverse (EI).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada extremely Inverse (EI), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik extremely Inverse (EI) yang memuat extremely Inverse (EI): diketahui dan ditanyakan ditulis lebih dulu, pakem relai arus lebih membaca CT dan memerintah PMT trip diterapkan pada extremely Inverse (EI) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada extremely Inverse (EI) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada extremely Inverse (EI), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik extremely Inverse (EI) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam extremely Inverse (EI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam extremely Inverse (EI)" sebagai bekal masuk; tanpa bekal itu, extremely Inverse (EI) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik extremely Inverse (EI) untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar extremely Inverse (EI)". Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem relai jarak mengukur impedansi saluran ke titik gangguan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup kajian beban industri dan membuka pembahasan gangguan tanah serta berarah di Bab 18. <strong>Sumber:</strong> IEC 60255-151:2009; IEC 60871-1:2014 (kapasitor); panduan proteksi motor MV.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Pertanyaan terbuka seputar extremely Inverse (EI)</h2></summary>
+<summary><h2>Bab 18: Proteksi Gangguan Tanah Berbasis Arus Lebih (50N/51N dan 50G/51G) serta Dasar 67/67N</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse" (Bidang Kelistrikan, cabang Instalasi, Proteksi, dan Keselamatan Listrik, kelompok Sistem Proteksi dan Relai). Isi bab bergerak melalui pengertian extremely Inverse (EI) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar extremely Inverse (EI); Mekanisme extremely Inverse (EI) langkah demi langkah; Salah tafsir yang lazim mengenai extremely Inverse (EI). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar extremely Inverse (EI) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan penerapan proteksi gangguan tanah residual (50N/51N) dan terukur langsung via CBCT (50G/51G), dasar kerja arah 67/67N, pencegahan sympathetic tripping dan arus residual palsu, serta penyelarasan elemen fasa dan tanah.</p>
 
   <details>
-  <summary><h3>A. Pengertian extremely Inverse (EI) dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Perancangan setting 50N/51N (residual) dan pengaruh sistem pentanahan netral</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan extremely Inverse (EI) secara tepat dalam rangkaian pertanyaan terbuka seputar extremely Inverse (EI). Pada akhir subbab, pembaca sanggup membedakan extremely Inverse (EI) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar extremely Inverse (EI).</p>
+  <p>Menghubungkan pilihan nilai pickup serta kurva gangguan tanah residual (51N) terhadap jenis pentanahan titik netral gardu induk.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian extremely Inverse (EI) dalam pertanyaan terbuka seputar extremely Inverse (EI)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: relai arus lebih membaca CT dan memerintah PMT trip; dimensi hitung terkait: zona proteksi tumpang tindih tanpa daerah buta</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Pengaruh sistem ditanahkan langsung (solidly grounded), tahanan rendah (NGR 12–40 Ω), dan tahanan tinggi.</li>
+    <li>Rentang umum pickup 51N: 10%–30% × I_n,CT (mempertimbangkan arus ketidakseimbangan beban normal).</li>
+    <li>Alasan NGR tetap cocok memakai kurva SI karena arus gangguan tanah relatif seragam sepanjang penyulang.</li>
+    <li>Risiko arus residual palsu akibat saturasi salah satu CT fasa saat gangguan fasa-ke-fasa berat.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah extremely Inverse (EI), dibaca persis dalam pakem kelompok Sistem Proteksi dan Relai: koordinasi waktu dan arus memberi selektivitas. Unsur istilah yang menyusunnya (extremely Inverse (EI)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar extremely Inverse (EI) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pada sistem dengan NGR R_N, arus gangguan tanah maksimum dibatasi sekitar I_gf,max ≈ V_ph / R_N (mengabaikan impedansi saluran yang relatif kecil dibanding R_N).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: relai arus lebih membaca CT dan memerintah PMT trip. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks extremely Inverse (EI).</p>
+  <p>Karena arus beban normal tiga fasa hampir seimbang, pickup 51N dapat disetel jauh lebih sensitif daripada pickup fasa 51P.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada extremely Inverse (EI), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Identifikasi jenis pentanahan netral sistem dan hitung arus gangguan tanah maksimum I_gf,max.</li>
+    <li>Tetapkan pickup 51N di kisaran 10%–25% dari I_n,CT (namun di atas arus ketidakseimbangan normal dan arus bocor kapasitif).</li>
+    <li>Pilih kurva (lazimnya SI atau DT) dan koordinasikan TMS dengan margin Δt yang sama seperti elemen fasa.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar extremely Inverse (EI) yang memuat extremely Inverse (EI): diketahui dan ditanyakan ditulis lebih dulu, pakem zona proteksi tumpang tindih tanpa daerah buta diterapkan pada extremely Inverse (EI) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Sistem 20 kV (V_ph = 11547 V) dengan NGR 40 Ω memiliki I_gf,max ≈ 289 A. Dengan CT 400/5 A dan pickup 51N disetel 0,15 × I_n (60 A primer / 0,75 A sec), nilai M = 289 / 60 = 4,82; kurva SI TMS = 0,15 trip dalam 0,66 s.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada extremely Inverse (EI) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada extremely Inverse (EI), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Hitung arus gangguan tanah maksimum bila nilai tahanan NGR diturunkan menjadi 12 Ω pada sistem 20 kV.</li>
+    <li>Mengapa pickup 51N pada sistem saluran udara dengan beban tak seimbang jarang disetel di bawah 10% × I_n,CT?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar extremely Inverse (EI). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar extremely Inverse (EI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas perhitungan dimensi fisik tahanan NGR atau pentanahan gardu (lihat rumpun Pembumian dan Proteksi Petir).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, extremely Inverse (EI) meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar extremely Inverse (EI). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar extremely Inverse (EI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem recloser menutup kembali pada gangguan temporer 20 kV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menerapkan klasifikasi ANSI Bab 2.B ke perhitungan setting lapangan. <strong>Sumber:</strong> ANSI/IEEE Std C37.2-2022 (50N/51N/50G/51G/67/67N); IEC 60255-151:2009.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar extremely Inverse (EI)</h3></summary>
+  <summary><h3>B. Perancangan setting 50G/51G menggunakan CT Core-Balance (CBCT)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan extremely Inverse (EI) secara tepat dalam rangkaian pertanyaan terbuka seputar extremely Inverse (EI). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil extremely Inverse (EI) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menunjukkan keunggulan kepekaan tinggi dan ketahanan terhadap arus residual palsu saat memakai pengukuran CBCT langsung.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam pertanyaan terbuka seputar extremely Inverse (EI)</li>
-    <li>Pokok hubungan dasar extremely Inverse (EI) pada subbab ini</li>
-    <li>Kerangka: zona proteksi tumpang tindih tanpa daerah buta; kerangka kerja terkait: relai jarak mengukur impedansi saluran ke titik gangguan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Cara pemasangan CBCT: ketiga konduktor fasa melewati satu jendela inti besi, sedangkan selubung logam (screen) kabel wajib dilewatkan balik jika ditanahkan.</li>
+    <li>Keunggulan rasio rendah CBCT (misal 50/1 A atau 100/1 A) sehingga mampu membaca gangguan tanah 5–20 A secara akurat.</li>
+    <li>Bebas dari masalah ketidakcocokan rasio maupun saturasi asimetris antar tiga CT fasa.</li>
+    <li>Aplikasi utama CBCT pada penyulang kabel, motor tegangan menengah, dan sistem ditanahkan tahanan tinggi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: extremely Inverse (EI) dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — koordinasi waktu dan arus memberi selektivitas. Unsur istilah yang menyusunnya (extremely Inverse (EI)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar extremely Inverse (EI) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Flux total yang melingkari inti CBCT sebanding langsung dengan jumlah vektor sesaat (I_a + I_b + I_c) = 3I₀ tanpa dikurangi ketidakseimbangan karakteristik magnetik tiga CT terpisah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada extremely Inverse (EI) bertumpu pada pakem kelompok ini: zona proteksi tumpang tindih tanpa daerah buta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Kesalahan paling umum saat memasang CBCT di kabel berpelindung logam adalah membiarkan kawat pentanahan layar melewati jendela hanya sekali sehingga meniadakan bacaan arus gangguan.</p>
   <ul>
-    <li>Tulis ulang soal extremely Inverse (EI) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Pastikan kabel layar logam melewati kembali jendela CBCT sebelum menuju titik pentanahan.</li>
+    <li>Tetapkan pickup 50G/51G di atas arus bocor kapasitif kabel (I_cap) dengan margin minimal 2–3 kali.</li>
+    <li>Pilih waktu tunda singkat (0,10–0,30 s) untuk 50G agar kebal terhadap transien kapasitif penyalaan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar extremely Inverse (EI) diambil kasus yang memuat extremely Inverse (EI), lalu extremely Inverse (EI) dikerjakan mengikuti pakem recloser menutup kembali pada gangguan temporer 20 kV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Motor 6,6 kV dengan kabel 150 m memiliki arus bocor kapasitif normal 0,4 A. Menggunakan CBCT 50/1 A, setting 51G dapat disetel sangat sensitif pada 5 A primer (0,10 A sec) dengan waktu trip 0,30 s.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data extremely Inverse (EI) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga extremely Inverse (EI) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Gambarkan jalur kabel pentanahan layar (screen) yang benar dan salah ketika menembus inti CBCT.</li>
+    <li>Mengapa CBCT tetap kebal terhadap trip palsu akibat gangguan hubung singkat fasa-ke-fasa arus sangat besar?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar extremely Inverse (EI). Ruang subbab sebelumnya ("Pengertian extremely Inverse (EI) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme extremely Inverse (EI) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas proteksi gangguan tanah terbatas 64REF pada belitan transformator (Buku 44).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian extremely Inverse (EI) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, extremely Inverse (EI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme extremely Inverse (EI) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar extremely Inverse (EI) dengan pakem relai diferensial bekerja instan untuk gangguan internal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada extremely Inverse (EI), kekeliruan khas pembaca adalah tertukar antara extremely Inverse (EI) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melengkapi perbandingan 51N versus 51G yang dimulai di Bab 2.B. <strong>Sumber:</strong> ANSI/IEEE Std C37.2-2022 (50N/51N/50G/51G/67/67N); IEC 60255-151:2009.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme extremely Inverse (EI) langkah demi langkah</h3></summary>
+  <summary><h3>C. Dasar kerja Directional Overcurrent (67 dan 67N) pada jaringan dua sumber</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan extremely Inverse (EI) secara tepat dalam rangkaian pertanyaan terbuka seputar extremely Inverse (EI). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai extremely Inverse (EI) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengenalkan konsep polarisasi arah sebagai solusi ketika arus gangguan dapat mengalir dari dua sisi menuju satu titik rele.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme extremely Inverse (EI) langkah demi langkah dalam pertanyaan terbuka seputar extremely Inverse (EI)</li>
-    <li>Kerangka: zona proteksi tumpang tindih tanpa daerah buta; dimensi hitung terkait: koordinasi waktu dan arus memberi selektivitas</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Mengapa OCR non-arah gagal membedakan gangguan maju dari gangguan mundur pada busbar dengan dua penyulang paralel atau sumber DG.</li>
+    <li>Koneksi tegangan polarisasi kuadratur (90°) untuk 67 fasa dan tegangan residual 3V₀ (open delta VT) untuk 67N tanah.</li>
+    <li>Pengertian Relay Characteristic Angle (RCA / MTA) dan garis batas bidang trip 180°.</li>
+    <li>Pencegahan kegagalan arah saat tegangan jatuh mendekati nol pada gangguan tiga fasa tepat di busbar (voltage memory).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti extremely Inverse (EI) sebagaimana dirumuskan pakem kelompok Sistem Proteksi dan Relai: recloser menutup kembali pada gangguan temporer 20 kV. Istilah penyusunnya — extremely Inverse (EI) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar extremely Inverse (EI). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kriteria arah maju terpenuhi ketika sudut fasa arus gangguan I_f berada di dalam rentang RCA ± 90° terhadap tegangan polarisasi V_pol.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur extremely Inverse (EI) diringkas oleh pakem kelompok berikut: koordinasi waktu dan arus memberi selektivitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Fungsi 67 tidak mengubah persamaan kurva waktu-arus (IEC/IEEE); ia semata berfungsi sebagai gerbang izin (enable gate) agar elemen 51 hanya menghitung waktu untuk gangguan di arah maju.</p>
   <ul>
-    <li>Berangkat dari definisi extremely Inverse (EI) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Identifikasi lokasi jaringan yang dialiri arus gangguan dua arah.</li>
+    <li>Tetapkan sudut RCA sesuai rasio X/R saluran (umumnya +30° hingga +45° pada penyulang distribusi untuk 67; −15° hingga −45° pada sistem NGR untuk 67N).</li>
+    <li>Pastikan sumber tegangan VT memakai sambungan polaritas yang benar dan aktifkan fitur memory voltage untuk gangguan dekat.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus extremely Inverse (EI) dari awal sampai akhir: rumusan soal, penerapan pakem relai arus lebih membaca CT dan memerintah PMT trip pada extremely Inverse (EI), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Pada saluran paralel Gardu A–B, saat gangguan terjadi di saluran 1 dekat bus A, rele 67 di saluran 2 sisi A melihat arus besar mengalir ke arah bus A (mundur). Karena di luar sektor RCA ± 90°, rele saluran 2 menahan trip.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data extremely Inverse (EI) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang extremely Inverse (EI) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Mengapa penentuan arah gangguan tanah 67N pada sistem NGR memakai sudut RCA yang berbeda dari sistem solidly grounded?</li>
+    <li>Sebutkan bahaya menyambungkan VT dengan urutan fasa terbalik pada rele 67.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar extremely Inverse (EI) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar extremely Inverse (EI)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai extremely Inverse (EI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Skema teleproteksi directional comparison dan koordinasi jaringan loop kompleks diuraikan pada Buku 42 dan Buku 45.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar extremely Inverse (EI)" sebagai bekal masuk; tanpa bekal itu, extremely Inverse (EI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai extremely Inverse (EI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem zona proteksi tumpang tindih tanpa daerah buta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil extremely Inverse (EI) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada extremely Inverse (EI) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar extremely Inverse (EI). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem koordinasi waktu dan arus memberi selektivitas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menghubungkan kode ANSI 67/67N di Bab 2.C ke perancangan praktis. <strong>Sumber:</strong> ANSI/IEEE Std C37.2-2022 (50N/51N/50G/51G/67/67N); IEC 60255-151:2009.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai extremely Inverse (EI)</h3></summary>
+  <summary><h3>D. Koordinasi gangguan tanah (51N) terhadap arus residual palsu dan gangguan impedansi tinggi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan extremely Inverse (EI) secara tepat dalam rangkaian pertanyaan terbuka seputar extremely Inverse (EI). Pada akhir subbab, pembaca sanggup membedakan extremely Inverse (EI) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar extremely Inverse (EI).</p>
+  <p>Membahas cara menjaga keseimbangan antara kepekaan menangkap gangguan tanah berimpedansi tinggi dan keamanan dari trip palsu akibat saturasi CT.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai extremely Inverse (EI) dalam pertanyaan terbuka seputar extremely Inverse (EI)</li>
-    <li>Kerangka: zona proteksi tumpang tindih tanpa daerah buta; kerangka kerja terkait: relai jarak mengukur impedansi saluran ke titik gangguan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Penggunaan penundaan waktu tetap minimum (0,10–0,15 s) atau setting pickup 50N cukup tinggi untuk menolak lonjakan residual palsu saat fasa-fasa berat.</li>
+    <li>Pengaruh arus kapasitif pengisian kabel panjang (charging current) saat gangguan satu fasa di penyulang lain (sympathetic tripping).</li>
+    <li>Pemanfaatan elemen 67N untuk memblokir sympathetic tripping pada gardu dengan banyak penyulang kabel.</li>
+    <li>Batas kemampuan OCR 51N dalam mendeteksi kawat putus jatuh ke tanah kering/aspal (HIF).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti extremely Inverse (EI) sebagaimana dirumuskan pakem kelompok Sistem Proteksi dan Relai: koordinasi waktu dan arus memberi selektivitas. Istilah penyusunnya — extremely Inverse (EI) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar extremely Inverse (EI). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Arus kapasitif gangguan pada penyulang kabel sehat dapat mencapai I_cap = 3 · ω · C_0 · V_ph ketika gangguan tanah terjadi di penyulang tetangga.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur extremely Inverse (EI) diringkas oleh pakem kelompok berikut: relai arus lebih membaca CT dan memerintah PMT trip. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Pada gardu dengan banyak kabel bawah tanah panjang, I_cap satu penyulang sehat bisa cukup besar untuk memicu trip palsu 51N non-arah bila pickup disetel terlalu kecil.</p>
   <ul>
-    <li>Berangkat dari definisi extremely Inverse (EI) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Hitung arus kapasitif tiap penyulang kabel dari data kapasitansi urutan nol C_0.</li>
+    <li>Pastikan pickup 51N non-arah jauh di atas I_cap (atau aktifkan arah 67N bila arus gangguan tanah kecil).</li>
+    <li>Untuk gangguan tanah impedansi tinggi (pohon/aspal), pahami batas sensitivitas fisiknya agar tidak memberi jaminan palsu.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus extremely Inverse (EI) dari awal sampai akhir: rumusan soal, penerapan pakem relai diferensial bekerja instan untuk gangguan internal pada extremely Inverse (EI), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Penyulang kabel 20 kV sepanjang 15 km dengan I_cap ≈ 18 A tidak aman memakai 51N non-arah pada pickup 15 A; dengan menaikkan pickup ke ≥ 40 A (atau memakai 67N), sympathetic tripping dapat dicegah.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data extremely Inverse (EI) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang extremely Inverse (EI) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Jelaskan fenomena sympathetic tripping pada dua penyulang kabel yang terhubung di satu busbar gardu induk.</li>
+    <li>Mengapa kawat putus 20 kV yang jatuh di atas tanah kering berbatu sering gagal dideteksi oleh OCR 51N standar?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar extremely Inverse (EI) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme extremely Inverse (EI) langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait extremely Inverse (EI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Deteksi gangguan impedansi tinggi (HIF) berbasis kecerdasan buatan/spektrum harmonisa bukan bagian dari buku ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme extremely Inverse (EI) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, extremely Inverse (EI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait extremely Inverse (EI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem recloser menutup kembali pada gangguan temporer 20 kV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil extremely Inverse (EI) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada extremely Inverse (EI) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar extremely Inverse (EI). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem relai arus lebih membaca CT dan memerintah PMT trip, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Melengkapi aspek keandalan proteksi tanah sebelum uji fungsi di Bab 19. <strong>Sumber:</strong> ANSI/IEEE Std C37.2-2022 (50N/51N/50G/51G/67/67N); IEC 60255-151:2009.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait extremely Inverse (EI)</h3></summary>
+  <summary><h3>E. Integrasi koordinasi elemen fasa (50/51P) dan elemen tanah (50N/51N)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan extremely Inverse (EI) secara tepat dalam rangkaian pertanyaan terbuka seputar extremely Inverse (EI). Pada akhir subbab, pembaca sanggup membedakan extremely Inverse (EI) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar extremely Inverse (EI).</p>
+  <p>Menunjukkan cara menyusun satu paket setting serasi antara elemen fasa dan tanah tanpa menyebabkan tumpang tindih tak perlu.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait extremely Inverse (EI) dalam pertanyaan terbuka seputar extremely Inverse (EI)</li>
-    <li>Kerangka: relai diferensial bekerja instan untuk gangguan internal; dimensi hitung terkait: recloser menutup kembali pada gangguan temporer 20 kV</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pemisahan kurva fasa (berbasis arus beban/gangguan fasa-fasa) dari kurva tanah (berbasis arus 3I₀/NGR).</li>
+    <li>Penggunaan keluarga kurva yang selaras di kedua elemen agar mudah diuji dan diaudit.</li>
+    <li>Penanganan kondisi ketika gangguan satu fasa-ke-tanah sangat besar (solidly grounded) sehingga memicu 51P dan 51N bersamaan.</li>
+    <li>Pencatatan urutan prioritas indikasi LED trip agar tim lapangan cepat menemukan jenis gangguan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: extremely Inverse (EI) dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — koordinasi waktu dan arus memberi selektivitas. Unsur istilah yang menyusunnya (extremely Inverse (EI)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar extremely Inverse (EI) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Gangguan fasa-ke-tanah pada sistem solidly grounded dapat menghasilkan arus fasa lebih besar dari I_f3φ, sehingga elemen 51N/50N dan 51P/50P sama-sama melihat arus gangguan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada extremely Inverse (EI) bertumpu pada pakem kelompok ini: relai jarak mengukur impedansi saluran ke titik gangguan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Koordinasi independen antara 51N dan 51P wajib diperiksa ulang agar waktu trip elemen tanah tetap selaras dengan proteksi hilir maupun hulu.</p>
   <ul>
-    <li>Tulis ulang soal extremely Inverse (EI) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Susun lembar setting terpisah yang berdampingan untuk 50/51P dan 50/51N (atau 50/51G).</li>
+    <li>Bandingkan waktu trip keduanya pada arus gangguan tanah maksimum guna mengetahui elemen mana yang akan trip terlebih dulu.</li>
+    <li>Pastikan pencatatan kode event/LED panel membedakan trip fasa dari trip tanah.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar extremely Inverse (EI) diambil kasus yang memuat extremely Inverse (EI), lalu extremely Inverse (EI) dikerjakan mengikuti pakem zona proteksi tumpang tindih tanpa daerah buta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pada sistem solidly grounded dengan I_gf = 3500 A, elemen 51N (pickup 80 A) melihat M = 43,8 sedangkan elemen 51P (pickup 320 A) melihat M = 10,9; keduanya harus diperiksa batas waktu minimum dan margin selektivitasnya.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data extremely Inverse (EI) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga extremely Inverse (EI) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Mengapa pemisahan indikasi trip 51P dan 51N sangat membantu tim patroli gangguan saluran udara?</li>
+    <li>Pada sistem NGR 40 Ω, apakah elemen 51P akan ikut bekerja saat gangguan fasa-ke-tanah murni?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar extremely Inverse (EI). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai extremely Inverse (EI)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam extremely Inverse (EI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Detail pencatatan rekaman gangguan dan protokol pengiriman alarm SCADA dibahas pada Buku 46.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai extremely Inverse (EI)" sebagai bekal masuk; tanpa bekal itu, extremely Inverse (EI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam extremely Inverse (EI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar extremely Inverse (EI) dengan pakem relai arus lebih membaca CT dan memerintah PMT trip; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam extremely Inverse (EI)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan extremely Inverse (EI) secara tepat dalam rangkaian pertanyaan terbuka seputar extremely Inverse (EI). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok extremely Inverse (EI) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam extremely Inverse (EI) dalam pertanyaan terbuka seputar extremely Inverse (EI)</li>
-    <li>Kerangka: koordinasi waktu dan arus memberi selektivitas; dimensi hitung terkait: relai jarak mengukur impedansi saluran ke titik gangguan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah extremely Inverse (EI), dibaca persis dalam pakem kelompok Sistem Proteksi dan Relai: relai arus lebih membaca CT dan memerintah PMT trip. Istilah penyusunnya — extremely Inverse (EI) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar extremely Inverse (EI). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: zona proteksi tumpang tindih tanpa daerah buta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks extremely Inverse (EI).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada extremely Inverse (EI), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar extremely Inverse (EI) yang memuat extremely Inverse (EI): diketahui dan ditanyakan ditulis lebih dulu, pakem relai diferensial bekerja instan untuk gangguan internal diterapkan pada extremely Inverse (EI) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada extremely Inverse (EI) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada extremely Inverse (EI), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar extremely Inverse (EI) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait extremely Inverse (EI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait extremely Inverse (EI)" sebagai bekal masuk; tanpa bekal itu, extremely Inverse (EI) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar extremely Inverse (EI) untuk dipakai pada bab berikutnya, "Model teoretis untuk extremely Inverse (EI)". Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem koordinasi waktu dan arus memberi selektivitas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup pembahasan teknis aplikasi dan mengantarkan ke pengujian serta pengesahan kurva pada Bab 19. <strong>Sumber:</strong> ANSI/IEEE Std C37.2-2022 (50N/51N/50G/51G/67/67N); IEC 60255-151:2009.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 19: Model teoretis untuk extremely Inverse (EI)</h2></summary>
+<summary><h2>Bab 19: Prosedur Uji Fungsi, Pengesahan Setting, dan Verifikasi Karakteristik Kurva OCR</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse" (Bidang Kelistrikan, cabang Instalasi, Proteksi, dan Keselamatan Listrik, kelompok Sistem Proteksi dan Relai). Isi bab bergerak melalui pengertian extremely Inverse (EI) dan kedudukannya dalam bab ini; Mekanisme extremely Inverse (EI) langkah demi langkah; Sejarah singkat pemahaman tentang extremely Inverse (EI); Perbandingan dengan pendekatan lain dalam extremely Inverse (EI). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk extremely Inverse (EI) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab penutup ini menguraikan verifikasi lapangan yang aman: isolasi rangkaian uji sekunder, uji pickup/drop-off, uji tiga titik kurva inverse, uji elemen 50 dan trip PMT, satu studi kasus terpadu lengkap dari data hingga tabel uji, serta tata kelola arsip dan audit pasca-gangguan.</p>
 
   <details>
-  <summary><h3>A. Pengertian extremely Inverse (EI) dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Persiapan keselamatan dan isolasi rangkaian sebelum uji injeksi sekunder</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan extremely Inverse (EI) secara tepat dalam rangkaian model teoretis untuk extremely Inverse (EI). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok extremely Inverse (EI) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menetapkan prosedur keselamatan standar sebelum menghubungkan alat uji injeksi arus sekunder ke terminal rele OCR.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian extremely Inverse (EI) dalam model teoretis untuk extremely Inverse (EI)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: koordinasi waktu dan arus memberi selektivitas; kerangka kerja terkait: zona proteksi tumpang tindih tanpa daerah buta</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pemisahan aman antara pengujian panel offline (gardu padam) dan pengujian online (penyulang masih berbeban).</li>
+    <li>Penggunaan test block atau shorting switch untuk menghubung-singkat CT eksternal sebelum membuka jalur ke rele.</li>
+    <li>Pemutusan jalur kontak trip menuju kumparan PMT agar tidak memadamkan beban tak terencana saat pengujian.</li>
+    <li>Pengecekan kecocokan versi berkas setting yang akan diuji terhadap lembar setting resmi terbaru.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti extremely Inverse (EI) sebagaimana dirumuskan pakem kelompok Sistem Proteksi dan Relai: koordinasi waktu dan arus memberi selektivitas. Istilah penyusunnya — extremely Inverse (EI) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk extremely Inverse (EI). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Uji injeksi sekunder dilakukan dengan menyuntikkan arus uji terkalibrasi langsung ke masukan terminal rele tanpa melalui lilitan primer CT.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur extremely Inverse (EI) diringkas oleh pakem kelompok berikut: relai jarak mengukur impedansi saluran ke titik gangguan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Kelalaian paling berbahaya dalam uji injeksi sekunder adalah membiarkan jalur sekunder CT terbuka saat beban berjalan atau lupa mengembalikan link trip setelah uji selesai.</p>
   <ul>
-    <li>Berangkat dari definisi extremely Inverse (EI) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Konfirmasi izin kerja (permit to work) dan lakukan penandaan (tagging) di panel yang akan diuji.</li>
+    <li>Isolasi jalur kontak trip dan pastikan sisi CT dihubung-singkat aman.</li>
+    <li>Verifikasi bahwa catu daya DC bantu rele berada pada tegangan nominal kerja sebelum injeksi dimulai.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus extremely Inverse (EI) dari awal sampai akhir: rumusan soal, penerapan pakem recloser menutup kembali pada gangguan temporer 20 kV pada extremely Inverse (EI), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Saat menguji rele penyulang aktif memakai test plug, steker uji secara otomatis menghubung-singkat sisi CT dan memutus jalur trip sebelum menyambungkan terminal injeksi ke rele.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data extremely Inverse (EI) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang extremely Inverse (EI) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Sebutkan tiga langkah wajib pengembalian kondisi normal (normalisasi) setelah seluruh uji injeksi selesai.</li>
+    <li>Mengapa pengujian wajib mencatat nomor revisi berkas setting yang aktif di memori rele?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk extremely Inverse (EI). Ruang subbab berikutnya ("Mekanisme extremely Inverse (EI) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Prosedur K3 tegangan tinggi umum dan izin kerja gardu mengikuti aturan instalasi lokal serta standar keselamatan terkait.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, extremely Inverse (EI) meletakkan bekal bagi seluruh rangkaian model teoretis untuk extremely Inverse (EI). Ke depan, hasilnya diteruskan ke "Mekanisme extremely Inverse (EI) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem zona proteksi tumpang tindih tanpa daerah buta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil extremely Inverse (EI) sebagai bahan mentahnya.</p>
+  <p>Mengaitkan kewaspadaan CT dari Bab 13.E ke praktik pengujian lapangan. <strong>Sumber:</strong> IEC 60255-151:2009 Clause 5–6 (pengujian dan akurasi); IEC 60255-1:2022.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme extremely Inverse (EI) langkah demi langkah</h3></summary>
+  <summary><h3>B. Uji nilai pickup (start) dan nilai drop-off (reset) elemen 50 dan 51</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan extremely Inverse (EI) secara tepat dalam rangkaian model teoretis untuk extremely Inverse (EI). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok extremely Inverse (EI) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memverifikasi ambang kerja arus mulai serta arus kembali normal agar sesuai batas toleransi spesifikasi IEC 60255-151.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme extremely Inverse (EI) langkah demi langkah dalam model teoretis untuk extremely Inverse (EI)</li>
-    <li>Kerangka: zona proteksi tumpang tindih tanpa daerah buta; kerangka kerja terkait: relai diferensial bekerja instan untuk gangguan internal</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Metode ramp naik bertahap (current ramp up) untuk menangkap titik pasti arus mulai kerja I_pick,ukur.</li>
+    <li>Metode ramp turun bertahap (current ramp down) untuk menangkap arus lepas I_drop,ukur.</li>
+    <li>Perhitungan rasio drop-off aktual k_r = I_drop,ukur / I_pick,ukur.</li>
+    <li>Pencocokan hasil ukur terhadap batas toleransi pabrikan (lazimnya ±2% sampai ±5%).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: extremely Inverse (EI) dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — koordinasi waktu dan arus memberi selektivitas. Pembaca dikenalkan pada kosakata pokoknya — extremely Inverse (EI) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk extremely Inverse (EI), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Persentase penyimpangan pickup ε_p = (I_pick,ukur − I_pick,set) / I_pick,set × 100%.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada extremely Inverse (EI) bertumpu pada pakem kelompok ini: zona proteksi tumpang tindih tanpa daerah buta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Pada elemen seketika (50), gunakan durasi pulsa ramp yang singkat agar komponen pengujian tidak memanas akibat arus injeksi besar.</p>
   <ul>
-    <li>Tulis ulang soal extremely Inverse (EI) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Mulai injeksi dari sekitar 80% nilai I_set lalu naikkan perlahan dengan langkah halus hingga indikator Start/Pickup aktif.</li>
+    <li>Catat I_pick,ukur, lalu turunkan arus perlahan hingga indikator Start padam dan catat I_drop,ukur.</li>
+    <li>Hitung ε_p dan rasio k_r; pastikan keduanya berada di dalam batas toleransi manual rele.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk extremely Inverse (EI) diambil kasus yang memuat extremely Inverse (EI), lalu extremely Inverse (EI) dikerjakan mengikuti pakem relai arus lebih membaca CT dan memerintah PMT trip sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Elemen 51 disetel 4,00 A sekunder: hasil uji memberi I_pick,ukur = 4,04 A (+1,0%) dan I_drop,ukur = 3,86 A (rasio k_r = 95,5%). Nilai ini lulus toleransi ±5%.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data extremely Inverse (EI) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga extremely Inverse (EI) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung galat persen dan rasio drop-off jika setting 5,00 A memberi pickup 4,90 A dan drop-off 4,65 A.</li>
+    <li>Mengapa saat menguji elemen 51 fasa, pengujian sebaiknya dilakukan pada ketiga fasa (R/S/T) secara bergantian?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk extremely Inverse (EI). Ruang subbab sebelumnya ("Pengertian extremely Inverse (EI) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang extremely Inverse (EI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas metode pengujian otomatis memakai skrip perangkat lunak pabrikan alat uji tertentu.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian extremely Inverse (EI) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, extremely Inverse (EI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang extremely Inverse (EI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan model teoretis untuk extremely Inverse (EI) dengan pakem recloser menutup kembali pada gangguan temporer 20 kV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada extremely Inverse (EI), kekeliruan khas pembaca adalah tertukar antara extremely Inverse (EI) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menghubungkan teori rasio drop-off Bab 4.E dengan verifikasi nyata di panel. <strong>Sumber:</strong> IEC 60255-151:2009 Clause 5–6 (pengujian dan akurasi); IEC 60255-1:2022.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang extremely Inverse (EI)</h3></summary>
+  <summary><h3>C. Uji waktu operasi kurva inverse pada minimal tiga titik M terverifikasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan extremely Inverse (EI) secara tepat dalam rangkaian model teoretis untuk extremely Inverse (EI). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok extremely Inverse (EI) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memastikan kurva aktif di dalam rele benar-benar mengikuti jenis standar (IEC SI/VI/EI/LTI atau IEEE) dan nilai TMS/TD yang diminta.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang extremely Inverse (EI) dalam model teoretis untuk extremely Inverse (EI)</li>
-    <li>Kerangka: relai arus lebih membaca CT dan memerintah PMT trip; dimensi hitung terkait: zona proteksi tumpang tindih tanpa daerah buta</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Alasan satu titik uji saja tidak cukup: dua kurva berbeda (misal SI dan EI) dapat berpotongan di satu nilai M.</li>
+    <li>Pemilihan tiga titik uji standar: arus rendah (M = 2), menengah (M = 5), dan tinggi (M = 10).</li>
+    <li>Perhitungan batas toleransi waktu uji sesuai kelas akurasi IEC 60255-151 (umumnya ±5% atau ±20–40 ms mana yang lebih besar).</li>
+    <li>Pencatatan waktu trip untuk kedua saluran keluaran (LED/event log dan kontak trip fisik).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah extremely Inverse (EI), dibaca persis dalam pakem kelompok Sistem Proteksi dan Relai: relai diferensial bekerja instan untuk gangguan internal. Unsur istilah yang menyusunnya (extremely Inverse (EI)) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk extremely Inverse (EI) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Galat waktu uji ε_t = (t_ukur − t_teori) / t_teori × 100%, dengan t_teori dihitung langsung dari persamaan baku IEC 60255-151 atau IEEE C37.112.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: relai jarak mengukur impedansi saluran ke titik gangguan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks extremely Inverse (EI).</p>
+  <p>Menguji di M = 2, 5, dan 10 langsung menangkap tiga kesalahan klasik sekaligus: salah pilih jenis kurva, salah input skala TD/TMS, dan salah rasio pickup.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada extremely Inverse (EI), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Hitung t_teori untuk M = 2, M = 5, dan M = 10 menggunakan persamaan kurva yang disahkan.</li>
+    <li>Suntikkan arus langkah (step injection) masing-masing titik dari nol dan catat waktu hingga kontak trip menutup.</li>
+    <li>Bandingkan selisih t_ukur terhadap t_teori; bila meleset di atas toleransi, periksa ulang pengaturan kurva dan firmware.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk extremely Inverse (EI) yang memuat extremely Inverse (EI): diketahui dan ditanyakan ditulis lebih dulu, pakem koordinasi waktu dan arus memberi selektivitas diterapkan pada extremely Inverse (EI) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Pada kurva IEC SI TMS = 0,30 (pickup 4,0 A sec): suntikan M=2 (8 A) memberi target 3,009 s; M=5 (20 A) target 1,284 s; dan M=10 (40 A) target 0,891 s.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada extremely Inverse (EI) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada extremely Inverse (EI), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Hitung ketiga titik waktu target (M = 2, 5, 10) jika setting diubah menjadi IEC VI TMS = 0,40.</li>
+    <li>Sebutkan gejala hasil uji yang akan terlihat bila seorang teknisi tidak sengaja memasukkan kurva IEEE VI padahal lembar uji menghitung IEC VI.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk extremely Inverse (EI). Ruang subbab sebelumnya ("Mekanisme extremely Inverse (EI) langkah demi langkah") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam extremely Inverse (EI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup detail kalibrasi internal alat uji injeksi sekunder.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme extremely Inverse (EI) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, extremely Inverse (EI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam extremely Inverse (EI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem zona proteksi tumpang tindih tanpa daerah buta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menerapkan tabel verifikasi Bab 6.B, Bab 7.C, dan Bab 9.F. <strong>Sumber:</strong> IEC 60255-151:2009 Clause 5–6 (pengujian dan akurasi); IEC 60255-1:2022.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam extremely Inverse (EI)</h3></summary>
+  <summary><h3>D. Uji waktu elemen 50, pengujian fungsi trip kontak ke PMT, dan simulasi reset</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan extremely Inverse (EI) secara tepat dalam rangkaian model teoretis untuk extremely Inverse (EI). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok extremely Inverse (EI) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Melengkapi pengujian karakteristik rele dengan pembuktian bahwa perintah trip benar-benar membuka PMT fisik dan rele dapat pulih normal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam extremely Inverse (EI) dalam model teoretis untuk extremely Inverse (EI)</li>
-    <li>Kerangka: zona proteksi tumpang tindih tanpa daerah buta; kerangka kerja terkait: koordinasi waktu dan arus memberi selektivitas</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Uji waktu operasi elemen seketika (50) pada 1,5–2,0 × I_50 untuk memeriksa waktu intrinsik (10–40 ms).</li>
+    <li>Uji fungsional trip PMT (trip test) dengan menutup jalur kontak trip setelah beban terisolasi aman.</li>
+    <li>Uji mode reset: menyuntikkan arus gangguan lebih pendek dari t_op lalu menurunkan arus di bawah pickup untuk memverifikasi perilaku instan vs inverse.</li>
+    <li>Pengecekan nyala LED indikator, target bendera, dan alarm SCADA agar sesuai jenis gangguan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah extremely Inverse (EI), dibaca persis dalam pakem kelompok Sistem Proteksi dan Relai: relai diferensial bekerja instan untuk gangguan internal. Unsur istilah yang menyusunnya (extremely Inverse (EI)) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk extremely Inverse (EI) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pengujian ujung-ke-ujung (end-to-end functional trip) memastikan kontinuitas rangkaian dari terminal keluaran rele → kabel panel → kumparan trip → kontak mekanis PMT.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: relai arus lebih membaca CT dan memerintah PMT trip. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks extremely Inverse (EI).</p>
+  <p>Rele yang lulus sempurna saat uji injeksi sekunder tetap gagal melindungi sistem jika satu baut klem kabel ke kumparan trip kendor atau putus.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada extremely Inverse (EI), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Lakukan uji pulsa arus tinggi untuk elemen 50 dan catat waktu respons kontak.</li>
+    <li>Verifikasi bahwa mode reset yang diuji sesuai pengaturan (instan atau inverse/DT).</li>
+    <li>Lepas isolasi uji dan lakukan satu kali simulasi trip nyata terhadap PMT kosong untuk memastikan pemutusan mekanik berjalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk extremely Inverse (EI) yang memuat extremely Inverse (EI): diketahui dan ditanyakan ditulis lebih dulu, pakem zona proteksi tumpang tindih tanpa daerah buta diterapkan pada extremely Inverse (EI) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Uji trip akhir memastikan saat rele 51N diberi sinyal simulasi gangguan tanah, PMT terbuka dalam 55 ms, lampu indikator 'Earth Fault' menyala, dan status di layar SCADA berubah menjadi 'OPEN / EF TRIP'.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada extremely Inverse (EI) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada extremely Inverse (EI), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Mengapa uji fungsi trip akhir (trip test ke PMT) tidak boleh dilewatkan sesudah uji injeksi sekunder?</li>
+    <li>Bagaimana cara sederhana membuktikan di meja uji bahwa mode reset inverse benar-benar aktif?</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk extremely Inverse (EI). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang extremely Inverse (EI)") dan subbab berikutnya ("Sintesis sementara mengenai extremely Inverse (EI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Prosedur pemeliharaan mekanik pemutus tenaga (tahanan kontak, waktu serempak) berada di luar lingkup buku ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang extremely Inverse (EI)" sebagai bekal masuk; tanpa bekal itu, extremely Inverse (EI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai extremely Inverse (EI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem recloser menutup kembali pada gangguan temporer 20 kV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan rantai perangkat keras Bab 1.B dan logika reset Bab 10. <strong>Sumber:</strong> IEC 60255-151:2009 Clause 5–6 (pengujian dan akurasi); IEC 60255-1:2022.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai extremely Inverse (EI)</h3></summary>
+  <summary><h3>E. Studi kasus terpadu: perhitungan lengkap dan verifikasi lembar setting satu gardu mini</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan extremely Inverse (EI) secara tepat dalam rangkaian model teoretis untuk extremely Inverse (EI). Pada akhir subbab, pembaca sanggup membedakan extremely Inverse (EI) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk extremely Inverse (EI).</p>
+  <p>Mengintegrasikan seluruh konsep dari Bab 1 hingga Bab 19 dalam satu contoh komprehensif penyulang industri dari data mentah hingga tabel uji akhir.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai extremely Inverse (EI) dalam model teoretis untuk extremely Inverse (EI)</li>
-    <li>Kerangka: recloser menutup kembali pada gangguan temporer 20 kV; kerangka kerja terkait: relai diferensial bekerja instan untuk gangguan internal</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Data sistem: tegangan 20 kV, NGR 40 Ω, CT penyulang 400/5 A 5P20 (15 VA), I_L,max = 250 A, CLPU = 450 A (10 s).</li>
+    <li>Arus gangguan: I_f3φ,pangkal = 5800 A, I_f3φ,ujung = 1100 A (I_f2φ,ujung = 953 A), titik gangguan hilir (recloser) = 2400 A dengan kurva lambat 0,35 s.</li>
+    <li>Penetapan setting fasa 51P, 50P, tanah 51N, dan verifikasi batas termal kabel Al XLPE 150 mm² (k = 94).</li>
+    <li>Penyusunan tiga titik verifikasi uji injeksi sekunder lengkap dalam ampere sekunder dan detik.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: extremely Inverse (EI) dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — relai jarak mengukur impedansi saluran ke titik gangguan. Pembaca dikenalkan pada kosakata pokoknya — extremely Inverse (EI) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk extremely Inverse (EI), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Contoh terpadu mengunci konsistensi lintas parameter: satu pilihan pickup mengendalikan M, TMS, margin selektivitas, batas termal, ALF CT, dan angka uji komisioning.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada extremely Inverse (EI) bertumpu pada pakem kelompok ini: koordinasi waktu dan arus memberi selektivitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Seluruh angka diselesaikan langkah demi langkah memakai rumus baku tanpa loncatan aljabar agar dapat ditiru pembaca pada proyek nyata.</p>
   <ul>
-    <li>Tulis ulang soal extremely Inverse (EI) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Hitung pickup 51P aman di atas beban puncak dan drop-off: I_s,min = (1,2 × 250)/0,95 = 315,8 A → pilih 320 A (4,0 A sec, 0,80 × I_n).</li>
+    <li>Cek sensitivitas ujung K_s = 953 / 320 = 2,98 (sangat aman). Cek CLPU M = 450/320 = 1,41.</li>
+    <li>Pilih kurva IEC VI untuk koordinasi recloser dan beban dingin; di titik recloser 2400 A (M = 7,5), t_target = 0,35 + 0,30 = 0,65 s → TMS = 0,65 × 6,5 / 13,5 = 0,313 → bulat ke 0,32 (t = 0,665 s).</li>
+    <li>Cek batas termal kabel Al 150 mm² di 5800 A: t_lim = (94 × 150 / 5800)² = 5,91 s. Waktu trip 51P di 5800 A (M = 18,125) = 0,32 × 13,5 / 17,125 = 0,252 s (t_clear ~ 0,32 s, jauh aman!).</li>
+    <li>Tetapkan high-set 50P di atas gangguan recloser: 1,25 × 2400 = 3000 A (37,5 A sec), t = 0,06 s. Cek ALF CT: 5800/400 = 14,5 &lt; 20 (linier aman).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk extremely Inverse (EI) diambil kasus yang memuat extremely Inverse (EI), lalu extremely Inverse (EI) dikerjakan mengikuti pakem relai diferensial bekerja instan untuk gangguan internal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Tabel verifikasi uji injeksi 51P (IEC VI, I_s = 4,0 A sec, TMS = 0,32): M = 2 (8,0 A) → 4,320 s; M = 5 (20,0 A) → 1,080 s; M = 10 (40,0 A) → 0,480 s. Elemen 51N (pickup 60 A / 0,75 A sec, IEC SI TMS = 0,15) pada I_gf = 289 A (M = 4,82) → 0,657 s.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data extremely Inverse (EI) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga extremely Inverse (EI) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung waktu trip 51P studi kasus di atas saat kondisi CLPU 450 A (M = 1,41) dan buktikan bahwa rele tidak akan trip selama 10 detik.</li>
+    <li>Uji ulang batas termal kabel apabila penampang diperkecil menjadi Al XLPE 95 mm².</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk extremely Inverse (EI) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam extremely Inverse (EI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Studi kasus ini tidak mencakup pemodelan grafis jaringan bertingkat menggunakan ETAP/SKM (cakupan Buku 45).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam extremely Inverse (EI)" sebagai bekal masuk; tanpa bekal itu, extremely Inverse (EI) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk extremely Inverse (EI) untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar setting pickup dan dial". Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan model teoretis untuk extremely Inverse (EI) dengan pakem recloser menutup kembali pada gangguan temporer 20 kV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 20: Pertanyaan terbuka seputar setting pickup dan dial</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse" (Bidang Kelistrikan, cabang Instalasi, Proteksi, dan Keselamatan Listrik, kelompok Sistem Proteksi dan Relai). Isi bab bergerak melalui mekanisme setting pickup dan dial langkah demi langkah; Bukti, data, dan contoh pendukung setting pickup dan dial; Penerapan setting pickup dan dial pada kasus nyata; Batas keabsahan dan kegagalan model setting pickup dan dial. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar setting pickup dan dial sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mekanisme setting pickup dan dial langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan setting pickup dan dial secara tepat dalam rangkaian pertanyaan terbuka seputar setting pickup dan dial. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok setting pickup tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme setting pickup dalam pertanyaan terbuka seputar setting pickup dan dial</li>
-    <li>Pokok dial langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: koordinasi waktu dan arus memberi selektivitas; kerangka kerja terkait: relai arus lebih membaca CT dan memerintah PMT trip</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: setting pickup dan dial dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — relai jarak mengukur impedansi saluran ke titik gangguan. Unsur istilah yang menyusunnya (setting pickup; dial) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar setting pickup dan dial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada setting pickup dan dial bertumpu pada pakem kelompok ini: recloser menutup kembali pada gangguan temporer 20 kV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal setting pickup dan dial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar setting pickup dan dial diambil kasus yang memuat setting pickup, lalu setting pickup dan dial dikerjakan mengikuti pakem relai diferensial bekerja instan untuk gangguan internal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data setting pickup dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga setting pickup dan dial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar setting pickup dan dial. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung setting pickup dan dial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, setting pickup dan dial meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar setting pickup dan dial. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung setting pickup dan dial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar setting pickup dan dial dengan pakem relai arus lebih membaca CT dan memerintah PMT trip; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada setting pickup dan dial, kekeliruan khas pembaca adalah tertukar antara setting pickup dan dial, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Merangkum seluruh rangkaian pengetahuan buku dari Bab 1 sampai Bab 19. <strong>Sumber:</strong> IEC 60255-151:2009 Clause 5–6 (pengujian dan akurasi); IEC 60255-1:2022.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung setting pickup dan dial</h3></summary>
+  <summary><h3>F. Dokumentasi akhir, arsip digital setting, dan audit pasca-gangguan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan setting pickup dan dial secara tepat dalam rangkaian pertanyaan terbuka seputar setting pickup dan dial. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai setting pickup — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menetapkan tata kelola arsip setting proteksi agar tetap akurat selama puluhan tahun umur operasi gardu.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam pertanyaan terbuka seputar setting pickup dan dial</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung setting pickup pada subbab ini</li>
-    <li>Kerangka: zona proteksi tumpang tindih tanpa daerah buta; kerangka kerja terkait: relai arus lebih membaca CT dan memerintah PMT trip</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Penyimpanan wajib: berkas PDF lembar perhitungan, berkas asli konfigurasi rele, dan laporan hasil uji bertanda tangan.</li>
+    <li>Penggunaan kode revisi dan tanggal berlaku agar tidak ada dua versi setting berbeda di panel dan kantor.</li>
+    <li>Pemanfaatan rekaman kejadian (event log / SOE) dan gelombang (COMTRADE) untuk memvalidasi kebenaran kurva saat gangguan nyata terjadi.</li>
+    <li>Jadwal audit ulang setting setiap kali ada perubahan kapasitas trafo, penambahan sumber DG, atau perubahan konfigurasi jaringan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti setting pickup dan dial sebagaimana dirumuskan pakem kelompok Sistem Proteksi dan Relai: relai jarak mengukur impedansi saluran ke titik gangguan. Unsur istilah yang menyusunnya (setting pickup; dial) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar setting pickup dan dial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Siklus hidup manajemen setting mencakup empat tahap berulang: desain → verifikasi uji → operasi &amp; arsip → tinjauan pasca-gangguan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur setting pickup dan dial diringkas oleh pakem kelompok berikut: recloser menutup kembali pada gangguan temporer 20 kV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Setting terbaik di atas kertas akan kehilangan nilai apabila perubahan sementara saat manuver tidak pernah dikembalikan atau dicatat kembali.</p>
   <ul>
-    <li>Berangkat dari definisi setting pickup dan dial pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Unggah berkas konfigurasi akhir yang telah ditarik ulang dari rele (as-left file) sesudah komisioning.</li>
+    <li>Cantumkan nama penyusun, pemeriksa, dan pengesah pada setiap lembar setting final.</li>
+    <li>Setelah gangguan nyata di lapangan, bandingkan arus dan waktu trip aktual terhadap kurva teoretis untuk mendeteksi potensi saturasi CT atau kesalahan setting.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus setting pickup dari awal sampai akhir: rumusan soal, penerapan pakem zona proteksi tumpang tindih tanpa daerah buta pada setting pickup dan dial, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Saat gangguan tanah 280 A terjadi dan rekaman SOE menunjukkan waktu trip 51N sebesar 0,68 s (sesuai prediksi 0,66 s), hal tersebut membuktikan rantai CT, rele, dan koordinasi bekerja sebagaimana dirancang.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data setting pickup yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang setting pickup dan dial dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Mengapa arsip file setting sebaiknya ditarik ulang dari rele setelah uji selesai (as-left), bukan hanya mengarsipkan file sebelum uji?</li>
+    <li>Sebutkan tiga pemicu perubahan jaringan yang mewajibkan peninjauan ulang setting OCR eksisting.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar setting pickup dan dial. Ruang subbab sebelumnya ("Mekanisme setting pickup dan dial langkah demi langkah") dan subbab berikutnya ("Penerapan setting pickup dan dial pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tata cara pemrosesan sinyal rekaman COMTRADE secara mendalam dan protokol komunikasi IEC 61850 dibahas di Buku 46.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme setting pickup dan dial langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, setting pickup dan dial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan setting pickup dan dial pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem koordinasi waktu dan arus memberi selektivitas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil setting pickup dan dial sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan setting pickup dan dial pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan setting pickup dan dial secara tepat dalam rangkaian pertanyaan terbuka seputar setting pickup dan dial. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil setting pickup dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan setting pickup dalam pertanyaan terbuka seputar setting pickup dan dial</li>
-    <li>Pokok dial pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: zona proteksi tumpang tindih tanpa daerah buta; dimensi hitung terkait: relai diferensial bekerja instan untuk gangguan internal</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah setting pickup dan dial, dibaca persis dalam pakem kelompok Sistem Proteksi dan Relai: relai jarak mengukur impedansi saluran ke titik gangguan. Pembaca dikenalkan pada kosakata pokoknya — setting pickup; dial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar setting pickup dan dial, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: zona proteksi tumpang tindih tanpa daerah buta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks setting pickup dan dial.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada setting pickup dan dial, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar setting pickup dan dial yang memuat setting pickup: diketahui dan ditanyakan ditulis lebih dulu, pakem recloser menutup kembali pada gangguan temporer 20 kV diterapkan pada setting pickup dan dial baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada setting pickup diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada setting pickup dan dial, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar setting pickup dan dial dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung setting pickup dan dial") dan subbab berikutnya ("Batas keabsahan dan kegagalan model setting pickup dan dial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung setting pickup dan dial" sebagai bekal masuk; tanpa bekal itu, setting pickup dan dial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model setting pickup dan dial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem relai diferensial bekerja instan untuk gangguan internal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada setting pickup dan dial ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (zona proteksi tumpang tindih tanpa daerah buta); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model setting pickup dan dial</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan setting pickup dan dial secara tepat dalam rangkaian pertanyaan terbuka seputar setting pickup dan dial. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai setting pickup — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pertanyaan terbuka seputar setting pickup dan dial</li>
-    <li>Pokok kegagalan model setting pickup pada subbab ini</li>
-    <li>Pokok dial pada subbab ini</li>
-    <li>Kerangka: relai diferensial bekerja instan untuk gangguan internal; kerangka kerja terkait: relai jarak mengukur impedansi saluran ke titik gangguan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah setting pickup dan dial, dibaca persis dalam pakem kelompok Sistem Proteksi dan Relai: zona proteksi tumpang tindih tanpa daerah buta. Pembaca dikenalkan pada kosakata pokoknya — setting pickup; dial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar setting pickup dan dial, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: recloser menutup kembali pada gangguan temporer 20 kV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks setting pickup dan dial.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada setting pickup dan dial, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar setting pickup dan dial yang memuat setting pickup: diketahui dan ditanyakan ditulis lebih dulu, pakem koordinasi waktu dan arus memberi selektivitas diterapkan pada setting pickup dan dial baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada setting pickup diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada setting pickup dan dial, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar setting pickup dan dial. Ruang subbab sebelumnya ("Penerapan setting pickup dan dial pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai setting pickup dan dial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan setting pickup dan dial pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, setting pickup dan dial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai setting pickup dan dial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem relai arus lebih membaca CT dan memerintah PMT trip dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai setting pickup dan dial</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan setting pickup dan dial secara tepat dalam rangkaian pertanyaan terbuka seputar setting pickup dan dial. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok setting pickup tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai setting pickup dalam pertanyaan terbuka seputar setting pickup dan dial</li>
-    <li>Pokok dial pada subbab ini</li>
-    <li>Kerangka: koordinasi waktu dan arus memberi selektivitas; kerangka kerja terkait: relai diferensial bekerja instan untuk gangguan internal</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: setting pickup dan dial dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — zona proteksi tumpang tindih tanpa daerah buta. Unsur istilah yang menyusunnya (setting pickup; dial) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar setting pickup dan dial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada setting pickup dan dial bertumpu pada pakem kelompok ini: koordinasi waktu dan arus memberi selektivitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal setting pickup dan dial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar setting pickup dan dial diambil kasus yang memuat setting pickup, lalu setting pickup dan dial dikerjakan mengikuti pakem relai arus lebih membaca CT dan memerintah PMT trip sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data setting pickup dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga setting pickup dan dial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar setting pickup dan dial. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model setting pickup dan dial") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan setting pickup dan dial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model setting pickup dan dial" sebagai bekal masuk; tanpa bekal itu, setting pickup dan dial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan setting pickup dan dial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar setting pickup dan dial dengan pakem recloser menutup kembali pada gangguan temporer 20 kV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada setting pickup dan dial, kekeliruan khas pembaca adalah tertukar antara setting pickup dan dial, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan setting pickup dan dial</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan setting pickup dan dial secara tepat dalam rangkaian pertanyaan terbuka seputar setting pickup dan dial. Pada akhir subbab, pembaca sanggup membedakan setting pickup dari dial dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar setting pickup dan dial.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan setting pickup dalam pertanyaan terbuka seputar setting pickup dan dial</li>
-    <li>Pokok dial pada subbab ini</li>
-    <li>Kerangka: relai arus lebih membaca CT dan memerintah PMT trip; kerangka kerja terkait: koordinasi waktu dan arus memberi selektivitas</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti setting pickup dan dial sebagaimana dirumuskan pakem kelompok Sistem Proteksi dan Relai: koordinasi waktu dan arus memberi selektivitas. Unsur istilah yang menyusunnya (setting pickup; dial) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar setting pickup dan dial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur setting pickup dan dial diringkas oleh pakem kelompok berikut: zona proteksi tumpang tindih tanpa daerah buta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi setting pickup dan dial pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus setting pickup dari awal sampai akhir: rumusan soal, penerapan pakem relai jarak mengukur impedansi saluran ke titik gangguan pada setting pickup dan dial, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data setting pickup yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang setting pickup dan dial dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar setting pickup dan dial. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai setting pickup dan dial") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam setting pickup dan dial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai setting pickup dan dial" sebagai bekal masuk; tanpa bekal itu, setting pickup dan dial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam setting pickup dan dial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem recloser menutup kembali pada gangguan temporer 20 kV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil setting pickup dan dial sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada setting pickup dan dial rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar setting pickup dan dial. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem zona proteksi tumpang tindih tanpa daerah buta, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam setting pickup dan dial</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan setting pickup dan dial secara tepat dalam rangkaian pertanyaan terbuka seputar setting pickup dan dial. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok setting pickup tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam setting pickup dalam pertanyaan terbuka seputar setting pickup dan dial</li>
-    <li>Pokok dial pada subbab ini</li>
-    <li>Kerangka: recloser menutup kembali pada gangguan temporer 20 kV; kerangka kerja terkait: relai arus lebih membaca CT dan memerintah PMT trip</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti setting pickup dan dial sebagaimana dirumuskan pakem kelompok Sistem Proteksi dan Relai: recloser menutup kembali pada gangguan temporer 20 kV. Istilah penyusunnya — setting pickup; dial — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar setting pickup dan dial. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur setting pickup dan dial diringkas oleh pakem kelompok berikut: koordinasi waktu dan arus memberi selektivitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi setting pickup dan dial pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus setting pickup dari awal sampai akhir: rumusan soal, penerapan pakem relai jarak mengukur impedansi saluran ke titik gangguan pada setting pickup dan dial, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data setting pickup yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang setting pickup dan dial dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar setting pickup dan dial. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan setting pickup dan dial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan setting pickup dan dial" sebagai bekal masuk; tanpa bekal itu, setting pickup dan dial kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar setting pickup dan dial untuk dipakai pada bab berikutnya, "Keterkaitan karakteristik IEC 60255: Standard Inverse (SI) dengan bahasan lain di buku ini". Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem relai diferensial bekerja instan untuk gangguan internal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil setting pickup dan dial sebagai bahan mentahnya.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 21: Keterkaitan karakteristik IEC 60255: Standard Inverse (SI) dengan bahasan lain di buku ini</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse" (Bidang Kelistrikan, cabang Instalasi, Proteksi, dan Keselamatan Listrik, kelompok Sistem Proteksi dan Relai). Isi bab bergerak melalui penerapan karakteristik IEC 60255: Standard Inverse (SI) pada kasus nyata; Salah tafsir yang lazim mengenai karakteristik IEC 60255: Standard Inverse (SI); Pertanyaan terbuka terkait karakteristik IEC 60255: Standard Inverse (SI); Teknik pengukuran yang terkait dengan karakteristik IEC 60255: Standard Inverse (SI). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan karakteristik IEC 60255: Standard Inverse (SI) dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Penerapan karakteristik IEC 60255: Standard Inverse (SI) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karakteristik IEC 60255: Standard Inverse (SI) secara tepat dalam rangkaian keterkaitan karakteristik IEC 60255: Standard Inverse (SI) dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan karakteristik IEC 60255: Standard Inverse (SI) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan karakteristik IEC 60255: Standard Inverse (SI) dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan karakteristik IEC 60255: Standard Inverse (SI) pada kasus nyata dalam keterkaitan karakteristik IEC 60255: Standard Inverse (SI) dengan bahasan lain di buku ini</li>
-    <li>Kerangka: relai diferensial bekerja instan untuk gangguan internal; dimensi hitung terkait: koordinasi waktu dan arus memberi selektivitas</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah karakteristik IEC 60255: Standard Inverse (SI), dibaca persis dalam pakem kelompok Sistem Proteksi dan Relai: zona proteksi tumpang tindih tanpa daerah buta. Unsur istilah yang menyusunnya (karakteristik IEC 60255: Standard Inverse (SI)) diurai lebih dulu, sebab kekeliruan pada keterkaitan karakteristik IEC 60255: Standard Inverse (SI) dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: recloser menutup kembali pada gangguan temporer 20 kV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks karakteristik IEC 60255: Standard Inverse (SI).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada karakteristik IEC 60255: Standard Inverse (SI), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan karakteristik IEC 60255: Standard Inverse (SI) dengan bahasan lain di buku ini yang memuat karakteristik IEC 60255: Standard Inverse (SI): diketahui dan ditanyakan ditulis lebih dulu, pakem relai arus lebih membaca CT dan memerintah PMT trip diterapkan pada karakteristik IEC 60255: Standard Inverse (SI) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada karakteristik IEC 60255: Standard Inverse (SI) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada karakteristik IEC 60255: Standard Inverse (SI), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan karakteristik IEC 60255: Standard Inverse (SI) dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai karakteristik IEC 60255: Standard Inverse (SI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, karakteristik IEC 60255: Standard Inverse (SI) meletakkan bekal bagi seluruh rangkaian keterkaitan karakteristik IEC 60255: Standard Inverse (SI) dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai karakteristik IEC 60255: Standard Inverse (SI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem relai jarak mengukur impedansi saluran ke titik gangguan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada karakteristik IEC 60255: Standard Inverse (SI) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (recloser menutup kembali pada gangguan temporer 20 kV); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai karakteristik IEC 60255: Standard Inverse (SI)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karakteristik IEC 60255: Standard Inverse (SI) secara tepat dalam rangkaian keterkaitan karakteristik IEC 60255: Standard Inverse (SI) dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan karakteristik IEC 60255: Standard Inverse (SI) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan karakteristik IEC 60255: Standard Inverse (SI) dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai karakteristik IEC 60255: Standard Inverse (SI) dalam keterkaitan karakteristik IEC 60255: Standard Inverse (SI) dengan bahasan lain di buku ini</li>
-    <li>Kerangka: recloser menutup kembali pada gangguan temporer 20 kV; dimensi hitung terkait: relai diferensial bekerja instan untuk gangguan internal</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah karakteristik IEC 60255: Standard Inverse (SI), dibaca persis dalam pakem kelompok Sistem Proteksi dan Relai: relai diferensial bekerja instan untuk gangguan internal. Istilah penyusunnya — karakteristik IEC 60255: Standard Inverse (SI) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan karakteristik IEC 60255: Standard Inverse (SI) dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: zona proteksi tumpang tindih tanpa daerah buta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks karakteristik IEC 60255: Standard Inverse (SI).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada karakteristik IEC 60255: Standard Inverse (SI), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan karakteristik IEC 60255: Standard Inverse (SI) dengan bahasan lain di buku ini yang memuat karakteristik IEC 60255: Standard Inverse (SI): diketahui dan ditanyakan ditulis lebih dulu, pakem relai arus lebih membaca CT dan memerintah PMT trip diterapkan pada karakteristik IEC 60255: Standard Inverse (SI) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada karakteristik IEC 60255: Standard Inverse (SI) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada karakteristik IEC 60255: Standard Inverse (SI), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan karakteristik IEC 60255: Standard Inverse (SI) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Penerapan karakteristik IEC 60255: Standard Inverse (SI) pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait karakteristik IEC 60255: Standard Inverse (SI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan karakteristik IEC 60255: Standard Inverse (SI) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, karakteristik IEC 60255: Standard Inverse (SI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait karakteristik IEC 60255: Standard Inverse (SI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem recloser menutup kembali pada gangguan temporer 20 kV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada karakteristik IEC 60255: Standard Inverse (SI) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (zona proteksi tumpang tindih tanpa daerah buta); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pertanyaan terbuka terkait karakteristik IEC 60255: Standard Inverse (SI)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karakteristik IEC 60255: Standard Inverse (SI) secara tepat dalam rangkaian keterkaitan karakteristik IEC 60255: Standard Inverse (SI) dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan karakteristik IEC 60255: Standard Inverse (SI) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan karakteristik IEC 60255: Standard Inverse (SI) dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait karakteristik IEC 60255: Standard Inverse (SI) dalam keterkaitan karakteristik IEC 60255: Standard Inverse (SI) dengan bahasan lain di buku ini</li>
-    <li>Kerangka: recloser menutup kembali pada gangguan temporer 20 kV; kerangka kerja terkait: zona proteksi tumpang tindih tanpa daerah buta</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah karakteristik IEC 60255: Standard Inverse (SI), dibaca persis dalam pakem kelompok Sistem Proteksi dan Relai: recloser menutup kembali pada gangguan temporer 20 kV. Pembaca dikenalkan pada kosakata pokoknya — karakteristik IEC 60255: Standard Inverse (SI) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan karakteristik IEC 60255: Standard Inverse (SI) dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: zona proteksi tumpang tindih tanpa daerah buta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks karakteristik IEC 60255: Standard Inverse (SI).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada karakteristik IEC 60255: Standard Inverse (SI), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan karakteristik IEC 60255: Standard Inverse (SI) dengan bahasan lain di buku ini yang memuat karakteristik IEC 60255: Standard Inverse (SI): diketahui dan ditanyakan ditulis lebih dulu, pakem relai jarak mengukur impedansi saluran ke titik gangguan diterapkan pada karakteristik IEC 60255: Standard Inverse (SI) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada karakteristik IEC 60255: Standard Inverse (SI) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada karakteristik IEC 60255: Standard Inverse (SI), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan karakteristik IEC 60255: Standard Inverse (SI) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai karakteristik IEC 60255: Standard Inverse (SI)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan karakteristik IEC 60255: Standard Inverse (SI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai karakteristik IEC 60255: Standard Inverse (SI)" sebagai bekal masuk; tanpa bekal itu, karakteristik IEC 60255: Standard Inverse (SI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan karakteristik IEC 60255: Standard Inverse (SI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem relai arus lebih membaca CT dan memerintah PMT trip dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan karakteristik IEC 60255: Standard Inverse (SI)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karakteristik IEC 60255: Standard Inverse (SI) secara tepat dalam rangkaian keterkaitan karakteristik IEC 60255: Standard Inverse (SI) dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil karakteristik IEC 60255: Standard Inverse (SI) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan karakteristik IEC 60255: Standard Inverse (SI) dalam keterkaitan karakteristik IEC 60255: Standard Inverse (SI) dengan bahasan lain di buku ini</li>
-    <li>Kerangka: relai jarak mengukur impedansi saluran ke titik gangguan; dimensi hitung terkait: koordinasi waktu dan arus memberi selektivitas</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti karakteristik IEC 60255: Standard Inverse (SI) sebagaimana dirumuskan pakem kelompok Sistem Proteksi dan Relai: relai arus lebih membaca CT dan memerintah PMT trip. Istilah penyusunnya — karakteristik IEC 60255: Standard Inverse (SI) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan karakteristik IEC 60255: Standard Inverse (SI) dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur karakteristik IEC 60255: Standard Inverse (SI) diringkas oleh pakem kelompok berikut: zona proteksi tumpang tindih tanpa daerah buta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi karakteristik IEC 60255: Standard Inverse (SI) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus karakteristik IEC 60255: Standard Inverse (SI) dari awal sampai akhir: rumusan soal, penerapan pakem recloser menutup kembali pada gangguan temporer 20 kV pada karakteristik IEC 60255: Standard Inverse (SI), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data karakteristik IEC 60255: Standard Inverse (SI) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang karakteristik IEC 60255: Standard Inverse (SI) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan karakteristik IEC 60255: Standard Inverse (SI) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait karakteristik IEC 60255: Standard Inverse (SI)") dan subbab berikutnya ("Sintesis sementara mengenai karakteristik IEC 60255: Standard Inverse (SI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait karakteristik IEC 60255: Standard Inverse (SI)" sebagai bekal masuk; tanpa bekal itu, karakteristik IEC 60255: Standard Inverse (SI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai karakteristik IEC 60255: Standard Inverse (SI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem relai diferensial bekerja instan untuk gangguan internal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil karakteristik IEC 60255: Standard Inverse (SI) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada karakteristik IEC 60255: Standard Inverse (SI) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan karakteristik IEC 60255: Standard Inverse (SI) dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem zona proteksi tumpang tindih tanpa daerah buta, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai karakteristik IEC 60255: Standard Inverse (SI)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan karakteristik IEC 60255: Standard Inverse (SI) secara tepat dalam rangkaian keterkaitan karakteristik IEC 60255: Standard Inverse (SI) dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan karakteristik IEC 60255: Standard Inverse (SI) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan karakteristik IEC 60255: Standard Inverse (SI) dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai karakteristik IEC 60255: Standard Inverse (SI) dalam keterkaitan karakteristik IEC 60255: Standard Inverse (SI) dengan bahasan lain di buku ini</li>
-    <li>Kerangka: koordinasi waktu dan arus memberi selektivitas; kerangka kerja terkait: relai arus lebih membaca CT dan memerintah PMT trip</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti karakteristik IEC 60255: Standard Inverse (SI) sebagaimana dirumuskan pakem kelompok Sistem Proteksi dan Relai: zona proteksi tumpang tindih tanpa daerah buta. Istilah penyusunnya — karakteristik IEC 60255: Standard Inverse (SI) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan karakteristik IEC 60255: Standard Inverse (SI) dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur karakteristik IEC 60255: Standard Inverse (SI) diringkas oleh pakem kelompok berikut: relai jarak mengukur impedansi saluran ke titik gangguan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi karakteristik IEC 60255: Standard Inverse (SI) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus karakteristik IEC 60255: Standard Inverse (SI) dari awal sampai akhir: rumusan soal, penerapan pakem recloser menutup kembali pada gangguan temporer 20 kV pada karakteristik IEC 60255: Standard Inverse (SI), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data karakteristik IEC 60255: Standard Inverse (SI) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang karakteristik IEC 60255: Standard Inverse (SI) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan karakteristik IEC 60255: Standard Inverse (SI) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan karakteristik IEC 60255: Standard Inverse (SI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan karakteristik IEC 60255: Standard Inverse (SI)" sebagai bekal masuk; tanpa bekal itu, karakteristik IEC 60255: Standard Inverse (SI) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan karakteristik IEC 60255: Standard Inverse (SI) dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse". Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem relai diferensial bekerja instan untuk gangguan internal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil karakteristik IEC 60255: Standard Inverse (SI) sebagai bahan mentahnya.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 22: Sintesis dan pertanyaan terbuka: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse" (Bidang Kelistrikan, cabang Instalasi, Proteksi, dan Keselamatan Listrik, kelompok Sistem Proteksi dan Relai). Isi bab bergerak melalui besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini; Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini; Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata; Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sintesis dan pertanyaan terbuka: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse</li>
-    <li>Pokok hubungan dasar sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: recloser menutup kembali pada gangguan temporer 20 kV; kerangka kerja terkait: relai diferensial bekerja instan untuk gangguan internal</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Sistem Proteksi dan Relai: relai arus lebih membaca CT dan memerintah PMT trip. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: koordinasi waktu dan arus memberi selektivitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem relai diferensial bekerja instan untuk gangguan internal pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem relai jarak mengukur impedansi saluran ke titik gangguan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem koordinasi waktu dan arus memberi selektivitas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sintesis dan pertanyaan terbuka: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sintesis pada subbab ini</li>
-    <li>Kerangka: relai arus lebih membaca CT dan memerintah PMT trip; kerangka kerja terkait: relai jarak mengukur impedansi saluran ke titik gangguan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Sistem Proteksi dan Relai: relai arus lebih membaca CT dan memerintah PMT trip. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: koordinasi waktu dan arus memberi selektivitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem recloser menutup kembali pada gangguan temporer 20 kV pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Instalasi, Proteksi, dan Keselamatan Listrik ditopang oleh pakem relai diferensial bekerja instan untuk gangguan internal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan sintesis dalam sintesis dan pertanyaan terbuka: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse</li>
-    <li>Pokok pertanyaan terbuka buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: relai diferensial bekerja instan untuk gangguan internal; dimensi hitung terkait: recloser menutup kembali pada gangguan temporer 20 kV</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Sistem Proteksi dan Relai: relai arus lebih membaca CT dan memerintah PMT trip. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: koordinasi waktu dan arus memberi selektivitas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem relai jarak mengukur impedansi saluran ke titik gangguan diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem recloser menutup kembali pada gangguan temporer 20 kV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (koordinasi waktu dan arus memberi selektivitas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai sintesis dalam sintesis dan pertanyaan terbuka: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: koordinasi waktu dan arus memberi selektivitas; dimensi hitung terkait: relai diferensial bekerja instan untuk gangguan internal</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Sistem Proteksi dan Relai: relai arus lebih membaca CT dan memerintah PMT trip. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: koordinasi waktu dan arus memberi selektivitas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem relai diferensial bekerja instan untuk gangguan internal diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse. Ruang subbab sebelumnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") dan subbab berikutnya ("Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Instalasi, Proteksi, dan Keselamatan Listrik, pokok ini bertumpu pada pakem recloser menutup kembali pada gangguan temporer 20 kV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (koordinasi waktu dan arus memberi selektivitas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai sintesis dalam sintesis dan pertanyaan terbuka: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: recloser menutup kembali pada gangguan temporer 20 kV; kerangka kerja terkait: relai diferensial bekerja instan untuk gangguan internal</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Sistem Proteksi dan Relai — relai arus lebih membaca CT dan memerintah PMT trip. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: koordinasi waktu dan arus memberi selektivitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem relai diferensial bekerja instan untuk gangguan internal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Sistem Proteksi dan Relai. Dalam susunan cabang Instalasi, Proteksi, dan Keselamatan Listrik, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: rele Arus Lebih (OCR): Karakteristik Inverse dan Extremely Inverse dengan pakem recloser menutup kembali pada gangguan temporer 20 kV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup seluruh rangkaian Blueprint Buku 40. <strong>Sumber:</strong> IEC 60255-151:2009 Clause 5–6 (pengujian dan akurasi); IEC 60255-1:2022.</p>
 
   </details>
 
