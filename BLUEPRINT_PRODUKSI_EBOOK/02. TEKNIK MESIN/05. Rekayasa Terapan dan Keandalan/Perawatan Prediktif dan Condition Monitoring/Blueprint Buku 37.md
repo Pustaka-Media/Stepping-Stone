@@ -4,7 +4,7 @@
 
 <p><strong>Batas Cakupan:</strong> Motor current signature analysis (MCSA): prinsip analisis spektrum arus motor; deteksi broken rotor bar, eccentricity, winding problems, beban tidak seimbang, cavitation pompa sekilas; insulation resistance (IR) dan polarization index (PI); kapan MCSA dipilih dibanding getaran; integrasi dengan Buku 33 (Rekayasa Terapan dan Keandalan). TIDAK membahas desain motor dan teori elektromagnet (milik bidang 04 KELISTRIKAN), tidak membahas proteksi motor penuh dan relay (milik bidang 04 KELISTRIKAN), dan tidak membahas desain belitan maupun perancangan VFD.</p>
 
-<p><strong>Rujukan Standar Utama:</strong></p>
+<p><strong>Daftar Pustaka Utama:</strong></p>
 <ul>
   <li>ISO 20958:2013, <em>Condition monitoring and diagnostics of machine systems — Electrical signature analysis of three-phase induction motors</em> (sideband <em>f</em><sub>1</sub>(1 &plusmn; 2<em>s</em>), ambang indikasi batang rotor patah sekitar &minus;50 dB terhadap fundamental).</li>
   <li>IEEE 43-2013, <em>Recommended Practice for Testing Insulation Resistance of Electric Machinery</em> (PI = IR<sub>10</sub>/IR<sub>1</sub> &ge; 2,0 untuk kelas B/F/H; koreksi suhu ke 40 &deg;C).</li>
@@ -25,7 +25,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Istilah Posisi MCSA pada pemeliharaan motor induksi tiga fasa mengikuti penamaan baku di unit perawatan pabrik tanpa satuan tambahan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Acuan: Motor sebagai transduser: anomali listrik dan beban mekanik termodulasi pada arus stator. Susun substitusi nilai dalam satuan SI dan periksa kewajaran fisik hasilnya.</p>
+  <p>1. Motor sebagai transduser: anomali listrik dan beban mekanik termodulasi pada arus stator. 2. Periksa ketidakseimbangan arus dan tegangan tiga fasa secara serentak untuk mengonfirmasi temuan A. Posisi MCSA pada pemeliharaan motor induksi tiga fasa berasal dari gangguan stator atau sumber PLN.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Dengan menjepit tang arus (CT) pada kabel fasa di dalam panel MCC, motor bawah air atau di zona berbahaya dapat dipantau dari ruang kontrol. <em>Latihan:</em> Sebutkan tiga jenis motor atau lokasi pemasangan yang sangat diuntungkan oleh pemantauan MCSA jarak jauh.</p>
   <h4>Batas cakupan</h4>
@@ -46,7 +46,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Atribut pencatatan Perbedaan pengujian online (MCSA/ESA) dan offline (IR/PI) meliputi tanggal, lokasi fisik, dan status kondisi aktual.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Dasar hitung: Online: saat motor berbeban (&ge;70% nominal); offline: saat motor berhenti dan terisolasi penuh. Dokumentasikan nilai masukan, hasil antara, dan status akhir.</p>
+  <p>1. Online: saat motor berbeban (&ge;70% nominal); offline: saat motor berhenti dan terisolasi penuh. 2. Koreksi bacaan tahanan isolasi ke suhu acuan 40°C sesuai IEEE 43-2013 sebelum menilai status kelayakan pada B. Perbedaan pengujian online (MCSA/ESA) dan offline (IR/PI).</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> MCSA menangkap retak batang rotor dan eksentrisitas saat beroperasi, sedangkan uji IR/PI mengukur kelembapan dan degradasi isolasi belitan. <em>Latihan:</em> Kelompokkan enam jenis gejala kerusakan motor ke dalam uji online atau uji offline.</p>
   <h4>Batas cakupan</h4>
@@ -67,7 +67,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Penamaan komponen Peluang deteksi dini pada kurva P-F motor industri selaras dengan hierarki kode aset pada sistem kerja.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Acuan: Indikasi sideband rotor patah sering muncul jauh sebelum getaran poros dan panas bodi meningkat tajam. Susun substitusi nilai dalam satuan SI dan periksa kewajaran fisik hasilnya.</p>
+  <p>1. Indikasi sideband rotor patah sering muncul jauh sebelum getaran poros dan panas bodi meningkat tajam. 2. Evaluasi selisih amplitudo sideband terhadap fundamental (dB) pada topik C. Peluang deteksi dini pada kurva P-F motor industri untuk membedakan indikasi bar retak dari fluktuasi beban.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Tren amplitudo sideband &minus;56 dB ke &minus;45 dB dalam 6 bulan memberi waktu cukup untuk menyiapkan rotor cadangan saat shutdown. <em>Latihan:</em> Hitung selisih waktu respons jika anomali arus muncul pada minggu ke-4 dari total 24 minggu sebelum gagal.</p>
   <h4>Batas cakupan</h4>
@@ -88,7 +88,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Format identitas Ruang lingkup standar ISO 20958:2013 dan IEEE 43-2013 dijaga seragam lintas regu shift agar mudah dicari.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Dasar hitung: ISO 20958:2013 mengatur ESA motor induksi tiga fasa; IEEE 43-2013 mengatur uji IR &amp; PI. Dokumentasikan nilai masukan, hasil antara, dan status akhir.</p>
+  <p>1. ISO 20958:2013 mengatur ESA motor induksi tiga fasa; IEEE 43-2013 mengatur uji IR &amp; PI. 2. Koreksi bacaan tahanan isolasi ke suhu acuan 40°C sesuai IEEE 43-2013 sebelum menilai status kelayakan pada D. Ruang lingkup standar ISO 20958:2013 dan IEEE 43-2013.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Mengacu dua standar ini memastikan ambang evaluasi sideband dan batas PI seragam antar analis dan vendor. <em>Latihan:</em> Sebutkan satu contoh parameter yang dibakukan oleh ISO 20958:2013 dan satu oleh IEEE 43-2013.</p>
   <h4>Batas cakupan</h4>
@@ -109,7 +109,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Singkatan pada Batas kewenangan dengan bidang 04 KELISTRIKAN merujuk daftar istilah umum pemeliharaan prediktif industri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Acuan: Fokus Buku 37 ialah diagnostik kondisi mesin; desain belitan dan setelan proteksi relay berada di bidang 04. Susun substitusi nilai dalam satuan SI dan periksa kewajaran fisik hasilnya.</p>
+  <p>1. Fokus Buku 37 ialah diagnostik kondisi mesin; desain belitan dan setelan proteksi relay berada di bidang 04. 2. Periksa ketidakseimbangan arus dan tegangan tiga fasa secara serentak untuk mengonfirmasi temuan E. Batas kewenangan dengan bidang 04 KELISTRIKAN berasal dari gangguan stator atau sumber PLN.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Saat ditemukan arus tak seimbang berat atau IR sangat rendah, analis menyerahkan tindak lanjut perbaikan kelistrikan ke insinyur listrik. <em>Latihan:</em> Jelaskan perbedaan peran antara analis PdM dan insinyur proteksi listrik pada kejadian trip motor.</p>
   <h4>Batas cakupan</h4>
@@ -130,7 +130,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Istilah Struktur biaya awal dan manfaat bagi pabrik menengah mengikuti penamaan baku di unit perawatan pabrik tanpa satuan tambahan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Dasar hitung: Satu alat uji ESA/MCSA portabel dapat memindai puluhan motor dari satu ruang panel MCC terpusat. Dokumentasikan nilai masukan, hasil antara, dan status akhir.</p>
+  <p>1. Satu alat uji ESA/MCSA portabel dapat memindai puluhan motor dari satu ruang panel MCC terpusat. 2. Susun urutan bukti dari pengujian MCC hingga verifikasi pasca-overhaul untuk menutup analisis F. Struktur biaya awal dan manfaat bagi pabrik menengah secara tuntas.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Waktu inspeksi per motor berkurang drastis dibanding membuka akses fisik mesin di area tinggi atau panas. <em>Latihan:</em> Sebutkan dua penghematan operasional dari pemantauan terpusat di ruang panel MCC.</p>
   <h4>Batas cakupan</h4>
@@ -156,7 +156,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p><em>n</em><sub>s</sub> = kecepatan sinkron (RPM); <em>f</em><sub>1</sub> = frekuensi jala-jala/suplai (Hz).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kunci: <em>n</em><sub>s</sub> = (120 &middot; <em>f</em><sub>1</sub>) / <em>P</em> [RPM]. Pastikan beban stabil sebelum mencatat angka lalu cocokkan terhadap batas kerja.</p>
+  <p>1. <em>n</em><sub>s</sub> = (120 &middot; <em>f</em><sub>1</sub>) / <em>P</em> [RPM]. 2. Catat arus, tegangan, RPM aktual, dan hasil evaluasi A. Kecepatan sinkron dan jumlah kutub motor AC merujuk panduan ISO 20958:2013 agar data dapat ditelusuri ulang.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Motor 4 kutub pada jaringan <em>f</em><sub>1</sub> = 50 Hz memiliki kecepatan sinkron <em>n</em><sub>s</sub> = (120 &times; 50) / 4 = 1.500 RPM. <em>Latihan:</em> Hitung kecepatan sinkron untuk motor 2 kutub, 6 kutub, dan 8 kutub pada frekuensi jala-jala 50 Hz.</p>
   <h4>Batas cakupan</h4>
@@ -177,7 +177,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p><em>n</em><sub>s</sub> = kecepatan sinkron (RPM); <em>n</em><sub>r</sub> = kecepatan aktual rotor (RPM); <em>f</em><sub>1</sub> = frekuensi jala-jala/suplai (Hz); <em>f</em><sub>s</sub> = frekuensi slip (Hz); <em>s</em> = slip rotor tanpa dimensi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tolok ukur: <em>s</em> = (<em>n</em><sub>s</sub> &minus; <em>n</em><sub>r</sub>) / <em>n</em><sub>s</sub>; frekuensi slip <em>f</em><sub>s</sub> = <em>s</em> &middot; <em>f</em><sub>1</sub>. Uji ulang bila ditemukan deviasi besar sebelum menerbitkan rekomendasi.</p>
+  <p>1. Tolok ukur: <em>s</em> = (<em>n</em><sub>s</sub> &minus; <em>n</em><sub>r</sub>) / <em>n</em><sub>s</sub>; frekuensi slip <em>f</em><sub>s</sub> = <em>s</em> &middot; <em>f</em><sub>1</sub>. 2. Evaluasi selisih amplitudo sideband terhadap fundamental (dB) pada topik B. Perhitungan slip (s) dan frekuensi slip untuk membedakan indikasi bar retak dari fluktuasi beban.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Jika motor 4 kutub (1.500 RPM) berputar pada 1.470 RPM pada beban uji, maka <em>s</em> = (1.500 &minus; 1.470) / 1.500 = 0,02 (2,0%) dan <em>f</em><sub>s</sub> = 0,02 &times; 50 = 1,0 Hz. <em>Latihan:</em> Hitung nilai slip dan <em>f</em><sub>s</sub> bila motor 2 kutub 50 Hz berputar pada 2.940 RPM.</p>
   <h4>Batas cakupan</h4>
@@ -198,7 +198,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p><em>I</em><sub>sb</sub>, <em>I</em><sub>1</sub> = amplitudo arus sideband dan fundamental (A).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kunci: <em>L</em><sub>dB</sub> = 20 log<sub>10</sub>(<em>I</em><sub>sb</sub> / <em>I</em><sub>1</sub>) [dB]. Pastikan beban stabil sebelum mencatat angka lalu cocokkan terhadap batas kerja.</p>
+  <p>1. <em>L</em><sub>dB</sub> = 20 log<sub>10</sub>(<em>I</em><sub>sb</sub> / <em>I</em><sub>1</sub>) [dB]. 2. Catat arus, tegangan, RPM aktual, dan hasil evaluasi C. Skala logaritmik dB terhadap fundamental arus merujuk panduan ISO 20958:2013 agar data dapat ditelusuri ulang.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Sideband arus sebesar 0,10 A pada motor berarus fundamental 100 A memiliki level 20 log<sub>10</sub>(0,001) = &minus;60 dB. <em>Latihan:</em> Hitung level dB jika amplitudo sideband terukur 0,50 A pada arus fundamental 50 A.</p>
   <h4>Batas cakupan</h4>
@@ -219,7 +219,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>&Delta;<em>f</em> = resolusi frekuensi FFT (Hz); <em>T</em><sub>rekam</sub> = durasi perekaman sinyal (s).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tolok ukur: <em>&Delta;f</em> = 1 / <em>T</em><sub>rekam</sub> [Hz]; untuk memisahkan sideband 0,3–1 Hz dibutuhkan <em>&Delta;f</em> &le; 0,05–0,10 Hz. Uji ulang bila ditemukan deviasi besar sebelum menerbitkan rekomendasi.</p>
+  <p>1. Tolok ukur: <em>&Delta;f</em> = 1 / <em>T</em><sub>rekam</sub> [Hz]; untuk memisahkan sideband 0,3–1 Hz dibutuhkan <em>&Delta;f</em> &le; 0,05–0,10 Hz. 2. Evaluasi selisih amplitudo sideband terhadap fundamental (dB) pada topik D. Kebutuhan resolusi frekuensi FFT (&Delta;f) dan durasi rekam untuk membedakan indikasi bar retak dari fluktuasi beban.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Untuk mencapai resolusi 0,05 Hz, waktu perekaman sinyal arus minimal adalah <em>T</em><sub>rekam</sub> = 1 / 0,05 = 20 detik. <em>Latihan:</em> Tentukan durasi perekaman minimum bila dikehendaki resolusi spektrum 0,02 Hz (20 mHz).</p>
   <h4>Batas cakupan</h4>
@@ -240,7 +240,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Atribut pencatatan Pengaruh fungsi jendela (windowing) dan kebocoran spektral meliputi tanggal, lokasi fisik, dan status kondisi aktual.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kunci: Gunakan jendela Hanning/Flattop untuk menekan kebocoran spektral dari puncak fundamental besar. Pastikan beban stabil sebelum mencatat angka lalu cocokkan terhadap batas kerja.</p>
+  <p>1. Gunakan jendela Hanning/Flattop untuk menekan kebocoran spektral dari puncak fundamental besar. 2. Verifikasi kecukupan resolusi frekuensi (Δf ≤ 0,05 Hz) supaya puncak berdekatan pada analisis E. Pengaruh fungsi jendela (windowing) dan kebocoran spektral tidak melebur.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Tanpa windowing tepat, kaki puncak 50 Hz dapat menutupi sideband rendah di sekitarnya dan memicu alarm palsu. <em>Latihan:</em> Jelaskan mengapa puncak fundamental arus 50 Hz yang sangat dominan menuntut dinamika rentang dinamis tinggi.</p>
   <h4>Batas cakupan</h4>
@@ -266,7 +266,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Singkatan pada Pemilihan transformator arus (CT) presisi dan rentang dinamis merujuk daftar istilah umum pemeliharaan prediktif industri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kriteria: Pastikan rasio lilitan, linearitas fase, dan tingkat derau CT memadai hingga pita &ge;2 kHz. Gunakan nilai pembanding yang setara agar keputusan tetap objektif.</p>
+  <p>1. Kriteria: Pastikan rasio lilitan, linearitas fase, dan tingkat derau CT memadai hingga pita &ge;2 kHz. 2. Koreksi bacaan tahanan isolasi ke suhu acuan 40°C sesuai IEEE 43-2013 sebelum menilai status kelayakan pada A. Pemilihan transformator arus (CT) presisi dan rentang dinamis.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Penjepit CT dengan kesalahan fase besar dapat mengacaukan perhitungan analisis daya dan vektor Park pada ESA. <em>Latihan:</em> Sebutkan dua sifat CT yang penting saat mengukur harmonik tinggi untuk deteksi eksentrisitas.</p>
   <h4>Batas cakupan</h4>
@@ -287,7 +287,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p><em>s</em> = slip rotor tanpa dimensi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Parameter: Usahakan beban operasi &ge;60%–75% nominal agar arus rotor dan slip cukup besar. Kumpulkan data lapangan seragam lalu evaluasi selisih terhadap kondisi normal.</p>
+  <p>1. Parameter: Usahakan beban operasi &ge;60%–75% nominal agar arus rotor dan slip cukup besar. 2. Evaluasi selisih amplitudo sideband terhadap fundamental (dB) pada topik B. Syarat beban minimum agar pengujian MCSA valid untuk membedakan indikasi bar retak dari fluktuasi beban.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Pada beban sangat rendah (&lt;25%), slip terlalu kecil sehingga sideband batang rotor patah menempel rapat di 50 Hz dan sulit dipisahkan. <em>Latihan:</em> Mengapa menguji motor pompa pada kondisi katup tekan tertutup penuh tidak disarankan untuk MCSA?</p>
   <h4>Batas cakupan</h4>
@@ -308,7 +308,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Atribut pencatatan Pengambilan sinyal tiga fasa (arus + tegangan) untuk ESA penuh meliputi tanggal, lokasi fisik, dan status kondisi aktual.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kriteria: Ukur 3 arus fasa + 3 tegangan fasa secara serentak untuk memisahkan gangguan jaringan dari cacat motor. Gunakan nilai pembanding yang setara agar keputusan tetap objektif.</p>
+  <p>1. Kriteria: Ukur 3 arus fasa + 3 tegangan fasa secara serentak untuk memisahkan gangguan jaringan dari cacat motor. 2. Periksa ketidakseimbangan arus dan tegangan tiga fasa secara serentak untuk mengonfirmasi temuan C. Pengambilan sinyal tiga fasa (arus + tegangan) untuk ESA penuh berasal dari gangguan stator atau sumber PLN.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Dengan ESA, harmonik tegangan masuk jala-jala dapat dibedakan dari harmonik yang dibangkitkan oleh motor sendiri. <em>Latihan:</em> Apa keunggulan menambah pengukuran tegangan dibandingkan analisis arus satu fasa saja?</p>
   <h4>Batas cakupan</h4>
@@ -329,7 +329,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Penamaan komponen Protokol keselamatan listrik dan koordinasi APD di panel MCC selaras dengan hierarki kode aset pada sistem kerja.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Parameter: Pemasangan CT dilakukan personel listrik berwenang dengan PTW dan APD busur api sesuai kategori panel. Kumpulkan data lapangan seragam lalu evaluasi selisih terhadap kondisi normal.</p>
+  <p>1. Parameter: Pemasangan CT dilakukan personel listrik berwenang dengan PTW dan APD busur api sesuai kategori panel. 2. Koreksi bacaan tahanan isolasi ke suhu acuan 40°C sesuai IEEE 43-2013 sebelum menilai status kelayakan pada D. Protokol keselamatan listrik dan koordinasi APD di panel MCC.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Gunakan CT terpasang permanen (bila tersedia) atau terminal uji arus agar pintu panel tidak perlu dibuka berulang kali. <em>Latihan:</em> Sebutkan tiga langkah keamanan wajib sebelum menjepitkan sensor arus di dalam kubikel MCC.</p>
   <h4>Batas cakupan</h4>
@@ -350,7 +350,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Format identitas Verifikasi kondisi stabil dan kecepatan putar aktual dijaga seragam lintas regu shift agar mudah dicari.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kriteria: Catat beban arus (A), tegangan (V), dan putaran poros aktual (RPM) selama perekaman berlangsung. Gunakan nilai pembanding yang setara agar keputusan tetap objektif.</p>
+  <p>1. Kriteria: Catat beban arus (A), tegangan (V), dan putaran poros aktual (RPM) selama perekaman berlangsung. 2. Korelasikan modulasi arus rendah dengan data operasi peralatan yang digerakkan guna memastikan diagnosis E. Verifikasi kondisi stabil dan kecepatan putar aktual akurat.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Jika beban berubah naik-turun cepat (seperti mesin press), gunakan rekaman rata-rata atau pilih jendela waktu beban paling stabil. <em>Latihan:</em> Bagaimana strategi akuisisi data bila motor menggerakkan beban berfluktuasi cepat?</p>
   <h4>Batas cakupan</h4>
@@ -376,7 +376,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p><em>f</em><sub>1</sub> = frekuensi jala-jala/suplai (Hz); <em>f</em><sub>brb</sub> = frekuensi sideband batang rotor patah (Hz); <em>s</em> = slip rotor tanpa dimensi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Dasar hitung: Frekuensi sideband batang rotor: <em>f</em><sub>brb</sub> = <em>f</em><sub>1</sub>(1 &plusmn; 2<em>s</em>). Dokumentasikan nilai masukan, hasil antara, dan status akhir.</p>
+  <p>1. Frekuensi sideband batang rotor: <em>f</em><sub>brb</sub> = <em>f</em><sub>1</sub>(1 &plusmn; 2<em>s</em>). 2. Evaluasi selisih amplitudo sideband terhadap fundamental (dB) pada topik A. Fisika ketidaksimetrian arus rotor dan pembentukan sideband untuk membedakan indikasi bar retak dari fluktuasi beban.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Untuk <em>f</em><sub>1</sub> = 50 Hz dan slip <em>s</em> = 0,02, sideband muncul di <em>f</em><sub>bawah</sub> = 48,0 Hz dan <em>f</em><sub>atas</sub> = 52,0 Hz. <em>Latihan:</em> Hitung frekuensi sideband bawah dan atas bila <em>f</em><sub>1</sub> = 50 Hz dan <em>s</em> = 0,015.</p>
   <h4>Batas cakupan</h4>
@@ -397,7 +397,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Penamaan komponen Ambang evaluasi keparahan amplitudo sideband (ISO 20958:2013) selaras dengan hierarki kode aset pada sistem kerja.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Acuan: Acuan umum: &lt;&minus;54 dB sehat; &minus;50 s.d. &minus;45 dB indikasi awal; &gt;&minus;40 dB indikasi berat/kritis. Susun substitusi nilai dalam satuan SI dan periksa kewajaran fisik hasilnya.</p>
+  <p>1. Acuan umum: &lt;&minus;54 dB sehat; &minus;50 s.d. &minus;45 dB indikasi awal; &gt;&minus;40 dB indikasi berat/kritis. 2. Evaluasi selisih amplitudo sideband terhadap fundamental (dB) pada topik B. Ambang evaluasi keparahan amplitudo sideband (ISO 20958:2013) untuk membedakan indikasi bar retak dari fluktuasi beban.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Jika selisih puncak fundamental ke sideband menyempit dari 58 dB menjadi 44 dB, kerusakan batang rotor makin meluas. <em>Latihan:</em> Klasifikasikan tingkat keparahan motor bila sideband bawah berada pada &minus;47 dB terhadap fundamental.</p>
   <h4>Batas cakupan</h4>
@@ -418,7 +418,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p><em>s</em> = slip rotor tanpa dimensi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Dasar hitung: Sideband batang rotor berpindah mengikuti perubahan slip; sideband beban mekanik tetap pada frekuensi poros. Dokumentasikan nilai masukan, hasil antara, dan status akhir.</p>
+  <p>1. Sideband batang rotor berpindah mengikuti perubahan slip; sideband beban mekanik tetap pada frekuensi poros. 2. Evaluasi selisih amplitudo sideband terhadap fundamental (dB) pada topik C. Uji dua beban berbeda untuk membedakan cacat rotor vs beban untuk membedakan indikasi bar retak dari fluktuasi beban.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Saat beban dinaikkan dari 50% ke 85%, slip membesar sehingga jarak sideband dari 50 Hz ikut melebar. <em>Latihan:</em> Mengapa uji pada dua kondisi beban berbeda adalah cara paling andal menghindari positif palsu?</p>
   <h4>Batas cakupan</h4>
@@ -439,7 +439,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p><em>s</em> = slip rotor tanpa dimensi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Acuan: Arus rotor patah menghasilkan modulasi torsi pada 2<em>sf</em><sub>1</sub> (~0,5–3 Hz) yang terasa sebagai bunyi berdenyut. Susun substitusi nilai dalam satuan SI dan periksa kewajaran fisik hasilnya.</p>
+  <p>1. Arus rotor patah menghasilkan modulasi torsi pada 2<em>sf</em><sub>1</sub> (~0,5–3 Hz) yang terasa sebagai bunyi berdenyut. 2. Catat arus, tegangan, RPM aktual, dan hasil evaluasi D. Fenomena suara dentuman lambat (thrum/beat) 2sf1 merujuk panduan ISO 20958:2013 agar data dapat ditelusuri ulang.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Pada slip 0,02 dan 50 Hz, denyut torsi terjadi 2 &times; 0,02 &times; 50 = 2 kali per detik. <em>Latihan:</em> Hitung frekuensi denyut torsi jika motor 60 Hz beroperasi pada slip 0,01.</p>
   <h4>Batas cakupan</h4>
@@ -460,7 +460,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Istilah Keterbatasan deteksi pada motor berduct pendingin atau 2-kutub mengikuti penamaan baku di unit perawatan pabrik tanpa satuan tambahan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Dasar hitung: Retak di bawah cincin penahan (retaining ring) motor 2/4 kutub besar terkadang tetap dialiri arus semu. Dokumentasikan nilai masukan, hasil antara, dan status akhir.</p>
+  <p>1. Retak di bawah cincin penahan (retaining ring) motor 2/4 kutub besar terkadang tetap dialiri arus semu. 2. Koreksi bacaan tahanan isolasi ke suhu acuan 40°C sesuai IEEE 43-2013 sebelum menilai status kelayakan pada E. Keterbatasan deteksi pada motor berduct pendingin atau 2-kutub.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Pada beberapa konstruksi rotor khusus, arus tetap melompat melewati cincin sehingga sinyal MCSA menjadi lebih lemah. <em>Latihan:</em> Sebutkan alasan mengapa konstruksi rotor berdesain khusus perlu didukung uji tambahan saat overhaul.</p>
   <h4>Batas cakupan</h4>
@@ -486,7 +486,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Format identitas Perbedaan eksentrisitas statis dan dinamis dijaga seragam lintas regu shift agar mudah dicari.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tolok ukur: Statis: celah minimum tetap di satu titik stator; dinamis: titik celah minimum berputar bersama rotor. Uji ulang bila ditemukan deviasi besar sebelum menerbitkan rekomendasi.</p>
+  <p>1. Tolok ukur: Statis: celah minimum tetap di satu titik stator; dinamis: titik celah minimum berputar bersama rotor. 2. Periksa ketidakseimbangan arus dan tegangan tiga fasa secara serentak untuk mengonfirmasi temuan A. Perbedaan eksentrisitas statis dan dinamis berasal dari gangguan stator atau sumber PLN.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Rumah bantalan yang aus membuat rotor turun (statis), sementara poros bengkok menciptakan celah berputar (dinamis). <em>Latihan:</em> Jelaskan bagaimana perubahan gaya tarik magnetik tak seimbang (UMP) mempercepat keausan bantalan.</p>
   <h4>Batas cakupan</h4>
@@ -507,7 +507,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p><em>f</em><sub>1</sub> = frekuensi jala-jala/suplai (Hz); <em>f</em><sub>rspf</sub> = frekuensi lewat alur rotor / RSPF (Hz).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kunci: <em>f</em><sub>rspf</sub> = <em>f</em><sub>1</sub> &middot; [ (<em>R</em> / <em>p</em>) (1 &minus; <em>s</em>) &plusmn; <em>n</em><sub>w</sub> ]. Pastikan beban stabil sebelum mencatat angka lalu cocokkan terhadap batas kerja.</p>
+  <p>1. <em>f</em><sub>rspf</sub> = <em>f</em><sub>1</sub> &middot; [ (<em>R</em> / <em>p</em>) (1 &minus; <em>s</em>) &plusmn; <em>n</em><sub>w</sub> ]. 2. Bandingkan puncak frekuensi slot rotor (RSPF) dan sideband terhadap baseline pasca-overhaul dalam pemeriksaan B. Frekuensi lewat alur rotor (Rotor Slot Passing Frequency / RSPF).</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Analisis resolusi tinggi di sekitar <em>f</em><sub>RSPF</sub> menampilkan pita samping &plusmn;<em>f</em><sub>r</sub> yang membesar saat eksentrisitas meningkat. <em>Latihan:</em> Mengapa data jumlah batang rotor (<em>R</em>) dari pabrikan sangat membantu ketepatan diagnosis eksentrisitas?</p>
   <h4>Batas cakupan</h4>
@@ -528,7 +528,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p><em>f</em><sub>1</sub> = frekuensi jala-jala/suplai (Hz).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tolok ukur: Kenaikan amplitudo harmonik pita tinggi disertai getaran 100 Hz (2<em>f</em><sub>1</sub>) pada rangka motor. Uji ulang bila ditemukan deviasi besar sebelum menerbitkan rekomendasi.</p>
+  <p>1. Tolok ukur: Kenaikan amplitudo harmonik pita tinggi disertai getaran 100 Hz (2<em>f</em><sub>1</sub>) pada rangka motor. 2. Koreksi bacaan tahanan isolasi ke suhu acuan 40°C sesuai IEEE 43-2013 sebelum menilai status kelayakan pada C. Tanda awal penurunan kinerja dan harmonik ruang.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Pemeriksaan gabungan MCSA dan vibrasi (Buku 33) memisahkan kelonggaran dudukan dari eksentrisitas celah udara. <em>Latihan:</em> Sebutkan dua gejala fisik lain yang sering menyertai eksentrisitas berat pada motor besar.</p>
   <h4>Batas cakupan</h4>
@@ -549,7 +549,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Atribut pencatatan Pengaruh kualitas pemasangan bantalan dan kelurusan poros meliputi tanggal, lokasi fisik, dan status kondisi aktual.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kunci: Pemasangan rumah bantalan miring atau baut fondasi tidak rata memicu eksentrisitas statis. Pastikan beban stabil sebelum mencatat angka lalu cocokkan terhadap batas kerja.</p>
+  <p>1. Pemasangan rumah bantalan miring atau baut fondasi tidak rata memicu eksentrisitas statis. 2. Koreksi bacaan tahanan isolasi ke suhu acuan 40°C sesuai IEEE 43-2013 sebelum menilai status kelayakan pada D. Pengaruh kualitas pemasangan bantalan dan kelurusan poros.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Setelah perbaikan misalignment dan pengencangan fondasi, amplitudo puncak eksentrisitas turun nyata pada pemindaian ulang. <em>Latihan:</em> Sebutkan dua langkah mekanik yang wajib dicek saat terjadi peningkatan eksentrisitas mendadak.</p>
   <h4>Batas cakupan</h4>
@@ -570,7 +570,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Penamaan komponen Prioritas pemantauan tren pada motor tegangan menengah selaras dengan hierarki kode aset pada sistem kerja.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tolok ukur: Simpan spektrum RSPF baseline segera setelah overhaul agar perubahan kecil 6 dB cepat terdeteksi. Uji ulang bila ditemukan deviasi besar sebelum menerbitkan rekomendasi.</p>
+  <p>1. Tolok ukur: Simpan spektrum RSPF baseline segera setelah overhaul agar perubahan kecil 6 dB cepat terdeteksi. 2. Bandingkan puncak frekuensi slot rotor (RSPF) dan sideband terhadap baseline pasca-overhaul dalam pemeriksaan E. Prioritas pemantauan tren pada motor tegangan menengah.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Perbandingan tren terhadap baseline jauh lebih akurat dibanding mengandalkan satu ambang mutlak universal. <em>Latihan:</em> Mengapa ambang mutlak eksentrisitas bervariasi antar pabrikan motor?</p>
   <h4>Batas cakupan</h4>
@@ -596,7 +596,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Istilah Pengenalan tanda hubung singkat antar lilitan (shorted turns) mengikuti penamaan baku di unit perawatan pabrik tanpa satuan tambahan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Parameter: Kenaikan harmonik tertentu dan ketidaksimetrian arus antar tiga fasa pada tegangan seimbang. Kumpulkan data lapangan seragam lalu evaluasi selisih terhadap kondisi normal.</p>
+  <p>1. Parameter: Kenaikan harmonik tertentu dan ketidaksimetrian arus antar tiga fasa pada tegangan seimbang. 2. Catat frekuensi keluaran aktual VFD saat pengambilan spektrum A. Pengenalan tanda hubung singkat antar lilitan (shorted turns) agar pita sisi tidak keliru dibandingkan dengan data 50 Hz.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Hubung singkat beberapa lilitan dapat berkembang cepat menjadi kebakaran isolasi bila tidak ditangani dini. <em>Latihan:</em> Sebutkan perbedaan utama gejala shorted turns dibanding batang rotor patah.</p>
   <h4>Batas cakupan</h4>
@@ -617,7 +617,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Atribut pencatatan Metode vektor Park arus tiga fasa meliputi tanggal, lokasi fisik, dan status kondisi aktual.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kriteria: Plot arus sumbu <em>i</em><sub>d</sub> vs <em>i</em><sub>q</sub>: motor sehat membentuk lingkaran mulus; cacat belitan memipihkan jadi elips. Gunakan nilai pembanding yang setara agar keputusan tetap objektif.</p>
+  <p>1. Kriteria: Plot arus sumbu <em>i</em><sub>d</sub> vs <em>i</em><sub>q</sub>: motor sehat membentuk lingkaran mulus; cacat belitan memipihkan jadi elips. 2. Koreksi bacaan tahanan isolasi ke suhu acuan 40°C sesuai IEEE 43-2013 sebelum menilai status kelayakan pada B. Metode vektor Park arus tiga fasa.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Ketidakseimbangan fasa mengubah lintasan lingkaran menjadi lonjong sehingga mudah terlihat secara visual oleh operator. <em>Latihan:</em> Bagaimana bentuk lintasan vektor Park saat ketiga arus fasa motor seimbang sempurna?</p>
   <h4>Batas cakupan</h4>
@@ -638,7 +638,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Penamaan komponen Analisis arus urutan negatif (negative sequence current) selaras dengan hierarki kode aset pada sistem kerja.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Parameter: Kenaikan arus urutan negatif menandakan ketidaksimetrian listrik pada stator atau sumber suplai. Kumpulkan data lapangan seragam lalu evaluasi selisih terhadap kondisi normal.</p>
+  <p>1. Parameter: Kenaikan arus urutan negatif menandakan ketidaksimetrian listrik pada stator atau sumber suplai. 2. Periksa ketidakseimbangan arus dan tegangan tiga fasa secara serentak untuk mengonfirmasi temuan C. Analisis arus urutan negatif (negative sequence current) berasal dari gangguan stator atau sumber PLN.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Membandingkan urutan negatif tegangan dan arus membedakan masalah jaringan dari masalah belitan motor. <em>Latihan:</em> Mengapa arus urutan negatif kecil tetap memicu pemanasan rotor berlebih?</p>
   <h4>Batas cakupan</h4>
@@ -659,7 +659,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Format identitas Uji konfirmasi offline dengan resistansi belitan dan induktansi dijaga seragam lintas regu shift agar mudah dicari.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kriteria: Bandingkan nilai R dan L antar fasa U-V-W; ketidakseimbangan &gt;1%–2% perlu investigasi. Gunakan nilai pembanding yang setara agar keputusan tetap objektif.</p>
+  <p>1. Kriteria: Bandingkan nilai R dan L antar fasa U-V-W; ketidakseimbangan &gt;1%–2% perlu investigasi. 2. Koreksi bacaan tahanan isolasi ke suhu acuan 40°C sesuai IEEE 43-2013 sebelum menilai status kelayakan pada D. Uji konfirmasi offline dengan resistansi belitan dan induktansi.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Uji MCSA yang mencurigakan selalu dikonfirmasi saat mesin berhenti dengan alat ukur presisi rendah-ohm. <em>Latihan:</em> Tentukan nilai simpangan maksimum resistansi fasa bila rata-rata ketiga fasa adalah 2,00 &Omega; (batas 1,5%).</p>
   <h4>Batas cakupan</h4>
@@ -680,7 +680,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Singkatan pada Eskalasi kerusakan isolasi stator ke tim pemeliharaan listrik merujuk daftar istilah umum pemeliharaan prediktif industri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Parameter: Lampirkan data spektrum, arus fasa, rasio tegangan, dan hasil uji IR/PI sebelum keputusan rewind. Kumpulkan data lapangan seragam lalu evaluasi selisih terhadap kondisi normal.</p>
+  <p>1. Parameter: Lampirkan data spektrum, arus fasa, rasio tegangan, dan hasil uji IR/PI sebelum keputusan rewind. 2. Koreksi bacaan tahanan isolasi ke suhu acuan 40°C sesuai IEEE 43-2013 sebelum menilai status kelayakan pada E. Eskalasi kerusakan isolasi stator ke tim pemeliharaan listrik.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Dokumentasi lengkap mempercepat bengkel gulung ulang memverifikasi lokasi kerusakan inti stator. <em>Latihan:</em> Sebutkan empat data wajib pada tiket eskalasi dugaan cacat belitan stator.</p>
   <h4>Batas cakupan</h4>
@@ -706,7 +706,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Penamaan komponen Dampak ketidakseimbangan tegangan suplai terhadap arus motor selaras dengan hierarki kode aset pada sistem kerja.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Acuan: Ketidakseimbangan tegangan 1% dapat memicu ketidakseimbangan arus 6–10 kali lipat. Susun substitusi nilai dalam satuan SI dan periksa kewajaran fisik hasilnya.</p>
+  <p>1. Ketidakseimbangan tegangan 1% dapat memicu ketidakseimbangan arus 6–10 kali lipat. 2. Catat arus, tegangan, RPM aktual, dan hasil evaluasi A. Dampak ketidakseimbangan tegangan suplai terhadap arus motor merujuk panduan ISO 20958:2013 agar data dapat ditelusuri ulang.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Jika tegangan antar fasa menyimpang 2%, motor dapat mengalami panas berlebih meskipun beban poros masih di bawah nominal. <em>Latihan:</em> Hitung perkiraan ketidakseimbangan arus jika ketidakseimbangan tegangan terukur 1,5% (pakai faktor 8&times;).</p>
   <h4>Batas cakupan</h4>
@@ -727,7 +727,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p><em>f</em><sub>1</sub> = frekuensi jala-jala/suplai (Hz); <em>s</em> = slip rotor tanpa dimensi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Dasar hitung: Sabuk kendur atau roda gigi aus memunculkan sideband pada <em>f</em><sub>1</sub> &plusmn; <em>f</em><sub>sabuk/gear</sub>. Dokumentasikan nilai masukan, hasil antara, dan status akhir.</p>
+  <p>1. Sabuk kendur atau roda gigi aus memunculkan sideband pada <em>f</em><sub>1</sub> &plusmn; <em>f</em><sub>sabuk/gear</sub>. 2. Evaluasi selisih amplitudo sideband terhadap fundamental (dB) pada topik B. Identifikasi beban berdenyut dan gangguan transmisi (belt/gear) untuk membedakan indikasi bar retak dari fluktuasi beban.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Frekuensi sideband akibat sabuk biasanya tidak bergerak bersama slip rotor saat beban diubah. <em>Latihan:</em> Bagaimana cara membedakan sideband sabuk-V aus dari sideband batang rotor patah?</p>
   <h4>Batas cakupan</h4>
@@ -748,7 +748,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Singkatan pada Deteksi sekilas kavitasi pompa melalui fluktuasi arus merujuk daftar istilah umum pemeliharaan prediktif industri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Acuan: Kavitasi memicu pita derau acak lebar di dasar spektrum arus akibat lonjakan torsi mikro impeller. Susun substitusi nilai dalam satuan SI dan periksa kewajaran fisik hasilnya.</p>
+  <p>1. Kavitasi memicu pita derau acak lebar di dasar spektrum arus akibat lonjakan torsi mikro impeller. 2. Koreksi bacaan tahanan isolasi ke suhu acuan 40°C sesuai IEEE 43-2013 sebelum menilai status kelayakan pada C. Deteksi sekilas kavitasi pompa melalui fluktuasi arus.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Ketika katup isap dibuka penuh dan tekanan isap pulih, derau pita lebar pada spektrum arus ikut turun drastis. <em>Latihan:</em> Sebutkan satu keunggulan dan satu keterbatasan MCSA untuk mendeteksi kavitasi dibandingkan ultrasonik (Buku 36).</p>
   <h4>Batas cakupan</h4>
@@ -769,7 +769,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Istilah Pengaruh harmonik jaringan (VFD dan beban non-linier) mengikuti penamaan baku di unit perawatan pabrik tanpa satuan tambahan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Dasar hitung: Harmonik ke-5 dan ke-7 pada jala-jala menimbulkan torsi pengganggu dan pemanasan tambahan motor. Dokumentasikan nilai masukan, hasil antara, dan status akhir.</p>
+  <p>1. Harmonik ke-5 dan ke-7 pada jala-jala menimbulkan torsi pengganggu dan pemanasan tambahan motor. 2. Catat frekuensi keluaran aktual VFD saat pengambilan spektrum D. Pengaruh harmonik jaringan (VFD dan beban non-linier) agar pita sisi tidak keliru dibandingkan dengan data 50 Hz.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Pengukuran tegangan dan arus serentak membantu membedakan sumber harmonik dari VFD atau beban pabrik lain. <em>Latihan:</em> Mengapa motor yang dipasang di belakang VFD memiliki latar spektrum arus lebih ramai?</p>
   <h4>Batas cakupan</h4>
@@ -790,7 +790,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Atribut pencatatan Verifikasi kondisi mekanik penggerak sebelum overhaul motor meliputi tanggal, lokasi fisik, dan status kondisi aktual.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Acuan: Lepaskan kopling bila perlu saat uji lanjutan untuk memastikan gejala murni berasal dari motor. Susun substitusi nilai dalam satuan SI dan periksa kewajaran fisik hasilnya.</p>
+  <p>1. Lepaskan kopling bila perlu saat uji lanjutan untuk memastikan gejala murni berasal dari motor. 2. Susun urutan bukti dari pengujian MCC hingga verifikasi pasca-overhaul untuk menutup analisis E. Verifikasi kondisi mekanik penggerak sebelum overhaul motor secara tuntas.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Pemisahan uji motor tanpa beban membantu memvalidasi apakah ketidakseimbangan arus murni internal. <em>Latihan:</em> Buat daftar singkat tiga pengecekan luar motor sebelum memutuskan menurunkan motor dari dudukannya.</p>
   <h4>Batas cakupan</h4>
@@ -816,7 +816,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Singkatan pada Pemilihan tegangan uji DC sesuai tegangan nominal motor merujuk daftar istilah umum pemeliharaan prediktif industri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kunci: IEEE 43-2013 Tabel 1: motor &lt;1.000 V pakai 500 V DC; 1.000–2.500 V pakai 500–1.000 V DC; 2.501–5.000 V pakai 1.000–2.500 V DC. Pastikan beban stabil sebelum mencatat angka lalu cocokkan terhadap batas kerja.</p>
+  <p>1. IEEE 43-2013 Tabel 1: motor &lt;1.000 V pakai 500 V DC; 1.000–2.500 V pakai 500–1.000 V DC; 2.501–5.000 V pakai 1.000–2.500 V DC. 2. Koreksi bacaan tahanan isolasi ke suhu acuan 40°C sesuai IEEE 43-2013 sebelum menilai status kelayakan pada A. Pemilihan tegangan uji DC sesuai tegangan nominal motor.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Menguji motor 400 V dengan 5.000 V DC berisiko melubangi isolasi yang masih sehat. <em>Latihan:</em> Tentukan tegangan uji DC yang tepat untuk motor induksi 380 V dan motor 3,3 kV menurut IEEE 43-2013.</p>
   <h4>Batas cakupan</h4>
@@ -837,7 +837,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>IR<sub>1</sub>/IR<sub>10</sub> = tahanan isolasi pada menit ke-1 dan ke-10 (M&Omega;).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tolok ukur: PI = IR<sub>10</sub> / IR<sub>1</sub>; catat pembacaan tepat di menit ke-1 dan menit ke-10. Uji ulang bila ditemukan deviasi besar sebelum menerbitkan rekomendasi.</p>
+  <p>1. Tolok ukur: PI = IR<sub>10</sub> / IR<sub>1</sub>; catat pembacaan tepat di menit ke-1 dan menit ke-10. 2. Koreksi bacaan tahanan isolasi ke suhu acuan 40°C sesuai IEEE 43-2013 sebelum menilai status kelayakan pada B. Prosedur uji 1 menit (IR1) dan 10 menit (PI).</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Jika IR<sub>1</sub> = 250 M&Omega; dan IR<sub>10</sub> = 700 M&Omega;, maka PI = 700 / 250 = 2,80 (kondisi baik untuk kelas B/F/H). <em>Latihan:</em> Hitung nilai PI dan tentukan status kondisinya bila IR<sub>1</sub> = 120 M&Omega; dan IR<sub>10</sub> = 156 M&Omega;.</p>
   <h4>Batas cakupan</h4>
@@ -858,7 +858,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p><em>R</em><sub>C</sub> = tahanan isolasi terkoreksi pada 40 &deg;C (M&Omega;); <em>K</em><sub>T</sub> = faktor koreksi suhu isolasi tanpa dimensi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kunci: <em>R</em><sub>C</sub> = <em>K</em><sub>T</sub> &times; <em>R</em><sub>T</sub>, dengan <em>K</em><sub>T</sub> = 0,5<sup>(40 &minus; <em>T</em>)/10</sup> (sistem termoset). Pastikan beban stabil sebelum mencatat angka lalu cocokkan terhadap batas kerja.</p>
+  <p>1. <em>R</em><sub>C</sub> = <em>K</em><sub>T</sub> &times; <em>R</em><sub>T</sub>, dengan <em>K</em><sub>T</sub> = 0,5<sup>(40 &minus; <em>T</em>)/10</sup> (sistem termoset). 2. Koreksi bacaan tahanan isolasi ke suhu acuan 40°C sesuai IEEE 43-2013 sebelum menilai status kelayakan pada C. Koreksi suhu tahanan isolasi ke suhu acuan 40 &deg;C.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Motor bersuhu 20 &deg;C yang terbaca 400 M&Omega; memiliki faktor <em>K</em><sub>T</sub> = 0,5<sup>2</sup> = 0,25 sehingga nilai terkoreksi ke 40 &deg;C adalah 100 M&Omega;. <em>Latihan:</em> Hitung nilai tahanan isolasi terkoreksi ke 40 &deg;C jika pengukuran pada suhu belitan 30 &deg;C menghasilkan 280 M&Omega;.</p>
   <h4>Batas cakupan</h4>
@@ -879,7 +879,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>IR<sub>1</sub>/IR<sub>10</sub> = tahanan isolasi pada menit ke-1 dan ke-10 (M&Omega;).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tolok ukur: IEEE 43-2013: PI &ge; 2,0 untuk kelas B/F/H; IR<sub>1</sub> &ge; 100 M&Omega; (belitan modern) atau (kV + 1) M&Omega; (pra-1970). Uji ulang bila ditemukan deviasi besar sebelum menerbitkan rekomendasi.</p>
+  <p>1. Tolok ukur: IEEE 43-2013: PI &ge; 2,0 untuk kelas B/F/H; IR<sub>1</sub> &ge; 100 M&Omega; (belitan modern) atau (kV + 1) M&Omega; (pra-1970). 2. Koreksi bacaan tahanan isolasi ke suhu acuan 40°C sesuai IEEE 43-2013 sebelum menilai status kelayakan pada D. Ambang batas minimum IR1 dan PI menurut kelas isolasi.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Motor kelas F yang baru keluar dari lingkungan lembap dengan PI = 1,3 tidak boleh langsung diberi tegangan uji tinggi (hipot). <em>Latihan:</em> Jelaskan mengapa PI relatif bebas dari pengaruh suhu sementara nilai IR tunggal sangat sensitif suhu.</p>
   <h4>Batas cakupan</h4>
@@ -900,7 +900,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Format identitas Prosedur pengosongan muatan (discharge) wajib pasca-uji dijaga seragam lintas regu shift agar mudah dicari.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kunci: Hubungkan belitan ke pentanahan minimal sama lamanya dengan waktu uji (umumnya &ge;10–40 menit untuk motor besar) hingga tegangan sisa &lt;20 V. Pastikan beban stabil sebelum mencatat angka lalu cocokkan terhadap batas kerja.</p>
+  <p>1. Hubungkan belitan ke pentanahan minimal sama lamanya dengan waktu uji (umumnya &ge;10–40 menit untuk motor besar) hingga tegangan sisa &lt;20 V. 2. Periksa ketidakseimbangan arus dan tegangan tiga fasa secara serentak untuk mengonfirmasi temuan E. Prosedur pengosongan muatan (discharge) wajib pasca-uji berasal dari gangguan stator atau sumber PLN.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Belitan motor tegangan menengah menyimpan energi kapasitif berbahaya jika langsung disentuh sesudah megger dilepas. <em>Latihan:</em> Mengapa pencatatan kelembapan relatif dan titik embun wajib melengkapi hasil uji IR/PI?</p>
   <h4>Batas cakupan</h4>
@@ -926,7 +926,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Atribut pencatatan Arti nilai IR sangat tinggi pada belitan epoksi modern meliputi tanggal, lokasi fisik, dan status kondisi aktual.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kriteria: Pada sistem termoset modern dengan IR &gt;5.000 M&Omega;, nilai PI kadang turun mendekati 1 tanpa berarti rusak. Gunakan nilai pembanding yang setara agar keputusan tetap objektif.</p>
+  <p>1. Kriteria: Pada sistem termoset modern dengan IR &gt;5.000 M&Omega;, nilai PI kadang turun mendekati 1 tanpa berarti rusak. 2. Koreksi bacaan tahanan isolasi ke suhu acuan 40°C sesuai IEEE 43-2013 sebelum menilai status kelayakan pada A. Arti nilai IR sangat tinggi pada belitan epoksi modern.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> IEEE 43-2013 menjelaskan bahwa arus bocor sudah sangat kecil sehingga perubahan dari menit ke-1 ke ke-10 didominasi derau alat. <em>Latihan:</em> Kapan nilai PI di bawah 2,0 tetap dapat diterima secara teknis menurut IEEE 43-2013?</p>
   <h4>Batas cakupan</h4>
@@ -947,7 +947,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Penamaan komponen Diagnosa kontaminasi debu konduktif dan minyak selaras dengan hierarki kode aset pada sistem kerja.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Parameter: Kurva mendatar rendah pada IR dan PI mendekati 1,0–1,4 mengindikasikan lembap, debu karbon, atau oli. Kumpulkan data lapangan seragam lalu evaluasi selisih terhadap kondisi normal.</p>
+  <p>1. Parameter: Kurva mendatar rendah pada IR dan PI mendekati 1,0–1,4 mengindikasikan lembap, debu karbon, atau oli. 2. Koreksi bacaan tahanan isolasi ke suhu acuan 40°C sesuai IEEE 43-2013 sebelum menilai status kelayakan pada B. Diagnosa kontaminasi debu konduktif dan minyak.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Pembersihan semprot pelarut dielektrik dan pengovenan memulihkan nilai IR dari 15 M&Omega; ke 450 M&Omega;. <em>Latihan:</em> Bedakan tindakan pemulihan antara isolasi lembap murni dengan isolasi retak tua akibat panas.</p>
   <h4>Batas cakupan</h4>
@@ -968,7 +968,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p><em>R</em><sub>C</sub> = tahanan isolasi terkoreksi pada 40 &deg;C (M&Omega;).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kriteria: Bandingkan nilai <em>R</em><sub>C</sub> (40 &deg;C) pada kelembapan setara dari tahun ke tahun. Gunakan nilai pembanding yang setara agar keputusan tetap objektif.</p>
+  <p>1. Kriteria: Bandingkan nilai <em>R</em><sub>C</sub> (40 &deg;C) pada kelembapan setara dari tahun ke tahun. 2. Simpan spektrum referensi, kondisi beban aktual (%), dan status evaluasi C. Catatan historis dan perbandingan tren musiman di sistem CMMS untuk pembandingan periodik.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Penurunan bertahap 50% setiap tahun menandakan penuaan atau kontaminasi progresif meski angka masih di atas batas 100 M&Omega;. <em>Latihan:</em> Mengapa penurunan tren 60% lebih mengkhawatirkan daripada angka mutlak yang sedikit di atas batas?</p>
   <h4>Batas cakupan</h4>
@@ -989,7 +989,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Singkatan pada Prosedur pengeringan aman dan uji ulang sebelum start merujuk daftar istilah umum pemeliharaan prediktif industri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Parameter: Pengeringan terkendali (umumnya &le;90–105 &deg;C sesuai kelas) disertai pembacaan IR tiap jam hingga stabil naik. Kumpulkan data lapangan seragam lalu evaluasi selisih terhadap kondisi normal.</p>
+  <p>1. Parameter: Pengeringan terkendali (umumnya &le;90–105 &deg;C sesuai kelas) disertai pembacaan IR tiap jam hingga stabil naik. 2. Koreksi bacaan tahanan isolasi ke suhu acuan 40°C sesuai IEEE 43-2013 sebelum menilai status kelayakan pada D. Prosedur pengeringan aman dan uji ulang sebelum start.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Kenaikan nilai IR stabil selama 3 jam berturut-turut menandakan kelembapan inti telah keluar. <em>Latihan:</em> Sebutkan dua risiko bila pengeringan dilakukan terlalu cepat pada suhu melampaui batas material.</p>
   <h4>Batas cakupan</h4>
@@ -1010,7 +1010,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Istilah Pelaporan hasil uji offline untuk kesiapan komisioning mengikuti penamaan baku di unit perawatan pabrik tanpa satuan tambahan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kriteria: Cantumkan tegangan uji, suhu belitan, kelembapan, IR1, IR10, PI, IR40&deg;C, serta status lulus/tahan. Gunakan nilai pembanding yang setara agar keputusan tetap objektif.</p>
+  <p>1. Kriteria: Cantumkan tegangan uji, suhu belitan, kelembapan, IR1, IR10, PI, IR40&deg;C, serta status lulus/tahan. 2. Koreksi bacaan tahanan isolasi ke suhu acuan 40°C sesuai IEEE 43-2013 sebelum menilai status kelayakan pada E. Pelaporan hasil uji offline untuk kesiapan komisioning.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Lembar uji lengkap menjadi bukti sah serah terima perbaikan dari bengkel ke pabrik. <em>Latihan:</em> Susun lima kolom inti untuk formulir pelaporan uji tahanan isolasi motor.</p>
   <h4>Batas cakupan</h4>
@@ -1036,7 +1036,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Format identitas Kelebihan utama MCSA pada kerusakan elektrik internal dijaga seragam lintas regu shift agar mudah dicari.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Dasar hitung: Unggul untuk batang rotor patah, retak cincin ujung, ketidaksimetrian stator, dan kualitas daya. Dokumentasikan nilai masukan, hasil antara, dan status akhir.</p>
+  <p>1. Unggul untuk batang rotor patah, retak cincin ujung, ketidaksimetrian stator, dan kualitas daya. 2. Periksa ketidakseimbangan arus dan tegangan tiga fasa secara serentak untuk mengonfirmasi temuan A. Kelebihan utama MCSA pada kerusakan elektrik internal berasal dari gangguan stator atau sumber PLN.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Kerusakan batang rotor yang masih awal sering terdeteksi lebih tegas di spektrum arus daripada di spektrum getaran. <em>Latihan:</em> Berikan tiga contoh kasus di mana MCSA menjadi pilihan utama mengalahkan pengukuran vibrasi.</p>
   <h4>Batas cakupan</h4>
@@ -1057,7 +1057,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Singkatan pada Kelebihan utama vibrasi pada kerusakan mekanik poros &amp; bantalan merujuk daftar istilah umum pemeliharaan prediktif industri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Acuan: Unggul untuk ketidakseimbangan massa, misalignment, kelonggaran fondasi, dan cacat bantalan gelinding. Susun substitusi nilai dalam satuan SI dan periksa kewajaran fisik hasilnya.</p>
+  <p>1. Unggul untuk ketidakseimbangan massa, misalignment, kelonggaran fondasi, dan cacat bantalan gelinding. 2. Satukan bukti arus listrik dengan hasil getaran atau ultrasonik agar tindak lanjut pemeliharaan pada B. Kelebihan utama vibrasi pada kerusakan mekanik poros &amp; bantalan tervalidasi lintas metode.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Puncak frekuensi 1x RPM dan BPFO/BPFI di akselerometer memberi kejelasan diagnosis mekanik yang tak tertandingi. <em>Latihan:</em> Berikan tiga contoh kerusakan mesin di mana analisis getaran wajib diprioritaskan.</p>
   <h4>Batas cakupan</h4>
@@ -1078,7 +1078,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Istilah Faktor aksesibilitas fisik dan keselamatan lingkungan mengikuti penamaan baku di unit perawatan pabrik tanpa satuan tambahan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Dasar hitung: MCSA ideal untuk pompa celup, blower tertutup, area beracun, atau zona suhu tinggi karena diukur dari MCC. Dokumentasikan nilai masukan, hasil antara, dan status akhir.</p>
+  <p>1. MCSA ideal untuk pompa celup, blower tertutup, area beracun, atau zona suhu tinggi karena diukur dari MCC. 2. Korelasikan modulasi arus rendah dengan data operasi peralatan yang digerakkan guna memastikan diagnosis C. Faktor aksesibilitas fisik dan keselamatan lingkungan akurat.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Operator tidak perlu menyelam atau masuk ke ruang terbatas hanya untuk memeriksa kesehatan motor. <em>Latihan:</em> Hitung penghematan waktu bila satu tim memeriksa 20 motor di area terpisah langsung dari satu panel MCC.</p>
   <h4>Batas cakupan</h4>
@@ -1099,7 +1099,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Atribut pencatatan Matriks keputusan gabungan: MCSA + Vibrasi + Termografi meliputi tanggal, lokasi fisik, dan status kondisi aktual.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Acuan: Gabungkan ketiga metode pada motor kritis berdaya besar (&gt;100 kW) atau motor tanpa unit cadangan. Susun substitusi nilai dalam satuan SI dan periksa kewajaran fisik hasilnya.</p>
+  <p>1. Gabungkan ketiga metode pada motor kritis berdaya besar (&gt;100 kW) atau motor tanpa unit cadangan. 2. Satukan bukti arus listrik dengan hasil getaran atau ultrasonik agar tindak lanjut pemeliharaan pada D. Matriks keputusan gabungan: MCSA + Vibrasi + Termografi tervalidasi lintas metode.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Konfirmasi lintas metode memangkas perintah overhaul keliru secara drastis. <em>Latihan:</em> Susun kriteria sederhana kapan cukup satu teknik dan kapan wajib memakai kombinasi penuh.</p>
   <h4>Batas cakupan</h4>
@@ -1120,7 +1120,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Penamaan komponen Studi skenario pemilihan alat untuk empat jenis motor pabrik selaras dengan hierarki kode aset pada sistem kerja.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Dasar hitung: Contoh: pompa submersible (MCSA), kipas besar (MCSA + Vib), gearbox konveyor (Vib), motor VFD kritis (MCSA + IR/PI). Dokumentasikan nilai masukan, hasil antara, dan status akhir.</p>
+  <p>1. Contoh: pompa submersible (MCSA), kipas besar (MCSA + Vib), gearbox konveyor (Vib), motor VFD kritis (MCSA + IR/PI). 2. Koreksi bacaan tahanan isolasi ke suhu acuan 40°C sesuai IEEE 43-2013 sebelum menilai status kelayakan pada E. Studi skenario pemilihan alat untuk empat jenis motor pabrik.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Pemetaan matriks ini mempermudah manajer menyusun standar strategi PdM tahunan. <em>Latihan:</em> Tentukan teknik utama dan pendukung untuk motor penggerak crusher 250 kW.</p>
   <h4>Batas cakupan</h4>
@@ -1146,7 +1146,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Istilah Klasifikasi kekritisan motor dan interval inspeksi mengikuti penamaan baku di unit perawatan pabrik tanpa satuan tambahan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tolok ukur: Kelas A (triwulanan/bulanan), Kelas B (semesteran), Kelas C (tahunan atau saat overhaul). Uji ulang bila ditemukan deviasi besar sebelum menerbitkan rekomendasi.</p>
+  <p>1. Tolok ukur: Kelas A (triwulanan/bulanan), Kelas B (semesteran), Kelas C (tahunan atau saat overhaul). 2. Susun urutan bukti dari pengujian MCC hingga verifikasi pasca-overhaul untuk menutup analisis A. Klasifikasi kekritisan motor dan interval inspeksi secara tuntas.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Motor kompresor utama dan pompa umpan boiler masuk Kelas A karena dampak henti produksinya sangat tinggi. <em>Latihan:</em> Klasifikasikan tiga motor produksi utama, cadangan, dan utilitas ke dalam jadwal pengujian.</p>
   <h4>Batas cakupan</h4>
@@ -1167,7 +1167,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p><em>s</em> = slip rotor tanpa dimensi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kunci: Catat kW, tegangan, arus nominal, RPM, kutub, jumlah batang rotor (jika ada), dan ID MCC. Pastikan beban stabil sebelum mencatat angka lalu cocokkan terhadap batas kerja.</p>
+  <p>1. Catat kW, tegangan, arus nominal, RPM, kutub, jumlah batang rotor (jika ada), dan ID MCC. 2. Susun urutan bukti dari pengujian MCC hingga verifikasi pasca-overhaul untuk menutup analisis B. Standardisasi penamaan motor dan data pelat nama secara tuntas.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Kelengkapan data pelat nama mencegah kesalahan perhitungan slip dan eksentrisitas saat analisis ulang. <em>Latihan:</em> Sebutkan empat data pelat nama wajib sebelum memulai sesi perekaman MCSA pertama.</p>
   <h4>Batas cakupan</h4>
@@ -1188,7 +1188,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Penamaan komponen Pemilihan jendela waktu beban puncak yang konsisten selaras dengan hierarki kode aset pada sistem kerja.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tolok ukur: Rekam pada beban operasi paling mendekati 75%–100% dan konsisten antar periode. Uji ulang bila ditemukan deviasi besar sebelum menerbitkan rekomendasi.</p>
+  <p>1. Tolok ukur: Rekam pada beban operasi paling mendekati 75%–100% dan konsisten antar periode. 2. Korelasikan modulasi arus rendah dengan data operasi peralatan yang digerakkan guna memastikan diagnosis C. Pemilihan jendela waktu beban puncak yang konsisten akurat.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Konsistensi beban memastikan amplitudo sideband dapat dibandingkan secara adil dari satu kuartal ke kuartal berikut. <em>Latihan:</em> Mengapa perubahan beban dari 80% ke 30% antar pengujian mengganggu grafik tren?</p>
   <h4>Batas cakupan</h4>
@@ -1209,7 +1209,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Format identitas Penyimpanan spektrum baseline pasca-komisioning/overhaul dijaga seragam lintas regu shift agar mudah dicari.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kunci: Rekam baseline setelah motor baru beroperasi stabil minimal 1 minggu pada beban normal. Pastikan beban stabil sebelum mencatat angka lalu cocokkan terhadap batas kerja.</p>
+  <p>1. Rekam baseline setelah motor baru beroperasi stabil minimal 1 minggu pada beban normal. 2. Verifikasi kecukupan resolusi frekuensi (Δf ≤ 0,05 Hz) supaya puncak berdekatan pada analisis D. Penyimpanan spektrum baseline pasca-komisioning/overhaul tidak melebur.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Baseline yang bersih memudahkan identifikasi dini pergeseran puncak kecil sebelum berkembang parah. <em>Latihan:</em> Kapan sebuah motor wajib dibuatkan spektrum baseline baru?</p>
   <h4>Batas cakupan</h4>
@@ -1230,7 +1230,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Singkatan pada Integrasi jadwal rute MCSA ke kalender CMMS merujuk daftar istilah umum pemeliharaan prediktif industri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tolok ukur: Kode rute di perangkat ESA cocok langsung dengan nomor aset motor di CMMS. Uji ulang bila ditemukan deviasi besar sebelum menerbitkan rekomendasi.</p>
+  <p>1. Tolok ukur: Kode rute di perangkat ESA cocok langsung dengan nomor aset motor di CMMS. 2. Satukan bukti arus listrik dengan hasil getaran atau ultrasonik agar tindak lanjut pemeliharaan pada E. Integrasi jadwal rute MCSA ke kalender CMMS tervalidasi lintas metode.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Sinkronisasi ini memudahkan tim listrik menyiapkan izin kerja MCC sesuai jadwal bulanan. <em>Latihan:</em> Susun contoh kode rute untuk tiga motor pompa di gedung utilitas utama.</p>
   <h4>Batas cakupan</h4>
@@ -1256,7 +1256,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Penamaan komponen Grafik tren amplitudo sideband dan nilai IR terkoreksi selaras dengan hierarki kode aset pada sistem kerja.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Parameter: Plot level dB sideband rotor dan IR40&deg;C per tanggal uji bersama persentase beban. Kumpulkan data lapangan seragam lalu evaluasi selisih terhadap kondisi normal.</p>
+  <p>1. Parameter: Plot level dB sideband rotor dan IR40&deg;C per tanggal uji bersama persentase beban. 2. Evaluasi selisih amplitudo sideband terhadap fundamental (dB) pada topik A. Grafik tren amplitudo sideband dan nilai IR terkoreksi untuk membedakan indikasi bar retak dari fluktuasi beban.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Kenaikan konsisten 2–3 dB per kuartal menjadi peringatan jauh lebih tajam daripada satu angka tunggal. <em>Latihan:</em> Tentukan indikator tren yang menunjukkan laju degradasi batang rotor mulai dipercepat.</p>
   <h4>Batas cakupan</h4>
@@ -1277,7 +1277,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Format identitas Konfirmasi lintas teknik dengan spektrum vibrasi Buku 33 dijaga seragam lintas regu shift agar mudah dicari.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kriteria: Tampilkan spektrum arus di atas spektrum getaran pada sumbu terkoordinasi untuk konfirmasi silang. Gunakan nilai pembanding yang setara agar keputusan tetap objektif.</p>
+  <p>1. Kriteria: Tampilkan spektrum arus di atas spektrum getaran pada sumbu terkoordinasi untuk konfirmasi silang. 2. Koreksi bacaan tahanan isolasi ke suhu acuan 40°C sesuai IEEE 43-2013 sebelum menilai status kelayakan pada B. Konfirmasi lintas teknik dengan spektrum vibrasi Buku 33.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Puncak 2sf1 di spektrum getaran menguatkan temuan sideband rotor patah pada MCSA. <em>Latihan:</em> Jelaskan bagaimana konfirmasi dua teknik membantu menghindari kesalahan keputusan penghentian lini.</p>
   <h4>Batas cakupan</h4>
@@ -1298,7 +1298,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Singkatan pada Struktur lembar laporan diagnostik motor satu halaman merujuk daftar istilah umum pemeliharaan prediktif industri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Parameter: Muat ID motor, kondisi beban, spektrum utama, nilai dB, IR/PI, diagnosis, prioritas, dan tindakan. Kumpulkan data lapangan seragam lalu evaluasi selisih terhadap kondisi normal.</p>
+  <p>1. Parameter: Muat ID motor, kondisi beban, spektrum utama, nilai dB, IR/PI, diagnosis, prioritas, dan tindakan. 2. Koreksi bacaan tahanan isolasi ke suhu acuan 40°C sesuai IEEE 43-2013 sebelum menilai status kelayakan pada C. Struktur lembar laporan diagnostik motor satu halaman.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Satu lembar padat memungkinkan manajer perawatan memutuskan apakah motor menunggu shutdown atau segera diganti. <em>Latihan:</em> Sebutkan tiga elemen grafik/angka wajib pada halaman depan laporan motor kritis.</p>
   <h4>Batas cakupan</h4>
@@ -1319,7 +1319,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Istilah Penulisan rekomendasi tindakan yang jelas dan realistis mengikuti penamaan baku di unit perawatan pabrik tanpa satuan tambahan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kriteria: Format: [Tindakan] + [Batas waktu] + [Konfirmasi uji ulang] + [Mitigasi sementara]. Gunakan nilai pembanding yang setara agar keputusan tetap objektif.</p>
+  <p>1. Kriteria: Format: [Tindakan] + [Batas waktu] + [Konfirmasi uji ulang] + [Mitigasi sementara]. 2. Koreksi bacaan tahanan isolasi ke suhu acuan 40°C sesuai IEEE 43-2013 sebelum menilai status kelayakan pada D. Penulisan rekomendasi tindakan yang jelas dan realistis.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Contoh: 'Pantau ulang MCSA dalam 30 hari pada beban &gt;75% dan siapkan rotor cadangan untuk jadwal shutdown Q2.' <em>Latihan:</em> Perbaiki kalimat 'Motor agak aneh arusnya' menjadi instruksi teknis siap pakai.</p>
   <h4>Batas cakupan</h4>
@@ -1340,7 +1340,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Atribut pencatatan Arsip spektrum mentah untuk audit dan tinjauan ulang meliputi tanggal, lokasi fisik, dan status kondisi aktual.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Parameter: Simpan file data mentah (RAW/CSV) beserta metadata pelat nama selama minimal umur pakai motor. Kumpulkan data lapangan seragam lalu evaluasi selisih terhadap kondisi normal.</p>
+  <p>1. Parameter: Simpan file data mentah (RAW/CSV) beserta metadata pelat nama selama minimal umur pakai motor. 2. Verifikasi kecukupan resolusi frekuensi (Δf ≤ 0,05 Hz) supaya puncak berdekatan pada analisis E. Arsip spektrum mentah untuk audit dan tinjauan ulang tidak melebur.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Saat motor digulung ulang, perbandingan data sebelum-sesudah membuktikan mutu pengerjaan bengkel. <em>Latihan:</em> Mengapa arsip tangkapan layar gambar saja kurang memadai untuk pengolahan ulang FFT?</p>
   <h4>Batas cakupan</h4>
@@ -1366,7 +1366,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Singkatan pada Alur penerbitan tiket CMMS berdasarkan tingkat keparahan merujuk daftar istilah umum pemeliharaan prediktif industri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Acuan: P1 (kritis: IR sangat rendah/arcing/BRB berat) &rarr; segera; P2 &rarr; shutdown terdekat; P3 &rarr; pantau ketat. Susun substitusi nilai dalam satuan SI dan periksa kewajaran fisik hasilnya.</p>
+  <p>1. P1 (kritis: IR sangat rendah/arcing/BRB berat) &rarr; segera; P2 &rarr; shutdown terdekat; P3 &rarr; pantau ketat. 2. Koreksi bacaan tahanan isolasi ke suhu acuan 40°C sesuai IEEE 43-2013 sebelum menilai status kelayakan pada A. Alur penerbitan tiket CMMS berdasarkan tingkat keparahan.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Penerapan matriks prioritas mencegah menumpuknya pekerjaan darurat yang mengganggu jadwal rutin. <em>Latihan:</em> Susun contoh batas SLA untuk temuan PI = 1,2 dan temuan sideband rotor &minus;51 dB.</p>
   <h4>Batas cakupan</h4>
@@ -1387,7 +1387,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Istilah Umpan balik penutupan tiket dan temuan visual overhaul mengikuti penamaan baku di unit perawatan pabrik tanpa satuan tambahan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Dasar hitung: Saat motor dibongkar, cocokkan temuan fisik (jumlah batang retak/noda lembap) dengan prediksi MCSA. Dokumentasikan nilai masukan, hasil antara, dan status akhir.</p>
+  <p>1. Saat motor dibongkar, cocokkan temuan fisik (jumlah batang retak/noda lembap) dengan prediksi MCSA. 2. Susun urutan bukti dari pengujian MCC hingga verifikasi pasca-overhaul untuk menutup analisis B. Umpan balik penutupan tiket dan temuan visual overhaul secara tuntas.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Umpan balik fisik meningkatkan akurasi interpretasi analis untuk motor sejenis berikutnya. <em>Latihan:</em> Mengapa foto visual rotor atau belitan saat overhaul sangat berharga bagi tim PdM?</p>
   <h4>Batas cakupan</h4>
@@ -1408,7 +1408,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Atribut pencatatan Uji terima pasca-perbaikan (acceptance test) meliputi tanggal, lokasi fisik, dan status kondisi aktual.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Acuan: Motor hasil rewind wajib lulus IR/PI (IEEE 43-2013) sebelum dipasang, lalu diambil baseline MCSA baru. Susun substitusi nilai dalam satuan SI dan periksa kewajaran fisik hasilnya.</p>
+  <p>1. Motor hasil rewind wajib lulus IR/PI (IEEE 43-2013) sebelum dipasang, lalu diambil baseline MCSA baru. 2. Koreksi bacaan tahanan isolasi ke suhu acuan 40°C sesuai IEEE 43-2013 sebelum menilai status kelayakan pada C. Uji terima pasca-perbaikan (acceptance test).</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Langkah ganda ini mencegah motor cacat dari bengkel dipasang langsung ke jalur produksi kritis. <em>Latihan:</em> Sebutkan dua uji wajib sebelum motor hasil overhaul dinyatakan siap beroperasi penuh.</p>
   <h4>Batas cakupan</h4>
@@ -1429,7 +1429,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Penamaan komponen KPI kinerja program pemantauan kondisi motor selaras dengan hierarki kode aset pada sistem kerja.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Dasar hitung: KPI: % rute selesai, % akurasi diagnosis (hit rate), pengurangan motor terbakar tak terduga. Dokumentasikan nilai masukan, hasil antara, dan status akhir.</p>
+  <p>1. KPI: % rute selesai, % akurasi diagnosis (hit rate), pengurangan motor terbakar tak terduga. 2. Koreksi bacaan tahanan isolasi ke suhu acuan 40°C sesuai IEEE 43-2013 sebelum menilai status kelayakan pada D. KPI kinerja program pemantauan kondisi motor.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Penurunan jumlah kegagalan motor mendadak menunjukkan program berjalan efektif. <em>Latihan:</em> Hitung hit rate diagnosis jika 9 dari 10 temuan yang diperiksa fisik sesuai dengan prediksi awal.</p>
   <h4>Batas cakupan</h4>
@@ -1450,7 +1450,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Format identitas Perencanaan suku cadang rotor dan motor cadangan dijaga seragam lintas regu shift agar mudah dicari.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Acuan: Gunakan daftar tren motor berisiko P2 untuk memesan suku cadang jauh sebelum gagal. Susun substitusi nilai dalam satuan SI dan periksa kewajaran fisik hasilnya.</p>
+  <p>1. Gunakan daftar tren motor berisiko P2 untuk memesan suku cadang jauh sebelum gagal. 2. Simpan spektrum referensi, kondisi beban aktual (%), dan status evaluasi E. Perencanaan suku cadang rotor dan motor cadangan di sistem CMMS untuk pembandingan periodik.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Waktu tunggu pengadaan motor tegangan menengah bisa mencapai berbulan-bulan sehingga deteksi dini sangat bernilai. <em>Latihan:</em> Bagaimana tren MCSA membantu menekan biaya penyimpanan suku cadang berlebih?</p>
   <h4>Batas cakupan</h4>
@@ -1476,7 +1476,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Atribut pencatatan Penyusunan SOP MCSA dan uji tahanan isolasi terpadu meliputi tanggal, lokasi fisik, dan status kondisi aktual.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kunci: Cantumkan ruang lingkup, K3 MCC, rasio CT, syarat beban, resolusi FFT, koreksi suhu, dan pelaporan. Pastikan beban stabil sebelum mencatat angka lalu cocokkan terhadap batas kerja.</p>
+  <p>1. Cantumkan ruang lingkup, K3 MCC, rasio CT, syarat beban, resolusi FFT, koreksi suhu, dan pelaporan. 2. Koreksi bacaan tahanan isolasi ke suhu acuan 40°C sesuai IEEE 43-2013 sebelum menilai status kelayakan pada A. Penyusunan SOP MCSA dan uji tahanan isolasi terpadu.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> SOP baku memastikan pergantian teknisi tidak menurunkan konsistensi data tren pabrik. <em>Latihan:</em> Sebutkan tiga elemen kunci yang membedakan SOP operasional MCSA dari ringkasan teori umum.</p>
   <h4>Batas cakupan</h4>
@@ -1497,7 +1497,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Penamaan komponen Kalibrasi instrumen uji arus, megger, dan probe suhu selaras dengan hierarki kode aset pada sistem kerja.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tolok ukur: Catat sertifikat kalibrasi tahunan serta cek cepat fungsi nol dan kontinuitas sebelum turun lapangan. Uji ulang bila ditemukan deviasi besar sebelum menerbitkan rekomendasi.</p>
+  <p>1. Tolok ukur: Catat sertifikat kalibrasi tahunan serta cek cepat fungsi nol dan kontinuitas sebelum turun lapangan. 2. Catat arus, tegangan, RPM aktual, dan hasil evaluasi B. Kalibrasi instrumen uji arus, megger, dan probe suhu merujuk panduan ISO 20958:2013 agar data dapat ditelusuri ulang.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Megger yang tidak terkalibrasi dapat menampilkan angka IR meleset jauh pada kondisi lembap. <em>Latihan:</em> Langkah apa yang diambil bila uji cek mandiri alat menunjukkan selisih melebihi toleransi?</p>
   <h4>Batas cakupan</h4>
@@ -1518,7 +1518,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Format identitas Pembinaan analis dan tinjauan sejawat (peer review) dijaga seragam lintas regu shift agar mudah dicari.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kunci: Bentuk jenjang pengumpul data MCC, analis spektrum, dan peninjau akhir untuk temuan kritis. Pastikan beban stabil sebelum mencatat angka lalu cocokkan terhadap batas kerja.</p>
+  <p>1. Bentuk jenjang pengumpul data MCC, analis spektrum, dan peninjau akhir untuk temuan kritis. 2. Koreksi bacaan tahanan isolasi ke suhu acuan 40°C sesuai IEEE 43-2013 sebelum menilai status kelayakan pada C. Pembinaan analis dan tinjauan sejawat (peer review).</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Validasi silang oleh analis senior menekan risiko salah diagnosis akibat harmonik VFD. <em>Latihan:</em> Mengapa validasi rekan sejawat penting sebelum merekomendasikan penggantian motor besar?</p>
   <h4>Batas cakupan</h4>
@@ -1539,7 +1539,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Singkatan pada Audit internal berkala kualitas arsip dan kepatuhan K3 merujuk daftar istilah umum pemeliharaan prediktif industri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tolok ukur: Periksa sampel laporan: kelengkapan data beban, resolusi &Delta;f, koreksi 40 &deg;C, dan penutupan WO. Uji ulang bila ditemukan deviasi besar sebelum menerbitkan rekomendasi.</p>
+  <p>1. Tolok ukur: Periksa sampel laporan: kelengkapan data beban, resolusi &Delta;f, koreksi 40 &deg;C, dan penutupan WO. 2. Verifikasi kecukupan resolusi frekuensi (Δf ≤ 0,05 Hz) supaya puncak berdekatan pada analisis D. Audit internal berkala kualitas arsip dan kepatuhan K3 tidak melebur.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Audit rutin semesteran mengungkap kekurangan kecil seperti lupa mencatat suhu belitan saat uji megger. <em>Latihan:</em> Susun empat butir daftar periksa audit mutu laporan MCSA dan IR/PI.</p>
   <h4>Batas cakupan</h4>
@@ -1560,7 +1560,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Istilah Pengelolaan perubahan (MOC) pada modifikasi VFD/motor mengikuti penamaan baku di unit perawatan pabrik tanpa satuan tambahan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kunci: Penggantian motor atau perubahan penggerak VFD memicu pembaruan data pelat nama dan baseline baru. Pastikan beban stabil sebelum mencatat angka lalu cocokkan terhadap batas kerja.</p>
+  <p>1. Penggantian motor atau perubahan penggerak VFD memicu pembaruan data pelat nama dan baseline baru. 2. Catat frekuensi keluaran aktual VFD saat pengambilan spektrum E. Pengelolaan perubahan (MOC) pada modifikasi VFD/motor agar pita sisi tidak keliru dibandingkan dengan data 50 Hz.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Data jumlah kutub dan batang rotor baru wajib dimasukkan ke sistem agar perhitungan frekuensi tetap akurat. <em>Latihan:</em> Mengapa perubahan dari start langsung (DOL) ke VFD mengharuskan pengambilan ulang spektrum baseline?</p>
   <h4>Batas cakupan</h4>
@@ -1586,7 +1586,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Format identitas Menghitung biaya kerusakan motor yang dicegah dijaga seragam lintas regu shift agar mudah dicari.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kriteria: Manfaat = biaya henti dicegah + selisih perbaikan dini vs kerusakan fatal inti stator/rotor. Gunakan nilai pembanding yang setara agar keputusan tetap objektif.</p>
+  <p>1. Kriteria: Manfaat = biaya henti dicegah + selisih perbaikan dini vs kerusakan fatal inti stator/rotor. 2. Periksa ketidakseimbangan arus dan tegangan tiga fasa secara serentak untuk mengonfirmasi temuan A. Menghitung biaya kerusakan motor yang dicegah berasal dari gangguan stator atau sumber PLN.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Deteksi dini batang rotor patah menghindari pecahnya rotor yang dapat menghancurkan belitan stator senilai ratusan juta rupiah. <em>Latihan:</em> Hitung penghematan bersih bila perbaikan terencana Rp45.000.000 mencegah kerusakan fatal dan henti senilai Rp260.000.000.</p>
   <h4>Batas cakupan</h4>
@@ -1607,7 +1607,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Singkatan pada Dampak efisiensi energi motor yang sehat merujuk daftar istilah umum pemeliharaan prediktif industri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Parameter: Batang rotor patah dan arus tak seimbang menaikkan rugi tembaga dan menurunkan efisiensi operasi. Kumpulkan data lapangan seragam lalu evaluasi selisih terhadap kondisi normal.</p>
+  <p>1. Parameter: Batang rotor patah dan arus tak seimbang menaikkan rugi tembaga dan menurunkan efisiensi operasi. 2. Catat arus, tegangan, RPM aktual, dan hasil evaluasi B. Dampak efisiensi energi motor yang sehat merujuk panduan ISO 20958:2013 agar data dapat ditelusuri ulang.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Memperbaiki sumber ketidakseimbangan tegangan juga menurunkan suhu kerja dan memperpanjang umur isolasi. <em>Latihan:</em> Mengapa penurunan efisiensi motor 2% pada motor 200 kW yang berjalan 8.000 jam sangat terasa di tagihan listrik?</p>
   <h4>Batas cakupan</h4>
@@ -1628,7 +1628,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>ROI = Return on Investment (%).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kriteria: ROI = [(Manfaat total &minus; Biaya program) / Biaya program] &times; 100%. Gunakan nilai pembanding yang setara agar keputusan tetap objektif.</p>
+  <p>1. Kriteria: ROI = [(Manfaat total &minus; Biaya program) / Biaya program] &times; 100%. 2. Simpan spektrum referensi, kondisi beban aktual (%), dan status evaluasi C. Perhitungan ROI dan payback period program di sistem CMMS untuk pembandingan periodik.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Biaya tahunan Rp160.000.000 (alat/jasa/pelatihan) dengan manfaat tervalidasi Rp480.000.000 menghasilkan ROI 200,0% (payback 4,0 bulan). <em>Latihan:</em> Hitung ROI program bila biaya tahunan Rp120.000.000 dan total manfaat yang terverifikasi Rp300.000.000.</p>
   <h4>Batas cakupan</h4>
@@ -1649,7 +1649,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Atribut pencatatan Keputusan layanan internal vs konsultan spesialis ESA meliputi tanggal, lokasi fisik, dan status kondisi aktual.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Parameter: Pabrik besar beraset banyak lebih hemat membangun tim internal; pabrik kecil efisien memakai kontraktor tahunan. Kumpulkan data lapangan seragam lalu evaluasi selisih terhadap kondisi normal.</p>
+  <p>1. Parameter: Pabrik besar beraset banyak lebih hemat membangun tim internal; pabrik kecil efisien memakai kontraktor tahunan. 2. Catat arus, tegangan, RPM aktual, dan hasil evaluasi D. Keputusan layanan internal vs konsultan spesialis ESA merujuk panduan ISO 20958:2013 agar data dapat ditelusuri ulang.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Banyak pabrik menggabungkan uji IR/PI rutin oleh teknisi internal dengan survei ESA spesialis dua kali setahun. <em>Latihan:</em> Sebutkan dua kriteria penentu apakah pabrik perlu membeli alat ESA sendiri atau menyewa jasa.</p>
   <h4>Batas cakupan</h4>
@@ -1670,7 +1670,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>MTBF = rata-rata selang waktu antar kegagalan (jam atau bulan).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kriteria: Sajikan grafik penurunan kegagalan motor kritis, kenaikan MTBF, dan nilai rupiah henti yang dicegah. Gunakan nilai pembanding yang setara agar keputusan tetap objektif.</p>
+  <p>1. Kriteria: Sajikan grafik penurunan kegagalan motor kritis, kenaikan MTBF, dan nilai rupiah henti yang dicegah. 2. Koreksi bacaan tahanan isolasi ke suhu acuan 40°C sesuai IEEE 43-2013 sebelum menilai status kelayakan pada E. Laporan nilai tambah tahunan untuk manajemen.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Bukti angka terverifikasi menjaga kesinambungan pendanaan program perawatan prediktif. <em>Latihan:</em> Mengapa mencatat motor yang 'berhasil diselamatkan' sama pentingnya dengan mencatat motor rusak?</p>
   <h4>Batas cakupan</h4>
@@ -1696,7 +1696,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Istilah Karakteristik spektrum arus pada keluaran PWM VFD mengikuti penamaan baku di unit perawatan pabrik tanpa satuan tambahan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Dasar hitung: Frekuensi fundamental berubah sesuai setelan Hz; harmonik switching PWM memperkaya spektrum tinggi. Dokumentasikan nilai masukan, hasil antara, dan status akhir.</p>
+  <p>1. Frekuensi fundamental berubah sesuai setelan Hz; harmonik switching PWM memperkaya spektrum tinggi. 2. Catat frekuensi keluaran aktual VFD saat pengambilan spektrum A. Karakteristik spektrum arus pada keluaran PWM VFD agar pita sisi tidak keliru dibandingkan dengan data 50 Hz.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Merekam pada frekuensi referensi tetap (mis. 50 Hz atau 40 Hz) mempermudah perbandingan tren antar periode. <em>Latihan:</em> Mengapa penting mencatat frekuensi keluaran VFD saat mengambil rekaman MCSA?</p>
   <h4>Batas cakupan</h4>
@@ -1717,7 +1717,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Atribut pencatatan Bahaya arus poros (shaft current) dan fluting bantalan meliputi tanggal, lokasi fisik, dan status kondisi aktual.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Acuan: Tegangan mode bersama (common-mode) memicu lucutan listrik lewat bantalan sehingga muncul cacat alur. Susun substitusi nilai dalam satuan SI dan periksa kewajaran fisik hasilnya.</p>
+  <p>1. Tegangan mode bersama (common-mode) memicu lucutan listrik lewat bantalan sehingga muncul cacat alur. 2. Catat arus, tegangan, RPM aktual, dan hasil evaluasi B. Bahaya arus poros (shaft current) dan fluting bantalan merujuk panduan ISO 20958:2013 agar data dapat ditelusuri ulang.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Kombinasi deteksi ultrasonik/vibrasi (Buku 33/36) dan inspeksi cincin pentanahan poros mencegah kerusakan dini. <em>Latihan:</em> Sebutkan dua tindakan mitigasi umum untuk mencegah arus poros pada motor VFD.</p>
   <h4>Batas cakupan</h4>
@@ -1738,7 +1738,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Penamaan komponen Pengukuran IR/PI pada motor VFD dan pengamanan inverter selaras dengan hierarki kode aset pada sistem kerja.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Dasar hitung: Wajib lepas kabel motor dari terminal keluaran inverter sebelum menerapkan tegangan DC megger. Dokumentasikan nilai masukan, hasil antara, dan status akhir.</p>
+  <p>1. Wajib lepas kabel motor dari terminal keluaran inverter sebelum menerapkan tegangan DC megger. 2. Koreksi bacaan tahanan isolasi ke suhu acuan 40°C sesuai IEEE 43-2013 sebelum menilai status kelayakan pada C. Pengukuran IR/PI pada motor VFD dan pengamanan inverter.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Tegangan uji 500–1.000 V DC dari megger dapat merusak modul semikonduktor IGBT di dalam VFD jika tidak dipisahkan. <em>Latihan:</em> Jelaskan langkah isolasi wajib sebelum melakukan uji IR pada motor yang terhubung ke VFD.</p>
   <h4>Batas cakupan</h4>
@@ -1759,7 +1759,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Format identitas Batas pendinginan motor VFD pada putaran rendah dijaga seragam lintas regu shift agar mudah dicari.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Acuan: Aliran kipas internal turun drastis di bawah 30 Hz sehingga suhu stator dapat naik meski arus normal. Susun substitusi nilai dalam satuan SI dan periksa kewajaran fisik hasilnya.</p>
+  <p>1. Aliran kipas internal turun drastis di bawah 30 Hz sehingga suhu stator dapat naik meski arus normal. 2. Koreksi bacaan tahanan isolasi ke suhu acuan 40°C sesuai IEEE 43-2013 sebelum menilai status kelayakan pada D. Batas pendinginan motor VFD pada putaran rendah.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Pantau kondisi suhu stator (Buku 35) bersama data beban arus agar isolasi tidak menua cepat. <em>Latihan:</em> Mengapa pemantauan gabungan suhu dan arus lebih penting pada motor VFD putaran rendah?</p>
   <h4>Batas cakupan</h4>
@@ -1780,7 +1780,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Singkatan pada Baseline bertahap untuk beberapa titik kecepatan kerja merujuk daftar istilah umum pemeliharaan prediktif industri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Dasar hitung: Simpan spektrum baseline pada minimal dua titik operasi dominan (mis. 35 Hz dan 50 Hz). Dokumentasikan nilai masukan, hasil antara, dan status akhir.</p>
+  <p>1. Simpan spektrum baseline pada minimal dua titik operasi dominan (mis. 35 Hz dan 50 Hz). 2. Verifikasi kecukupan resolusi frekuensi (Δf ≤ 0,05 Hz) supaya puncak berdekatan pada analisis E. Baseline bertahap untuk beberapa titik kecepatan kerja tidak melebur.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Perbandingan terhadap titik operasi yang setara mencegah kesalahan baca akibat perubahan beban kipas/pompa. <em>Latihan:</em> Kapan diperlukan lebih dari satu spektrum baseline untuk sebuah motor VFD?</p>
   <h4>Batas cakupan</h4>
@@ -1806,7 +1806,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Penamaan komponen Pemetaan bukti listrik dan mekanik pasca-kegagalan selaras dengan hierarki kode aset pada sistem kerja.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tolok ukur: Kumpulkan log relay, tren MCSA, hasil IR/PI terakhir, foto kerusakan belitan, dan catatan bantalan. Uji ulang bila ditemukan deviasi besar sebelum menerbitkan rekomendasi.</p>
+  <p>1. Tolok ukur: Kumpulkan log relay, tren MCSA, hasil IR/PI terakhir, foto kerusakan belitan, dan catatan bantalan. 2. Koreksi bacaan tahanan isolasi ke suhu acuan 40°C sesuai IEEE 43-2013 sebelum menilai status kelayakan pada A. Pemetaan bukti listrik dan mekanik pasca-kegagalan.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Integrasi seluruh bukti memisahkan apakah kerusakan berawal dari gangguan listrik, panas, atau masalah mekanik. <em>Latihan:</em> Sebutkan empat data wajib yang dikumpulkan dalam 24 jam pertama setelah kegagalan motor kritis.</p>
   <h4>Batas cakupan</h4>
@@ -1827,7 +1827,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Format identitas Mengenali pola kerusakan belitan akibat panas, lembap, atau lonjakan dijaga seragam lintas regu shift agar mudah dicari.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kunci: Panas berlebih merata: overload; satu fasa gosong: single-phasing; lilitan awal rusak: lonjakan tegangan. Pastikan beban stabil sebelum mencatat angka lalu cocokkan terhadap batas kerja.</p>
+  <p>1. Panas berlebih merata: overload; satu fasa gosong: single-phasing; lilitan awal rusak: lonjakan tegangan. 2. Periksa ketidakseimbangan arus dan tegangan tiga fasa secara serentak untuk mengonfirmasi temuan B. Mengenali pola kerusakan belitan akibat panas, lembap, atau lonjakan berasal dari gangguan stator atau sumber PLN.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Pola visual belitan saat dibongkar menjadi bukti pamungkas untuk memvalidasi akar masalah listrik. <em>Latihan:</em> Apa arti visual jika hanya satu kelompok fasa belitan yang hangus sementara dua fasa lain masih utuh?</p>
   <h4>Batas cakupan</h4>
@@ -1848,7 +1848,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Singkatan pada Memvalidasi akurasi diagnosis MCSA dari inspeksi rotor merujuk daftar istilah umum pemeliharaan prediktif industri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tolok ukur: Bandingkan jumlah dan posisi retak batang rotor aktual dengan estimasi keparahan sideband sebelumnya. Uji ulang bila ditemukan deviasi besar sebelum menerbitkan rekomendasi.</p>
+  <p>1. Tolok ukur: Bandingkan jumlah dan posisi retak batang rotor aktual dengan estimasi keparahan sideband sebelumnya. 2. Evaluasi selisih amplitudo sideband terhadap fundamental (dB) pada topik C. Memvalidasi akurasi diagnosis MCSA dari inspeksi rotor untuk membedakan indikasi bar retak dari fluktuasi beban.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Hasil perbandingan ini mengkalibrasi ulang tingkat kepercayaan model evaluasi lokal di pabrik. <em>Latihan:</em> Mengapa pencatatan jumlah batang patah aktual berguna bagi peningkatan analisis di masa depan?</p>
   <h4>Batas cakupan</h4>
@@ -1869,7 +1869,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Istilah Menyusun tindakan korektif permanen untuk mencegah ulang mengikuti penamaan baku di unit perawatan pabrik tanpa satuan tambahan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kunci: Pisahkan tindakan sementara (ganti motor) dari tindakan akar masalah (perbaiki ventilasi/tegangan/pelumasan). Pastikan beban stabil sebelum mencatat angka lalu cocokkan terhadap batas kerja.</p>
+  <p>1. Pisahkan tindakan sementara (ganti motor) dari tindakan akar masalah (perbaiki ventilasi/tegangan/pelumasan). 2. Koreksi bacaan tahanan isolasi ke suhu acuan 40°C sesuai IEEE 43-2013 sebelum menilai status kelayakan pada D. Menyusun tindakan korektif permanen untuk mencegah ulang.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Rekomendasi RCFA harus memiliki penanggung jawab dan tenggat waktu yang dilacak di CMMS. <em>Latihan:</em> Berikan satu contoh tindakan korektif permanen untuk kegagalan motor akibat debu lembap.</p>
   <h4>Batas cakupan</h4>
@@ -1890,7 +1890,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Atribut pencatatan Berbagi pelajaran (lessons learned) antar tim pemeliharaan meliputi tanggal, lokasi fisik, dan status kondisi aktual.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tolok ukur: Terbitkan ringkasan 1 halaman berisi gejala awal, akar masalah, dan tanda peringatan dini untuk tim lain. Uji ulang bila ditemukan deviasi besar sebelum menerbitkan rekomendasi.</p>
+  <p>1. Tolok ukur: Terbitkan ringkasan 1 halaman berisi gejala awal, akar masalah, dan tanda peringatan dini untuk tim lain. 2. Catat arus, tegangan, RPM aktual, dan hasil evaluasi E. Berbagi pelajaran (lessons learned) antar tim pemeliharaan merujuk panduan ISO 20958:2013 agar data dapat ditelusuri ulang.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Satu pelajaran dari kegagalan pompa di lini A dapat menyelamatkan lima motor identik di lini B. <em>Latihan:</em> Sebutkan tiga bagian utama lembar pelajaran kegagalan motor agar mudah dipahami operator.</p>
   <h4>Batas cakupan</h4>
@@ -1916,7 +1916,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p><em>n</em><sub>r</sub> = kecepatan aktual rotor (RPM); <em>s</em> = slip rotor tanpa dimensi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Parameter: Data: 4 kutub, 50 Hz, <em>n</em><sub>r</sub> = 1.473 RPM (<em>s</em> = 0,018), sideband di 48,2 Hz dan 51,8 Hz pada &minus;43 dB. Kumpulkan data lapangan seragam lalu evaluasi selisih terhadap kondisi normal.</p>
+  <p>1. Parameter: Data: 4 kutub, 50 Hz, <em>n</em><sub>r</sub> = 1.473 RPM (<em>s</em> = 0,018), sideband di 48,2 Hz dan 51,8 Hz pada &minus;43 dB. 2. Evaluasi selisih amplitudo sideband terhadap fundamental (dB) pada topik A. Kasus 1: Motor pompa air pendingin 160 kW dengan sideband rotor untuk membedakan indikasi bar retak dari fluktuasi beban.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Uji dua beban memastikan puncak bergeser mengikuti slip; overhaul saat shutdown menemukan 2 batang rotor retak sebelum merusak stator. <em>Latihan:</em> Hitung ulang letak sideband bila beban turun sehingga kecepatan naik menjadi 1.482 RPM.</p>
   <h4>Batas cakupan</h4>
@@ -1937,7 +1937,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>IR<sub>1</sub>/IR<sub>10</sub> = tahanan isolasi pada menit ke-1 dan ke-10 (M&Omega;).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kriteria: Data: kelas F, 380 V, IR<sub>1</sub> = 85 M&Omega;, IR<sub>10</sub> = 110 M&Omega;, PI = 1,29 pada 28 &deg;C. Gunakan nilai pembanding yang setara agar keputusan tetap objektif.</p>
+  <p>1. Kriteria: Data: kelas F, 380 V, IR<sub>1</sub> = 85 M&Omega;, IR<sub>10</sub> = 110 M&Omega;, PI = 1,29 pada 28 &deg;C. 2. Koreksi bacaan tahanan isolasi ke suhu acuan 40°C sesuai IEEE 43-2013 sebelum menilai status kelayakan pada B. Kasus 2: Motor blower dengan PI rendah pasca-musim hujan.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Sesuai IEEE 43-2013, motor ditahan dan dikeringkan dalam oven terkendali hingga IR terkoreksi 40 &deg;C melampaui 100 M&Omega; dan PI = 2,4. <em>Latihan:</em> Hitung nilai PI awal dan jelaskan mengapa motor tidak boleh langsung diuji tegangan tinggi.</p>
   <h4>Batas cakupan</h4>
@@ -1958,7 +1958,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Atribut pencatatan Kasus 3: Kolaborasi MCSA dan vibrasi pada motor VFD 90 kW meliputi tanggal, lokasi fisik, dan status kondisi aktual.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Parameter: Data: bunyi mendengung dan arus tak seimbang 4%; spektrum vibrasi normal rendah. Kumpulkan data lapangan seragam lalu evaluasi selisih terhadap kondisi normal.</p>
+  <p>1. Parameter: Data: bunyi mendengung dan arus tak seimbang 4%; spektrum vibrasi normal rendah. 2. Catat frekuensi keluaran aktual VFD saat pengambilan spektrum C. Kasus 3: Kolaborasi MCSA dan vibrasi pada motor VFD 90 kW agar pita sisi tidak keliru dibandingkan dengan data 50 Hz.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Pemeriksaan tegangan fasa dan kualitas daya menunjukkan masalah di sambungan inverter, bukan pada rotor atau bantalan. <em>Latihan:</em> Jelaskan penghematan biaya dari verifikasi listrik sebelum membongkar motor mekanik.</p>
   <h4>Batas cakupan</h4>
@@ -1979,7 +1979,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Penamaan komponen Rencana 90 hari memulai program MCSA dan IR/PI pabrik selaras dengan hierarki kode aset pada sistem kerja.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kriteria: Hari 1–30: inventaris motor kritis &amp; SOP; Hari 31–60: uji IR/PI &amp; baseline MCSA perdana; Hari 61–90: integrasi CMMS &amp; laporan awal. Gunakan nilai pembanding yang setara agar keputusan tetap objektif.</p>
+  <p>1. Kriteria: Hari 1–30: inventaris motor kritis &amp; SOP; Hari 31–60: uji IR/PI &amp; baseline MCSA perdana; Hari 61–90: integrasi CMMS &amp; laporan awal. 2. Koreksi bacaan tahanan isolasi ke suhu acuan 40°C sesuai IEEE 43-2013 sebelum menilai status kelayakan pada D. Rencana 90 hari memulai program MCSA dan IR/PI pabrik.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Pendekatan bertahap dimulai dari 20–30 motor paling kritis agar hasil cepat terlihat dan terkelola. <em>Latihan:</em> Modifikasi tahapan 90 hari pertama bila sebagian besar motor pabrik tidak memiliki data jumlah batang rotor.</p>
   <h4>Batas cakupan</h4>
@@ -2000,7 +2000,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>ROI = Return on Investment (%).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Parameter: 10 butir kunci: SOP, K3 MCC, kalibrasi CT/megger, arsip spektrum mentah, koreksi suhu 40 &deg;C, KPI CMMS, ROI. Kumpulkan data lapangan seragam lalu evaluasi selisih terhadap kondisi normal.</p>
+  <p>1. Parameter: 10 butir kunci: SOP, K3 MCC, kalibrasi CT/megger, arsip spektrum mentah, koreksi suhu 40 &deg;C, KPI CMMS, ROI. 2. Koreksi bacaan tahanan isolasi ke suhu acuan 40°C sesuai IEEE 43-2013 sebelum menilai status kelayakan pada E. Daftar periksa kesiapan audit mutu tahunan program.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Tinjauan berkala memastikan konsistensi teknis sesuai ISO 20958:2013 dan IEEE 43-2013. <em>Latihan:</em> Tambahkan dua butir khusus untuk fasilitas yang mengoperasikan banyak motor tegangan menengah 6 kV.</p>
   <h4>Batas cakupan</h4>

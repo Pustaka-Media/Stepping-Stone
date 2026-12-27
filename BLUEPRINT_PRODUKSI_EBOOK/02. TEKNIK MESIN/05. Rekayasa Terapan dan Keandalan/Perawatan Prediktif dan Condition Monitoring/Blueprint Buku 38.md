@@ -4,7 +4,7 @@
 
 <p><strong>Batas Cakupan:</strong> Precision maintenance: laser shaft alignment (termasuk thermal growth); rotor balancing (static/couple, field balancing); soft foot dan baseplate checks; pengantar geometric inspection; standar toleransi alignment &amp; balance (ASA/ANSI S2.75-2017/Part 1 (R2025) &amp; ISO 21940-11:2016); dampak pada umur bantalan dan seal (&rarr; rumpun Elemen Mesin untuk teori). Pembagian peran: buku ini pemerinci yang menyempit; acuan utamanya Buku 54 — Balancing Massa Berputar: Statik dan Dinamis (Konstruksi dan Perancangan Mekanikal). TIDAK membahas teori getaran dan response analysis (milik rumpun Getaran Mekanik di Konstruksi dan Perancangan Mekanikal), dan tidak membahas desain poros maupun kopling.</p>
 
-<p><strong>Rujukan Standar Utama:</strong></p>
+<p><strong>Daftar Pustaka Utama:</strong></p>
 <ul>
   <li>ASA/ANSI S2.75-2017/Part 1 (R2025), <em>Shaft Alignment Methodology, Part 1: General Principles, Methods, Practices, and Tolerances</em> (kelas AL4.5 minimal, AL2.2 standar, AL1.2 presisi; batas pipe strain &le;50 &mu;m).</li>
   <li>ISO 21940-11:2016, <em>Mechanical vibration — Rotor balancing — Part 11: Procedures and tolerances for rotors with rigid behaviour</em> (menggantikan ISO 1940-1:2003; kelas G2.5, G6.3, G16; <em>U</em><sub>per</sub> &approx; 9.549 &middot; <em>G</em> &middot; <em>m</em> / <em>n</em>).</li>
@@ -25,7 +25,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Istilah Perbedaan perawatan reaktif, preventif, dan presisi mengikuti penamaan baku di unit perawatan pabrik tanpa satuan tambahan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Acuan: Precision maintenance menghapus akar gaya berlebih (misalignment &amp; unbalance) sejak pemasangan. Susun substitusi nilai dalam satuan SI dan periksa kewajaran fisik hasilnya.</p>
+  <p>1. Precision maintenance menghapus akar gaya berlebih (misalignment &amp; unbalance) sejak pemasangan. 2. Bandingkan nilai offset dan angularity akhir terhadap tabel toleransi ASA/ANSI S2.75-2017/Part 1 (R2025) untuk A. Perbedaan perawatan reaktif, preventif, dan presisi.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Mesin yang dipasang dengan toleransi presisi AL1.2 memiliki beban radial kopling dan suhu bantalan jauh lebih rendah dibanding pemasangan kira-kira. <em>Latihan:</em> Sebutkan dua perbedaan dampak jangka panjang antara sekadar mengganti bantalan rusak dengan memperbaikinya secara presisi.</p>
   <h4>Batas cakupan</h4>
@@ -46,7 +46,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p><em>L</em><sub>10</sub> = umur lelah nominal bantalan (juta putaran atau jam).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Dasar hitung: Umur lelah bantalan gelinding berbanding terbalik pangkat tiga terhadap beban: <em>L</em><sub>10</sub> &prop; (<em>C</em> / <em>P</em>)<sup>3</sup>. Dokumentasikan nilai masukan, hasil antara, dan status akhir.</p>
+  <p>1. Umur lelah bantalan gelinding berbanding terbalik pangkat tiga terhadap beban: <em>L</em><sub>10</sub> &prop; (<em>C</em> / <em>P</em>)<sup>3</sup>. 2. Evaluasi penurunan beban radial/aksial pasca-koreksi terhadap proyeksi perpanjangan umur komponen pada B. Hubungan antara penyimpangan pemasangan dan umur bantalan.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Kenaikan beban radial 20% akibat misalignment memangkas umur bantalan menjadi (1/1,20)<sup>3</sup> = 57,9% dari umur desain semula. <em>Latihan:</em> Hitung sisa persentase umur bantalan bila beban ekuivalen <em>P</em> naik 25% akibat ketidaksejajaran poros.</p>
   <h4>Batas cakupan</h4>
@@ -67,7 +67,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Penamaan komponen Dampak pada perapat mekanik (mechanical seal) dan energi selaras dengan hierarki kode aset pada sistem kerja.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Acuan: Ketidaklurusan berlebih membuka celah mikro muka seal dan memicu getaran yang mempercepat kebocoran. Susun substitusi nilai dalam satuan SI dan periksa kewajaran fisik hasilnya.</p>
+  <p>1. Ketidaklurusan berlebih membuka celah mikro muka seal dan memicu getaran yang mempercepat kebocoran. 2. Bandingkan nilai offset dan angularity akhir terhadap tabel toleransi ASA/ANSI S2.75-2017/Part 1 (R2025) untuk C. Dampak pada perapat mekanik (mechanical seal) dan energi.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Memperbaiki penyelarasan pompa proses sering menurunkan laju kebocoran seal sekaligus menekan rugi gesekan beberapa persen. <em>Latihan:</em> Sebutkan tiga komponen mesin berputar yang paling cepat mengalami kerusakan akibat misalignment.</p>
   <h4>Batas cakupan</h4>
@@ -88,7 +88,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Format identitas Pembagian peran dengan Buku 54 dan rumpun Elemen Mesin dijaga seragam lintas regu shift agar mudah dicari.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Dasar hitung: Buku 38 fokus pada prosedur praktis lapangan; teori balancing analitik mendalam mengacu pada Buku 54. Dokumentasikan nilai masukan, hasil antara, dan status akhir.</p>
+  <p>1. Buku 38 fokus pada prosedur praktis lapangan; teori balancing analitik mendalam mengacu pada Buku 54. 2. Verifikasi sisa ketidakseimbangan (U_res) terhadap batas U_per ISO 21940-11:2016 sesuai kelas mutu G pada D. Pembagian peran dengan Buku 54 dan rumpun Elemen Mesin.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Teknisi lapangan mengikuti langkah pengukuran laser, shimming, dan field balancing sesuai toleransi ISO 21940-11:2016. <em>Latihan:</em> Jelaskan perbedaan fokus pembaca antara Buku 38 dan buku teori getaran mekanik.</p>
   <h4>Batas cakupan</h4>
@@ -109,7 +109,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Singkatan pada Budaya pengukuran terukur dan larangan penyetelan kira-kira merujuk daftar istilah umum pemeliharaan prediktif industri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Acuan: Setiap pekerjaan pemasangan wajib ditutup dengan laporan angka terverifikasi, bukan 'sudah lurus dilihat mata'. Susun substitusi nilai dalam satuan SI dan periksa kewajaran fisik hasilnya.</p>
+  <p>1. Setiap pekerjaan pemasangan wajib ditutup dengan laporan angka terverifikasi, bukan 'sudah lurus dilihat mata'. 2. Bandingkan nilai offset dan angularity akhir terhadap tabel toleransi ASA/ANSI S2.75-2017/Part 1 (R2025) untuk E. Budaya pengukuran terukur dan larangan penyetelan kira-kira.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Penggunaan mistar baja hanya sah untuk penyelarasan kasar awal sebelum alat laser dipasang. <em>Latihan:</em> Mengapa penyelarasan menggunakan mistar dan feeler gauge tidak cukup untuk mesin 3.000 RPM?</p>
   <h4>Batas cakupan</h4>
@@ -130,7 +130,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p><em>G</em> = kelas mutu balancing ISO 21940-11:2016 (mm/s).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Dasar hitung: Alignment mengacu kelas AL4.5/AL2.2/AL1.2; balancing mengacu kelas mutu G (G6.3, G2.5, G16). Dokumentasikan nilai masukan, hasil antara, dan status akhir.</p>
+  <p>1. Alignment mengacu kelas AL4.5/AL2.2/AL1.2; balancing mengacu kelas mutu G (G6.3, G2.5, G16). 2. Bandingkan nilai offset dan angularity akhir terhadap tabel toleransi ASA/ANSI S2.75-2017/Part 1 (R2025) untuk F. Standar acuan utama: ASA/ANSI S2.75-2017 dan ISO 21940-11:2016.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Pemakaian standar resmi menghilangkan perdebatan subjektif antara tim mekanik, pengawas, dan kontraktor. <em>Latihan:</em> Sebutkan satu contoh penerapan kelas AL1.2 dan satu contoh penerapan kelas G6.3 di pabrik.</p>
   <h4>Batas cakupan</h4>
@@ -156,7 +156,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Penamaan komponen Protokol keselamatan kerja LOTO sebelum memutar poros selaras dengan hierarki kode aset pada sistem kerja.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kunci: Pastikan sumber listrik dikunci-tag (LOTO) dan katup fluida diisolasi sebelum melepas pelindung kopling. Pastikan beban stabil sebelum mencatat angka lalu cocokkan terhadap batas kerja.</p>
+  <p>1. Pastikan sumber listrik dikunci-tag (LOTO) dan katup fluida diisolasi sebelum melepas pelindung kopling. 2. Bandingkan nilai offset dan angularity akhir terhadap tabel toleransi ASA/ANSI S2.75-2017/Part 1 (R2025) untuk A. Protokol keselamatan kerja LOTO sebelum memutar poros.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Verifikasi tombol start lokal tidak dapat menghidupkan motor saat tangan atau laser terpasang pada poros. <em>Latihan:</em> Sebutkan tiga langkah isolasi energi wajib sebelum memulai laser shaft alignment.</p>
   <h4>Batas cakupan</h4>
@@ -177,7 +177,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Format identitas Pemeriksaan kerataan baseplate dan pengencangan baut angkur dijaga seragam lintas regu shift agar mudah dicari.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tolok ukur: Permukaan dudukan bersih dari karat, cat tebal, geram logam, dan retak coran beton. Uji ulang bila ditemukan deviasi besar sebelum menerbitkan rekomendasi.</p>
+  <p>1. Tolok ukur: Permukaan dudukan bersih dari karat, cat tebal, geram logam, dan retak coran beton. 2. Kencangkan baut sesuai pola silang bertorsi terkontrol lalu periksa ulang pembacaan dial/laser pada langkah B. Pemeriksaan kerataan baseplate dan pengencangan baut angkur.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Kerusakan kecil di bawah kaki motor dapat memutar rangka stator saat baut dikencangkan dan mengganggu konsentrisitas. <em>Latihan:</em> Sebutkan dua cacat baseplate yang sering menyebabkan kaki motor tidak menapak rata.</p>
   <h4>Batas cakupan</h4>
@@ -198,7 +198,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Singkatan pada Pemeriksaan kelurusan dan runout poros serta hub kopling merujuk daftar istilah umum pemeliharaan prediktif industri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kunci: Ukur runout radial dan aksial poros menggunakan dial indicator sebelum penyelarasan. Pastikan beban stabil sebelum mencatat angka lalu cocokkan terhadap batas kerja.</p>
+  <p>1. Ukur runout radial dan aksial poros menggunakan dial indicator sebelum penyelarasan. 2. Bandingkan nilai offset dan angularity akhir terhadap tabel toleransi ASA/ANSI S2.75-2017/Part 1 (R2025) untuk C. Pemeriksaan kelurusan dan runout poros serta hub kopling.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Jika poros bengkok 0,10 mm, pembacaan laser yang akurat sekalipun tidak akan menghasilkan operasi yang mulus. <em>Latihan:</em> Apa tindakan wajib bila runout kopling melebihi batas spesifikasi pabrikan?</p>
   <h4>Batas cakupan</h4>
@@ -219,7 +219,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Istilah Deteksi dan koreksi regangan pipa (pipe strain) mengikuti penamaan baku di unit perawatan pabrik tanpa satuan tambahan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tolok ukur: ASA/ANSI S2.75-2017: perubahan alignment akibat pengencangan pipa &le;50 &mu;m (2 mils) vertikal/horizontal. Uji ulang bila ditemukan deviasi besar sebelum menerbitkan rekomendasi.</p>
+  <p>1. Tolok ukur: ASA/ANSI S2.75-2017: perubahan alignment akibat pengencangan pipa &le;50 &mu;m (2 mils) vertikal/horizontal. 2. Bandingkan nilai offset dan angularity akhir terhadap tabel toleransi ASA/ANSI S2.75-2017/Part 1 (R2025) untuk D. Deteksi dan koreksi regangan pipa (pipe strain).</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Saat baut flens pompa dilepas, bila poros bergerak 0,18 mm, pipa harus diperbaiki tumpuan atau penyelarasan flensnya terlebih dahulu. <em>Latihan:</em> Bandingkan hasil uji pipe strain 0,03 mm dan 0,12 mm terhadap batas 50 &mu;m standar ASA/ANSI S2.75-2017.</p>
   <h4>Batas cakupan</h4>
@@ -240,7 +240,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Atribut pencatatan Manajemen shim (pelat ganjal) baja tahan karat meliputi tanggal, lokasi fisik, dan status kondisi aktual.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kunci: Gunakan shim stainless steel siap pakai bebas penyok; maksimal 3–4 lapis shim di bawah satu kaki. Pastikan beban stabil sebelum mencatat angka lalu cocokkan terhadap batas kerja.</p>
+  <p>1. Gunakan shim stainless steel siap pakai bebas penyok; maksimal 3–4 lapis shim di bawah satu kaki. 2. Kencangkan baut sesuai pola silang bertorsi terkontrol lalu periksa ulang pembacaan dial/laser pada langkah E. Manajemen shim (pelat ganjal) baja tahan karat.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Tumpukan 10 shim tipis bersifat seperti pegas dan menyulitkan pencapaian pengencangan baut yang stabil. <em>Latihan:</em> Ganti tumpukan tujuh shim (0,10; 0,10; 0,20; 0,25; 0,50; 0,50; 1,00 mm) menjadi kombinasi maksimum tiga shim.</p>
   <h4>Batas cakupan</h4>
@@ -266,7 +266,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Singkatan pada Definisi dan jenis soft foot: parallel, angular, spring, dan induced merujuk daftar istilah umum pemeliharaan prediktif industri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kriteria: Parallel: satu kaki lebih pendek; angular: tapak miring; spring: shim terlalu banyak; induced: tarikan pipa/kabel. Gunakan nilai pembanding yang setara agar keputusan tetap objektif.</p>
+  <p>1. Kriteria: Parallel: satu kaki lebih pendek; angular: tapak miring; spring: shim terlalu banyak; induced: tarikan pipa/kabel. 2. Kencangkan baut sesuai pola silang bertorsi terkontrol lalu periksa ulang pembacaan dial/laser pada langkah A. Definisi dan jenis soft foot: parallel, angular, spring, dan induced.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Kaki motor yang hanya menyentuh sebagian sudut menciptakan efek soft foot sudut yang melengkung saat baut dikencangkan. <em>Latihan:</em> Jelaskan perbedaan antara parallel soft foot dan angular soft foot secara singkat.</p>
   <h4>Batas cakupan</h4>
@@ -287,7 +287,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Istilah Metode pemeriksaan feeler gauge dan dial indicator mengikuti penamaan baku di unit perawatan pabrik tanpa satuan tambahan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Parameter: Kencangkan semua baut &rarr; pasang dial indicator di kaki &rarr; kendurkan satu baut &rarr; catat kenaikan jarum. Kumpulkan data lapangan seragam lalu evaluasi selisih terhadap kondisi normal.</p>
+  <p>1. Parameter: Kencangkan semua baut &rarr; pasang dial indicator di kaki &rarr; kendurkan satu baut &rarr; catat kenaikan jarum. 2. Kencangkan baut sesuai pola silang bertorsi terkontrol lalu periksa ulang pembacaan dial/laser pada langkah B. Metode pemeriksaan feeler gauge dan dial indicator.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Ambang praktis industri menuntut pergerakan vertikal setiap kaki di bawah 0,05 mm (50 &mu;m). <em>Latihan:</em> Jika keempat kaki menunjukkan angka 0,02 mm, 0,03 mm, 0,14 mm, dan 0,04 mm, kaki mana yang bermasalah?</p>
   <h4>Batas cakupan</h4>
@@ -308,7 +308,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Atribut pencatatan Trik shim bertingkat (step shimming) untuk kaki miring meliputi tanggal, lokasi fisik, dan status kondisi aktual.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kriteria: Gunakan feeler gauge memetakan celah depan-belakang kaki, lalu susun kombinasi shim datar dan setengah. Gunakan nilai pembanding yang setara agar keputusan tetap objektif.</p>
+  <p>1. Kriteria: Gunakan feeler gauge memetakan celah depan-belakang kaki, lalu susun kombinasi shim datar dan setengah. 2. Kencangkan baut sesuai pola silang bertorsi terkontrol lalu periksa ulang pembacaan dial/laser pada langkah C. Trik shim bertingkat (step shimming) untuk kaki miring.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Kaki yang terangkat 0,15 mm di depan dan 0,05 mm di belakang membutuhkan koreksi berbeda antara sisi luar dan dalam. <em>Latihan:</em> Sebutkan kapan teknik shim miring darurat perlu digantikan oleh pemesinan ulang dudukan baseplate.</p>
   <h4>Batas cakupan</h4>
@@ -329,7 +329,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Penamaan komponen Pengaruh urutan pengencangan baut dan torsi seragam selaras dengan hierarki kode aset pada sistem kerja.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Parameter: Kencangkan baut kaki menggunakan pola silang bertahap dengan kunci torsi terkalibrasi. Kumpulkan data lapangan seragam lalu evaluasi selisih terhadap kondisi normal.</p>
+  <p>1. Parameter: Kencangkan baut kaki menggunakan pola silang bertahap dengan kunci torsi terkalibrasi. 2. Kencangkan baut sesuai pola silang bertorsi terkontrol lalu periksa ulang pembacaan dial/laser pada langkah D. Pengaruh urutan pengencangan baut dan torsi seragam.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Perbedaan torsi antar baut sering menyebabkan hasil alignment bergeser 0,04–0,08 mm saat baut terakhir diputar. <em>Latihan:</em> Mengapa nilai soft foot wajib diuji ulang setelah seluruh baut dikoreksi dan dikencangkan bertahap?</p>
   <h4>Batas cakupan</h4>
@@ -350,7 +350,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Format identitas Mencatat status soft foot dalam laporan pra-alignment dijaga seragam lintas regu shift agar mudah dicari.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kriteria: Catat keempat angka awal dan keempat angka akhir pasca-koreksi di lembar kerja resmi. Gunakan nilai pembanding yang setara agar keputusan tetap objektif.</p>
+  <p>1. Kriteria: Catat keempat angka awal dan keempat angka akhir pasca-koreksi di lembar kerja resmi. 2. Kencangkan baut sesuai pola silang bertorsi terkontrol lalu periksa ulang pembacaan dial/laser pada langkah E. Mencatat status soft foot dalam laporan pra-alignment.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Rekaman ini membuktikan bahwa penyelarasan akhir benar-benar dilakukan pada rangka yang duduk kokoh. <em>Latihan:</em> Buat skema kotak 2&times;2 sederhana untuk mencatat nilai soft foot sebelum dan sesudah koreksi.</p>
   <h4>Batas cakupan</h4>
@@ -376,7 +376,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Atribut pencatatan Dua komponen utama: offset paralel dan sudut (angularitas) meliputi tanggal, lokasi fisik, dan status kondisi aktual.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Dasar hitung: Offset (&Delta;<em>y</em>, mm) di bidang kopling; sudut (&Delta;&theta;, mm/100 mm) kemiringan garis sumbu poros. Dokumentasikan nilai masukan, hasil antara, dan status akhir.</p>
+  <p>1. Offset (&Delta;<em>y</em>, mm) di bidang kopling; sudut (&Delta;&theta;, mm/100 mm) kemiringan garis sumbu poros. 2. Terapkan offset kompensasi pertumbuhan termal berdasarkan suhu kerja aktual mesin dalam prosedur A. Dua komponen utama: offset paralel dan sudut (angularitas).</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Setiap ketidaklurusan aktual hampir selalu merupakan gabungan offset dan sudut pada arah vertikal maupun horizontal. <em>Latihan:</em> Jelaskan mengapa memeriksa satu arah vertikal saja tidak menjamin poros sejajar di bidang horizontal.</p>
   <h4>Batas cakupan</h4>
@@ -397,7 +397,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Penamaan komponen Empat kondisi alignment: vertikal-offset, vertikal-sudut, horizontal-offset, horizontal-sudut selaras dengan hierarki kode aset pada sistem kerja.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Acuan: Target akhir menempatkan keempat parameter serentak di dalam pita toleransi hijau. Susun substitusi nilai dalam satuan SI dan periksa kewajaran fisik hasilnya.</p>
+  <p>1. Target akhir menempatkan keempat parameter serentak di dalam pita toleransi hijau. 2. Bandingkan nilai offset dan angularity akhir terhadap tabel toleransi ASA/ANSI S2.75-2017/Part 1 (R2025) untuk B. Empat kondisi alignment: vertikal-offset, vertikal-sudut, horizontal-offset, horizontal-sudut.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Koreksi kaki belakang motor umumnya mengubah sudut vertikal lebih dominan daripada offset kopling. <em>Latihan:</em> Pasangan koreksi mana yang membutuhkan penambahan/pengurangan shim dan mana yang menggunakan jacking bolt?</p>
   <h4>Batas cakupan</h4>
@@ -418,7 +418,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Format identitas Kelas mutu alignment ASA/ANSI S2.75-2017/Part 1 (R2025) dijaga seragam lintas regu shift agar mudah dicari.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Dasar hitung: Tiga kelas utama: AL4.5 (minimal), AL2.2 (standar/acceptable), dan AL1.2 (presisi/excellent). Dokumentasikan nilai masukan, hasil antara, dan status akhir.</p>
+  <p>1. Tiga kelas utama: AL4.5 (minimal), AL2.2 (standar/acceptable), dan AL1.2 (presisi/excellent). 2. Bandingkan nilai offset dan angularity akhir terhadap tabel toleransi ASA/ANSI S2.75-2017/Part 1 (R2025) untuk C. Kelas mutu alignment ASA/ANSI S2.75-2017/Part 1 (R2025).</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Mesin kritis dan baru umumnya ditargetkan pada AL1.2; mesin umum tergolong standar pada AL2.2. <em>Latihan:</em> Sebutkan tiga contoh mesin di pabrik yang wajib ditargetkan masuk kelas presisi AL1.2.</p>
   <h4>Batas cakupan</h4>
@@ -439,7 +439,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Singkatan pada Pengaruh kecepatan putar terhadap ketatnya toleransi merujuk daftar istilah umum pemeliharaan prediktif industri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Acuan: Makin tinggi RPM poros, makin kecil nilai offset dan angularitas yang diizinkan. Susun substitusi nilai dalam satuan SI dan periksa kewajaran fisik hasilnya.</p>
+  <p>1. Makin tinggi RPM poros, makin kecil nilai offset dan angularitas yang diizinkan. 2. Bandingkan nilai offset dan angularity akhir terhadap tabel toleransi ASA/ANSI S2.75-2017/Part 1 (R2025) untuk D. Pengaruh kecepatan putar terhadap ketatnya toleransi.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Pompa 3.000 RPM memerlukan toleransi jauh lebih ketat dibandingkan kipas lambat 750 RPM. <em>Latihan:</em> Mengapa penyimpangan sudut yang sama terasa lebih merusak pada poros berkecepatan tinggi?</p>
   <h4>Batas cakupan</h4>
@@ -460,7 +460,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Istilah Perbedaan alignment pada kopling jarak pendek vs poros spacer mengikuti penamaan baku di unit perawatan pabrik tanpa satuan tambahan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Dasar hitung: Poros spacer panjang diukur memakai dua sudut bidang lentur (flex-plane angle) sesuai ASA/ANSI S2.75-2017. Dokumentasikan nilai masukan, hasil antara, dan status akhir.</p>
+  <p>1. Poros spacer panjang diukur memakai dua sudut bidang lentur (flex-plane angle) sesuai ASA/ANSI S2.75-2017. 2. Bandingkan nilai offset dan angularity akhir terhadap tabel toleransi ASA/ANSI S2.75-2017/Part 1 (R2025) untuk E. Perbedaan alignment pada kopling jarak pendek vs poros spacer.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Metode sudut bidang lentur menyederhanakan dua angka offset dan sudut menjadi satu besaran sudut per sambungan lentur. <em>Latihan:</em> Apa keuntungan utama metode sudut bidang lentur untuk pompa dengan spacer coupling panjang?</p>
   <h4>Batas cakupan</h4>
@@ -486,7 +486,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Format identitas Pemasangan braket kaku dan pencegahan lentur batang dijaga seragam lintas regu shift agar mudah dicari.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tolok ukur: Pasang braket serapat mungkin ke hub kopling; gunakan batang pendek kaku agar tidak melendut (sag). Uji ulang bila ditemukan deviasi besar sebelum menerbitkan rekomendasi.</p>
+  <p>1. Tolok ukur: Pasang braket serapat mungkin ke hub kopling; gunakan batang pendek kaku agar tidak melendut (sag). 2. Bandingkan nilai offset dan angularity akhir terhadap tabel toleransi ASA/ANSI S2.75-2017/Part 1 (R2025) untuk A. Pemasangan braket kaku dan pencegahan lentur batang.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Jika braket bergeser 0,05 mm saat poros diputar, seluruh kalkulasi shim dari komputer menjadi keliru. <em>Latihan:</em> Bagaimana cara menguji cepat kekakuan pemasangan braket laser sebelum mengukur?</p>
   <h4>Batas cakupan</h4>
@@ -507,7 +507,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Singkatan pada Pengukuran dimensi geometri mesin (S-M-F atau jarak sensor) merujuk daftar istilah umum pemeliharaan prediktif industri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kunci: Ukur dengan pita ukur baja dari pusat laser ke pusat kopling, kaki depan, dan kaki belakang. Pastikan beban stabil sebelum mencatat angka lalu cocokkan terhadap batas kerja.</p>
+  <p>1. Ukur dengan pita ukur baja dari pusat laser ke pusat kopling, kaki depan, dan kaki belakang. 2. Kencangkan baut sesuai pola silang bertorsi terkontrol lalu periksa ulang pembacaan dial/laser pada langkah B. Pengukuran dimensi geometri mesin (S-M-F atau jarak sensor).</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Kesalahan input jarak kaki motor sebesar 10 cm dapat menyebabkan perhitungan ketebalan shim meleset puluhan persen. <em>Latihan:</em> Sebutkan tiga dimensi jarak utama yang wajib dimasukkan ke unit tampilan alat laser.</p>
   <h4>Batas cakupan</h4>
@@ -528,7 +528,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Istilah Metode pengambilan data tiga posisi jam (9-12-3) mengikuti penamaan baku di unit perawatan pabrik tanpa satuan tambahan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tolok ukur: Putar poros searah putaran kerja normal dan hentikan di posisi jam 9, 12, dan 3 dengan sudut putaran &ge;45&deg;. Uji ulang bila ditemukan deviasi besar sebelum menerbitkan rekomendasi.</p>
+  <p>1. Tolok ukur: Putar poros searah putaran kerja normal dan hentikan di posisi jam 9, 12, dan 3 dengan sudut putaran &ge;45&deg;. 2. Verifikasi sisa ketidakseimbangan (U_res) terhadap batas U_per ISO 21940-11:2016 sesuai kelas mutu G pada C. Metode pengambilan data tiga posisi jam (9-12-3).</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Memutar poros searah kerja mencegah celah backlash roda gigi atau kopling mengganggu pembacaan sudut. <em>Latihan:</em> Mengapa penting memutar kedua poros bersama-sama tanpa meninggalkan jeda backlash saat berhenti di tiap posisi?</p>
   <h4>Batas cakupan</h4>
@@ -549,7 +549,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Atribut pencatatan Memeriksa pengulangan pengukuran (repeatability) meliputi tanggal, lokasi fisik, dan status kondisi aktual.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kunci: Ambil dua set pembacaan berurutan; selisih pengulangan idealnya &le;0,01–0,02 mm. Pastikan beban stabil sebelum mencatat angka lalu cocokkan terhadap batas kerja.</p>
+  <p>1. Ambil dua set pembacaan berurutan; selisih pengulangan idealnya &le;0,01–0,02 mm. 2. Dokumentasikan hasil ukur as-found, koreksi yang diterapkan, dan verifikasi pasca-operasi untuk menutup pekerjaan D. Memeriksa pengulangan pengukuran (repeatability).</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Jika pembacaan pertama dan kedua berbeda 0,08 mm, hentikan penyelarasan dan periksa kekakuan braket atau baut. <em>Latihan:</em> Apa penyebab paling sering ketika alat laser gagal menghasilkan angka yang konsisten antar putaran?</p>
   <h4>Batas cakupan</h4>
@@ -570,7 +570,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Penamaan komponen Pencatatan kondisi awal (as-found) sebelum menggeser mesin selaras dengan hierarki kode aset pada sistem kerja.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tolok ukur: Simpan laporan 'as-found' sebelum melakukan koreksi untuk mengetahui besarnya deviasi historis. Uji ulang bila ditemukan deviasi besar sebelum menerbitkan rekomendasi.</p>
+  <p>1. Tolok ukur: Simpan laporan 'as-found' sebelum melakukan koreksi untuk mengetahui besarnya deviasi historis. 2. Lampirkan hasil ukur as-found dan as-left beserta tanda tangan pemeriksa dan status LOTO dalam dokumen E. Pencatatan kondisi awal (as-found) sebelum menggeser mesin.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Data as-found menjadi bukti objektif apakah kerusakan bantalan memang dipicu oleh misalignment berat. <em>Latihan:</em> Mengapa laporan as-found selalu berguna untuk investigasi akar masalah (RCFA)?</p>
   <h4>Batas cakupan</h4>
@@ -596,7 +596,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Istilah Urutan baku koreksi: vertikal (shim) dahulu, lalu horizontal mengikuti penamaan baku di unit perawatan pabrik tanpa satuan tambahan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Parameter: Lakukan penambahan/pengurangan shim kaki depan-belakang, kencangkan baut, ukur ulang, lalu geser horizontal. Kumpulkan data lapangan seragam lalu evaluasi selisih terhadap kondisi normal.</p>
+  <p>1. Parameter: Lakukan penambahan/pengurangan shim kaki depan-belakang, kencangkan baut, ukur ulang, lalu geser horizontal. 2. Kencangkan baut sesuai pola silang bertorsi terkontrol lalu periksa ulang pembacaan dial/laser pada langkah A. Urutan baku koreksi: vertikal (shim) dahulu, lalu horizontal.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Menyelesaikan arah vertikal terlebih dahulu menghindari pergeseran ulang ketika motor digeser menyamping. <em>Latihan:</em> Mengapa tidak disarankan mengendurkan seluruh baut untuk menggeser horizontal dan mengganti shim bersamaan?</p>
   <h4>Batas cakupan</h4>
@@ -617,7 +617,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Atribut pencatatan Menghitung dan mengantisipasi bolt-bound dan base-bound meliputi tanggal, lokasi fisik, dan status kondisi aktual.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kriteria: Bolt-bound: baut mentok tepi lubang kaki sehingga motor tak dapat digeser; base-bound: kaki sudah menyentuh baseplate. Gunakan nilai pembanding yang setara agar keputusan tetap objektif.</p>
+  <p>1. Kriteria: Bolt-bound: baut mentok tepi lubang kaki sehingga motor tak dapat digeser; base-bound: kaki sudah menyentuh baseplate. 2. Kencangkan baut sesuai pola silang bertorsi terkontrol lalu periksa ulang pembacaan dial/laser pada langkah B. Menghitung dan mengantisipasi bolt-bound dan base-bound.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Pilih mesin bergerak yang memiliki ruang gerak cukup atau siapkan penyetelan awal pada posisi tengah baut. <em>Latihan:</em> Sebutkan dua solusi praktis bila di lapangan ditemukan kondisi horizontal bolt-bound.</p>
   <h4>Batas cakupan</h4>
@@ -638,7 +638,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>&Delta;<em>T</em> = selisih suhu target terhadap pembanding atau ambien (&deg;C atau K); &Delta;<em>L</em> = pemuaian termal linier (mm); <em>&alpha;</em> = koefisien muai linier baja (11,7 &times; 10<sup>&minus;6</sup> /&deg;C).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Parameter: <em>&Delta;L</em> = <em>&alpha;</em> &middot; <em>L</em> &middot; <em>&Delta;T</em> [mm]. Kumpulkan data lapangan seragam lalu evaluasi selisih terhadap kondisi normal.</p>
+  <p>1. Parameter: <em>&Delta;L</em> = <em>&alpha;</em> &middot; <em>L</em> &middot; <em>&Delta;T</em> [mm]. 2. Terapkan offset kompensasi pertumbuhan termal berdasarkan suhu kerja aktual mesin dalam prosedur C. Fisika pemuaian termal (thermal growth) pada mesin panas.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Pompa baja (<em>&alpha;</em> = 11,7 &times; 10<sup>&minus;6</sup> /&deg;C) dengan tinggi pusat poros ke kaki <em>L</em> = 500 mm yang memanas <em>&Delta;T</em> = 80 &deg;C akan naik sebesar <em>&Delta;L</em> = 11,7 &times; 10<sup>&minus;6</sup> &times; 500 &times; 80 = 0,47 mm. <em>Latihan:</em> Hitung kenaikan termal vertikal poros pompa bila <em>L</em> = 400 mm, <em>&Delta;T</em> = 60 &deg;C, dan <em>&alpha;</em> = 11,7 &times; 10<sup>&minus;6</sup> /&deg;C.</p>
   <h4>Batas cakupan</h4>
@@ -659,7 +659,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>&Delta;<em>L</em> = pemuaian termal linier (mm).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kriteria: Setel mesin dingin sedikit lebih rendah sebesar <em>&Delta;L</em> sehingga tepat sejajar saat mencapai suhu kerja. Gunakan nilai pembanding yang setara agar keputusan tetap objektif.</p>
+  <p>1. Kriteria: Setel mesin dingin sedikit lebih rendah sebesar <em>&Delta;L</em> sehingga tepat sejajar saat mencapai suhu kerja. 2. Terapkan offset kompensasi pertumbuhan termal berdasarkan suhu kerja aktual mesin dalam prosedur D. Penerapan target offset dingin (cold target alignment).</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Hasil laporan dingin memang tampak sengaja 'meleset' di arah negatif sebesar nilai kompensasi target yang disepakati. <em>Latihan:</em> Mengapa nilai kompensasi target dingin wajib tertulis jelas pada laporan hasil alignment?</p>
   <h4>Batas cakupan</h4>
@@ -680,7 +680,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Singkatan pada Pemeriksaan ulang kondisi panas (hot alignment check) merujuk daftar istilah umum pemeliharaan prediktif industri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Parameter: Lakukan pengukuran verifikasi cepat segera setelah mesin dihentikan dari suhu operasi penuh. Kumpulkan data lapangan seragam lalu evaluasi selisih terhadap kondisi normal.</p>
+  <p>1. Parameter: Lakukan pengukuran verifikasi cepat segera setelah mesin dihentikan dari suhu operasi penuh. 2. Bandingkan nilai offset dan angularity akhir terhadap tabel toleransi ASA/ANSI S2.75-2017/Part 1 (R2025) untuk E. Pemeriksaan ulang kondisi panas (hot alignment check).</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Perbandingan kondisi dingin dan panas memvalidasi apakah perkiraan pemuaian termal sudah akurat. <em>Latihan:</em> Tentukan alasan keselamatan utama saat melaksanakan hot check segera setelah mesin berhenti.</p>
   <h4>Batas cakupan</h4>
@@ -706,7 +706,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p><em>&omega;</em> = kecepatan sudut poros (rad/s); <em>F</em> = gaya sentrifugal akibat ketidakseimbangan (N).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Acuan: <em>F</em> = <em>m</em> &middot; <em>e</em> &middot; <em>&omega;</em><sup>2</sup> = <em>U</em> &middot; <em>&omega;</em><sup>2</sup>, dengan <em>&omega;</em> = 2&pi;<em>n</em> / 60 [rad/s]. Susun substitusi nilai dalam satuan SI dan periksa kewajaran fisik hasilnya.</p>
+  <p>1. <em>F</em> = <em>m</em> &middot; <em>e</em> &middot; <em>&omega;</em><sup>2</sup> = <em>U</em> &middot; <em>&omega;</em><sup>2</sup>, dengan <em>&omega;</em> = 2&pi;<em>n</em> / 60 [rad/s]. 2. Verifikasi sisa ketidakseimbangan (U_res) terhadap batas U_per ISO 21940-11:2016 sesuai kelas mutu G pada A. Fisika gaya sentrifugal akibat ketidakseimbangan massa.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Massa tak seimbang kecil <em>U</em> = 20 g&middot;mm (2&times;10<sup>&minus;5</sup> kg&middot;m) pada 3.000 RPM (314,16 rad/s) membangkitkan gaya 1,97 N; bila kecepatan dilipatgandakan dua kali, gaya melonjak empat kali lipat. <em>Latihan:</em> Hitung kenaikan persentase gaya sentrifugal jika putaran rotor dinaikkan dari 1.500 RPM menjadi 2.250 RPM.</p>
   <h4>Batas cakupan</h4>
@@ -727,7 +727,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Format identitas Jenis ketidakseimbangan: statik, kopel (couple), dan dinamik dijaga seragam lintas regu shift agar mudah dicari.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Dasar hitung: Statik: satu bidang sefase; kopel: dua bidang berlawanan 180&deg;; dinamik: gabungan keduanya. Dokumentasikan nilai masukan, hasil antara, dan status akhir.</p>
+  <p>1. Statik: satu bidang sefase; kopel: dua bidang berlawanan 180&deg;; dinamik: gabungan keduanya. 2. Dokumentasikan hasil ukur as-found, koreksi yang diterapkan, dan verifikasi pasca-operasi untuk menutup pekerjaan B. Jenis ketidakseimbangan: statik, kopel (couple), dan dinamik.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Impeller kipas sempit umumnya dominan statik (1 bidang), sedangkan rotor motor panjang memerlukan koreksi 2 bidang. <em>Latihan:</em> Tentukan apakah rotor penggerak kipas lebar berdiameter kecil lebih cocok diseimbangkan 1 bidang atau 2 bidang.</p>
   <h4>Batas cakupan</h4>
@@ -748,7 +748,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Singkatan pada Perbedaan balancing bengkel (workshop) vs field balancing merujuk daftar istilah umum pemeliharaan prediktif industri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Acuan: Workshop: rotor dilepas di mesin balancer; field balancing: dilakukan di bantalan aslinya di lokasi pabrik. Susun substitusi nilai dalam satuan SI dan periksa kewajaran fisik hasilnya.</p>
+  <p>1. Workshop: rotor dilepas di mesin balancer; field balancing: dilakukan di bantalan aslinya di lokasi pabrik. 2. Verifikasi sisa ketidakseimbangan (U_res) terhadap batas U_per ISO 21940-11:2016 sesuai kelas mutu G pada C. Perbedaan balancing bengkel (workshop) vs field balancing.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Field balancing menghemat waktu bongkar-pasang untuk kipas boiler raksasa dan sekaligus mengoreksi ketidakseimbangan rakitan kopling. <em>Latihan:</em> Sebutkan dua keuntungan dan satu keterbatasan pelaksanaan field balancing di lokasi pabrik.</p>
   <h4>Batas cakupan</h4>
@@ -769,7 +769,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Istilah Prasyarat sebelum memulai pekerjaan balancing mengikuti penamaan baku di unit perawatan pabrik tanpa satuan tambahan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Dasar hitung: Pastikan tidak ada kelonggaran fondasi, misalignment berat, atau penumpukan kerak kotoran pada sudu. Dokumentasikan nilai masukan, hasil antara, dan status akhir.</p>
+  <p>1. Pastikan tidak ada kelonggaran fondasi, misalignment berat, atau penumpukan kerak kotoran pada sudu. 2. Kencangkan baut sesuai pola silang bertorsi terkontrol lalu periksa ulang pembacaan dial/laser pada langkah D. Prasyarat sebelum memulai pekerjaan balancing.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Membersihkan kerak semen tebal pada sudu kipas sering menurunkan vibrasi lebih dari 60% tanpa perlu menempelkan pemberat. <em>Latihan:</em> Sebutkan tiga pemeriksaan wajib sebelum memutuskan melakukan field balancing pada kipas sentrifugal.</p>
   <h4>Batas cakupan</h4>
@@ -790,7 +790,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Atribut pencatatan Standar kunci penulisan satuan unbalance meliputi tanggal, lokasi fisik, dan status kondisi aktual.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Acuan: Nyatakan unbalance sebagai <em>U</em> = massa &times; jari-jari [g&middot;mm], sudut posisi [derajat], dan arah putar. Susun substitusi nilai dalam satuan SI dan periksa kewajaran fisik hasilnya.</p>
+  <p>1. Nyatakan unbalance sebagai <em>U</em> = massa &times; jari-jari [g&middot;mm], sudut posisi [derajat], dan arah putar. 2. Verifikasi sisa ketidakseimbangan (U_res) terhadap batas U_per ISO 21940-11:2016 sesuai kelas mutu G pada E. Standar kunci penulisan satuan unbalance.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Pencatatan tanpa jari-jari atau arah referensi membuat lokasi penempelan bobot sulit diverifikasi ulang. <em>Latihan:</em> Konversikan beban uji 15 gram pada jari-jari 300 mm ke dalam satuan g&middot;mm.</p>
   <h4>Batas cakupan</h4>
@@ -816,7 +816,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p><em>G</em> = kelas mutu balancing ISO 21940-11:2016 (mm/s); <em>&omega;</em> = kecepatan sudut poros (rad/s).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kunci: <em>G</em> = <em>e</em><sub>per</sub> &middot; <em>&omega;</em> [mm/s]; makin kecil angka G makin ketat batas toleransi. Pastikan beban stabil sebelum mencatat angka lalu cocokkan terhadap batas kerja.</p>
+  <p>1. <em>G</em> = <em>e</em><sub>per</sub> &middot; <em>&omega;</em> [mm/s]; makin kecil angka G makin ketat batas toleransi. 2. Verifikasi sisa ketidakseimbangan (U_res) terhadap batas U_per ISO 21940-11:2016 sesuai kelas mutu G pada A. Pengertian kelas mutu G (balance quality grade).</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Seri kelas utama bergerak kelipatan 2,5: G0.4, G1, G2.5, G6.3, G16, G40, dan seterusnya. <em>Latihan:</em> Urutkan kelas G2.5, G16, dan G6.3 dari yang paling longgar menuju paling presisi.</p>
   <h4>Batas cakupan</h4>
@@ -837,7 +837,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p><em>G</em> = kelas mutu balancing ISO 21940-11:2016 (mm/s).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tolok ukur: G6.3: kipas, pompa, motor standar &le;950 RPM; G2.5: turbin, kompresor, motor &gt;950 RPM (tinggi poros &ge;80 mm); G16: penghancur/pertanian. Uji ulang bila ditemukan deviasi besar sebelum menerbitkan rekomendasi.</p>
+  <p>1. Tolok ukur: G6.3: kipas, pompa, motor standar &le;950 RPM; G2.5: turbin, kompresor, motor &gt;950 RPM (tinggi poros &ge;80 mm); G16: penghancur/pertanian. 2. Rekam angka pembacaan pada empat kuadran (0°, 90°, 180°, 270°) guna memastikan deviasi geometri B. Pemilihan kelas G menurut jenis mesin pabrik terdokumentasi.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Menentukan kelas G yang tepat mencegah biaya balancing berlebihan maupun risiko kegagalan akibat toleransi terlalu longgar. <em>Latihan:</em> Tentukan kelas G yang sesuai untuk impeller pompa industri 1.480 RPM dan rotor turbin gas.</p>
   <h4>Batas cakupan</h4>
@@ -858,7 +858,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p><em>U</em><sub>per</sub> = sisa ketidakseimbangan yang diizinkan (g&middot;mm); <em>G</em> = kelas mutu balancing ISO 21940-11:2016 (mm/s).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kunci: <em>U</em><sub>per</sub> &approx; (9.549 &middot; <em>G</em> &middot; <em>m</em>) / <em>n</em> [g&middot;mm], dengan <em>m</em> [kg] dan <em>n</em> [RPM]. Pastikan beban stabil sebelum mencatat angka lalu cocokkan terhadap batas kerja.</p>
+  <p>1. <em>U</em><sub>per</sub> &approx; (9.549 &middot; <em>G</em> &middot; <em>m</em>) / <em>n</em> [g&middot;mm], dengan <em>m</em> [kg] dan <em>n</em> [RPM]. 2. Dokumentasikan hasil ukur as-found, koreksi yang diterapkan, dan verifikasi pasca-operasi untuk menutup pekerjaan C. Perhitungan sisa ketidakseimbangan izin (Uper).</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Impeller kipas 250 kg pada 1.480 RPM dengan target G6.3 memiliki <em>U</em><sub>per</sub> = (9.549 &times; 6,3 &times; 250) / 1.480 &approx; 10.162 g&middot;mm; pada jari-jari 400 mm batas massanya sekitar 25,4 g. <em>Latihan:</em> Hitung <em>U</em><sub>per</sub> (g&middot;mm) dan massa maksimum di jari-jari 200 mm untuk rotor 100 kg, 1.500 RPM, target G6.3.</p>
   <h4>Batas cakupan</h4>
@@ -879,7 +879,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p><em>U</em><sub>per</sub> = sisa ketidakseimbangan yang diizinkan (g&middot;mm).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tolok ukur: Rotor simetris membagi <em>U</em><sub>per</sub> sama rata (50% / 50%); rotor tak simetris dibagi menurut jarak terhadap bantalan. Uji ulang bila ditemukan deviasi besar sebelum menerbitkan rekomendasi.</p>
+  <p>1. Tolok ukur: Rotor simetris membagi <em>U</em><sub>per</sub> sama rata (50% / 50%); rotor tak simetris dibagi menurut jarak terhadap bantalan. 2. Evaluasi penurunan beban radial/aksial pasca-koreksi terhadap proyeksi perpanjangan umur komponen pada D. Pembagian toleransi ke dalam dua bidang koreksi.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Untuk contoh kipas simetris 10.162 g&middot;mm di atas, masing-masing bidang mendapat batas sekitar 5.081 g&middot;mm. <em>Latihan:</em> Mengapa rotor overhang (berada di luar dua bantalan) memerlukan pembagian toleransi khusus?</p>
   <h4>Batas cakupan</h4>
@@ -900,7 +900,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p><em>U</em><sub>per</sub> = sisa ketidakseimbangan yang diizinkan (g&middot;mm).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kunci: Pastikan sertifikat mencantumkan kelas G, standar ISO 21940-11:2016, massa rotor, RPM layanan, <em>U</em><sub>per</sub>, dan sisa akhir. Pastikan beban stabil sebelum mencatat angka lalu cocokkan terhadap batas kerja.</p>
+  <p>1. Pastikan sertifikat mencantumkan kelas G, standar ISO 21940-11:2016, massa rotor, RPM layanan, <em>U</em><sub>per</sub>, dan sisa akhir. 2. Verifikasi sisa ketidakseimbangan (U_res) terhadap batas U_per ISO 21940-11:2016 sesuai kelas mutu G pada E. Pengecekan sertifikat laporan balancing pihak ketiga.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Sisa akhir yang dilaporkan wajib berada di bawah <em>U</em><sub>per</sub> dan dicatat menggunakan konvensi half-key bila poros berpasak. <em>Latihan:</em> Sebutkan tiga data wajib yang membuat sertifikat balancing dari bengkel dinyatakan tidak sah bila hilang.</p>
   <h4>Batas cakupan</h4>
@@ -926,7 +926,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Atribut pencatatan Persiapan sensor vibrasi, tachometer optik, dan keselamatan meliputi tanggal, lokasi fisik, dan status kondisi aktual.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kriteria: Pasang pita reflektif di poros bersih dan akselerometer di arah radial paling kaku; kunci area uji. Gunakan nilai pembanding yang setara agar keputusan tetap objektif.</p>
+  <p>1. Kriteria: Pasang pita reflektif di poros bersih dan akselerometer di arah radial paling kaku; kunci area uji. 2. Rekam angka pembacaan pada empat kuadran (0°, 90°, 180°, 270°) guna memastikan deviasi geometri A. Persiapan sensor vibrasi, tachometer optik, dan keselamatan terdokumentasi.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Pengukuran awal (initial run) mencatat amplitudo dan sudut fase puncak getaran tepat pada 1x RPM. <em>Latihan:</em> Sebutkan bahaya utama jika pita reflektif atau pemberat uji terlepas saat mesin diputar penuh.</p>
   <h4>Batas cakupan</h4>
@@ -947,7 +947,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Penamaan komponen Penentuan berat uji (trial weight) yang aman selaras dengan hierarki kode aset pada sistem kerja.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Parameter: Target praktis: menghasilkan perubahan amplitudo &ge;20%–30% atau pergeseran fase &ge;20&deg;. Kumpulkan data lapangan seragam lalu evaluasi selisih terhadap kondisi normal.</p>
+  <p>1. Parameter: Target praktis: menghasilkan perubahan amplitudo &ge;20%–30% atau pergeseran fase &ge;20&deg;. 2. Dokumentasikan hasil ukur as-found, koreksi yang diterapkan, dan verifikasi pasca-operasi untuk menutup pekerjaan B. Penentuan berat uji (trial weight) yang aman.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Massa uji terlalu kecil tenggelam dalam derau getaran; massa terlalu besar membahayakan bantalan saat uji. <em>Latihan:</em> Apa risiko bila teknisi menempelkan massa uji sepuluh kali lebih besar dari anjuran?</p>
   <h4>Batas cakupan</h4>
@@ -968,7 +968,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Format identitas Pengukuran fase dan vektor efek beban uji dijaga seragam lintas regu shift agar mudah dicari.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kriteria: Hitung vektor pengaruh dari selisih amplitudo-fase awal (<em>V</em><sub>0</sub>) dan saat uji (<em>V</em><sub>1</sub>). Gunakan nilai pembanding yang setara agar keputusan tetap objektif.</p>
+  <p>1. Kriteria: Hitung vektor pengaruh dari selisih amplitudo-fase awal (<em>V</em><sub>0</sub>) dan saat uji (<em>V</em><sub>1</sub>). 2. Dokumentasikan hasil ukur as-found, koreksi yang diterapkan, dan verifikasi pasca-operasi untuk menutup pekerjaan C. Pengukuran fase dan vektor efek beban uji.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Alat balancer portabel menghitung secara otomatis besar massa koreksi serta sudut pemasangan tepat relatif terhadap pita reflektif. <em>Latihan:</em> Mengapa konsistensi arah sudut (searah atau berlawanan putaran poros) mutlak dijaga saat memasang massa akhir?</p>
   <h4>Batas cakupan</h4>
@@ -989,7 +989,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Singkatan pada Pemasangan permanen massa koreksi dan penghilangan beban uji merujuk daftar istilah umum pemeliharaan prediktif industri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Parameter: Lepas trial weight (kecuali diperhitungkan tetap), las atau baut massa koreksi kuat di jari-jari terukur. Kumpulkan data lapangan seragam lalu evaluasi selisih terhadap kondisi normal.</p>
+  <p>1. Parameter: Lepas trial weight (kecuali diperhitungkan tetap), las atau baut massa koreksi kuat di jari-jari terukur. 2. Kencangkan baut sesuai pola silang bertorsi terkontrol lalu periksa ulang pembacaan dial/laser pada langkah D. Pemasangan permanen massa koreksi dan penghilangan beban uji.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Jika massa koreksi perlu dibagi ke dua lubang baut atau dua sudu, lakukan dekomposisi vektor sudut secara akurat. <em>Latihan:</em> Apa yang terjadi bila teknisi lupa melepas trial weight sebelum menyalakan mesin untuk verifikasi akhir?</p>
   <h4>Batas cakupan</h4>
@@ -1010,7 +1010,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Istilah Run verifikasi (trim run) dan pencatatan kriteria lulus mengikuti penamaan baku di unit perawatan pabrik tanpa satuan tambahan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kriteria: Ukur kembali getaran 1x RPM; pastikan masuk zona aman operasi dan jauh di bawah batas awal. Gunakan nilai pembanding yang setara agar keputusan tetap objektif.</p>
+  <p>1. Kriteria: Ukur kembali getaran 1x RPM; pastikan masuk zona aman operasi dan jauh di bawah batas awal. 2. Dokumentasikan hasil ukur as-found, koreksi yang diterapkan, dan verifikasi pasca-operasi untuk menutup pekerjaan E. Run verifikasi (trim run) dan pencatatan kriteria lulus.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Apabila getaran turun dari 8,5 mm/s menjadi 1,1 mm/s, pekerjaan balancing dinyatakan selesai dan didokumentasikan. <em>Latihan:</em> Kapan diperlukan trim run tambahan setelah pemasangan bobot koreksi pertama?</p>
   <h4>Batas cakupan</h4>
@@ -1036,7 +1036,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Format identitas Identifikasi gejala dominan ketidakseimbangan kopel dijaga seragam lintas regu shift agar mudah dicari.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Dasar hitung: Fase kedua ujung bantalan berbeda mendekati 180&deg; pada arah pengukuran horizontal atau vertikal. Dokumentasikan nilai masukan, hasil antara, dan status akhir.</p>
+  <p>1. Fase kedua ujung bantalan berbeda mendekati 180&deg; pada arah pengukuran horizontal atau vertikal. 2. Evaluasi penurunan beban radial/aksial pasca-koreksi terhadap proyeksi perpanjangan umur komponen pada A. Identifikasi gejala dominan ketidakseimbangan kopel.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Pada rotor kipas ganda atau drum panjang, koreksi satu bidang sering memperbaiki satu sisi namun memperburuk sisi lain. <em>Latihan:</em> Bagaimana perbedaan fase antara bantalan kiri dan kanan membantu memilih metode 1 bidang vs 2 bidang?</p>
   <h4>Batas cakupan</h4>
@@ -1057,7 +1057,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Singkatan pada Prosedur empat run: awal, uji bidang 1, uji bidang 2, dan koreksi merujuk daftar istilah umum pemeliharaan prediktif industri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Acuan: Lakukan trial run terpisah pada bidang 1 dan bidang 2 guna membentuk matriks pengaruh silang 2&times;2. Susun substitusi nilai dalam satuan SI dan periksa kewajaran fisik hasilnya.</p>
+  <p>1. Lakukan trial run terpisah pada bidang 1 dan bidang 2 guna membentuk matriks pengaruh silang 2&times;2. 2. Dokumentasikan hasil ukur as-found, koreksi yang diterapkan, dan verifikasi pasca-operasi untuk menutup pekerjaan B. Prosedur empat run: awal, uji bidang 1, uji bidang 2, dan koreksi.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Pengukuran pengaruh silang mengompensasi dampak bobot di satu sisi terhadap getaran bantalan sisi berlawanan. <em>Latihan:</em> Mengapa penting hanya memasang satu beban uji pada satu bidang setiap kali percobaan?</p>
   <h4>Batas cakupan</h4>
@@ -1078,7 +1078,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Istilah Menangani pemisahan sudut (weight splitting) mengikuti penamaan baku di unit perawatan pabrik tanpa satuan tambahan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Dasar hitung: Bila sudut target jatuh di ruang kosong antar sudu, pecah vektor menjadi dua komponen pada sudu terdekat. Dokumentasikan nilai masukan, hasil antara, dan status akhir.</p>
+  <p>1. Bila sudut target jatuh di ruang kosong antar sudu, pecah vektor menjadi dua komponen pada sudu terdekat. 2. Verifikasi sisa ketidakseimbangan (U_res) terhadap batas U_per ISO 21940-11:2016 sesuai kelas mutu G pada C. Menangani pemisahan sudut (weight splitting).</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Perhitungan dekomposisi vektor menjaga resultan gaya koreksi tetap identik dengan nilai rancangan. <em>Latihan:</em> Jelaskan secara singkat mengapa jumlah aljabar kedua beban terpisah lebih besar daripada satu beban tunggal.</p>
   <h4>Batas cakupan</h4>
@@ -1099,7 +1099,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Atribut pencatatan Diagnosa mengapa hasil balancing tidak turun meliputi tanggal, lokasi fisik, dan status kondisi aktual.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Acuan: Periksa kembali: baut fondasi kendur, poros bengkok, misalignment, resonansi struktur, atau pergeseran beban fluida. Susun substitusi nilai dalam satuan SI dan periksa kewajaran fisik hasilnya.</p>
+  <p>1. Periksa kembali: baut fondasi kendur, poros bengkok, misalignment, resonansi struktur, atau pergeseran beban fluida. 2. Kencangkan baut sesuai pola silang bertorsi terkontrol lalu periksa ulang pembacaan dial/laser pada langkah D. Diagnosa mengapa hasil balancing tidak turun.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Jika setiap putaran mesin menghasilkan fase yang selalu berubah liar, kemungkinan besar terjadi kelonggaran mekanik. <em>Latihan:</em> Sebutkan tiga ciri yang menandakan getaran 1x RPM berasal dari resonansi struktur, bukan unbalance murni.</p>
   <h4>Batas cakupan</h4>
@@ -1120,7 +1120,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Penamaan komponen Dokumentasi peta bobot terpasang pada rotor selaras dengan hierarki kode aset pada sistem kerja.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Dasar hitung: Buat sketsa lingkaran sederhana mencatat posisi sudut, massa (g), dan jari-jari (mm) seluruh pemberat. Dokumentasikan nilai masukan, hasil antara, dan status akhir.</p>
+  <p>1. Buat sketsa lingkaran sederhana mencatat posisi sudut, massa (g), dan jari-jari (mm) seluruh pemberat. 2. Verifikasi sisa ketidakseimbangan (U_res) terhadap batas U_per ISO 21940-11:2016 sesuai kelas mutu G pada E. Dokumentasi peta bobot terpasang pada rotor.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Peta bobot mencegah kebingungan tim perawatan pada saat overhaul dan pembersihan rutin tahun depan. <em>Latihan:</em> Sebutkan tiga manfaat mencatat lokasi pengelasan pemberat secara rapi di CMMS.</p>
   <h4>Batas cakupan</h4>
@@ -1146,7 +1146,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Istilah Pemeriksaan kerataan alas mesin (flatness) mengikuti penamaan baku di unit perawatan pabrik tanpa satuan tambahan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tolok ukur: Ukur ketinggian titik grid permukaan baseplate menggunakan laser level atau straightedge presisi. Uji ulang bila ditemukan deviasi besar sebelum menerbitkan rekomendasi.</p>
+  <p>1. Tolok ukur: Ukur ketinggian titik grid permukaan baseplate menggunakan laser level atau straightedge presisi. 2. Kencangkan baut sesuai pola silang bertorsi terkontrol lalu periksa ulang pembacaan dial/laser pada langkah A. Pemeriksaan kerataan alas mesin (flatness).</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Alas pompa yang melengkung 0,5 mm mengharuskan pemesinan atau grouting ulang sebelum motor baru dipasang. <em>Latihan:</em> Mengapa kerataan baseplate diperiksa di awal instalasi pabrik baru?</p>
   <h4>Batas cakupan</h4>
@@ -1167,7 +1167,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>TIR = Total Indicator Reading pada dial indicator (mm).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kunci: Gunakan dial indicator membaca TIR (Total Indicator Reading) saat poros diputar 360&deg; penuh. Pastikan beban stabil sebelum mencatat angka lalu cocokkan terhadap batas kerja.</p>
+  <p>1. Gunakan dial indicator membaca TIR (Total Indicator Reading) saat poros diputar 360&deg; penuh. 2. Evaluasi penurunan beban radial/aksial pasca-koreksi terhadap proyeksi perpanjangan umur komponen pada B. Pemeriksaan kebulatan dan runout bantalan serta poros.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> TIR besar pada leher kopling dapat mengacaukan bacaan laser maupun memicu getaran 1x RPM palsu. <em>Latihan:</em> Tentukan arti selisih antara pembacaan tertinggi +0,04 mm dan terendah &minus;0,02 mm pada dial indicator.</p>
   <h4>Batas cakupan</h4>
@@ -1188,7 +1188,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Penamaan komponen Penyelarasan puli dan sabuk (belt sheave alignment) selaras dengan hierarki kode aset pada sistem kerja.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tolok ukur: Luruskan bidang wajah kedua puli agar sabuk masuk lurus tanpa menyamping ke tepi alur. Uji ulang bila ditemukan deviasi besar sebelum menerbitkan rekomendasi.</p>
+  <p>1. Tolok ukur: Luruskan bidang wajah kedua puli agar sabuk masuk lurus tanpa menyamping ke tepi alur. 2. Bandingkan nilai offset dan angularity akhir terhadap tabel toleransi ASA/ANSI S2.75-2017/Part 1 (R2025) untuk C. Penyelarasan puli dan sabuk (belt sheave alignment).</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Ketidaksejajaran puli menyebabkan aus dini sisi sabuk, panas berlebih, dan peningkatan beban radial bantalan. <em>Latihan:</em> Sebutkan dua alat praktis untuk memastikan kesejajaran kedua puli penggerak sabuk-V.</p>
   <h4>Batas cakupan</h4>
@@ -1209,7 +1209,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Format identitas Kesejajaran rel dan dudukan linear sederhana dijaga seragam lintas regu shift agar mudah dicari.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kunci: Pastikan dua rel paralel berjarak sama sepanjang lintasan guna mencegah macet mekanis. Pastikan beban stabil sebelum mencatat angka lalu cocokkan terhadap batas kerja.</p>
+  <p>1. Pastikan dua rel paralel berjarak sama sepanjang lintasan guna mencegah macet mekanis. 2. Dokumentasikan hasil ukur as-found, koreksi yang diterapkan, dan verifikasi pasca-operasi untuk menutup pekerjaan D. Kesejajaran rel dan dudukan linear sederhana.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Penyempitan jarak rel beberapa milimeter cukup untuk membuat roda pemandu aus tidak merata. <em>Latihan:</em> Mengapa pemeriksaan kelurusan saat pemasangan baru jauh lebih murah dibanding perbaikan pasca-operasi?</p>
   <h4>Batas cakupan</h4>
@@ -1230,7 +1230,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Singkatan pada Batas kewenangan ke layanan metrologi presisi merujuk daftar istilah umum pemeliharaan prediktif industri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tolok ukur: Untuk mesin turbin besar atau kesalahan geometris struktural, libatkan tim metrologi khusus. Uji ulang bila ditemukan deviasi besar sebelum menerbitkan rekomendasi.</p>
+  <p>1. Tolok ukur: Untuk mesin turbin besar atau kesalahan geometris struktural, libatkan tim metrologi khusus. 2. Rekam angka pembacaan pada empat kuadran (0°, 90°, 180°, 270°) guna memastikan deviasi geometri E. Batas kewenangan ke layanan metrologi presisi terdokumentasi.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Buku 38 membatasi pembahasan pada inspeksi praktis bengkel dan lini produksi umum. <em>Latihan:</em> Kapan suatu penyimpangan kerataan baseplate memerlukan bantuan jasa mesin portable di lokasi?</p>
   <h4>Batas cakupan</h4>
@@ -1256,7 +1256,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Penamaan komponen Anatomi laporan akhir laser shaft alignment selaras dengan hierarki kode aset pada sistem kerja.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Parameter: Isi wajib: data mesin, K3, soft foot awal/akhir, as-found, target termal, as-left, toleransi AL, dan tanda tangan. Kumpulkan data lapangan seragam lalu evaluasi selisih terhadap kondisi normal.</p>
+  <p>1. Parameter: Isi wajib: data mesin, K3, soft foot awal/akhir, as-found, target termal, as-left, toleransi AL, dan tanda tangan. 2. Kencangkan baut sesuai pola silang bertorsi terkontrol lalu periksa ulang pembacaan dial/laser pada langkah A. Anatomi laporan akhir laser shaft alignment.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Satu halaman laporan rapi membuktikan mesin telah diserahkan dalam kondisi presisi siap produksi. <em>Latihan:</em> Sebutkan empat bagian penting yang selalu dicari pengawas mutu pada laporan alignment.</p>
   <h4>Batas cakupan</h4>
@@ -1277,7 +1277,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Format identitas Integrasi laporan alignment &amp; balancing dengan uji getaran dijaga seragam lintas regu shift agar mudah dicari.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kriteria: Lakukan pengukuran vibrasi verifikasi sesaat setelah mesin beroperasi stabil untuk memastikan hasil nyata. Gunakan nilai pembanding yang setara agar keputusan tetap objektif.</p>
+  <p>1. Kriteria: Lakukan pengukuran vibrasi verifikasi sesaat setelah mesin beroperasi stabil untuk memastikan hasil nyata. 2. Bandingkan nilai offset dan angularity akhir terhadap tabel toleransi ASA/ANSI S2.75-2017/Part 1 (R2025) untuk B. Integrasi laporan alignment &amp; balancing dengan uji getaran.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Penurunan getaran aksial dan radial sesudah alignment mengonfirmasi bahwa akar masalah telah terhapus. <em>Latihan:</em> Mengapa kombinasi data as-left laser dan data vibrasi pasca-start jauh lebih meyakinkan?</p>
   <h4>Batas cakupan</h4>
@@ -1298,7 +1298,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>MTBF = rata-rata selang waktu antar kegagalan (jam atau bulan).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Parameter: Catat perpanjangan MTBF bantalan dan penurunan arus operasi setelah kampanye precision maintenance. Kumpulkan data lapangan seragam lalu evaluasi selisih terhadap kondisi normal.</p>
+  <p>1. Parameter: Catat perpanjangan MTBF bantalan dan penurunan arus operasi setelah kampanye precision maintenance. 2. Evaluasi penurunan beban radial/aksial pasca-koreksi terhadap proyeksi perpanjangan umur komponen pada C. Menghitung penghematan umur pakai dan penurunan energi.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Bukti angka perpanjangan umur bantalan dari 8 bulan ke 28 bulan memvalidasi nilai investasi alat laser dan balancer. <em>Latihan:</em> Sebutkan dua indikator keandalan yang membaik secara langsung sesudah program precision maintenance berjalan.</p>
   <h4>Batas cakupan</h4>
@@ -1319,7 +1319,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Istilah Arsip digital berstruktur dan ketertelusuran aset mengikuti penamaan baku di unit perawatan pabrik tanpa satuan tambahan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kriteria: Simpan seluruh PDF laporan alignment dan balancing berdasarkan ID aset CMMS dan tahun pekerjaan. Gunakan nilai pembanding yang setara agar keputusan tetap objektif.</p>
+  <p>1. Kriteria: Simpan seluruh PDF laporan alignment dan balancing berdasarkan ID aset CMMS dan tahun pekerjaan. 2. Bandingkan nilai offset dan angularity akhir terhadap tabel toleransi ASA/ANSI S2.75-2017/Part 1 (R2025) untuk D. Arsip digital berstruktur dan ketertelusuran aset.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Saat kerusakan terulang, arsip historis memperlihatkan apakah masalah berasal dari penurunan fondasi atau pipe strain. <em>Latihan:</em> Susun pola penamaan file standar untuk menyimpan laporan laser alignment pompa utama.</p>
   <h4>Batas cakupan</h4>
@@ -1340,7 +1340,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Atribut pencatatan Daftar periksa serah terima mekanik ke operasi meliputi tanggal, lokasi fisik, dan status kondisi aktual.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Parameter: Pastikan pelindung kopling terpasang kembali, baut torsi ditandai cat saksi, dan area bersih dari alat. Kumpulkan data lapangan seragam lalu evaluasi selisih terhadap kondisi normal.</p>
+  <p>1. Parameter: Pastikan pelindung kopling terpasang kembali, baut torsi ditandai cat saksi, dan area bersih dari alat. 2. Kencangkan baut sesuai pola silang bertorsi terkontrol lalu periksa ulang pembacaan dial/laser pada langkah E. Daftar periksa serah terima mekanik ke operasi.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Penandaan garis cat saksi (torque stripe) pada baut kaki memudahkan inspeksi visual harian operator. <em>Latihan:</em> Sebutkan dua kelalaian serah terima yang paling berbahaya setelah pekerjaan alignment selesai.</p>
   <h4>Batas cakupan</h4>
@@ -1366,7 +1366,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Singkatan pada Memasukkan batas toleransi resmi ke instruksi kerja CMMS merujuk daftar istilah umum pemeliharaan prediktif industri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Acuan: Setiap WO penggantian motor/pompa wajib menyertakan kolom isian soft foot, offset, sudut, dan kelas AL. Susun substitusi nilai dalam satuan SI dan periksa kewajaran fisik hasilnya.</p>
+  <p>1. Setiap WO penggantian motor/pompa wajib menyertakan kolom isian soft foot, offset, sudut, dan kelas AL. 2. Kencangkan baut sesuai pola silang bertorsi terkontrol lalu periksa ulang pembacaan dial/laser pada langkah A. Memasukkan batas toleransi resmi ke instruksi kerja CMMS.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Teknisi tidak dapat menutup tiket di CMMS sebelum mengisi angka hasil as-left yang masuk toleransi. <em>Latihan:</em> Mengapa mewajibkan lampiran laporan pada tiket CMMS lebih efektif daripada sekadar imbauan lisan?</p>
   <h4>Batas cakupan</h4>
@@ -1387,7 +1387,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Istilah Melacak ulang kegagalan berulang (bad actors) berbasis data mengikuti penamaan baku di unit perawatan pabrik tanpa satuan tambahan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Dasar hitung: Tandai aset yang memerlukan penggantian bantalan atau seal lebih dari dua kali setahun. Dokumentasikan nilai masukan, hasil antara, dan status akhir.</p>
+  <p>1. Tandai aset yang memerlukan penggantian bantalan atau seal lebih dari dua kali setahun. 2. Evaluasi penurunan beban radial/aksial pasca-koreksi terhadap proyeksi perpanjangan umur komponen pada B. Melacak ulang kegagalan berulang (bad actors) berbasis data.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Analisis riwayat CMMS mengungkap apakah 'bad actor' tersebut selalu dilewati tahap pemeriksaan soft foot atau pipe strain. <em>Latihan:</em> Sebutkan dua data yang perlu dibandingkan ketika menyelidiki pompa yang sering mengalami kebocoran seal.</p>
   <h4>Batas cakupan</h4>
@@ -1408,7 +1408,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Atribut pencatatan Penjadwalan pemeliharaan alat laser dan balancer meliputi tanggal, lokasi fisik, dan status kondisi aktual.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Acuan: Masukkan kalibrasi tahunan sensor laser, akselerometer, dan kunci torsi ke jadwal preventif CMMS. Susun substitusi nilai dalam satuan SI dan periksa kewajaran fisik hasilnya.</p>
+  <p>1. Masukkan kalibrasi tahunan sensor laser, akselerometer, dan kunci torsi ke jadwal preventif CMMS. 2. Bandingkan nilai offset dan angularity akhir terhadap tabel toleransi ASA/ANSI S2.75-2017/Part 1 (R2025) untuk C. Penjadwalan pemeliharaan alat laser dan balancer.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Alat ukur yang selalu terkalibrasi menjamin akurasi hasil kerja di setiap jadwal shutdown. <em>Latihan:</em> Apa risiko bila kunci torsi atau sensor laser dipakai terus tanpa kalibrasi berkala?</p>
   <h4>Batas cakupan</h4>
@@ -1429,7 +1429,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Penamaan komponen KPI keberhasilan program precision maintenance selaras dengan hierarki kode aset pada sistem kerja.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Dasar hitung: KPI: % pemasangan baru lulus AL1.2/AL2.2, % sertifikat balancing ISO 21940-11, penurunan repeat failure. Dokumentasikan nilai masukan, hasil antara, dan status akhir.</p>
+  <p>1. KPI: % pemasangan baru lulus AL1.2/AL2.2, % sertifikat balancing ISO 21940-11, penurunan repeat failure. 2. Verifikasi sisa ketidakseimbangan (U_res) terhadap batas U_per ISO 21940-11:2016 sesuai kelas mutu G pada D. KPI keberhasilan program precision maintenance.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Target &ge;95% pekerjaan motor kritis dilengkapi laporan as-left meningkatkan umur komponen pabrik secara bertahap. <em>Latihan:</em> Hitung tingkat kepatuhan jika 38 dari 40 pekerjaan overhaul melampirkan laporan alignment lengkap.</p>
   <h4>Batas cakupan</h4>
@@ -1450,7 +1450,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Format identitas Pengawasan mutu pekerjaan kontraktor overhaul dijaga seragam lintas regu shift agar mudah dicari.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Acuan: Cantumkan syarat toleransi AL dan kelas G langsung di dalam dokumen kontrak pengadaan jasa. Susun substitusi nilai dalam satuan SI dan periksa kewajaran fisik hasilnya.</p>
+  <p>1. Cantumkan syarat toleransi AL dan kelas G langsung di dalam dokumen kontrak pengadaan jasa. 2. Dokumentasikan hasil ukur as-found, koreksi yang diterapkan, dan verifikasi pasca-operasi untuk menutup pekerjaan E. Pengawasan mutu pekerjaan kontraktor overhaul.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Standar yang tertulis di awal kontrak memastikan pabrik memiliki hak menolak serah terima bila hasil melampaui batas. <em>Latihan:</em> Sebutkan dua klausul teknis presisi yang wajib tertulis pada spesifikasi tender overhaul pompa besar.</p>
   <h4>Batas cakupan</h4>
@@ -1476,7 +1476,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Atribut pencatatan Perhitungan biaya kegagalan akibat misalignment dan unbalance meliputi tanggal, lokasi fisik, dan status kondisi aktual.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kunci: Gabungkan harga bantalan/seal, upah bongkar, dan kerugian produksi jam henti pabrik. Pastikan beban stabil sebelum mencatat angka lalu cocokkan terhadap batas kerja.</p>
+  <p>1. Gabungkan harga bantalan/seal, upah bongkar, dan kerugian produksi jam henti pabrik. 2. Bandingkan nilai offset dan angularity akhir terhadap tabel toleransi ASA/ANSI S2.75-2017/Part 1 (R2025) untuk A. Perhitungan biaya kegagalan akibat misalignment dan unbalance.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Satu kali kegagalan dini pompa utama akibat misalignment bisa melebihi harga satu paket alat laser alignment. <em>Latihan:</em> Bandingkan biaya dua jam tambahan penyelarasan presisi dengan biaya satu kali penggantian seal darurat.</p>
   <h4>Batas cakupan</h4>
@@ -1497,7 +1497,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>ROI = Return on Investment (%).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tolok ukur: ROI = [(Penghematan suku cadang + energi + henti dicegah &minus; Biaya program) / Biaya program] &times; 100%. Uji ulang bila ditemukan deviasi besar sebelum menerbitkan rekomendasi.</p>
+  <p>1. Tolok ukur: ROI = [(Penghematan suku cadang + energi + henti dicegah &minus; Biaya program) / Biaya program] &times; 100%. 2. Bandingkan nilai offset dan angularity akhir terhadap tabel toleransi ASA/ANSI S2.75-2017/Part 1 (R2025) untuk B. Menghitung pengembalian investasi (ROI) alat laser dan balancer.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Investasi paket laser dan pelatihan Rp220.000.000 yang mencegah 3 kali henti lini senilai Rp660.000.000 memberi ROI 200,0%. <em>Latihan:</em> Hitung ROI dan masa balik modal bila biaya tahunan program Rp150.000.000 dan penghematan tervalidasi Rp375.000.000.</p>
   <h4>Batas cakupan</h4>
@@ -1518,7 +1518,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Format identitas Dampak kumulatif efisiensi energi seluruh motor pabrik dijaga seragam lintas regu shift agar mudah dicari.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kunci: Pengurangan gesekan kopling dan beban bantalan memangkas rugi daya mekanik secara kontinu. Pastikan beban stabil sebelum mencatat angka lalu cocokkan terhadap batas kerja.</p>
+  <p>1. Pengurangan gesekan kopling dan beban bantalan memangkas rugi daya mekanik secara kontinu. 2. Bandingkan nilai offset dan angularity akhir terhadap tabel toleransi ASA/ANSI S2.75-2017/Part 1 (R2025) untuk C. Dampak kumulatif efisiensi energi seluruh motor pabrik.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Pada pabrik besar dengan ratusan motor, penurunan kecil beban mekanik terakumulasi menjadi penghematan listrik tahunan bermakna. <em>Latihan:</em> Mengapa penghematan energi dari precision maintenance bersifat permanen sepanjang umur operasi aset?</p>
   <h4>Batas cakupan</h4>
@@ -1539,7 +1539,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Singkatan pada Pemilihan investasi: alat internal vs jasa spesialis merujuk daftar istilah umum pemeliharaan prediktif industri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tolok ukur: Laser alignment dan kunci torsi wajib dimiliki internal untuk pekerjaan rutin; balancing besar dapat dikontrakkan. Uji ulang bila ditemukan deviasi besar sebelum menerbitkan rekomendasi.</p>
+  <p>1. Tolok ukur: Laser alignment dan kunci torsi wajib dimiliki internal untuk pekerjaan rutin; balancing besar dapat dikontrakkan. 2. Bandingkan nilai offset dan angularity akhir terhadap tabel toleransi ASA/ANSI S2.75-2017/Part 1 (R2025) untuk D. Pemilihan investasi: alat internal vs jasa spesialis.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Pembagian cerdas ini memaksimalkan kesiapan pabrik sekaligus menjaga efisiensi modal. <em>Latihan:</em> Tentukan strategi paling efisien bagi pabrik kecil yang hanya melakukan field balancing satu kali setahun.</p>
   <h4>Batas cakupan</h4>
@@ -1560,7 +1560,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>MTBF = rata-rata selang waktu antar kegagalan (jam atau bulan).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kunci: Sajikan grafik perpanjangan MTBF, penurunan jumlah penggantian seal/bantalan, dan rasio kepatuhan as-left. Pastikan beban stabil sebelum mencatat angka lalu cocokkan terhadap batas kerja.</p>
+  <p>1. Sajikan grafik perpanjangan MTBF, penurunan jumlah penggantian seal/bantalan, dan rasio kepatuhan as-left. 2. Evaluasi penurunan beban radial/aksial pasca-koreksi terhadap proyeksi perpanjangan umur komponen pada E. Pelaporan dampak program ke pimpinan pabrik.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Data nyata dari CMMS membuat nilai pencegahan terlihat konkret bagi pengambil keputusan. <em>Latihan:</em> Mengapa mencatat jumlah kasus bad actor yang berhasil disembuhkan penting bagi keberlanjutan program?</p>
   <h4>Batas cakupan</h4>
@@ -1586,7 +1586,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Format identitas Struktur SOP laser alignment dan field balancing pabrik dijaga seragam lintas regu shift agar mudah dicari.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kriteria: Cantumkan LOTO, inspeksi dasar, soft foot, batas pipe strain 50 &mu;m, toleransi AL/G, dan verifikasi. Gunakan nilai pembanding yang setara agar keputusan tetap objektif.</p>
+  <p>1. Kriteria: Cantumkan LOTO, inspeksi dasar, soft foot, batas pipe strain 50 &mu;m, toleransi AL/G, dan verifikasi. 2. Kencangkan baut sesuai pola silang bertorsi terkontrol lalu periksa ulang pembacaan dial/laser pada langkah A. Struktur SOP laser alignment dan field balancing pabrik.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> SOP baku menghindarkan perbedaan kebiasaan kerja antar regu pemeliharaan. <em>Latihan:</em> Sebutkan tiga elemen pemeriksaan awal yang wajib berada di halaman pertama SOP alignment.</p>
   <h4>Batas cakupan</h4>
@@ -1607,7 +1607,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Singkatan pada Pelatihan langsung dan uji keterampilan mekanik merujuk daftar istilah umum pemeliharaan prediktif industri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Parameter: Latih seluruh teknisi mekanik pada unit simulasi (training rig) sebelum menangani mesin produksi kritis. Kumpulkan data lapangan seragam lalu evaluasi selisih terhadap kondisi normal.</p>
+  <p>1. Parameter: Latih seluruh teknisi mekanik pada unit simulasi (training rig) sebelum menangani mesin produksi kritis. 2. Dokumentasikan hasil ukur as-found, koreksi yang diterapkan, dan verifikasi pasca-operasi untuk menutup pekerjaan B. Pelatihan langsung dan uji keterampilan mekanik.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Latihan di rig memastikan teknisi mahir menangani soft foot dan koreksi shim di bawah pengawasan. <em>Latihan:</em> Mengapa pengujian praktik langsung lebih efektif dibanding sekadar membaca buku panduan alat?</p>
   <h4>Batas cakupan</h4>
@@ -1628,7 +1628,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Istilah Perawatan, penyimpanan, dan kalibrasi instrumen presisi mengikuti penamaan baku di unit perawatan pabrik tanpa satuan tambahan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kriteria: Simpan unit laser dan akselerometer di koper tahan benturan, jaga kebersihan lensa, kalibrasi sesuai jadwal. Gunakan nilai pembanding yang setara agar keputusan tetap objektif.</p>
+  <p>1. Kriteria: Simpan unit laser dan akselerometer di koper tahan benturan, jaga kebersihan lensa, kalibrasi sesuai jadwal. 2. Bandingkan nilai offset dan angularity akhir terhadap tabel toleransi ASA/ANSI S2.75-2017/Part 1 (R2025) untuk C. Perawatan, penyimpanan, dan kalibrasi instrumen presisi.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Debu oli pada kaca pemancar laser dapat menurunkan akurasi pembacaan tanpa disadari. <em>Latihan:</em> Sebutkan dua langkah pemeriksaan cepat sebelum membawa koper laser keluar gudang alat.</p>
   <h4>Batas cakupan</h4>
@@ -1649,7 +1649,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Atribut pencatatan Audit acak laporan serah terima dan verifikasi lapangan meliputi tanggal, lokasi fisik, dan status kondisi aktual.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Parameter: Tinjau sampel laporan: cek apakah soft foot awal-akhir terisi, nilai AL sesuai RPM, dan foto lengkap. Kumpulkan data lapangan seragam lalu evaluasi selisih terhadap kondisi normal.</p>
+  <p>1. Parameter: Tinjau sampel laporan: cek apakah soft foot awal-akhir terisi, nilai AL sesuai RPM, dan foto lengkap. 2. Kencangkan baut sesuai pola silang bertorsi terkontrol lalu periksa ulang pembacaan dial/laser pada langkah D. Audit acak laporan serah terima dan verifikasi lapangan.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Audit berkala mencegah kebiasaan menutup tiket dengan angka rekayasa tanpa pengukuran aktual. <em>Latihan:</em> Susun empat pertanyaan audit cepat untuk memeriksa mutu satu laporan laser alignment.</p>
   <h4>Batas cakupan</h4>
@@ -1670,7 +1670,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Penamaan komponen Manajemen perubahan (MOC) pada modifikasi pompa atau pipa selaras dengan hierarki kode aset pada sistem kerja.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kriteria: Setiap perubahan jenis kopling, dudukan motor, atau jalur pipa memicu evaluasi ulang pipe strain dan alignment. Gunakan nilai pembanding yang setara agar keputusan tetap objektif.</p>
+  <p>1. Kriteria: Setiap perubahan jenis kopling, dudukan motor, atau jalur pipa memicu evaluasi ulang pipe strain dan alignment. 2. Bandingkan nilai offset dan angularity akhir terhadap tabel toleransi ASA/ANSI S2.75-2017/Part 1 (R2025) untuk E. Manajemen perubahan (MOC) pada modifikasi pompa atau pipa.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Prosedur MOC menjaga agar perbaikan proses tidak diam-diam merusak kelurusan mesin. <em>Latihan:</em> Mengapa penggantian pompa ke kapasitas lebih besar mewajibkan pemeriksaan ulang kerataan baseplate?</p>
   <h4>Batas cakupan</h4>
@@ -1696,7 +1696,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Istilah Simulasi perubahan ketebalan shim kaki depan dan belakang mengikuti penamaan baku di unit perawatan pabrik tanpa satuan tambahan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Dasar hitung: <em>&Delta;h</em> = (jarak kaki / 100) &times; kemiringan sudut [mm], dengan jarak kaki dalam mm dan kemiringan sudut dalam mm/100 mm. Dokumentasikan nilai masukan, hasil antara, dan status akhir.</p>
+  <p>1. <em>&Delta;h</em> = (jarak kaki / 100) &times; kemiringan sudut [mm], dengan jarak kaki dalam mm dan kemiringan sudut dalam mm/100 mm. 2. Kencangkan baut sesuai pola silang bertorsi terkontrol lalu periksa ulang pembacaan dial/laser pada langkah A. Simulasi perubahan ketebalan shim kaki depan dan belakang.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Jika sudut vertikal adalah +0,10 mm/100 mm dan jarak kaki belakang dari kopling 600 mm, koreksi angkatnya mendekati 0,60 mm. <em>Latihan:</em> Hitung koreksi shim kaki belakang bila jarak kaki depan 200 mm, kaki belakang 550 mm, dan kemiringan 0,08 mm/100 mm.</p>
   <h4>Batas cakupan</h4>
@@ -1717,7 +1717,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>&Delta;<em>L</em> = pemuaian termal linier (mm).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Acuan: Hitung selisih pemuaian <em>&Delta;L</em><sub>selisih</sub> = <em>&Delta;L</em><sub>pompa</sub> &minus; <em>&Delta;L</em><sub>motor</sub>. Susun substitusi nilai dalam satuan SI dan periksa kewajaran fisik hasilnya.</p>
+  <p>1. Hitung selisih pemuaian <em>&Delta;L</em><sub>selisih</sub> = <em>&Delta;L</em><sub>pompa</sub> &minus; <em>&Delta;L</em><sub>motor</sub>. 2. Terapkan offset kompensasi pertumbuhan termal berdasarkan suhu kerja aktual mesin dalam prosedur B. Contoh perhitungan thermal growth motor vs pompa.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Jika pompa memuai 0,47 mm dan motor memuai 0,15 mm, target kompensasi dingin pompa terhadap motor adalah 0,32 mm. <em>Latihan:</em> Tentukan nilai target kompensasi dingin bila pompa naik 0,35 mm dan motor naik 0,10 mm.</p>
   <h4>Batas cakupan</h4>
@@ -1738,7 +1738,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Penamaan komponen Evaluasi penerimaan terhadap tabel ASA/ANSI S2.75-2017 selaras dengan hierarki kode aset pada sistem kerja.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Dasar hitung: Bandingkan nilai offset dan sudut aktual terhadap kelas AL1.2, AL2.2, dan AL4.5 pada RPM kerja. Dokumentasikan nilai masukan, hasil antara, dan status akhir.</p>
+  <p>1. Bandingkan nilai offset dan sudut aktual terhadap kelas AL1.2, AL2.2, dan AL4.5 pada RPM kerja. 2. Bandingkan nilai offset dan angularity akhir terhadap tabel toleransi ASA/ANSI S2.75-2017/Part 1 (R2025) untuk C. Evaluasi penerimaan terhadap tabel ASA/ANSI S2.75-2017.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Pekerjaan dianggap lulus bila baik arah vertikal maupun horizontal berada di dalam batas yang dipersyaratkan. <em>Latihan:</em> Mengapa penting memeriksa arah vertikal dan horizontal sekaligus sebelum menyatakan alignment selesai?</p>
   <h4>Batas cakupan</h4>
@@ -1759,7 +1759,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Format identitas Latihan pemecahan masalah bolt-bound horizontal dijaga seragam lintas regu shift agar mudah dicari.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Acuan: Simulasikan pergeseran total dua mesin (menggeser motor sekaligus menggeser pompa bila diizinkan pipa). Susun substitusi nilai dalam satuan SI dan periksa kewajaran fisik hasilnya.</p>
+  <p>1. Simulasikan pergeseran total dua mesin (menggeser motor sekaligus menggeser pompa bila diizinkan pipa). 2. Lepas sementara baut flange untuk mengukur pergeseran poros bebas tegangan pipa sebelum mengunci posisi akhir D. Latihan pemecahan masalah bolt-bound horizontal.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Membagi koreksi antara dua mesin sering menyelesaikan kondisi mentok lubang baut tanpa modifikasi besar. <em>Latihan:</em> Sebutkan dua alasan mengapa pipa pada pompa tetap wajib dicek ulang jika pompa ikut digeser.</p>
   <h4>Batas cakupan</h4>
@@ -1780,7 +1780,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p><em>L</em><sub>10</sub> = umur lelah nominal bantalan (juta putaran atau jam); &Delta;<em>L</em> = pemuaian termal linier (mm); <em>U</em><sub>per</sub> = sisa ketidakseimbangan yang diizinkan (g&middot;mm); <em>F</em> = gaya sentrifugal akibat ketidakseimbangan (N).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Dasar hitung: Rangkum empat rumus inti: umur <em>L</em><sub>10</sub>, pemuaian <em>&Delta;L</em>, gaya <em>F</em> = <em>U&omega;</em><sup>2</sup>, dan <em>U</em><sub>per</sub> ISO 21940-11:2016. Dokumentasikan nilai masukan, hasil antara, dan status akhir.</p>
+  <p>1. Rangkum empat rumus inti: umur <em>L</em><sub>10</sub>, pemuaian <em>&Delta;L</em>, gaya <em>F</em> = <em>U&omega;</em><sup>2</sup>, dan <em>U</em><sub>per</sub> ISO 21940-11:2016. 2. Terapkan offset kompensasi pertumbuhan termal berdasarkan suhu kerja aktual mesin dalam prosedur E. Ringkasan lembar hitung cepat bengkel mekanik.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Lembar satu halaman ini memudahkan mekanik memverifikasi kewajaran angka di lapangan tanpa komputer. <em>Latihan:</em> Salin dan lengkapi satuan SI pada masing-masing dari keempat rumus inti tersebut.</p>
   <h4>Batas cakupan</h4>
@@ -1806,7 +1806,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Penamaan komponen Membangun kerja sama erat antara tim mekanik dan analis PdM selaras dengan hierarki kode aset pada sistem kerja.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tolok ukur: Analis PdM memberi umpan balik vibrasi pasca-alignment agar tim mekanik melihat bukti nyata kerja kerasnya. Uji ulang bila ditemukan deviasi besar sebelum menerbitkan rekomendasi.</p>
+  <p>1. Tolok ukur: Analis PdM memberi umpan balik vibrasi pasca-alignment agar tim mekanik melihat bukti nyata kerja kerasnya. 2. Bandingkan nilai offset dan angularity akhir terhadap tabel toleransi ASA/ANSI S2.75-2017/Part 1 (R2025) untuk A. Membangun kerja sama erat antara tim mekanik dan analis PdM.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Umpan balik positif ketika getaran turun drastis membangun kebanggaan profesional dan disiplin mutu. <em>Latihan:</em> Sebutkan satu contoh cara memperlihatkan dampak langsung alignment terhadap penurunan getaran mesin.</p>
   <h4>Batas cakupan</h4>
@@ -1827,7 +1827,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Format identitas Menghapus kebiasaan 'buru-buru yang mahal' dijaga seragam lintas regu shift agar mudah dicari.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kunci: Tunjukkan data perbandingan waktu henti berulang versus waktu singkat yang dipakai untuk penyelarasan presisi. Pastikan beban stabil sebelum mencatat angka lalu cocokkan terhadap batas kerja.</p>
+  <p>1. Tunjukkan data perbandingan waktu henti berulang versus waktu singkat yang dipakai untuk penyelarasan presisi. 2. Dokumentasikan hasil ukur as-found, koreksi yang diterapkan, dan verifikasi pasca-operasi untuk menutup pekerjaan B. Menghapus kebiasaan 'buru-buru yang mahal'.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Menghemat 1 jam saat pemasangan sering berakhir dengan 24 jam henti darurat beberapa bulan kemudian. <em>Latihan:</em> Berikan satu argumen data sederhana untuk meyakinkan pengawas produksi memberi waktu alignment cukup.</p>
   <h4>Batas cakupan</h4>
@@ -1848,7 +1848,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Singkatan pada Menangani penolakan perubahan kebiasaan kerja merujuk daftar istilah umum pemeliharaan prediktif industri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tolok ukur: Mulai dari satu proyek percontohan (pilot) pada bad actor yang paling menyusahkan seluruh tim. Uji ulang bila ditemukan deviasi besar sebelum menerbitkan rekomendasi.</p>
+  <p>1. Tolok ukur: Mulai dari satu proyek percontohan (pilot) pada bad actor yang paling menyusahkan seluruh tim. 2. Dokumentasikan hasil ukur as-found, koreksi yang diterapkan, dan verifikasi pasca-operasi untuk menutup pekerjaan C. Menangani penolakan perubahan kebiasaan kerja.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Ketika satu pompa rewel akhirnya tenang bertahun-tahun, teknisi lain lebih mudah menerima metode presisi. <em>Latihan:</em> Mengapa proyek percontohan yang sukses lebih efektif daripada mewajibkan ratusan aturan baru sekaligus?</p>
   <h4>Batas cakupan</h4>
@@ -1869,7 +1869,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Istilah Standardisasi komunikasi saat pergantian shift shutdown mengikuti penamaan baku di unit perawatan pabrik tanpa satuan tambahan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kunci: Tinggalkan catatan status laser, tebal shim terpasang, dan langkah tersisa pada papan kerja tertulis. Pastikan beban stabil sebelum mencatat angka lalu cocokkan terhadap batas kerja.</p>
+  <p>1. Tinggalkan catatan status laser, tebal shim terpasang, dan langkah tersisa pada papan kerja tertulis. 2. Kencangkan baut sesuai pola silang bertorsi terkontrol lalu periksa ulang pembacaan dial/laser pada langkah D. Standardisasi komunikasi saat pergantian shift shutdown.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Komunikasi tertulis mencegah regu shift malam mengulang pengukuran dari nol atau melepas shim yang sudah benar. <em>Latihan:</em> Sebutkan tiga catatan kunci yang wajib ditinggalkan di mesin saat pekerjaan alignment berlanjut ke shift berikutnya.</p>
   <h4>Batas cakupan</h4>
@@ -1890,7 +1890,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Atribut pencatatan Merawat keberlanjutan keterampilan jangka panjang meliputi tanggal, lokasi fisik, dan status kondisi aktual.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tolok ukur: Adakan sesi berbagi studi kasus singkat setiap kuartal untuk membahas temuan unik lapangan. Uji ulang bila ditemukan deviasi besar sebelum menerbitkan rekomendasi.</p>
+  <p>1. Tolok ukur: Adakan sesi berbagi studi kasus singkat setiap kuartal untuk membahas temuan unik lapangan. 2. Dokumentasikan hasil ukur as-found, koreksi yang diterapkan, dan verifikasi pasca-operasi untuk menutup pekerjaan E. Merawat keberlanjutan keterampilan jangka panjang.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Pembelajaran berkelanjutan memastikan keterampilan precision maintenance tetap hidup meski personel berganti. <em>Latihan:</em> Susun satu ide topik rapat teknis 20 menit bagi tim mekanik untuk kuartal mendatang.</p>
   <h4>Batas cakupan</h4>
@@ -1916,7 +1916,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Singkatan pada Kasus 1: Pompa air umpan boiler yang sering bocor seal merujuk daftar istilah umum pemeliharaan prediktif industri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Parameter: Gejala awal: seal gagal tiap 4 bulan; temuan: pipe strain 0,22 mm dan soft foot 0,19 mm. Kumpulkan data lapangan seragam lalu evaluasi selisih terhadap kondisi normal.</p>
+  <p>1. Parameter: Gejala awal: seal gagal tiap 4 bulan; temuan: pipe strain 0,22 mm dan soft foot 0,19 mm. 2. Kencangkan baut sesuai pola silang bertorsi terkontrol lalu periksa ulang pembacaan dial/laser pada langkah A. Kasus 1: Pompa air umpan boiler yang sering bocor seal.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Perbaikan tumpuan pipa menekan pipe strain ke 0,03 mm (&le;50 &mu;m), koreksi soft foot ke 0,02 mm, dan cold target alignment berhasil menstabilkan umur seal lebih dari 24 bulan. <em>Latihan:</em> Urutkan kembali langkah perbaikan yang tepat sehingga penyelarasan akhir tidak terdistorsi pipa.</p>
   <h4>Batas cakupan</h4>
@@ -1937,7 +1937,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p><em>U</em><sub>per</sub> = sisa ketidakseimbangan yang diizinkan (g&middot;mm); <em>G</em> = kelas mutu balancing ISO 21940-11:2016 (mm/s).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kriteria: Data: 150 kg, 1.480 RPM, target G6.3 (<em>U</em><sub>per</sub> = 6.097 g&middot;mm); vibrasi awal 9,2 mm/s. Gunakan nilai pembanding yang setara agar keputusan tetap objektif.</p>
+  <p>1. Kriteria: Data: 150 kg, 1.480 RPM, target G6.3 (<em>U</em><sub>per</sub> = 6.097 g&middot;mm); vibrasi awal 9,2 mm/s. 2. Dokumentasikan hasil ukur as-found, koreksi yang diterapkan, dan verifikasi pasca-operasi untuk menutup pekerjaan B. Kasus 2: Kipas sentrifugal industri 110 kW bergetar 1x RPM.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Dengan <em>U</em><sub>per</sub> = (9.549 &times; 6,3 &times; 150) / 1.480 = 6.097,17 g&middot;mm (&approx;6.097 g&middot;mm). Setelah pembersihan kerak sudu dan field balancing satu bidang, getaran turun menjadi 1,3 mm/s dan beban bantalan kembali normal. <em>Latihan:</em> Hitung batas <em>U</em><sub>per</sub> pada jari-jari 300 mm untuk kasus kipas 150 kg pada 1.480 RPM kelas G6.3.</p>
   <h4>Batas cakupan</h4>
@@ -1958,7 +1958,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Atribut pencatatan Kasus 3: Kompresor baru dari bengkel gagal lolos komisioning meliputi tanggal, lokasi fisik, dan status kondisi aktual.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Parameter: Data: laporan alignment bengkel hanya ditulis 'OK'; hasil cek ulang menunjukkan sudut berlebih dan soft foot. Kumpulkan data lapangan seragam lalu evaluasi selisih terhadap kondisi normal.</p>
+  <p>1. Parameter: Data: laporan alignment bengkel hanya ditulis 'OK'; hasil cek ulang menunjukkan sudut berlebih dan soft foot. 2. Kencangkan baut sesuai pola silang bertorsi terkontrol lalu periksa ulang pembacaan dial/laser pada langkah C. Kasus 3: Kompresor baru dari bengkel gagal lolos komisioning.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Pabrik mewajibkan ulang laser alignment sesuai kelas AL1.2 sebelum serah terima, mencegah kerusakan bantalan dini. <em>Latihan:</em> Sebutkan dua klausul yang seharusnya ditambahkan ke syarat pembelian jasa sebelum pekerjaan dimulai.</p>
   <h4>Batas cakupan</h4>
@@ -1979,7 +1979,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Penamaan komponen Peta jalan 90 hari memulai program precision maintenance selaras dengan hierarki kode aset pada sistem kerja.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kriteria: Hari 1–30: audit alat, SOP, daftar bad actor; Hari 31–60: pelatihan &amp; uji praktik; Hari 61–90: integrasi CMMS wajib laporan as-left. Gunakan nilai pembanding yang setara agar keputusan tetap objektif.</p>
+  <p>1. Kriteria: Hari 1–30: audit alat, SOP, daftar bad actor; Hari 31–60: pelatihan &amp; uji praktik; Hari 61–90: integrasi CMMS wajib laporan as-left. 2. Lampirkan hasil ukur as-found dan as-left beserta tanda tangan pemeriksa dan status LOTO dalam dokumen D. Peta jalan 90 hari memulai program precision maintenance.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Fokuskan bulan pertama pada lima aset paling sering gagal agar dampak langsung terasa dan didukung manajemen. <em>Latihan:</em> Tentukan tiga aset pertama di pabrik Anda yang paling layak diprioritaskan pada peta jalan 90 hari.</p>
   <h4>Batas cakupan</h4>
@@ -2000,7 +2000,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Format identitas Daftar periksa penutup sebelum serah terima mesin presisi dijaga seragam lintas regu shift agar mudah dicari.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Parameter: 10 butir kunci: LOTO aman, pipe strain &le;50 &mu;m, soft foot &lt;0,05 mm, kelas AL tepat, kelas G ISO 21940-11, pelindung terpasang. Kumpulkan data lapangan seragam lalu evaluasi selisih terhadap kondisi normal.</p>
+  <p>1. Parameter: 10 butir kunci: LOTO aman, pipe strain &le;50 &mu;m, soft foot &lt;0,05 mm, kelas AL tepat, kelas G ISO 21940-11, pelindung terpasang. 2. Kencangkan baut sesuai pola silang bertorsi terkontrol lalu periksa ulang pembacaan dial/laser pada langkah E. Daftar periksa penutup sebelum serah terima mesin presisi.</p>
   <h4>Contoh &amp; latihan</h4>
   <p><em>Contoh:</em> Daftar periksa satu halaman ini siap ditempel di papan kerja bengkel mekanik sebagai pengingat harian. <em>Latihan:</em> Tambahkan dua butir khusus untuk mesin berputar yang beroperasi pada suhu fluida tinggi (&gt;120 &deg;C).</p>
   <h4>Batas cakupan</h4>
